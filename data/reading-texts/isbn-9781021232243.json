@@ -1,29 +1,44 @@
 {
   "id": "isbn-9781021232243",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia homeopatía y quiere la farmacopea de G H G Jahr, con historia natural y preparación de los medicamentos homeopáticos. Quien busque farmacología actual, un manual de laboratorio vigente o consejos de salud general encontrará un texto histórico y especializado.",
+      "texto": "Historia natural y preparación de medicamentos homeopáticos son los dos ejes que anuncia G H G Jahr en el título. Atiende a quien quiere ese recorrido completo, no solo una lista de farmacopea.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 468 páginas lo convierten en un volumen de consulta para tener en casa, más que en un libro de bolsillo.",
+      "texto": "468 páginas ocupa Nueva Farmacopea Homeopatica Ó Historia Natural Y Preparación E Los Medicamentos Homeopáticos......, de G H G Jahr, en tapa blanda. La edición en castellano de Legare Street Press es del 2023-07-18. Ese volumen único reúne historia natural y preparación de medicamentos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Farmacopea Homeopática..., de Franz Hartmann, coincide en la farmacopea homeopática como materia. G H G Jahr amplía el planteamiento con historia natural y preparación de los medicamentos, según su propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021257055",
+        "isbn-9781021293268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f210996c9cf4d6ff",
+  "fuente_hash": "8eb4ba192f9dddbd",
   "origen": "meta-web"
 }

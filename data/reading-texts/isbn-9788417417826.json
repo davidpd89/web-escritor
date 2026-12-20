@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de relatos de Yolanda Arroyo Pizarro que prefieren un volumen breve de 160 páginas de Caballo de Troya. La extensión permite leerlo en pocas sesiones y detenerse entre piezas sin perder un hilo largo. No encaja con quien busca una novela extensa, una saga o un libro infantil.",
+      "texto": "Yolanda Arroyo Pizarro publica Las negras en Caballo de Troya, entre ensayo y narrativa contemporánea según la editorial. Ese cruce marca la lectura más que una etiqueta única de novela. Son 160 páginas en castellano, con fecha 2025-04-03.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Caballo de Troya reúne 160 páginas en un ejemplar ligero para prestar, subrayar o llevar en el bolso. El Kindle conviene si se leen los relatos en trayectos y se quiere evitar cargar otro libro. Para regalar o conservar en papel, la tapa blanda da un objeto concreto; para leer en cualquier sitio, gana el móvil.",
+      "texto": "Caballo de Troya ofrece Las negras en tapa blanda y en Kindle, dos vías para Yolanda Arroyo Pizarro. El impreso suma 160 páginas en castellano y lleva fecha 2025-04-03. El Kindle es la alternativa digital frente a esa tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madera de cedro: y Otros relatos (LA HESPÉRIDES), de Beatriz Olivenza, Varios autores, sirve de contraste por su anuncio de otros relatos. Las negras, de Yolanda Arroyo Pizarro, se presenta con un título breve y una sola autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418657733"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69c51a9e628bcbcb",
+  "fuente_hash": "bb264730cde1e572",
   "origen": "meta-web"
 }

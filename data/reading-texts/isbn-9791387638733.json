@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tipcionario, de Fernando Analfavetto, se relaciona con el humor y aparece identificado editorialmente como novela juvenil. Sus 420 páginas lo alejan del formato de lectura breve. Por esa orientación, encaja menos con quien busca un manual de consulta o una novela histórica, aunque su título remita a la idea de diccionario.",
+      "texto": "Tipcionario, de Fernando Analfavetto, reúne 420 páginas presentadas como novela juvenil y humor. Quien busque una lectura juvenil larga, con el juego verbal que sugiere el título, encuentra aquí ese planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tipcionario cuenta con una edición en tapa blanda de 420 páginas, publicada por Esstudio Ediciones. El formato físico permite leerlo sin dispositivos electrónicos y conservarlo en papel. Su extensión es un factor práctico para quien prefiere llevar libros ligeros o alternar varias lecturas.",
+      "texto": "Tipcionario suma 420 páginas en tapa blanda de Esstudio Ediciones, en castellano y con fecha editorial del 14 de mayo de 2026. Fernando Analfavetto firma esta edición única en papel, sin Kindle ni audiolibro en los formatos disponibles. El grosor de 420 páginas marca la diferencia frente a una lectura juvenil breve.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cámara acorazada (Grandes Lectores), de Fernando Lalana, se diferencia de Tipcionario porque su título apunta a una cámara acorazada y no a un juego con las palabras. A doce pasos de ti (ROMANTICA), de Carmen Amil, se anuncia como romántica, mientras Tipcionario se clasifica en humor.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399124552",
+        "isbn-9788410860124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cb37b6b2330b7f5f",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

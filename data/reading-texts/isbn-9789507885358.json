@@ -1,27 +1,43 @@
 {
   "id": "isbn-9789507885358",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a lectores adultos que buscan orientación sobre pérdida de memoria, Alzheimer y otras demencias de la mano de Zaldy Tan. No encaja con quienes prefieren novela de ficción ni con público infantil o juvenil.",
+      "texto": "Zaldy Tan escribe sobre vivir y prosperar con pérdida de memoria, Alzheimer y otras demencias. La pregunta Qué puedes recordar cuando estás olvidando marca ese enfoque en la memoria.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 360 páginas funciona bien para subrayar y consultar en casa o regalar con un objeto impreso manejable. En Kindle resulta práctica para llevar la obra en el móvil o tablet y ajustar el tamaño de letra durante lecturas breves.",
+      "texto": "360 páginas en tapa blanda o versión Kindle son las dos vías de Qué puedes recordar cuando estás olvidando: Cómo vivir y prosperar con pérdida de memoria, Alzheimer y otras demencias. Urano publica a Zaldy Tan en castellano con fecha 2026-10-01, sin audiolibro entre los formatos.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elimina la Niebla Mental: Por qué no puedes concentrarte, sigues olvidando cosas y cómo restaurar tu memoria de forma natural, de Bolakale Aremu, se centra en concentración y olvidos. Zaldy Tan nombra Alzheimer y otras demencias, un marco distinto al de la niebla mental.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798195956448"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bda7285af933b8e9",
-  "origen": "gemini-web"
+  "fuente_hash": "919695733f4a12fa",
+  "origen": "meta-web"
 }

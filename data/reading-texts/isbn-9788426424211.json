@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marta Pérez-Carbonell escribe narrativa contemporánea en 224 páginas, una extensión media para quien sigue ficción actual de autoras en castellano. Quien pida un ensayo práctico o una novela de género con enigma cerrado no lo encontrará en esta propuesta.",
+      "texto": "Mañana seguiré viva (Narrativa), de Marta Pérez-Carbonell, pertenece a la narrativa contemporánea y está vinculada editorialmente con la familia y la crianza. Es una novela para lectores adultos interesados en esos ámbitos, publicada por Lumen en castellano.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "224 páginas se manejan bien en la tapa blanda de Lumen para leer en casa o llevar Mañana seguiré viva (Narrativa) en trayectos cortos. El papel disponible facilita prestarlo y marcar pasajes a mano.",
+      "texto": "Mañana seguiré viva (Narrativa) tiene una edición de 224 páginas en tapa blanda, publicada por Lumen. El volumen está escrito en castellano y corresponde al ISBN 9788426424211, que permite identificar esta edición concreta.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "titulo"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ama de casa (Narrativa) comparte con Mañana seguiré viva (Narrativa) su ubicación en la narrativa contemporánea del catálogo. La diferencia identificable está en el enfoque anunciado por los títulos: Ama de casa (Narrativa) señala una figura doméstica, mientras que Mañana seguiré viva (Narrativa) pone el acento en la continuidad de la vida, sin concretar un conflicto determinado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788426424785"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "18c1e9c37458cca2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

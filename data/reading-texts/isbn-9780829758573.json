@@ -1,40 +1,58 @@
 {
   "id": "isbn-9780829758573",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca enseñanzas bíblicas aplicadas a la ética en los negocios. No encaja con quien busca un manual de empresa sin referencia religiosa, porque el planteamiento une negocios y fe.",
+      "texto": "Lectores interesados en la ética de los negocios desde una perspectiva bíblica encuentran en El Negocios Para La Gloria de Dios: Enseñanzas bíblicas acerca de la ética en los negocios una obra breve de 98 páginas. Wayne A. Grudem firma este volumen publicado por Zondervan. Su extensión compacta se aleja de los tratados extensos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Enseñanzas bíblicas aplicadas a la actividad económica centran el planteamiento de Wayne A. Grudem en Zondervan. La ficha consigna su publicación el 2011-09-10 en castellano, con ISBN 9780829758573. Sus 98 páginas condensan el cruce entre práctica empresarial y doctrina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, como libro de bolsillo de Zondervan, con 98 páginas. Ese tamaño breve facilita llevarlo a una reunión, leerlo en trayectos cortos o consultarlo por apartados sin cargar un manual grueso. Para quien quiera subrayar y volver a pasajes sobre ética en los negocios, el papel permite marcarlo y dejarlo junto a otros textos de trabajo.",
+      "texto": "Tapa blanda es el único formato disponible para El Negocios Para La Gloria de Dios: Enseñanzas bíblicas acerca de la ética en los negocios. La edición de Zondervan figura como libro de bolsillo de 98 páginas en castellano. No constan ediciones Kindle ni audiolibro en esta ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más cercana es La Unción Empesarial: Principios espirituales para el éxito en tu empresa, de Ariel Robles, por unir empresa y principios espirituales. El Negocios Para La Gloria de Dios: Enseñanzas bíblicas acerca de la ética en los negocios pone el acento en la ética, mientras que ese otro título lo pone en el éxito.",
+      "texto": "Siervos Liderando a Siervos: 15 Señales de un VERDADERO Líder Siervo orienta la lectura hacia el liderazgo y el servicio, a diferencia del foco en la ética de los negocios de El Negocios Para La Gloria de Dios: Enseñanzas bíblicas acerca de la ética en los negocios. Cambiar la vida, transformar el mundo: La economía de Francisco y Clara como propuesta de verdad, libertad y justicia: 29 aborda la relación entre economía y fe desde otra tradición y autoría. Ambos contrastes sitúan el texto de Wayne A. Grudem frente a propuestas más centradas en liderazgo o en una corriente concreta.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798995739500"
+        "isbn-9781312114166",
+        "isbn-9788492787807"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b8133aa26f24ebd",
-  "origen": "meta-web"
+  "fuente_hash": "05debeda02f1eeb5",
+  "origen": "gemini-web"
 }

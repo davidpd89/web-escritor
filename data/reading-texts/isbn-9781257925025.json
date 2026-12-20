@@ -1,26 +1,42 @@
 {
   "id": "isbn-9781257925025",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en religión y espiritualidad que prefieren un libro breve, de 112 páginas. Quien busque ficción narrativa o una obra extensa de estudio encontrará una propuesta distinta.",
+      "texto": "Como Un Silbo Apacible usa un silbo apacible como imagen central, de Michael Santiago, publicado por Lulu.com el 2025-11-08. Esa suavidad del título orienta una lectura espiritual breve y pausada en su planteamiento.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como ejemplar físico ligero por sus 112 páginas. En Kindle, el mismo texto se lleva en el móvil o en un lector para consultas breves fuera de casa.",
+      "texto": "112 páginas tiene la tapa blanda de Lulu.com. Kindle figura también para Como Un Silbo Apacible.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Epístolas Católicas De Santiago, San Pedro, San Juan Y De San Judas Tadeo nombra epístolas y figuras concretas, frente al silbo apacible de Michael Santiago. Como Un Silbo Apacible usa una imagen; aquella enumera destinatarios en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021293022"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "251f4b5dfeafabeb",
+  "fuente_hash": "261c382c4a753c1d",
   "origen": "meta-web"
 }

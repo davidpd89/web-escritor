@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo el agua pertenece a la narrativa contemporánea y se orienta a quienes buscan ficción de este ámbito literario. Tara Menon firma una obra de 232 páginas, una extensión intermedia para lectores que no quieren abordar un volumen especialmente largo. No se presenta como fantasía, novela histórica ni literatura de aventuras.",
+      "texto": "Bajo el agua, de Tara Menon, pertenece a la narrativa contemporánea y utiliza una imagen relacionada con el agua como título. Sus 232 páginas conforman una novela de extensión media para lectores interesados en ficción contemporánea, con esa referencia acuática como elemento identificador de la obra.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,12 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bajo el agua cuenta con 232 páginas y permite elegir entre tapa blanda y Kindle. La edición física de Adn Editorial Grupo Anaya sirve para conservar el libro en papel o regalarlo, mientras que Kindle facilita continuar la lectura desde un dispositivo electrónico. La elección depende principalmente de la preferencia por el soporte impreso o digital.",
+      "texto": "Adn Editorial Grupo Anaya publica Bajo el agua en tapa blanda y Kindle. La edición impresa de Tara Menon tiene 232 páginas en castellano, mientras que Kindle ofrece el mismo título en formato digital. La cifra de páginas corresponde al volumen en papel.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Camino real, de Giuseppe Maria Villano, permite comparar dos obras de ficción contemporánea cuyos títulos remiten a espacios físicos. Giuseppe Maria Villano utiliza un camino como referencia, mientras que Bajo el agua, de Tara Menon, sitúa la imagen acuática en primer plano. Esta última tiene 232 páginas y pertenece a la narrativa contemporánea.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399030846"
       ]
     }
   ],

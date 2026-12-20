@@ -4,36 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños pequeños interesados en personajes imaginarios, especialmente en las sirenas. La edición de 10 páginas de cartón corresponde a una experiencia de lectura temprana, distinta de las novelas de fantasía para lectores autónomos.",
+      "texto": "Una sirena curiosa da nombre a este título infantil de Susaeta Ediciones publicado el 13 de febrero de 2026. Camino misterioso lo sitúa en una serie reconocible por el paréntesis del título. Está en castellano.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
+        "autores",
+        "categorias",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La lectura puede convertirse en una actividad compartida en la que el adulto invite al niño a imaginar cómo es una sirena. El pequeño puede participar pasando las páginas de cartón y formulando preguntas sobre el personaje anunciado en el título.",
+      "texto": "Camino misterioso se recorre siguiendo a la sirena curiosa a través de 10 páginas de cartón. El avance página a página completa el camino que nombra la serie. Su brevedad deja el recorrido cerrado en una lectura seguida.",
       "evidencias": [
         "titulo",
         "edicion",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura y las 10 páginas de cartón permiten que el niño participe físicamente en la lectura. Es una edición pensada para el contacto directo con el ejemplar, tanto durante la lectura acompañada como al pasar las páginas por su cuenta.",
+      "texto": "9791370340407 corresponde a La sirena curiosa (Camino misterioso) en tapa dura. Susaeta Ediciones lo edita como libro de cartón de 10 páginas en castellano. La lista de formatos no incluye Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "isbn13",
+        "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El unicornio perdido (Camino misterioso) comparte serie con La sirena curiosa (Camino misterioso), pero cambia la sirena por un unicornio perdido. La llama detective (Camino misterioso) pone en su lugar a una llama detective.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370340414",
+        "isbn-9791370340391"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ff4d65f60f8d780e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

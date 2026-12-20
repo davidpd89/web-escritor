@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que buscan una obra de Cristina Jurado de extensión media. No encaja con quien quiere un tomo muy largo o no ficción, porque Limítrofes tiene 184 páginas.",
+      "texto": "Cristina Jurado titula Limítrofes una obra de ciencia ficción de 184 páginas. Quien busca ese género en una extensión contenida, sin saga anunciada en el título, tiene aquí una propuesta de Obscura Editorial.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 184 páginas se leen como libro físico ligero de Obscura Editorial. En Kindle, la misma obra se lleva en el móvil o en un lector sin ocupar espacio en la mochila.",
+      "texto": "Obscura Editorial ofrece Limítrofes, de Cristina Jurado, en tapa blanda y en Kindle, en castellano, con ISBN 9788412778526 para la edición impresa. Esa edición tiene 184 páginas y fecha editorial de 2024-06-05, una extensión contenida para una obra de ciencia ficción de Cristina Jurado. La decisión es entre ese tomo de 184 páginas de Obscura Editorial y el Kindle, porque no se recoge audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "SuprAdalid, de Antonio Runa, comparte vecindad de ciencia ficción en el catálogo, pero su título remite a un adalid. Limítrofes, de Cristina Jurado, sugiere en cambio una condición de borde o límite como centro del libro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021477"
       ]
     }
   ],

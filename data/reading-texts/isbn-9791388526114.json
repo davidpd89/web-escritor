@@ -1,33 +1,42 @@
 {
   "id": "isbn-9791388526114",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales de logopedia e intervención que acompañan a personas en el espectro del autismo a lo largo del ciclo vital. No encaja con quien busque un relato personal sobre el autismo, porque su enfoque es comprender la diversidad, la inclusión y la participación.",
+      "texto": "Carmen Carpio de los Pinos, Gema de las Heras Mínguez y Natalia Simón Medina firman un manual de Logopedia e intervención sobre el espectro del autismo. El recorrido va de la diversidad a la inclusión y la participación a lo largo del ciclo vital.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Nau Llibres en castellano solo se ofrece en tapa blanda, con 176 páginas. Ese formato permite tenerlo cerca en sesiones de logopedia e intervención y consultar la diversidad, la inclusión y la participación a lo largo del ciclo vital. Como libro de trabajo, se puede anotar y usar para preparar sesiones sin depender de una pantalla.",
+      "texto": "NAU Llibres lo publica en tapa blanda con 176 páginas, en castellano. No figuran Kindle ni audiolibro entre los formatos disponibles para Comprender el espectro del autismo. Esa edición se identifica con el ISBN 9791388526114 y fecha de publicación 2026-11-05.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
-        "idioma",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autismo: Espacios especiales: Manual de Diseño Residencial comparte el autismo como eje, aunque se centra en el diseño residencial. Comprender el espectro del autismo amplía el foco a inclusión y participación durante todo el ciclo vital.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789945007350"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddaa4fe4f304818b",
+  "fuente_hash": "432fd75cad90f8c2",
   "origen": "meta-web"
 }

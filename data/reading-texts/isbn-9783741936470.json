@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Udo Bernhart reúne en The alps (GUIAS DE VIAJE) una guía de viajes de 612 páginas. Quien no planee ir a esa zona o busque una novela no aprovechará un volumen tan extenso de consulta.",
+      "texto": "Udo Bernhart firma The alps (GUIAS DE VIAJE) en una edición de Konemann de 612 páginas. Esa extensión marca una guía amplia para consultar por zonas, distinta de un volumen breve de escapada. GUIAS DE VIAJE en el título aclara su uso práctico frente a un relato de viaje.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "612 páginas en Tapa blanda hacen de The alps (GUIAS DE VIAJE) un libro de consulta para preparar el viaje en casa más que para cargar todo el día. No consta Kindle entre los formatos disponibles.",
+      "texto": "Konemann edita a Udo Bernhart en tapa blanda, en castellano, con The alps (GUIAS DE VIAJE). Son 612 páginas y la publicación editorial es del 17 de marzo de 2026. No consta Kindle ni tapa dura, así que la guía se maneja en ese impreso voluminoso.",
       "evidencias": [
+        "editorial",
+        "autores",
+        "formatos_disponibles",
+        "idioma",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dolomitas 3: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet) comparte el ámbito alpino, pero se limita a Dolomitas. Atenas de cerca 5 (Guías De cerca Lonely Planet), de Alexis Averbuck, cambia la montaña por una ciudad.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408269502",
+        "isbn-9788408316428"
       ]
     }
   ],

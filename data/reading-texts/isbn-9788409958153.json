@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Los once melones: Y el rey de los mandones de Maria Jimenez Rodriguez como lectura infantil vinculada a ocio y tiempo libre. No encaja con quien quiere novela histórica o ensayo adulto, porque su propuesta y extensión apuntan a público infantil.",
+      "texto": "Once melones y un rey de los mandones dan título a esta historia infantil de Maria Jimenez Rodriguez. Su extensión de 182 páginas la sitúa como relato largo para niños, no como álbum breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda. Con 182 páginas, la tapa blanda facilita que Los once melones: Y el rey de los mandones se lea por capítulos y se transporte en mochila, sin el peso de una edición en tapa dura.",
+      "texto": "Maria Jimenez Rodriguez edita en tapa blanda las 182 páginas de Los once melones: Y el rey de los mandones. Es una historia infantil extensa en castellano, publicada el 2 de diciembre de 2026. No aparece Kindle ni tapa dura entre sus formatos.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "categorias",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi primer cuaderno de campo (Ilustrados) comparte el público infantil y un planteamiento visual anunciado en el título. Los once melones: Y el rey de los mandones, en cambio, se presenta como historia con melones y un rey mandón.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408318514"
       ]
     }
   ],

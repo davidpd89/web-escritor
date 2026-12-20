@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan las obras escogidas de Vicente Medina reunidas en un solo volumen. No encaja con quien espera una novela o una selección breve, porque son 520 páginas y el título anuncia 60 nuevas composiciones.",
+      "texto": "Vicente Medina y Vicente Medina Y Tómas aparecen en Poesía, Obras Escogidas De Vicente Medina: Ed. Notablemente Cor. Por El Autor Y Aumentada Con 60 Nuevas Composiciones. Con 520 páginas y 60 composiciones nuevas, es poesía adulta en selección amplia y corregida por el autor.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,13 +14,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Legare Street Press, con 520 páginas de obras escogidas de Vicente Medina. Encaja para leer poemas sueltos en casa y volver a las 60 nuevas composiciones que anuncia el título sin depender de pantalla. Para llevarlo a diario o leerlo en trayectos cortos, su extensión lo hace menos cómodo que un poemario breve.",
+      "texto": "520 páginas en tapa blanda reúne Poesía, Obras Escogidas De Vicente Medina: Ed. Notablemente Cor. Por El Autor Y Aumentada Con 60 Nuevas Composiciones. Legare Street Press lo publicó el 2023-07-18 en castellano y es el único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "20 poemas para ser leídos en el tranvía; anuncia veinte poemas, una selección breve frente a estas obras escogidas con 60 nuevas composiciones. Antología, poesias; precedida de la historia de mis libros, de Rubén Darío, añade historia de sus libros antes de la antología.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021176967",
+        "isbn-9781021259479"
       ]
     }
   ],

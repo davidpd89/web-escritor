@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a adultos que desean elegir vinos con mayor criterio sin limitarse a las botellas más caras. Reúne 100 referencias, principalmente de pequeños productores, con datos sobre procedencia, graduación y maridajes. Su enfoque es la elección de botellas, no la elaboración técnica del vino.",
+      "texto": "Dan Keeling reúne 100 botellas a las que vuelve para aprender a elegir vino sin limitarse a botellas sublimes. Cada ficha explica procedencia, precio, graduación alcohólica y maridaje.",
       "evidencias": [
+        "autores",
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 256 páginas concebidas para la consulta independiente de cada vino. La organización alfabética por bodegas permite localizar productores concretos sin seguir una lectura consecutiva. La cubierta rígida favorece su conservación como libro de consulta gastronómica.",
+      "texto": "Cinco Tintas publica Escoge un buen vino en tapa dura, con 256 páginas. Las 100 botellas se ordenan alfabéticamente por el nombre de la bodega, lo que permite consultarlas en cualquier orden.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Champagne: El vino más famoso del mundo (GASTRONOMIA) se concentra en el Champagne, mientras Escoge un buen vino recorre 100 botellas de pequeños productores. Angelita: Huerta, vinos, cocina y cócteles (GASTRONOMIA) amplía el foco a huerta, cocina y cócteles.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387934293",
+        "isbn-9791387934170"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "70f7a57b50b4062c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

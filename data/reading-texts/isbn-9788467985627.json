@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue cómic y novela gráfica de fantasía y aventuras y busca la edición integral de El mercenario. Integral 02, de Vicente Segrelles. No encaja con quien quiere novela escrita o evita el formato de viñetas.",
+      "texto": "El mercenario. Integral 02 corresponde a una entrega integral de cómic de fantasía y aventuras de Vicente Segrelles. El título lo identifica como el n.º 02, un dato relevante para situarlo dentro de la serie. Su presentación como integral distingue esta edición de una entrega identificada únicamente mediante numeración.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 336 páginas en tapa dura de Norma Editorial. Esa encuadernación protege mejor las páginas de arte a gran tamaño y funciona como ejemplar de colección y regalo.",
+      "texto": "El mercenario. Integral 02 reúne 336 páginas en una edición de tapa dura publicada por Norma Editorial. El volumen de Vicente Segrelles está editado en castellano, con fecha del 18 de septiembre de 2026 e ISBN 9788467985627. La denominación Integral 02 identifica expresamente esta presentación.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Servitud. Edición integral, de Fabrice David y Eric Bourgier, comparte con El mercenario. Integral 02 el formato integral dentro del cómic de fantasía. La diferencia visible está en la identificación de los volúmenes: Vicente Segrelles presenta una entrega cuyo título señala el n.º 02, mientras que Servitud. Edición integral se denomina directamente edición integral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467981926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "92fb95798e008c3c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

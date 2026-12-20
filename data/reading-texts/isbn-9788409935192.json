@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue misterio y novela juvenil y busca a Raúl Pablos Pastor; El Despertar, con 349 páginas y edición de Job Estudios en castellano, se incluye en misterio, novela juvenil. No encaja con quien quiere un género alejado de Juvenil o de Misterio y thriller.",
+      "texto": "El Despertar, de Raúl Pablos Pastor, se clasifica como Juvenil, Misterio y thriller y Narrativa juvenil. Sus 349 páginas y su publicación con Job Estudios el 2026-11-01 lo sitúan como novela juvenil extensa de misterio, no como relato breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura y tapa blanda; la tapa dura protege mejor las 349 páginas para préstamo y estantería, la tapa blanda pesa menos para llevar. Ambas ediciones son de Job Estudios.",
+      "texto": "Job Estudios publica El Despertar en tapa dura y en tapa blanda, ambas con 349 páginas en castellano. Raúl Pablos Pastor firma las dos encuadernaciones de esta novela juvenil de misterio, sin Kindle ni audiolibro entre las opciones.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El misterio de la casa torcida también anuncia misterio desde el título, ligado a una casa. El Despertar no nombra un escenario en el título y se presenta como novela juvenil de Raúl Pablos Pastor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412955392"
       ]
     }
   ],

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La última vez que te digo adiós encaja con lectores interesados en las memorias y las relaciones familiares. Sus 168 páginas ofrecen una lectura de extensión moderada, más próxima a los temas personales que a los intereses de quienes buscan ficción de aventuras o mundos imaginarios.",
+      "texto": "Natza Farré titula La última vez que te digo adiós un libro de 168 páginas situado entre familia y crianza y narrativa contemporánea. El adiós no es un detalle lateral: ocupa el centro del título y marca una despedida como asunto principal. Esa combinación lo orienta a quien busca un relato familiar contado desde ese momento de cierre.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 168 páginas en castellano. Su extensión permite concentrar la lectura en pocas sesiones y la cubierta flexible facilita llevar el ejemplar durante desplazamientos o reservarlo para momentos de lectura en casa.",
+      "texto": "Narrativa publica La última vez que te digo adiós, de Natza Farré, en tapa blanda y en castellano. La edición tiene 168 páginas y fecha de publicación 2026-09-07. No figura Kindle ni audiolibro, de modo que la única vía recogida es el ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El lugar (Andanzas), de Annie Ernaux, pone el acento en un lugar, mientras que La última vez que te digo adiós lo pone en una despedida. Abrazar el autismo (PARA PADRES): Cómo acompañar a un hijo en el espectro desde el diagnóstico hasta la vida adulta, de Kate Swenson, Carrie Cariello, Adrian Wood, se dirige a padres con un recorrido explícito en el subtítulo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490668016",
+        "isbn-9791387662370"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "38d7d914c6cdf7fa",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

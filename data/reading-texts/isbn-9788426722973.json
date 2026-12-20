@@ -1,41 +1,43 @@
 {
   "id": "isbn-9788426722973",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia robótica y necesita trabajar la percepción visual aplicada, en un manual de 362 páginas de Camilo Chacón Sartori, Rafael Sandoval y Javier Vega editado por Marcombo. El título lo identifica como el n.º 1 de ACCESO RÁPIDO, así que se plantea como material de consulta técnica y no como lectura de curiosidad. No es para quien busque divulgación general sobre robots sin base técnica ni disposición a estudiar.",
+      "texto": "La percepción visual aplicada a sistemas robóticos es la materia de Percepción visual aplicada a la robótica: 1 (ACCESO RÁPIDO). Camilo Chacón Sartori, Rafael Sandoval y Javier Vega firman este manual técnico, orientado a quienes estudian la relación entre el procesamiento visual y la robótica.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 362 páginas se consultan bien sobre la mesa de estudio y permiten subrayar o marcar apartados de un manual técnico de Marcombo. Para trabajo frecuente conviene tratarlo como libro de consulta apoyado, no como ejemplar de bolsillo para leer en trayectos. La cubierta blanda aligera el volumen, pero se resiente si se transporta a diario sin protección.",
+      "texto": "Las 362 páginas de Percepción visual aplicada a la robótica: 1 (ACCESO RÁPIDO) se presentan en tapa blanda. Marcombo publica esta edición en castellano, fechada en marzo de 2016, dentro de ACCESO RÁPIDO.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Palabras y algoritmos: Cómo la inteligencia artificial transformará la escritura (INFORMATICA), de Camilo Chacón Sartori. Se diferencia porque este se aplica a la robótica y a la percepción visual.",
+      "texto": "CriterIA: Piense antes de pedirle a la IA (INFORMATICA) comparte con Percepción visual aplicada a la robótica: 1 (ACCESO RÁPIDO) el interés por tecnologías relacionadas con sistemas inteligentes. Camilo Chacón Sartori participa en ambos títulos, pero CriterIA plantea cómo formular peticiones a la IA, mientras que Percepción visual aplicada a la robótica: 1 (ACCESO RÁPIDO) se centra en la percepción visual de los sistemas robóticos.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788426739551"
+        "isbn-9788426742483"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0655100a69c90b93",
-  "origen": "meta-web"
+  "fuente_hash": "039ef0a00af248f1",
+  "origen": "copilot-web"
 }

@@ -4,21 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El renacer de Técnum, de Rafa R. Soberbio, mezcla aventuras y ciencia ficción infantil en 132 páginas. Quien prefiera realismo sin elementos de ciencia ficción o una novela adulta larga no encaja aquí.",
+      "texto": "Técnum y su renacer dan título a la obra de Rafa R. Soberbio, clasificada en Aventuras, Ciencia ficción e Infantil y juvenil. El renacer de Técnum tiene 132 páginas en Brief Ediciones, extensión de novela infantil breve. La fecha editorial es el 2 de febrero de 2026, en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "132 páginas en tapa blanda pesan poco para leer fuera de casa y retomar por capítulos. Brief Ediciones no ofrece otro formato disponible.",
+      "texto": "Brief Ediciones edita El renacer de Técnum, de Rafa R. Soberbio, únicamente en tapa blanda. Son 132 páginas en castellano, con publicación editorial del 2 de febrero de 2026. Tapa dura, Kindle y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids) combina espacio y profecía de las estrellas. El renacer de Técnum se organiza en torno a un renacer, sin Cleopatra ni profecía en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788427222823"
       ]
     }
   ],

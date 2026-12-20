@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hermano árbol se dirige a lectores de narrativa contemporánea que prefieren obras de extensión breve. El libro de Natalia Reyes tiene 46 páginas y está publicado en castellano. Por su longitud, encaja menos con quienes buscan novelas extensas o lecturas que ocupen varias sesiones prolongadas.",
+      "texto": "Hermano árbol es el título breve de Natalia Reyes, clasificado como narrativa contemporánea. Con 46 páginas, se lee como una obra corta, no como una novela extensa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hermano árbol está disponible en tapa blanda, en una edición de 46 páginas publicada por Tinta Viva Ediciones, S.l. El formato físico permite llevarlo en el bolso o la mochila y leerlo sin dispositivo electrónico. Su extensión facilita una lectura seguida y ocupa menos espacio que una novela de varios cientos de páginas.",
+      "texto": "Tinta Viva Ediciones, S.l. lo publica en tapa blanda, con 46 páginas. No consta otro formato disponible.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del árbol al papel también parte del árbol, pero su título sugiere un recorrido hasta el papel. Hermano árbol, de Natalia Reyes, plantea en cambio una relación de hermandad con el árbol, distinta de Gorriona (Otras narrativas), centrada en una gorriona.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781470954857",
+        "isbn-9788410286702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eaa67d4bfe575640",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

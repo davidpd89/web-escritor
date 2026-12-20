@@ -4,34 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Juega con el libro del tractor (Libros con juguete de cuerda), de Sarah Hull, de primeros años que disfrutan de libros con piezas móviles. No encaja con quien busca novela juvenil o texto largo, porque son 10 páginas en libro de cartón.",
+      "texto": "Sarah Hull firma un libro infantil de cartón centrado en un tractor y pensado para manipularse. Libros con juguete de cuerda es la colección que anuncia ese componente de juego. Ediciones Usborne lo presenta con solo 10 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se juega dando cuerda al tractor de Juega con el libro del tractor (Libros con juguete de cuerda), de Sarah Hull, y soltándolo sobre las pistas para verlo avanzar. Las 10 páginas en libro de cartón de Ediciones Usborne, en Tapa dura, forman circuitos troquelados donde el tractor encaja y permite repetir el recorrido y practicar el giro de la cuerda.",
+      "texto": "Juega con el libro del tractor combina las 10 páginas de cartón con el juguete de cuerda de la colección. Sarah Hull firma una propuesta de Ediciones Usborne donde el tractor es el elemento manipulable. La lectura avanza en un formato breve, propio del libro de cartón.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "formatos_disponibles"
+        "edicion",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura como libro de cartón de Ediciones Usborne y tiene 10 páginas. La tapa dura resiste manipulación y caídas propias del juego con cuerda, algo que no ofrece un blando.",
+      "texto": "10 páginas en libro de cartón, registradas como tapa dura, forman la presentación de Ediciones Usborne. Sarah Hull firma ese volumen de Libros con juguete de cuerda centrado en el tractor. La fecha editorial es 2026-06-10 y el idioma es castellano.",
       "evidencias": [
+        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "formato_edicion",
         "editorial",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El dragón comelotodo (Gira la rueda), de Anna MILBOURNE, propone girar una rueda, mientras Juega con el libro del tractor usa un juguete de cuerda. Así suena mi casa (Escucho, toco y descubro), de Sam Taplin, cambia el juego por escucha y tacto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781806070374",
+        "isbn-9781806072699"
       ]
     }
   ],

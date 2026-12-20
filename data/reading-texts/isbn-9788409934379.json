@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788409934379",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ISO 9001:2026 apartado por apartado: Efectos, mejora, evidencia esperable, guías de aplicación y de transición, e implantación para organizaciones certificadas según ISO 9001:2015 encaja con quien gestiona calidad y necesita la transición desde ISO 9001:2015. No encaja con quien busca ficción o divulgación general, porque es un manual de 153 páginas encuadrado en Economía y empresa.",
+      "texto": "Organizaciones certificadas según ISO 9001:2015 que preparan la transición hacia ISO 9001:2026 encuentran aquí un desglose apartado por apartado. Manuel Santos Piazuelo revisa efectos, mejora, evidencia esperable y guías de aplicación para profesionales del sector.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle, con 153 páginas. La tapa blanda sirve para consultar apartado por apartado y compartir en equipo; el Kindle permite buscar términos y llevar la guía a auditorías.",
+      "texto": "Entre Tapa blanda y Kindle, la elección en ISO 9001:2026 apartado por apartado: Efectos, mejora, evidencia esperable, guías de aplicación y de transición, e implantación para organizaciones certificadas según ISO 9001:2015 depende de si prefieres 153 páginas impresas o formato digital. La edición registrada bajo Tapa blanda · Manuel Santos Piazuelo aparece en castellano con ISBN 9788409934379 y fecha de publicación 2026-10-14. No consta audiolibro en el catálogo, por lo que la consulta en papel o en Kindle cubre las opciones activas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Bim ON site: Consultoría e implantación BIM en PYME, de Mario B.G., este título se centra en la norma ISO 9001:2026 en lugar de la implantación BIM en pymes. Con Marketing del deporte: Manual universitario, de Manuel Alonso Dos Santos, comparte el enfoque aplicado, aunque aquí el eje es la transición normativa y no el marketing deportivo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788490525845",
+        "isbn-9788409938766"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0c5ab088b0bd2b3",
-  "origen": "meta-web"
+  "fuente_hash": "1f9fbe4db22a920f",
+  "origen": "gemini-web"
 }

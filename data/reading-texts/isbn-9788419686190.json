@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kageki Shôjo!! 7 (Shôjo), de Kumiko Saiki, encaja con lector juvenil que sigue narrativa contemporánea en cómic y novela gráfica. No encaja con quien busca novela solo en texto o un inicio de serie, porque el título lo identifica como el n.º 7.",
+      "texto": "Kageki Shôjo!! 7 (Shôjo) pertenece al manga juvenil de narrativa contemporánea. El título lo identifica como el n.º 7, por lo que su posición resulta relevante para quienes siguen Kageki Shôjo!!. Kumiko Saiki firma esta entrega, presentada dentro de la línea shôjo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle y consta de 160 páginas, por lo que la edición física ocupa poco en estantería y la digital permite llevarla en el móvil. Con esa extensión, la lectura de un tomo resulta breve y continuable.",
+      "texto": "Kageki Shôjo!! 7 (Shôjo) se ofrece en tapa blanda y Kindle. La edición impresa de Distrito Manga reúne 160 páginas en castellano y está identificada con el ISBN 9788419686190. Ambos formatos corresponden a la entrega de Kumiko Saiki señalada con el número 7.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "BECK (edición kanzenban) 17 (Shônen), de Harold Sakuishi, comparte con Kageki Shôjo!! 7 (Shôjo) su presentación como manga de una serie numerada. La diferencia está en la línea editorial y el tipo de edición: BECK figura como shônen en edición kanzenban, mientras que Kageki Shôjo!! pertenece al shôjo y aparece clasificado como narrativa contemporánea juvenil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410305922"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e32defe95a25c1dc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

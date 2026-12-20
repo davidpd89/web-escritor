@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788411271301",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en viajes que buscan L'Antàrtida a Vela, de Alberto Mir Mirangels. Quien prefiera una novela de ficción o un volumen extenso encontrará un libro breve de 128 páginas vinculado a biografías y memorias, tiempo libre y viajes.",
+      "texto": "Alberto Mir Mirangels firma L'Antàrtida a Vela, clasificado en viajes y en biografías y memorias según la editorial. Sus 128 páginas lo presentan como un relato breve vinculado a navegar a vela, tal como anuncia el título.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir en tapa blanda o en Kindle. La tapa blanda, de Nova Casa Editorial, reúne las 128 páginas en papel para leer en casa; el Kindle permite llevarlo en el móvil o en un lector durante un desplazamiento.",
+      "texto": "Nova Casa Editorial ofrece L'Antàrtida a Vela en tapa blanda y en Kindle. El impreso reúne las 128 páginas de Alberto Mir Mirangels; la opción Kindle es la alternativa digital de la misma obra.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Huesca, hija de pyrene: Un territorio siempre vivo, de Alberto Cebrián Félix, pone un territorio en el centro desde su título. L'Antàrtida a Vela, de Alberto Mir Mirangels, se distingue porque añade a vela a su referencia territorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412779127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "427bc3dd724cc5ef",
+  "fuente_hash": "7512fe3f05b4dc81",
   "origen": "meta-web"
 }

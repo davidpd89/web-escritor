@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791388476235",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien colecciona Obra musical eme moragues: Vol. XLVI + el jazz - XIII, de Ene Moragues, y busca un cuaderno de 82 páginas sobre el jazz dentro de arte y diseño. No encaja con quien espera una historia novelada o un método extenso, porque el planteamiento es monográfico y breve.",
+      "texto": "Obra musical eme moragues: Vol. XLVI + el jazz - XIII corresponde a lectores interesados en la producción musical atribuida a Ene Moragues y, en particular, en su entrega dedicada al jazz. El título identifica el volumen XLVI y la referencia jazz - XIII, lo que permite distinguir esta publicación dentro de la colección.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda. Con 82 páginas, Obra musical eme moragues: Vol. XLVI + el jazz - XIII se guarda fácil en estantería y se transporta sin peso para consulta rápida.",
+      "texto": "Obra musical eme moragues: Vol. XLVI + el jazz - XIII reúne 82 páginas en tapa blanda. El Séptimo Cielo publica esta edición en castellano, con fecha editorial de 2026-10-01. El ejemplar está identificado con el ISBN 9791388476235.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical eme moragues: Vol VIII + Franz Schubert comparte con Obra musical eme moragues: Vol. XLVI + el jazz - XIII la estructura de volumen musical numerado. La diferencia está en la referencia temática de cada título: uno identifica a Franz Schubert y el otro al jazz. También difieren en su numeración, Vol VIII frente a Vol. XLVI, lo que permite distinguir ambas entregas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388200526",
+        "isbn-9791388200458",
+        "isbn-9791388200465",
+        "isbn-9791388200472",
+        "isbn-9791388200489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c36ff1f85621539",
-  "origen": "meta-web"
+  "fuente_hash": "2c0028b24156ed45",
+  "origen": "copilot-web"
 }

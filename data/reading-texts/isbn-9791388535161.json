@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791388535161",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Creación de un taller de expresión oral en francés para alumnos de cuarto de ESO, de Bénédicte Janis Fabre, encaja con docentes de francés que preparan un taller de expresión oral para cuarto de ESO. Su tema es la creación de ese taller concreto, no un curso general de francés. No encaja con quien busca materiales para aprender francés por su cuenta o para otro curso.",
+      "texto": "Orientado a la creación de un taller de expresión oral en francés para alumnos de cuarto de ESO, el manual de Bénédicte Janis Fabre plantea una secuencia formativa acotada. Sus 80 páginas responden a una necesidad docente concreta dentro de la enseñanza de lenguas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Creación de un taller de expresión oral en francés para alumnos de cuarto de ESO, de Bénédicte Janis Fabre, solo está disponible en tapa blanda. Sus 80 páginas permiten consultarlo durante la preparación del taller y tenerlo a mano en el aula. El formato físico facilita marcar propuestas y pasar de una sección a otra mientras se organiza la sesión.",
+      "texto": "Palmito Books, S.l. edita este volumen en tapa blanda con 80 páginas en castellano. No figuran alternativas digitales ni de audio en el catálogo para la publicación fechada el 2026-10-30.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El podcast como herramienta para la mejora de la expresión oral de contenidos científicos en sexto de Educación Primaria., de Javier Martínez García coincide en trabajar la expresión oral en aula, aunque aplica un formato de audio en primaria. Construir para comprender: experimentación y tecnología en el taller de Educación Primaria, de Ángel Javier Lozano Núñez comparte el marco de taller escolar, centrado en tecnología y no en lengua francesa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388502385",
+        "isbn-9791388502491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3717a78fca05a20",
-  "origen": "meta-web"
+  "fuente_hash": "4b97e830b2328112",
+  "origen": "gemini-web"
 }

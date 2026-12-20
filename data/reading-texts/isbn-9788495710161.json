@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que siguen a Julio Alfredo Egea y prefieren libros breves. Sus 72 páginas permiten una lectura pausada en pocas sesiones, mientras que quien busque una novela larga encontrará aquí otra forma.",
+      "texto": "Fábulas de un tiempo nuevo, de Julio Alfredo Egea, es poesía breve: 72 páginas en SAN Sebastian de los Reyes. El título junta fábula y tiempo nuevo, una pista temática para quien busca poemarios cortos de un solo autor. Su fecha editorial es 2023-11-01.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de SAN Sebastian de los Reyes. Ese formato de 72 páginas se lleva con facilidad y se relee sin esfuerzo.",
+      "texto": "72 páginas en tapa blanda forman la edición en castellano de Fábulas de un tiempo nuevo, de Julio Alfredo Egea. SAN Sebastian de los Reyes la fechó el 2023-11-01, con ISBN 9788495710161. No hay Kindle recogido para este poemario.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "idioma",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gnomon, de Jose Ivan Suarez, comparte vecindad poética con Fábulas de un tiempo nuevo, de Julio Alfredo Egea. El contraste está en el título: Gnomon, una sola palabra, frente a fábulas de un tiempo nuevo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788495710437"
       ]
     }
   ],

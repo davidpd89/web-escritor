@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En mis mismos zapatos se dirige a lectores interesados en el desarrollo personal y los textos de carácter biográfico. Su combinación de ambos ámbitos responde a quienes buscan reflexionar sobre experiencias vitales, más que a quienes prefieren historias de ficción o manuales de formación técnica.",
+      "texto": "Jorge O. Jurado Salinas titula En mis mismos zapatos un libro clasificado en biografías y memorias y desarrollo personal. Sus 144 páginas apuntan a un relato personal breve, apoyado en la metáfora de ponerse en el lugar del autor.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite recorrer sus 144 páginas en papel, subrayar reflexiones y añadir anotaciones relacionadas con las propias experiencias. La edición Kindle facilita continuar la lectura desde el móvil o un lector electrónico, además de guardar pasajes para consultarlos posteriormente.",
+      "texto": "En mis mismos zapatos, de Jorge O. Jurado Salinas, se ofrece en tapa blanda y en Kindle desde Hola Publishing Internacional. El impreso en castellano tiene 144 páginas, ISBN 9781637659557 y fecha del 2026-11-30, frente a la opción Kindle del mismo título.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Que nadie calle tu verdad comparte el tono testimonial en segunda persona, mientras que En mis mismos zapatos usa la imagen de los zapatos del autor. Abrazando cada desafío: Después de 690 noches sin dormir concreta su experiencia en 690 noches, un dato que el título de Jorge O. Jurado Salinas no ofrece.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415956426",
+        "isbn-9789993929697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "82afd95fde7c77cf",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

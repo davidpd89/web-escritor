@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788409965458",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a profesionales interesados en incorporar agentes de inteligencia artificial a sus procesos de trabajo. Responde a inquietudes sobre la delegación de tareas, la evaluación de resultados y la supervisión, frente a quienes buscan una lectura centrada en los fundamentos científicos de esta tecnología.",
+      "texto": "Cómo delegar trabajo real, medir resultados y no perder el control resume en el subtítulo el trabajo de dirigir agentes de IA que plantea Jesús Gil Ruiz. Sus 369 páginas y su clasificación en economía y ciencia lo sitúan como manual profesional, no como ensayo general sobre IA.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 369 páginas en tapa blanda permiten utilizar el ejemplar como material de consulta durante la jornada laboral. La edición física facilita las anotaciones y la recuperación de pasajes relacionados con la delegación de tareas, la medición de resultados o el control de los agentes.",
+      "texto": "Dirigir agentes de IA, de Jesús Gil Ruiz, sale en castellano en tapa blanda con 369 páginas. La fecha editorial es el 11 de diciembre de 2026 y el único formato disponible es ese impreso, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
+        "sinopsis_editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acelera tu funnel b2b con IA: Inteligencia artificial aplicada a la captación, conversión y retención de clientes (Libros profesionales de empresa) también aplica la IA a la empresa. Su terreno es captar y retener clientes; el de Jesús Gil Ruiz, delegar en agentes y medir resultados.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411922784"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56d2673188750a49",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0cc9c71ef57b5db9",
+  "origen": "meta-web"
 }

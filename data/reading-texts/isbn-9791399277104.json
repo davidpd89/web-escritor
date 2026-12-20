@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía interesados en el enamoramiento y la reflexión sobre los sentimientos. Encaja menos con quienes buscan una novela romántica desarrollada mediante una trama narrativa.",
+      "texto": "Todas las veces que (no) me enamoré es un volumen de poesía de Cristina Guzmán Dorado publicado el 2026-10-19 en castellano. Sus 120 páginas se orientan a lectores de versos breves sobre desengaños y afectos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 120 páginas de poesía en un volumen físico. Este formato permite alternar sesiones breves de lectura con la relectura de pasajes concretos y marcar los textos que se quieran recuperar posteriormente.",
+      "texto": "Ediciones Pangea distribuye Todas las veces que (no) me enamoré en tapa blanda con 120 páginas y ISBN 9791399277104. Es el único formato disponible registrado para esta referencia.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario bizantino: Poesía 1945-1977: 117 (El Árbol del Paraíso), de Cristina Campo se aleja en amplitud cronológica respecto a las 120 páginas de Todas las veces que (no) me enamoré. Red: 29 (Aura), de Cristina Gutiérrez Valencia mantiene un planteamiento distinto al de Cristina Guzmán Dorado en extensión y tono.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388032653",
+        "isbn-9791388299193"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "61f339b616a408d0",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

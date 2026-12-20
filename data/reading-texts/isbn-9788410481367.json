@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el misterio con elementos de terror y narrativa contemporánea. Encaja menos con quienes buscan una lectura ajena a la intriga o prefieren historias breves, dada su extensión de 320 páginas.",
+      "texto": "Amelia de Dios Romero sitúa Lo que nadie sospecha dentro de Crimen y misterio. Esa adscripción a la colección orienta la lectura hacia un caso criminal y hacia lo que permanece oculto a la sospecha.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 320 páginas en papel y conservar el ejemplar en una biblioteca personal. La edición Kindle facilita continuar la lectura desde el móvil y ajustar el tamaño de letra sin transportar el volumen físico.",
+      "texto": "Libros de Seda edita las 320 páginas en tapa blanda. Kindle completa las opciones para Lo que nadie sospecha (Crimen y misterio).",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que habita en los sueños (Crimen y misterio), de Nagore Suárez, comparte colección con Lo que nadie sospecha (Crimen y misterio). El título de Amelia de Dios Romero subraya la ausencia de sospecha; el afín desplaza el misterio a los sueños.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423369966"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "13ffbfa4fa141edd",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

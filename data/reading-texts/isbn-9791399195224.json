@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una lectura muy breve en castellano, de 74 páginas, dentro de una colección numerada. El título lo identifica como el n.º 2, así que no encaja igual para quien quiera empezar una colección por su primer volumen.",
+      "texto": "El nombre olvidado: 2 (Colección Medusa), de María Ramos Rodríguez, pertenece al ámbito de los relatos y la narrativa contemporánea. Su título introduce el olvido de un nombre como referencia temática, mientras que la clasificación editorial también lo relaciona con cuestiones familiares y de autoayuda. El título lo identifica como el n.º 2 de Colección Medusa.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El nombre olvidado: 2 (Colección Medusa) solo consta en tapa blanda, y con 74 páginas de María Ramos Rodríguez es un volumen para leer de una sentada, en un trayecto o entre lecturas más largas. El papel permite guardarlo junto al resto de la colección y localizarlo por el lomo sin abrir una biblioteca digital. No hay edición digital citada, así que no sirve para quien acumule lecturas breves en el móvil.",
+      "texto": "El nombre olvidado: 2 (Colección Medusa) cuenta con 74 páginas en tapa blanda. Una Página Propia publica esta edición en castellano, fechada el 31 de agosto de 2026. El volumen de María Ramos Rodríguez pertenece a Colección Medusa y lleva el ISBN 9791399195224.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antes de que la bruma me borre (Otras narrativas), de Alejandro Pérez Guillén, comparte con El nombre olvidado: 2 (Colección Medusa) una referencia temática al borrado y la pérdida de identidad. El primero utiliza la imagen de la bruma y la desaparición personal, mientras que el segundo concentra esa idea en un nombre olvidado. Ambos títulos pertenecen a colecciones narrativas distintas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410286672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cb98045144d64c55",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

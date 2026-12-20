@@ -1,32 +1,40 @@
 {
   "id": "isbn-9788413825601",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o ejerce en el ámbito del ejercicio terapéutico para el dolor y necesita un manual estructurado. Ejercicio terapeutico en el tratamiento del dolor, de Alexandra Alonso Sal, José Luis Alonso Pérez, Andrés Quevedo García, con 400 páginas en tapa blanda, no encaja con quien busca ficción o divulgación ligera.",
+      "texto": "Alexandra Alonso Sal, José Luis Alonso Pérez y Andrés Quevedo García firman Ejercicio terapeutico en el tratamiento del dolor. Es un manual profesional sobre ejercicio aplicado al dolor, no una guía general de fitness.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 400 páginas de Elsevier permiten consulta continua y subrayado para estudio. Al ser el único formato, concentra todo el contenido en un volumen manejable para clase y biblioteca.",
+      "texto": "Elsevier publica Ejercicio terapeutico en el tratamiento del dolor solo en tapa blanda. Son 400 páginas en castellano, sin Kindle entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Efectividad del tratamiento del dolor lumbar mediante gimnasia abdominal hipopresiva, de Alicia Mata Gómez, Paula Pérez García, también une ejercicio y dolor. Ese título se limita al dolor lumbar y a la gimnasia abdominal hipopresiva, frente al planteamiento general del ejercicio terapéutico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388608506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7cd12ff1283c0c4",
+  "fuente_hash": "c8bd76048ca68c76",
   "origen": "meta-web"
 }

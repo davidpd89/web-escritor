@@ -4,18 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores infantiles de cómic fantástico con un punto de terror, según su clasificación editorial. Quien busque aventuras sin ese componente o prefiera prosa frente a viñetas encontrará menos encaje.",
+      "texto": "Lili Ghost continúa con el título identificado como nº 02 en Cómic infantil juvenil. Conviene situarlo después de El espejo de las mil caras dentro de la misma serie de Jc Deveney 84372, Sébastien Spagnolo y David Dany.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 80 páginas aguantan mejor el uso repetido y el préstamo entre lectores. En Kindle se lleva en el móvil o la tableta sin cargar con el tomo, útil para leer fuera de casa.",
+      "texto": "Planeta Cómic ofrece tapa dura y Kindle para este segundo volumen. La edición impresa tiene 80 páginas, mientras Kindle es la alternativa digital recogida.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enola y los animales extraordinarios nº 01: 1 (Cómic infantil juvenil), de Joris Chamblain y Lucile Thibaudier, comparte colección y formato de cómic numerado. Lili Ghost nº 02 (Cómic infantil juvenil) es continuación de serie, no un primer volumen como el de Enola.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491749172"
       ]
     }
   ],

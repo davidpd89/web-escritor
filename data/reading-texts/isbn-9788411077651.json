@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la narrativa contemporánea con trasfondo histórico y con intriga de misterio. Quien prefiera una historia corta o una trama de misterio cerrada y sin contexto histórico puede encontrar largas sus 400 páginas.",
+      "texto": "Thomas Pynchon firma A oscuras (Andanzas), publicado por Tusquets Editores para lectores adultos. El título breve y sus 400 páginas apuntan a una novela extensa dentro de Andanzas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 400 páginas se leen con comodidad en casa o en trayectos largos. En Kindle, el mismo texto se transporta sin peso y permite retomar la lectura en cualquier momento.",
+      "texto": "Thomas Pynchon firma A oscuras (Andanzas) en Tusquets Editores, referencia ISBN 9788411077651. Son 400 páginas en castellano y tapa blanda, fechadas el 2026-05-13. Kindle figura como segunda opción; el audiolibro no consta.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "isbn13",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cielo rojo sobre Glasgow (Serie Joseph Gunner 1) (Andanzas), de Alan Parks, comparte Andanzas y nombra Glasgow, además de abrir la Serie Joseph Gunner. A oscuras (Andanzas) no anuncia ciudad ni serie en su título, a diferencia de Una tumba en Al Ándalus (Serie Gonzalo de Berceo 3) (Andanzas), de Lorenzo G. Acebedo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411077958",
+        "isbn-9788411078290"
       ]
     }
   ],

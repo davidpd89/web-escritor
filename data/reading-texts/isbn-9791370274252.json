@@ -1,41 +1,44 @@
 {
   "id": "isbn-9791370274252",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que buscan formación sobre los procesos de venta y la prestación de servicios. Su planteamiento corresponde al ámbito de la economía y la empresa, con un enfoque de manual formativo, por lo que no está orientado a quienes buscan narrativa comercial o una lectura de entretenimiento.",
+      "texto": "Natalia López Ligero cubre el proceso de venta o prestación del servicio dentro de COM_C_002_3B. El código COM_A_3005_02 lo sitúa como una pieza concreta de esa formación, entre comunicación con el cliente y atención de reclamaciones.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 104 páginas en un volumen físico manejable para estudiar o consultar. La edición Kindle permite acceder al mismo título desde dispositivos electrónicos y llevarlo en el móvil o una tableta. Ambos formatos están disponibles para esta obra.",
+      "texto": "COM_A_3005_02, Proceso de venta o prestación del servicio, se ofrece en tapa blanda y Kindle dentro de COM_C_002_3B. Natalia López Ligero firma el módulo de IC Editorial, cuyo impreso tiene 104 páginas e ISBN 9791370274252. La fecha editorial del impreso es 2026-10-19.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "edicion"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "COM_A_3005_01. Técnicas de comunicación con el cliente. COM_C_002_3B comparte autora y ámbito de formación profesional con este manual. La diferencia temática reside en que aquel aborda la comunicación con los clientes, mientras que este se centra en la venta y la prestación de servicios.",
+      "texto": "COM_A_3005_01. Técnicas de comunicación con el cliente. COM_C_002_3B precede en numeración y trata la comunicación con el cliente. COM_A_3005_04. Atención de reclamaciones. COM_C_002_3B continúa la serie hacia las reclamaciones, mientras este volumen se queda en el proceso de venta o prestación del servicio.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9791370274467",
         "isbn-9791370274238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba4335dfdd231940",
-  "origen": "chatgpt-web"
+  "fuente_hash": "148b48987a9924c8",
+  "origen": "meta-web"
 }

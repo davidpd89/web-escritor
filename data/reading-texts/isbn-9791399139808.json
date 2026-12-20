@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance que buscan una novela extensa, de 388 páginas, de Noelia Martín Luna. Quien prefiera relatos breves o historias sin relación amorosa central encontrará otro planteamiento.",
+      "texto": "Noelia Martín Luna pone a un tú y un yo contra el destino en TÚ y yo contra el destino. Es romance, con 388 páginas en castellano y edición de Pato Ediciones. El conflicto anunciado es esa pareja de pronombres frente al destino, no una serie numerada en el título.",
       "evidencias": [
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se tiene el libro físico de 388 páginas para prestar o guardar. En Kindle, la misma novela se lleva en el móvil o en un lector sin cargar el volumen.",
+      "texto": "Pato Ediciones ofrece tapa blanda y Kindle para TÚ y yo contra el destino. La edición impresa suma 388 páginas.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde fuimos nosotros (Bilogía Destino Eterno I), de M.i. Martin, también lleva destino en el subtítulo y se identifica como parte de una bilogía. TÚ y yo contra el destino, de Noelia Martín Luna, no anuncia continuación en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409932856"
       ]
     }
   ],

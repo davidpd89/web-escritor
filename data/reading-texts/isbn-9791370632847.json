@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa romántica interesados en historias donde un reto actúa como punto de partida del amor. Sus 452 páginas responden a quienes buscan una lectura prolongada, frente a quienes prefieren relatos sentimentales breves.",
+      "texto": "Mi pasión: El amor nace de un reto: 1 (Romance), de Federick Ávila, anuncia un amor que nace de un reto. El título lo identifica como el n.º 1 dentro de Romance, así que abre una secuencia. Letrame lo publica en 452 páginas, extensión larga para esa primera entrega.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 452 páginas para leer en casa o regalar. Kindle permite llevar la obra completa en un dispositivo electrónico, con la ventaja de evitar el peso del volumen durante los desplazamientos.",
+      "texto": "452 páginas en tapa blanda o Kindle componen Mi pasión: El amor nace de un reto: 1 (Romance), de Federick Ávila. Letrame publica el impreso en castellano el 2026-11-09. No aparece tapa dura ni audiolibro para este n.º 1.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dulce Pasion Gitana: Una Visión del Amor, de Tabatha Pérez García, comparte el amor como motor anunciado en el título. Federick Ávila lo hace nacer de un reto; Tabatha Pérez García lo presenta como una visión del amor.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781387441631"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "982d326b35731bfc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

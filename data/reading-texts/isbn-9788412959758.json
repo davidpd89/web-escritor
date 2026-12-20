@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788412959758",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere planificar rutas por la Región de Murcia centradas en bullas, jumilla y yecla y busca una guía de enoturismo. No encaja con quien busque bares sueltos sin ruta o guías de bicicleta, porque el título acota a Rutas del vino de bullas, jumilla y yecla.",
+      "texto": "Rutas del vino de bullas, jumilla y yecla son el centro de la guía de Lluís Tolosa sobre la Región de Murcia. Con 192 páginas, sirve a quien planifica enoturismo en esos tres lugares nombrados, no una ruta genérica por cualquier zona vinícola.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda con 192 páginas, formato práctico para llevar en coche o mochila durante la visita a bodegas. Esas 192 páginas permiten consultar mapas y fichas en ruta sin depender de pantalla.",
+      "texto": "192 páginas en tapa blanda componen la Guía de enoturismo de la Región de Murcia de Tolosa Wine Books, SL. No hay Kindle ni audiolibro entre los formatos, por lo que las rutas de bullas, jumilla y yecla quedan en el volumen impreso de Lluís Tolosa.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "España en moto: 13 676 km en rutas de un día + Camino de Santiago (Nómadas), de Pedro Pardo, organiza rutas en moto, frente a las rutas del vino de bullas, jumilla y yecla. Bélgica y Luxemburgo 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) amplía el territorio a Bélgica y Luxemburgo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408323273",
+        "isbn-9788408324812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "926c95416ac54fba",
+  "fuente_hash": "c1c95cd98f350f8c",
   "origen": "meta-web"
 }

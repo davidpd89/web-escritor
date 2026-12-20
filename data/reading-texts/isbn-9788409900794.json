@@ -4,26 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía en castellano con interés por las referencias literarias a Lorca. Sus 68 páginas permiten una lectura breve y fragmentada, diferente de la experiencia que buscan quienes prefieren una novela con personajes y una trama continuada.",
+      "texto": "Lorca vive en mi pone a Lorca en el título de un libro de poesía de 68 páginas. Javier Javier Dávia de Haro firma un volumen breve donde esa referencia marca la lectura desde la portada.",
       "evidencias": [
         "titulo",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física consta de 68 páginas en tapa blanda y presenta los textos en castellano. Su extensión permite llevar el volumen fuera de casa, marcar pasajes concretos y volver a ellos durante sucesivas lecturas sin transportar un libro voluminoso.",
+      "texto": "Lorca vive en mi, de Javier Javier Dávia de Haro, tiene 68 páginas de poesía en tapa blanda de Barroco Ediciones. La edición es en castellano y su publicación editorial es 2026-08-10. Solo consta ese formato impreso, sin Kindle para un libro tan breve.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1aa14e4c4c71b4d4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

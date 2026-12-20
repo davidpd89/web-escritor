@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Motocicletas BMW protagonizan el volumen ilustrado de Ian Falloon, para aficionados al motor que consultan referencias visuales. Quien no siga esa marca encontrará un interés muy específico en sus 344 páginas.",
+      "texto": "Ian Falloon firma El gran libro de las BMW motocicletas (ILUSTRADO) para aficionados a las motocicletas BMW. La mención ILUSTRADO y sus 344 páginas indican una obra de consulta visual, no una novela.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El gran libro de las BMW motocicletas (ILUSTRADO), de Ian Falloon, tiene 344 páginas en tapa dura de LU Ediciones. Al ser ilustrado y de consulta, la tapa dura ayuda a abrirlo sobre una mesa, hojearlo por modelos o épocas y guardarlo en vertical; para llevarlo en ruta resulta voluminoso.",
+      "texto": "344 páginas ilustradas y encuadernación en tapa dura definen el volumen de LU Ediciones sobre las motocicletas BMW. El gran libro de las BMW motocicletas (ILUSTRADO), de Ian Falloon, salió el 23 de febrero de 2026 en castellano y no consta en tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
+        "edicion",
         "editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El fútbol, regla a regla: Manual práctico de consulta para todos los aficionados, delegados, entrenadores y árbitros., de David Martínez García, comparte la vocación de consulta para aficionados. El gran libro de las BMW motocicletas (ILUSTRADO), de Ian Falloon, cambia el campo por las motocicletas BMW y subraya su carácter ilustrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399249316"
       ]
     }
   ],

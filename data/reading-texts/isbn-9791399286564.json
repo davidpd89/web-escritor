@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tarot se dirige a lectores interesados en esta práctica desde el ámbito de la espiritualidad. Encaja menos con quienes buscan una obra de ficción o una lectura centrada en doctrinas religiosas.",
+      "texto": "Tarot, de Maria Jose Quiroz, se sitúa en religión y espiritualidad. Sus 300 páginas indican un tratamiento extenso del tarot en un solo volumen.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite consultar sus 300 páginas en papel y realizar anotaciones durante la lectura. Es un formato flexible para alternar la lectura en casa con las consultas fuera de ella.",
+      "texto": "Ediciones Mi-lla lo publica únicamente en tapa blanda, en castellano. El libro Tarot suma 300 páginas en esa edición.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "idioma",
+        "titulo",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo descifrar tu personalidad: Astrología, eneagrama, tarot y otras herramientas espirituales y psicológicas para conocerte mejor (Somos B) combina tarot con astrología y eneagrama. Tarot, de Maria Jose Quiroz, concentra en cambio su título y sus 300 páginas en el tarot.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788466684620"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4e220411bd0267b7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

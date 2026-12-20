@@ -1,43 +1,46 @@
 {
   "id": "isbn-9788412899597",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Salud mental en el trabajo centra La inteligencia del bienestar, de Kiran Bhatti y Thomas Roulet. Quien busca psicología aplicada a la empresa encaja; quien espera adicciones, conflictos laborales o liderazgo encontrará ángulos vecinos.",
+      "texto": "La inteligencia del bienestar: Cómo mejorar la salud mental en el trabajo (Ensayo) trata la salud psicológica dentro del entorno laboral. Kiran Bhatti y Thomas Roulet relacionan el bienestar mental con el trabajo, por lo que su propuesta se orienta a profesionales, responsables de equipos y lectores adultos interesados en la salud mental en las organizaciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La inteligencia del bienestar: Cómo mejorar la salud mental en el trabajo (Ensayo) tiene 288 páginas en tapa blanda. Editorial Pasado y Presente publica esta edición en castellano de Kiran Bhatti y Thomas Roulet, fechada en enero de 2026. El volumen pertenece al ámbito de la psicología y la economía y empresa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Empresas que cuidan: Salud mental y liderazgo emocional en las organizaciones comparte con La inteligencia del bienestar: Cómo mejorar la salud mental en el trabajo (Ensayo) el interés por mejorar la salud mental en el entorno profesional. Olga Merino vincula esta cuestión con el liderazgo emocional y las organizaciones, mientras que Kiran Bhatti y Thomas Roulet sitúan el bienestar psicológico en el centro de su propuesta. La diferencia está en el énfasis explícito en el liderazgo del primer título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Kiran Bhatti y Thomas Roulet publican en Editorial Pasado y Presente 288 páginas en tapa blanda. Para un ensayo sobre salud mental en el trabajo, el papel facilita subrayar, llevarlo a una reunión y compartir pasajes con el equipo. No hay Kindle entre los formatos disponibles, así que la lectura en pantalla no es una vía en esta edición.",
-      "evidencias": [
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Cómo manejar conflictos en el trabajo: De forma profesional y constructiva (Vida Práctica), de Fornax, comparte el trabajo como escenario, pero se centra en conflictos. Adicciones en el trabajo: Guía práctica. Alcohol, fármacos, drogas, juego y pantallas: prevenir, detectar y actuar en la empresa sin estigmatizar trata adicciones concretas.",
-      "evidencias": [
-        "titulo",
-        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399320756",
-        "isbn-9791399305036"
+        "isbn-9791388080746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc7cd6db143d8ff9",
-  "origen": "meta-web"
+  "fuente_hash": "12c3185cbf76818e",
+  "origen": "copilot-web"
 }

@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Julieta A Vazquez aborda cómo encontrar pareja cuando el amor parece un algoritmo, en 124 páginas. Quien no busque orientación sobre relaciones o prefiera una novela romántica quedará fuera.",
+      "texto": "Julieta A Vazquez pregunta cómo encontrar pareja cuando el amor parece un algoritmo en En busca del match. El libro se clasifica en Desarrollo personal y suma 124 páginas. El match y el algoritmo dan el lenguaje con el que se plantea la búsqueda de pareja.",
       "evidencias": [
         "autores",
         "titulo",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "124 páginas en tapa blanda permiten subrayar ideas sobre pareja y algoritmo. En Kindle se consultan en el móvil en cualquier momento.",
+      "texto": "124 páginas en tapa blanda y versión en Kindle son las dos opciones de En busca del match. Audiolibro no figura entre los formatos disponibles. Julieta A Vazquez queda así entre volumen impreso y lectura digital.",
       "evidencias": [
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El poder del apego en pareja: Claves de la ciencia del apego para construir un buen-amor (Crecimiento personal), de Soledad Grunert, también trata la pareja. En busca del match se centra en encontrarla con el algoritmo como imagen.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425373503"
       ]
     }
   ],

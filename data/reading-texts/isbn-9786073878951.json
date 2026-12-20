@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guía práctica para escribir tu historia y, ¿por qué no?, tu propio libro / A Practical Guide to Writing Your Story, de César Lozano, se dirige a lectores adultos interesados en escribir su propia historia y explorar su posible conversión en libro. Su enfoque anunciado es práctico y autobiográfico. No está planteado como una novela de ficción para leer por entretenimiento.",
+      "texto": "César Lozano presenta una guía práctica para escribir tu historia y tu propio libro, con fecha de 2027. El subtítulo en inglés, A Practical Guide to Writing Your Story, delimita ese propósito. Penguin Random House Grupo Editorial la incluye en autoayuda.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "fecha_publicacion",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Guía práctica para escribir tu historia y, ¿por qué no?, tu propio libro / A Practical Guide to Writing Your Story está disponible en tapa blanda. La edición de Penguin Random House Grupo Editorial tiene 200 páginas, adecuadas para consultar el contenido en papel mientras se trabaja en la escritura personal. El formato físico permite señalar pasajes y volver a ellos durante el proceso.",
+      "texto": "Penguin Random House Grupo Editorial reúne 200 páginas en tapa blanda para la guía de César Lozano. La lista de formatos se limita a esa encuadernación en castellano, con fecha de 2027. Escribir tu historia y tu propio libro es el objetivo declarado en el título.",
       "evidencias": [
-        "titulo",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Piense y hágase rico: La guía / Think and Grow Rich: Action Guide, de Napoleon Hill, comparte la forma de guía, pero orientada a hacerse rico. Libera la fiera / Free the Beast, de Jorge Lozano H., no anuncia la escritura de una historia en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073879057",
+        "isbn-9786073870290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fb1e780aec7ceaa0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,29 +1,36 @@
 {
   "id": "isbn-9791388573217",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en recursos humanos y busca también habilidades sociales y seguridad, los tres asuntos del título de Izaskun Sagastume. No encaja con quien busca ficción ni con quien solo necesita fiscalidad o contabilidad.",
+      "texto": "La gestión de recursos humanos, las habilidades sociales y la seguridad son las materias que reúne el manual de Izaskun Sagastume. Su orientación formativa responde al interés por estudiar conjuntamente la administración del personal y las competencias relacionadas con el trato interpersonal y la seguridad.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 294 páginas para consultar en papel durante el estudio o el trabajo. Quien prefiera leer en pantalla o en audio no tiene esa opción entre los formatos disponibles.",
+      "texto": "Ra-ma, Editorial publica Gestion de recursos humanos. Recursos humanos, habilidades sociales y seguridad en tapa blanda. El manual de Izaskun Sagastume tiene 294 páginas en castellano y está identificado con el ISBN 9791388573217.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, porque ambos tratan la gestión de personas. Se diferencia en que Gestion de recursos humanos. Recursos humanos, habilidades sociales y seguridad añade la seguridad, mientras que el otro pone el acento en la transformación digital.",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte con Gestion de recursos humanos. Recursos humanos, habilidades sociales y seguridad el interés por las competencias profesionales relacionadas con el personal. María José Rivas incorpora nuevas metodologías y transformación digital, mientras Izaskun Sagastume reúne recursos humanos, habilidades sociales y seguridad.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388334726"
@@ -32,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14cdb31eec5a534f",
-  "origen": "meta-web"
+  "fuente_hash": "c3e07ab914068faf",
+  "origen": "copilot-web"
 }

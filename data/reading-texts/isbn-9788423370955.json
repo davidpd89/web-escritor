@@ -4,24 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de literatura autobiográfica interesados en la vulnerabilidad física, el envejecimiento y la conciencia de la mortalidad. Su propósito literario lo distancia de los manuales médicos destinados a explicar enfermedades o proporcionar pautas de tratamiento.",
+      "texto": "El infarto que sufrió Josep Pla a los setenta y cinco años constituye el núcleo de Un infarto de miocardio: Sergi Pàmies. La lectura se centra en una experiencia autobiográfica de enfermedad, desde las horas sin asistencia en Llofriu hasta el tratamiento y la recuperación posterior en Barcelona.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Ediciones Destino recupera como volumen independiente un texto autobiográfico publicado anteriormente dentro de recopilaciones más extensas. Sus 128 páginas incorporan un prólogo de Sergi Pàmies y un apéndice con tres artículos sobre otra enfermedad del autor.",
+      "texto": "Ediciones Destino recupera como libro independiente un texto autobiográfico de Josep Pla que anteriormente había aparecido dentro de volúmenes misceláneos. Un infarto de miocardio: Sergi Pàmies incorpora un prólogo de Sergi Pàmies y tres artículos sobre el tifus publicados en la revista Destino. Su ISBN es 9788423370955.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la fragilidad del cuerpo y el temor a morir desde la observación autobiográfica. Josep Pla examina su experiencia de la enfermedad mediante una descripción detallada de las circunstancias del infarto, la atención médica y la recuperación posterior.",
+      "texto": "La enfermedad y el miedo a morir se narran desde la experiencia directa de Josep Pla. El texto reconstruye el infarto del 18 de agosto de 1972, la espera hasta recibir atención médica y la convalecencia en una clínica de Barcelona. Los recuerdos del tifus permiten relacionar ese episodio con otra enfermedad padecida por el autor décadas antes.",
       "evidencias": [
         "autores",
         "sinopsis_editorial"
@@ -29,20 +32,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y las 128 páginas configuran un volumen de extensión reducida que facilita su transporte. El soporte impreso permite alternar la lectura del testimonio autobiográfico con la consulta del prólogo y los artículos del apéndice.",
+      "texto": "Un infarto de miocardio: Sergi Pàmies puede adquirirse en tapa blanda o Kindle. El volumen impreso de Ediciones Destino tiene 128 páginas y está publicado en castellano; Kindle es la alternativa digital para leer el testimonio de Josep Pla.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un señor de Barcelona (Contemporánea) comparte la autoría de Josep Pla y el interés por las experiencias humanas, aunque adopta una perspectiva biográfica vinculada a la historia de una sociedad. En este volumen, el escritor convierte su propia enfermedad en el centro del relato.",
+      "texto": "Un señor de Barcelona (Contemporánea) y Un infarto de miocardio: Sergi Pàmies comparten el interés de Josep Pla por reconstruir experiencias personales. El primero presenta una biografía vinculada a la historia de Cataluña entre los siglos XIX y XX; el segundo adopta una perspectiva autobiográfica sobre una emergencia médica y sus consecuencias.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788423371037"
@@ -51,6 +58,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ded778389219a5ce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eef4ddb8f3b0b7c2",
+  "origen": "copilot-web"
 }

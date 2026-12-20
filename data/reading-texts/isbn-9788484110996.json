@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788484110996",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Parques y reservas nacionales de Chile, de Francisco Santolalla Fraguero, encaja con quien quiere ubicar parques y reservas en Chile y consulta guías de Viajes. No encaja con quien busca novela o memorias personales, porque se incluye en Viajes y en Ocio y tiempo libre.",
+      "texto": "Los parques y reservas nacionales de Chile son el objeto de Parques y reservas nacionales de Chile, de Francisco Santolalla Fraguero. Su enfoque territorial interesa a lectores adultos que buscan conocer espacios naturales protegidos de Chile desde la perspectiva de los viajes y las actividades al aire libre.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,27 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 192 páginas, un volumen ligero para llevar en la mochila y consultar sobre el terreno. Ese formato permite marcar páginas y anotar, sin alternativa en Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "Parques y reservas nacionales de Chile se presenta en tapa blanda, con una extensión de 192 páginas. Cims publica esta edición en castellano, identificada con el ISBN 9788484110996, correspondiente al volumen de Francisco Santolalla Fraguero.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con 101 cosas que hacer en Barcelona al menos una vez en la vida (FUERA DE ESCENA), de Xavier Carmaniu Mainadé, en que ambos listan lugares concretos, uno en ciudad y otro en naturaleza chilena. Se diferencia de 39 meses. La parte íntima de una vuelta al mundo en pareja, de Lucía Madrid, Aníbal Bueno, que narra una vuelta al mundo en pareja y no un repertorio de parques.",
+      "texto": "35 ascensiones mas bellas. Pirineo oriental: 158 (El mundo de los Pirineos) comparte con Parques y reservas nacionales de Chile el interés por los espacios naturales como destino de actividades al aire libre. Gorka Lopez Calleja delimita su obra a ascensiones en el Pirineo oriental, mientras Francisco Santolalla Fraguero centra la suya en parques y reservas nacionales de Chile.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388015724",
-        "isbn-9791388079658"
+        "isbn-9788482169699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e630e9981793cb12",
-  "origen": "meta-web"
+  "fuente_hash": "8df892338aeb2f43",
+  "origen": "copilot-web"
 }

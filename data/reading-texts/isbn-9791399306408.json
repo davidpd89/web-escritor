@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el ensayo crítico sobre economía, política y tecnología. Quien prefiera ficción, divulgación ligera o lecturas de evasión rápida no encajará con su propuesta.",
+      "texto": "Deivison Faustino y Walter Lippold firman a cuatro manos Colonialismo digital: Por una crítica hacker-fanoniana. El ensayo se sitúa entre ciencia, filosofía, economía y empresa y política y actualidad, según sus clasificaciones. Su objeto declarado es el colonialismo digital leído desde una crítica hacker-fanoniana. Quien estudia tecnología y poder desde ese cruce tiene aquí su planteamiento.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Pleca Ediciones, con 316 páginas, resulta práctica para estudio y consulta en mesa. No cuenta con versiones Kindle ni audiolibro para lectura móvil o escucha.",
+      "texto": "Pleca Ediciones publica Colonialismo digital: Por una crítica hacker-fanoniana en tapa blanda, con 316 páginas en castellano. No aparece otro formato para este ensayo. Fecha editorial 2026-11-13 e isbn13 9791399306408 identifican la presentación.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A toda máquina: China y la gran carrera por el futuro sitúa su tema en China y el futuro. Colonialismo digital: Por una crítica hacker-fanoniana sitúa el suyo en el colonialismo digital y una crítica hacker-fanoniana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2f086a8ac1813f77",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

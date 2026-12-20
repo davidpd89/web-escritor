@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las biografías presentadas mediante el lenguaje del cómic. Su combinación de narrativa gráfica y contenido biográfico se aleja de las preferencias de quienes buscan exclusivamente historias de ficción o biografías convencionales en prosa.",
+      "texto": "Jesse owens. Millas y millas, de Gradimir Smudja, presenta una aproximación biográfica a Jesse owens mediante el cómic. El título identifica al protagonista y utiliza la referencia a las millas para relacionarlo con el recorrido y la distancia. Su clasificación reúne biografías y memorias con narrativa gráfica.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación rígida para sus 128 páginas de narrativa gráfica. Favorece la conservación del ejemplar y permite realizar sucesivas lecturas sin renunciar al formato físico del cómic.",
+      "texto": "Jesse owens. Millas y millas tiene 128 páginas en tapa dura. Norma Editorial publica esta edición de Gradimir Smudja en castellano, con el ISBN 9788467984569. El volumen reúne la obra biográfica gráfica dedicada a Jesse owens en encuadernación rígida.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El rey pelé. El hombre y la leyenda, de Brascaglia Eddy Simon, comparte con Jesse owens. Millas y millas, de Gradimir Smudja, su vinculación con el cómic biográfico dedicado a una figura deportiva. El primero sitúa a pelé como protagonista y anuncia una aproximación al hombre y su leyenda; el segundo se centra en Jesse owens y utiliza la distancia recorrida como referencia de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467924053"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8d3e6adddf67d97c",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

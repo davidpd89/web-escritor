@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788416186969",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en publicaciones culturales relacionadas con el arte y el diseño. Sus 96 páginas y su edición municipal ofrecen una lectura especializada de extensión contenida, alejada de los intereses de quien busca una historia de ficción.",
+      "texto": "Urban Skills 2022 reúne en 96 páginas el trabajo firmado por Vincent Company van Der Spek para Ayuntamiento de Alcoy = Ajuntament D'alcoi. Su extensión breve y su adscripción a arte y diseño lo sitúan como una pieza concreta de 2022, no como un manual general de urbanismo.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las 96 páginas de esta publicación artística sin recurrir a un volumen pesado. Es una edición física que puede incorporarse a una colección personal de publicaciones culturales y consultarse en distintas sesiones.",
+      "texto": "Vincent Company van Der Spek aparece aquí con 96 páginas y encuadernación en tapa blanda. Ayuntamiento de Alcoy = Ajuntament D'alcoi es la editorial de esta única opción recogida entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arquitectura de Madrid. Siglo XXI comparte el interés por la arquitectura y el espacio urbano, pero se centra en Madrid y en el siglo XXI. Urban Skills 2022, en cambio, se identifica por el año 2022 y por Vincent Company van Der Spek.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788478128778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48f283d1ccca5119",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6df9f1d4a9468413",
+  "origen": "meta-web"
 }

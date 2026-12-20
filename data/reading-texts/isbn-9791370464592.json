@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción y relatos que buscan una ciudad de otro mundo como punto de partida. Quien prefiera una novela realista encontrará otro planteamiento en 202 páginas.",
+      "texto": "Una ciudad de otro mundo, de John Carvajal, pertenece a la ciencia ficción y está clasificada también dentro de los relatos. La referencia a una ciudad ajena al mundo conocido sitúa su planteamiento en el terreno de los escenarios imaginarios, con una orientación hacia la ficción especulativa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grupo Editorial Círculo Rojo lo publica en tapa blanda, con 202 páginas de John Carvajal en castellano. Su extensión media facilita llevar el volumen en papel y leer relatos o capítulos en ratos sueltos. La cubierta flexible encaja con transporte diario mejor que una edición rígida.",
+      "texto": "El formato de Una ciudad de otro mundo es tapa blanda tipo bunko, con 202 páginas en castellano. Grupo Editorial Círculo Rojo publica esta edición de John Carvajal, identificada con el ISBN 9791370464592 y fecha editorial 2026-07-15.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "editorial",
         "autores",
-        "idioma"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bosa, 3036: Cuentos de ciencia ficción comunitaria comparte con Una ciudad de otro mundo la relación entre ciencia ficción y espacios urbanos. La diferencia está en su planteamiento: Bosa, 3036: Cuentos de ciencia ficción comunitaria identifica una comunidad y un año futuro, mientras John Carvajal presenta una ciudad definida por su pertenencia a otro mundo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786289757903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b4c119da809de79",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Voy a hablar de la esperanza, de Elisa Martín Ortega, pone la esperanza en el centro de una narrativa contemporánea de 140 páginas. Quien busca misterio, fantasía o un manual práctico no encontrará esos registros.",
+      "texto": "Voy a hablar de la esperanza sitúa la esperanza en el centro de una obra de Elisa Martín Ortega. Sus 140 páginas piden una lectura breve de narrativa contemporánea, centrada en ese tema anunciado por el título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,14 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Voy a hablar de la esperanza, de Elisa Martín Ortega, se queda en 140 páginas de narrativa contemporánea. La Tapa blanda de Eolas Ediciones da un volumen ligero para una sentada larga, dos sesiones o un préstamo sin miedo a perder un tomo grande. Quien lo regala entrega una lectura completa y breve, no un compromiso de semanas.",
+      "texto": "9791387753740 corresponde a la salida de Eolas Ediciones fechada el 16 de febrero de 2026. Voy a hablar de la esperanza, de Elisa Martín Ortega, se ofrece en tapa blanda y en castellano. El ejemplar impreso reúne 140 páginas, una extensión breve para narrativa contemporánea.",
       "evidencias": [
+        "isbn13",
+        "editorial",
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Páramos negros (Narrativa), de Ignacio Martín Verona, comparte el marco narrativo contemporáneo, aunque su título desplaza el foco hacia un paisaje oscuro frente a la esperanza de Elisa Martín Ortega. Alto perfil, de Esperanza García Aguilar, también parte de una expresión breve como título, pero no nombra ese concepto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387753795",
+        "isbn-9791388226533"
       ]
     }
   ],

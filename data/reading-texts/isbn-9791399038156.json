@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de terror y misterio que aceptan una novela larga, de 412 páginas, de Fran Moreno. Quien busque una lectura breve o sin componente de terror puede elegir un título más corto.",
+      "texto": "Fran Moreno sitúa Motel Discordia entre terror y misterio y thriller, con 412 páginas. El motel del título y esa extensión definen una novela larga de género publicada por Suseya Ediciones.",
       "evidencias": [
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 412 páginas en un solo volumen transportable, aunque ya pesa para leerlo con una mano. Para sesiones largas en casa resulta más cómodo apoyarlo que sostenerlo en alto.",
+      "texto": "412 páginas en tapa blanda componen Motel Discordia, de Fran Moreno, publicado por Suseya Ediciones el 2025-07-07. Esa edición en castellano es la única entre los formatos disponibles, sin Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Motel Penumbra, también de Fran Moreno, comparte el motel como escenario anunciado y la misma firma. Motel Discordia se diferencia por el sustantivo que acompaña al motel, discordia frente a penumbra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399038163"
       ]
     }
   ],

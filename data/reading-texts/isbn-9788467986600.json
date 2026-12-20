@@ -4,40 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta edición integral encaja con lectores de cómic interesados en reunir las obras de GOSCINNY y MORRIS en volúmenes encuadernados en tapa dura. Sus 256 páginas responden a un interés por las ediciones de colección más que por las publicaciones breves o las novelas en prosa.",
+      "texto": "Lucky luke de goscinny y morris. Integral 04: 4 reúne cinco aventuras de Lucky Luke en una recopilación de GOSCINNY y MORRIS. El título la identifica como la entrega n.º 4 de la colección integral, centrada en la parodia de los cowboys y los códigos del wéstern cinematográfico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Lucky Luke protagoniza una historieta de aventuras que utiliza la sátira para cuestionar la imagen tradicional de los cowboys. GOSCINNY y MORRIS combinan situaciones propias del wéstern con humor e ironía. Este cuarto integral reúne cinco relatos, entre ellos La ciudad fantasma y Los Dalton se redimen, dentro de una colección dedicada a recuperar la trayectoria del personaje.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación rígida a las 256 páginas de esta edición integral en castellano. Ofrece mayor protección durante las consultas y relecturas, aunque resulta menos flexible para transportar que una edición en tapa blanda.",
+      "texto": "El integral de Lucky Luke publicado por Norma Editorial tiene 256 páginas y encuadernación en tapa dura. Esta edición en castellano reúne cinco aventuras en un único volumen y está fechada el 15 de enero de 2027.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lucky luke de goscinny y morris. Integral 03: 3 comparte con este volumen la autoría de GOSCINNY y MORRIS y la denominación de integral. La numeración distingue ambas recopilaciones y permite identificar cuál precede a la otra dentro de la colección.",
+      "texto": "Lucky luke de goscinny y morris. Integral 03: 3 pertenece a la misma colección integral de GOSCINNY y MORRIS. La entrega 04 reúne cinco aventuras concretas, entre ellas Los Dalton se redimen. La llamada del oeste. 5 historias de lucky luke también agrupa cinco relatos del personaje, pero se presenta como una publicación vinculada a sus 80 años de historia.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467982596"
+        "isbn-9788467982596",
+        "isbn-9788467981421"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a404785be0672fe",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8e418b299644aebe",
+  "origen": "copilot-web"
 }

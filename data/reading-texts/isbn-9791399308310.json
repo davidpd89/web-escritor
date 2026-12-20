@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Poesía que buscan Versos desde Theresienstadt de Gertrud Kantorowicz en formato breve. No encaja con quien quiere una novela extensa, porque consta de 58 páginas y la editorial la incluye en poesía.",
+      "texto": "Gertrud Kantorowicz concentra en 58 páginas unos versos vinculados desde el título a Theresienstadt. Es poesía breve y localizada en un lugar concreto, una combinación que lo distingue de un poemario extenso o sin referente geográfico nombrado.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 58 páginas que se abren bien para leer en voz baja y para marcar versos. Es la edición en castellano de Ápeiron Ediciones, publicada el 2026-10-15, con un cuerpo ligero que cabe en bolsillo y en mochila. Al ser poesía breve, el formato blando sirve para llevarlo a recitales y para tenerlo a mano en la mesita.",
+      "texto": "58 páginas en tapa blanda definen la edición de Ápeiron Ediciones de Versos desde Theresienstadt. No aparece Kindle ni audiolibro, de modo que los versos de Gertrud Kantorowicz se presentan únicamente en ese volumen impreso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "formato_edicion",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canciones de una perdida, de Ada Christen, anuncia una voz perdida en su título, distinta del lugar concreto de Theresienstadt. Inventario del tránsito, de Jorge Enrique González Pacheco, cambia ese anclaje por la idea de tránsito.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399242935",
+        "isbn-9791399297522"
       ]
     }
   ],

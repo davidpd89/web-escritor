@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "354 páginas de misterio sitúan Las heridas de la ambición, de Jesús Sánchez Graullera, ante quien busca intriga juvenil. Quien prefiera ensayo o una lectura sin tensión narrativa quedará fuera.",
+      "texto": "Jesús Sánchez Graullera firma Las heridas de la ambición, clasificada como Misterio y thriller. La editorial la incluye en misterio y novela juvenil, dato que matiza su público posible. El volumen alcanza 354 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "354 páginas en tapa blanda hacen más llevadero Las heridas de la ambición para leerlo por tandas en casa, en transporte o en la mochila. La edición de Editorial Sargantana es la única que figura entre los formatos disponibles, sin opción de llevar la intriga en el móvil desde esta ficha. A cambio, el papel permite marcar capítulos y prestar el ejemplar al terminar.",
+      "texto": "Las heridas de la ambición consta en tapa blanda, publicada por Editorial Sargantana en castellano. Son 354 páginas con ISBN 9788410046900. Su publicación editorial es el 4 de febrero de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuatro muñecas rusas, de Enrique Vaqué, ofrece un título centrado en un objeto multiplicado. Las heridas de la ambición pone el acento en la ambición y se clasifica como misterio y thriller.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410046887"
       ]
     }
   ],

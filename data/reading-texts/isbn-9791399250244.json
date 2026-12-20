@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791399250244",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores interesados en libros de viajes con un recorrido extenso, respaldado por sus 326 páginas. Quienes busquen ficción narrativa, manuales prácticos o lecturas muy breves encontrarán otro enfoque.",
+      "texto": "Quienes consultan crónicas o repertorios de desplazamiento firmados por Rafael Arauz González encuentran en Atlas de un errante: 112 una entrega de 326 páginas en Asociación Cultural Tántalo. El número del título sugiere una pieza integrada en un recorrido o serie más amplia de viajes.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece un formato flexible para consultar y transportar sus 326 páginas en casa o en desplazamientos. En este catálogo no figura disponible en tapa dura, Kindle ni audiolibro.",
+      "texto": "Asociación Cultural Tántalo distribuye Atlas de un errante: 112 en tapa blanda con 326 páginas y fecha del 2026-11-01. Es la única modalidad recogida para este ISBN en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "formato_edicion",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Granada (Guía Total - Urban - España), Atlas de un errante: 112 no se delimita como guía urbana de una ciudad concreta sino como obra de Rafael Arauz González. A diferencia de El sendero litoral de la costa de Barcelona: De Barcelona a la Costa Brava: 28 (Catalunya), tampoco fija un itinerario costero catalán específico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788482169552",
+        "isbn-9791387915131"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d96e4200507f28df",
+  "fuente_hash": "b1674cd4e4ca1a79",
   "origen": "gemini-web"
 }

@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi cuerpo humano: 1302 encaja con lectores interesados en la poesía en castellano. Su propuesta se aleja de lo que busca quien prefiere una novela con una trama continua o un ensayo divulgativo.",
+      "texto": "Maria do Rosário Pedreira pone el cuerpo humano en el centro de Mi cuerpo humano, n.º 1302. Visor Libros lo publica en castellano. Ese número ayuda a distinguirlo de otros títulos cercanos de la misma editorial.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 172 páginas, una extensión manejable para llevar el libro fuera de casa. El formato físico permite marcar versos y recuperar fragmentos durante sucesivas lecturas.",
+      "texto": "172 páginas en tapa blanda reúnen Mi cuerpo humano, fechado en 2026-04-15. Visor Libros no ofrece Kindle para Maria do Rosário Pedreira en este volumen. La tapa blanda es la única opción listada.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "fecha_publicacion",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuerpo enigmático: Bailar y escribir: 246 (Otros títulos) comparte el cuerpo como palabra inicial con Mi cuerpo humano. María Tausiet añade bailar y escribir; Maria do Rosário Pedreira califica el cuerpo de humano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388381188"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cbfd5b85b57428ad",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

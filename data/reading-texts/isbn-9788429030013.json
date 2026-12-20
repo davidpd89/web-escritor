@@ -1,31 +1,44 @@
 {
   "id": "isbn-9788429030013",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta apropiado para profesionales o estudiantes interesados en el marco jurídico de los alimentos innovadores, y menos indicado para quien busque narrativa de ficción o divulgación ligera. Giuseppe Spoto publica Los nuevos alimentos entre innovación y regulación (Derecho agrario y alimentario) con Editorial Reus S.a. en 160 páginas. Su enfoque se centra en el ámbito normativo asociado al derecho agrario y alimentario.",
+      "texto": "Giuseppe Spoto sitúa los nuevos alimentos entre innovación y regulación. Los nuevos alimentos entre innovación y regulación (Derecho agrario y alimentario) pertenece al derecho agrario y alimentario.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "edicion"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda reúne las 160 páginas de Los nuevos alimentos entre innovación y regulación (Derecho agrario y alimentario) en un volumen ligero para llevar a clase o al despacho. Editorial Reus S.a. no ofrece aquí edición en tapa dura, Kindle ni audiolibro. Para subrayar pasajes y consultar artículos concretos, el formato flexible cumple sin añadir peso.",
+      "texto": "Giuseppe Spoto condensa en 160 páginas Los nuevos alimentos entre innovación y regulación (Derecho agrario y alimentario). Editorial Reus lo publica en castellano en tapa blanda, con fecha 2026-03-19. Derecho agrario y alimentario nombra la colección que enmarca esos nuevos alimentos entre innovación y regulación.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La respuesta del marco normativo al problema de las pérdidas y el desperdicio alimentario: Efectos sobre la sostenibilidad económica, social y medioambiental (Derecho Agrario y Alimentario) comparte colección, pero trata pérdidas y desperdicio. Abogacía Internacional: Nuevos horizontes de una profesión global se desplaza a la profesión de la abogacía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788429030471",
+        "isbn-9791388078644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d13d29951b22495",
-  "origen": "gemini-web"
+  "fuente_hash": "0309dcdbf96153c5",
+  "origen": "meta-web"
 }

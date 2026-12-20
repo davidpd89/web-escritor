@@ -1,31 +1,54 @@
 {
   "id": "isbn-9781021298256",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren las obras de Santa Teresa De Jesus en una edición presentada como completísima. No encaja con quien busca una introducción corta, porque el volumen tiene 504 páginas.",
+      "texto": "Thérèse D'Avila figura como autora de este volumen de 504 páginas orientado a quienes buscan una recopilación de escritos atribuidos a Santa Teresa de Jesus. Encaja con lectores dispuestos a consultar un corpus reunido en lugar de una síntesis breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Obras De Santa Teresa De Jesus: Edicion Completisima Formada Con Vista De Las Mas Acreditadas Asi Nacionales Como Estranjeras De Las Publicadas Hasta El Dia... se presenta como compilación de textos con criterio editorial histórico. Legare Street Press la publica en castellano el 2023-07-18.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción es tapa blanda, con 504 páginas de las obras de Santa Teresa De Jesus reunidas por Thérèse D'Avila en Legare Street Press. Conviene para lectura y consulta en casa, abriendo por la obra que se necesite en cada momento. Para transporte diario o para leer en el móvil, este tomo extenso exige más espacio y más sesiones.",
+      "texto": "Legare Street Press comercializa Obras De Santa Teresa De Jesus: Edicion Completisima Formada Con Vista De Las Mas Acreditadas Asi Nacionales Como Estranjeras De Las Publicadas Hasta El Dia... en tapa blanda, con 504 páginas en castellano y fecha de 2023-07-18. El ISBN 9781021298256 concentra la compilación en un solo volumen de encuadernación flexible, sin edición electrónica ni de tapa dura registrada. Resulta práctico para quien busca un corpus impreso manejable sin dividir la obra en tomos separados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "autores",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Meditaciones Espirituales Del Venerable Padre Luis De La Puente, De La Compañía De Jesus ...: Sacadas De Sus Obras Espirituales Divididas En Tres Tomos Y En Seis Partes ... ... de Luis de la Puente ((S I )) comparte el corpus de espiritualidad católica clásica, pero se organiza en meditaciones metódicas. Nueva Edición De Las Obras Del Beato Juan De Avila, Apóstol De Andalucía: Once Tratados. Cinco Tratados Para La Venida Del Espíritu Santo. De Las ... Leídas Por El Maestro Avila Sobre La... de Saint John (of Avila), José Fernández Montaña, Luis (De Granada) reúne tratados doctrinales de otro referente español.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021178947",
+        "isbn-9781021276803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "786478db51937a12",
-  "origen": "meta-web"
+  "fuente_hash": "02dab4b83541788a",
+  "origen": "gemini-web"
 }

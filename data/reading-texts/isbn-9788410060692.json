@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en el estudio del teatro de José Sanchis Sinisterra desde una perspectiva crítica. Su naturaleza ensayística lo distingue de las publicaciones destinadas a quienes buscan textos dramáticos para representar o leer como obras de ficción.",
+      "texto": "Yue Wang analiza a José Sanchis Sinisterra y su teatro de encuentros en la colección Crítica. Con 188 páginas, es un estudio sobre un dramaturgo concreto, no una obra teatral suya.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 188 páginas permite combinar la lectura del ensayo con la toma de apuntes. Su extensión facilita incorporarlo a sesiones de estudio teatral y realizar anotaciones directamente sobre el texto impreso.",
+      "texto": "Ediciones Antígona edita José Sanchis Sinisterra. El teatro de encuentros (Crítica) en tapa blanda, con 188 páginas. No figuran Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cantar sin permiso: Una escena en transformación, de Toni Castarnado, también mira una escena que cambia. Yue Wang se centra en José Sanchis Sinisterra, un autor nombrado, frente a esa escena general de Toni Castarnado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387694944"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8a9067404b429482",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

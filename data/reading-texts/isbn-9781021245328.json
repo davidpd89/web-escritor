@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las Vidas Paralelas De Plutarco, Volume 3..., de Plutarch, encaja con quien quiere leer vidas paralelas de personajes antiguos en una edición extensa. Con 488 páginas, pide lectura por vidas, así que no encaja con quien busque biografías breves aisladas.",
+      "texto": "Las vidas presentadas en paralelo constituyen el eje de Las Vidas Paralelas De Plutarco, Volume 3..., de Plutarch. El título lo identifica como el volumen 3 de una obra vinculada a las biografías y la historia, con una organización basada en la comparación de vidas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para un volumen de 488 páginas de lectura por entregas. La edición de Legare Street Press en castellano permite leer cada vida por separado.",
+      "texto": "Las Vidas Paralelas De Plutarco, Volume 3... tiene 488 páginas en la edición de tapa blanda de Legare Street Press. El volumen está publicado en castellano, lleva el ISBN 9781021245328 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las Vidas Paralelas De Plutarco; Volume 4, de Antonio Ranz Romanillos, comparte con Las Vidas Paralelas De Plutarco, Volume 3... la misma denominación de obra y su estructura biográfica. La diferencia identificable es el volumen: el título de Plutarch señala el 3 y el de Antonio Ranz Romanillos señala el 4. Las Vidas Paralelas, Volume 1..., de Plutarco e Imprenta Nacional (Madrid), identifica otra entrega de la misma tradición editorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021240125",
+        "isbn-9781021257413"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "98724710fc63c917",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

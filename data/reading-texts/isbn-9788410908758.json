@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un libro de Desarrollo personal y Economía y empresa de 310 páginas como Haz que la vida suceda: ¿Abandonas? ¡Jamás abandones! de Fco. Javier Clavero Champsaur, y no encaja si espera novela histórica o guía de viajes porque se encuadra en autoayuda y economía.",
+      "texto": "Lectores interesados en autoayuda con un componente económico y de perseverancia encuentran en este título de Fco. Javier Clavero Champsaur una propuesta de 310 páginas. Su planteamiento gira en torno a la constancia frente al abandono, formulado ya desde el subtítulo. No ofrece un tratado técnico de finanzas ni un manual académico de gestión.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición registrada es Tapa blanda · Editorial Letra Minúscula, con 310 páginas, que facilita el subrayado y el préstamo. En Kindle, el mismo texto de Fco. Javier Clavero Champsaur se lleva entero en el móvil y permite búsquedas internas.",
+      "texto": "Editorial Letra Minúscula publica esta obra de 310 páginas en tapa blanda y en formato Kindle. La edición impresa ofrece el recorrido completo en papel en castellano, mientras que la digital permite llevar el texto en lector electrónico.",
       "evidencias": [
-        "edicion",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Forja tu propio destino, de Fco. Javier Clavero Champsaur comparte autor y tono de superación, aunque este volumen amplía el marco hacia la economía y suma 310 páginas. A diferencia de Como ser millonario: Una historia verídica. Tú también puedes serlo, de Antonio Prieto, planteado como relato verídico centrado en el enriquecimiento, aquí el foco recae en sostener el esfuerzo sin abandonar.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410907751",
+        "isbn-9788409859313"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "058c0b0014f959dc",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

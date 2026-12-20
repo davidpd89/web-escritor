@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de clásicos y novela histórica que buscan a Mariano Azuela en una edición breve. Con 249 páginas, no encaja con quien prefiera narrativa actual de extensión larga.",
+      "texto": "Los de Abajo, de Mariano Azuela, se incluye en clásicos, narrativa contemporánea y novela histórica. Passerino lo reedita en castellano con 249 páginas el 2024-11-09. El título colectivo marca su foco declarado.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda de Passerino y en Kindle, con 249 páginas. La tapa blanda sirve para leer a Mariano Azuela en papel y prestarlo; el Kindle conviene para llevar Los de Abajo en el móvil y ajustar la letra en trayectos.",
+      "texto": "249 páginas en tapa blanda reúne Los de Abajo, de Mariano Azuela, en Passerino. También consta en Kindle, con elección entre papel y formato digital. La edición en castellano data de 2024-11-09.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tulipán negro, de Alexandre Dumas, se nombra desde una flor concreta y un color. Los de Abajo, de Mariano Azuela, se nombra desde un colectivo situado abajo. Ambos títulos son breves, pero uno apunta a un objeto singular y el otro a un grupo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788417951689"
       ]
     }
   ],

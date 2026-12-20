@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791399289251",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores aficionados al ajedrez que quieran conocer el enfrentamiento entre Karpov y Kasparov en Sevilla 1987. Quien no siga el ajedrez ni le interese la crónica de una competición encontrará aquí poca materia de lectura.",
+      "texto": "El enfrentamiento entre dos mundos: Karpov-Kasparov Sevilla 1987 reconstruye ese duelo en Sevilla en 1987. Joaquín Espejo Maqueda y José Julio Gómez Trigo firman sus 180 páginas en castellano. La editorial lo incluye en tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer sus 180 páginas en casa o llevarlo a una partida. Su extensión contenida lo hace manejable para consultas puntuales durante el estudio de las partidas.",
+      "texto": "Editorial la Casa del Ajedrez publica en castellano 180 páginas sobre Karpov-Kasparov Sevilla 1987. Tapa blanda es el único formato disponible, con fecha editorial de 19 de noviembre de 2026. El ISBN 9791399289251 identifica la edición de Joaquín Espejo Maqueda y José Julio Gómez Trigo.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ajedrez para niños y niñas: Superpoderes del pequeño ajedrecista. Entrena tu creatividad y concentración jugando al ajedrez (No ficción ilustrados) se dirige por título a niños y niñas. Este libro se centra en Karpov-Kasparov Sevilla 1987.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418594113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac6f40f3118289f0",
+  "fuente_hash": "9be71abf9129a6b8",
   "origen": "meta-web"
 }

@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tras los focos (Ficción) se dirige a lectores interesados en las relaciones sentimentales dentro de la narrativa contemporánea. Por su orientación romántica, queda fuera de las preferencias de quienes buscan principalmente aventuras fantásticas o investigaciones criminales.",
+      "texto": "Tras los focos (Ficción), de Rebeca Domenech, se clasifica como romance y la editorial lo incluye también en narrativa contemporánea. Los focos del título apuntan a un entorno de exposición pública como escenario del vínculo. Grijalbo lo publica con 320 páginas, una extensión media para una novela romántica actual.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Grijalbo reúne 320 páginas en un volumen físico. Este formato permite distribuir la lectura en varias sesiones, utilizar un marcapáginas y conservar el ejemplar en una biblioteca personal.",
+      "texto": "320 páginas en tapa blanda reúne Grijalbo para Tras los focos (Ficción), con Kindle como otro formato disponible. La novela de Rebeca Domenech se puede leer, por tanto, en el impreso de la colección Ficción o en pantalla. Su publicación editorial es el 28 de mayo de 2026.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cantar del petirrojo (Ficción), de Josu Diamond, comparte la etiqueta Ficción con Tras los focos (Ficción). Revolución (Ficción), de Paula Vega, cambia el motivo central del título frente a los focos de Rebeca Domenech.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425366628",
+        "isbn-9788425375392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3b7bf9897e0947d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2b65d6aaf96ab3f9",
+  "origen": "meta-web"
 }

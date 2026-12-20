@@ -4,32 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia del dibujo, sus fundamentos teóricos y su utilización profesional. Su delimitación geográfica y temporal responde a intereses de estudio artístico más específicos que los de quien busca aprender técnicas básicas de dibujo.",
+      "texto": "Ciento ochenta y ocho páginas dirigen Dibujo en Chile (1797-1991): Variaciones epistemológicas, aplicaciones profesionales a lectores interesados en la práctica y la historia del dibujo en ese país. Ignacio Villegas Vergara, Carlos Navarrete, Bárbara Camhi Jacard y Danilo Espinoza Guerra firman el volumen editado por LOM Ediciones.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra estudia el dibujo en Chile entre 1797 y 1991 desde una perspectiva histórica y epistemológica. Relaciona los cambios en la concepción del dibujo como disciplina con sus aplicaciones en el ámbito profesional.",
+      "texto": "Variaciones epistemológicas y aplicaciones profesionales delimitan el recorrido cronológico entre 1797 y 1991. La edición en castellano publicada el 2017-04-01 cruza perspectiva histórica y ejercicio profesional.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite realizar anotaciones sobre las cuestiones históricas y teóricas desarrolladas a lo largo de sus 188 páginas. La versión Kindle facilita transportar el texto y localizar términos relacionados con el dibujo y sus aplicaciones profesionales mediante la búsqueda digital.",
+      "texto": "Tapa blanda y Kindle figuran entre las opciones de Dibujo en Chile (1797-1991): Variaciones epistemológicas, aplicaciones profesionales en LOM Ediciones. La edición impresa cuenta con 188 páginas en castellano.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA) examina redes y discursos gráficos en arquitectura, mientras que aquí el eje se centra en el dibujo chileno de 1797 a 1991. Cine en Canarias: Actividad fílmica y transformaciones sociales en el último cuarto del siglo XX aborda otro medio y otro marco geográfico.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387634728",
+        "isbn-9791388205118"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5b90b9a83db7ec60",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

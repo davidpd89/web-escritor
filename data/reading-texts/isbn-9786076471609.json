@@ -1,30 +1,40 @@
 {
   "id": "isbn-9786076471609",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de derecho e historia del derecho que trabajan con investigación disciplinar y diálogo académico. Diálogos entre historiadores del derecho: desafíos y oportunidades para el desarrollo disciplinar, de Viviana Kluger, Oscar Cruz Barney, no es novela ni ensayo generalista, sino un título situado en derecho, historia.",
+      "texto": "Viviana Kluger y Oscar Cruz Barney reúnen Diálogos entre historiadores del derecho: desafíos y oportunidades para el desarrollo disciplinar. Quien trabaja en historia del derecho encuentra aquí una reflexión sobre el desarrollo de la disciplina.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Diálogos entre historiadores del derecho: desafíos y oportunidades para el desarrollo disciplinar reúne sus 490 páginas en un formato pensado para estudio y consulta prolongada. Al ser el único formato disponible, es el que hay para subrayado y para llevar a biblioteca.",
+      "texto": "Instituto de Investigaciones Juridicas publica estos diálogos en tapa blanda, con 490 páginas. Viviana Kluger y Oscar Cruz Barney no constan en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ensayos sobre Derecho Comparado y Constitución, de Oscar Cruz Barney, Lucio Pegoraro y Teresa M.G. Da Cunha Lopes, comparte autor y materia jurídica, aunque se orienta al derecho comparado y la Constitución. Curso de Derecho de la Unión Europea (Manuales Universitarios), de Daniel Sarmiento, se diferencia por presentarse como curso universitario sobre la Unión Europea.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781300599067",
+        "isbn-9791387913151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8db407c6bdcbb97",
+  "fuente_hash": "914d39dc77e32076",
   "origen": "meta-web"
 }

@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791388586620",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien gestiona alojamientos y busca material de Economía y empresa centrado en hoteles; Optimización de la gestión de hoteles- HOTA003PO, de Francisco Jurado Bello, se presenta como Manuales y formación de 128 páginas. No encaja con quien busque novela, ensayo general o una introducción al turismo sin enfoque operativo.",
+      "texto": "Francisco Jurado Bello firma Optimización de la gestión de hoteles- HOTA003PO, un manual de 128 páginas centrado en la operativa hotelera. La clave HOTA003PO lo vincula a formación reglada o continua sobre administración de alojamientos. Encaja con quien busca un temario breve de referencia en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda dentro de Ediciones Playa Blanca, con 128 páginas que facilitan el subrayado, la anotación y el uso en mostrador o en clase. El soporte en papel permite tenerlo a mano durante turnos o prácticas, sin depender de pantalla.",
+      "texto": "Editado por Ediciones Playa Blanca el 2026-10-15 con 128 páginas, este título figura únicamente en tapa blanda. El ISBN 9791388586620 no ofrece opciones de tapa dura, lectura electrónica ni audiolibro. Solo cabe optar por esa edición impresa en rústica.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Introducción a la gestión económica-financiera del restaurante-HOTR0001, de Javier Sainz Sánchez, comparte el terreno de la hostelería, pero este se centra en hoteles y aquel en el control económico-financiero de restaurantes. Frente a Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08, de José Antonio Vela Martín, difiere en el autor y en el ángulo de optimización general frente al análisis de rentabilidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586583",
+        "isbn-9791388586446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c6f48f80ce71c03",
-  "origen": "meta-web"
+  "fuente_hash": "b0fa49a23a6da49c",
+  "origen": "gemini-web"
 }

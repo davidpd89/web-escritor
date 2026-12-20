@@ -1,34 +1,39 @@
 {
   "id": "isbn-9786073855013",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen temas de poder y política y quieren un libro centrado en García Luna. No encaja con quien busca una novela o un texto breve, porque J. Jesús Lemus firma 320 páginas sobre esa historia delictiva que nombra el título.",
+      "texto": "J. Jesús Lemus reconstruye la historia delictiva vinculada a García Luna, presentado en el título como El licenciado. Quien sigue casos de poder y política en clave de investigación periodística encuentra aquí un protagonista único y nombrado.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "García Luna concentra el relato, con el subtítulo La historia delictiva que más ha dolido al país como marco. El enfoque no es un panorama general del poder, sino seguir esa trayectoria delictiva atribuida a una figura concreta.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Penguin Random House Grupo Editorial. Con 320 páginas, ese formato resulta manejable para leer fuera de casa y guardar en una estantería sin el peso de una tapa dura.",
+      "texto": "Penguin Random House Grupo Editorial lo publica en tapa blanda, con 320 páginas. Entre los formatos disponibles solo figura esa edición impresa en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Gertz Manero. El fiscal imperial / Gertz Manero. The Imperial Prosecutor en la autoría de J. Jesús Lemus y en el interés por el poder y la política. Cambia la figura central del título, García Luna frente a Gertz Manero.",
+      "texto": "Gertz Manero. El fiscal imperial / Gertz Manero. The Imperial Prosecutor, también de J. Jesús Lemus, cambia el protagonista y el cargo sugerido por el subtítulo. García Luna. El licenciado mantiene el mismo tipo de retrato de poder, pero centrado en García Luna y su historia delictiva.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9786073850841"
@@ -37,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "430e1f9471b5aa5e",
+  "fuente_hash": "c29c7bd2036aeb71",
   "origen": "meta-web"
 }

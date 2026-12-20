@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los caballeros, los dragones y un reino fantástico sitúan Caballeros y dragones el reino de Talamhard, de G. G. Vargas, en la fantasía juvenil. Con 358 páginas, responde a quienes buscan una lectura de cierta extensión ambientada en un mundo imaginario; no encaja con quien prefiere narrativa realista sin elementos fantásticos.",
+      "texto": "Caballeros y dragones el reino de Talamhard, de G. G. Vargas, es narrativa juvenil de fantasía con caballeros, dragones y el reino de Talamhard nombrados en el título. Sus 358 páginas en Shanti Nilaya Editorial lo sitúan como novela juvenil de esa extensión, sin número de serie en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caballeros y dragones el reino de Talamhard ofrece dos opciones: tapa blanda y Kindle. La edición física de Shanti Nilaya Editorial reúne 358 páginas y permite conservar el volumen en papel; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro físico.",
+      "texto": "358 páginas suma la tapa blanda de Caballeros y dragones el reino de Talamhard, de G. G. Vargas, en Shanti Nilaya Editorial. La alternativa entre los formatos disponibles es Kindle, frente a ese impreso de 358 páginas en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brujas de Aerthea: El secreto de Violet también crea un territorio con nombre propio, Aerthea, pero pone brujas y a Violet en el centro. Reino de garras (De las cenizas 2) (Ficción crossover) es un segundo volumen, mientras que el reino de Talamhard no lleva número de serie en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427247864",
+        "isbn-9788409934164"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a9efa15278c2bc3d",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio interesados en comenzar una saga, pues el título lo identifica como el n.º 1. Sus 372 páginas y su pertenencia a una serie literaria pueden ajustarse menos a quienes prefieren relatos breves e independientes.",
+      "texto": "Secretos en vías muertas: 1 (Saga Joaquín Córdoba) abre, según indica el título, la Saga Joaquín Córdoba. José Ramón Gómez Cabezas lo sitúa en misterio, con 372 páginas para desarrollar ese primer caso.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Serendipia Editorial publica esta novela de misterio en tapa blanda, con 372 páginas en castellano. Su extensión permite repartir la lectura durante varios días y utilizar notas o marcapáginas para recuperar detalles de la intriga. El título identifica la obra como el n.º 1 de la saga, por lo que adquirir el ejemplar físico también permite iniciar una colección de sus volúmenes.",
+      "texto": "Serendipia Editorial publica Secretos en vías muertas: 1 (Saga Joaquín Córdoba), de José Ramón Gómez Cabezas, en castellano y en tapa blanda. El tomo tiene 372 páginas y fecha editorial del 2026-06-03. No hay otra versión entre los formatos disponibles para este inicio de la Saga Joaquín Córdoba, identificado con el ISBN 9791387661786.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "categorias",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La noche de los secretos (Trilogía de la Noche 2) (Novela de intriga), de Adolfo Rodríguez, comparte los secretos como motor con Secretos en vías muertas: 1 (Saga Joaquín Córdoba). Se diferencian en el lugar en la serie, el título lo identifica como el n.º 1 frente al n.º 2 de Adolfo Rodríguez.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425374180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b5af1d9718393a7e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

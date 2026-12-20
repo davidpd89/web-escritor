@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera empezar The Remarried Empress nº 01: 1 (Manhwa), de Alphatart, y le atraigan el romance y la fantasía en formato cómic. Quien busque una historia autoconclusiva o no siga series por entregas encontrará aquí solo el primer tomo.",
+      "texto": "Alphatart abre con The Remarried Empress nº 01: 1 (Manhwa) una serie identificada como manhwa. El título lo identifica como el n.º 01, dato clave para empezar por este volumen de Planeta Cómic.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 256 páginas, un formato cómodo para leer en casa y para guardar en la estantería. Su extensión permite entrar en la historia sin el peso de un tomo más grueso.",
+      "texto": "256 páginas componen la edición de Planeta Cómic en tapa blanda. Ese formato único es el recogido para The Remarried Empress nº 01: 1 (Manhwa).",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The Remarried Empress nº 03: 3 (Manhwa), de Alphatart, continúa la misma serie con intrigas palaciegas y secretos en el palacio. Este volumen nº 01 es el inicio frente a ese nº 03 posterior.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388102387"
       ]
     }
   ],

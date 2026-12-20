@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A solas con Madre apunta a lectores de fantasía que disfruten con libros extensos de 448 páginas firmados por Melissa Albert y publicados por Umbriel. Quien prefiera no ficción, historia o lecturas rápidas de pocas páginas no encontrará aquí lo que busca.",
+      "texto": "A solas con Madre, de Melissa Albert, pertenece a la ficción fantástica y está publicado por Umbriel. Su título sitúa la figura de Madre en el centro de la identificación de la obra, mientras que su clasificación editorial corresponde a fantasía. Se presenta como una novela de 448 páginas en castellano.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
         "autores",
-        "editorial"
+        "categorias",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Umbriel edita A solas con Madre en tapa blanda, con 448 páginas pensadas para lectura pausada en papel y transporte razonable en el día a día. Al no ofrecerse en tapa dura ni en versión electrónica, la decisión pasa por hacerse con este ejemplar físico.",
+      "texto": "Las 448 páginas de A solas con Madre se presentan en tapa blanda. Umbriel publica esta edición en castellano de Melissa Albert, identificada mediante el ISBN 9791387749231. La fecha editorial es 2026-10-06 y el volumen pertenece al ámbito de la fantasía.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro de la magia práctica, de Alice Hoffman, comparte con A solas con Madre su vinculación con la fantasía y la presencia de una figura o concepto central en el título. Alice Hoffman identifica expresamente la magia práctica como asunto de su obra; Melissa Albert utiliza la figura de Madre para titular la suya. La comparación distingue una referencia directa a la magia de otra centrada en una figura denominada Madre.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387749187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "30ba74de0657d4bd",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

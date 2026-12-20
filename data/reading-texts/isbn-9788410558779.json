@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles que disfrutan de la fantasía y buscan historias ambientadas en torno al invierno. Sus 192 páginas requieren mayor dedicación que un cuento breve, por lo que encaja menos con quienes todavía prefieren lecturas de pocas páginas.",
+      "texto": "Anna Manso Munné firma en Especial Liana. El regalo de invierno una historia fantástica de 192 páginas con ambientación invernal para público infantil. Editada por Ediciones SM en castellano, gira en torno a la figura de Liana y el motivo del regalo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 192 páginas en castellano y ofrece una encuadernación rígida para conservar el libro después de su lectura. Su extensión permite repartir la historia en varias sesiones de lectura individual o acompañada.",
+      "texto": "Ediciones SM ofrece Especial Liana. El regalo de invierno únicamente en tapa dura, con 192 páginas en castellano. Al no figurar edición digital ni rústica en el catálogo, la cubierta rígida es la única opción de lectura.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de A bailar 6: Coppélia y el brujo, vinculada al universo de la danza y la numeración de serie, este título se presenta como un especial centrado en Liana. Con Amanda Black 1 - Una herencia peligrosa comparte el registro de ficción juvenil-infantil, pero mantiene un tono fantástico ligado al invierno.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410558595",
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "412a73711ff964ba",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

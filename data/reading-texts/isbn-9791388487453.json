@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Classroom of the Elite se dirige al público juvenil interesado en las aventuras y la narrativa gráfica. Sus 576 páginas constituyen una lectura de extensión considerable, frente a quienes prefieren historias juveniles breves o narraciones exclusivamente en prosa.",
+      "texto": "Classroom of the Elite, de Syougo Kinugasa, está clasificado como narrativa juvenil y suma 576 páginas. Editorial Ivrea lo publica en castellano, con inclusión editorial en cómic y novela gráfica, aventuras. Esa extensión marca una lectura juvenil larga.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Ivrea contiene 576 páginas en castellano. Por su extensión, el ejemplar requiere más espacio de almacenamiento que un volumen breve y permite consultar la narrativa gráfica directamente sobre el soporte impreso.",
+      "texto": "Editorial Ivrea edita en castellano las 576 páginas de Classroom of the Elite, de Syougo Kinugasa. Tapa blanda es el único formato disponible, con fecha editorial de 2026-11-19. El ISBN 9791388487453 corresponde a esa edición.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Seirei Gensouki: Crónicas de los espíritus Vol. 7: Rondó del alba, de Riv Yuri Kitayama, se presenta como Vol. 7. Classroom of the Elite, de Syougo Kinugasa, no lleva volumen en el título y alcanza 576 páginas en Editorial Ivrea. La diferencia de ordenación es visible antes de empezar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399140590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e29a12a7b45d5854",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

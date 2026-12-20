@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de ensayo interesados en recuperar espacios y aprender a construir, en 226 páginas de Andrea Staid. Quien busque una guía práctica de reformas paso a paso encontrará un planteamiento ensayístico.",
+      "texto": "Andrea Staid plantea recuperar los espacios y aprender a construir en La casa viviente. El ensayo se dirige a quien piensa la vivienda como espacio vivo, según su título y subtítulo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La casa viviente: Recuperar los espacios, aprender a construir: 15 (Casa de fieras) solo consta en tapa blanda, en la edición de Enclave de Libros Ediciones de 226 páginas. Es una extensión manejable para leer el ensayo con lápiz, anotar ideas sobre espacios y construcción y volver a ellas al pensar una vivienda. No hay Kindle ni audiolibro para seguirlo en pantalla o escucharlo.",
+      "texto": "226 páginas componen La casa viviente: Recuperar los espacios, aprender a construir: 15 (Casa de fieras), de Andrea Staid, en Enclave de Libros Ediciones. La edición en castellano es en tapa blanda y no aparece en tapa dura, Kindle o audiolibro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Panorámicas, de Pedro García Martín, ofrece un título abierto frente a la concreción doméstica de La casa viviente: Recuperar los espacios, aprender a construir: 15 (Casa de fieras). Andrea Staid centra su ensayo en la casa y la construcción, no en una panorámica general.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788413203850"
       ]
     }
   ],

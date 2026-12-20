@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren una recopilación de mitos y leyendas de África en formato ilustrado de 192 páginas. No es una novela histórica extensa ni un ensayo académico, sino una obra incluida en infantil por Gribaudo Kids.",
+      "texto": "Mitos y leyendas de África está destinado al público infantil interesado en relatos tradicionales del continente africano. Fulvia Degl’Innocenti firma esta recopilación de mitos y leyendas, cuya clasificación también la relaciona con la historia y la narrativa infantil.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 192 páginas resisten mejor el uso repetido y el préstamo entre hermanos. Al ser la única edición disponible de Mitos y leyendas de África, de Fulvia Degl’Innocenti, es la opción para regalo y lectura compartida en casa.",
+      "texto": "Mitos y leyendas de África reúne 192 páginas en tapa dura. Gribaudo Kids publicó esta edición en castellano el 2021-09-22, con ISBN 9788412340846. El volumen presenta los relatos vinculados a África en una única encuadernación de extensión superior a la de un cuento infantil breve.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mitos y leyendas de Japón comparte con Mitos y leyendas de África el planteamiento de reunir relatos mitológicos y tradicionales para lectores infantiles. La diferencia principal es geográfica y cultural: Stefania Viti centra su obra en Japón, mientras que Fulvia Degl’Innocenti dedica la suya a África.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417127497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "41551c85446768b7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

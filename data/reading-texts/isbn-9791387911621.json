@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El jardín de la memoria: 100 (Daraxa), de Mercedes Maroto Márquez, encaja con quien lee poesía y prefiere un libro breve, de 67 páginas. No encaja con quien busque narrativa o un libro extenso para varias semanas.",
+      "texto": "Mercedes Maroto Márquez reúne aquí poesía en un volumen breve de 67 páginas. El título, El jardín de la memoria: 100 (Daraxa), sitúa la memoria como eje nombrado y el número 100 como marca de la entrega.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,10 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda. Con 67 páginas, es un formato ligero para llevar el libro y leerlo en sesiones cortas.",
+      "texto": "Editorial Nazarí S.l. firma la única opción de El jardín de la memoria: 100 (Daraxa): tapa blanda en castellano. El volumen de Mercedes Maroto Márquez tiene 67 páginas, así que la decisión no es entre soportes, sino sobre esa edición breve de poesía. Su fecha de publicación editorial es 2026-10-23.",
       "evidencias": [
+        "edicion",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 66 noches con Luna: 1 (Poesía), de Mercedes Morón Alonso, este libro pone la memoria en el título y no un recuento de noches. También se separa de De la mala memoria y el verano, de Nelson Simon, porque aquí el jardín ordena la imagen central.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494901331",
+        "isbn-9780998843742"
       ]
     }
   ],

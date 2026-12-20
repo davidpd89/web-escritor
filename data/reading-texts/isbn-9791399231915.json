@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía breve en castellano firmada por Gratiela Vera Banica. El mapa que dibujo a ciegas: 48 (Harp poetry) son 56 páginas en formato corto, con el foco en el género poesía; no encaja si buscas narrativa larga o novela.",
+      "texto": "Gratiela Vera Banica reúne aquí el poemario El mapa que dibujo a ciegas: 48 (Harp poetry), un volumen breve de 56 páginas. Su lectura encaja en quien sigue la colección Harp poetry y busca una entrega numerada, no una antología extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, de Comte D'aure SL. Con 56 páginas pesa poco, se guarda en cualquier bolso y funciona para lectura en papel y para regalo sin complicaciones.",
+      "texto": "El mapa que dibujo a ciegas: 48 (Harp poetry), de Gratiela Vera Banica, sale con Comte D'aure SL en tapa blanda y castellano. Son 56 páginas para la entrega 48 de Harp poetry, y los formatos disponibles recogen únicamente esa tapa blanda, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde se refugia la vida: 47 (Harp poetry), de Isabel Igelmo Ribera, es la comparación inmediata por compartir colección y numeración consecutiva. Cambia la autoría, de Isabel Igelmo Ribera a Gratiela Vera Banica, y con ella el conjunto de poemas de cada entrega.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399231922"
       ]
     }
   ],

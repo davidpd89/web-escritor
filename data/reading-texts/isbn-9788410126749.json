@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic que disfrutan de las historias domésticas alteradas por elementos fantásticos. Su atención a la convivencia, la cocina y las dificultades económicas lo aleja de las aventuras centradas en combates o grandes conflictos externos.",
+      "texto": "Kabi Nagata plantea su primer cómic de ficción alrededor de una convivencia doméstica insólita con una garabata que cobra vida. Encaja con lectores de manga y novela gráfica interesados en relatos cotidianos con apuros económicos y vínculos extraños.",
       "evidencias": [
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es un cómic de ficción que combina situaciones cotidianas con un elemento fantástico. Los conflictos giran alrededor de la convivencia con un dibujo que cobra vida, los gastos compartidos y las dificultades para mantener la independencia doméstica.",
+      "texto": "Comidas, recetas y apuros para sostener el apartamento estructuran Día a día con una garabata viviente como comedia costumbrista ilustrada. La trama añade la presión de evitar que la casera sospeche de la figura surgida de un dibujo.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 180 páginas en tapa blanda permiten leer el cómic en sesiones breves o continuadas sin recurrir a un volumen rígido. La edición impresa facilita detenerse en las viñetas y recuperar escenas anteriores durante la lectura.",
+      "texto": "Fandogamia Editorial, C.b. ofrece Día a día con una garabata viviente en tapa blanda con 180 páginas. Es el único formato registrado en el catálogo para esta edición en castellano.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The end coincide en el formato de cómic con situaciones cotidianas y desventuras, aunque gira en torno a una tienda de cintas de serie B y no a la convivencia con un dibujo animado. Frente a Hellstar Remina (Novela gráfica), de tono apocalíptico y sátira, aquí domina el espacio doméstico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388545719",
+        "isbn-9788467985597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "06a29c3eae8c4675",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -1,28 +1,47 @@
 {
   "id": "isbn-9791399225730",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para lectores de religión y espiritualidad que prefieran ediciones breves de sello confesional o devocional. Quienes busquen ensayos técnicos, manuales o ficción ajena a este ámbito no hallarán aquí su registro. La obra lleva la firma de Eugenio Alberto Rodríguez Martín.",
+      "texto": "Eugenio Alberto Rodríguez Martín firma Tardes de gloria, un volumen breve de 158 páginas dentro de religión y espiritualidad. Encaja con lectores interesados en una lectura devocional o espiritual concisa, editada por Editorial Anawim en 2026-12-02.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Llega en tapa blanda de la mano de Editorial Anawim, pensada para una lectura directa y fácil de transportar. Con 158 páginas, resulta manejable tanto para uso personal como para un detalle sencillo, sin formato electrónico ni audiolibro.",
+      "texto": "Tapa blanda · Editorial Anawim presenta Tardes de gloria en una única edición en castellano de 158 páginas. No figuran alternativas en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cercano por su vínculo con la experiencia espiritual, El Consentido de Dios: Una historia de vida, fe y caminos inesperados, de César Díaz Rodríguez comparte el terreno de la fe dentro del catálogo. A diferencia de ese título, que se presenta como historia de vida, Tardes de gloria de Eugenio Alberto Rodríguez Martín no se identifica como biografía o testimonio vital en sus datos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798982642424"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8eb0b899ad513114",
+  "fuente_hash": "9adaeba5fbfe1485",
   "origen": "gemini-web"
 }

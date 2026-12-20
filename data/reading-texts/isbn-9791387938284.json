@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan una biografía breve de 120 páginas firmada por Marco Marsullo encuentran aquí una lectura directa; no encaja con quien espera un tratado exhaustivo ni con lectores de ficción fantástica. Publicada por Altamarea Ediciones en castellano, se apoya en el interés por las figuras vinculadas al ocio y al tiempo libre. La edición en formato breve facilita terminarla en pocas sesiones.",
+      "texto": "Mágico González es el protagonista biográfico de Mágico González: El genio que quería divertirse: 03 (Sotavento), de Marco Marsullo. El título presenta su figura a través de la idea de diversión y la obra pertenece a la colección Sotavento, dentro de una propuesta vinculada a las biografías y el tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, una encuadernación ligera que acompaña bien los desplazamientos diarios con sus 120 páginas. Resulta práctica para subrayar o llevar en mochila sin añadir peso. Quien prefiera lectura en pantalla o escucha no dispone de alternativas en este catálogo.",
+      "texto": "Mágico González: El genio que quería divertirse: 03 (Sotavento) tiene 120 páginas y se publica en tapa blanda. Altamarea Ediciones presenta esta edición en castellano, fechada el 17 de junio de 2026. El volumen está identificado con el número 03 dentro de Sotavento y reúne el relato biográfico firmado por Marco Marsullo.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Onésimo: El penúltimo regate: 06 (Cromos), de Iván Vargas, comparte con Mágico González: El genio que quería divertirse: 03 (Sotavento) el interés por figuras individuales vinculadas al deporte. La diferencia está en la presentación: Marco Marsullo destaca la diversión como rasgo de Mágico González dentro de Sotavento, mientras que Iván Vargas utiliza el regate como motivo central de Onésimo dentro de Cromos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387938987"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f23b136767208c3c",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

@@ -4,37 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que buscan una novela de 416 páginas de Colleen Hoover. El título lo identifica como el n.º 1, dato útil para quien quiera empezar por el principio.",
+      "texto": "El título lo identifica como el n.º 1 dentro de la serie vinculada a Romper el círculo, con Colleen Hoover al frente y 416 páginas en Editorial Planeta. Hopeless. Tocando el cielo: Por la autora de Romper el círculo: 1 se asocia a Romance y Narrativa juvenil. Su edición figura en castellano dentro de este catálogo.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 416 páginas en un solo volumen para leer en papel. Es el único formato disponible, sin opción digital para el móvil.",
+      "texto": "Tapa blanda es el único formato consignado para este volumen de 416 páginas en castellano. Editorial Planeta publica esta edición con el ISBN 9788408325475. No se listan ediciones en tapa dura ni digitales en el catálogo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "9 de noviembre (Bestseller), de Colleen Hoover, también gira en torno a una historia de amor, con un escritor y su musa. Losing Hope (Spanish edition): Buscando la redención comparte autora y se diferencia por su título y su planteamiento de redención.",
-      "evidencias": [
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788408328100",
-        "isbn-9781668270493"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13cd4faef832f79f",
-  "origen": "meta-web"
+  "fuente_hash": "6644215ed64ba3c4",
+  "origen": "gemini-web"
 }

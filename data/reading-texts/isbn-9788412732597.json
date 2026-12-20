@@ -1,29 +1,40 @@
 {
   "id": "isbn-9788412732597",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se forma como actor y busca un manual sobre las danzas clásicas de la India, como anuncia el título. Quien busque una novela o una lectura de ocio general encontrará aquí un texto de formación de 314 páginas.",
+      "texto": "Formación del actor mediante danzas clásicas de la India es el planteamiento de Ivan GONZALEZ CRUZ. Las danzas clásicas de la India en la formación del actor: 225 se dirige en su propio título a ese aprendizaje escénico.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, en la edición de Editorial Fragua de 314 páginas publicada el 2024-04-25. Es la opción impresa para consultarlo durante el estudio y tenerlo a mano junto a otros materiales de formación. No hay versión digital para buscarlo o leerlo en el móvil.",
+      "texto": "Editorial Fragua presenta 314 páginas en tapa blanda. Las danzas clásicas de la India en la formación del actor: 225 no añade Kindle ni audiolibro a esa edición.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Humanismo, Arte Y Música: Formación Y Transformación A Través De La Belleza: 5 (Ciencias de la Educación), de Esther Sestelo Longueira, vincula arte y formación desde la belleza. Ivan GONZALEZ CRUZ concreta ese vínculo en las danzas clásicas de la India y el actor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387860677"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6de627133e0442fe",
+  "fuente_hash": "6510161778a7f38b",
   "origen": "meta-web"
 }

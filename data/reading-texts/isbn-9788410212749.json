@@ -4,33 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía intimista interesados en la pérdida, los recuerdos familiares y la relación emocional con el paisaje. Su combinación de verso, prosa poética e ilustraciones responde a una búsqueda distinta de la de quienes prefieren historias con una trama narrativa continua.",
+      "texto": "Jose Eceolaza escribe Advenir desde la ausencia y el duelo, con la memoria del padre y los espacios compartidos como fondo. Viento, árboles, agua, ceniza y paisajes conocidos aparecen como imágenes de lo que persiste tras la pérdida. Quien busque poesía sobre nombrar lo desaparecido y seguir adelante sin respuestas definitivas encuentra ese territorio.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Advenir propone una lectura poética sobre el duelo y la transformación de los recuerdos. Organizado en seis libros y una coda final, utiliza elementos naturales como el agua, los árboles y la ceniza para expresar la ausencia y explorar las dificultades del lenguaje ante la pérdida.",
+      "texto": "Seis libros y una coda final dividen Advenir en un recorrido que avanza, retrocede y vuelve a comenzar. Dentro conviven versos, fragmentos de prosa poética e ilustraciones, no solo poemas sueltos. Memoria y porvenir, permanencia y transformación se alternan como ejes de esa estructura.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 104 páginas de poesía, fragmentos en prosa e ilustraciones. Su división interna permite alternar la lectura por secciones con la relectura de composiciones individuales, conservando en papel la relación entre los elementos escritos y visuales.",
+      "texto": "104 páginas en tapa blanda componen Advenir, publicado por La Consentida Editorial con fecha 2026-11-09. Esa extensión acoge los seis libros, la coda final y las ilustraciones citadas junto a versos y prosa poética. No consta Kindle ni audiolibro entre los formatos citados.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al otro lado de las cosas: 62 (Colección Perversa), de Ignacio Expósito Moral, canta al amor perdido y a una ciudad o un café, frente al duelo por el padre de Jose Eceolaza. Duelo de raíces: femeninas y cósmicas: 642, de Karla Carbajal, une dolor y memoria al despertar de lo femenino, distinto de la ceniza y los paisajes compartidos de Advenir.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388327438",
+        "isbn-9791388356391"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "868e2139024ff151",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

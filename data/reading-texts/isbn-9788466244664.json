@@ -1,27 +1,47 @@
 {
   "id": "isbn-9788466244664",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere interpretar los sueños y se acerca a ese tema desde los poderes ocultos que nombra el título. No encaja con quien busca una explicación clínica del sueño o una novela.",
+      "texto": "Luis Trujillo Rodriguez ocupa el 21 de Poderes Ocultos con Cómo Interpretar los Sueños. Libsa lo incluye en religión y espiritualidad, así que la interpretación de sueños se plantea desde ese ámbito. Quien busque ese tema encuentra 320 páginas en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
-        "autores"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Libsa, con 320 páginas, un grosor que se maneja mejor en casa que en un bolsillo pequeño. La cubierta flexible permite tenerlo cerca de la cama, abrirlo al despertar y consultar una parte concreta sin cargar un tomo rígido. Quien lo quiera para trayectos diarios debe contar con ese volumen; no consta opción Kindle.",
+      "texto": "Poderes Ocultos presenta su número 21 en tapa blanda, sin otra vía en los formatos disponibles. Luis Trujillo Rodriguez suma 320 páginas en castellano en la edición de Libsa del 2025-04-03. No figura Kindle para Cómo Interpretar los Sueños: 21 (Poderes Ocultos).",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "idioma",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como sueños y nubes: Vacuidad e interdependencia, Mahamudra & Dzogchen (Colección la Sabiduría del Corazón), de Ringu Tulku, también pone los sueños en el título. Luis Trujillo Rodriguez se orienta a interpretarlos, frente a la vacuidad e interdependencia de aquel subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781915725233"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57b1f3ae9d081d09",
+  "fuente_hash": "e468088d8d826315",
   "origen": "meta-web"
 }

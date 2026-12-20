@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque un libro de autoayuda en castellano de Shade Zahrai y Faysal Sekkouah, con 384 páginas para leer con calma. La editorial lo incluye en autoayuda, así que no encaja con quien prefiera una novela o un manual técnico.",
+      "texto": "Shade Zahrai y Faysal Sekkouah centran El revolucionario efecto de confiar en ti (Crecimiento personal) en la confianza en uno mismo. El subtítulo Crecimiento personal marca una lectura de autoayuda aplicada a la propia seguridad.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Elige tapa blanda si quieres trabajar el libro de Shade Zahrai y Faysal Sekkouah con lápiz: sus 384 páginas dan para volver a pasajes y ejercicios en varias sesiones. Elige Kindle si lo vas a leer en trayectos o fuera de casa, porque el mismo texto de Urano en castellano viaja sin peso. Con un libro de autoayuda tan extenso, el papel ayuda a retomarlo; el formato digital ayuda a no interrumpir la lectura.",
+      "texto": "384 páginas tiene El revolucionario efecto de confiar en ti (Crecimiento personal) en la edición de Urano fechada el 19 de mayo de 2026. Shade Zahrai y Faysal Sekkouah constan en tapa blanda y en castellano, con ISBN 9791387662394. Kindle figura también entre los formatos registrados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "autores",
         "editorial",
-        "idioma",
-        "sinopsis_editorial",
-        "titulo"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El poder de los hábitos (Crecimiento personal), de Charles Duhigg, comparte la etiqueta Crecimiento personal. El revolucionario efecto de confiar en ti (Crecimiento personal) se desplaza de los hábitos a confiar en ti, según su propio título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788479538163"
       ]
     }
   ],

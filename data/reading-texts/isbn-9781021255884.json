@@ -1,42 +1,52 @@
 {
   "id": "isbn-9781021255884",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de espiritualidad clásica que quieren empezar por la primera parte. El título lo identifica como el n.º 1. No encaja con quien busque una lectura corta o contemporánea.",
+      "texto": "Primer tramo de una obra de Alfonso Maria de Ligorio sobre la vida religiosa femenina, orientado a quienes estudian o leen tratados ascéticos antiguos. El título indica su foco en las virtudes propias de ese estado.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La virtud y la vocación consagrada centran este volumen, catalogado por la editorial también en historia y religión y espiritualidad. El planteamiento responde a la teología espiritual del autor sin recurrir a síntesis divulgativas modernas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Legare Street Press, con 512 páginas de Alfonso Maria de Ligorio que piden lectura pausada y con apoyo. Sirve para estudio en casa, con marcas y separadores, más que para llevarlo a diario. Al no constar en Kindle, el grosor en papel no tiene alternativa digital.",
+      "texto": "Quinientas doce páginas en rústica definen el ejemplar de Legare Street Press fechado el 2023-07-18. No constan alternativas digitales ni audiolibro para esta entrega.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "autores"
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su continuación natural es La Verdadera Esposa De Jesucristo Ó Sea La Monja Santa En El Ejercicio De De Las Virtudes Peculiares A Su Estado ..., 2, del mismo autor. Se diferencia de Visitas Al Santmo. Sacramento Y A Maria Santisima Para Todas Los Dias Del Mes ..., organizado por días del mes.",
+      "texto": "Con La Verdadera Esposa De Jesucristo Ó Sea La Monja Santa En El Ejercicio De De Las Virtudes Peculiares A Su Estado ..., 2, de Alfonso Maria de Ligorio, mantiene autoría y continuidad de tratado, pero corresponde al segundo tomo. Respecto a Las fiestas de María (Neblí), de Alfonso Maria de Ligorio, comparte autor y espiritualidad mariana, con un enfoque centrado en las fiestas litúrgicas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781021245199",
-        "isbn-9781021300256"
+        "isbn-9788432175497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c98f8ca7193f551c",
-  "origen": "meta-web"
+  "fuente_hash": "25ed5e5a4178999c",
+  "origen": "gemini-web"
 }

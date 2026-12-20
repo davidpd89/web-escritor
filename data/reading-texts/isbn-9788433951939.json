@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Misterio y thriller que siguen a Patricia Highsmith en edición de Editorial Anagrama. El temblor de la falsificación (Compactos), con 280 páginas, no encaja con quien busque aventuras históricas o novela juvenil, que no están en su clasificación editorial.",
+      "texto": "Howard Ingham, bloqueado en un resort de Túnez mientras espera noticias de su guion y de su pareja en Nueva York, encabeza este relato. Conviene a quienes buscan suspense psicológico y ambigüedad moral antes que enigmas detectivescos clásicos. La tensión nace del aislamiento y de las lealtades dudosas.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La escritura de una novela sobre una doble vida amoral actúa como espejo inquietante en esta obra de Patricia Highsmith. Alrededor del protagonista se tejen recelos con un compatriota aficionado al whisky escocés y con un danés hostil hacia los árabes. El conflicto prioriza el desgaste ético sobre la acción.",
+      "evidencias": [
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda, con 280 páginas en la edición en tapa blanda. Ese tamaño se maneja bien en papel para lectura en casa y para llevar, sin alternativa Kindle o audiolibro en esta ficha.",
+      "texto": "Doscientas ochenta páginas en tapa blanda componen la edición de Editorial Anagrama en castellano, sin alternativa en Kindle ni audiolibro en esta ficha. El sello Compactos fija el formato de bolsillo para el volumen. Quien busque esta entrega solo cuenta con la edición impresa indicada.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formato_edicion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La máscara de Ripley: 4 (Compactos), de Patricia Highsmith comparte autora, colección y amoralidad en el engaño, pero sigue un recorrido distinto al del guionista en Túnez. Donde lloran los demonios (Serie César Giralt, 2) (Crimen y misterio), de Pedro Martí mantiene el foco en la culpa y la venganza, aunque se apoya en una investigación seriada más convencional.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788433977953",
+        "isbn-9788423370894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "967ffc5e96f11351",
-  "origen": "meta-web"
+  "fuente_hash": "b36f1d051d36370d",
+  "origen": "gemini-web"
 }

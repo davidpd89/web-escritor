@@ -1,41 +1,45 @@
 {
   "id": "isbn-9788491657354",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la Palabra de Dios desde una perspectiva religiosa y ensayística. Quien busque ficción o un texto devocional de lectura rápida no encontrará ese planteamiento en Rodolfo Puigdollers Noblom.",
+      "texto": "CPL Libri acoge en su número 67 La Palabra de Dios se ha hecho carne, de Rodolfo Puigdollers Noblom. Quien siga religión y espiritualidad, filosofía y ensayo en esa colección tiene un volumen de 380 páginas. Centre de Pastoral Litúrgica lo publica en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Centre de Pastoral Litúrgica es en tapa blanda, con 380 páginas. No hay opción digital entre los formatos disponibles, así que conviene pensar en sesiones de lectura en papel y en marcar pasajes sobre la Palabra de Dios. Su extensión queda entre un cuaderno breve y un tratado de consulta larga.",
+      "texto": "380 páginas en tapa blanda forman la única presentación de La Palabra de Dios se ha hecho carne en Centre de Pastoral Litúrgica. Kindle y audiolibro quedan fuera de los formatos disponibles. La fecha editorial consignada es 2026-02-09.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con La obra del espiritu en Jesus y en la iglesia Lucas evangel (Cpl libri) porque ambos son de Rodolfo Puigdollers Noblom. Este se centra en la Palabra de Dios hecha carne y aquel en el espíritu, Jesus y la iglesia.",
+      "texto": "Palabra de Dios y año litúrgico. Las lecturas bíblicas en la Eucaristía: 167 (Dossiers CPL) comparte autor y el sintagma Palabra de Dios, pero trata lecturas bíblicas y año litúrgico. La Palabra de Dios se ha hecho carne: 67 (CPL Libri) pertenece en cambio a CPL Libri.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491656494"
+        "isbn-9788491657675"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "956611461107cadf",
+  "fuente_hash": "ff7599b83126b0e7",
   "origen": "meta-web"
 }

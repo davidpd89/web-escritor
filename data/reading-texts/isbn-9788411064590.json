@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788411064590",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a profesionales sanitarios y estudiantes interesados en la salud mental durante la vejez. Su especialización en psicogeriatría lo diferencia de los libros de psicología general y de las lecturas centradas en el bienestar emocional de la población infantil o adolescente.",
+      "texto": "La psicogeriatría es la especialidad que centra Guía Esencial de Psicogeriatría, una obra vinculada a la salud mental de las personas mayores. La firman SEPG - Sociedad Española de Psicogeriatría, Manuel Sánchez Pérez y Francisco Javier Olivera Pueyo. Su carácter de guía y su autoría especializada la sitúan en el ámbito de la formación sanitaria.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 344 páginas en un soporte físico utilizable durante la formación sanitaria. Permite señalar contenidos con marcadores, incorporar anotaciones personales y recuperar pasajes relacionados con la psicogeriatría durante posteriores sesiones de estudio.",
+      "texto": "Guía Esencial de Psicogeriatría se publica en tapa blanda y tiene 344 páginas. Editorial Médica Panamericana S.a. figura como responsable de esta edición en castellano, fechada el 19 de septiembre de 2026. El ISBN que la identifica es 9788411064590.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Síndrome de burnout y otras afecciones de la salud mental derivadas de la atención sanitaria comparte con Guía Esencial de Psicogeriatría el interés por la salud mental en el ámbito sanitario. El primer título se centra en el desgaste profesional y otras afecciones relacionadas con la atención sanitaria; la obra de SEPG - Sociedad Española de Psicogeriatría, Manuel Sánchez Pérez y Francisco Javier Olivera Pueyo aborda específicamente la psicogeriatría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388077111"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d88ca205739530c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8200cc570172d594",
+  "origen": "copilot-web"
 }

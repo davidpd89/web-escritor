@@ -1,31 +1,45 @@
 {
   "id": "isbn-9788410859944",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita profundizar en la duración de los convenios colectivos estatutarios y maneja derecho laboral en castellano. No encaja con quien busque un manual general de relaciones laborales o consejos de negociación sin base normativa. La duración de los convenios colectivos estatutarios (Monografías), de Carlos Roberto Campo García, es una monografía de 360 páginas editada por Aranzadi.",
+      "texto": "La duración de los convenios colectivos estatutarios es la cuestión jurídica que estudia La duración de los convenios colectivos estatutarios (Monografías). Carlos Roberto Campo García delimita su trabajo a este aspecto de la negociación colectiva, dentro de una publicación especializada en derecho.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 360 páginas que dan margen para un desarrollo monográfico y para consultar con marca páginas. El formato de Aranzadi resulta manejable en mesa de trabajo y fácil de archivar.",
+      "texto": "Las 360 páginas de La duración de los convenios colectivos estatutarios (Monografías) se presentan en tapa blanda. Aranzadi publica esta edición en castellano, con el ISBN 9788410859944 y fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Transformación digital y derechos digitales laborales: Una aproximación desde la negociación colectiva (Monografías) comparte con La duración de los convenios colectivos estatutarios (Monografías) el interés por la regulación jurídica de las relaciones laborales mediante convenios colectivos. Faustino Cavas Martínez y Francisca M.ª Ferrando García estudian los derechos digitales vinculados a esa negociación; Carlos Roberto Campo García concentra su análisis en la duración de los convenios estatutarios.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410859807"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7da204b7a50fceb7",
-  "origen": "meta-web"
+  "fuente_hash": "9574daf33887ee53",
+  "origen": "copilot-web"
 }

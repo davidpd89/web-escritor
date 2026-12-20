@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Heba Al-Wasity combina fantasía y romance en 496 páginas para público juvenil. Quien busque una novela breve o sin romance encontrará una extensión y un planteamiento distintos.",
+      "texto": "Heba Al-Wasity firma Weavingshaw, una novela extensa de 496 páginas publicada por Faeris. Su extensión la sitúa entre las lecturas largas, con un único título propio como centro de la obra.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "496 páginas en tapa blanda de Faeris forman un tomo grueso para leer en casa y dejar en la estantería. En Kindle, la misma novela se lleva en el móvil o en un lector sin cargar ese grosor. La elección cambia según se lea en trayectos o se prefiera el ejemplar físico.",
+      "texto": "Heba Al-Wasity publica Weavingshaw con Faeris en tapa blanda de 496 páginas. También está en Kindle, así que el mismo volumen extenso existe en impreso y en digital. La edición en castellano lleva fecha 2026-04-01.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viento del Norte, de Alexandria Warwick, comparte el terreno de fantasía y romance con un título centrado en el viento. Alfa, de Ali Hazelwood, se presenta con un título de una palabra, frente al nombre propio Weavingshaw de Heba Al-Wasity.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419988799",
+        "isbn-9788419988164"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2287bc572c67c2b8",
+  "fuente_hash": "2385ef4ff4ceb4fd",
   "origen": "meta-web"
 }

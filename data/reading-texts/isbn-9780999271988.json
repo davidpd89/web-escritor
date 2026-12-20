@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en biografías y memorias con un componente familiar, como sugiere el título La Ama de Casa Amó a un Bandido: Ay, Ma… ¿en qué estabas pensando?, de Larry Baran. No encaja con quien busca ficción de aventuras o un ensayo general, porque sus 234 páginas se presentan dentro de ese terreno memorialístico.",
+      "texto": "Larry Baran cuenta en La Ama de Casa Amó a un Bandido: Ay, Ma… ¿en qué estabas pensando? una historia familiar presentada como biografías y memorias. El bandido del título marca el conflicto central de ese relato.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 234 páginas forman un volumen ligero para leer en casa o llevar en un bolso. En Kindle, el mismo texto se lee en el móvil o en un lector electrónico y ocupa menos espacio si se alterna con otros libros.",
+      "texto": "234 páginas suma la edición en tapa blanda de Larry Baran. También existe en Kindle, así que hay alternativa digital a ese volumen impreso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas Para Mateo: Edición 2024, de César Daniel Mendoza Del Pino, se dirige a Mateo desde el propio título. La Ama de Casa Amó a un Bandido: Ay, Ma… ¿en qué estabas pensando?, de Larry Baran, pone el acento en la madre y el bandido.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781304680990"
       ]
     }
   ],

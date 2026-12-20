@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia de la ciudad de palma, de Bartomeu Bestard Cladera, exige tiempo: 830 páginas centradas en una ciudad. Sirve a quien quiere consultar y avanzar por partes, no a quien busca una panorámica rápida antes de un viaje. Su terreno es la historia, sin trama novelesca.",
+      "texto": "La trayectoria histórica de Palma constituye el asunto de Historia de la ciudad de palma, de Bartomeu Bestard Cladera. Su enfoque local se orienta a lectores adultos interesados en el pasado de esta ciudad y en estudios históricos centrados en un espacio urbano concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Plan B Publicaciones encuaderna en tapa blanda un bloque de 830 páginas. Conviene reservarlo para mesa o sillón, marcar páginas y volver a apartados concretos. Llevarlo a diario en una mochila resulta poco práctico por volumen.",
+      "texto": "Historia de la ciudad de palma reúne 830 páginas en tapa blanda, una extensión considerable para un estudio histórico centrado en una ciudad. Plan B Publicaciones publica este volumen de Bartomeu Bestard Cladera en castellano, con fecha editorial de marzo de 2026.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elogio de la locura sevillana: Necios, inocentes y bufones en la Ciudad de la Gracia (siglos XV-XIX) (SIN COLECCION) comparte con Historia de la ciudad de palma el interés por el pasado de una ciudad. Alberto del Campo Tejedor centra su obra en personajes como necios, inocentes y bufones durante los siglos XV-XIX, mientras que Bartomeu Bestard Cladera presenta una historia de Palma sin delimitar su asunto a esos grupos sociales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788494643996"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5251c7461d1693f1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

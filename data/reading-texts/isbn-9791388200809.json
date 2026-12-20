@@ -1,33 +1,37 @@
 {
   "id": "isbn-9791388200809",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la obra musical de Eme Moragues y su relación con el jazz. Por su temática artística, queda fuera de las preferencias de quienes buscan ficción narrativa o lecturas de entretenimiento ajenas a la música.",
+      "texto": "El jazz es el tema identificado en Obra musical eme moragues: Vol. Xxxvi + el jazz - III, de Eme Moragues. La publicación pertenece a una serie de volúmenes musicales y se sitúa en el ámbito de las artes, con una extensión de 69 páginas dedicada a esta entrega.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 69 páginas en castellano. Su reducida extensión facilita el transporte y permite incorporarla a una colección de volúmenes dedicados a la música sin ocupar demasiado espacio.",
+      "texto": "Obra musical eme moragues: Vol. Xxxvi + el jazz - III se publica en tapa blanda, con 69 páginas. El Séptimo Cielo presenta este volumen de Eme Moragues en castellano, identificado con el ISBN 9791388200809.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "autores",
         "idioma",
-        "formatos_disponibles"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y temática musical con Obra musical eme moragues: Vol VIII + Franz Schubert y Obra musical eme moragues: Vol. III + Johann Sebastian Bach. La diferencia temática reside en la presencia del jazz frente a las referencias a compositores concretos en los otros volúmenes.",
+      "texto": "Obra musical eme moragues: Vol VIII + Franz Schubert comparte con Obra musical eme moragues: Vol. Xxxvi + el jazz - III su pertenencia a la serie musical de Eme Moragues. El primero identifica a Franz Schubert como figura central y el segundo se centra en el jazz; el título de este último lo presenta como el volumen Xxxvi y la entrega III dedicada a ese ámbito musical.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388200526",
@@ -40,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f0035fb41b6e15e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "36cc89c7eb551587",
+  "origen": "copilot-web"
 }

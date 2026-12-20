@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños atraídos por el dibujo y las manualidades con temática prehistórica tienen en Pulsa el botón mágico: Dinosaurios (Dibujo y manualidades), de Lucie Austin, una propuesta acorde a su edad. Quienes prefieran lectura adulta o novelas sin componente plástico no encontrarán aquí lo que buscan.",
+      "texto": "Dinosaurios y manualidades se juntan en Pulsa el botón mágico: Dinosaurios (Dibujo y manualidades), de Lucie Austin para Edebé. Su sitio en tiempo libre infantil lo separa de un cuento narrado sobre dinosaurios.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Este ejemplar de Pulsa el botón mágico: Dinosaurios (Dibujo y manualidades), publicado por Edebé el 15 de abril de 2026, reúne 48 páginas en Tapa dura para trabajar con comodidad sobre la mesa. El encuadernado rígido aguanta mejor el apoyo de lápices o ceras y resulta práctico para regalar o conservar en casa. No incluye alternativas en tapa blanda, Kindle ni audiolibro, así que no sirve para leer en móvil ni para escuchar en ruta.",
+      "texto": "Pulsa el botón mágico: Dinosaurios (Dibujo y manualidades) llega de Edebé en castellano y tapa dura, con 48 páginas firmadas por Lucie Austin. Dibujo y manualidades, en el título, aclara que es un cuaderno infantil de tiempo libre y no un álbum narrativo.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pulsa el botón mágico: Unicornios (Dibujo y manualidades), de Lucie Austin, mantiene la misma fórmula de título y colección cambiando dinosaurios por unicornios. La navidad. Actividades divertidas (Dibujo y manualidades) se aparta hacia actividades navideñas.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468377513",
+        "isbn-9788468379067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "21b75376e1e30767",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

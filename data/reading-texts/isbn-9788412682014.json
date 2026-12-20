@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que aceptan una novela extensa de 496 páginas. Puede no encajar con quien busca lectura infantil, un relato breve o una historia contemporánea sin elementos fantásticos.",
+      "texto": "Cuatrodedos: 22, de Borja Alonso Alonso, combina fantasía y aventuras en 496 páginas de Insólita Editorial. El 22 del título identifica su lugar dentro de la numeración de la editorial.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para Cuatrodedos: 22, de Borja Alonso Alonso, en la edición de Insólita Editorial. Con 496 páginas, el papel favorece leer en casa, marcar el punto alcanzado y volver a escenas de fantasía y aventuras sin depender de una pantalla. Para llevar a diario resulta un volumen grueso, más propio de mochila que de bolso pequeño.",
+      "texto": "496 páginas en tapa blanda encuaderna Insólita Editorial para Cuatrodedos: 22, de Borja Alonso Alonso, publicado en 2023. La edición en castellano se cita solo así, sin tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brujas de arena: 17, de Marina Tena Tena, comparte la numeración editorial y la fantasía, pero centra su título en brujas de arena. Sables de sal: 26, de Alister Mairon, cambia el foco a los sables de sal frente a Cuatrodedos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412104332",
+        "isbn-9788412682069"
       ]
     }
   ],

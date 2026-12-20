@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de narrativa contemporánea en castellano dispuestos a afrontar una extensión amplia. Puede resultar menos indicada para quienes prefieran relatos breves o géneros de fantasía.",
+      "texto": "Todos los viernes de mi vida anuncia una repetición semanal ligada a una vida en primera persona del título. Marta Carolina Mediavilla Lainez firma esta narrativa contemporánea de Grupo Editorial Círculo Rojo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 488 páginas en tapa blanda, esta edición de Grupo Editorial Círculo Rojo prioriza la lectura pausada en formato físico. No figura edición digital ni audiolibro entre las opciones indicadas.",
+      "texto": "488 páginas alcanza Todos los viernes de mi vida en tapa blanda. Grupo Editorial Círculo Rojo no ofrece otra alternativa en los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde Nadie Responde, de Fran Rosmarino, plantea una ausencia de respuesta frente a los viernes repetidos de Todos los viernes de mi vida. El contraste está en el tiempo marcado por Marta Carolina Mediavilla Lainez y el lugar sin respuesta de Fran Rosmarino.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370674687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e95abec651091e29",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

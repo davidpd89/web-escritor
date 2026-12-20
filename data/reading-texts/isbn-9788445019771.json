@@ -1,51 +1,55 @@
 {
   "id": "isbn-9788445019771",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a personas interesadas en el tarot de temática fantástica y en las ediciones especiales vinculadas a Tolkien. Responde a intereses relacionados con las aficiones y el coleccionismo, antes que a la búsqueda de una novela de aventuras.",
+      "texto": "Seguidores de Tolkien y coleccionistas de tarot encuentran aquí una edición especial. Reúne la obra asociada a Tolkien y el trabajo de Tomás Hijo en Minotauro.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Minotauro presenta esta edición especial de temática literaria y tarot en tapa dura. Publicada en junio de 2025, pertenece a la colección dedicada a Tolkien y está editada en castellano.",
+      "texto": "Integrada en la colección de Tolkien, esta tirada especial de Minotauro llegó en junio de 2025. Figura con 1 página en castellano, dato propio de un mazo o baraja.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "fecha_publicacion",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa dura resulta adecuada para conservar esta edición especial como parte de una colección temática. Su encuadernación aporta rigidez y protección exterior cuando se guarda o se manipula con frecuencia.",
+      "texto": "Tapa dura es el único formato disponible en el catálogo para esta edición de Minotauro en castellano. La ficha consigna Tapa dura · Minotauro y 1 página en el contador editorial, sin opción en tapa blanda ni digital. Conviene verificar este detalle del ISBN 9788445019771 antes de decidir si esperabas un libro de lectura corrida.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tarot El Señor de los Anillos (Biblioteca J. R. R. Tolkien) comparte colección, temática y la participación de Tomás Hijo, aunque su título delimita la referencia literaria a una obra concreta. Tarot La casa del dragón mantiene el vínculo con el tarot y el mismo autor, pero cambia el universo temático.",
+      "texto": "Comparado con Tarot El Señor de los Anillos (Biblioteca J. R. R. Tolkien), comparte la autoría visual de Tomás Hijo y la colección, pero se distingue por su enfoque como edición especial de Tarot Tolkien. Con Calendario Tolkien 2027 (Biblioteca J. R. R. Tolkien) coincide en el sello y el universo, aunque cambia el formato de baraja por un calendario.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788445013786",
-        "isbn-9788445019597"
+        "isbn-9788445021651",
+        "isbn-9788445013786"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04cfe413aaa7724c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6a75ccbad12bc719",
+  "origen": "gemini-web"
 }

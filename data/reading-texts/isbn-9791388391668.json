@@ -4,33 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marina y Doña Margarita se dirige a lectores interesados en las relaciones familiares, el envejecimiento y las responsabilidades asociadas al cuidado de una persona enferma. Su conflicto doméstico se distancia de las historias de aventuras o evasión.",
+      "texto": "Margarita olvida nombres, fechas y objetos, repite preguntas y se resiste a depender de sus hijas. Juan Antonio Hernández Mayor sigue a esa familia siete años después de la muerte de Rafael.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela contemporánea de temática familiar que aborda la pérdida progresiva de autonomía. El conflicto plantea cuestiones sobre los límites de los cuidados, la capacidad de decisión personal y las obligaciones que surgen entre familiares ante una enfermedad.",
+      "texto": "Nombres olvidados, fechas confundidas, objetos fuera de sitio y preguntas repetidas marcan el deterioro de Margarita. Sus hijas, unidas por una casa y por la muerte de Rafael siete años atrás, discuten cuánto pueden decidir por ella.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Marina y Doña Margarita reúne 228 páginas y permite distribuir la lectura en varias sesiones. Su presentación en papel facilita la lectura doméstica y el transporte habitual del ejemplar.",
+      "texto": "228 páginas en tapa blanda forman Marina y Doña Margarita, de Juan Antonio Hernández Mayor, en Editorial Cuadranta. Está fechado el 2026-11-03, en castellano y sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juntos hasta el final parte del diagnóstico de cáncer del padre de Alejandra. Marina y Doña Margarita comparte la enfermedad de un progenitor, pero se centra en los olvidos de Margarita y en cuánto pueden decidir sus hijas.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388049651"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3d566448308ddbfc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

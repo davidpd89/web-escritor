@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi Filosofía, de Davinia Padilla Falcón, encaja con quien busca un libro de autoayuda en castellano y de extensión media. Quien prefiera ficción o un tratado extenso encontrará aquí otro tipo de lectura.",
+      "texto": "Mi Filosofía, de Davinia Padilla Falcón, se presenta como autoayuda en 142 páginas. Quien busca una filosofía personal firmada por su autora encuentra aquí ese planteamiento breve.",
       "evidencias": [
         "titulo",
         "autores",
         "sinopsis_editorial",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para sus 142 páginas y para leerlo en casa o fuera. Esa edición en tapa blanda resulta práctica para llevarlo en el bolso o la mochila.",
+      "texto": "142 páginas en tapa blanda es la edición de Grupo Editorial Círculo Rojo para Mi Filosofía. No aparece otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amara, mensajera del tiempo, de Paulina Fabiola Salvan Peña, comparte editorial y zona de autoayuda con Mi Filosofía. Amar sin perderte, de Elisheba, pone el acento en amar, mientras Davinia Padilla Falcón titula su libro como filosofía propia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370670993",
+        "isbn-9791370609290"
       ]
     }
   ],

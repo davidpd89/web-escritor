@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ane Odriozola reúne dos títulos en Estuche El valle del hierro y Al subir la marea: Déjate arrastrar por la Euskadi más inquietante de Ane Odriozola para lectores adultos que buscan novela histórica y misterio. Quienes prefieran obras breves o no ficción ajena al suspenso no encajarán aquí.",
+      "texto": "La combinación de ficción histórica y misterio ambientada en Euskadi define Estuche El valle del hierro y Al subir la marea: Déjate arrastrar por la Euskadi más inquietante de Ane Odriozola. El conjunto reúne dos obras de Ane Odriozola bajo una misma presentación editorial, con el territorio vasco como referencia común.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de NdeNovela suma 904 páginas en formato estuche, pensada para quienes desean conservar el conjunto completo o hacer un regalo voluminoso. Por su peso y extensión, encaja mejor en lectura de sobremesa que en desplazamientos ligeros.",
+      "texto": "Las 904 páginas del estuche de El valle del hierro y Al subir la marea se presentan en tapa dura. NdeNovela publica esta edición conjunta en castellano, identificada con el ISBN 9788410140745, que corresponde al conjunto de las dos obras de Ane Odriozola.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al subir la marea: Edición limitada a precio especial (Colección Especial) permite comparar dos presentaciones editoriales de una misma obra de Ane Odriozola. La edición limitada pertenece a Colección Especial, mientras que Estuche El valle del hierro y Al subir la marea: Déjate arrastrar por la Euskadi más inquietante de Ane Odriozola corresponde a la publicación conjunta de NdeNovela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410140691"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "467c2b9a3571110b",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

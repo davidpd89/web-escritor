@@ -1,27 +1,47 @@
 {
   "id": "isbn-9791387694715",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ingmar Bergman centra el interés de Lucía Tello Díaz en estas 432 páginas sobre cine. Quien busca ficción o una lectura breve encontrará aquí un volumen extenso y centrado en un solo cineasta.",
+      "texto": "Ingmar Bergman: El cine de las cicatrices (Cine/Claqueta), de Lucía Tello Díaz, aborda el cine de Ingmar Bergman desde las cicatrices que nombra el subtítulo. Sílex Ediciones lo coloca en Cine/Claqueta y en Arte y diseño, con 432 páginas publicadas el 2026-02-11. Esa extensión lo diferencia de una semblanza breve: es un estudio amplio sobre un solo director.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "432 páginas piden lectura en mesa o sillón más que en trayectos cortos. La opción disponible es Tapa blanda, útil para subrayar y volver a pasajes concretos sin depender de pantalla.",
+      "texto": "432 páginas en tapa blanda de Sílex Ediciones, ISBN 9791387694715, forman el estudio de Lucía Tello Díaz sobre Ingmar Bergman. La edición en castellano del 2026-02-11 no anuncia Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "autores",
+        "titulo",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Denis Villeneuve: Dune y otras alquimias (Cine/Claqueta), de Juan Laborda Barceló, comparte Cine/Claqueta y un director en el título. Ingmar Bergman: El cine de las cicatrices (Cine/Claqueta) se centra en Bergman y las cicatrices, no en Dune.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388205873"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "230b35de609a4eb6",
+  "fuente_hash": "2b8d1b81e7f980f2",
   "origen": "meta-web"
 }

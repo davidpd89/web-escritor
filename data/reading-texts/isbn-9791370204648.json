@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de misterio que buscan una novela de extensión moderada dentro de la narrativa contemporánea. Sus 256 páginas permiten abordar una lectura de intriga sin dedicarle el tiempo que requiere una novela extensa, aunque su género encaja menos con quienes prefieren historias centradas en el romance.",
+      "texto": "Eduardo Trigo coloca una muerte y unos diamantes en el centro de Muerte entre diamantes (Tapa negra), publicado por Almuzara. Tapa negra identifica la línea editorial en la que aparece la novela. Quien busque crimen y un objeto valioso como reclamo principal tiene en el título la pista decisiva, con fecha editorial 2026-09-15.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 256 páginas para quienes prefieren seguir la intriga sobre papel. La versión Kindle permite ajustar el tamaño de letra, continuar la lectura desde dispositivos compatibles y llevar la novela sin ocupar espacio en el equipaje.",
+      "texto": "256 páginas alcanza el impreso en tapa blanda de Almuzara para Muerte entre diamantes (Tapa negra). También consta Kindle, con fecha editorial 2026-09-15 para la publicación. La elección queda entre ese volumen físico y la pantalla.",
       "evidencias": [
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alta tensión (Serie Negra), de Harlan Coben, comparte el terreno negro que también marca Tapa negra. Muerte entre diamantes (Tapa negra) anuncia desde el título muerte y diamantes como elementos centrales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410989931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fa5e277361d85d2d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

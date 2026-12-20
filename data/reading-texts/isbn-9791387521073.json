@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia arte y le interesan lo visual, lo social y lo legible en la obra artística. No es una lectura breve de divulgación general, porque reúne visiones misceláneas de varios autores y consta de 2580 páginas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda la obra artística desde tres ángulos que nombra el título: lo visual, lo social y lo legible. Lo hace con aportaciones de Felicia Puerta, Victoria Esgueva López, Rubén Tortosa Cuesta y otros autores, en la colección Lecturas historia del arte.",
+      "texto": "Felicia Puerta, Victoria Esgueva López y Rubén Tortosa Cuesta encabezan un conjunto de visiones sobre obra artística. Quien estudia historia del arte y lectura de imágenes tiene aquí un volumen colectivo.",
       "evidencias": [
         "titulo",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Lo visual, lo social y lo legible son los tres ejes nombrados para la obra artística. Lecturas historia del arte es la colección y Visiones misceláneas marca la pluralidad de enfoques.",
+      "evidencias": [
+        "titulo"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Abada Editores, pese a sumar 2580 páginas sobre lo visual, lo social y lo legible en la obra artística. Esa extensión lo hace más adecuado para leerlo apoyado en una mesa y consultar las aportaciones de sus varios autores por partes que para transportarlo a diario. No figura otro formato entre los disponibles, por lo que no hay alternativa ligera para pantalla o escucha.",
+      "texto": "Abada Editores publica Lo visual, lo social y lo legible en la obra artística en tapa blanda, con 2580 páginas. No consta Kindle ni audiolibro para este volumen de Lecturas historia del arte.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rondas Del Prado (Cátedra Museo del Prado) se vincula al Prado, mientras Lo visual, lo social y lo legible en la obra artística. Visiones misceláneas (Lecturas historia del arte) plantea ejes de lectura de la obra. Ambos tratan arte desde la escritura ensayística.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419008060"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "065579eb14b58cd5",
+  "fuente_hash": "f70f5b79cb9e44e5",
   "origen": "meta-web"
 }

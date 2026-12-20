@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791370274115",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quien necesita el contenido COM_A_3001_01. Preparación de los equipos. COM_C_002_3B dentro de formación en economía y empresa. No encaja con quien busca narrativa o ensayo divulgativo, porque es un manual de IC Editorial de 166 páginas.",
+      "texto": "COM_A_3001_01. Preparación de los equipos. COM_C_002_3B sirve a quien necesita un manual de formación vinculado a la gestión y preparación de equipos. Mª Teresa Porto Benítez estructura el contenido con una codificación propia de programa técnico. Sus 166 páginas en IC Editorial encajan con un estudio pautado.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda y en Kindle. La tapa blanda de 166 páginas funciona para tener el módulo a mano en el aula; el Kindle permite llevar ese mismo contenido en el móvil y buscar términos.",
+      "texto": "Entre los formatos disponibles figuran tapa blanda y Kindle para este título de 166 páginas. La edición impresa de IC Editorial lleva fecha del 2026-09-21 en castellano. Elegir Kindle cambia el soporte respecto al papel, sin alterar el número de páginas indicado en la ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Cooperar para Ganar: Manual de gestión de equipos: deja de estar en todo, de Francisco Palomino, comparte el eje de trabajar con equipos. Se separa por su enfoque codificado COM_A_3001_01. Preparación de los equipos. COM_C_002_3B, más pegado a un temario de formación que a un ensayo de gestión.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412388534"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79bc6176e6e452fc",
-  "origen": "meta-web"
+  "fuente_hash": "5bd0b1df7d55408d",
+  "origen": "gemini-web"
 }

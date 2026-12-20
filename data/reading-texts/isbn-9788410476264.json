@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de no ficción interesados en familia y crianza, ámbito en el que se sitúa Fruto: 88 (NoFicción), de Daniela Rea Gómez. Quien busque ficción o un manual con instrucciones cerradas encontrará una propuesta distinta, de tono ensayístico.",
+      "texto": "Daniela Rea Gómez escribe Fruto: 88 (NoFicción) para una lectura de no ficción vinculada a familia y crianza. Pepitas de calabaza lo coloca como número 88, con 288 páginas. La fecha 2026-03-25 y el título de una palabra, Fruto, marcan esta propuesta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 288 páginas en castellano en la edición de Pepitas de calabaza. Ese formato permite leerlo en papel, doblar esquinas o subrayar pasajes y prestarlo sin depender de una pantalla.",
+      "texto": "Fruto: 88 (NoFicción) se presenta en tapa blanda de Pepitas de calabaza, con 288 páginas. Daniela Rea Gómez firma esta edición en castellano fechada el 2026-03-25. El número 88 identifica el volumen dentro de NoFicción.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memorias de sobremesa: 93 (NoFicción) comparte colección y numeración cercana, aunque reúne a Manuel Vicent, Ángel S. Harguindey y Rafael Azcona. Comadres: El secreto era estar juntas (Imago Mundi) cambia de colección y pone el estar juntas en el subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410476653",
+        "isbn-9788423367146"
       ]
     }
   ],

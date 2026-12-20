@@ -4,33 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la figura histórica de Napoleón y en los testimonios sobre su vida en Santa Elena. Su estructura de diario responde a una búsqueda distinta de la de una biografía que abarque toda su trayectoria.",
+      "texto": "Napoleón en Santa Elena, durante dieciocho meses, es lo que registra Las Casas en el Volume 5. Quien busca cuanto dijo e hizo Napoleón en ese diario tiene 466 páginas de anotación continuada.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El diario recoge las palabras y actuaciones de Napoleón durante su estancia en Santa Elena. El enfoque biográfico se concentra en un periodo delimitado de su vida, con atención a lo que hizo y expresó durante aquel tiempo.",
+      "texto": "Santa Elena funciona como escenario cerrado donde Las Casas registra cuanto dijo e hizo Napoleón durante dieciocho meses. El Volume 5 mantiene ese diario como testimonio continuado, clasificado entre Biografías y memorias e Historia.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La versión en tapa blanda contiene 466 páginas en castellano. El ejemplar físico permite marcar pasajes del diario y distribuir la lectura en sesiones dedicadas a diferentes fragmentos.",
+      "texto": "466 páginas en tapa blanda forman el Volume 5 del Diario De La Isla De Santa Elena. Legare Street Press lo publica en castellano el 2023-07-18 y no consta tapa dura, Kindle ni audiolibro para Las Casas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vida De Napoleon Buonaparte, Emperador De Los Franceses: Precedida De Un Bosquejo Preliminar De La Revolucion Francesa sigue una vida completa desde un bosquejo preliminar, según Walter Scott. Las Casas, en cambio, anota dichos y hechos durante dieciocho meses en Santa Elena.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021238726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "968a4e5d4d84d0f4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

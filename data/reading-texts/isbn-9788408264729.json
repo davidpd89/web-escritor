@@ -1,26 +1,42 @@
 {
   "id": "isbn-9788408264729",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Colombia 5 (Guías de País Lonely Planet) encaja con quien prepara una estancia en Colombia y quiere una guía de país para organizarla. No encaja con quien busque literatura de viajes para leer sin planificar ruta.",
+      "texto": "Colombia 5 (Guías de País Lonely Planet) reúne a Alex Egerton, Brendan Sainsbury, Manuel Rueda y Laura Watilo Blake en torno a Colombia. Quien necesita una guía de país sobre Colombia tiene aquí la entrega 5 de Guías de País Lonely Planet, publicada por Geoplaneta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es práctica para consultar durante el desplazamiento y marcar páginas. Con 288 páginas, ocupa más que una guía de ciudad, pero sigue siendo transportable.",
+      "texto": "Geoplaneta edita Colombia 5 (Guías de País Lonely Planet) con 288 páginas en tapa blanda. No hay otro formato recogido para esta edición en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colombia 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) cubre el mismo país en la entrega siguiente. Colombia 5 (Guías de País Lonely Planet) corresponde a la anterior, con Alex Egerton y Brendan Sainsbury entre sus autores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408311751"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4f8a38975f864be",
+  "fuente_hash": "d5dbce2dccc650f9",
   "origen": "meta-web"
 }

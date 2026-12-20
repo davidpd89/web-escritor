@@ -1,30 +1,43 @@
 {
   "id": "isbn-9789709605907",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes y profesionales de las ciencias ambientales y de la vida que necesitan aplicar herramientas estadísticas mediante Excel. Su enfoque computacional encaja menos con quienes buscan divulgación científica general o una lectura exclusivamente teórica sobre estadística.",
+      "texto": "Estudiantes de ciencias ambientales y de la vida que trabajan con Excel encuentran aquí estadística aplicada desde una perspectiva computacional. Dr José Ángel Gaspar - Génico firma un manual de 201 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Ameaia publica este manual en tapa blanda, con 201 páginas en castellano. La cubierta flexible facilita su transporte entre el aula y el lugar de trabajo, mientras que el soporte impreso permite consultar el contenido junto al ordenador durante el uso de Excel.",
+      "texto": "201 páginas en tapa blanda recogen la estadística aplicada a ciencias ambientales y de la vida con Excel, de Dr José Ángel Gaspar - Génico. Editorial Ameaia lo publica en castellano el 5 de agosto de 2026 y no ofrece Kindle para este manual computacional.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estadística aplicada a las ciencias sociales. Ejercicios resueltos. (COLECCIÓN TEMÁTICA) se orienta a ciencias sociales y ejercicios. Este volumen se orienta a ciencias ambientales y de la vida con Excel.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436282733"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a1d81ebb700e0cf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d69da36fb828af44",
+  "origen": "meta-web"
 }

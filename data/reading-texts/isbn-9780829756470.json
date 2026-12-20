@@ -1,10 +1,10 @@
 {
   "id": "isbn-9780829756470",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca en religión y espiritualidad una lectura sobre matrimonio entendida como complementariedad. Complementos perfectos: Cómo diferencias divinamente diseñadas pueden fortalecer su matrimonio, de Walt Larimore MD y Barb Larimore, encaja con lectores interesados en ese enfoque; quien no busque un libro de religión y espiritualidad no encontrará aquí otra temática.",
+      "texto": "Matrimonios que abordan la vida en común desde una óptica de fe encuentran en este volumen de Walt Larimore MD y Barb Larimore una lectura centrada en las diferencias de pareja. El planteamiento parte de la espiritualidad cristiana para revisar roles y convivencia. Conviene a quienes buscan reflexión religiosa aplicada al vínculo conyugal.",
       "evidencias": [
         "titulo",
         "autores",
@@ -12,17 +12,41 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda. Con 256 páginas, la edición de Vida Publishers se maneja como libro de consulta en casa y se subraya sin dificultad; al ser tapa blanda ocupa poco y se transporta con facilidad.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Diferencias conyugales interpretadas como parte de un diseño espiritual vertebran los capítulos firmados por Walt Larimore MD y Barb Larimore. La obra se inscribe en la religión y espiritualidad con un tono orientativo sobre el fortalecimiento del matrimonio. Su marco conceptual prioriza la coherencia doctrinal frente al análisis sociológico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Vida Publishers edita este título en castellano con 256 páginas y encuadernación en tapa blanda, fechado el 2010-02-02. No figuran variantes en Kindle ni en audiolibro dentro de los formatos disponibles. La elección queda acotada a ese ejemplar impreso.",
+      "evidencias": [
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Castidad: Qué es, cómo se vive, cómo nos sana: 48 (Nueva Alianza minor), de Giuseppe Forlai coincide en el terreno moral y espiritual, aunque trata la continencia y no la dinámica cotidiana del matrimonio. A la mesa con Jesús | Softcover | At the Table with Jesus: 66 días para acercarte a Cristo y fortalecer tu fe, de Louie Giglio propone un recorrido devocional diario sin el eje de pareja.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9780829771541",
+        "isbn-9788430122868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f809be3938303eda",
-  "origen": "meta-web"
+  "fuente_hash": "f77f99f424b4c47d",
+  "origen": "gemini-web"
 }

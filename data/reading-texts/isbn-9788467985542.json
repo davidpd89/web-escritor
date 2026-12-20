@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue cómic histórico de naufragios y con lectores de misterio que aceptan relato gráfico en tapa dura. No encaja con quien espera novela solo de texto o con público infantil por el contexto de violencia que sugiere el título.",
+      "texto": "La isla roja es la Segunda parte de los náufragos del yakarta, de Xavier Dorison y Thimothee Montaigne. Norma Editorial lo sitúa en cómic y novela gráfica y misterio, con 144 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "formato_edicion"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa dura, con 144 páginas de Norma Editorial que preserva el dibujo a doble página y el color de Xavier Dorison y Thimothee Montaigne. Ese acabado de 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja protege el lomo en estantería, luce como regalo para coleccionistas de cómic y aguanta relecturas sin doblar puntas.",
+      "texto": "144 páginas en tapa dura corresponden a 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja. Norma Editorial fecha en 2026-10-02 esta presentación en castellano de Xavier Dorison y Thimothee Montaigne. El ISBN 9788467985542 identifica la Segunda parte.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo) precede a La isla roja con los mismos Xavier Dorison y Thimothee Montaigne. Neun 04: 4, de Tsutomu Takahashi, aporta una serie numerada distinta.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467981971",
+        "isbn-9788467941814"
       ]
     }
   ],

@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de narrativa contemporánea que quieren una novela de Carlos Frontera de 288 páginas. El título lo identifica como el n.º 2 de Catálogo a ciegas, así que no encaja igual con quien busca un título suelto sin numeración.",
+      "texto": "Un mal menor: 2 (Catálogo a ciegas), de Carlos Frontera, pertenece a la narrativa contemporánea. El título introduce la idea de un mal menor como referencia temática y lo identifica como el n.º 2 de Catálogo a ciegas. Editorial Barrett publica esta obra en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El único formato disponible de Un mal menor: 2 (Catálogo a ciegas) es la tapa blanda de Editorial Barrett, con 288 páginas en castellano. Es una extensión media para leer en casa o llevar en la mochila sin el peso de una tapa dura, y el papel facilita prestar el ejemplar o volver a una página marcada. Quien prefiera leer en el móvil o escuchar el texto tendrá que contar con esta edición impresa.",
+      "texto": "Editorial Barrett publica Un mal menor: 2 (Catálogo a ciegas) en tapa blanda, con 288 páginas en castellano. La edición de Carlos Frontera lleva el ISBN 9788418690754 y está fechada el 2026-03-25. El formato disponible corresponde al volumen impreso en tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A veinte años, Luz: 582 (Nuevos Tiempos), de Elsa Osorio, comparte con Un mal menor: 2 (Catálogo a ciegas) su vinculación con la narrativa. La diferencia está en los motivos expresados por sus títulos: Elsa Osorio introduce una referencia temporal y a Luz, mientras que Carlos Frontera plantea la noción de un mal menor. Ambas obras incorporan una numeración editorial identificada en sus respectivos títulos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "362ca2a40f965319",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía y aventuras en formato cómic, con una entrega de 192 páginas que se lee por episodios. Quien prefiera novela sin viñetas o historias cerradas en un solo tomo encontrará aquí el inicio de una serie.",
+      "texto": "Albus cambia el mundo vol.1, de Akihisa Maki y Miki Yatsubo, abre con vol.1 la historia de Albus. Quien empieza la serie en viñetas tiene aquí el primer volumen señalado, de 192 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 192 páginas en la mochila y leer en cualquier parte. La edición de Milky Way Ediciones se maneja con comodidad en lecturas por entregas y en relecturas sueltas.",
+      "texto": "192 páginas en tapa blanda abren Albus cambia el mundo vol.1, de Akihisa Maki y Miki Yatsubo. Milky Way Ediciones lo publica en castellano el 29 de abril de 2026 con ISBN 9791388055478. Ese primer volumen no se ofrece en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Albus cambia el mundo vol.2 sigue al vol.1 con Akihisa Maki y Miki Yatsubo, en continuidad directa. Drifting dragons, vol. 21 llega a un volumen avanzado de otra serie, frente al arranque de Albus cambia el mundo vol.1.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055683",
+        "isbn-9791388495137"
       ]
     }
   ],

@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca episodios del pasado marítimo onubense en un recorrido amplio que llega hasta la II Guerra Mundial. Quien prefiera una historia general sin foco provincial ni anexo de naufragios encontrará el planteamiento demasiado concreto.",
+      "texto": "Quienes buscan el pasado náutico de Huelva, desde tiempos prehistóricos hasta la II Guerra Mundial, encuentran aquí el enfoque de Paco Muñoz. La obra reparte su contenido en dieciséis capítulos, tres apartados especiales y un anexo sobre pecios.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Ordena el pasado marítimo provincial en dieciséis capítulos más tres especiales. Paco Muñoz trabaja con documentos, testimonios de especialistas y visitas sobre el terreno, y añade al final una relación de naufragios históricos de la costa de Huelva.",
-      "evidencias": [
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Editorial Niebla, ligera para llevar sus 178 páginas y volver sobre capítulos concretos. Ese uso encaja con consultar el anexo de naufragios y releer episodios sueltos de los dieciséis capítulos y los tres especiales sin cargar un volumen rígido. Para regalarlo o guardarlo como referencia local, conviene protegerlo más que un libro de lectura seguida.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen traza episodios del litoral onubense y reúne un repertorio documental de embarcaciones hundidas. Su método cruza archivos, testimonios de expertos y salidas de campo con pulso periodístico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Niebla publica Huelva sumergida en tapa blanda con 178 páginas en castellano. No constan otras ediciones en este catálogo, con fecha de lanzamiento del 25 de septiembre de 2026.",
+      "evidencias": [
+        "titulo",
         "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Operación París: La historia jamás contada de Hipercor, el atentado que conmocionó a España (NO FICCIÓN NARRATIVA), centrado en un suceso puntual, Huelva sumergida abarca varios siglos de memoria marítima local. Con Alhambra Negra (Poe) comparte el anclaje en enclaves andaluces, pero prescinde del giro gótico o literario de ficción.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411005814",
+        "isbn-9791387811730"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a25bc511ff015681",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

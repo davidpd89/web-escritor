@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano firmada por Sol Acín, reunida en un solo volumen de 232 páginas. Quien espera narrativa o ensayo extenso no lo encontrará aquí, porque la edición de Ediciones Torremozas se incluye en poesía.",
+      "texto": "La obra poética reunida de Sol Acín conforma La sombra y el silencio: Poesía reunida. Resulta adecuada para lectores interesados en recorrer en un solo volumen la trayectoria lírica de la autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 232 páginas, para La sombra y el silencio: Poesía reunida de Sol Acín en edición de Ediciones Torremozas. Ese formato de tapa blanda permite llevar las 232 páginas en el bolso, subrayar versos y volver a poemas concretos sin depender de pantalla ni de batería.",
+      "texto": "Ediciones Torremozas ofrece La sombra y el silencio: Poesía reunida únicamente en tapa blanda según los formatos disponibles. El tomo suma 232 páginas en castellano y consta con fecha del 2026-10-27.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "numero_paginas",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En silencio, un cuerpo en guerra comparte con La sombra y el silencio: Poesía reunida el peso del silencio en la escritura poética, aunque se articula como un poemario centrado en la experiencia bélica. Irremediablemente (SIN COLECCION) ofrece otra voz poética en español, sin el carácter de recopilación reunida de la edición de Sol Acín.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399177541",
+        "isbn-9788478399116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "06106a702fe8abe0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

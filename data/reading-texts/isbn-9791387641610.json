@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stanisław Lem firma El regreso: Tiempo no perdido 3, y el título lo identifica como el n.º 3, dato clave antes de empezar sus 352 páginas. Quien quiera un volumen único y breve, sin continuidad previa, tiene aquí una exigencia distinta.",
+      "texto": "Stanisław Lem aparece aquí con El regreso: Tiempo no perdido 3, donde el título lo identifica como el n.º 3 de Tiempo no perdido. Conviene tener presente ese lugar en la serie antes de empezar por este volumen de Impedimenta.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "352 páginas pesan menos en Kindle para leer en el móvil o viajar. Impedimenta también ofrece tapa blanda para quien prefiera papel y subrayado.",
+      "texto": "Impedimenta suma Kindle a la tapa blanda de 352 páginas de El regreso: Tiempo no perdido 3. La elección queda entre el volumen impreso de Stanisław Lem y su versión digital, sin audiolibro en la lista.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La fuga: El regreso de miss Austen (Narrativa), de Gill Hornby, comparte la palabra regreso con El regreso: Tiempo no perdido 3, pero nombra a miss Austen en el título. A donde te lleve el tiempo / Wherever Time Takes You, de Ana Lilia Cepeda, también pone el tiempo en primer plano, sin indicar un número de serie como el 3 de Stanisław Lem.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410481244",
+        "isbn-9786073862240"
       ]
     }
   ],

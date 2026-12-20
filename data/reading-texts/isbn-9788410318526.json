@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de los personajes revoltosos, las situaciones disparatadas y los cuentos navideños. Las rimas y los chistes visuales favorecen la lectura compartida, mientras que su planteamiento se aleja de las historias navideñas solemnes o contemplativas.",
+      "texto": "Un elfo navideño caótico que intenta ayudar a Papá Noel marca el tono de Cacahuete, el elfo pedorrete (Libros ilustrados), pensado para lectura infantil compartida. Rafael Ordóñez articula la trama en torno a renos despistados y líos de reparto más que en un relato largo.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La edición de Penguin Kids presenta un álbum ilustrado de 48 páginas en castellano y tapa dura. El texto rimado de Rafael Ordóñez se acompaña de imágenes a color realizadas por Ariadna Reyes, cuyos detalles incorporan situaciones cómicas que complementan la narración.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion",
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite compartir las 48 páginas durante la lectura familiar y observar juntos los chistes presentes en las ilustraciones. Kindle facilita llevar el cuento en un dispositivo electrónico, especialmente si dispone de una pantalla en color que permita apreciar el trabajo gráfico.",
+      "modulo": "esta_edicion",
+      "texto": "Penguin Kids publica este álbum de 48 páginas en tapa dura con ilustraciones a todo color de Ariadna Reyes y rimas orientadas a la lectura en voz alta. La edición reúne gags visuales y escenas breves centradas en los líos de reparto del elfo Cacahuete.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formato_edicion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Entre Tapa dura y Kindle, la edición de 48 páginas de Penguin Kids ofrece en formato físico el apoyo directo de la encuadernación rígida para las láminas. Kindle mantiene el mismo texto y las ilustraciones de Ariadna Reyes sin el volumen de imprenta.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Dónde están los calzoncillos de Papá Noel: Un cuento de Navidad interactivo y lleno de humor. ¡Encuentra los calzoncillos de Papá Noel! Para niños y niñas a partir de 3 años. coincide en el humor navideño disparatado, pero se apoya en la búsqueda interactiva en lugar de las rimas de Rafael Ordóñez. Respecto a Superpatata 11 - El secuestro de Papá Noel, ambos cruzan Navidad y comedia, aunque este título funciona como álbum ilustrado unitario y no como entrega numerada.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387948221",
+        "isbn-9788448874940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3d26c75adf4bb929",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

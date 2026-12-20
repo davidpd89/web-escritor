@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diccionario de la Real Academia del Perreo / The Royal Academy of Perreo Dictionary encaja con lectores adultos interesados en el perreo y en las obras de consulta relacionadas con la cultura musical. Su planteamiento de diccionario lo diferencia de una biografía de artistas o de un ensayo histórico sobre la música.",
+      "texto": "El Aletz y Alejandro Carrillo plantean una obra de consulta centrada en el vocabulario y la cultura del perreo, pensada para quienes buscan definiciones y referencias de este ámbito. Su formato de diccionario encaja con lecturas puntuales de consulta más que con un desarrollo lineal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 320 páginas para consultar y conservar junto a otros libros de referencia. Es el formato publicado por Penguin Random House Grupo Editorial para Diccionario de la Real Academia del Perreo / The Royal Academy of Perreo Dictionary, de El Aletz y Alejandro Carrillo.",
+      "texto": "Penguin Random House Grupo Editorial edita Diccionario de la Real Academia del Perreo / The Royal Academy of Perreo Dictionary en tapa blanda de 320 páginas y también en Kindle. El salto de páginas en papel a versión digital modifica la navegación por entradas, sin alterar las 320 páginas de base.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Diccionario Sabina: 37, de Pablo L.T. Noval, comparte el enfoque léxico sobre un referente cultural, pero traslada el foco desde el cancionero hacia el perreo. En contraste con Combinaciones De Color: Un manual con más de 2.500 ejemplos de esquemas cromáticos, de Naomi Kuno, prioriza términos y definiciones frente a muestrarios visuales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387745646",
+        "isbn-9788425236754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c772f71a48ba6976",
-  "origen": "chatgpt-web"
+  "fuente_hash": "39d8c6043c845b6f",
+  "origen": "gemini-web"
 }

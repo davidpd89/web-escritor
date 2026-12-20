@@ -1,28 +1,47 @@
 {
   "id": "isbn-9781971710556",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien gestiona una organización y busca un marco que una innovación, finanzas, liderazgo, marketing y digitalización. No encaja con quien busque una novela o una introducción ligera a la empresa, porque el texto propone una metodología para aplicar en la cadena de suministro.",
+      "texto": "Gestionar la cadena de suministro con el Modelo Estratégico de Negocio Integral (MENI) es la propuesta de Dr Guillermo Benítez López. Se dirige a organizaciones que buscan unir innovación y digitalización en un entorno global.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "MENI unifica innovación, gestión financiera sostenible, liderazgo cultural, marketing estratégico y digitalización. Esa metodología se presenta frente a planes aislados en un contexto de volatilidad y transformación digital.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 190 páginas. Ese formato resulta manejable para consultarla en el trabajo y para subrayar el modelo mientras se aplica a la cadena de suministro.",
+      "texto": "Editorial Musa publica 190 páginas en tapa blanda. Es el único formato recogido para Innovación y competitividad en la empresa.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(FCOI05) Gestión y apoyo a la transformación digital en la empresa, de María José Rivas, se centra en la transformación digital. Este libro la integra en MENI junto a finanzas, liderazgo cultural y marketing estratégico.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334696"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fce044dcbf6e823d",
+  "fuente_hash": "61cbc4d3cbb3beb3",
   "origen": "meta-web"
 }

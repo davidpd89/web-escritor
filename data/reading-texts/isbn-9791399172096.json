@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores que buscan una obra poética de autoría individual y disfrutan de la lectura literaria centrada en el lenguaje. Por su género, responde a una expectativa distinta de la de quienes buscan una novela con una trama continuada.",
+      "texto": "La Sibila da título al poemario de Amparo Ruiz Luján, número 19 de Literaia 2. Quien sigue esa colección o busca poesía articulada alrededor de una figura oracular encuentra aquí su referencia central.",
       "evidencias": [
-        "autores",
-        "categorias"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 132 páginas y permite alternar la lectura continuada con consultas puntuales. El soporte físico facilita marcar pasajes, realizar anotaciones y regresar a determinados textos durante la relectura.",
+      "texto": "132 páginas componen el volumen en tapa blanda de Almud Ediciones de Castilla-la Mancha. El sueño de la Sibila no aparece en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la deriva (Eria), de Bartolomé Ferrando, ofrece otro poemario breve de colección frente a El sueño de la Sibila. Ruiz Luján concentra el título en la Sibila y en Literaia 2; Ferrando lo desplaza hacia la deriva y la serie Eria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d54c7f1e8e01c6a2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

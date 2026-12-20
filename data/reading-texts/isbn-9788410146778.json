@@ -1,31 +1,37 @@
 {
   "id": "isbn-9788410146778",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores en formación sanitaria interesados en la estabilización del neonato crítico antes del traslado interhospitalario. Quien busque lectura general sobre recién nacidos, sin enfoque de traslado, no encontrará aquí ese planteamiento.",
+      "texto": "La estabilización del neonato crítico antes del traslado interhospitalario constituye el eje de la obra de Cristina Casero Valero. Sus 82 páginas responden a necesidades técnicas de equipos y alumnado del ámbito sanitario.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 82 páginas, un formato ligero para consultar y transportar durante la formación. Es la única opción disponible para este libro, pensada para una lectura breve y directa.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autora, Cristina Casero Valero, y enfoque de enfermería con El Papel de la Enfermería en el Manejo del Dolor en el Niño Hospitalizado: Estrategias y Enfoques Multidisciplinarios. Este libro se centra en el neonato crítico antes del traslado, mientras que el otro aborda el dolor en el niño hospitalizado.",
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda articula la edición en castellano de Estabilizacion del neonato critico enates del traslado interhospitalario, con 82 páginas firmadas por Cristina Casero Valero. Publicada por European School Health Education SL el 2026-09-24 bajo el ISBN 9788410146778, concentra el material en un ejemplar físico de extensión contenida. Quienes busquen este lanzamiento en el catálogo cuentan únicamente con esa encuadernación impresa.",
       "evidencias": [
+        "formatos_disponibles",
+        "idioma",
         "titulo",
+        "numero_paginas",
         "autores",
-        "afines_catalogo"
+        "edicion",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con El Papel de la Enfermería en el Manejo del Dolor en el Niño Hospitalizado: Estrategias y Enfoques Multidisciplinarios., de Cristina Casero Valero, este texto prioriza la fase previa al traslado del neonato crítico en lugar del control del dolor hospitalario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791387932787"
@@ -34,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3307b9bfe75c716",
-  "origen": "meta-web"
+  "fuente_hash": "cfdad9794469f850",
+  "origen": "gemini-web"
 }

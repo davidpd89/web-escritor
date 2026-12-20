@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788425236174",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas interesadas en aprender a dibujar plantas mediante la observación de sus formas. Su finalidad es desarrollar habilidades de representación artística, frente a los intereses de quienes buscan instrucciones de jardinería o cultivo.",
+      "texto": "Observar primero y representar después el mundo vegetal es el aprendizaje que Alba Azaola Santos anuncia en Ilustración botánica: Un manual para aprender a observar y representar el mundo vegetal. Con 128 páginas en Editorial GG y materias de arte y diseño, tiempo libre y ciencia, encaja con quien dibuja plantas y busca método, no solo láminas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura, con 128 páginas, permite mantener el manual cerca de los materiales de dibujo y consultarlo durante la práctica. La edición Kindle facilita llevar el contenido en un dispositivo electrónico para realizar consultas fuera del espacio habitual de trabajo.",
+      "texto": "Editorial GG publica Ilustración botánica, de Alba Azaola Santos, en tapa dura con 128 páginas y también en Kindle. El manual del mundo vegetal se puede consultar en ese volumen rígido impreso o en la versión Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dibujar flores: Un manual paso a paso, de Chloe Wilson, también es manual de dibujo vegetal. Alba Azaola Santos amplía al mundo vegetal y a observarlo, frente al paso a paso de flores de Chloe Wilson.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425235740"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f21c84fa776f68c7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1944b13a4c0e3a93",
+  "origen": "meta-web"
 }

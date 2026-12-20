@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia y en la producción bibliográfica de Felipe Pigna. Sus 512 páginas requieren mayor disponibilidad de tiempo que una introducción histórica breve, por lo que responde menos a quienes buscan una consulta rápida o una lectura de ficción.",
+      "texto": "Felipe Pigna firma 76, una obra histórica de 512 páginas editada por Editorial Planeta el 2026-10-21. Su extensión extensa y el año marcado en el título apuntan a quienes buscan un desarrollo amplio de ese periodo.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 512 páginas de 76 en papel, subrayar pasajes y colocar marcadores entre las páginas. La edición Kindle evita transportar un volumen de esa extensión y permite ajustar el tamaño de letra, localizar términos y recuperar anotaciones digitales.",
+      "texto": "Quinientas doce páginas reúne la edición impresa de 76 bajo el sello Editorial Planeta, disponible tanto en tapa blanda como en Kindle. El ISBN 9788408329695 identifica el lanzamiento fechado el 2026-10-21.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conspiración en Londres, también de Felipe Pigna, comparte autoría con 76, aunque esta última fija su volumen en 512 páginas con Editorial Planeta. Respecto a Clásicos Sin Filtros: El Impacto del Mundo Antiguo / Talking Classics: The Shock of the Old, de Mary Beard, el título de Pigna acota su foco en la cifra 76.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408329688",
+        "isbn-9786076393055"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "39a149aea8443725",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

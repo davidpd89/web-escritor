@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788412348873",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca respuestas breves sobre dilemas cotidianos del sendero espiritual y sigue la línea de Religión y espiritualidad. La obra de Asha Nayaswami, con 248 páginas, pide interés por ese enfoque. No encaja si busca ficción o un manual técnico ajeno a esa temática.",
+      "texto": "Asha Nayaswami organiza el libro como respuestas directas a dudas habituales del camino espiritual. Resulta adecuado para lectores que prefieren consultas puntuales y reflexiones breves en lugar de un tratado sistemático. El tono parte de situaciones cotidianas vinculadas a la práctica interior.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 248 páginas de Ananda. Ese formato se abre bien para subrayar y llevar en la mochila. No hay edición en tapa dura, Kindle ni audiolibro en lo listado.",
+      "texto": "Ananda publica esta edición en tapa blanda con 248 páginas en castellano. La ficha recoge únicamente este formato, de modo que la lectura se articula en un libro de consulta de tamaño medio. Su fecha de publicación figura como 2026-11-10.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo ser sano y vital se aproxima por su raíz espiritual en el catálogo, pero Pregúntale a Asha. Respuestas sinceras a los dilemas cotidianos del sendero espiritual adopta el formato de pregunta y respuesta sobre situaciones diarias. El segundo nacimiento. Amor. Sabiduría. Verdad ofrece un desarrollo más doctrinal frente al carácter consultivo de esta obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412348866",
+        "isbn-9788410379954"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25fb8a2a692744d1",
-  "origen": "meta-web"
+  "fuente_hash": "634f6f23c885d6c2",
+  "origen": "gemini-web"
 }

@@ -1,29 +1,45 @@
 {
   "id": "isbn-9781021231864",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enfermedades Del Ganado Vacuno..., de Luis Saiz, encaja con quien consulta historia y ciencia sobre enfermedades del ganado vacuno. Sus 184 páginas no encajan con quien busque un manual veterinario actual para la práctica clínica.",
+      "texto": "Luis Saiz dedica Enfermedades Del Ganado Vacuno... a las enfermedades del ganado vacuno en 184 páginas. Es un manual adulto y veterinario por su asunto, centrado en ese tipo de ganado y no en enfermedades humanas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 184 páginas forman un volumen manejable para la consulta puntual. Es la única opción disponible, por lo que no hay que decidir entre tapa dura, Kindle o audiolibro.",
+      "texto": "Enfermedades Del Ganado Vacuno..., de Luis Saiz, tiene 184 páginas en tapa blanda. Legare Street Press lo publicó el 2023-07-18 en castellano y es el único formato disponible.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tratado De Las Enfermedades Epidémicas, Pútridas, Malignas, Contagiosas Y Pestilentes. [historia De La Peste..., de Antonio Lavedan, aborda enfermedades epidémicas. Aquí el paciente anunciado es el ganado vacuno, frente a Compendio De Geologia, dedicado a la geología.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021298669",
+        "isbn-9781021229861"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e708fb50eba6b1a",
+  "fuente_hash": "6553975367b66c03",
   "origen": "meta-web"
 }

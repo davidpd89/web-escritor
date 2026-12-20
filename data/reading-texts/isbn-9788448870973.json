@@ -4,15 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños que disfrutan buscando personajes y resolviendo retos de observación, especialmente si conocen a Bluey y Bingo. Encaja menos con quienes prefieren escuchar un cuento seguido en lugar de participar activamente en la lectura.",
+      "texto": "Bluey y Bingo son los dos objetivos de búsqueda en ¿Dónde están Bluey y Bingo?, libro juguete de Pequeños curiosos. Tiene 32 páginas, edición de Beascoa del 5 de junio de 2025 y un planteamiento de busca y encuentra anunciado en el subtítulo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La actividad consiste en localizar a Bluey y Bingo mediante la observación de las páginas. El niño puede realizar la búsqueda por su cuenta o compartirla con un adulto que le ayude a identificar a los personajes.",
+      "texto": "Localizar a Bluey y a Bingo es la actividad que propone ¿Dónde están Bluey y Bingo? como busca y encuentra de Pequeños curiosos. La búsqueda se despliega en 32 páginas de libro juguete, con dos personajes nombrados en vez de uno.",
       "evidencias": [
         "titulo",
         "numero_paginas"
@@ -20,22 +23,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una cubierta rígida para un libro de actividades de 32 páginas. Este formato facilita las consultas repetidas y la manipulación durante las sesiones de juego compartido.",
+      "texto": "32 páginas en tapa dura componen la edición de Beascoa de ¿Dónde están Bluey y Bingo? Es el único formato disponible, así que este busca y encuentra de Pequeños curiosos se ofrece solo impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte personajes y componente lúdico con Bluey. Libro juguete - Hospital. Libro de cartón con figuras extraíbles para jugar (Pequeñas manitas). Mientras aquel propone representar situaciones hospitalarias mediante figuras manipulables, este libro centra la participación infantil en la búsqueda visual.",
+      "texto": "Bluey. Libro juguete - ¿Dónde está Bluey?: Busca y encuentra (Pequeños curiosos) comparte el busca y encuentra, pero nombra solo a Bluey. Bluey. Libro juguete - Hospital. Libro de cartón con figuras extraíbles para jugar (Pequeñas manitas) se diferencia por las figuras extraíbles que anuncia.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788448874292",
+        "isbn-9788448867492",
         "isbn-9788448870355",
         "isbn-9788448870812",
         "isbn-9788448872823"
@@ -44,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4debb6bba6b9c753",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d820281ae290c500",
+  "origen": "meta-web"
 }

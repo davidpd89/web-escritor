@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Filosofía curiosos por la relación con los perros y con quien lee ensayo ligero sobre vida cotidiana. No encaja con quien espera manual de adiestramiento o novela, porque La felicidad de los perros: Filosofía canina para disfrutar de la vida (Ciencias Humanas y Sociales) de Mark Rowlands es filosofía en 320 páginas.",
+      "texto": "La felicidad contemplada desde la perspectiva de los perros es el punto de partida de La felicidad de los perros: Filosofía canina para disfrutar de la vida (Ciencias Humanas y Sociales). Mark Rowlands relaciona la filosofía con la manera de disfrutar de la vida, tomando el comportamiento canino como referencia para la reflexión.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda como libro de bolsillo de Booket, con 320 páginas fáciles de llevar. El bolsillo aguanta bien la relectura y el subrayado, sin necesidad de tapa dura.",
+      "texto": "Booket publica La felicidad de los perros: Filosofía canina para disfrutar de la vida (Ciencias Humanas y Sociales) como libro de bolsillo en tapa blanda. Esta edición de Mark Rowlands tiene 320 páginas en castellano y corresponde al ISBN 9788432251320.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "formato_edicion",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ser un estoico: Guía práctica para vivir bien cada día (Ciencias Humanas y Sociales), de William Mulligan, comparte con La felicidad de los perros: Filosofía canina para disfrutar de la vida (Ciencias Humanas y Sociales) la aplicación de la filosofía a la vida cotidiana. William Mulligan parte del estoicismo y su práctica diaria; Mark Rowlands utiliza a los perros como referencia para pensar sobre la felicidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408322191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bba92a605623fd99",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

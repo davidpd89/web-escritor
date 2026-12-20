@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de El Pequeño libro de Ética: Una introducción a sus principios, teorías y grandes preguntas de Peter Salmon que buscan Filosofía explicada de forma breve y directa. No encaja con quien quiere una novela histórica larga o un manual profesional extenso, porque consta de 128 páginas de introducción.",
+      "texto": "Peter Salmon plantea una introducción a los principios, teorías y grandes preguntas de la ética en El Pequeño libro de Ética. Sus 128 páginas lo sitúan como una primera aproximación breve, no como un tratado extenso sobre una sola teoría.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, las 128 páginas de El Pequeño libro de Ética: Una introducción a sus principios, teorías y grandes preguntas de Peter Salmon resisten bien la relectura y quedan bien como regalo de NUU. En Kindle, el mismo texto viaja entero en el móvil para consultar principios y teorías en cualquier momento.",
+      "texto": "Con ISBN 9791388177071, NUU registra El Pequeño libro de Ética en tapa dura y en Kindle, sin audiolibro. El ejemplar impreso tiene 128 páginas y fecha editorial 2026-10-14. Peter Salmon queda así en una edición breve en papel o en su versión digital en castellano.",
       "evidencias": [
+        "isbn13",
+        "editorial",
         "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ética de la inteligencia artificial (Biblioteca de Filosofía): Principios, Retos Y Oportunidades, de Luciano Floridi, comparte el terreno de la ética, pero lo aplica a la inteligencia artificial. El Pequeño libro de Ética, en cambio, se presenta como introducción general a principios, teorías y grandes preguntas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425450655"
       ]
     }
   ],

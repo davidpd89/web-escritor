@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia del Siglo XX interesados en el ejército de Franco en la Guerra Civil. Sus 666 páginas lo alejan de quien busca una síntesis breve o una novela sobre ese periodo.",
+      "texto": "El ejército de Franco durante la Guerra Civil centra el estudio de Miguel Alonso Ibarra. Sus 666 páginas apuntan a una lectura histórica extensa sobre ese ejército concreto, dentro de Cruzados sin gloria: El ejército de Franco en la Guerra Civil (HISTORIA).",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 666 páginas de Editorial Pasado y Presente. Es un volumen para mesa y consulta pausada; para llevarlo a diario resulta pesado frente a formatos digitales.",
+      "texto": "Editorial Pasado y Presente publica Cruzados sin gloria: El ejército de Franco en la Guerra Civil (HISTORIA) en tapa blanda. Son 666 páginas en esa única presentación recogida entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La guerra civil española: Una historia global, centrada por su título en una visión global, Cruzados sin gloria: El ejército de Franco en la Guerra Civil (HISTORIA) se concentra en el ejército de Franco. También se distingue de La guerra degenerada: Violencia y resistencias en la españa de posguerra (Historia), orientada a la posguerra según su título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387605803",
+        "isbn-9788412899566"
       ]
     }
   ],

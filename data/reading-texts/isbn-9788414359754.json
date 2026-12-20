@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las historias clásicas adaptadas al público infantil son el centro de este libro de Estel Baldó Caba, Maria Soliva Garriga y Rosa Gil Juan. Sus 112 páginas se orientan a quienes empiezan a leer relatos tradicionales; quien busque novelas juveniles extensas o versiones íntegras de los clásicos encontrará una propuesta de lectura diferente.",
+      "texto": "Estel Baldó Caba, Maria Soliva Garriga y Rosa Gil Juan reúnen historias de siempre pensadas para empezar a leer. Anaya Infantil y Juvenil lo presenta dentro de LITERATURA INFANTIL - Libros-Regalo, con 112 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 112 páginas pueden leerse en tapa dura o en Kindle. La tapa dura de Anaya Infantil y Juvenil ofrece un ejemplar físico para conservar o regalar, mientras que Kindle permite llevar el contenido en un lector electrónico o dispositivo compatible. Ambas opciones corresponden a una obra infantil dedicada a las historias clásicas.",
+      "texto": "112 páginas tiene el volumen de Anaya Infantil y Juvenil en tapa dura. Kindle figura como segunda opción para Clásicos a medida. Para empezar a leer las historias de siempre (LITERATURA INFANTIL - Libros-Regalo).",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Libro Secreto de las Sirenas (LITERATURA INFANTIL - Libros-Regalo), de Magela Ronda, comparte el marco de libro-regalo infantil. Clásicos a medida. Para empezar a leer las historias de siempre (LITERATURA INFANTIL - Libros-Regalo) se centra en historias de siempre, mientras que aquel título nombra a las sirenas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414359846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2cd1282cf3123e28",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

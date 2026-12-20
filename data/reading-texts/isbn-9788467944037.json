@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788467944037",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ninja: Mejora tu juego. Mi guía definitiva para ser un buen gamer (SIN COLECCION), de Tyler Blevins, encaja con jugadores que quieren mejorar su juego con consejos de Tyler Blevins. Quien busque una biografía o una historia del autor no encontrará aquí ese contenido.",
+      "texto": "Mejora tu juego y Mi guía definitiva para ser un buen gamer definen el enfoque de Ninja, de Tyler Blevins. Norma Editorial lo incluye en cómic y novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 160 páginas, un formato ligero para consultar mientras se juega o repasar entre partidas. Es la única presentación disponible, así que no hay que elegir entre formatos.",
+      "texto": "160 páginas reúne Norma Editorial en la entrega del 2021-03-26. Ninja: Mejora tu juego. Mi guía definitiva para ser un buen gamer (SIN COLECCION) consta en tapa blanda.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Astropicio y los gnomos del espacio: El libro para pintar se anuncia como libro para pintar. Ninja: Mejora tu juego. Mi guía definitiva para ser un buen gamer (SIN COLECCION) se anuncia en cambio como guía para ser un buen gamer.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409962143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6caf1b0021645659",
+  "fuente_hash": "709e54d01939cab5",
   "origen": "meta-web"
 }

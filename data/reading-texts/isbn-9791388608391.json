@@ -1,31 +1,45 @@
 {
   "id": "isbn-9791388608391",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara clase de reacciones químicas para 2º de ESO y necesita una propuesta didáctica breve de 40 páginas. No encaja con quien busca manual extenso de química general, porque es una unidad enfocada a secundaria.",
+      "texto": "Estela García Calzado diseña Descubriendo las reacciones químicas: una propuesta didáctica para 2º de ESO como material docente centrado en ese curso. Encaja con profesorado o responsables de refuerzo que necesiten un planteamiento acotado de 40 páginas. Su propósito es didáctico y escolar, no un tratado enciclopédico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Descubriendo las reacciones químicas: una propuesta didáctica para 2º de ESO condensa en 40 páginas una propuesta lista para el aula de 2º de ESO. Su extensión breve facilita hojearla entre clases, marcar actividades y preparar la sesión sin cargar manual grande.",
+      "texto": "Palmito Books, S.l. publica Descubriendo las reacciones químicas: una propuesta didáctica para 2º de ESO en tapa blanda como formato único. El cuaderno reúne 40 páginas en castellano y consta con fecha del 27 de noviembre de 2026. No hay versión en Kindle ni audiolibro en esta ficha.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con Propuesta didáctica para el área de Educación Física en 5º curso de Educación Primaria: deportes alternativos, de Daniel Monterde Martín, comparte el formato de programación o secuencia de aula, pero cambia de etapa y asignatura hacia las reacciones químicas de 2º de ESO. Con Traducción Audiovisual y TikTok en la clase de inglés como lengua extranjera: una propuesta didáctica para alumnos de Educación Secundaria, de Marta Carpintero Blanco coincide en el marco de secundaria, aunque aquí el contenido es científico y de 40 páginas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388535277",
+        "isbn-9791388485985"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0425b54493ab0c8",
-  "origen": "meta-web"
+  "fuente_hash": "3cbb104aad47ec51",
+  "origen": "gemini-web"
 }

@@ -1,33 +1,34 @@
 {
   "id": "isbn-9788499285627",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crimedoku. Asesinatos en la Antigua Roma encaja con lectores juveniles interesados en los enigmas criminales y la ambientación histórica. El título combina la referencia a los asesinatos con la Antigua Roma, mientras que su clasificación editorial lo sitúa en el ámbito juvenil. Encaja menos con quienes buscan una lectura centrada en hechos históricos sin elementos de misterio.",
+      "texto": "Asesinatos en la Antigua Roma sitúa los casos de Crimedoku en un escenario histórico concreto. Yomikoko firma un título clasificado como novela juvenil, con el crimen como eje del planteamiento.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Crimedoku. Asesinatos en la Antigua Roma se presenta en tapa blanda, con 160 páginas en castellano. El formato permite llevar el volumen físico y consultar sus páginas sin utilizar una pantalla. Por su extensión, también resulta manejable para alternar su lectura con otras actividades de ocio.",
+      "texto": "Crimedoku. Asesinatos en la Antigua Roma, de Yomikoko, se edita en castellano en tapa blanda por Tikal Ediciones. Son 160 páginas, con publicación editorial el 11 de diciembre de 2026, y no hay tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crimedoku. Asesinatos en la Antigua Roma puede compararse directamente con Crimedoku. Asesinatos en el Antiguo Egipto, también de Yomikoko. Ambos títulos comparten la denominación Crimedoku y la referencia a asesinatos, pero cambian el escenario histórico: uno se sitúa en la Antigua Roma y el otro en el Antiguo Egipto. La elección entre ambos depende de cuál de esas dos ambientaciones interese más al lector.",
+      "texto": "Crimedoku. Asesinatos en el Antiguo Egipto mantiene la misma serie Crimedoku y cambia Roma por Egipto como escenario. Frente a ese volumen, este concentra los asesinatos en la Antigua Roma.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788499285634"
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "222e8eeed3b4c981",
-  "origen": "copilot-web"
+  "fuente_hash": "31bd9bc7a98812bf",
+  "origen": "meta-web"
 }

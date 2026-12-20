@@ -4,25 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños pequeños que exploran los objetos mediante el juego sensorial durante el baño. Su combinación de lectura y manipulación de juguetes responde a una actividad cotidiana, más que a la búsqueda de historias extensas o ejercicios escolares.",
+      "texto": "Mi primer Cofre de baño sensorial - 3 juguetes que brillan (Libro baño), firmado por Mel MATTHEWS, está concebido para el momento del baño infantil. Auzou lo publica en castellano el 2026-10-26 con 8 páginas en formato acordeón. Combina ese libro de baño con 3 juguetes de baño y una bolsa de redecilla para guardarlos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición comercializada como tapa blanda se presenta en un cofre que contiene un libro de 8 páginas plegado en acordeón, 3 juguetes y una bolsa de redecilla. El conjunto permite alternar la exploración del libro con el juego durante el baño y recoger después los accesorios.",
+      "texto": "Tapa blanda · Auzou es el único formato recogido para este cofre de Mel MATTHEWS. Consta de 8 páginas en castellano y se acompaña de los accesorios indicados en la edición del ISBN 9791039585361.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bluey: ¡Como brillan! - libro de Bluey con linterna - PI kids (Glow fab), de Bluey comparte el recurso lumínico, a diferencia de las 8 páginas en acordeón y los 3 juguetes de baño de Mi primer Cofre de baño sensorial - 3 juguetes que brillan (Libro baño). Brillo en el bosque (Color y brillo en la oscuridad), de Susaeta Ediciones plantea una actividad de colorear en lugar de un cofre para el baño.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798384602750",
+        "isbn-9788410843264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8fdf565992bacca4",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

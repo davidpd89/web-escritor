@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788482169699",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que practican o preparan ascensiones en el Pirineo oriental y quieren una selección concreta de 35 rutas. Sus 152 páginas concentran esa selección en un volumen manejable. No encaja con quien busque una novela o un relato de viajes sin orientación montañera.",
+      "texto": "Gorka Lopez Calleja selecciona 35 ascensiones mas bellas. Pirineo oriental: 158 (El mundo de los Pirineos) para quien prepara salidas por el Pirineo oriental. El número 158 y la colección El mundo de los Pirineos ubican la guía dentro de esa serie de montaña.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Sua Edizioak. Sus 152 páginas permiten llevarlo en la mochila para consultar las ascensiones. Es la única opción de formato en este catálogo para este título.",
+      "texto": "35 ascensiones mas bellas. Pirineo oriental: 158 (El mundo de los Pirineos), de Gorka Lopez Calleja, se edita en Sua Edizioak solo en tapa blanda. La guía suma 152 páginas en castellano para esas 35 ascensiones del Pirineo oriental. No figura Kindle entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Conquistadores Del Monte Perdido: 23 (Caballos del viento), de Josep Maria Guilera, también mira a una cumbre pirenaica, el Monte Perdido, frente a las 35 ascensiones del Pirineo oriental. 50 viajes en bicicleta por españa, de ConAlforjas, cambia la ascensión a pie por viajes en bicicleta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409893836",
+        "isbn-9791399244861"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "785ab6984ec8413e",
+  "fuente_hash": "55f060c1325c70b6",
   "origen": "meta-web"
 }

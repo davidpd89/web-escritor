@@ -4,40 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para lectores que siguen entregas avanzadas de cómic y novela gráfica, y poco indicado para quien entre por primera vez sin querer continuar una serie. El juego de la muerte 05: 5, de Wonsik Lee y HONEYCHAN, alcanza las 320 páginas en castellano. El título lo identifica como el n.º 5.",
+      "texto": "El título El juego de la muerte 05: 5 identifica esta entrega de Wonsik Lee y HONEYCHAN como el n.º 5. La historia continúa las reencarnaciones de Yijae, que esta vez ocupa el cuerpo del policía Ahn Jihyung y afronta una situación donde sobrevivir deja de ser su única preocupación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Yijae asume la identidad de Ahn Jihyung durante una persecución policial y logra sobrevivir gracias a la intervención de un compañero. Tras conocer las circunstancias del agente, empieza a cuestionarse qué sentido debe dar a esa existencia. La narración combina reencarnación, peligro físico y una reflexión sobre el sacrificio personal, con la muerte como fuerza que desafía al protagonista.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda a través de Norma Editorial para El juego de la muerte 05: 5. Con 320 páginas, resulta un tomo denso para llevar en mochila, sin opción de descarga en Kindle ni escucha en audiolibro. Conviene para completar estantería si ya se conocen los tomos previos.",
+      "texto": "El juego de la muerte 05: 5 se publica en tapa blanda, con 320 páginas. Norma Editorial presenta esta entrega de Wonsik Lee y HONEYCHAN en castellano, dentro de su catálogo de cómic y novela gráfica.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "autores",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El juego de la muerte 04: 4, de Wonsik Lee y HONEYCHAN, comparte equipo creativo y seguimiento inmediato; con El juego de la muerte 01: 1, de Wonsik Lee y HONEYCHAN, comparte la misma cabecera. Cambia el tramo de la lectura, porque el título lo identifica como el n.º 5.",
+      "texto": "El juego de la muerte 04: 4 y El juego de la muerte 05: 5 pertenecen a la misma obra de Wonsik Lee y HONEYCHAN. Sus títulos los identifican como los números 4 y 5, respectivamente; el segundo desarrolla la experiencia de Yijae dentro del cuerpo del policía Ahn Jihyung y desplaza el conflicto hacia el significado de una muerte asumida para salvar a otra persona.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467979756",
         "isbn-9788467983197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea89cbce6c3271ab",
-  "origen": "gemini-web"
+  "fuente_hash": "9765f869e1ac0d94",
+  "origen": "copilot-web"
 }

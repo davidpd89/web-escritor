@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el ensayo sobre cómic y narrativa contemporánea y en la lectura de La cólera de Goku, de Alejandro Jiménez Cid. No encaja con quien busca un cómic para leer viñetas, porque la editorial lo incluye en ensayo.",
+      "texto": "Goku da título al ensayo de Alejandro Jiménez Cid, situado entre cómic y novela gráfica y narrativa contemporánea. Quien busca un ensayo articulado en torno a Goku tiene aquí ese punto de partida explícito.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,10 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 224 páginas. Ese formato lo hace manejable para la lectura continuada y para anotar o subrayar. Para una consulta ocasional o un regalo sencillo, el volumen único basta sin elegir entre formatos.",
+      "texto": "Editorial Amarante publicó el 2023-11-30 el ensayo de Alejandro Jiménez Cid en castellano. La cólera de Goku ocupa 224 páginas en tapa blanda. Esa es la única opción entre los formatos registrados, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "autores",
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los laberintos del Caballero Oscuro: Viaje interior a Florencia también parte de una figura reconocible en el título, como ocurre con Goku. La diferencia está en el destino anunciado: Florencia en ese título, frente a la cólera de Goku en el de Alejandro Jiménez Cid.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412798425"
       ]
     }
   ],

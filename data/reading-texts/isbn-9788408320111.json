@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie After de Anna Todd y busca su cuarta entrega. No conviene empezar por aquí sin haber leído los volúmenes anteriores, porque el título lo identifica como el n.º 4.",
+      "texto": "El título lo identifica como el n.º 4 de Serie After, así que After. Amor infinito (Serie After, 4) (Bestseller) pide haber seguido la secuencia de Anna Todd. Sus 560 páginas continúan una historia romántica seriada, no un relato cerrado independiente.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de bolsillo de Booket en castellano. Con 560 páginas, es un volumen de grosor medio: cabe en un bolso y se sostiene con una mano durante ratos. Quien lo lleve de viaje tendrá la cuarta entrega completa en un solo tomo, sin necesidad de otro volumen.",
+      "texto": "Booket lo publica como libro de bolsillo de 560 páginas en tapa blanda. También consta en Kindle, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "idioma",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a After. Almas perdidas (Serie After, 3) (Bestseller), también de Anna Todd, este es el cuarto volumen y aquel el tercero, así que conviene leerlos en ese orden. Comparten autora y serie, y este tiene 560 páginas.",
+      "texto": "After. Almas perdidas (Serie After, 3) (Bestseller) es el paso anterior dentro de Serie After, frente a este cuarto volumen. Sunrise. El último amanecer, también de Anna Todd, queda fuera de esa numeración seriada.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408320128",
-        "isbn-9788408135678"
+        "isbn-9788408320593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f45b9b339b04c97",
+  "fuente_hash": "703c3f7e31aff519",
   "origen": "meta-web"
 }

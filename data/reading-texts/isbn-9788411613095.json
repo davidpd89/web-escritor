@@ -4,18 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic de Star Wars centrados en Darth Vader. El título lo identifica como el n.º 08, así que presupone interés por seguir la serie.",
+      "texto": "Greg Pak firma Star Wars Darth Vader, identificado en el título como el n.º 08 de Star Wars: Cómics Tomo Marvel. Es cómic de Darth Vader para público juvenil, para seguir la serie en orden.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa dura con 120 páginas. Ese acabado protege el tomo si se colecciona junto a otros números.",
+      "texto": "Planeta Cómic edita este tomo en tapa dura, con 120 páginas. No consta Kindle ni audiolibro para el n.º 08 de Darth Vader.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars Darth Vader nº 09: 9 (Star Wars: Cómics Tomo Marvel), de Greg Pak, sigue al n.º 08 en la misma serie. Star Wars Clásicos Marvel USA nº 01 (Star Wars: Cómics Tomo Marvel), de Varios autores, remite a clásicos, no a la numeración de Greg Pak.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411617260",
+        "isbn-9791387918255"
       ]
     }
   ],

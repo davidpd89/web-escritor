@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller en formato breve, como plantea Periferia: 7 (Narrativa), de Guillem Encabo Gurgui. No encaja con quien evita intriga o prefiere novela extensa de otro género.",
+      "texto": "Quienes buscan intriga y suspense en un volumen breve de 240 páginas encuentran en Periferia: 7 (Narrativa) una propuesta de Guillem Encabo Gurgui. Su ficha en Editorial la Cueva del Topo lo sitúa en el ámbito del misterio y el thriller, con una extensión contenida para leer de una sola tanda.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda. Con 240 páginas, resulta ligero para llevar y leer en trayectos sin necesidad de edición electrónica.",
+      "texto": "El catálogo recoge Periferia: 7 (Narrativa) únicamente en tapa blanda, con 240 páginas editadas por Editorial la Cueva del Topo. No figura alternativa digital ni en audio dentro de las ediciones listadas para este ISBN.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Anatomía de una coartada, de Ashley Elston, este título de Guillem Encabo Gurgui comparte el terreno de la intriga en el catálogo, aunque parte de una publicación de Editorial la Cueva del Topo fechada en octubre de 2026. También convive en el repertorio con El hotel de los sueños, de Laila Lalami, con un enfoque de catálogo distinto al de Periferia: 7 (Narrativa).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387845568",
+        "isbn-9791388051098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f313d435ba6f093",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

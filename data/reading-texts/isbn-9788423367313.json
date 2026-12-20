@@ -4,39 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La flaqueza del bolchevique: Prólogo de Alberto Olmos (Contemporánea) se dirige a lectores adultos de narrativa contemporánea interesados en la obra de Lorenzo Silva. Por su clasificación editorial, se distingue de los manuales históricos sobre política y de los ensayos dedicados al pensamiento bolchevique.",
+      "texto": "La flaqueza del bolchevique: Prólogo de Alberto Olmos (Contemporánea) pertenece a la narrativa contemporánea de Lorenzo Silva. Su identificación con la colección Contemporánea permite distinguirla de los títulos del autor expresamente vinculados a Bevilacqua y Chamorro. La obra se sitúa en la ficción para público adulto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Austral Editorial incorpora un prólogo de Alberto Olmos, señalado expresamente en el título. Publicada el 16 de abril de 2025, presenta el texto de Lorenzo Silva en castellano, con 176 páginas y encuadernación en tapa blanda.",
+      "texto": "El prólogo de Alberto Olmos distingue esta presentación de La flaqueza del bolchevique dentro de Contemporánea. Austral Editorial publica el volumen en castellano, con ISBN 9788423367313 y fecha editorial 2025-04-16. La referencia al prólogo forma parte del título completo de esta edición.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "idioma",
-        "formato_edicion"
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La flaqueza del bolchevique: Prólogo de Alberto Olmos (Contemporánea) está disponible en tapa blanda, con 176 páginas. Su extensión permite transportar el volumen con facilidad y consultar el prólogo de Alberto Olmos junto al texto de Lorenzo Silva en una misma edición.",
+      "texto": "Las 176 páginas de La flaqueza del bolchevique: Prólogo de Alberto Olmos (Contemporánea) se presentan en tapa blanda. El volumen de Austral Editorial utiliza una encuadernación flexible para esta obra de Lorenzo Silva. La extensión corresponde al ejemplar impreso en castellano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "autores"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con nadie: Vida y destino del general Campins (Áncora & Delfín) y La flaqueza del bolchevique: Prólogo de Alberto Olmos (Contemporánea) son obras de Lorenzo Silva con enfoques identificables por sus títulos. Con nadie sitúa su asunto en la vida y el destino del general Campins; La flaqueza del bolchevique pertenece a la narrativa contemporánea y destaca editorialmente por el prólogo de Alberto Olmos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423369577"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f9c500d6b52f6f9c",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

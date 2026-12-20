@@ -1,45 +1,44 @@
 {
   "id": "isbn-9791388200120",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie sobre pop-rock de los 60 y quiere un tramo corto y específico. No encaja con quien busca una historia completa del pop-rock en un solo volumen, porque el título lo identifica como el n.º III y consta de 69 páginas.",
+      "texto": "Capítulo III continúa el recorrido de Daniel Muneta por el pop-rock de los 60' y no funciona como arranque de la serie. Su número indica que hay entregas anteriores que sitúan esta parte del recorrido. Interesa a quien sigue los capítulos en orden y quiere mantener esa secuencia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 69 páginas se leen en una sesión y se guardan fácil junto al resto de capítulos de El Séptimo Cielo. Al estar solo en ese formato, no hay versión digital o dura entre la que elegir.",
+      "texto": "69 páginas componen este Capítulo III publicado por El Séptimo Cielo. Está en tapa blanda en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pop-rock de los 60' - Capítulo I, de Daniel Muneta, y El pop-rock de los 60' - Capítulo II, de Daniel Muneta, pertenecen a la misma serie y autoría que este Capítulo III. La diferencia está en el tramo temporal o temático que cubre cada capítulo, manteniendo el mismo enfoque de arte y diseño.",
+      "texto": "El pop-rock de los 60' - Capítulo II precede a este volumen dentro de la misma serie de Daniel Muneta. El pop-rock de los 60' - Capítulo IV es el paso siguiente tras el Capítulo III.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791388200106",
         "isbn-9791388200113",
         "isbn-9791388200137",
         "isbn-9791388200182",
-        "isbn-9791388200144"
+        "isbn-9791388200144",
+        "isbn-9791388200151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1f1acf4c1bc427d",
+  "fuente_hash": "89054e8112ad5a9b",
   "origen": "meta-web"
 }

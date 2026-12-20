@@ -4,39 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños y niñas que disfrutan con dinosaurios y propuestas breves de juego firmadas por Equipo Susaeta. No responde a lo que busca un lector adulto ni a quien prefiera una lectura continuada.",
+      "texto": "Grandes brachiosaurus, en plural, dan título a esta entrega infantil de Equipo Susaeta en Monto y juego con dinosaurios. Quien busque montar y jugar con ese dinosaurio concreto, en 12 páginas, tiene aquí la entrega correspondiente.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Los grandes brachiosaurus (Monto y juego con dinosaurios) organiza sus 12 páginas en tapa blanda para armar y jugar en torno al título. Es un formato breve pensado para sesiones cortas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "Con los brachiosaurus la actividad es montar y jugar, según la serie Monto y juego con dinosaurios indicada entre paréntesis. Son 12 páginas en castellano de Susaeta Ediciones, fechadas el 2026-04-14.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible para Los grandes brachiosaurus (Monto y juego con dinosaurios) es la edición en Tapa blanda, ligera y flexible para manejarla sobre la mesa al montar y jugar. Sus 12 páginas en castellano, editadas por Susaeta Ediciones para público infantil, ocupan poco espacio en una mochila y sirven como obsequio físico de formato compacto. Esta edición de Equipo Susaeta se queda en el papel, sin alternativa para el móvil ni en audiolibro.",
+      "texto": "Los grandes brachiosaurus (Monto y juego con dinosaurios) se publica únicamente en tapa blanda. La edición suma 12 páginas, está en castellano y no tiene Kindle ni audiolibro registrados.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los pteranodon (Monto y juego con dinosaurios) comparte serie, firma de Equipo Susaeta y propuesta de montar y jugar. La diferencia para elegir es el dinosaurio del título, pteranodon frente a los grandes brachiosaurus de esta entrega.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370342265"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b389cdde89cd82f3",
-  "origen": "gemini-web"
+  "fuente_hash": "1dabb79058a5063c",
+  "origen": "meta-web"
 }

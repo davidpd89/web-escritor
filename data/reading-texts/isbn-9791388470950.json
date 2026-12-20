@@ -4,25 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El embrujo esmeralda encaja con lectores de narrativa contemporánea que buscan una obra literaria breve. Sus 44 páginas permiten plantear la lectura en una sola sesión y se alejan de las preferencias de quienes buscan novelas extensas.",
+      "texto": "Carlos García Rodríguez escribe El embrujo esmeralda para Editorial Autografía. Solo suma 44 páginas, una extensión muy breve para narrativa adulta. El embrujo y lo esmeralda del título son sus señas concretas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 44 páginas en castellano. Su reducida extensión facilita el transporte del ejemplar físico y permite reservarlo para una lectura breve fuera de casa.",
+      "texto": "Editorial Autografía edita El embrujo esmeralda, de Carlos García Rodríguez, en encuadernación blanda con 44 páginas. La edición en castellano lleva ISBN 9791388470950 y fecha 2026-11-11. No consta Kindle ni encuadernación dura para este título breve.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9f873bf1dbe2d710",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

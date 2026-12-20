@@ -1,28 +1,50 @@
 {
   "id": "isbn-9788408280163",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara la ruta por Cancún, Cozumel y Yucatán y necesita rutas detalladas, mapas y consejos de expertos. Son 256 páginas de varios autores. No encaja con quien busque ficción ambientada en la zona.",
+      "texto": "Cancún, Cozumel y Yucatán delimitan la zona de Regis St.Louis, Ray Bartlett, Ashley Harrell y Nellie Huang. Quien viaja a esa región tiene rutas y mapas en una guía.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en la edición de Geoplaneta. Con 256 páginas, se lleva en la mochila para consultar mapas y rutas durante el desplazamiento. Es el formato en papel disponible.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cancún, Cozumel y Yucatán 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet) combina tres nombres de lugar con rutas detalladas. El título lo identifica como el n.º 1 de Guías de Región Lonely Planet.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Geoplaneta publicó Cancún, Cozumel y Yucatán 1 el 2024-02-28 en tapa blanda, con 256 páginas en castellano. Es el único formato disponible para la guía de Regis St.Louis, Ray Bartlett, Ashley Harrell y Nellie Huang. Quien la elija contará con ese impreso de 256 páginas.",
+      "evidencias": [
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Islas del Caribe 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte a Ray Bartlett con Cancún, Cozumel y Yucatán 1. Una se concentra en Cancún, Cozumel y Yucatán; Islas del Caribe 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) abarca un conjunto insular más amplio.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408281306"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2d0964c05f4b18f",
+  "fuente_hash": "3006a920c4e5af9a",
   "origen": "meta-web"
 }

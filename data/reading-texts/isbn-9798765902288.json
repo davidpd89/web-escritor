@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que empiezan con textos breves en castellano, firmados por Alexandria Gold. Sus 28 páginas permiten una lectura completa en poco tiempo y repetirla sin cansancio. No encaja con quien busque un cuento largo, una novela por capítulos o una historia para lectores ya autónomos durante horas.",
+      "texto": "¡Qué sed! (Literary Texts), de Alexandria Gold, pertenece a la literatura infantil y toma la sed como referencia central de su título. La obra forma parte de Literary Texts, una línea editorial en la que se agrupan textos infantiles de distintas temáticas.",
       "evidencias": [
-        "categorias",
-        "idioma",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se maneja bien en manos pequeñas y se puede dejar en la mochila o en el rincón de lectura. En Kindle, sus 28 páginas se llevan en tableta o móvil para leer fuera de casa sin cargar el ejemplar. Para leer acompañado señalando la página, el papel resulta más directo.",
+      "texto": "Teacher Created Materials, Inc ofrece ¡Qué sed! (Literary Texts) en tapa blanda y Kindle. La edición impresa de Alexandria Gold contiene 28 páginas en castellano y se publicó el 2023-03-17. Kindle constituye la alternativa digital de este título de Literary Texts.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las aventuras de Kingii el lagarto con collar (Literary Texts), de Janeen Brian, comparte con ¡Qué sed! (Literary Texts) su pertenencia a la misma línea de lecturas infantiles. La obra de Janeen Brian anuncia aventuras protagonizadas por Kingii, un lagarto con collar, mientras que Alexandria Gold utiliza la sed como asunto central de su título. Las referencias temáticas permiten distinguir ambas propuestas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781493800193"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "34531c5b60d3f427",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,37 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa literaria interesados en las relaciones familiares y su dimensión histórica. Pertenece a la ficción, por lo que ofrece una propuesta diferente de los estudios históricos y los libros prácticos sobre relaciones familiares.",
+      "texto": "Isabel Allende vuelve a La casa de los espíritus en una edición especial firmada por la autora. Quien ya conoce el título encuentra aquí esa firma como rasgo diferencial de portada.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición especial es la firma de Isabel Allende. Penguin Bolsillo presenta la novela en castellano, con 456 páginas y encuadernación de bolsillo.",
+      "texto": "Penguin Bolsillo la presenta como edición especial firmada por la autora, dentro de Campaña | Libros firmados. Tiene 456 páginas y fecha de publicación 2026-03-05.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato de bolsillo en tapa blanda contiene las 456 páginas de la novela en una encuadernación flexible. La firma de la autora añade un elemento distintivo para quienes buscan un ejemplar físico destinado al regalo o a una colección personal.",
+      "texto": "456 páginas en tapa blanda componen esta edición de Penguin Bolsillo. No consta Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
-        "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inés del alma mía (Best Seller | Ficción), de Isabel Allende, comparte autora con La casa de los espíritus (edición especial firmada por la autora) (Campaña | Libros firmados). La diferencia está en la firma anunciada y en el título centrado en la casa frente a Inés.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466357609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7e1b7838fda06dcb",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

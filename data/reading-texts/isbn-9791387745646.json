@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diccionario Sabina: 37 se orienta a lectores adultos interesados en obras de consulta relacionadas con Sabina y en publicaciones de carácter ensayístico. Pablo L.T. Noval firma un volumen de 162 páginas que se aleja de la novela y de los relatos de ficción, tanto por su planteamiento de diccionario como por su clasificación editorial.",
+      "texto": "Diccionario Sabina: 37, de Pablo L.T. Noval, se presenta como una obra de referencia vinculada a Sabina. Su clasificación en guías y referencia, junto con su inclusión editorial en ensayo y arte y diseño, la sitúa entre las publicaciones de consulta relacionadas con la cultura y la creación artística.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diccionario Sabina: 37 tiene 162 páginas y se ofrece en tapa blanda, una combinación manejable para consultar el volumen en papel o transportarlo. La edición de Visor Libros está publicada en castellano y permite localizar físicamente los pasajes que se quieran revisar durante la lectura.",
+      "texto": "Visor Libros presenta Diccionario Sabina: 37 en una edición de tapa blanda de 162 páginas. El volumen de Pablo L.T. Noval está publicado en castellano, lleva el ISBN 9791387745646 y tiene fecha de publicación editorial 2026-07-08.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Universo de BTS, de Saumya Malik, comparte con Diccionario Sabina: 37 el interés por una referencia concreta del ámbito cultural. La diferencia está en la presentación: Pablo L.T. Noval utiliza la estructura anunciada de un diccionario centrado en Sabina, mientras Saumya Malik propone una aproximación al universo de BTS.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388177118"
       ]
     }
   ],

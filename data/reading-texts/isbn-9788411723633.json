@@ -1,27 +1,47 @@
 {
   "id": "isbn-9788411723633",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en cómo crear valor y construir empresas duraderas, a partir del planteamiento de Charles G. Koch. Su enfoque es empresarial, por lo que resulta menos adecuado para quien busque una novela o un manual de fiscalidad concreta.",
+      "texto": "Crear valor para todos y construir empresas duraderas es la propuesta que anuncia Charles G. Koch. Ediciones Obelisco lo incluye en economía, con 336 páginas en la colección Éxito.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 336 páginas. Ese formato permite subrayar y volver a los capítulos durante la lectura de trabajo, y se maneja bien como ejemplar de consulta en casa o en la oficina.",
+      "texto": "336 páginas en tapa blanda forman la única presentación registrada por Ediciones Obelisco. El beneficio que importa consta en castellano, dentro de Éxito y con fecha 2026-04-20. Charles G. Koch firma el ISBN 9788411723633.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Capital Trascendente: El capital sin sentido carece de valor, de Keko Martínez, también une capital y valor, pero desde el capital trascendente. Sueña en grande: Transformar La Pasión En Propósito Y Crear Un Negocio de Mil Millones de Dólares (Éxito), de Liz Elting, comparte colección Éxito y pone el acento en crear un negocio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411724289",
+        "isbn-9791388080043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5a8beffe1e49c6a",
+  "fuente_hash": "986f588be0ece946",
   "origen": "meta-web"
 }

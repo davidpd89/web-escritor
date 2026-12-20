@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star Wars: Reinado del imperio n? 01: La mascara del miedo ( (Star Wars: Novelas), de Alexander Freed, encaja con lectores adultos de ciencia ficción que buscan una novela extensa de ese universo. El título lo identifica como el n.º 01 y el volumen tiene 584 páginas.",
+      "texto": "Alexander Freed firma el título que lo identifica como el n? 01 de Star Wars: Reinado del imperio, con La mascara del miedo como subtítulo. Sus 584 páginas sitúan la lectura en una novela extensa dentro de Star Wars: Novelas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, más flexible para sostener durante sesiones largas que una edición rígida. Con 584 páginas, aun así ocupa y pesa como una novela larga de bolsillo amplio.",
+      "texto": "Planeta Cómic publica Star Wars: Reinado del imperio n? 01: La mascara del miedo en tapa blanda, sin otra opción entre los formatos disponibles. El volumen suma 584 páginas en castellano.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Star Wars: La Fuerza Viva (novela) (Star Wars: Novelas), de John Jackson Miller, este libro abre Reinado del imperio como n? 01. Star wars: Maestro del mal (novela) (Star Wars: Novelas), de Adam Christopher, comparte la colección Star Wars: Novelas, mientras La mascara del miedo queda identificada por su numeración inicial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387918330",
+        "isbn-9791387920012"
       ]
     }
   ],

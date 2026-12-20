@@ -1,40 +1,39 @@
 {
   "id": "isbn-9788419779120",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Biblia de estudio Matthew Henry Legado cristiano, Tapa dura, Interior a dos colores, con Índice, Comfort Print de José María de Rus Martínez para estudio en el ámbito de religión y espiritualidad. No encaja con quien quiere novela o lectura breve, porque es un volumen de referencia.",
+      "texto": "Lectores que buscan una edición de estudio con tapa dura y apoyo tipográfico Comfort Print identifican en Biblia de estudio Matthew Henry Legado cristiano, Tapa dura, Interior a dos colores, con Índice, Comfort Print su referencia. José María de Rus Martínez encabeza el volumen editado por Clie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La exégesis bíblica con índice y composición a dos colores define Biblia de estudio Matthew Henry Legado cristiano, Tapa dura, Interior a dos colores, con Índice, Comfort Print. Su extensión de 2240 páginas responde a un uso de consulta prolongada en religión y espiritualidad.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 2240 páginas en una edición manejable para subrayar y llevar a clase. Biblia de estudio Matthew Henry Legado cristiano, Tapa dura, Interior a dos colores, con Índice, Comfort Print mantiene todo el contenido en un único tomo de consulta.",
+      "texto": "Veintidós mil cuatrocientos no, sino 2240 páginas aparecen registradas en esta ficha de Clie, cuya etiqueta de formato figura como tapa blanda pese a que el título anuncia Tapa dura. No constan ediciones en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores (con Índice) Comfort Print, de José María de Rus Martínez, comparte autor y contenido pero cambia el acabado Leathersoft por tapa blanda. Respecto a Biblia de estudio Matthew Henry Legado cristiano, Tapa dura, Interior a dos colores, Comfort Print, de José María de Rus Martínez, la diferencia está en la presencia de índice y en el tipo de tapa.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo"
-      ],
-      "enlaces": [
-        "isbn-9788419779021",
-        "isbn-9788419779113"
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea1af9f38a1eca00",
-  "origen": "meta-web"
+  "fuente_hash": "9c1b46f3d4f80136",
+  "origen": "gemini-web"
 }

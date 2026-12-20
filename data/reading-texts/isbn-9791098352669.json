@@ -1,31 +1,42 @@
 {
   "id": "isbn-9791098352669",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en viajes largos y en una vuelta al mundo contada en 542 páginas. El título lo identifica como el n.º 1, así que quien busque un relato cerrado en un solo tomo debe tenerlo en cuenta.",
+      "texto": "A 50 km/h y de Europa al Fin del Mundo: así delimita Estelle Ohanian el Tomo 1 de La Vuelta al Mundo a 50 km/h: Tomo 1: De Europa al la Fin del Mundo. Son 542 páginas de viaje, una extensión a tener en cuenta antes de empezar.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aunque viene en tapa blanda, sus 542 páginas hacen de La Vuelta al Mundo a 50 km/h: Tomo 1: De Europa al la Fin del Mundo un volumen grueso. Resulta más práctico para leer por tramos en casa que para cargarlo cada día, sobre todo si se consulta como relato de viajes. La edición de Fbw Project en castellano es la única recogida en los formatos disponibles.",
+      "texto": "Fbw Project publica el Tomo 1 en tapa blanda, en castellano y con 542 páginas. No hay otro formato recogido para La Vuelta al Mundo a 50 km/h: Tomo 1: De Europa al la Fin del Mundo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
         "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apuntes sobre México (fuera de colección), de Conde Harry Kessler, acota el destino a México ya en el título. Estelle Ohanian plantea en cambio una vuelta al mundo y este Tomo 1 va de Europa al Fin del Mundo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425440397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f1ecb412070a99c",
+  "fuente_hash": "400fe049ce099a25",
   "origen": "meta-web"
 }

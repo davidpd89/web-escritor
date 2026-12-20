@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras y del humor protagonizado por Silvana Rebollo y Valeria Rebollo. El título lo identifica como el n.º 4, así que quien no conozca la serie puede preferir empezar por un volumen anterior.",
+      "texto": "Silvana Rebollo y Valeria Rebollo protagonizan el volumen que el título identifica como el n.º 4, El plan de Valeria. Quien ya sigue a Silvana y Valeria Rebollo en aventuras con humor puede continuar aquí la serie.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,14 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa dura, sin versión Kindle ni audiolibro, así que no hay que elegir entre formatos. La edición de Montena en castellano tiene 160 páginas y forma un volumen resistente para releer, prestar y regalar dentro de la serie de Silvana Rebollo y Valeria Rebollo. Al ser Silvana y Valeria Rebollo 4 - El plan de Valeria, conviene para quien ya sigue la serie y quiere mantenerla completa en la estantería.",
+      "texto": "Montena edita El plan de Valeria en tapa dura, con 160 páginas. No figura tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "idioma",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chorigato 4 - Robo del poncho en el circo de San Poncho también es un cuarto volumen infantil de aventuras, pero gira en torno a un robo en el circo de San Poncho. Aquí el plan es de Valeria y las protagonistas son Silvana Rebollo y Valeria Rebollo.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388222375"
       ]
     }
   ],

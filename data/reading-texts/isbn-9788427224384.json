@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien ya conoce a Anh Do y quiere el salto a héroes dentro de Ninja Kid. Ninja Kid 10 - ¡Héroes ninja! (Peques) ofrece 192 páginas de aventuras en Peques. No es para quien busca empezar desde cero.",
+      "texto": "Ninja Kid 10 - ¡Héroes ninja! (Peques) se integra en una serie infantil de aventuras fantásticas de Anh Do. El título lo identifica como el n.º 10 y presenta una entrega centrada temáticamente en los héroes ninja, dentro de la colección Peques.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura de Molino las 192 páginas quedan firmes para biblioteca. En Kindle permite leer en cualquier sitio. Ambos constan de esta edición.",
+      "texto": "Molino ofrece Ninja Kid 10 - ¡Héroes ninja! (Peques) en tapa dura y Kindle. La versión impresa contiene 192 páginas en castellano y se publicó en marzo de 2023. La alternativa Kindle permite elegir la edición digital del título de Anh Do.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ninja Kid 17 - ¡Ninja invisible! (Peques) comparte con Ninja Kid 10 - ¡Héroes ninja! (Peques) el universo de aventuras fantásticas creado por Anh Do. El título del primero destaca la invisibilidad ninja, mientras que el segundo pone el acento en los héroes; ambos pertenecen a la colección Peques.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427215030",
+        "isbn-9788427252752"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "58bfe0630120eb5d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

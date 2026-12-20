@@ -4,26 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que recuerdan la serie del zorro y quieren conocer a Guy Williams detrás del antifaz. Quien busque una novela de aventuras encontrará un relato biográfico de Héctor Daniel Salgado, no ficción.",
+      "texto": "Guy Williams, el hombre detrás del antifaz, centra la conversación de Héctor Daniel Salgado con el zorro. La serie inmortal y su conexión con Argentina delimitan el interés de sus 162 páginas. Editorial Letra Minúscula lo vincula con biografías y memorias y arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata el legado del héroe, el hombre detrás del antifaz y su conexión con Argentina. El enfoque combina la serie inmortal con la trayectoria personal de Guy Williams.",
+      "texto": "Guy Williams como hombre detrás del antifaz, el legado del héroe y la conexión con Argentina son los tres ejes que Héctor Daniel Salgado anuncia en Conversando con el zorro. La serie inmortal aporta el marco televisivo, mientras la clasificación en biografías y memorias y arte y diseño sitúa el enfoque entre retrato personal y cultura visual. Sus 162 páginas se concentran en esa figura, no en una historia general del personaje.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 162 páginas, un formato ligero para leer de seguido o regalar a un seguidor de la serie. En Kindle queda disponible en el móvil para retomar capítulos en ratos cortos.",
+      "texto": "162 páginas en castellano tiene Conversando con el zorro, de Héctor Daniel Salgado, en la edición en tapa blanda de Editorial Letra Minúscula fechada el 2026-03-31. La alternativa registrada es Kindle, sin tapa dura ni audiolibro entre los formatos disponibles. El ISBN 9788410905887 corresponde al impreso sobre Guy Williams y Argentina.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Soy tu hombre. La vida de Leonard Cohen (Ensayo), de Sylvie Simmons, también reconstruye la vida de una figura pública. Héctor Daniel Salgado se centra en Guy Williams, el antifaz y Argentina, frente a Leonard Cohen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426438362"
       ]
     }
   ],

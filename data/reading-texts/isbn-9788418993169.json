@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieran un ensayo breve sobre el amor o la simpatía, con solo 84 páginas. No encaja con quien busque una novela, un poema extenso o un texto para menores, porque la obra se presenta como ensayo.",
+      "texto": "El amor y la simpatía son los asuntos de reflexión de Sin existencias: Sobre el amor o la simpatía: 134 (Devenir El Otro). Gonzalo Zona firma un ensayo vinculado también al arte y el diseño, cuyo título plantea una relación entre ambos conceptos y sitúa la obra dentro de Devenir El Otro.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 84 páginas en castellano. Ese formato se presta a una lectura corta en papel, sin opción de lectura en el móvil ni de escucha.",
+      "texto": "Sin existencias: Sobre el amor o la simpatía: 134 (Devenir El Otro) tiene 84 páginas en tapa blanda. Fundación Devenir, Poesía y Ensayo publica esta edición en castellano, fechada en junio de 2026. El volumen lleva el número 134 en su título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jean-Luc Godard. Pensar entre imágenes comparte con Sin existencias: Sobre el amor o la simpatía: 134 (Devenir El Otro) el interés por relacionar la reflexión con el ámbito artístico. Gonzalo de Lucas y Núria Aidelman Feldman centran su obra en Jean-Luc Godard y el pensamiento entre imágenes, mientras Gonzalo Zona toma el amor y la simpatía como conceptos de su ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410045415"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b38a767e63f327ee",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

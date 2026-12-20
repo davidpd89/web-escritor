@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791370477127",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con especialistas, docentes o lectores interesados en Derecho y en los derechos de las personas con discapacidad. No encaja con quienes busquen entretenimiento narrativo o introducciones ajenas al análisis jurídico. El texto gira en torno a las Observaciones generales del Comité sobre los derechos de las personas con discapacidad.",
+      "texto": "Begoña Consuegra Cano parte de las Observaciones generales del Comité sobre los derechos de las personas con discapacidad. Diferencias y desigualdades. A propósito de las Observaciones generales del Comité sobre los derechos de las personas con discapacidad tiene 200 páginas de derecho.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Dykinson lo publica en tapa blanda, adecuada para consulta académica y trabajo con notas. Sus 200 páginas mantienen un tamaño razonable para uso diario, sin alternativa digital o de audio registrada.",
+      "texto": "Begoña Consuegra Cano publica con Editorial Dykinson un volumen en tapa blanda de 200 páginas sobre derechos de las personas con discapacidad. No figuran tapa dura, Kindle ni audiolibro, y el texto está en castellano.",
       "evidencias": [
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La abogacía en la promoción y protección de los derechos de las personas con discapacidad: Estudios en homenaje a Óscar Moral Ortega: 95 (Cermi.es) también trata derechos de las personas con discapacidad, desde la abogacía. Diferencias y desigualdades. A propósito de las Observaciones generales del Comité sobre los derechos de las personas con discapacidad parte de las Observaciones generales del Comité.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410167766"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4467dc2b188807e9",
-  "origen": "gemini-web"
+  "fuente_hash": "744be2624f7a1790",
+  "origen": "meta-web"
 }

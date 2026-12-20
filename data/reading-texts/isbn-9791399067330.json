@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las armas bohemias encaja con lectores que buscan un cruce entre novela histórica, narrativa contemporánea y ensayo en un volumen de 272 páginas. Quienes prefieren un relato de acción rápida o una obra estrictamente fantástica buscarán otro tipo de lectura.",
+      "texto": "Las armas bohemias, de Gaston Segura, figura entre las obras de novela histórica y misterio. Es una lectura de 272 páginas asociada a ambos ámbitos narrativos, aunque su título no identifica una entrega numerada de una serie.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda por Dracena, el libro condensa sus 272 páginas en una edición física manejable. Es una opción adecuada para la lectura prolongada en papel y para conservar en la estantería.",
+      "texto": "Dracena publica Las armas bohemias en tapa blanda, con una extensión de 272 páginas. La edición está en castellano y corresponde a la obra de Gaston Segura, clasificada entre novela histórica y misterio.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conspiración en Londres es una referencia cercana a Las armas bohemias por su vinculación con el misterio y la intriga. El título de Felipe Pigna sitúa expresamente su asunto en Londres y alrededor de una conspiración; el de Gaston Segura remite a las armas bohemias y figura también entre las novelas históricas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408329688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3dd92544de9c1443",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

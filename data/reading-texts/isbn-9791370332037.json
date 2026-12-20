@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370332037",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia derecho y se interesa por la experiencia juridica romana, tema del título de Bernardo Periñan Gomez y Carm Cortes Roman. No encaja con quien busca derecho práctico actual ni una lectura de ficción histórica.",
+      "texto": "La figura de la persona colectiva en el Derecho romano es el objeto de estudio de Bernardo Periñan Gomez y Carm Cortes Roman. La obra responde al interés académico por las instituciones jurídicas romanas y por el tratamiento histórico de las entidades colectivas dentro de esa tradición.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 332 páginas para leer y anotar en papel en sesiones de estudio. Quien quiera consultarlo en el móvil o escucharlo no tiene esa opción entre los formatos disponibles.",
+      "texto": "La persona colecticva en la experiencia juridica romana se publica en tapa blanda, con 332 páginas en castellano. Editorial Comares presenta esta edición de Bernardo Periñan Gomez y Carm Cortes Roman con el ISBN 9791370332037.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Formularios Civiles: Asociaciones, Fundaciones, Sociedad Civil y Comunidades de Bienes comparte con La persona colecticva en la experiencia juridica romana el interés por el tratamiento jurídico de las entidades colectivas. La obra de Aranzadi LA LEY reúne modelos para asociaciones, fundaciones y otras figuras civiles, mientras Bernardo Periñan Gomez y Carm Cortes Roman estudian la persona colectiva en la tradición jurídica romana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388078835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "005d00dd4c6b6bd0",
-  "origen": "meta-web"
+  "fuente_hash": "3c19b2feea42f5d5",
+  "origen": "copilot-web"
 }

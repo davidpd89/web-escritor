@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de ficción sobre Oxford y sobre el origen de El león, la bruja y el armario contada a través de la familia Lewis. No encaja con quien busque un ensayo sobre C. S. Lewis o una aventura en Narnia, porque la protagonista es Megs Devonshire, estudiante de física.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de novela histórica ambientada en Oxford, con Megs Devonshire como estudiante de física que busca el origen de El león, la bruja y el armario. El relato avanza a través de conversaciones con Jack Lewis y Warren Lewis y del vínculo con su hermano pequeño George.",
+      "texto": "Oxford y el entorno de Jack y Warren Lewis sostienen esta novela de Patti Callahan Charles sobre la búsqueda del origen de Narnia. Atrae a lectores que prefieren un drama íntimo alrededor de un libro y la enfermedad de un hermano antes que una trama de acción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,16 +13,39 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 320 páginas, resulta manejable para lectura continuada y para prestar. En Kindle se lleva entero en el móvil y permite buscar nombres y fechas sin cargar con el papel.",
+      "modulo": "encaje_documentado",
+      "texto": "La contraposición entre la formación numérica de Megs Devonshire y los relatos de sobremesa en Oxford define el tono de esta obra. Opera como ficción histórica de corte familiar centrada en el duelo, el afecto fraternal y el vínculo con El león, la bruja y el armario.",
       "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Catedral ofrece Tapa blanda, con 320 páginas en castellano, y Kindle como alternativas en el catálogo. La edición impresa fija el paginado de 320 páginas, mientras que Kindle permite acceder al mismo texto en formato digital.",
+      "evidencias": [
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El círculo de los días (Best Seller | Ficción), de Ken Follett, centrado en la construcción de Stonehenge, esta historia gira en torno a conversaciones en Oxford y a Narnia. Frente a El cielo sobre el Kilimanjaro (Sueños de África 1) (Best Seller | Ficción), de Anne Jacobs, reduce el escenario colonial para concentrarse en el vínculo fraternal.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466393539",
+        "isbn-9788466389440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "93f068971e335a22",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

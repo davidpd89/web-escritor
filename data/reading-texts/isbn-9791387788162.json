@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Misterio y thriller que buscan un thriller en castellano de 416 páginas firmado por Franck Thilliez. No encaja con quien busca manual o relato breve, porque El manuscrito (Thriller) el maestro del thriller europeo se encuadra en misterio, aventuras.",
+      "texto": "El manuscrito (Thriller) el maestro del thriller europeo, de Franck Thilliez, pertenece a la narrativa de misterio y suspense. Su clasificación editorial incorpora también las aventuras, por lo que reúne dos vertientes de ficción relacionadas con la intriga.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, con 416 páginas, aguanta bien la relectura y el transporte en mochila sin doblarse. Al ser el único formato, es el que ofrece Newton Compton Editores para esta edición.",
+      "texto": "Las 416 páginas de El manuscrito (Thriller) el maestro del thriller europeo forman un volumen encuadernado en tapa dura. Newton Compton Editores publica esta presentación en castellano con el ISBN 9791387788162, que identifica la edición física de la novela.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El laberinto de los diez sospechosos (THRILLER) comparte con El manuscrito (Thriller) el maestro del thriller europeo su orientación hacia la intriga. El título de C. B. Everett plantea una referencia a diez sospechosos, mientras que el de Franck Thilliez sitúa un manuscrito como elemento identificador; este último aparece también vinculado a las aventuras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387575564"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "271e5339a2a21cc9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

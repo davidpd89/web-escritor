@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Y ahora... ¿qué? (Obras diversas) de Adam J. Kurtz encaja con quien quiere un cuaderno para rellenar sobre presente y futuro sin juicios y no encaja con quien busque novela porque son 320 páginas para escribir y dibujar.",
+      "texto": "Adam J. Kurtz plantea Y ahora... ¿qué? (Obras diversas) como cuaderno para rellenar sobre qué viene después. Incluye escribir y dibujar para pensar en quién eres, lidiar con el presente y explorar el futuro.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Y ahora... ¿qué? (Obras diversas) consta solo en Tapa blanda en los formatos disponibles, con 320 páginas de Plaza & Janés. Ese acabado permite escribir, subrayar y volver al cuaderno pasado un tiempo, que es su uso previsto.",
+      "texto": "Plaza & Janés lo edita en tapa blanda con 320 páginas. Al ser un cuaderno para rellenar, ese impreso es el formato registrado, sin Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Quemar después de escribir (edición oficial gatos): Un diario creativo que invita a la reflexión, al autodescubrimiento y a canalizar todo tu arte, de Sharon Jones, comparte el diario creativo. Calma para tensos (Bienestar, estilo de vida, salud), de Marion Deuchars, se anuncia desde la calma diaria, mientras que Adam J. Kurtz se centra en qué hacer con la vida y qué viene después.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388220258",
+        "isbn-9791388163012"
       ]
     }
   ],

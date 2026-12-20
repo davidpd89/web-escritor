@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Breves fragmentos de eternidad (Textos y Pretextos) de Juan Jiménez García encaja con quien busca ensayo breve y relatos de ideas. No encaja con quien quiere novela larga de trama continua, porque el libro se articula en fragmentos y reflexión.",
+      "texto": "Breves fragmentos de eternidad (Textos y Pretextos), de Juan Jiménez García, se sitúa entre el ensayo y los relatos. Su clasificación editorial combina ambas formas de escritura, mientras que el título identifica una obra articulada alrededor de fragmentos y de la idea de eternidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Breves fragmentos de eternidad (Textos y Pretextos) reúne 216 páginas fáciles de manejar y de anotar en margen. El formato invita a lectura intermitente, con pausas entre fragmentos.",
+      "texto": "Breves fragmentos de eternidad (Textos y Pretextos) tiene 216 páginas y se publica en tapa blanda. Editorial Pre-Textos presenta esta edición de Juan Jiménez García en castellano, con fecha del 16 de septiembre de 2026 e ISBN 9791388054440.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coser y cantar: Interpretar la Odisea como si fuera un standard de jazz (Textos y Pretextos), de Jorge Brioso, comparte con Breves fragmentos de eternidad su pertenencia a Textos y Pretextos y su vinculación con el ensayo. Jorge Brioso plantea una interpretación de la Odisea mediante una comparación musical, mientras que Juan Jiménez García presenta una obra identificada con fragmentos y la idea de eternidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388054556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "87161c01bd612caa",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

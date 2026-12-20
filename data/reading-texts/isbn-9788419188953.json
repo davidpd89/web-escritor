@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María Hesse y Julio Muñoz Gijón firman una obra pensada para quienes buscan biografías y memorias en formato de cómic y novela gráfica, con interés por el arte y el diseño. Sus 136 páginas resultan breves para quien espere una crónica exhaustiva o un ensayo puramente textual sin apoyo visual.",
+      "texto": "La figura de silvio el rockero es el centro de Los once sacramentos de silvio el rockero, de María Hesse y Julio Muñoz Gijón. La obra combina una temática biográfica vinculada a la música con el ámbito del cómic y la novela gráfica, y utiliza la referencia a once sacramentos como elemento organizador de su título.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El catálogo recoge Los once sacramentos de silvio el rockero únicamente en Tapa dura, una encuadernación que protege mejor las 136 páginas ilustradas de El Paseo Editorial. Es la opción indicada para conservar en estantería o regalar, mientras que no ofrece alternativa digital ni de audio.",
+      "texto": "Los once sacramentos de silvio el rockero se presenta en una edición de 136 páginas en tapa dura. El Paseo Editorial publica esta obra de María Hesse y Julio Muñoz Gijón en castellano, con fecha del 25 de septiembre de 2026. El volumen se sitúa editorialmente entre el cómic, la biografía y el arte.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Diario de Anne Frank (edición ilustrada), de Anne Frank, María Hesse, comparte la firma de María Hesse y el cruce entre memoria y viñetas, aunque allí el origen es un diario histórico y aquí se suma la autoría de Julio Muñoz Gijón. Con American rancio (El asesino de las Holy Cards), de Julio Muñoz Gijón coincide en el autor, pero cambia el registro hacia una ficción de tono más pulp.",
+      "texto": "Wigman. La danza o la vida (NOVELA GRÁFICA), de Fernando González Viñas y Joaquín Santiago García, comparte con Los once sacramentos de silvio el rockero el interés por figuras vinculadas a las artes desde una propuesta gráfica. La primera identifica la danza como asunto central, mientras que la obra de María Hesse y Julio Muñoz Gijón gira alrededor de silvio el rockero y su vinculación con la música.",
       "evidencias": [
+        "titulo",
         "autores",
+        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788426432315",
-        "isbn-9788419188816"
+        "isbn-9788419188649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "107da705d95bd6e7",
-  "origen": "gemini-web"
+  "fuente_hash": "746595b1772c1a3a",
+  "origen": "copilot-web"
 }

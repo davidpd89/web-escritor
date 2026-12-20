@@ -1,31 +1,41 @@
 {
   "id": "isbn-9781021226938",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La práctica musical es el foco de Escuela Musica: Segun La Practica Moderna; Volume 2, de Pablo Nassarre. Sus 522 páginas encajan con lectores adultos interesados en el estudio de la música y sus fundamentos, pero no con quienes buscan una novela ambientada en el mundo musical.",
+      "texto": "Volume 2 identifica este tomo de Escuela Musica: Segun La Practica Moderna de Pablo Nassarre. Conviene situarlo como segundo volumen de esa escuela, no como obra independiente de guitarra o de arquitectura. Sus 522 páginas mantienen la escala amplia del proyecto musical de Nassarre.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Escuela Musica: Segun La Practica Moderna; Volume 2 cuenta con 522 páginas y se publica en tapa blanda. La edición en castellano de Legare Street Press ofrece un volumen extenso para la consulta y el estudio en papel, aunque su tamaño puede resultar menos cómodo para transportarlo diariamente.",
+      "texto": "522 páginas en tapa blanda edita Legare Street Press con fecha 2023-07-18. No aparece otro formato disponible.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escuela Música Según La Practica Moderna: Dividida En Primera Y Segunda Parte ... presenta la escuela dividida en partes, frente a este Volume 2. Metodo Para La Guitarra... reduce el foco a la guitarra.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021293732",
+        "isbn-9781021185495"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e7c93968d2d8310",
-  "origen": "copilot-web"
+  "fuente_hash": "f91e5c8c1732aa66",
+  "origen": "meta-web"
 }

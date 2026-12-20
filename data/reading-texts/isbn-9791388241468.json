@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791388241468",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El segundo cerebro del niño encaja con adultos interesados en cuestiones de salud y psicología relacionadas con la infancia. Sus 534 páginas corresponden a una lectura extensa, alejada de quienes buscan un cuento infantil o una introducción breve.",
+      "texto": "Florencia María Sanabria centra El segundo cerebro del niño en la infancia y en ese segundo cerebro anunciado. Quien busque explicaciones sobre el niño desde la salud y la ciencia encuentra aquí ese enfoque, distinto de un libro dirigido al propio niño. Su extensión y su autora lo vinculan a una lectura adulta sobre la infancia.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y marcar pasajes de sus 534 páginas durante la lectura. La edición Kindle evita transportar un volumen de esa extensión y facilita acceder al contenido desde un dispositivo compatible.",
+      "texto": "534 páginas en tapa blanda publica Universo de Letras, con Kindle también disponible. Es una extensión mayor que la habitual en un título de psicología de bolsillo, aunque ese dato no consta.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No todo es autismo: 100 razones para mirar más allá comparte autora, Florencia María Sanabria, pero ordena su argumento en 100 razones. Cerebro, infancia y juego: Cómo los juegos de mesa cambian el cerebro (Imago Mundi) introduce los juegos de mesa como vía de entrada.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387717254",
+        "isbn-9788423362691"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52659b33a844c713",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2a11f316e4864cd0",
+  "origen": "meta-web"
 }

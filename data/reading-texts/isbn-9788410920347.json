@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Termodinámica de Juan López Moraña encaja con quien quiere una introducción breve a ciencia en castellano, en 146 páginas. No encaja con quien busque narrativa juvenil o un manual extenso de referencia, porque la editorial lo incluye en ciencia y consta como tapa dura.",
+      "texto": "Termodinámica, de Juan López Moraña, anuncia su tema con una sola palabra y sin subtítulo. Bod - Books On Demand lo publica en castellano dentro de divulgación científica, con fecha 2026-12-08. Quien busque ese asunto concreto lo reconoce directamente en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
+        "idioma",
         "categorias",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa dura, con 146 páginas en edición de Bod - Books On Demand. El cartoné protege mejor el ejemplar de consulta y queda presentable en estantería; al ser breve, no añade peso excesivo para llevarlo.",
+      "texto": "146 páginas componen la tapa dura de Bod - Books On Demand. Termodinámica consta solo en ese formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las constelationes zodiaco: Origen, historia y visibilidad, de Thomas Regnery, trata el zodiaco, su origen, historia y visibilidad. Termodinámica, de Juan López Moraña, concentra su título en una sola disciplina nombrada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410929296"
       ]
     }
   ],

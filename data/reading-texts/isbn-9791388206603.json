@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Misterio y thriller en castellano de Rosa María Artero Valero y acepta una lectura de 296 páginas en tapa blanda. No encaja con quien evita tramas de misterio o prefiere obras de ensayo y formación profesional.",
+      "texto": "Rosa María Artero Valero titula su novela Un infierno llamado amor y la editorial la sitúa en misterio. Quien busca una historia de amor contada desde ese registro tiene aquí 296 páginas para seguirla.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 296 páginas editadas por Avant Editorial. Ese grosor medio se sostiene bien en mano para lectura seguida y para guardar tras terminar, sin versión en tapa dura o audio indicada.",
+      "texto": "Un infierno llamado amor, de Rosa María Artero Valero, consta solo en tapa blanda. Avant Editorial lo publica en castellano con 296 páginas y fecha 2026-11-06. Sin Kindle ni audiolibro citados, quien lo elija lo lee en ese impreso concreto.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cada infierno, de Rafael Novoa Blanco, comparte la palabra infierno en el título. Un infierno llamado amor la une además a amor, mientras que Baile de máscaras, de Enrique Roberto Urrutia, anuncia desde su título un juego de máscaras.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388206290",
+        "isbn-9791399244380"
       ]
     }
   ],

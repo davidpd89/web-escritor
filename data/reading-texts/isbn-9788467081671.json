@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía de Defreds en textos breves y quiere un libro corto para leer por partes. Con 176 páginas, no es una novela ni un ensayo, así que quien busque trama o argumentación no encontrará aquí ese tipo de lectura.",
+      "texto": "Defreds firma Mientras duela dentro de ESPASAesPOESÍA. Son 176 páginas de poesía en Editorial Espasa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 176 páginas se llevan con facilidad y se prestan a la lectura pausada; en Kindle se lleva entero en el móvil. El audiolibro permite escucharlo sin seguir el texto en papel, una opción distinta para un poemario.",
+      "texto": "Tapa blanda, Kindle y Audiolibro son las tres opciones de Mientras duela. El impreso de Editorial Espasa suma 176 páginas.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El buscador de metales (ESPASAesPOESÍA), de Karlos Ramos, comparte colección con Mientras duela. La diferencia visible está en la autoría de Defreds frente a Karlos Ramos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467081695"
       ]
     }
   ],

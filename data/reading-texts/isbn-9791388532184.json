@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En cualquier parte del corazón encaja con lectores de poesía que buscan un volumen de extensión reducida. Sus 82 páginas permiten una lectura pausada, distinta de la experiencia de quienes prefieren seguir una trama novelesca extensa.",
+      "texto": "En cualquier parte del corazón, de António Ferrandiz Revuelto, es un poemario de 82 páginas en castellano. Quien prefiere un libro de poesía corto, articulado en torno a la imagen del corazón, tiene aquí esa extensión reducida frente a antologías más gruesas. Editorial Autografía lo publica con fecha 2026-11-05.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 82 páginas de En cualquier parte del corazón se presentan en tapa blanda, un formato de extensión reducida y fácil de transportar. Permite llevar el poemario consigo y retomarlo en distintos momentos del día.",
+      "texto": "82 páginas en tapa blanda forman En cualquier parte del corazón, de António Ferrandiz Revuelto. Editorial Autografía consta como editorial de la edición en castellano. No aparece Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "365 cartas de amor, de Antonio Garrido, comparte el terreno amoroso pero en forma de cartas numeradas. Antologia Poetica-Machado, de Antonio Machado, ofrece una antología frente a este poemario de António Ferrandiz Revuelto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388290008",
+        "isbn-9788476401552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "588d2eeffa51624c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antología de Flores Marchitas: 20 (Vorágine), de Mariano Lozano-P., encaja con quien lee poesía en castellano y busca una antología breve. Sus 150 páginas permiten una lectura pausada, en sesiones cortas. Quien busque narrativa o un libro extenso no encontrará aquí ese planteamiento.",
+      "texto": "Mariano Lozano-P. presenta Antología de Flores Marchitas como libro de poesía. El título lo identifica como el n.º 20 de Vorágine, en Esdrújula Ediciones. Las flores marchitas del título dan la imagen central de la antología.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 150 páginas y leer en casa o fuera. La edición es de Esdrújula Ediciones, en castellano. No hay otra opción de formato para comparar.",
+      "texto": "Esdrújula Ediciones publica Antología de Flores Marchitas en tapa blanda con 150 páginas. La edición en castellano tiene fecha editorial 2026-11-03. Esa encuadernación blanda es la única disponible.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología Personal (Para Oreste Macrí), de Ángel Crespo, también se presenta como antología poética. Antología de Flores Marchitas: 20 (Vorágine) se reconoce por las flores marchitas y por Mariano Lozano-P.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399217889"
       ]
     }
   ],

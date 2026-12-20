@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791399178814",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la arquitectura y busca un volumen de 304 páginas sobre el periodo 2018-2026 que indica el título. No encaja con quien busque narrativa o una introducción breve al diseño.",
+      "texto": "6a architects 2018-2026: una puntada en el tiempo / a stitch in time: 236 reúne un recorrido de ocho años ligado a la práctica arquitectónica, firmado por EL CROQUIS, Publicación de Arquitectura, Construcción y Diseño, S.L.. Con 304 páginas y edición de El Croquis, encaja con lectores interesados en arquitectura contemporánea y documentación monográfica. El título bilingüe en su enunciado refleja un seguimiento prolongado más que una introducción divulgativa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite hojear las 304 páginas sobre una mesa y abrir el volumen de arquitectura sin la rigidez de una tapa dura. Al abarcar el periodo 2018-2026 que indica el título, se consulta más por partes que en una lectura seguida, y el papel flexible ayuda a pasar de una sección a otra. Para guardarlo entre otros volúmenes de arte y diseño, conviene proteger las esquinas al transportarlo.",
+      "texto": "El Croquis ofrece esta entrega en tapa blanda, con 304 páginas en castellano y fecha de publicación 2026-10-13. No figura edición en tapa dura ni versión digital. Quien busque el número 236 de esta línea editorial cuenta con ese único formato registrado.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alejandro Muñoz Miranda: Arquitectura 2004-2026: 14 (Prospectiva), de Alejandro Muñoz Miranda comparte el arco temporal de más de dos décadas y el registro de obra, aunque centrado en un único arquitecto. Construcción para no técnicos: de propietario a abogado o comercial: Todo lo que necesitas saber sobre ingeniería y arquitectura básica para no depender de terceros, de Leo V. de la Cruz aborda nociones operativas para perfiles no especializados. La diferencia práctica está entre el seguimiento de un estudio concreto y la alfabetización técnica.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781967167739",
+        "isbn-9788417753856"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d4401b9883045c1",
-  "origen": "meta-web"
+  "fuente_hash": "c63b3d833f420543",
+  "origen": "gemini-web"
 }

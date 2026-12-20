@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance contemporáneo en Nueva York con protagonista que empieza de cero con nombre nuevo y regla de no acercarse demasiado. No encaja con quien evita historias centradas en secretos, atracción que crece y pasados ocultos en un mismo edificio.",
+      "texto": "Nueva York sirve de escenario para el debut de Carolina Moura, centrado en secretos, deseos ocultos y segundas oportunidades. Gabi llega con otra identidad y una regla estricta de distancia que el apartamento 3B pone a prueba.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Apartamento 3B (Ficción), de Carolina Moura, es una lectura de romance situada en Nueva York con una protagonista que llega con nombre nuevo y una regla de no acercarse. La historia se articula alrededor del apartamento 3B, de noches que terminan donde no deberían y de secretos que nadie cuenta.",
+      "texto": "Carolina Moura plantea un relato de tono íntimo y tensión afectiva centrado en secretos ocultos y atracción en Nueva York. El conflicto gira en torno a la identidad prestada de Gabi, las noches que rompen sus límites y la duda sobre si esa nueva vida le pertenece.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 320 páginas se sostienen como libro de Grijalbo para tener a mano y prestar. En Kindle, el mismo texto de 320 páginas se lee entero en el móvil sin cargar volumen.",
+      "texto": "Tapa blanda de Grijalbo reúne 320 páginas en castellano, y Kindle figura como alternativa electrónica en el catálogo. Elegir Tapa blanda define el objeto impreso de 320 páginas; Kindle ofrece la versión digital.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Las termas, ambientada en un pueblo con tintes de folclore y amistad juvenil, esta novela sitúa su tensión en Nueva York. Comparte con Un error del destino el peso de los encuentros inesperados, pero aquí pesa más el ocultamiento de identidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399242522",
+        "isbn-9791387906177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a6c5f860173c2030",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

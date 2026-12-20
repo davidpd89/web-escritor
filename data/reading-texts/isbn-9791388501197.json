@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791388501197",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales sanitarios y estudiantes de disciplinas médicas interesados en el abordaje multimodal del dolor quirúrgico y musculoesquelético. Por la especialización de su materia, se aleja de las guías generales de bienestar destinadas a lectores sin formación sanitaria.",
+      "texto": "Analgesia multimodal en cirugía y dolor musculoesquelético es el tema que ordenan las 50 preguntas clave del título. Andrés Hernández Ortiz, María del Rocío Angélica Alcántara Muñoz y el resto de autores firman un manual breve de Permanyer.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 40 páginas, una extensión que facilita su transporte junto con otros materiales de formación sanitaria. El formato físico permite realizar anotaciones durante el estudio y recuperar cuestiones concretas relacionadas con la analgesia multimodal.",
+      "texto": "40 páginas suma 50 Preguntas clave en: Analgesia multimodal en cirugía y dolor musculoesquelético en tapa blanda, ISBN 9791388501197. Permanyer lo publica en castellano con fecha 2026-11-10, como única presentación recogida.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía de atención farmacéutica en dolor Agudo comparte el interés por el dolor, pero desde la atención farmacéutica y el dolor agudo. 50 Preguntas clave en: Analgesia multimodal en cirugía y dolor musculoesquelético se organiza en preguntas y abarca cirugía y dolor musculoesquelético.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410312524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d3dd9bef1182deb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "136b06d89e322173",
+  "origen": "meta-web"
 }

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde al interés de lectores que buscan una aproximación sintética a la historia de la Iglesia desde el ensayo religioso. Sus 160 páginas encajan menos con quienes desean una investigación histórica de gran extensión o una lectura exclusivamente devocional.",
+      "texto": "La historia de la Iglesia constituye el asunto de Concisa historia de la Iglesia (CIENCIA Y FE), de Pedro Xavier Solís Cuadra. Sus 160 páginas sitúan esta publicación de Ediciones Cristiandad entre las obras de extensión contenida dedicadas a la historia religiosa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 160 páginas de la edición en tapa blanda permiten abordar la historia de la Iglesia en un volumen de extensión reducida. El ejemplar en papel facilita tomar apuntes al margen, señalar referencias y recuperar pasajes durante consultas posteriores.",
+      "texto": "Concisa historia de la Iglesia (CIENCIA Y FE) se publica en tapa blanda, con 160 páginas en castellano. Es una edición de Ediciones Cristiandad firmada por Pedro Xavier Solís Cuadra, y la tapa blanda es el formato recogido para este título.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Concisa historia de la Iglesia (CIENCIA Y FE) y Los curas y la mafia: Las conexiones del crimen organizado con la Iglesia católica en Italia: 189 (Imago Mundi), de Isaia Sales, comparten el interés por la Iglesia desde una perspectiva histórica. Pedro Xavier Solís Cuadra plantea una historia de la institución, mientras que el título de Isaia Sales delimita su objeto a las conexiones con el crimen organizado en Italia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423343935"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e091da65e30c0651",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

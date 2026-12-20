@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia de aventuras en clave infantil, firmada por Cinthya González Redondo. Con 52 páginas en tapa dura, está pensada para lectores que empiezan con libros ilustrados. Quien busque novela juvenil larga o géneros ajenos a las aventuras no encaja.",
+      "texto": "El país de las chuches da escenario y título al libro de Cinthya González Redondo. Fílide Ediciones lo incluye en aventuras e infantil, según su presentación editorial. Sus 52 páginas marcan un relato breve para primeros lectores de narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El país de las chuches solo está en Tapa dura en Fílide Ediciones. Con 52 páginas, el cartoné aguanta mejor el manejo infantil y se presta al regalo y a tenerlo a mano en casa. Es un volumen corto de Cinthya González Redondo para leer en una sentada.",
+      "texto": "52 páginas en tapa dura componen El país de las chuches. Fílide Ediciones limita los formatos disponibles a esa tapa dura en castellano. Cinthya González Redondo firma la edición fechada el 2026-10-22.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black 1 - Una herencia peligrosa también propone aventura infantil seriada. Juan Gómez-Jurado y Bárbara Montes parten de una herencia peligrosa; Cinthya González Redondo nombra un país de chuches sin número de serie en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417921378"
       ]
     }
   ],

@@ -4,19 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El camino del cuco, de Manuel Yebra Fernández, encaja con quien lee misterio y quiere una novela de 162 páginas. No encaja con quien busque ensayo o un libro largo de misterio con varias tramas.",
+      "texto": "Manuel Yebra Fernández sitúa El camino del cuco en misterio y thriller, y también en ocio y tiempo libre. Sus 162 páginas plantean una novela de misterio contenida, con el camino y el cuco como imágenes del título. Ediciones el Forastero lo publica en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda. Con 162 páginas, se lleva con facilidad y permite avanzar en la lectura fuera de casa.",
+      "texto": "Ediciones el Forastero publica El camino del cuco en tapa blanda. La edición en castellano tiene 162 páginas y es el único formato disponible.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas"
       ]
     }

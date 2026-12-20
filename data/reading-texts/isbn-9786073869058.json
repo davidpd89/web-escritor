@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en obras relacionadas con la ciencia, la psicología y el pensamiento. Se aleja de las preferencias de quienes buscan exclusivamente narrativa romántica o histórica.",
+      "texto": "Los cristales de la galaxia / The Crystals of the Galaxy, de Jacobo Grinberg-Zylberbaum, se presenta con los cristales y la galaxia como eje del título. La editorial lo incluye en ciencia, ensayo y psicología, una combinación que marca su lectura frente a una novela al uso.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Penguin Random House Grupo Editorial contiene 248 páginas en castellano. Su cubierta flexible facilita el transporte durante los desplazamientos cotidianos. El formato impreso permite subrayar conceptos, incorporar anotaciones al margen y volver a determinados pasajes relacionados con la ciencia y la psicología sin depender de un dispositivo electrónico.",
+      "texto": "ISBN 9786073869058 identifica la salida de Los cristales de la galaxia / The Crystals of the Galaxy, de Jacobo Grinberg-Zylberbaum, fechada el 2026-06-23. Penguin Random House Grupo Editorial la registra en castellano con 248 páginas. La encuadernación indicada es tapa blanda. No hay una segunda vía en Kindle ni una versión en audiolibro dentro de los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "isbn13",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
         "editorial",
-        "idioma",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La expansión del presente / The Expansion of the Present, de Jacobo Grinberg-Zylberbaum, pone el acento en el presente, mientras aquí el título remite a cristales de la galaxia. El prototipo / The Prototype, del mismo autor, se separa por ese prototipo que anuncia su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073871204",
+        "isbn-9786073871181"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d0734c117f31381d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788491926184",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ninfas del Nuevo Mundo: raptos, cornucopias, profecías: 33 (Parecos y Australes. Ensayos de Cultura de la Colonia), de Sarissa Carneiro, encaja con quien lee ensayo sobre cultura de la Colonia y quiere un estudio de 283 páginas. No encaja con quien busque una novela ni un manual práctico.",
+      "texto": "Ninfas del Nuevo Mundo: raptos, cornucopias, profecías: 33 (Parecos y Australes. Ensayos de Cultura de la Colonia), de Sarissa Carneiro, examina la cultura colonial desde el arte y el diseño. El título lo identifica como el n.º 33 en Parecos y Australes. Ensayos de Cultura de la Colonia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura. Con 283 páginas, ese formato sostiene mejor la consulta repetida y la conservación en la biblioteca.",
+      "texto": "Iberoamericana Editorial Vervuert, S.l. publica este título en tapa dura con 283 páginas en castellano, y también figura en Kindle. La edición impresa se apoya en encuadernación rígida, mientras Kindle ofrece la alternativa digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Apuntes de diseño de interiores: Principios básicos de escalas, espacios, colores y más, de Irina MONTES Montes de Oca, esta obra se centra en la cultura colonial y no en pautas de interiorismo. Con Dialéctica de la estetización: Ensayos sobre la relación entre el arte y la vida (Biblioteca de Filosofía), de Varios autores comparte el registro ensayístico sobre lo estético, pero acota el estudio a la serie de Sarissa Carneiro.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425454257",
+        "isbn-9789587713718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dcd19afb8e0ba6cb",
-  "origen": "meta-web"
+  "fuente_hash": "eff9cfd67d4db511",
+  "origen": "gemini-web"
 }

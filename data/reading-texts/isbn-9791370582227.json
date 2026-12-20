@@ -4,24 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al cómic de ciencia ficción que buscan continuar una colección centrada en un mismo personaje. El título lo identifica como el n.º 10, por lo que resulta menos adecuado para quienes prefieren comenzar una serie desde su primera entrega.",
+      "texto": "Quienes siguen la trayectoria del personaje de Marvel tienen en Marvel saga tpb. El viejo logan 10: hombre muerto logan el cierre de una etapa marcada por el agotamiento de su factor curativo. El título lo identifica como el n.º 10 de la colección de Panini Marvel, con Ed Brisson y Mike Henderson.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El argumento gira en torno al deterioro físico del Viejo Logan mientras busca una cura que solo le deja callejones sin salida. En ese trance aparece Mysterio para impedirle morir en paz, a lo largo de los doce números de Dead Man Logan.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 288 páginas en formato bunko, una extensión que permite distribuir la lectura en varias sesiones. La cubierta flexible reduce el peso añadido por la encuadernación y facilita su transporte.",
+      "texto": "Marvel saga tpb. El viejo logan 10: hombre muerto logan se publica en español en una única edición de tapa blanda (Bunko) bajo el sello Panini Marvel. Reúne 288 páginas con el ISBN 9791370582227 y fecha editorial 2026-12-17, sin alternativa en tapa dura ni digital en este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Marvel premiere. Destino de x 03: preludio al dia del juicio, ambos publicados por Panini Marvel, este tomo se centra en el tramo final individual de Logan en lugar de abrir un preludio coral. En comparación con Predator: blanco, negro y sangre, que reúne cuatro números en formato antológico, aquí se desarrolla una historia continua de doce entregas.",
+      "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370582210",
+        "isbn-9791370581664"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4ca261db792c731",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bcb2d9649d15278a",
+  "origen": "gemini-web"
 }

@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca en castellano un ensayo breve sobre decolonización, El laberinto decolonial: Sobre la genealogía, vigencia y los límites de la decolonización: 1109 (Mayor) de Saiba Bayo encaja por sus 112 páginas. No encaja con quien quiere narrativa o una introducción extensa sin enfoque en genealogía y límites.",
+      "texto": "El debate sobre la genealogía, vigencia y límites de la decolonización sitúa El laberinto decolonial: Sobre la genealogía, vigencia y los límites de la decolonización: 1109 (Mayor) entre lectores de teoría política y filosofía. Saiba Bayo aborda el problema en un ensayo breve identificado como el 1109 (Mayor).",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda, con 112 páginas de Los Libros de la Catarata. Esa edición en tapa blanda permite llevarlo y subrayar un texto corto pensado para lectura concentrada.",
+      "texto": "Los Libros de la Catarata publica El laberinto decolonial: Sobre la genealogía, vigencia y los límites de la decolonización: 1109 (Mayor) en tapa blanda con 112 páginas. La ficha del 2026-10-29 no contempla otras modalidades de lectura.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En diálogo con Contra la Ilustración oscura: Marx y Nietzsche frente al transhumanismo aceleracionista (Ensayo), de Carlos Fernández Liria, comparte la discusión crítica sobre marcos conceptuales, si bien El laberinto decolonial: Sobre la genealogía, vigencia y los límites de la decolonización: 1109 (Mayor) acota su examen a la decolonización. Frente a Aperturas al pensamiento político posfundacional (fuera de colección), de Laura Llevadot, ofrece un recorrido más ceñido a 112 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425454059",
+        "isbn-9791387833367"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ae02fbbdf7376573",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rachel Lynn Solomon sitúa su romance en Amsterdam, como anuncia el título, a lo largo de 352 páginas. Quien prefiera historias sin componente amoroso o sin viaje no encajará igual.",
+      "texto": "Rachel Lynn Solomon sitúa Lo que pasa en Amsterdam en Amsterdam, con el romance como eje declarado. Son 352 páginas, una novela completa centrada en lo que ocurre en esa ciudad nombrada en el título.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "352 páginas de romance de Rachel Lynn Solomon se llevan sin cargar en Kindle, algo útil si se lee viajando o en trayectos diarios. La tapa blanda de Titania queda para quien lo quiere en papel, prestarlo o guardarlo junto a otros romances. Como el título sitúa la historia en Amsterdam, el formato digital encaja además con leerlo fuera de casa.",
+      "texto": "Titania da a elegir entre tapa blanda y Kindle para las 352 páginas de Lo que pasa en Amsterdam. No figura audiolibro, así que la alternativa es solo entre el impreso en tapa blanda y la lectura digital en Kindle.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "autores",
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A siete años de ti, de Ashley Poston, plantea desde el título una distancia de siete años, frente al escenario de Amsterdam de Rachel Lynn Solomon. El chico nuevo, de Sarina Bowen, pone el foco en un personaje recién llegado, no en una ciudad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410391154",
+        "isbn-9788410391512"
       ]
     }
   ],

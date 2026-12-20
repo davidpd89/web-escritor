@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los geranios descosíos (Poesía. Adonáis), de Rocío Angulo Dorado, ocupa 74 páginas de poesía en Ediciones Rialp. Quien busque novela, relato seguido o ensayo argumentativo no tiene aquí prosa narrativa, sino una lectura poética breve para sesiones cortas.",
+      "texto": "Rocío Angulo Dorado firma Los geranios descosíos en Poesía. Adonáis, publicado por Ediciones Rialp en castellano. El poemario tiene 74 páginas y la editorial lo incluye en poesía. Su publicación data del 2 de marzo de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "idioma",
         "numero_paginas",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "74 páginas en tapa blanda dan un volumen corto para llevar, abrir por un poema concreto y releer sin compromiso de lectura larga. El ejemplar impreso de Ediciones Rialp también funciona como regalo breve para quien ya lee poesía.",
+      "texto": "74 páginas en tapa blanda es la única presentación registrada de Los geranios descosíos, con ISBN 9788432173417. La edición en castellano se publicó el 2 de marzo de 2026. No figura Kindle, audiolibro ni tapa dura para este poemario.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "titulo",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Oración de la lluvia (Poesía. Adonáis), de Carmen María López, comparte colección con Los geranios descosíos. Cambian autora y título: Rocío Angulo Dorado frente a Carmen María López.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788432173356"
       ]
     }
   ],

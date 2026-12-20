@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788422023586",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la espiritualidad cristiana y en un clásico firmado por San Francisco de Sales. No encaja con quien busca ficción o un manual de autoayuda actual, porque el título anuncia una introducción a la vida devota.",
+      "texto": "San Francisco de Sales firma Introduccion a la vida devota (Clasicos de espiritualidad). Quien busque un clásico de espiritualidad tiene aquí ese título concreto, editado por BAC - Biblioteca de Autores Cristianos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda resulta más ligero para llevar y consultar a diario; en Kindle se lee en el móvil y permite buscar términos. Con 296 páginas, el papel favorece subrayar y volver a pasajes concretos.",
+      "texto": "San Francisco de Sales llega en esta edición de BAC - Biblioteca de Autores Cristianos fechada el 2025-03-01, en castellano y dentro de Clasicos de espiritualidad. El impreso en tapa blanda suma 296 páginas, con ISBN 9788422023586. Kindle acompaña a esa edición, sin tapa dura ni audiolibro listados.",
       "evidencias": [
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas de Juan: 35 (COMPRENDER LA PALABRA), de Ignacio Rojas Galvez, se acerca por el ámbito religioso de su título. Introduccion a la vida devota se centra en la vida devota según San Francisco de Sales, no en las Cartas de Juan.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788422022589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af5489c1cb5668af",
+  "fuente_hash": "0f51a1dbad24c643",
   "origen": "meta-web"
 }

@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un testimonio en primera persona sobre cicatrices y reconstrucción, contado por MONITILY en 224 páginas. No encaja con quien busca ficción o un manual clínico, porque la editorial lo incluye en autoayuda, biografías y memorias.",
+      "texto": "Catarsis: El arte de florecer desde las cicatrices une autoayuda con biografías y memorias, según su clasificación editorial. MONITILY plantea ese florecer desde las cicatrices como eje del libro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Para Catarsis: El arte de florecer desde las cicatrices supone 224 páginas de La Esfera de los Libros, manejables para lectura con lápiz y para dejar marcas. Al ser tapa blanda, resulta más ligero para llevar a sesiones o talleres.",
+      "texto": "224 páginas en tapa blanda forman Catarsis: El arte de florecer desde las cicatrices, de MONITILY, publicado por La Esfera de los Libros en castellano. La clasificación en autoayuda y en biografías y memorias se lee aquí solo en papel, sin versión Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "editorial"
+        "autores",
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprendiendo a crecer desde la magia interior habla de crecer desde la magia interior, frente a florecer desde las cicatrices en Catarsis: El arte de florecer desde las cicatrices. Camino a la felicidad: Segunda parte se identifica como segunda parte, mientras el título de MONITILY no indica continuación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399265217",
+        "isbn-9788409941506"
       ]
     }
   ],

@@ -1,39 +1,43 @@
 {
   "id": "isbn-9791370273149",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "AGA_A_3053_04. Preparación de plantas para comercialización. AGA_C_001_3B de Miguel Ángel Maya Álvarez encaja con alumnado de AGA_C_001_3B que debe preparar plantas para venta. No encaja con quien busca ficción o manuales de empresa, porque pertenece a Manuales y formación y a vivero.",
+      "texto": "Preparación de plantas para comercialización define AGA_A_3053_04, firmado por Miguel Ángel Maya Álvarez. El código AGA_C_001_3B lo sitúa dentro de una secuencia formativa agraria.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, AGA_A_3053_04. Preparación de plantas para comercialización. AGA_C_001_3B ofrece 166 páginas manejables para tomar notas en clase. En Kindle permite llevar el contenido al invernadero y buscar un procedimiento sin cargar papel.",
+      "texto": "166 páginas en tapa blanda componen AGA_A_3053_04. Preparación de plantas para comercialización. AGA_C_001_3B, publicado por IC Editorial el 2026-09-01. La otra presentación de Miguel Ángel Maya Álvarez es Kindle. Así, la elección se reduce a ese impreso de 166 páginas o a su versión digital, sin tapa dura.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Producción de plantas y tepes en vivero. AGA_B_0578. cubre producción completa, mientras este título cierra el proceso en comercialización. Ambos pertenecen al ámbito de vivero, uno produce y otro prepara para venta.",
+      "texto": "AGA_A_3051_04. Siembra y trasplante de plantas. AGA_C_001_3B comparte autor y conjunto, pero se ocupa de sembrar y trasplantar. Producción de plantas y tepes en vivero. AGA_B_0578. amplía el foco a la producción en vivero.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791370274085",
         "isbn-9791388464331"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9132bca3af7e5fc",
+  "fuente_hash": "c301f9efe4448cb1",
   "origen": "meta-web"
 }

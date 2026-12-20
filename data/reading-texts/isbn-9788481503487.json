@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788481503487",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que necesitan entender la Operación Paso del Estrecho como dispositivo de tránsito entre dos continentes. No encaja con quien busca novela o relato personal. Su enfoque se mueve entre derecho, ensayo y formación.",
+      "texto": "La Operación Paso del Estrecho es el objeto de esta publicación de Francisco José Ruiz Boada, centrada en el tránsito de personas y vehículos entre dos continentes. Su enfoque interesa al estudio de los dispositivos de movilidad y de la actuación administrativa vinculada a ese tránsito, dentro de una obra editada por el Ministerio del Interior.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Operación Paso del Estrecho: el mayor dispositivo de tránsito de personas y vehículos entre dos continentes está en Tapa blanda, con 143 páginas editadas por Ministerio del Interior. Con ese recuento es lectura de tarde, y el blando facilita guardarlo en cajón o llevarlo a reunión.",
+      "texto": "Operación Paso del Estrecho: el mayor dispositivo de tránsito de personas y vehículos entre dos continentes se publica en tapa blanda, con 143 páginas. La edición del Ministerio del Interior está escrita en castellano, lleva el ISBN 9788481503487 y tiene fecha del 10 de diciembre de 2026.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Operación Paso del Estrecho: el mayor dispositivo de tránsito de personas y vehículos entre dos continentes comparte el interés por la organización de actuaciones ante situaciones específicas con Protección de las personas con discapacidad electrodependientes ante emergencias del suministro energético: 97 (Cermi.es). Francisco José Ruiz Boada trata un dispositivo de tránsito de personas y vehículos; Gloria Álvarez Ramírez se centra en la protección de personas electrodependientes ante emergencias energéticas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388556029"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09b5984b9af9a41f",
-  "origen": "meta-web"
+  "fuente_hash": "9f17dc7940dc92a2",
+  "origen": "copilot-web"
 }

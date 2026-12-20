@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Al Garete, de Esteban Casañas Lostal, encaja con quien busca un relato de vida en tapa blanda y dispone de tiempo para 400 páginas. No encaja con quien busca una guía práctica o una novela, porque la editorial lo incluye en biografías y memorias.",
+      "texto": "Al Garete se presenta como biografía y memoria de Esteban Casañas Lostal, publicado por Palibrio en junio de 2021. Sus 400 páginas exigen una lectura sostenida, propia de quien quiere seguir un recorrido vital completo y no una semblanza corta. El título, sin nombre ni subtítulo explicativo, deja todo el peso en esa voz memorialística.",
       "evidencias": [
         "titulo",
+        "categorias",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 400 páginas se prestan a la lectura pausada en casa y a subrayar el recorrido vital. En Kindle, el mismo texto se lleva entero en el móvil para leer en trayectos sin cargar el volumen.",
+      "texto": "Palibrio edita Al Garete en tapa blanda y en Kindle. El volumen impreso llega a 400 páginas, así que la elección digital evita manejar ese grosor concreto.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carmen Hernández. Notas biográficas: 134 (MAIOR), de Aquilino Cayuela, también se anuncia como notas biográficas. Al Garete, en cambio, lleva un título sin nombre propio y se atribuye a Esteban Casañas Lostal en biografías y memorias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788422022046"
       ]
     }
   ],

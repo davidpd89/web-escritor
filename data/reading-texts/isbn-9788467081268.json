@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soy la nueva encaja con lectores que buscan narrativa contemporánea vinculada al humor. Su combinación de ficción y temática humorística responde a gustos distintos de los de quienes prefieren ensayos, manuales o recopilaciones de chistes.",
+      "texto": "Beatriz Arias presenta Soy la nueva como narrativa contemporánea clasificada en humor. El título pone el foco en ser la nueva, y la obra alcanza 328 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 328 páginas de Soy la nueva pueden leerse en tapa blanda o en Kindle. La primera opción permite conservar y prestar el ejemplar físico, mientras que la segunda facilita continuar la lectura en el móvil sin transportar el libro.",
+      "texto": "Editorial Espasa ofrece Soy la nueva en tapa blanda de 328 páginas. La alternativa registrada es Kindle, sin tapa dura ni audiolibro.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cita (Magnánimos), de Pau Valls, sirve como contraste breve frente a Soy la nueva, de Beatriz Arias. También aparece La intriga del funeral inconveniente (Biblioteca Breve), de Eduardo Mendoza, cuyo título apunta a una intriga en un funeral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419605429",
+        "isbn-9788432249747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f4e419b2cfc53de8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

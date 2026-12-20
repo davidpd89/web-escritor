@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jacinta Cremades firma una propuesta de novela histórica que encaja con quienes buscan ficción ambientada en el pasado en una extensión media de 320 páginas. Quien prefiera ensayo filosófico, divulgación técnica o relatos breves encontrará aquí otro registro.",
+      "texto": "La pasajera del Orient Express, escrita por Jacinta Cremades y editada por Grijalbo, despliega 320 páginas en castellano. Responde a quienes buscan ficción ambientada en trenes históricos y relatos de época.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son las dos vías de lectura de La pasajera del Orient Express, con 320 páginas editadas por Grijalbo. El ejemplar físico sirve para estantería o subrayado tradicional, mientras que Kindle facilita llevar el título en el móvil o lector digital.",
+      "texto": "Grijalbo dispone de este título en tapa blanda, con 320 páginas, y en Kindle. La edición en papel marca la extensión de 320 páginas, mientras Kindle ofrece el acceso electrónico desde 2026-09-17.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La avenida de las ilusiones (Novela histórica) coincide en el peso del marco histórico, pero abandona el escenario ferroviario de La pasajera del Orient Express. 6:01 comparte la referencia horaria y el pulso narrativo con un planteamiento distinto.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425375033",
+        "isbn-9781678189235"
       ]
     }
   ],

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Doce gatos celebran la Navidad se dirige a lectores infantiles interesados en los animales y las celebraciones navideñas. Sus 32 páginas permiten compartir la lectura en familia durante las fiestas, aunque encaja menos con niños que ya buscan historias de mayor extensión.",
+      "texto": "Alison Ritchie firma Doce gatos celebran la Navidad, un libro de 32 páginas editado por Patas el 2026-10-15. Combina motivo festivo y felinos en castellano para público infantil.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 32 páginas en castellano y dispone de una cubierta rígida que protege el volumen durante las lecturas repetidas. Su extensión permite dedicarle una sesión de lectura compartida y conservarlo como parte de la biblioteca infantil navideña.",
+      "texto": "Tapa dura es el único formato recogido para Doce gatos celebran la Navidad, bajo la edición Tapa dura · Patas e ISBN 9788414074800. Aporta 32 páginas en castellano con fecha editorial 2026-10-15, sin opción paralela en rústica ni e-book.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
+        "edicion",
+        "isbn13",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diez gatos aburridos (colección O), de Txabi Arnal Gil: Diez gatos aburridos (colección O), de Txabi Arnal Gil. coincide en el protagonismo felino y el conteo, pero sin el marco navideño. Capibara y un día patas arriba, de Carla Gracia Mercadé: Capibara y un día patas arriba, de Carla Gracia Mercadé. gira en torno a un animal en clave lúdica, aunque cambia la especie y el eje festivo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788424677800",
+        "isbn-9788498718058"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d9194b77653063b0",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

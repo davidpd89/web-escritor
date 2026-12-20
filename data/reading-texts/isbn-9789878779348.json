@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere cocina práctica en castellano con la propuesta de Pablo Martín López Tascón en 224 páginas. No encaja con quien busca novela, porque la editorial lo incluye en cocina.",
+      "texto": "Jugando al chef, de Pablo Martín López Tascón, se sitúa en el ámbito de la cocina y toma la figura del chef como referencia. Su título relaciona la actividad culinaria con el juego, por lo que interesa a lectores que buscan libros sobre cocina desde ese planteamiento. Editorial Autores de Argentina lo publica como obra gastronómica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda sirve para tener Jugando al chef abierto en la encimera; Kindle, que también está, permite llevar sus 224 páginas en el móvil y buscar ingredientes. Ambos son la misma edición en castellano de Editorial Autores de Argentina.",
+      "texto": "Jugando al chef puede elegirse en tapa blanda o Kindle. La versión impresa de Editorial Autores de Argentina contiene 224 páginas y está publicada en castellano. Kindle constituye la alternativa digital para esta obra de Pablo Martín López Tascón.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
         "editorial",
-        "idioma"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Festival de tapas (Gastronomía y cocina) comparte con Jugando al chef el interés por la preparación culinaria. El primero delimita su temática a las tapas, mientras que el libro de Pablo Martín López Tascón utiliza la figura del chef como eje de su título. Dulces caseros (Gastronomía y cocina) ofrece otra referencia cercana, centrada expresamente en la repostería doméstica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370310547",
+        "isbn-9791370310523"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8f37fe7f3107b645",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

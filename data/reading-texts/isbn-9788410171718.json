@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Natalia Mendoza escribe ensayos sobre duelo y porvenir en El extravío de los signos. Quien busque autoayuda práctica o una novela sobre una pérdida encontrará reflexión ensayística de 240 páginas.",
+      "texto": "Natalia Mendoza reúne Ensayos sobre duelo y porvenir en El extravío de los signos: 19 (Pequeños tratados). El título lo identifica como el n.º 19 de Pequeños tratados y el libro se clasifica en Ensayo y Política y actualidad. Sus 240 páginas se dirigen a quien lea ensayo sobre duelo y porvenir.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El extravío de los signos: Ensayos sobre duelo y porvenir: 19 (Pequeños tratados), de Natalia Mendoza, ocupa 240 páginas en tapa blanda de Editorial Periférica. El papel acompaña una lectura lenta, con subrayados y vueltas a un ensayo concreto sin depender de batería. No consta Kindle ni audiolibro para leer en el móvil o escuchar los ensayos.",
+      "texto": "Editorial Periférica lo edita en tapa blanda con 240 páginas el 2026-01-26. No consta edición en Kindle.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bailando en un encierro: Duelo, danza y activismo en las manifestaciones del Verano Boricua de 2019 (Revoluciona) comparte el duelo, pero lo une a danza y activismo. DUELO DECOLONIAL: Migración, necropolítica y el cuidado común (Serie General Universitaria) lo vincula a migración y necropolítica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798350709179",
+        "isbn-9791387639815"
       ]
     }
   ],

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de la memoria. Alcalá de Guadaíra: 1 se dirige a lectores de relatos interesados en la memoria y en las referencias a lugares concretos. El título vincula los cuentos con Alcalá de Guadaíra y la edición reúne 64 páginas. Su planteamiento se distingue de una novela extensa o de una guía turística de la localidad.",
+      "texto": "Cuentos de la memoria. Alcalá de Guadaíra: 1 reúne piezas breves en 64 páginas firmadas por Diego Magdaleno Hernández. El título lo identifica como el n.º 1 de una serie vinculada a Alcalá de Guadaíra, con extensión corta para lecturas seguidas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos de la memoria. Alcalá de Guadaíra: 1 está disponible en tapa dura, con 64 páginas publicadas por Andariega Editorial. El formato físico permite conservar los cuentos en un volumen encuadernado con cubierta rígida y utilizarlo como regalo. Su extensión facilita leerlo sin necesidad de transportar un libro voluminoso.",
+      "texto": "Andariega Editorial publica Cuentos de la memoria. Alcalá de Guadaíra: 1 en tapa dura con 64 páginas en castellano. Esta edición de 2026-12-09 mantiene la encuadernación rígida como única opción del catálogo.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos, de Claudia Hernández comparte el formato de narración breve con Cuentos de la memoria. Alcalá de Guadaíra: 1, aunque este último ancla su numeración en Alcalá de Guadaíra. También puede cotejarse con Los cuentos de Agatha, de Agatha Hernández, de autoría individual como la obra de Diego Magdaleno Hernández.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399267402",
+        "isbn-9789801882763"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2989ab53c4d5a92c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

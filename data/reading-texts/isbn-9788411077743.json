@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la narrativa contemporánea de Marguerite Duras y de las historias centradas en los personajes. No encaja con quien busque una novela de aventuras o una novela de intriga con trama de género.",
+      "texto": "Un dique contra el Pacífico (Andanzas), de Marguerite Duras, pertenece a la narrativa contemporánea. El título sitúa un dique y el Pacífico como referencias centrales de la obra. Tusquets Editores la publica dentro de Andanzas, en una edición en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, de 304 páginas, un formato manejable para una lectura seguida en casa o fuera. Como única opción, no hay que decidir entre ediciones: la elección es esa tapa blanda de Tusquets Editores.",
+      "texto": "Tusquets Editores publica Un dique contra el Pacífico (Andanzas) en tapa blanda, con 304 páginas en castellano. Esta edición de Marguerite Duras lleva el ISBN 9788411077743 y tiene fecha de publicación 2026-04-15. La encuadernación disponible para esta referencia es tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "edicion"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una joven en Tokio (Andanzas), de Aki Shimazaki, comparte con Un dique contra el Pacífico (Andanzas) su pertenencia a la colección Andanzas y la presencia de una referencia geográfica en el título. La diferencia está en el lugar anunciado: Aki Shimazaki sitúa su propuesta en Tokio, mientras que Marguerite Duras introduce el Pacífico y un dique como elementos centrales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411076098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "61912875394d3a63",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

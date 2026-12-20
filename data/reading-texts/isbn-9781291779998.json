@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en biografías y memorias escritas por Maria Esperanza Guerrero Villalba. Quien busque ficción o un ensayo general no encontrará aquí ese planteamiento.",
+      "texto": "Epangelia, de Maria Esperanza Guerrero Villalba, se presenta dentro de biografías y memorias sin subtítulo que concrete el periodo o la persona retratada. Lulu.com lo publica con 212 páginas en castellano. La fecha editorial citada es 2026-05-21.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 212 páginas en edición de Lulu.com y en castellano. Esa extensión permite leer Epangelia en pocos días, con pasajes que se retoman sin releer mucho. El formato de tapa blanda facilita subrayar y prestarlo sin depender de un dispositivo.",
+      "texto": "212 páginas en tapa blanda tiene Epangelia en Lulu.com. Tapa blanda es el único formato citado para la edición en castellano.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial",
-        "edicion",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andrea. Memorias con nombre de mujer, de Maria Rosa Pérez Pérez, declara memorias en el subtítulo. Epangelia, de Maria Esperanza Guerrero Villalba, no lleva subtítulo que aclare ese enfoque.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388580529"
       ]
     }
   ],

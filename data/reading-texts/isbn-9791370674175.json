@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El día después del silencio, de Maria Pilar López García, encaja con lectores de ciencia ficción que prefieren obras breves en castellano. Sus 132 páginas permiten terminarlo en una o dos sesiones, por lo que no es la opción para quien busca sagas extensas o libros de consulta.",
+      "texto": "Maria Pilar López García firma El día después del silencio, una obra de narrativa contemporánea de 132 páginas que la ficha editorial asocia también a ciencia ficción. Encaja con quien prefiere ficciones breves en castellano con margen para el giro especulativo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grupo Editorial Círculo Rojo publica este título en tapa blanda. Con 132 páginas, el formato flexible resulta ligero para transportar en cualquier bolso y cómodo para leer fuera de casa.",
+      "texto": "Tapa blanda es el único formato de Grupo Editorial Círculo Rojo para El día después del silencio, con 132 páginas fechadas el 2026-10-29. Carece de variantes en tapa dura o e-book dentro de la oferta registrada.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Donde Nadie Responde, de Fran Rosmarino, comparte el pulso narrativo breve, pero se diferencia por el contraste entre silencio y especulación que sugiere su título. Con Las miserias del héroe, de Germán Temprano, se aleja del retrato centrado en figuras heroicas para mantener una extensión más reducida.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370674687",
+        "isbn-9791370671600"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85cd672e659e6723",
+  "fuente_hash": "3609907b8e3e6002",
   "origen": "gemini-web"
 }

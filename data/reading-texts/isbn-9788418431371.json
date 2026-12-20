@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hijos de dioses y guerreros (OZ EDITORIAL) encaja con quien busca fantasía con base histórica y relato de 408 páginas. No encaja con quien quiere manual o ensayo breve, porque lo firma Shauna Lawless y la editorial lo incluye en fantasía.",
+      "texto": "Shauna Lawless titula su novela Hijos de dioses y guerreros y la sitúa entre fantasía y novela histórica. Sus 408 páginas piden una lectura larga, no una novela breve de aventuras. Dioses y guerreros son el gancho que el propio título anuncia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 408 páginas aguantan la lectura prolongada y el transporte diario. Es el formato recogido y permite marcar capítulos sin depender de batería.",
+      "texto": "408 páginas en tapa blanda forman el volumen de Shauna Lawless en Oz Editorial. Hijos de dioses y guerreros (OZ EDITORIAL) se presenta así, sin otra encuadernación. No consta tapa dura ni Kindle.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El soldado de la niebla: 1 (Los registros de Latro) comparte el mundo de guerreros y dioses antiguos sugerido por su serie. Hijos de dioses y guerreros (OZ EDITORIAL) no lleva número de serie en el título, frente al 1 de aquel.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399187335"
       ]
     }
   ],

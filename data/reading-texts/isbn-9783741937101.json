@@ -1,28 +1,44 @@
 {
   "id": "isbn-9783741937101",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un volumen amplio sobre Art deco (ARTE), de Markus Hattstein. Sus 480 páginas piden una lectura de consulta pausada; quien busque una novela o una introducción breve encontrará un formato más extenso de lo que necesita.",
+      "texto": "Art deco (ARTE), de Markus Hattstein, reúne 480 páginas sobre ese movimiento dentro de la serie ARTE de Konemann. Sirve a quien quiere una visión amplia del art deco vinculada también a historia, según la clasificación editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, en la edición de Konemann. Con 480 páginas, es un ejemplar para consultar en casa o llevar en una bolsa amplia, más que para leer de pie o guardar en un bolsillo.",
+      "texto": "Konemann ofrece Art deco (ARTE) únicamente en tapa blanda. El dato que define esta edición es su extensión de 480 páginas en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Art of rome (ARTE), de Ruth Dangelmaier, comparte la serie ARTE con Art deco (ARTE), pero cambia de autor y de tema señalado en el título. Russian painting (PINTURA), de Daniel Kiecol, pasa a la serie PINTURA frente al movimiento que nombra Markus Hattstein.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9783741937378",
+        "isbn-9783741937408"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe4b0a94ecc8f8c9",
+  "fuente_hash": "4c38a13e48739fb8",
   "origen": "meta-web"
 }

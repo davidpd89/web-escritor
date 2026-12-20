@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia breve de 130 páginas de Arquímedes Rivera Olazábal entre fantasía y narrativa contemporánea. No encaja con quien quiere novela larga o evita relatos donde aparecen personajes sin autor en la mente.",
+      "texto": "Arquímedes Rivera Olazábal reúne 130 páginas en Personajes sin autor en la mente, editado por Editorial Letra Minúscula. Atrae a lectores que buscan fantasía breve vinculada a la creación y al arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 130 páginas se leen de una sentada y se prestan bien. En Kindle, Personajes sin autor en la mente ocupa poco y se lleva completo en el móvil para releer fragmentos.",
+      "texto": "Tapa blanda y Kindle figuran entre los formatos de Personajes sin autor en la mente, con 130 páginas en la edición de Editorial Letra Minúscula. El registro impreso corresponde a Tapa blanda · Editorial Letra Minúscula, fechado el 2026-10-20.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cuentos de hadas para adultos: 1 (Narrativa), de Jean Qui Rit: Cuentos de hadas para adultos: 1 (Narrativa), de Jean Qui Rit., comparte el cruce con lo fantástico pero prescinde de la numeración de serie. Con Danza de mentiras, de Brittney Arena: Danza de mentiras, de Brittney Arena. difiere en autoría y en la adscripción a Editorial Letra Minúscula.",
+      "evidencias": [
+        "afines_catalogo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411367561",
+        "isbn-9788410116252"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "de80aec6a4dc5752",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

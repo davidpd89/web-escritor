@@ -4,21 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que busquen un volumen breve de Mario Arteca para leer por sesiones cortas o releer poemas sueltos. La edición de Blurb tiene 88 páginas, así que pide menos compromiso que un poemario extenso. No encaja con quien prefiera narrativa, ensayo o una historia continuada.",
+      "texto": "88 páginas componen Cuello Mao, de Mario Arteca, un libro clasificado como poesía y publicado en castellano por Blurb. La referencia a la prenda del título lo distingue de poemarios titulados por un lugar o un sentimiento. Su fecha, 2024-08-23, lo sitúa entre las novedades de poesía de ese verano editorial.",
       "evidencias": [
-        "categorias",
+        "numero_paginas",
+        "titulo",
         "autores",
+        "categorias",
+        "idioma",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, un formato ligero para llevar en el bolso y abrir en ratos cortos sin cargar un tomo rígido. Sus 88 páginas hacen que el ejemplar de Blurb sea manejable para transportarlo a diario. Para regalarlo, conviene tener en cuenta que es un libro breve y flexible, no un volumen de sobremesa.",
+      "texto": "9781961722033 es el ISBN del ejemplar en tapa blanda, único formato disponible para Mario Arteca en esta ficha. No figura Kindle ni audiolibro junto a Cuello Mao, así que la lectura pasa por el papel. Blurb firma esa presentación impresa en castellano.",
       "evidencias": [
+        "isbn13",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "titulo",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asentamiento en la civilidad, de Youre Merino, acompaña a Cuello Mao en poesía, pero su título habla de civilidad frente a la prenda que nombra Mario Arteca. Biografía para encontrarme (Hispánica), de Mario Benedetti, comparte el nombre Mario en la autoría y se presenta como biografía, no con un título de prenda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781961722101",
+        "isbn-9788410496446"
       ]
     }
   ],

@@ -4,18 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan un acercamiento breve a los animales del mar, y no sirve para quienes desean narrativa compleja o enfoque adulto. La obra de Susaeta Ediciones reúne 12 páginas en libro de cartón.",
+      "texto": "Animales del mar (Libro con asa) reúne animales marinos en 12 páginas y suma un asa para agarrarlo. El mar delimita el grupo frente a animales del bosque o de la granja de Susaeta Ediciones. Encaja cuando se quieren nombrar animales del mar en un álbum breve y manejable.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
-        "edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La estructura de Animales del mar (Libro con asa) permite sujetarlo por el asa para moverlo de una habitación a otra o sacarlo de paseo. Con 12 páginas de cartón, aguanta consultas frecuentes.",
+      "texto": "Sujetar el asa y hojear las páginas de cartón ordena el uso de Animales del mar. Cada página sirve para señalar y nombrar los animales marinos antes de pasar a la siguiente. Al terminar las 12 páginas, se puede repetir pidiendo que se encuentre un animal del mar concreto.",
       "evidencias": [
         "titulo",
         "edicion",
@@ -24,17 +22,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Únicamente figura en Tapa dura, acorde con su edición como libro de cartón de Susaeta Ediciones. Sus 12 páginas favorecen el uso manual y el regalo en papel, sin edición digital ni sonora.",
+      "texto": "Susaeta Ediciones ofrece Animales del mar (Libro con asa) en tapa dura, como libro de cartón fechado el 2026-04-14. Son 12 páginas en castellano en una única presentación física con asa. No hay tapa blanda ni edición digital entre los formatos disponibles para este título.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "edicion",
-        "autores",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animales del bosque (Libro con asa) comparte asa y estructura, cambiando el mar por el bosque. Animales (Bebé feliz) presenta animales sin concretar mar, bosque o granja en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343064",
+        "isbn-9791370342975"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a3fe808de394443b",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

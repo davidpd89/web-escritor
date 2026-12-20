@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jane Austen firma una novela de 448 páginas en tapa blanda, pensada para quien lee ficción clásica de relaciones y enredos sentimentales. Quien busque fantasía, thriller actual o una lectura muy breve encontrará otro tono y otra extensión.",
+      "texto": "Jane Austen es la autora de Emma, identificado como 3 (Nueva) en esta edición de Rinoceronte Editora. Se incluye en clásicos y narrativa contemporánea, con 448 páginas y fecha 2026-11-18. Quien busque a Jane Austen en una edición numerada tiene aquí esa referencia concreta.",
       "evidencias": [
         "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda, con 448 páginas que se transportan mejor que un volumen rígido equivalente. Sin Kindle ni audiolibro registrados, la lectura en móvil o de oído queda fuera de esta edición.",
+      "texto": "448 páginas en tapa blanda, Kindle y audiolibro son las tres opciones para Emma: 3 (Nueva). Rinoceronte Editora recoge así impreso, digital y audio.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emma (Pocket) presenta el mismo título de Jane Austen en otra edición señalada entre paréntesis. Persuasión, también de Jane Austen, cambia de novela manteniendo autora y condición clásica.",
+      "texto": "Persuasión, de Jane Austen, comparte autoría con Emma: 3 (Nueva). La diferencia visible está en el título, Persuasión frente a Emma, y en que esta edición se identifica como 3 (Nueva).",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387752606",
         "isbn-9781387858644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52994c9f61974664",
+  "fuente_hash": "fdc55727709f42dc",
   "origen": "meta-web"
 }

@@ -1,28 +1,49 @@
 {
   "id": "isbn-9788409833078",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amiga Hablemos De Plata 2ªedicion encaja con lectores interesados en abordar cuestiones económicas desde una perspectiva de autoayuda y reflexión personal. Su planteamiento se distancia de las lecturas destinadas a la formación técnica en fiscalidad o contabilidad.",
+      "texto": "Amiga Hablemos De Plata 2ªedicion, firmada por Laura Visco, revisa el dinero desde una segunda edición de 293 páginas. Publicada por Amiga, Hablemos de Plata el 2026-10-07 en castellano, cruza registros de autoayuda y ensayo. El planteamiento se apoya en la actualización respecto a la entrega anterior.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 293 páginas en un volumen de formato bunko. El soporte físico permite subrayar conceptos, incorporar anotaciones personales y recuperar pasajes durante consultas posteriores.",
+      "texto": "Tapa blanda (Bunko) es la presentación de Amiga Hablemos De Plata 2ªedicion en el sello Amiga, Hablemos de Plata. Sus 293 páginas corresponden a esta edición en castellano fechada el 2026-10-07. No se registran formatos Kindle ni audiolibro en la ficha.",
       "evidencias": [
-        "numero_paginas",
+        "formatos_disponibles",
         "edicion",
-        "formatos_disponibles"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chicas, hablemos de dinero: Haz que tus ahorros trabajen para ti, de Elena Moya coincide con Amiga Hablemos De Plata 2ªedicion en el tono conversacional sobre finanzas cotidianas. En cambio, Florecer: El arte de crear conexión y propósito en comunidad (Desarrollo personal), de Daniel Coyle desplaza el eje hacia la dinámica comunitaria frente a las 293 páginas de Laura Visco.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387520847",
+        "isbn-9791387513344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28445c2631e74019",
-  "origen": "chatgpt-web"
+  "fuente_hash": "156d262093ee5600",
+  "origen": "gemini-web"
 }

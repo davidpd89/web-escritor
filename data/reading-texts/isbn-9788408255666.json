@@ -4,17 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil que disfruta explorando libros con piezas móviles y elementos para jugar. Su propuesta de miedo y sus solapas lo separan de los cuentos convencionales; quienes prefieran una narración extensa encontrarán aquí un libro de 18 páginas centrado en la interacción.",
+      "texto": "Gilles Baum y Amandine Piu firman un libro de cartón de terror infantil pensado para mirar una calle con solapas. Sus 18 páginas sitúan la lectura en la manipulación de cada desplegable, no en un texto largo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza desplegando el libro y levantando sus solapas para explorar las distintas partes de La calle del miedo: Un libro desplegable con solapas (Libros con elementos para jugar). Sus 18 páginas de cartón permiten combinar la observación con la manipulación de los elementos incorporados.",
+      "texto": "Cada apertura despliega la calle del miedo y deja solapas para levantar durante el recorrido. El juego está en abrir, desplegar y volver a cerrar esos elementos en las 18 páginas de cartón.",
       "evidencias": [
         "titulo",
         "edicion",
@@ -23,17 +23,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura corresponde a una edición de cartón de 18 páginas, pensada para manipular las solapas y abrir los desplegables. Es un formato físico en el que el mecanismo de las páginas forma parte de la actividad de lectura y juego.",
+      "texto": "Gilles Baum y Amandine Piu aparecen en un libro de cartón de Timun Mas Infantil, catalogado como tapa dura y con ISBN 9788408255666. Sus 18 páginas incorporan solapas y desplegables dentro de Libros con elementos para jugar. La fecha editorial es 2026-09-23 y el idioma es castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "edicion",
+        "editorial",
+        "isbn13",
         "numero_paginas",
+        "titulo",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El callejón Susto (Libros con elementos para jugar) comparte calle, susto y elementos para jugar, aunque lo firma Ingela P. Arrhenius en solitario. La calle Navidad. Libro desplegable (Libros con elementos para jugar) mantiene el desplegable callejero y cambia el miedo por Navidad.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408243090",
+        "isbn-9788408315186"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d95329f391dfe6e2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

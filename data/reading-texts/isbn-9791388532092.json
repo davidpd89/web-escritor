@@ -4,25 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cóndor encaja con lectores de ciencia ficción que buscan una obra de extensión reducida. Sus 108 páginas permiten abordar el género mediante una lectura contenida, frente a las preferencias de quienes buscan grandes sagas especulativas o narraciones realistas ajenas a la ciencia ficción.",
+      "texto": "Ciencia ficción breve es la propuesta de Cóndor, obra de Alejandro González Serrano publicada el 2026-11-18 por Editorial Autografía. Con 108 páginas, se dirige a lectores que prefieren desarrollos contenidos dentro del género especulativo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 108 páginas en castellano, por lo que constituye un volumen de poco grosor que puede transportarse durante los desplazamientos cotidianos. El formato físico permite alternar sesiones breves de lectura, señalar fragmentos y conservar el ejemplar sin depender de una pantalla.",
+      "texto": "Tapa blanda identifica la edición en castellano de Cóndor, de 108 páginas. Editorial Autografía lo registra bajo el ISBN 9791388532092 sin alternativas digitales ni de tapa dura en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El Concilio del futuro: un mundo sin eureka, de Alejandro Gutiérrez Bolívar, Cóndor ofrece un recorrido más compacto de Alejandro González Serrano con 108 páginas. Con Zona Restringida / Restricted Area, de Anyuli González Oliver, comparte el marco de ciencia ficción, pero se distancia de antologías corales como Brumas y engranes, de Letraria Editorial, Michelle Volt, David Green, Alejandro R. Gallegos, Josué Martínez, Nohemí Díaz Santillán, Leonardo Espinoza, Luis David Balderas, Tania M. García, Federico Guardado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786076987438",
+        "isbn-9791388580277",
+        "isbn-9786073953009"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bfef045c424418a6",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

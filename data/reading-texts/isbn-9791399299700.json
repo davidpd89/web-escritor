@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo las sábanas encaja con lectores interesados en los relatos de narrativa contemporánea y los libros de extensión reducida. Sus 96 páginas responden menos a las preferencias de quienes buscan una novela extensa con una trama continuada.",
+      "texto": "Bajo las sábanas está planteado como un conjunto de relatos breves firmado por María Barragán. Con 96 páginas publicadas por Editorial Niebla el 2026-10-16, se dirige a quienes buscan piezas cortas dentro de este título.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 96 páginas, una extensión que facilita transportar el volumen y leerlo fuera de casa. Su formato físico permite también marcar pasajes y regresar a los relatos en distintas sesiones.",
+      "texto": "Tapa blanda es la única edición registrada para Bajo las sábanas en este catálogo, con 96 páginas bajo el sello Editorial Niebla. La ficha de edición refleja 96 páginas en castellano con ISBN 9791399299700.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cuentos de Ana María Matute, de Ana María Matute, Bajo las sábanas reúne textos breves de María Barragán en 96 páginas, sin compartir autoría con la obra de Matute. También se aproxima a Cuentos del abuelo, de Luis Ricardo Súarez por su condición de volumen de cuentos en el catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788423370047",
+        "isbn-9791399183221"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8d7b2b6189f3c789",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -1,42 +1,44 @@
 {
   "id": "isbn-9788411005241",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El regreso de China: La batalla con Estados Unidos por el nuevo orden mundial (GEOPOLÍTICA) reúne 336 páginas centradas en geopolítica, economía y actualidad internacional. Juan Vázquez Rojo escribe para lectores atentos a la rivalidad entre potencias; no encaja con quien busca análisis puramente contables ni ficción.",
+      "texto": "Juan Vázquez Rojo plantea El regreso de China como batalla con Estados Unidos por el nuevo orden mundial. La colección GEOPOLÍTICA y sus 336 páginas lo sitúan en política y actualidad para lectores adultos. El foco no es China aislada, sino su pulso con Estados Unidos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Península distribuye este título de 336 páginas en tapa blanda y en Kindle. El formato impreso sienta bien para seguir mapas o capítulos extensos de ensayo, y el electrónico permite consultarlo en el móvil o tablet sin cargar peso.",
+      "texto": "El regreso de China: La batalla con Estados Unidos por el nuevo orden mundial reúne 336 páginas en tapa blanda de Ediciones Península, dentro de GEOPOLÍTICA. Kindle consta como alternativa a esa edición en castellano de Juan Vázquez Rojo. No aparecen tapa dura ni audiolibro entre los formatos citados.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con A toda máquina: China y la gran carrera por el futuro, de Dan Wang, coincide en situar a China en el centro del debate, aunque aquí el eje explícito es el pulso estratégico con Estados Unidos. Frente a Buena economía para tiempos difíciles: En busca de mejores soluciones a nuestros mayores problemas (Pensamiento), de Esther Duflo, Abhijit Banerjee, pesa más el tablero geopolítico que la política económica aplicada.",
+      "texto": "A toda máquina: China y la gran carrera por el futuro, de Dan Wang, comparte a China como centro y la idea de carrera por el futuro. El regreso de China, de Juan Vázquez Rojo, desplaza el eje a la batalla con Estados Unidos por el nuevo orden mundial. Uno mira la carrera china y el otro el choque por el orden.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788410424470",
-        "isbn-9788430619832"
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eda1a4c461becaf6",
-  "origen": "gemini-web"
+  "fuente_hash": "a62896c104b06a39",
+  "origen": "meta-web"
 }

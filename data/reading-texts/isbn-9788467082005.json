@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren aplicar ideas de los clásicos a su vida diaria. No encaja con quien busque un estudio histórico de la filosofía, porque Carpe diem, de Emilio del Río, propone autoayuda a partir de los clásicos.",
+      "texto": "Recursos de la tradición clásica para orientar decisiones diarias vertebran Carpe diem: Autoayúdate con los clásicos (Ciencias Humanas y Sociales), de Emilio del Río, útil para lectores que buscan reflexión filosófica aplicada. Quien espere un tratado académico de filología o una biografía cronológica de autores grecolatinos notará un enfoque más selectivo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 352 páginas permiten leerlo por capítulos y volver a los pasajes que interesan. En Kindle se lleva entero en el móvil, lo que facilita la lectura breve entre tareas.",
+      "texto": "Trescientas cincuenta y dos páginas en tapa blanda y edición Kindle forman la oferta de Booket en castellano, publicada el 27 de mayo de 2026. La edición de bolsillo encaja con la lectura secuencial de capítulos, mientras que el archivo digital facilita buscar pasajes concretos.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Persuasión práctica ocupa Que no cunda el pánico: Habla para que te escuchen en el trabajo, en tus relaciones y ante extraños, de Emilio del Río, que comparte firma pero desplaza el eje hacia la argumentación frente a la lectura vital de Carpe diem: Autoayúdate con los clásicos (Ciencias Humanas y Sociales). Con Ser un estoico: Guía práctica para vivir bien cada día (Ciencias Humanas y Sociales), de William Mulligan, el parentesco está en la ética aplicada, si bien aquella acota el marco al estoicismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467084948",
+        "isbn-9788408322191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ff1516850c092b4a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

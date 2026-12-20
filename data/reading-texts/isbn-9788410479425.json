@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ready or not, de Cara Bastone, pertenece al romance y cuenta con 540 páginas. Su extensión encaja con quien busca dedicar varias sesiones de lectura a una novela de este género, en lugar de resolverla en una tarde. Quien prefiera relatos románticos breves o una lectura centrada en el misterio encontrará una propuesta diferente.",
+      "texto": "Cara Bastone firma Ready or not, una novela romántica de 540 páginas publicada por Ediciones Kiwi. La extensión la sitúa entre las lecturas largas del género, sin número de serie en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 540 páginas de Ready or not pueden leerse en tapa blanda o en Kindle. La edición física de Ediciones Kiwi permite conservar la novela en papel, mientras que Kindle facilita llevar una lectura de esta extensión en un dispositivo compatible sin transportar el volumen. Ambas opciones corresponden a la obra de Cara Bastone en castellano.",
+      "texto": "540 páginas tiene el volumen en tapa blanda de Ediciones Kiwi. Ready or not también está en Kindle, alternativa digital a ese ejemplar impreso.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "autores",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Convénceme (Phoebe), de Sara Cate, incluye Phoebe entre paréntesis, mientras Ready or not no añade serie ni subtítulo. Diario de una periodista (ROMANTICA), de Begoña F. Baílez, anuncia una periodista como eje del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387787578",
+        "isbn-9788410479845"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9f66d965dc971d91",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

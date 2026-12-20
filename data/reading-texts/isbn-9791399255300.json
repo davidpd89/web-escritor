@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vía mística: Una autobiografía espiritual se dirige a lectores adultos interesados en las experiencias personales vinculadas con la espiritualidad y la religión. Su planteamiento autobiográfico lo distingue de los libros centrados exclusivamente en explicar una doctrina o presentar una figura religiosa desde fuera.",
+      "texto": "Xabier Pikaza Ibarrondo se cuenta a sí mismo en La vía mística: Una autobiografía espiritual. Las 168 páginas de Editorial Espacio Ronda siguen esa vía en clave autobiográfica. La fecha editorial es el 25 de enero de 2027.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 168 páginas de La vía mística: Una autobiografía espiritual en un volumen físico. Es la edición publicada por Editorial Espacio Ronda, firmada por Xabier Pikaza Ibarrondo.",
+      "texto": "Editorial Espacio Ronda edita esta autobiografía espiritual en tapa blanda, con 168 páginas. Su ISBN es 9791399255300 y su salida editorial, el 25 de enero de 2027. No consta en Kindle ni en audiolibro.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Verbo de Dios: Cristo y la Biblia (Estudios Bíblicos), del mismo Xabier Pikaza Ibarrondo, pasa de la autobiografía a Cristo y la Biblia. Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección) centra el retrato en Alberto Iniesta.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410632363",
+        "isbn-9788425439919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d74b5bda07729527",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

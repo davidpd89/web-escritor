@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José María Flórez presenta Historia Universal... para lectores adultos interesados en historia en castellano. Quien busque una novela o un texto corto tiene ante sí 420 páginas de contenido histórico.",
+      "texto": "Historia Universal..., de José María Flórez, plantea un panorama universal en 420 páginas. Se clasifica en Historia y la edición en castellano de Legare Street Press lo presenta como un solo volumen de alcance general.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para la edición de Legare Street Press de José María Flórez, publicada el 2023-07-18. Con 420 páginas en castellano, encaja mejor para leer en casa con apoyo y marcapáginas que para sostenerlo de pie, y su cubierta flexible facilita abrirlo por secciones y subrayar.",
+      "texto": "420 páginas tiene Historia Universal..., de José María Flórez, en tapa blanda. Legare Street Press publicó esta edición en castellano el 2023-07-18 y no consta alternativa digital entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
-        "autores",
         "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Discurso Sobre La Historia Universal, de Jacques-Bénigne Bossuet, comparte el alcance universal anunciado por José María Flórez. Uno se presenta como discurso y el otro simplemente como Historia Universal...",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021219527"
       ]
     }
   ],

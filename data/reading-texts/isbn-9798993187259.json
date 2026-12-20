@@ -1,43 +1,49 @@
 {
   "id": "isbn-9798993187259",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía vinculada a la ciencia y curiosidad por la realidad, con Casi poesía cuántica: Libro I: Los Misterios de la Realidad de Bernardo Pérez de Buerres Ramírez en 195 páginas. No encaja si buscas un poemario ajeno a la divulgación científica o una novela de ficción.",
+      "texto": "Casi poesía cuántica: Libro I: Los Misterios de la Realidad abre una serie numerada de Bernardo Pérez de Buerres Ramírez. Novo Codex Editions lo clasifica en poesía y lo publica en castellano. El cruce entre cuántica y realidad del título marca su orientación frente a un poemario convencional.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 195 páginas que permiten llevarlo en la mochila y leerlo por partes. Al ser tapa blanda de Novo Codex Editions, resulta cómodo para anotar y para la lectura continuada en casa.",
+      "texto": "195 páginas en tapa blanda forman el Libro I de Casi poesía cuántica en Novo Codex Editions. La edición en castellano lleva fecha 2026-11-11. Es un tomo impreso de poesía de Bernardo Pérez de Buerres Ramírez.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "edicion"
+        "idioma",
+        "fecha_publicacion",
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se emparenta con Casi Poesía: Rutas, Vivencias y Tradiciones.: Novo Codex Editions y Casi Poesía: Encuentros con la Tercera Edad: Novo Codex Editions, ambos de Bernardo Pérez de Buerres Ramírez, por compartir autor y planteamiento de casi poesía. Se diferencia porque Casi poesía cuántica: Libro I: Los Misterios de la Realidad aborda los misterios de la realidad desde la ciencia, mientras los otros se centran en vivencias y tercera edad.",
+      "texto": "Palabras en Sinfonía: Casi Poesía y Relatos repite la fórmula casi poesía y añade relatos. Casi Poesía: Encuentros con la Tercera Edad: Novo Codex Editions orienta esa misma fórmula hacia la tercera edad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9798993187211",
         "isbn-9798988971139",
+        "isbn-9798397217422",
         "isbn-9798988971177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "243131b1f702dc0f",
+  "fuente_hash": "7345ff836337db8f",
   "origen": "meta-web"
 }

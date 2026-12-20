@@ -1,35 +1,38 @@
 {
   "id": "isbn-9781021251626",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gaceta Médica De México, Volume 4..., de Comisión Científica, encaja con quien consulta historia y ciencia a través de una gaceta médica. Sus 522 páginas no encajan con quien busque una lectura breve o un manual médico actual.",
+      "texto": "Comisión Científica firma Gaceta Médica De México, Volume 4..., una gaceta médica de 522 páginas. Es lectura adulta en formato de publicación médica seriada, y el Volume 4 marca su lugar dentro de esa cabecera.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 522 páginas se prestan a la consulta por secciones y a la lectura en mesa. Es la única opción disponible, por lo que no hay que decidir entre tapa dura, Kindle o audiolibro.",
+      "texto": "Gaceta Médica De México, Volume 4..., de Comisión Científica, llega en tapa blanda con 522 páginas. Legare Street Press lo publicó el 2023-07-18 en castellano y es el único formato disponible para este Volume 4.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Gaceta Médica De México, Volume 44..., de Comisión Científica, comparte autoría, serie y materia de gaceta médica. Este volumen es el Volume 4..., con 522 páginas, mientras el otro volumen lleva otra numeración dentro de la misma serie. Quien consulta uno por historia y ciencia encontrará en el otro la misma clase de consulta, con un contenido distinto por volumen.",
+      "texto": "Gaceta Médica De México, Volume 44..., de Comisión Científica, comparte cabecera médica y autoría colectiva con este volumen. La diferencia útil para elegir es el número de serie: Volume 4 aquí, con 522 páginas, frente a Volume 44 en el título afín.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781021247346"
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b3eb27be5293bf2",
+  "fuente_hash": "8a2e15cdb0a9bc01",
   "origen": "meta-web"
 }

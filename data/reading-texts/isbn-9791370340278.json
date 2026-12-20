@@ -1,30 +1,48 @@
 {
   "id": "isbn-9791370340278",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jane Austen (Adaptación de Ariadna Hernández) acerca Orgullo y prejuicio en solo 72 páginas a lectores jóvenes. Quien quiera el texto íntegro sin adaptar encontrará aquí una versión breve.",
+      "texto": "Susaeta - Orgullo y prejuicio acerca un clásico de Jane Austen al público juvenil mediante una adaptación de Ariadna Hernández. Sus 72 páginas presentan una versión de extensión reducida, publicada por Susaeta Ediciones dentro de su oferta de narrativa juvenil y clásicos.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "72 páginas en tapa dura de Susaeta Ediciones aguantan el paso de mano en mano en casa o en clase mejor que una cubierta flexible. Esa brevedad hace que el ejemplar se termine en pocas sesiones y se pueda releer entero. Es el único formato disponible para la adaptación de Ariadna Hernández.",
+      "texto": "Las 72 páginas de Susaeta - Orgullo y prejuicio se presentan en tapa dura y en castellano. Susaeta Ediciones publica esta adaptación de Jane Austen realizada por Ariadna Hernández, con fecha editorial del 19 de junio de 2026.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "autores"
+        "idioma",
+        "editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Orgullo y prejuicio comparte con Las aventuras de pinocho —cuento original de Carlo Collodi—: Clásico ilustrado el acercamiento a obras clásicas mediante ediciones destinadas a nuevos lectores. La diferencia está en el tratamiento anunciado: Jane Austen aparece en una adaptación de Ariadna Hernández, mientras que el título de Carlo Collodi destaca su condición de cuento original ilustrado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798358148888"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95476cba1d7cd56e",
-  "origen": "meta-web"
+  "fuente_hash": "fa1daf5a75e8f6d8",
+  "origen": "copilot-web"
 }

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791370610364",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El teletrabajo y la conciliación de la vida familiar y laboral en España (Monografía) se dirige a lectores adultos interesados en el Derecho laboral y la organización del trabajo a distancia. Su tratamiento normativo y estadístico queda fuera de lo que busca quien prefiere una explicación general sobre conciliación sin análisis jurídico.",
+      "texto": "Jorge Gabriel Pol Pujol examina el empleo a distancia en España y su encaje con la vida en casa. Entre sus referencias figuran la Ley 10/2021 y, por separado, el Estatuto de los Trabajadores. También trata la adaptación de jornada recogida en el artículo 34.8.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece sus 320 páginas en un volumen físico para consulta y lectura de trabajo. Es el formato disponible para quien prefiere tener el texto impreso junto a otros materiales profesionales.",
+      "texto": "Jorge Gabriel Pol Pujol desarrolla su estudio del teletrabajo en 320 páginas. Aranzadi lo edita en castellano y solo en tapa blanda, de modo que no hay edición digital entre la que elegir.",
       "evidencias": [
+        "autores",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El derecho a la desconexión digital en el trabajo: Régimen jurídico, límites y conflictos (Derecho - Práctica Jurídica) se centra en la fatiga informática y la desconexión. El teletrabajo y la conciliación de la vida familiar y laboral en España (Monografía) amplía el marco a la conciliación familiar, personal y profesional.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788430995370"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75d4efc630c0b6ab",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5df06e9efd06627f",
+  "origen": "meta-web"
 }

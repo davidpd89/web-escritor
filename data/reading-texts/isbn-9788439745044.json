@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Serguéi Lébedev combina misterio y novela histórica en 232 páginas bajo el título Indetectable. Quien evite el misterio o busque una novela muy extensa encontrará una propuesta contenida.",
+      "texto": "Indetectable es una obra de misterio y thriller de Serguéi Lébedev, vinculada editorialmente también a la novela histórica. Su título introduce la idea de algo que escapa a la detección, mientras la combinación de misterio e historia sitúa la lectura entre la intriga y la ficción de trasfondo histórico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Random House edita en castellano 232 páginas de Serguéi Lébedev en tapa blanda o Kindle, una extensión media que no abulta en el bolso. El papel se presta, se subraya y se deja en la mesilla sin depender de batería. En Kindle, Indetectable cabe en el móvil para leer en desplazamientos y retomar justo donde se dejó, con búsqueda de un nombre si hace falta.",
+      "texto": "Indetectable puede elegirse en tapa blanda o Kindle. La edición impresa de Random House tiene 232 páginas en castellano y está fechada el 18 de junio de 2026. Kindle constituye la alternativa digital de esta obra de Serguéi Lébedev.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hemingway 1937 comparte con Indetectable la vinculación entre narrativa y referencias históricas. Aquilino Cayuela identifica su obra mediante Hemingway y una fecha concreta, mientras Serguéi Lébedev presenta un misterio cuyo título remite a aquello que resulta indetectable. La diferencia está en la referencia histórica explícita de la primera frente al concepto de ocultación de la segunda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388176104"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbe2ad35b83130e9",
-  "origen": "meta-web"
+  "fuente_hash": "8dc12b915aeb3475",
+  "origen": "copilot-web"
 }

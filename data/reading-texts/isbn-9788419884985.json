@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Silvia Panadero Amaro publica Lagartijas: 101 (Narrativa) en 100 páginas de narrativa contemporánea. Atraerá a quien lee ficción breve actual; quien busque una saga extensa encontrará un volumen muy corto.",
+      "texto": "Silvia Panadero Amaro publica Lagartijas: 101 (Narrativa), narrativa contemporánea de 100 páginas. Quien busca una novela breve dentro de la colección Narrativa encuentra aquí su número 101.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "100 páginas en tapa blanda de Milenio Publicaciones hacen de Lagartijas: 101 (Narrativa), de Silvia Panadero Amaro, una narrativa contemporánea breve para leer de una sentada. Cabe en un bolso pequeño y añade poco peso si se lleva de viaje junto a otra lectura. Su formato ligero encaja con sesiones cortas, no con una lectura de consulta prolongada.",
+      "texto": "100 páginas en tapa blanda tiene Lagartijas: 101 (Narrativa), de Silvia Panadero Amaro, editado por Milenio Publicaciones. Publicado el 29 de enero de 2026 en castellano, este volumen breve de narrativa contemporánea solo figura en esa encuadernación, sin tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cadaunadas (Narrativa), de José Antonio Pastor Sáez, comparte la colección Narrativa. Lagartijas: 101 (Narrativa) se distingue por su título animal y por la autoría de Silvia Panadero Amaro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412942286"
       ]
     }
   ],

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410359680",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quien quiere una guía de Sagitario dentro del zodiaco, en 128 páginas de Astrid Carvel. No encaja con quien busque una visión conjunta de todos los signos ni con quien prefiera ficción.",
+      "texto": "Sagitario marca el alcance de la guía de Astrid Carvel, integrada en FUERA DE ESCENA. La lectura se concentra en ese signo durante 128 páginas, sin convertirse en un repaso completo del zodiaco.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,27 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción es la tapa blanda, ligera para un libro de 128 páginas. Permite una lectura completa en poco tiempo y también consultas posteriores con el ejemplar a mano.",
+      "texto": "Newton Compton Editores fechó el 10 de noviembre de 2025 la tapa blanda de Guía astrológica de Sagitario: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA), de Astrid Carvel. Ese impreso en castellano suma 128 páginas y lleva ISBN 9788410359680. Kindle es el otro formato disponible, de modo que Sagitario no se ofrece aquí en tapa dura.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
+        "isbn13",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El título afín Guía astrológica de Escorpio: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA) comparte autora, Astrid Carvel, y planteamiento. Se diferencian por el signo tratado: Sagitario frente a Escorpio.",
+      "texto": "Guía astrológica de Cáncer: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA) sigue la misma fórmula de Astrid Carvel por signos separados. Aquí el foco cambia a Sagitario, mientras que aquel volumen se reserva a Cáncer.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410359703"
+        "isbn-9788419620866"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f92e1a1200febb2",
+  "fuente_hash": "01ba5a57d7cd706e",
   "origen": "meta-web"
 }

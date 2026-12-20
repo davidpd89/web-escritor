@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan un libro breve centrado en las palabras, con 26 páginas en tapa dura. Quien espera una historia larga o un libro de actividades con muchas propuestas encontrará aquí un formato mucho más corto.",
+      "texto": "Con 26 páginas, CuriOsos: Un viaje de palabras se plantea como lectura infantil breve centrada en las palabras. Valdimar Kristjánsson firma un volumen corto, pensado para sesiones de lectura de poca extensión.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, una opción práctica para manipular sus 26 páginas repetidas veces y para regalar. No figura otra edición entre los formatos disponibles, así que la elección se reduce a ese ejemplar físico.",
+      "texto": "Valdimar Kristjansson publica CuriOsos: Un viaje de palabras en tapa dura, con 26 páginas. No consta otra opción entre los formatos disponibles para esta edición en castellano.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Atlas del mundo: Un insólito viaje por las mil curiosidades y maravillas del mundo (Libros para los que aman los libros), este título reduce el recorrido a las palabras y a 26 páginas. Bluey. Libro juguete - ¿Dónde está Bluey?: Busca y encuentra (Pequeños curiosos) propone en cambio buscar y encontrar, una mecánica distinta.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788416363469",
+        "isbn-9788448867492",
+        "isbn-9788448870973"
       ]
     }
   ],

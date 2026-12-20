@@ -1,28 +1,33 @@
 {
   "id": "isbn-9791387752460",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta resolviendo crucigramas y busca un cuaderno de pasatiempos para ratos libres. Sus 320 páginas dan para muchas sesiones sin depender de una pantalla. No encaja con quien busque una novela o un libro para aprender un tema, porque aquí el contenido es juego con palabras.",
+      "texto": "Crucigramas para sudar tinta (Cuadrados de diversión), de Miquel Sesé, está orientado a lectores adultos que disfrutan resolviendo crucigramas. El título anuncia una propuesta centrada en este pasatiempo y pertenece a Cuadrados de diversión, dentro del catálogo de Editorial Alma.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato pensado para escribir directamente sobre las 320 páginas. Se presta a llevarlo en el bolso, resolverlo a mano y retomarlo donde se dejó. Quien prefiera resolver en el móvil deberá buscar otra opción, porque no hay edición Kindle en los formatos disponibles.",
+      "texto": "Crucigramas para sudar tinta (Cuadrados de diversión) reúne 320 páginas en tapa blanda. Editorial Alma publica esta edición de Miquel Sesé en castellano, con fecha de publicación de julio de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y colección con Crucigramas para pensar y disfrutar (XL) (Cuadrados XL), de Miquel Sesé, así que el tipo de reto es cercano. La diferencia está en el planteamiento: este volumen se presenta como crucigramas para sudar tinta, mientras el otro se describe como crucigramas para pasar el rato que además hacen pensar. Quien agote uno tendrá en el otro una continuación natural del mismo juego.",
+      "texto": "Crucigramas para pensar y disfrutar (XL) (Cuadrados XL), de Miquel Sesé, comparte con Crucigramas para sudar tinta (Cuadrados de diversión) el formato de crucigramas como actividad principal. La diferencia está en su presentación: el primero pertenece a Cuadrados XL y destaca la combinación de cultura y agilidad mental; el segundo forma parte de Cuadrados de diversión.",
       "evidencias": [
         "titulo",
         "autores",
@@ -35,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1eb0f22b6eb3be45",
-  "origen": "meta-web"
+  "fuente_hash": "c0cb07289e306546",
+  "origen": "copilot-web"
 }

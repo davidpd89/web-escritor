@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en examinar críticamente los discursos comerciales y aquello que el título denomina industria del humo. Su perspectiva económica encaja menos con quienes buscan ficción humorística o fórmulas de motivación personal.",
+      "texto": "Alejandro Suárez Sánchez-Ocaña titula Gurupollas S.A. su defensa personal contra la industria del humo. El subtítulo delimita el objeto: protegerse frente a esa industria del humo nombrada en portada.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Maluma reúne 192 páginas en tapa blanda, un soporte que permite subrayar argumentos y conservar anotaciones manuscritas. Kindle facilita consultar términos mediante el buscador del dispositivo, guardar fragmentos y continuar la lectura en el móvil.",
+      "texto": "Gurupollas S.A.: Defensa personal contra la industria del humo, de Alejandro Suárez Sánchez-Ocaña, está en tapa blanda de Editorial Maluma y en Kindle. El impreso tiene 192 páginas en castellano, con ISBN 9791399118957. Su fecha editorial es 2026-09-16, tanto para identificar la edición en tapa blanda como la opción Kindle.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Branding con criterio: Una novela-ensayo que, como brújula de arena, nos interpela (TEMATICOS), de Cristián Saracco, se anuncia como novela-ensayo sobre branding. Gurupollas S.A., de Alejandro Suárez Sánchez-Ocaña, se presenta como defensa contra la industria del humo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399168648"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "05a59d383dd472ef",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

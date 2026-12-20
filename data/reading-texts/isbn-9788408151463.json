@@ -4,45 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Formas y colores, con solapas para levantar, forman la propuesta infantil de Varios autores publicada por Yoyo. La edición en castellano tiene 20 páginas y está fechada el 11 de octubre de 2016.",
+      "texto": "Formas y colores: levanta la solapa está destinado a la familiarización infantil con las formas y los colores mediante un libro manipulativo. La propuesta de Yoyo combina estos conceptos básicos con solapas que forman parte de la interacción anunciada en el título.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Formas y colores se recorren levantando la solapa, la acción que el título pone en primer plano para el público infantil. Yoyo reparte ese juego en 20 páginas en castellano, en una edición de Varios autores fechada el 11 de octubre de 2016.",
+      "texto": "Las solapas de Formas y colores: levanta la solapa se levantan durante la exploración de las páginas para interactuar con el contenido. El juego consiste en relacionar esa acción de levantar con el reconocimiento de formas y colores, los conceptos que dan nombre al libro de Yoyo.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yoyo publicó esta edición en castellano el 11 de octubre de 2016, con 20 páginas de formas, colores y solapas. Solo está disponible en tapa dura, sin tapa blanda ni formato digital o de audio.",
+      "texto": "Yoyo publica Formas y colores: levanta la solapa en tapa dura, con 20 páginas en castellano. La edición está atribuida a Varios autores y tiene fecha de publicación 2016-10-11. Esta presentación impresa corresponde al libro infantil con solapas.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Palabras: levanta la solapa comparte con Formas y colores: levanta la solapa el mecanismo de interacción mediante solapas. La diferencia está en el aprendizaje anunciado: Palabras: levanta la solapa se centra en las palabras, mientras que el título de Yoyo trabaja con formas y colores. Ambos figuran bajo la autoría de Varios autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408151456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "35a9d69a4deac495",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

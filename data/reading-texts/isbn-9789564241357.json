@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren historias de amor en un libro muy breve de Mario Alejandro Gutiérrez. No encaja con quien busca una novela larga o un ensayo extenso, porque Historias de amor para recordar tiene 38 páginas.",
+      "texto": "Historias de amor para recordar, de Mario Alejandro Gutiérrez, se centra en el amor desde un planteamiento vinculado al desarrollo personal. Sus 38 páginas ofrecen una extensión breve para abordar este asunto. La editorial también lo relaciona con la filosofía y el ensayo, lo que sitúa el libro en el terreno de la reflexión sobre las relaciones y los sentimientos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 38 páginas de Mario Alejandro Gutiérrez quedan como un librito físico de Grupo Ígneo, fácil de regalar o dejar en la mesilla para releer una historia suelta. En Kindle se lleva en el móvil para leerlo entero en un trayecto corto o entre esperas, sin sumar un objeto más a la bolsa.",
+      "texto": "Grupo Ígneo publica Historias de amor para recordar en tapa blanda, con 38 páginas en castellano. El libro de Mario Alejandro Gutiérrez también figura en Kindle, como alternativa digital a la edición impresa. El volumen en papel está identificado con el ISBN 9789564241357.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esto no es amor / This Is Not Love, de Mario Guerra, comparte con Historias de amor para recordar el interés por el amor como asunto de reflexión personal. La diferencia aparece en sus respectivos títulos: Mario Guerra plantea una distinción sobre lo que puede considerarse amor, mientras que Mario Alejandro Gutiérrez anuncia historias relacionadas con su recuerdo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073874441"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8f2d85951af0ba59",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

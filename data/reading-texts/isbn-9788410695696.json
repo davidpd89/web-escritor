@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños pequeños interesados en la granja y en los libros que combinan lectura e interacción. Sus 10 páginas permiten plantear sesiones breves acompañadas por un adulto, frente a las lecturas infantiles centradas en historias más extensas.",
+      "texto": "Niños que miren la granja como escenario encuentran aquí un Tira y escucha de Equipo Todolibro en castellano. Son 10 páginas en tapa dura de Todolibro, fechadas el 2026-06-22. El contenido nombrado es la granja, sin otro tema añadido en el título.",
       "evidencias": [
         "titulo",
+        "autores",
+        "idioma",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 10 páginas en castellano y ofrece una cubierta rígida que favorece su conservación durante el uso repetido. Su extensión permite incorporar el libro a sesiones cortas de lectura compartida y exploración de la temática de la granja.",
+      "texto": "La granja (Tira y escucha) queda en tapa dura de 10 páginas, en castellano, en la edición de Todolibro del 2026-06-22. Equipo Todolibro no lo ofrece en tapa blanda. Kindle y audiolibro tampoco figuran entre los formatos.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mascotas (Tira y escucha), de Equipo Todolibro, comparte serie, firma y gesto de tirar y escuchar con La granja (Tira y escucha). La diferencia práctica es el escenario que se nombra, mascotas frente a granja. Ambos se presentan como títulos infantiles de la misma fórmula.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410695726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ebddace8747d7c4e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

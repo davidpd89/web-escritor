@@ -1,31 +1,48 @@
 {
   "id": "isbn-9788411024792",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja con lenguaje y necesita una base sobre Trastornos de la Comunicación, de Ángel Olider Rojas Vistorte; la obra se encuadra en Psicología y Manuales y formación. No encaja con quien busca novela o autoayuda general, porque es un texto formativo de 134 páginas editado por Fundación Universitaria Iberoamericana.",
+      "texto": "Dirigido a quienes estudian o consultan Trastornos de la Comunicación con criterio técnico y formativo. Ángel Olider Rojas Vistorte firma este volumen de 134 páginas editado el 2026-11-18 por Fundación Universitaria Iberoamericana. Su extensión breve lo sitúa como material de consulta acotado dentro de la psicología aplicada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Trastornos de la Comunicación ofrece 134 páginas en un volumen manejable para subrayar y llevar a clase. Solo consta el formato Tapa dura entre los formatos disponibles, pensado para consulta repetida y biblioteca.",
+      "texto": "Tapa dura es el formato de Trastornos de la Comunicación en su edición en castellano. Fundación Universitaria Iberoamericana publica este ejemplar de 134 páginas identificado con el ISBN 9788411024792.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Discapacidad intelectual, de Erislandy Omar Martínez, Trastornos de la Comunicación concentra la atención de Ángel Olider Rojas Vistorte en las alteraciones del lenguaje y la comunicación. Con Neurociencia educativa: mitos y evidencias, de Silvia Pueyo Villa, se diferencia en el alcance: aquel contrasta creencias con datos en el aula, mientras aquí prima un enfoque técnico de consulta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411024815",
+        "isbn-9788411024839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95bba159a70b9ac7",
-  "origen": "meta-web"
+  "fuente_hash": "78bb5b6fec41ef8b",
+  "origen": "gemini-web"
 }

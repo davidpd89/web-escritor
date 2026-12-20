@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Àurea Muñoz Pérez y Judit Crehuet firman una novela gráfica de 168 páginas para quien lee historias dibujadas. Quien prefiera solo texto seguido encontrará aquí viñetas en lugar de capítulos al uso.",
+      "texto": "Respira: 1 (Novela gráfica), de Àurea Muñoz Pérez y Judit Crehuet, ofrece una narración en formato de novela gráfica. El título lo identifica como el n.º 1, dentro de una presentación que combina narración e imagen. Su propuesta se distingue por el formato gráfico y por la referencia a la respiración que da nombre a la obra.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "168 páginas en tapa blanda mantienen el volumen manejable para leerlo de una sentada o por partes. No consta otra presentación para Respira: 1 (Novela gráfica).",
+      "texto": "Planeta Cómic publica Respira: 1 (Novela gráfica) en tapa blanda, con 168 páginas. La edición en castellano de Àurea Muñoz Pérez y Judit Crehuet lleva el ISBN 9791387920180. El volumen pertenece al formato de novela gráfica y conserva el número 1 en su título.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La bicicleta roja nº 02/02: 2 (Novela gráfica), de Kim Dong-Hwa, comparte con Respira: 1 (Novela gráfica) el formato de narración gráfica y la identificación mediante números. La diferencia está en la presentación: el título de Kim Dong-Hwa incorpora la referencia 02/02, mientras que el de Àurea Muñoz Pérez y Judit Crehuet lleva el número 1. Respira: 1 (Novela gráfica) toma la respiración como referencia titular, frente a la bicicleta del otro libro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411618724"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b2227b5e0b28219c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

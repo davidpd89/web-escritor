@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El último vuelo: Tragedia en la mujer muerta encaja con lectores interesados en la narrativa de carácter histórico y los acontecimientos trágicos que anuncia su título. Se aleja de las preferencias de quienes buscan lecturas centradas en el humor o historias de evasión fantástica.",
+      "texto": "Edwin Winkels anuncia un último vuelo y una tragedia en la mujer muerta ya en el título completo. El último vuelo: Tragedia en la mujer muerta suma 246 páginas y se fecha el 17 de diciembre de 2026 con Ediciones Derviche. Ese vuelo final marca el centro de la lectura.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de la obra de Edwin Winkels contiene 246 páginas en castellano. La combinación de una extensión moderada y cubiertas flexibles facilita transportarla durante los desplazamientos y repartir su lectura entre distintos momentos del día.",
+      "texto": "Ediciones Derviche deja El último vuelo: Tragedia en la mujer muerta en tapa blanda de 246 páginas, con fecha del 17 de diciembre de 2026. Edwin Winkels no aparece en Kindle ni audiolibro entre los formatos disponibles; el ISBN 9791399317633 identifica el papel.",
       "evidencias": [
-        "autores",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comadrona de ultramar, de M Teresa Díaz de la Cruz, centra su título en una comadrona y ultramar. El último vuelo: Tragedia en la mujer muerta se distingue por el vuelo y la tragedia anunciados por Edwin Winkels.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388226601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4afe92ac70a52d06",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

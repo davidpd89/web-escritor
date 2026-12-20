@@ -1,26 +1,45 @@
 {
   "id": "isbn-9788410312500",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales sanitarios y estudiantes que necesitan una base sobre glaucoma y neuroprotección. No encaja con quien busca consejos generales de salud ocular para el día a día.",
+      "texto": "La neuroprotección en personas con glaucoma es el asunto específico de Neuroprotección en pacientes con glaucoma. La obra reúne a José María Martínez de la Casa, Ana Isabel Ramírez Sehastián y otros especialistas en una publicación de orientación sanitaria, vinculada al estudio de esta enfermedad ocular.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda. Con 84 páginas, resulta manejable para consulta en servicio o para llevar en la bata y anotar.",
+      "texto": "Neuroprotección en pacientes con glaucoma tiene 84 páginas y se publica en tapa blanda. Sanidad y Ediciones presenta el volumen en castellano, identificado mediante el ISBN 9788410312500 y con fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "SemergenDOC Dolor Agudo comparte con Neuroprotección en pacientes con glaucoma su orientación hacia cuestiones clínicas concretas. El primero se centra en el dolor agudo, mientras que la obra de José María Martínez de la Casa y sus colaboradores delimita su campo a la neuroprotección relacionada con el glaucoma. Ambos títulos permiten identificar especialidades médicas diferentes desde sus respectivos asuntos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410312531"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f48da337ffe16e91",
-  "origen": "meta-web"
+  "fuente_hash": "88dcbd112de0773f",
+  "origen": "copilot-web"
 }

@@ -1,32 +1,46 @@
 {
   "id": "isbn-9788482169552",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que preparan un recorrido a pie de Barcelona a la Costa Brava y quieren una guía de 144 páginas sobre ese sendero litoral. No encaja con quien busque una novela o una guía de viajes sin ruta concreta.",
+      "texto": "Argemir Gonzalez Estevez sigue el sendero litoral desde Barcelona hasta la Costa Brava. Catalunya y el n.º 28 ubican la guía en su colección, útil para situarla junto a otros recorridos. Sua Edizioak la publica en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Sua Edizioak en castellano, con 144 páginas y dentro de la colección Catalunya con el número 28. Con esa extensión, el ejemplar se consulta en cada etapa del sendero de Barcelona a la Costa Brava sin llevar un volumen voluminoso. Quien prefiera Kindle o audiolibro no lo encontrará en esos formatos en este catálogo.",
+      "texto": "Sua Edizioak publica en castellano El sendero litoral de la costa de Barcelona, de Argemir Gonzalez Estevez, con ISBN 9788482169552 y 144 páginas en tapa blanda. Catalunya y el n.º 28 identifican esta guía de Barcelona a la Costa Brava, fechada en 2026-04-15. Kindle y audiolibro no acompañan al recorrido.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "editorial",
-        "idioma",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "isbn13",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sierra de la Albera y Cap de Creus: Guia de viaje y rutas de montaña: 73 (El mundo de los Pirineos) comparte guía de rutas con El sendero litoral de la costa de Barcelona. Jordi Bastart i Casse mira a la Sierra de la Albera y Cap de Creus; Argemir Gonzalez Estevez sigue la costa de Barcelona hacia la Costa Brava.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788482169538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d01e5f450bc1cc4d",
+  "fuente_hash": "2baed462072e8388",
   "origen": "meta-web"
 }

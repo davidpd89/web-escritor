@@ -1,34 +1,35 @@
 {
   "id": "isbn-9791388279119",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de los acertijos de lógica, los asesinatos inventados y el tiempo libre con lápiz en mano. No encaja con quien busque una novela, porque aquí el peso lo llevan los 80 acertijos.",
+      "texto": "80 acertijos de lógica y asesinatos dan contenido a Murdoku: Viaje al pasado, de Manuel Garand. Voces de hoy es la colección indicada en el título completo. El volumen tiene 224 páginas y se publicó el 2026-07-01.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición de Temas de Hoy dentro de Voces de hoy. Sus 224 páginas se abren bien sobre la mesa para resolver los 80 acertijos de lógica y asesinatos con lápiz a mano. El papel ayuda a anotar, tachar y volver a un acertijo a medias, algo menos cómodo en una pantalla.",
+      "texto": "224 páginas en tapa blanda de Temas de Hoy forman Murdoku: Viaje al pasado. No constan Kindle ni audiolibro entre sus formatos. El ISBN 9791388279119 identifica esta presentación de Voces de hoy.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Murdoku (edición especial SORTEO), de Manuel Garand, es el primer libro del mismo autor y reúne asesinatos, lógica y sudokus. Murdoku: Vuelta al mundo, de Manuel Garand, mantiene esa misma mezcla, pero cambia el escenario por un viaje alrededor del planeta.",
+      "texto": "Murdoku: Vuelta al mundo se anuncia como tercer volumen y plantea recorrer el planeta. Murdoku (edición especial SORTEO), en cambio, es el primer libro con asesinatos, lógica y sudokus. Viaje al pasado se sitúa entre ambos por su marco temporal y sus 80 acertijos.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388279386",
@@ -38,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb5a957d63a2d81a",
+  "fuente_hash": "f1d5a7aefdbad336",
   "origen": "meta-web"
 }

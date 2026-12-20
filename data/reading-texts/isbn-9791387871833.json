@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la expresión poética y en una forma de lectura que permite detenerse en el lenguaje. Sus 256 páginas ofrecen una extensión considerable para quienes desean dedicar tiempo a la poesía, frente a quienes buscan una novela con una trama narrativa como principal atractivo.",
+      "texto": "Marianela dos Santos firma 256 páginas de poesía bajo el título En todos mis universos (Best Seller | Ficción). Penguin Bolsillo la publicó el 11 de junio de 2026 en castellano. La primera persona del título y la extensión marcan un poemario amplio, no una plaquette breve.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 256 páginas de poesía en una edición de bolsillo que facilita llevar el libro fuera de casa. El soporte físico permite señalar versos, incorporar anotaciones personales y regresar a pasajes concretos sin depender de un dispositivo electrónico.",
+      "texto": "Penguin Bolsillo lo presenta como libro de bolsillo en tapa blanda, con 256 páginas. No consta Kindle ni audiolibro para Marianela dos Santos.",
       "evidencias": [
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con tal de verte volar (Best Seller | Ficción), de Miguel Gane, comparte colección y tono amoroso del título. En todos mis universos (Best Seller | Ficción) desplaza ese foco hacia los universos de la voz poética.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387871840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a0f3efaa4b874d56",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

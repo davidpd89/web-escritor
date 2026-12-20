@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de narrativa contemporánea que prefieren obras de extensión reducida. Sus 96 páginas ofrecen una alternativa a las novelas largas para quienes disponen de poco tiempo de lectura o desean alternar títulos de diferente extensión.",
+      "texto": "Cóbraselo caro / Make Him Pay Dearly, de Élmer Mendoza, concentra su propuesta en 96 páginas de narrativa contemporánea. Es una opción breve para quienes prefieren tramas cerradas sin el despliegue de novelas largas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 96 páginas en castellano, una extensión que facilita transportar el ejemplar físico. La edición Kindle permite leer desde dispositivos compatibles sin llevar el volumen encima. El audiolibro ofrece la posibilidad de seguir la narración durante desplazamientos o actividades que dificultan la lectura visual.",
+      "texto": "Kindle, audiolibro y tapa blanda acompañan las 96 páginas editadas por Penguin Random House Grupo Editorial, con fecha de publicación del 19 de enero de 2027. La brevedad del texto hace que el salto entre papel y audio resulte inmediato.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El amante de Janis Joplin / Janis Joplin's Lover, de Élmer Mendoza comparte autor y sello editorial con esta entrega de 96 páginas. Frente a La sirena y el jubilado / The Siren and the Retiree, de Élmer Mendoza, el contraste se apoya en el título y el lugar de cada obra en el catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9786073879156",
+        "isbn-9786073868587"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "defc1563b7279dd0",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

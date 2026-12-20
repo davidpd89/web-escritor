@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías y memorias que aceptan una extensión de 252 páginas. Quien busque ficción infantil encontrará otro planteamiento en El peón de dos coronas: 2, de Vicente Rey Beltrán \"Bocanegra\".",
+      "texto": "El peón de dos coronas: 2, de Vicente Rey Beltrán \"Bocanegra\", pertenece al ámbito de las biografías y memorias. El título introduce la figura de un peón relacionado con dos coronas y lo identifica como el n.º 2, dentro de una obra de 252 páginas publicada por Libros del Mississippi.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El peón de dos coronas: 2, de Vicente Rey Beltrán \"Bocanegra\", se ofrece en tapa blanda en la edición de Libros del Mississippi en castellano. Sus 252 páginas dan para una lectura seguida en papel, con un volumen todavía manejable para el bolso o la mesilla. No aparece opción digital para alternar con el móvil ni tapa dura para guardarlo como ejemplar de conservación.",
+      "texto": "Las 252 páginas de El peón de dos coronas: 2 se presentan en tapa blanda. Libros del Mississippi publica esta edición de Vicente Rey Beltrán \"Bocanegra\" en castellano, con fecha del 18 de octubre de 2026 y el ISBN 9791399132663.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "León XIV: el Papa de la nueva era, de Juan Vicente Boo, comparte con El peón de dos coronas: 2 su vinculación con el ámbito biográfico. El primero identifica expresamente a León XIV como figura central y sitúa su enfoque en el papado; Vicente Rey Beltrán \"Bocanegra\" presenta una obra cuyo título relaciona a un peón con dos coronas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467081985"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fbe6f8e6746cc16c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

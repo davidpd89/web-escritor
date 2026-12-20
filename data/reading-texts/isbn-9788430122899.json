@@ -4,34 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan a Kierkegaard en clave cristiano-psicológica y de edificación. No encaja con quien quiere una introducción breve o un manual de autoayuda. Son 192 páginas de Søren Kierkegaard en tapa blanda.",
+      "texto": "Søren Kierkegaard plantea una exposición cristiano-psicológica pensada para quienes buscan reflexión doctrinal y existencial. Aparece como el número 147 de Hermeneia en el catálogo de Ediciones Sígueme, con 192 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la desesperación como enfermedad para la muerte desde una explicación cristiano-psicológica orientada a edificación y despertamiento. La enfermedad para la muerte: Una explicación cristiano-psicológica para edificación y despertamiento: 147 (Hermeneia) lo presenta desde filosofía y religión y espiritualidad.",
+      "texto": "La edificación y el despertamiento guían el desarrollo de La enfermedad para la muerte: Una explicación cristiano-psicológica para edificación y despertamiento: 147 (Hermeneia). Cruza planteamientos filosóficos y espirituales publicados por Ediciones Sígueme.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible únicamente en tapa blanda, con 192 páginas de Ediciones Sígueme. Ese formato facilita la lectura pausada y el subrayado, propio de un texto de Hermeneia para volver sobre él.",
+      "texto": "La edición Tapa blanda · Ediciones Sígueme, S. A. es la única opción del catálogo para el número 147 de Hermeneia. Aporta 192 páginas en idioma es bajo el ISBN 9788430122899, sin alternativa en tapa dura ni formato electrónico.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "isbn13",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apariencia y vacuidad: 09 (Biblioteca de Sabiduría y Compasión) comparte la vocación contemplativa y doctrinal, pero se apoya en otra tradición espiritual distinta de la de Søren Kierkegaard. Conciencia: Despertar a lo que somos aborda la transformación interior sin el anclaje en la serie Hermeneia ni en sus 192 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788495094995",
+        "isbn-9788409915774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4c0198f2267c43ad",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

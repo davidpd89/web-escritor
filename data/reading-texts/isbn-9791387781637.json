@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya sigue esta serie de Yuma Ichinose y busca manga Boys Love en castellano. El título lo identifica como el n.º 04, así que no es el punto de entrada para quien empieza desde cero. Sus 192 páginas se leen como un tomo suelto de continuación.",
+      "texto": "Yuma Ichinose continúa No hay dios en el Edén con el título identificado como nº 04 en Manga Boys Love. Son 192 páginas de cómic y novela gráfica para público juvenil.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Planeta Cómic. Con 192 páginas es un tomo manejable para llevar y para colocar junto a los anteriores. Quien prefiera leer en el móvil tendrá que buscar otra edición.",
+      "texto": "Planeta Cómic edita este nº 04 en tapa blanda y en castellano. Las 192 páginas no tienen alternativa Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No hay Dios en el Edén nº 01: 1 (Manga Boys Love), de Yuma Ichinose, es el inicio frente a este nº 04. No hay Dios en el Edén nº 02: 2 (Manga Boys Love), de Yuma Ichinose, marca el paso intermedio de la misma serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411613637",
+        "isbn-9788413426235"
       ]
     }
   ],

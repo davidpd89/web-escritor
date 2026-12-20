@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y thriller que disfrutan de Garravento, la garra al viento de Álvaro Cortina y de la tensión propia del terror. Quien prefiera relatos sin intriga ni sobresalto encontrará otra lectura más adecuada.",
+      "texto": "Álvaro Cortina es el autor de Garravento, la garra al viento, novela de NARRATIVA publicada por Jekyll & Jill el 25 de septiembre de 2023. Suma 256 páginas y se vincula a narrativa contemporánea y terror, con la garra al viento como imagen central del título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato cómodo para sus 256 páginas y para leerlo en casa o llevarlo en el bolso. La edición de Jekyll & Jill en castellano mantiene la lectura seguida sin necesidad de otro soporte.",
+      "texto": "256 páginas en tapa blanda tiene Garravento, la garra al viento, de Álvaro Cortina, en la edición de Jekyll & Jill del 25 de septiembre de 2023 dentro de NARRATIVA. Es el único formato disponible, sin Kindle registrado para esta novela vinculada a narrativa contemporánea y terror. La elección se limita a ese volumen impreso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Días oscuros: 52 (Noches Negras), de Thomas Olde Heuvelt, comparte una atmósfera oscura anunciada en el título y en Noches Negras. La ahorcada, de Mayte Navales, pone el foco en una figura femenina nombrada así, frente a la garra al viento de Álvaro Cortina.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387690397",
+        "isbn-9788410140400"
       ]
     }
   ],

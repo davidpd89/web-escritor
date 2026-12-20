@@ -4,21 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía por poemas, sin prisa y volviendo a los textos, porque Nada de nada (La Cruz del Sur) es un libro de Piero Salabè en la colección La Cruz del Sur de Editorial Pre-Textos. Sus 230 páginas dan para varias sesiones de lectura breve, no para una sentada. No encaja con quien busca una novela o un relato con personajes y desenlace, ya que la editorial lo incluye en poesía.",
+      "texto": "Piero Salabè publica Nada de nada (La Cruz del Sur), un libro de poesía de Editorial Pre-Textos dentro de La Cruz del Sur. Alcanza 230 páginas, una extensión mayor que la de muchos poemarios breves, con salida el 2026-06-03. Quien siga La Cruz del Sur o la poesía de Piero Salabè en castellano tiene aquí ese título concreto.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "editorial",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, un formato fácil de manejar para la lectura en casa o fuera de ella. Sus 230 páginas dan para varias sesiones sin que el libro resulte incómodo de sostener.",
+      "texto": "Editorial Pre-Textos edita Nada de nada (La Cruz del Sur), de Piero Salabè, en castellano y en tapa blanda, desde el 2026-06-03. El volumen tiene 230 páginas y la editorial lo incluye en poesía, dentro de La Cruz del Sur, la colección nombrada en el título. No consta Kindle ni audiolibro entre los formatos disponibles, por lo que solo aparece esta edición impresa. Su ISBN 9791388054228 permite distinguir la tapa blanda de Piero Salabè en Editorial Pre-Textos.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Buenos días, medianoche (La Cruz del Sur), de Susana Benet, comparte la colección La Cruz del Sur con Nada de nada (La Cruz del Sur). Piero Salabè juega con la negación del título, mientras Susana Benet contrapone buenos días y medianoche.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388054242"
       ]
     }
   ],

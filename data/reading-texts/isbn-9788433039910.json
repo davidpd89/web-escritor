@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788433039910",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Joanne Dolhanty, Vanja Hjelmseth, Bente Austbo y Anne Hilde Vassbo Hagen escriben una guía para el clínico sobre entrenamiento en gestión de las emociones dirigido a padres. Quien busca una lectura general de crianza sin enfoque clínico no encaja con ese planteamiento profesional.",
+      "texto": "Joanne Dolhanty, Vanja Hjelmseth, Bente Austbo y Anne Hilde Vassbo Hagen dirigen este entrenamiento en gestión de las emociones a padres. El subtítulo Guía para el clínico precisa el destinatario profesional dentro de Biblioteca de Psicología.",
       "evidencias": [
         "autores",
         "titulo"
@@ -12,16 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "384 páginas en tapa blanda permiten consultar la guía, marcar pasajes y volver a ellos durante el trabajo clínico. Es el único formato disponible para esta edición de Desclée de Brouwer.",
+      "texto": "384 páginas en tapa blanda es la única presentación registrada de esta Guía para el clínico, con ISBN 9788433039910. La edición en castellano se publicó el 2 de marzo de 2026. No consta Kindle, audiolibro ni tapa dura, pese a su extensión de manual.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "titulo",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El diagnóstico psicoanalítico. Comprender la estructura de la personalidad en el proceso clínico: 288 (Biblioteca de Psicología) se centra en la estructura de la personalidad. Este entrenamiento, número 298, se centra en la gestión de las emociones dirigido a padres.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433032973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54cd64f44f745a2a",
+  "fuente_hash": "e63786be2727162d",
   "origen": "meta-web"
 }

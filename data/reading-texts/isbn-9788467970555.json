@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee historias dibujadas europeas y busca un relato ligado a una vida, como sugiere Fuerza (Comic europeo), de Ferran Vidal. No encaja con quien quiera solo texto corrido o una lectura de ficción breve sin ese componente personal.",
+      "texto": "Ferran Vidal titula Fuerza (Comic europeo) un cómic europeo que Norma Editorial también sitúa en biografías y memorias. Quien lee novela gráfica de corte biográfico tiene aquí esa doble adscripción.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor Fuerza (Comic europeo), de Ferran Vidal, si se va a abrir a menudo para mirar las páginas con calma. Sus 184 páginas quedan como volumen único de estantería, más pensado para conservar y prestar con cuidado que para doblar en la mochila.",
+      "texto": "Norma Editorial edita Fuerza (Comic europeo) en tapa dura, con 184 páginas. No consta tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de la fuerza sobrehumana, de Alison Bechdel, comparte con Fuerza (Comic europeo) la palabra fuerza como centro del título. Cambia el matiz, fuerza sobrehumana y secreta frente a fuerza a secas, y la autoría, Alison Bechdel frente a Ferran Vidal.",
+      "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418052125"
       ]
     }
   ],

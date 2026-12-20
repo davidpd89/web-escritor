@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mabel Moraña estudia las Figuraciones de la acción social en un ensayo de 268 páginas. Quien busque actualidad periodística o ficción encontrará reflexión sobre acción social, entre ensayo y política.",
+      "texto": "Acción social y figuraciones articulan Figuraciones de la acción social, de Mabel Moraña, clasificado en ensayo y política y actualidad. Sus 268 páginas, fechadas el 2026-02-27 en Iberoamericana Editorial Vervuert, lo sitúan en ese cruce temático.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figuraciones de la acción social, de Mabel Moraña, suma 268 páginas de ensayo que se trabajan distinto según el uso: tapa blanda de Iberoamericana Editorial Vervuert para anotar en mesa y Kindle para llevarlo fuera y buscar un término concreto. Si la consulta va a ser frecuente entre ensayo y política y actualidad, la pantalla ahorra hojear; si va a haber subrayado, gana el papel.",
+      "texto": "268 páginas en tapa blanda conviven con Kindle en Iberoamericana Editorial Vervuert para Figuraciones de la acción social, de Mabel Moraña. La fecha 2026-02-27 identifica esta edición frente a la opción Kindle.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartografía social de Chile 2025, de Varios autores, también trabaja lo social, pero acotado a Chile 2025. Figuraciones de la acción social, de Mabel Moraña, no nombra un país en el título y se centra en la acción social.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789563575385"
       ]
     }
   ],

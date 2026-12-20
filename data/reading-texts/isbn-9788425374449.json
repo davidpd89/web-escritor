@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a quienes buscan una novela de intriga de extensión considerable, con 392 páginas de lectura. Encaja menos con lectores que prefieren relatos breves o que buscan una historia cuyo principal atractivo sea el romance.",
+      "texto": "Punto muerto (Novela de intriga), de Kike Corella, pertenece al género de misterio y thriller. Su presentación como novela de intriga sitúa el interés de la lectura en el suspense, mientras que Punto muerto funciona como referencia central del título. La obra se encuadra en la narrativa de misterio publicada por Grijalbo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 392 páginas, la tapa blanda permite disfrutar de la novela en papel y utilizar un marcapáginas entre sesiones. Kindle reduce el espacio necesario para transportarla y facilita la lectura en dispositivos móviles.",
+      "texto": "Punto muerto (Novela de intriga) se publica en tapa blanda y Kindle. La edición impresa de Grijalbo tiene 392 páginas en castellano y está identificada con el ISBN 9788425374449. Los dos formatos corresponden a la novela de intriga de Kike Corella.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El verano de los juguetes muertos (Inspector Salgado 1) (Novela de intriga), de Toni Hill, comparte con Punto muerto (Novela de intriga) su pertenencia a la narrativa de misterio. El primero identifica expresamente al Inspector Salgado y una entrega numerada; el segundo, firmado por Kike Corella, se presenta bajo el título Punto muerto, sin una referencia de serie en su denominación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425373442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "34d862ddabba48e5",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

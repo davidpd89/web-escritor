@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer las memorias de Felipe de Comines, señor de Argenton, en un texto extenso de 496 páginas. No encaja con quien busque una síntesis breve ni una novela sobre su época.",
+      "texto": "Felipe De Comines Señor De Argenton da nombre a Las Memorias De Felipe De Comines Señor De Argenton, atribuidas a Polybius Megalopolitanus. Quien busca unas memorias ligadas a Felipe De Comines, y no una biografía de otro personaje, parte de este título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 496 páginas piden una lectura pausada en casa, más que un libro de bolsillo para llevar a todas partes.",
+      "texto": "496 páginas forman Las Memorias De Felipe De Comines Señor De Argenton, atribuidas a Polybius Megalopolitanus. Legare Street Press las fecha el 2023-07-18, con ISBN 9781021237033 y texto en castellano. Se ofrecen en Tapa blanda como único formato, pese a tratarse de un volumen extenso de memorias.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memorias De La Vida Del Excmo. Señor D. José García De León Y Pizarro, Volume 1... también se presenta como memorias de una vida concreta. Cambia el protagonista, José García De León Y Pizarro frente a Felipe De Comines Señor De Argenton, y aquel título marca Volume 1.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021314659"
       ]
     }
   ],

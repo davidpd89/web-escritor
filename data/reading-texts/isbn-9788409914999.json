@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en el desarrollo personal y en las reflexiones vinculadas a la experiencia vital. Su planteamiento temático se distancia de las preferencias de quienes buscan ficción de entretenimiento o manuales especializados de carácter profesional.",
+      "texto": "Memorias y desarrollo personal articulan La Mente del Testigo: Una experiencia cercana a la vida, firmada por Varem Serrano Aranda. El volumen alcanza 376 páginas bajo el sello Bartolomé Serrano.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 376 páginas se presentan en una edición en tapa blanda y en castellano. Su extensión permite organizar la lectura en distintas sesiones y utilizar el ejemplar físico para marcar pasajes sobre los que se quiera reflexionar posteriormente.",
+      "texto": "Bartolomé Serrano ofrece La Mente del Testigo: Una experiencia cercana a la vida en tapa blanda de 376 páginas, sin otras modalidades disponibles. Consta en castellano con ISBN 9788409914999 y fecha 2026-10-02.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Abrazando cada desafío: Después de 690 noches sin dormir, de María del Carmen Zamora Z., este título plantea su testimonio en 376 páginas en lugar de anclarse en un recuento de noches. Con Aprendiendo a crecer desde la magia interior, de Carmen Roca Nadal, coincide en el cruce con el crecimiento personal, pero Varem Serrano Aranda lo titula como experiencia cercana a la vida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789993929697",
+        "isbn-9791399265217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "abf28bdcd1b55df4",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

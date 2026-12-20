@@ -4,38 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para quien quiere novela negra ambientada en los primeros años 80 en España, con inspector y contexto de terrorismo, golpismo y Movida. No encaja si busca romance ligero o fantasía sin referencia histórica.",
+      "texto": "Quienes buscan una crónica de los primeros años ochenta en España centrada en un inspector de policía hallan aquí un bloque de tres novelas. Miguel Mena sigue a Luis Mainar entre investigaciones, el 23F, ETA, el Mundial 82 y la Movida con un tono introspectivo y sentimental.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Reúne tres novelas con el mismo inspector, Luis Mainar, en los primeros ochenta en España. Combina investigación policial con contexto de terrorismo, 23F y Movida, y la editorial la incluye en narrativa contemporánea dentro de Pregunta Ediciones.",
+      "texto": "Reuniendo tres entregas de Miguel Mena, Trilogía de los 80 mezcla investigación policial con memoria de época. La trama combina tensión institucional, conflictos de orden público y una dimensión íntima alrededor del protagonista.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
         "autores",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, las 610 páginas de Trilogía de los 80 piden un tomo resistente para lectura prolongada y relectura. Como volumen único de Pregunta Ediciones, reúne las tres novelas sin necesidad de dispositivo.",
+      "texto": "Seiscientas diez páginas en tapa blanda reúnen la edición de Pregunta Ediciones de Trilogía de los 80, sin alternativa digital ni audiolibro en el catálogo. Publicada en castellano el 2026-11-03, concentra las tres novelas en un solo tomo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo",
+        "formato_edicion",
+        "formatos_disponibles",
         "editorial",
-        "sinopsis_editorial"
+        "titulo",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una nube de periodistas, de Miguel Mena: Una nube de periodistas, de Miguel Mena. conserva la voz del autor, pero Trilogía de los 80 desarrolla un arco seriado de tres títulos. Con Aguas turbulentas, de Rankin Ian: Edimburgo se convierte en el escenario donde colisionan un pasado siniestro y un presente oscuro. coincide en la intriga policial, aunque el entorno urbano difiere.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388386008",
+        "isbn-9791370310318"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9dd96822b94748c3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

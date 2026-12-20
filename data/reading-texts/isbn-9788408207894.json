@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788408207894",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere una selección de lo mejor de Alemania en 332 páginas, con rutas y consejos. No encaja con quien busca solo una ciudad, porque la obra de Marc Di Duca, Kerry Christiani, Catherine Le Nevez, Leonid Ragozin, Andrea Schulte-Peevers, Benedict Walker cubre país y se incluye en viajes.",
+      "texto": "Quienes buscan una síntesis de Alemania para planificar un viaje disponen en Lo mejor de Alemania 4 (Guías Lo mejor de País Lonely Planet) de 332 páginas. La extensión resulta manejable para cruzar varias zonas sin el volumen de una guía integral.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Alemania se aborda mediante la selección de Guías Lo mejor de País Lonely Planet, con edición de Editorial Planeta del 26 de septiembre de 2019. El equipo autoral reúne a Marc Di Duca, Kerry Christiani, Catherine Le Nevez, Leonid Ragozin, Andrea Schulte-Peevers y Benedict Walker.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Lo mejor de Alemania 4 (Guías Lo mejor de País Lonely Planet) con 332 páginas resulta práctico para planificar y llevar de viaje. En Kindle, el mismo contenido de Editorial Planeta se consulta en el móvil sin añadir peso.",
+      "texto": "Las 332 páginas de Lo mejor de Alemania 4 (Guías Lo mejor de País Lonely Planet) se reparten entre Tapa blanda y Kindle en la edición en castellano de Editorial Planeta. Registrado con el ISBN 9788408207894 y publicado el 26 de septiembre de 2019, el título no ofrece tapa dura en este catálogo. Elegir Kindle evita el volumen físico de la selección impresa, mientras que Tapa blanda conserva la encuadernación de partida.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) es la guía país completa del mismo destino, con autoría compartida con Andrea Schulte-Peevers y Marc Di Duca. Berlín 9: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Ciudad Lonely Planet) se centra solo en Berlín, mientras Lo mejor de Alemania 4 (Guías Lo mejor de País Lonely Planet) recorre todo el país.",
+      "texto": "Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) mantiene el país y firmas como Andrea Schulte-Peevers, pero amplía el marco frente a la selección de Lo mejor de Alemania 4 (Guías Lo mejor de País Lonely Planet). Berlín 9: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Ciudad Lonely Planet) acota el recorrido a una sola ciudad.",
       "evidencias": [
         "titulo",
         "autores",
@@ -38,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5eef40922234c3a2",
-  "origen": "meta-web"
+  "fuente_hash": "7bffa07722eb1900",
+  "origen": "gemini-web"
 }

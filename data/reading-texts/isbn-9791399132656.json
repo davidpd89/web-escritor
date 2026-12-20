@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que prefieren un libro breve, de 60 páginas, de Teresa Sánchez Ruiz. Quien busque una novela extensa encontrará otro género en El hacha de raskolnikov: 54.",
+      "texto": "Raskolnikov y su hacha dan título al poemario de Teresa Sánchez Ruiz, número 54. Quien lee poesía breve con referencias literarias en el título tiene aquí 60 páginas alrededor de esa imagen.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El hacha de raskolnikov: 54, de Teresa Sánchez Ruiz, está en tapa blanda en la edición de Libros del Mississippi en castellano. Con 60 páginas, es un libro breve para llevar encima, abrir por cualquier poema y releer sin peso. Quien busque una edición de regalo en tapa dura o lectura en pantalla tendrá que aceptar el papel flexible como única vía.",
+      "texto": "60 páginas en tapa blanda forman El hacha de raskolnikov: 54, de Teresa Sánchez Ruiz, en la edición en castellano de Libros del Mississippi. Con fecha editorial 2026-10-18, no se ofrece en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vivero, de Guerra M.victor Guerra Sanchez Oswaldo, ofrece otro título poético de una sola palabra. Sánchez Ruiz carga el suyo con raskolnikov y el hacha; Vivero se queda en la imagen vegetal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399200041"
       ]
     }
   ],

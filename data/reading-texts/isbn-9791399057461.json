@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Comando Mapache. Una hermana inesperada: 1 pertenece a la narrativa infantil de aventuras. Sus 152 páginas ofrecen una extensión concreta para lectores infantiles acostumbrados a seguir historias en varios capítulos. Quien busque una obra para adultos o un manual de aprendizaje encontrará aquí una propuesta de ficción diferente.",
+      "texto": "Comando Mapache. Una hermana inesperada: 1 abre una serie infantil de aventuras con una hermana inesperada en el centro. Patricia Gayán Ruiz, Joaquín Berges y Sergi Càmara Pérez firman este primer número.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 152 páginas de Comando Mapache. Una hermana inesperada: 1 están disponibles en tapa blanda. Esta edición de Disparate Ediciones permite leer y conservar la aventura en papel, con una extensión más breve que la de una novela de varios cientos de páginas. Es una opción física para incorporarla a una biblioteca infantil.",
+      "texto": "152 páginas en Tapa blanda de Disparate Ediciones contienen Comando Mapache. Una hermana inesperada: 1, de Patricia Gayán Ruiz, Joaquín Berges y Sergi Càmara Pérez. Es la edición en castellano del 10 de marzo de 2026, sin Kindle ni audiolibro para este primer número.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black 4 - La Campana de Jade (Juan Gómez-Jurado y Bárbara Montes) también numera su entrega, aunque ya va por el cuarto volumen frente al primero de Comando Mapache. Una hermana inesperada: 1. Baby Unicorns 1 - Un mundo lleno de unicornios bebés empieza igualmente serie, pero cambia el comando y la hermana por unicornios bebés.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418688270",
+        "isbn-9788419868718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "55e65e01a841e9b2",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

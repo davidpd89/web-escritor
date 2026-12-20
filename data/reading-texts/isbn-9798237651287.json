@@ -1,31 +1,46 @@
 {
   "id": "isbn-9798237651287",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un texto breve de economía y empresa de Gonzalo Gonzalez y quiere una lectura de 104 páginas. No encaja con quien espera una novela o un manual técnico extenso.",
+      "texto": "Gonzalo Gonzalez titula Aquí se vende pescado frito un libro de economía y empresa de 104 páginas. Esa brevedad lo coloca lejos de un tratado extenso y cerca de una propuesta concentrada sobre empresa. Epsilon Publishing lo edita en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se puede llevar en tapa blanda y en Kindle, los dos formatos disponibles para Aquí se vende pescado frito. La edición de Epsilon Publishing tiene 104 páginas en castellano; en tapa blanda ocupa poco y pasa de mano en mano, en Kindle permite leer y buscar en el móvil sin cargar el libro.",
+      "texto": "Aquí se vende pescado frito está en tapa blanda y en Kindle con Epsilon Publishing. El impreso de Gonzalo Gonzalez tiene 104 páginas, por lo que incluso en papel es un volumen corto. La elección real es entre ese ejemplar breve y la edición digital.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El inversor no tan inteligente: Dos pasos por detrás de Wall Street se centra en la inversión, según anuncia su subtítulo. Aquí se vende pescado frito se sitúa en economía y empresa desde una imagen comercial cotidiana y en solo 104 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409960811"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78b547f3745fd2f1",
+  "fuente_hash": "dd3d929dee0e8d11",
   "origen": "meta-web"
 }

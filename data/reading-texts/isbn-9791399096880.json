@@ -4,32 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que buscan una novela de L. J. Pruneda en tapa blanda y con trama de narrativa contemporánea. No encaja con quien evita las historias de 450 páginas o quien busca otro género distinto a misterio.",
+      "texto": "Mirlo blanco, palomas negras, de L. J. Pruneda, pertenece al misterio y la narrativa contemporánea. El contraste entre el mirlo blanco y las palomas negras da identidad a su título, mientras que sus 450 páginas corresponden a una novela extensa dentro del género de intriga.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mirlo blanco, palomas negras está en Tapa blanda en edición de Real Noir y suma 450 páginas en castellano. Ese volumen en tapa blanda aguanta bien la lectura continuada de misterio y permite subrayar y llevarlo en mochila sin funda rígida.",
+      "texto": "Real Noir publica Mirlo blanco, palomas negras en tapa blanda, con 450 páginas en castellano. Esta edición de L. J. Pruneda presenta la novela de misterio en un volumen impreso cuya extensión supera las cuatrocientas páginas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
         "edicion",
+        "numero_paginas",
         "idioma",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alta tensión (Serie Negra), de Harlan Coben, comparte con Mirlo blanco, palomas negras su orientación hacia la intriga y el suspense. La obra de Harlan Coben se identifica expresamente con Serie Negra y utiliza la tensión como referencia principal, mientras que L. J. Pruneda construye el título alrededor del contraste entre un mirlo blanco y unas palomas negras, en una novela de 450 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410989931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ad47387d6a7ecb82",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

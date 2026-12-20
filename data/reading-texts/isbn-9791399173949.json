@@ -1,32 +1,46 @@
 {
   "id": "isbn-9791399173949",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en entidades locales y necesita derecho aplicado a recaudación, tema de La actividad recaudatoria en las Entidades locales de Beatriz Moreno Serrano. No encaja con quien busca novela, pues la editorial lo incluye en derecho.",
+      "texto": "La recaudación en las Entidades locales es la materia específica de La actividad recaudatoria en las Entidades locales, de Beatriz Moreno Serrano. El libro se sitúa en el ámbito jurídico y de formación relacionado con la gestión recaudatoria de las administraciones locales, un asunto propio del trabajo técnico y jurídico municipal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La actividad recaudatoria en las Entidades locales está en Tapa blanda · El Consultor de los Ayuntamientos, con 316 páginas, publicación 2026-09-28 en es. Con 316 páginas es volumen de consulta que en tapa blanda pesa menos para llevar a ayuntamiento o despacho. La edición de El Consultor de los Ayuntamientos está pensada para manejo diario, no para vitrina.",
+      "texto": "El Consultor de los Ayuntamientos publica La actividad recaudatoria en las Entidades locales en tapa blanda, con 316 páginas en castellano. La obra de Beatriz Moreno Serrano corresponde a la edición editorial del 28 de septiembre de 2026.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
+        "autores",
         "editorial",
         "numero_paginas",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "idioma",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estabilidad presupuestaria, regla de gasto y sostenibilidad financiera de las entidades locales, de José Manuel Farfán Pérez y Alfredo Velasco Zapata, comparte con La actividad recaudatoria en las Entidades locales, de Beatriz Moreno Serrano, el ámbito de la gestión económica municipal. El primero se centra en las reglas presupuestarias y la sostenibilidad financiera, mientras que el segundo delimita su materia a la actividad recaudatoria de las Entidades locales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399068283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f8ead8eedc3ad2b",
-  "origen": "meta-web"
+  "fuente_hash": "1a47c9ce5a4abaaf",
+  "origen": "copilot-web"
 }

@@ -1,28 +1,42 @@
 {
   "id": "isbn-9798172089510",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la búsqueda espiritual desde una perspectiva cristiana y en la relación entre las creencias personales y la fe. Su orientación expresa hacia Cristo lo distancia de las lecturas sobre espiritualidad que prescinden de una tradición religiosa concreta.",
+      "texto": "Cris Martínez plantea un recorrido desde la falsa luz hasta Jesús, con Cristo como destino de la búsqueda espiritual. Es un testimonio de conversión cristiana, no un manual devocional por días.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 175 páginas en castellano, una extensión que permite distribuir la lectura espiritual en sesiones breves. El soporte físico facilita subrayar pasajes y volver a ellos durante momentos de reflexión personal.",
+      "texto": "175 páginas en tapa blanda publica Independently Published en castellano. De la falsa luz a Jesús, de Cris Martínez, se presenta en ese único tomo impreso sobre búsqueda espiritual y Cristo. La extensión concentra el recorrido en un volumen breve.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la mesa con Jesús | Softcover | At the Table with Jesus: 66 días para acercarte a Cristo y fortalecer tu fe propone un acercamiento pautado en 66 días. Cris Martínez, en cambio, narra el final de una búsqueda espiritual en Cristo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9780829771541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e899efc89eec3253",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7acb3442b2c086a4",
+  "origen": "meta-web"
 }

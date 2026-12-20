@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791387932794",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales sanitarios que atienden a recién nacidos prematuros y de bajo peso y necesitan pautas de manejo nutricional avanzado. No es una lectura general sobre alimentación infantil ni un manual para familias.",
+      "texto": "Manejo Nutricional Avanzado en Recién Nacidos Prematuros y de Bajo Peso se dirige por su título al cuidado nutricional de ese grupo concreto. Irene Sánchez Sánchez firma un texto de 52 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 52 páginas forman un volumen breve y fácil de llevar a la unidad neonatal. Al ser el único formato disponible, esa edición en papel es la adecuada para la consulta rápida junto al puesto de trabajo.",
+      "texto": "Manejo Nutricional Avanzado en Recién Nacidos Prematuros y de Bajo Peso, fechado el 2026-10-31, sale en castellano con Grupo Editor RCA SL. Son 52 páginas en tapa blanda y ningún otro soporte acompaña al texto de Irene Sánchez Sánchez.",
       "evidencias": [
+        "titulo",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Papel de la Enfermería en el Manejo del Dolor en el Niño Hospitalizado: Estrategias y Enfoques Multidisciplinarios. también trata atención infantil sanitaria, aunque centrada en dolor y hospitalización. Este volumen se limita a recién nacidos prematuros y de bajo peso y a su nutrición.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387932787"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "104dfd252e59fd1b",
+  "fuente_hash": "446c1416790e9142",
   "origen": "meta-web"
 }

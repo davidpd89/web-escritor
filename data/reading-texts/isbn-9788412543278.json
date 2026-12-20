@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mujer que desafió a Phileas Fogg se dirige a lectores adultos interesados en la novela histórica. Pablo Schmilovich firma una obra de 438 páginas, una extensión que requiere dedicarle varias sesiones de lectura. Por su clasificación editorial, queda fuera de las búsquedas centradas específicamente en manuales, ensayos o narrativa infantil.",
+      "texto": "Pablo Schmilovich plantea en La mujer que desafió a Phileas Fogg un desafío dirigido a Phileas Fogg por una mujer. Qurtuba Editores lo clasifica en novela histórica, con ese enfrentamiento como gancho del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La mujer que desafió a Phileas Fogg está disponible en tapa blanda, con 438 páginas en castellano. Esta edición física de Qurtuba Editores permite leer sin dispositivos electrónicos y colocar el volumen en una biblioteca personal. Su extensión conviene tenerla en cuenta si se busca un libro para transportar a diario.",
+      "texto": "Pablo Schmilovich alcanza 438 páginas en la edición en tapa blanda de Qurtuba Editores. El volumen en castellano lleva el ISBN 9788412543278 y fecha editorial de 14 de diciembre de 2026.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Doña Gracia: La mujer que le recordó el camino a su pueblo también centra el título en una mujer, Doña Gracia. La mujer que desafió a Phileas Fogg se diferencia porque su referencia es Phileas Fogg y un desafío.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789659335961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7fc5b5cfa524f4ef",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

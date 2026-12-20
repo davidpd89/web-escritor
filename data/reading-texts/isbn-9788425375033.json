@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La avenida de las ilusiones (Novela histórica), de Xavi Barroso, pertenece a la ficción histórica. Sus 528 páginas encajan con lectores adultos que buscan una novela extensa dentro de ese género. Quien prefiera relatos breves o libros centrados exclusivamente en hechos documentados encontrará una propuesta distinta.",
+      "texto": "528 páginas de novela histórica sitúan La avenida de las ilusiones (Novela histórica), de Xavi Barroso, entre las lecturas largas del género. Grijalbo la incluye también en historia y narrativa contemporánea, y la avenida de las ilusiones da nombre y escenario anunciado a esa extensión.",
       "evidencias": [
+        "numero_paginas",
+        "categorias",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 528 páginas de La avenida de las ilusiones (Novela histórica) pueden leerse en tapa blanda o en Kindle. La edición física de Grijalbo permite conservar y regalar el volumen en papel, mientras que Kindle facilita llevar una novela de esa extensión en un lector electrónico o en el móvil. La elección depende de si se prefiere manejar el libro físico o leerlo en pantalla.",
+      "texto": "Grijalbo reparte La avenida de las ilusiones (Novela histórica), de Xavi Barroso, entre Tapa blanda de 528 páginas y Kindle, en castellano. La fecha es 2026-03-10 y no hay audiolibro, de modo que la elección queda entre el volumen impreso extenso y la lectura en Kindle.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La frontera lleva su nombre (Ficción) pone una frontera en el título; La avenida de las ilusiones (Novela histórica) pone una avenida y se identifica como novela histórica. A orillas del destino: Cuando no se olvida el camino (Vidas pasadas) habla de vidas pasadas, frente a las ilusiones de esta avenida.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425376948",
+        "isbn-9788409930098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a007aeaef55fa256",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

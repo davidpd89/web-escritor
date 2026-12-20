@@ -1,27 +1,41 @@
 {
   "id": "isbn-9791388535451",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes y estudiantes del Ciclo Superior de Administración y Finanzas que trabajen el módulo de Proceso Integral de la Actividad Comercial. ABP y currículo bimodal en el módulo de Proceso Integral de la Actividad Comercial del Ciclo Superior de Administración y Finanzas, de Julián Carrasco Seda, no encaja con quien busque una lectura general sobre educación ni una novela.",
+      "texto": "Proceso Integral de la Actividad Comercial, en el Ciclo Superior de Administración y Finanzas, es el módulo concreto que trabaja Julián Carrasco Seda. Su propuesta une ABP y currículo bimodal, dos términos que delimitan el uso docente del texto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato útil para llevar al aula y consultar durante la preparación de clases. Con 80 páginas, se lee en pocas sesiones y sirve como documento de trabajo; no hay en este caso otra edición entre la que elegir.",
+      "texto": "ABP y currículo bimodal en el módulo de Proceso Integral de la Actividad Comercial del Ciclo Superior de Administración y Finanzas consta en tapa blanda. Palmito Books lo edita en castellano con 80 páginas, obra de Julián Carrasco Seda. No aparece Kindle ni otra encuadernación para este módulo concreto.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Programación didáctica para el ciclo de Formación Profesional del Grado Superior de Técnico en Integración Social, de Beatriz Gómez Raya, también se centra en un ciclo formativo concreto. Este libro se diferencia por aplicar ABP y currículo bimodal al módulo de Proceso Integral de la Actividad Comercial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388402302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2219a33189c8623",
+  "fuente_hash": "a80dc781bd12abdd",
   "origen": "meta-web"
 }

@@ -1,33 +1,45 @@
 {
   "id": "isbn-9781506537993",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Demasiado tiempo para equivocarse, de Tamara V Gozzi, encaja con quien busca religión y espiritualidad en castellano y una lectura de 176 páginas. No encaja con quien prefiera una novela o un ensayo de otra materia.",
+      "texto": "Tamara V Gozzi firma Demasiado tiempo para equivocarse, un título de religión y espiritualidad de 176 páginas. Su extensión breve lo sitúa como lectura concentrada dentro de ese ámbito, sin presentarse como manual ni como novela.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Demasiado tiempo para equivocarse, de Tamara V Gozzi, se termina en pocas sesiones: son 176 páginas de religión y espiritualidad en castellano, cómodas para leer con calma y subrayar. En Kindle se lleva entero en el móvil y facilita releer un pasaje concreto sin cargar con el libro, lo que conviene si la lectura se hace en trayectos o en ratos cortos.",
+      "texto": "Demasiado tiempo para equivocarse, de Tamara V Gozzi, llegó el 2021-07-08 en tapa blanda con 176 páginas y también en Kindle. Palibrio mantiene ambas vías para este título en castellano de religión y espiritualidad, así que la decisión queda entre impreso y pantalla.",
       "evidencias": [
         "titulo",
         "autores",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "editorial",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Camino Recto Y Seguro Para Llegar Al Cielo..., de Antoni Maria Claret, apunta en su título a una meta celestial explícita. Demasiado tiempo para equivocarse, en cambio, formula su asunto desde el error y el tiempo, sin nombrar el cielo en la cubierta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021164742"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "076a807c7da057fa",
+  "fuente_hash": "a45e02b9399f0ac8",
   "origen": "meta-web"
 }

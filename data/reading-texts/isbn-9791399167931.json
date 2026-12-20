@@ -4,33 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en las relaciones familiares y las consecuencias emocionales de la violencia. El secuestro y la explotación infantil pueden resultar difíciles para quienes prefieren historias alejadas del sufrimiento de menores.",
+      "texto": "Teodor fue secuestrado siendo muy pequeño y crece en un campamento de mendicidad, mientras su familia, la policía y los medios lo buscan. Quien lee novelas sobre desaparición infantil contadas desde buscadores y niño encontrará esa doble cara.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de carácter psicológico y social construida alrededor de una desaparición infantil. Contrapone la incertidumbre de quienes buscan al menor con la percepción de un niño que ha crecido entre sus secuestradores y desconoce otra realidad familiar.",
+      "texto": "Camelia Cavadia alterna el laberinto de quienes buscan a Teodor con los pasos del niño entre captores que recuerda como familia. La voz inocente del protagonista convive con la dureza de la pérdida.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Omen Ediciones reúne 344 páginas en tapa blanda. Su encuadernación flexible favorece una lectura prolongada fuera de casa y permite abordar por etapas una novela centrada en experiencias emocionalmente difíciles.",
+      "texto": "344 páginas en tapa blanda suma Mi nombre es Teodor (Ficción), de Camelia Cavadia, en Omen Ediciones. La historia de Teodor y el campamento de mendicidad consta solo en papel en castellano, sin Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "idioma",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dime, niña bonita (Narrativa) deja a Manuela entre un padre refugiado en el alcohol y una abuela que lo protege, un conflicto familiar doméstico. Mi nombre es Teodor (Ficción) separa a Teodor de su familia y lo sitúa en un campamento de mendicidad con sus captores.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387605964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a5bf6b36502eccd4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

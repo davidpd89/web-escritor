@@ -1,30 +1,47 @@
 {
   "id": "isbn-9788491273578",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que estudian o trabajan con matemáticas y quieren trabajar ternas pitagóricas con teoremas, demostraciones y ejercicios. Miguel Ángel García-Ortega y José Manuel Sánchez Muñoz firman un texto de 350 páginas con aplicaciones de Wolfram Mathematica. No encaja con quien busque una introducción divulgativa ligera o una novela.",
+      "texto": "Miguel Ángel García-Ortega y José Manuel Sánchez Muñoz escriben para quien trabaja ternas pitagóricas con demostraciones y ejercicios. El uso de Wolfram Mathematica marca un lector que también computa, no solo lee teoría.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Decenas de teoremas, demostraciones, ejemplos y ejercicios componen El libro de las Ternas Pitagóricas. A eso se suman aplicaciones de Wolfram Mathematica, citadas en el propio título.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato práctico para consultar y subrayar durante el estudio. Sus 350 páginas permiten seguir demostraciones, ejemplos y ejercicios con papel y lápiz al lado. La edición es de Publicauex Editorial.",
+      "texto": "350 páginas en tapa blanda de Publicauex Editorial contienen teoremas, demostraciones, ejemplos y ejercicios sobre ternas pitagóricas. Miguel Ángel García-Ortega y José Manuel Sánchez Muñoz suman aplicaciones de Wolfram Mathematica en esa única edición recogida.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "MATEMÁTICAS APLICADAS A LA ECONOMÍA Y LA EMPRESA: Ejemplos y ejercicios resueltos de álgebra y cálculo (Libros profesionales de empresa) también trabaja con ejercicios, pero de álgebra y cálculo aplicados. El libro de las Ternas Pitagóricas se concentra en un objeto concreto y en Wolfram Mathematica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411922715"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c28cb17aab61921",
+  "fuente_hash": "a4df8373c5b64450",
   "origen": "meta-web"
 }

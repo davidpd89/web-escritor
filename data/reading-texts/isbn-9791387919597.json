@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Geoff Johns y Gary Frank aparecen al frente de un cómic de ciencia ficción y aventuras de 184 páginas. El título lo identifica como el n.º 02, así que quien empiece desde cero tendrá una entrega avanzada entre manos.",
+      "texto": "Geiger 02 (Ciencia ficción) continúa la colaboración de Geoff Johns y Gary Frank en Planeta Cómic para quienes buscan ciencia ficción y aventuras en viñetas. El número 02 marca su posición como segunda entrega.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Geoff Johns y Gary Frank firman este cómic de ciencia ficción y aventuras, y el título lo identifica como el n.º 02. Sus 184 páginas constan solo en tapa blanda, así que la lectura es en papel, con el volumen pensado para guardarse junto a la entrega anterior y consultarse por escenas sin depender de una pantalla.",
+      "texto": "Planeta Cómic ofrece Geiger 02 (Ciencia ficción) en tapa blanda de 184 páginas en castellano y también en Kindle. La edición impresa Tapa blanda · Planeta Cómic figura con publicación el 2026-05-13, mientras que el catálogo no incluye tapa dura ni audiolibro.",
       "evidencias": [
-        "autores",
-        "categorias",
+        "editorial",
         "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "formatos_disponibles",
+        "edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rook: Exodus nº 01: 1 (Ciencia ficción) comparte a Geoff Johns y el marco de ciencia ficción en cómic. La diferencia práctica es el punto de entrada: ese título marca el 01 y este se presenta como 02.",
+      "texto": "Comparte guionista con Rook: Exodus nº 01: 1 (Ciencia ficción), de Geoff Johns, Jason Fabok, Brad Anderson, pero arranca en un número uno en lugar de continuar un segundo volumen. Frente a Casaca Roja nº 01: 1 (Ciencia ficción), de Geoff Johns, Bryan Hitch, Andrew Currie, Brad Anderson, mantiene el marco de ciencia ficción con otro dibujante principal.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791388101533"
+        "isbn-9791388101533",
+        "isbn-9791388100123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "848e74d71ff3ccd9",
-  "origen": "meta-web"
+  "fuente_hash": "b67ba1d4a7ad1718",
+  "origen": "gemini-web"
 }

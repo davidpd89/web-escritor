@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Fantasía y Romance que ya siguen a Mo Xiang Tong Xiu. El título lo identifica como el n.º 8, así que quien empiece por este tomo entrará con la historia avanzada y sin el contexto de los anteriores.",
+      "texto": "El título lo identifica como el n.º 8 de La bendicion del oficial del cielo, de Mo Xiang Tong Xiu. Llega después de los volúmenes anteriores de la misma numeración y tiene 420 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, en castellano y con Norma Editorial. Sus 420 páginas hacen un tomo grueso para leer con apoyo en casa; entre los formatos disponibles no hay Kindle para llevarlo en el móvil.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se sitúa junto a La bendicion del oficial del cielo 06. ED. Especial: 6, también de Mo Xiang Tong Xiu. La diferencia es el lugar en la serie, ya que este título se identifica como el n.º 8 y aquel como el 6.",
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa dura, tapa blanda y Kindle conviven para este volumen de 420 páginas de Norma Editorial. La edición descrita en tapa blanda es una de esas tres opciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La bendicion del oficial del cielo 08. ED. Especial: 8 comparte el número 8, pero añade la marca ED. Especial. La bendicion del oficial del cielo 01. ED. Especial (2a edición): 1 remite al inicio identificado como 1.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467973174"
+        "isbn-9788467969795",
+        "isbn-9788467973211"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42c6d611d4949ab6",
+  "fuente_hash": "aa180782d287543a",
   "origen": "meta-web"
 }

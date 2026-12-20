@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Daulte reúne textos sobre teatro en 160 páginas, materia para lectores adultos interesados en artes escénicas. No encaja con quien busca una obra representada en forma de diálogo o una novela.",
+      "texto": "Javier Daulte reúne textos sobre teatro bajo las ideas de juego y compromiso. Sus 160 páginas encajan con quien busca reflexión escénica breve, no una obra dramática para representar.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Punto de Vista Editores lo edita en tapa blanda, único formato disponible. Con 160 páginas, Juego y compromiso y otros textos sobre teatro: 3 (Artes escénicas) se lleva bien a clase, ensayo o viaje corto.",
+      "texto": "Artes escénicas numera como 3 este volumen de Javier Daulte, impreso en rústica por Punto de Vista Editores. Sus 160 páginas salieron el 2026-02-04 con ISBN 9791387624279 y sin versión digital.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "formato_edicion",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Presencias en escena: El arte de actuar: 4 (Artes escénicas), de Ernesto Caballero, se acerca por la colección y por pensar la escena, aunque pone el foco en actuar. Escritos sobre teatro (Artes escénicas), de Bertolt Brecht, ofrece otro conjunto de textos teatrales con autor y planteamiento distintos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387624484",
+        "isbn-9788484282129"
       ]
     }
   ],

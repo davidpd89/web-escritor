@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía sobre el amor en un volumen corto, Letras de Amor, de Juan José Arribas Casado, con 74 páginas para leer a ratos. También encaja con quien prefiere piezas breves frente a una historia seguida. No encaja con quien espera una novela romántica con trama, personajes y desenlace, porque la clasificación es poesía.",
+      "texto": "Juan José Arribas Casado concentra Letras de Amor en 74 páginas, publicado por Lulu.com el 2024-07-19. La editorial lo incluye en poesía y también en ensayo. Quien busque un libro breve sobre el amor, entre poesía y ensayo, tiene aquí esa doble clasificación.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en castellano, con 74 páginas que se hojean sin peso y se pueden dejar en la mesilla para releer poemas sueltos. Para regalar, es un ejemplar breve y manejable de Lulu.com. No se ofrece tapa dura ni edición digital entre los formatos disponibles, así que no hay opción de llevarlo en el móvil desde esta ficha.",
+      "texto": "74 páginas en tapa blanda suman Letras de Amor, de Juan José Arribas Casado, publicado por Lulu.com el 2024-07-19. La edición es en castellano y los formatos disponibles se limitan a Tapa blanda. Es un impreso breve sin versión en Kindle ni en audiolibro entre las opciones de la ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "idioma",
         "numero_paginas",
-        "editorial"
+        "edicion",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Campos de Castilla (Letras Hispánicas), de Antonio Machado, comparte la palabra letras en el título o en la colección. Letras de Amor las une al amor, mientras Campos de Castilla (Letras Hispánicas) las une a Castilla.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437608662"
       ]
     }
   ],

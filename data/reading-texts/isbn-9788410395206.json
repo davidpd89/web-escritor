@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que ya sigue Unicornia, lee fantasía y aventuras de Ana Punset y reconoce el reclamo de luces y nieve del título. El título lo identifica como el n.º 14, así que presupone familiaridad con la serie y no funciona igual como primer contacto. Con 128 páginas, también queda lejos de quien busca una lectura adulta o muy extensa.",
+      "texto": "Luces, nieve... ¡y acción! resume el episodio infantil de Ana Punset. Unicornia 14 - Luces, nieve... ¡y acción!: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) pertenece a Universo Unicornia.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en tapa blanda, en la edición de Montena, con purpurina en la cubierta. Sus 128 páginas hacen un volumen ligero para llevar al colegio, leer en la cama y guardar junto a otros tomos de Unicornia sin ocupar mucho. La cubierta flexible es práctica para transportar, pero menos resistente para relecturas constantes.",
+      "texto": "Montena fecha el volumen 14 el 2025-11-27, con 128 páginas en tapa blanda. La cubierta lleva purpurina, el ISBN es 9788410395206 y no figuran Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
         "titulo",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unicornia 11 - Un regalo nevado: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) también remite a la nieve. Se aparta porque su centro es un regalo nevado, frente a luces, nieve... ¡y acción!",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419975683"
       ]
     }
   ],

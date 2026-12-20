@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee Ensayo, Filosofía y Religión y espiritualidad y quiere una reflexión de 200 páginas firmada por Rafael Domingo Osle. No encaja con quien busca novela o guía práctica; el texto es argumentativo y centrado en el perdón como sabiduría silenciosa.",
+      "texto": "Autoayuda, religión y espiritualidad son las etiquetas de El perdón: Una sabiduría silenciosa (ENSAYO), de Rafael Domingo Osle. El perdón, calificado de sabiduría silenciosa, es el asunto central. La Esfera de los Libros lo publica en castellano con 200 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, El perdón: Una sabiduría silenciosa (ENSAYO) tiene 200 páginas en edición de La Esfera de los Libros, cómoda para anotar y dejar en la mesilla. En Kindle se transporta sin peso y deja buscar pasajes.",
+      "texto": "200 páginas en tapa blanda forman la edición en castellano de La Esfera de los Libros. Kindle acompaña al papel en El perdón: Una sabiduría silenciosa (ENSAYO). No constan tapa dura ni audiolibro; el ISBN es 9788410943896.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "edicion",
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles",
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La compasión en un mundo injusto: 77 (Fragmentos) pone la compasión en el título, cercana al perdón de El perdón: Una sabiduría silenciosa (ENSAYO). Aquel se identifica como 77 (Fragmentos); este, como (ENSAYO).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387548209"
       ]
     }
   ],

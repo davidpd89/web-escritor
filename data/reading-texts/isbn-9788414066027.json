@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los vehículos, de Camille Babeau, se centra en un tema reconocible para lectores infantiles interesados en los medios de transporte. Su clasificación infantil y sus 91 páginas lo sitúan fuera de las lecturas de ficción adulta y de los manuales técnicos especializados.",
+      "texto": "Los vehículos, de Camille Babeau, está destinado al público infantil interesado en identificar y conocer vehículos. La obra pertenece al catálogo de Ideaka Edelvives y desarrolla ese tema en un volumen de 91 páginas publicado en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato de Los vehículos, publicado por Ideaka Edelvives con 91 páginas en castellano. El volumen reúne el contenido en una edición física de cubierta rígida, una característica pertinente para guardarlo, consultarlo repetidamente o regalarlo.",
+      "texto": "Los vehículos cuenta con una edición de 91 páginas en tapa dura, publicada por Ideaka Edelvives. El libro de Camille Babeau está editado en castellano y tiene como fecha de publicación el 15 de marzo de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los bichos, de Delphine Huguet, comparte con Los vehículos, de Camille Babeau, su orientación infantil y la presentación de un tema identificable desde el título. La diferencia está en el objeto de interés: Delphine Huguet se centra en los bichos, mientras Camille Babeau dedica su obra a los vehículos; ambos títulos pertenecen al catálogo de Ideaka Edelvives.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414066010"
       ]
     }
   ],

@@ -4,33 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tinderella encaja con lectores interesados en las relaciones sentimentales contemporáneas, las rivalidades familiares y la construcción de la identidad bajo la presión social. Se distancia de las preferencias de quienes buscan cuentos de princesas tradicionales o historias centradas exclusivamente en el enamoramiento.",
+      "texto": "Ella Tacón de Aguja, hija mediana de una familia aristocrática, ha crecido a la sombra de Marlene y de Olivia, influencer según la presentación. Inés DMiguel plantea citas, mentiras y una identidad en ruina en 608 páginas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela contemporánea centrada en la identidad personal y las expectativas familiares. El conflicto sentimental se desarrolla en un entorno aristocrático donde la apariencia física, la popularidad y las comparaciones entre hermanas condicionan la posición de la protagonista.",
+      "texto": "Belleza y lujo obsesionan a la familia de Ella Tacón de Aguja, hermana invisible frente a Marlene y Olivia. La frase ninguna princesa que rescatar marca el tono de Tinderella, junto a citas, mentiras y una identidad en ruina.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas ofrece una edición física de 608 páginas, con espacio en las solapas para marcar el punto de lectura. Kindle permite afrontar esa misma novela desde un dispositivo electrónico, ajustar el tamaño de letra y evitar transportar un volumen de considerable extensión.",
+      "texto": "608 páginas en rústica con solapas publica NdeNovela, además de Kindle, con fecha editorial 2026-10-21. La extensión impresa es la de la edición citada de Inés DMiguel para Tinderella.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cinco maneras de volver a casa trata familias elegidas y vínculos no tradicionales. Tinderella se mueve dentro de una familia aristocrática, con Ella Tacón de Aguja a la sombra de Marlene y Olivia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388220210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d71041c357fb3bc4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

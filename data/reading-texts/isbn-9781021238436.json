@@ -1,27 +1,43 @@
 {
   "id": "isbn-9781021238436",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer el texto del profeta Isaías en castellano, en la traducción según el texto de Van Der Hooght por L. De Usóz I Rio. No encaja con quien busque una novela ni un comentario devocional contemporáneo.",
+      "texto": "Isaías protagoniza El Libro Del Profeta Isaías, Tr. Según El Texto De Van Der Hooght Por L. De Usóz I Rio, atribuido a Isaiah. Quien busca ese libro profético en una traducción vinculada a Van Der Hooght y a L. De Usóz I Rio tiene aquí esa versión precisa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 114 páginas permiten llevarlo encima y consultarlo sin un volumen pesado.",
+      "texto": "114 páginas tiene El Libro Del Profeta Isaías, Tr. Según El Texto De Van Der Hooght Por L. De Usóz I Rio, atribuido a Isaiah. Legare Street Press lo publicó el 2023-07-18 con ISBN 9781021238436, en castellano. Su única presentación es Tapa blanda, sin tapa dura ni versión digital en los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Libros Sagrados De Los Psalmos, De Los Proverbios, Del Ecclesiastes, Y De La Prophecia De La Prophecia De Isaias: Traducidos Al Español De La Vulgata Latina reúne varios libros y declara la Vulgata Latina como base. El Libro Del Profeta Isaías, Tr. Según El Texto De Van Der Hooght Por L. De Usóz I Rio se limita a Isaías y remite a Van Der Hooght.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021303790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03b195c85c559a2a",
+  "fuente_hash": "deab561612209ec3",
   "origen": "meta-web"
 }

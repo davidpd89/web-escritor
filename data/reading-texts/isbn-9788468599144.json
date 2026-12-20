@@ -1,45 +1,35 @@
 {
   "id": "isbn-9788468599144",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un camino de exploración se orienta hacia lectores interesados en publicaciones de temática artística y en conocer la producción de Eladio Díaz Arango. Sus 85 páginas ofrecen una extensión reducida frente a los grandes volúmenes de referencia artística o los estudios de carácter enciclopédico.",
+      "texto": "Un recorrido de búsqueda creativa define Un camino de exploración, firmado por Eladio Díaz Arango. Editado por Bubok Publishing el 2026-10-16, el libro alcanza las 85 páginas. Se inscribe en Arte y diseño con un planteamiento breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Un camino de exploración contiene 85 páginas en un volumen de extensión reducida. Resulta manejable para alternar su lectura con otras publicaciones artísticas, realizar anotaciones personales y conservarlo junto a otros libros del mismo autor.",
+      "texto": "La única opción listada para Un camino de exploración es Tapa blanda. Bubok Publishing publica esta edición en castellano de 85 páginas, asociada al ISBN 9788468599144. La ficha registra Tapa blanda · Bubok Publishing sin formatos alternativos.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "categorias",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Cancionero y Una tonada para Big Band. permiten situar Un camino de exploración dentro de la producción de Eladio Díaz Arango. Los títulos de esas obras remiten expresamente a las canciones y a una formación musical concreta, respectivamente, mientras que Un camino de exploración presenta una denominación artística más abierta.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788468582115",
-        "isbn-9788468599052"
+        "isbn13",
+        "edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40be7c806c7d5ef3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7606771dc204b628",
+  "origen": "gemini-web"
 }

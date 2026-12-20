@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea dispuestos a 304 páginas de Rodrigo P. Soto. El título bilingüe puede interesar a quien compara títulos en castellano e inglés, pero la edición es en castellano.",
+      "texto": "Rodrigo P. Soto presenta El ansia de cosas imposibles con su título en inglés, The Yearning for Impossible Things, en la misma portada bibliográfica. Alfaguara lo edita en 304 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El ansia de cosas imposibles / The Yearning for Impossible Things, de Rodrigo P. Soto, solo consta en tapa blanda de Alfaguara, con 304 páginas en castellano. Es un volumen para llevar en la mochila, subrayar, poner marcadores y leer en casa o fuera, con el peso y el grosor propios de una novela de esa extensión. Al no haber Kindle, quien lea solo en el móvil, necesite letra grande o busque palabras al instante tendrá que pasar al papel y cargar el ejemplar.",
+      "texto": "Alfaguara lo ofrece en tapa blanda, sin Kindle ni audiolibro. Esa edición en castellano de El ansia de cosas imposibles / The Yearning for Impossible Things, de Rodrigo P. Soto, tiene 304 páginas. Su fecha es 2024-08-20 y tampoco consta tapa dura.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
         "titulo",
         "autores",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todos queremos cosas imposibles (CONTEMPORÁNEA), de Catherine Newman, comparte las cosas imposibles pero las formula en plural, queremos. Cactus (Hispánica), de Rodrigo Muñoz Avia, reduce su título a una sola palabra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788420402451",
+        "isbn-9791387595517"
       ]
     }
   ],

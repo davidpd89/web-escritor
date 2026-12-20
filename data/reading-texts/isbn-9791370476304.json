@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791370476304",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a docentes, investigadores y lectores interesados en la dimensión psicológica de la educación artística. Su atención a la ansiedad escénica y a los retos educativos encaja menos con quienes buscan una lectura general sobre técnicas de interpretación artística.",
+      "texto": "La ansiedad escénica en la educación artística: retos para la docencia y la investigación reúne el trabajo de Paula Hernández Dionis, David Pérez-Jorge y Ana Isabel González-Herrera sobre docencia e investigación en educación artística. Sus 158 páginas conectan con quienes estudian la ansiedad escénica desde la psicología y la formación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 158 páginas en una edición que permite subrayar y añadir anotaciones durante el estudio. Su extensión facilita distribuir la lectura entre sesiones de trabajo o formación.",
+      "texto": "Editorial Dykinson, S.l. publica este título en Tapa blanda con 158 páginas y castellano como idioma de edición. El catálogo no recoge alternativa en Kindle ni audiolibro para el ISBN 9791370476304.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a «Cuando el cuerpo habla: Un abordaje integrador del trastorno conversivo (Psicología Psiquiatría Psicoterapia)», de Anabel Gonzalez, Lucía del Río, la obra de Paula Hernández Dionis, David Pérez-Jorge y Ana Isabel González-Herrera comparte la mirada psicológica. Se separa de ese abordaje clínico al centrarse en los retos docentes e investigadores de la ansiedad escénica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788449338663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16167f4c049bc3e7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4c999c9796c8744a",
+  "origen": "gemini-web"
 }

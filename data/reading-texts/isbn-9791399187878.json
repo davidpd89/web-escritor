@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía interesados en la reflexión sobre el pasado y el valor de las experiencias personales. Pese a la presencia de la fantasía en el título, no responde a la búsqueda de una novela de aventuras fantásticas.",
+      "texto": "Alfonso Abril Zaccagnini, periodista, firma su opera prima en un volumen de 78 páginas sobre amar la vida y mirar atrás. Carmen Posadas lo presenta como una vida intensa y fecunda convertida en fuente inspiradora.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Vidas y personajes de su fantasía dan título a una obra breve clasificada en poesía. La satisfacción de mirar atrás sin dolor o sufrimiento innecesario es el tono que subraya Carmen Posadas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,26 +21,33 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura poética de carácter reflexivo, centrada en la aceptación del pasado y el aprecio por la existencia. Es la primera obra de Alfonso Abril Zaccagnini, cuya trayectoria profesional se ha desarrollado en el periodismo.",
+      "modulo": "que_formato_elegir",
+      "texto": "Huerga y Fierro Editores reúne esta opera prima de Alfonso Abril Zaccagnini en 78 páginas en tapa blanda. Al no figurar Kindle ni audiolibro, la lectura de Historia de vidas y personajes de mi fantasía queda limitada a ese breve impreso.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 78 páginas en tapa blanda permiten una lectura breve y fácilmente divisible en sesiones. El ejemplar físico también resulta práctico para subrayar versos y recuperar pasajes durante posteriores relecturas.",
+      "modulo": "lecturas_afines",
+      "texto": "Clamor al cielo también es opera prima de poesía, la de Mercedes Martínz Arranz, frente a la de Alfonso Abril Zaccagnini tras su carrera como periodista. Cuando los caminos: 411 (ITES) comparte la mirada hacia el pasado, mientras aquí ese pasado se vincula a vidas y personajes de su fantasía.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399190540",
+        "isbn-9791388574054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7c54e0f483824b00",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

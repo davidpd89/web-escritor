@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788409929832",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca en economía un texto breve sobre Liderazgo con perspectiva de género. Un cambio de paradigma, de Olga Pérez Alonso. Con 78 páginas en tapa blanda, no encaja con quien quiera un manual extenso de fiscalidad o de transformación digital.",
+      "texto": "Olga Pérez Alonso plantea el liderazgo con perspectiva de género como un cambio de paradigma en 78 páginas. Es una lectura breve de economía y empresa centrada en ese cruce concreto.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 78 páginas de Autoedición se llevan y subrayan con facilidad. En Kindle se lee completo en el móvil y permite buscar términos.",
+      "texto": "Autoedición ofrece tapa blanda y Kindle para un texto de 78 páginas. Ambas opciones corresponden a Liderazgo con perspectiva de género. Un cambio de paradigma, sin audiolibro entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poderío: Liderazgo femenino: un cambio de postura (tan imprescindible como impostergable) (Imago Mundi) comparte el foco en liderazgo y género. El libro de Olga Pérez Alonso lo formula como cambio de paradigma y lo resuelve en 78 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423360918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "389df97549db2b31",
+  "fuente_hash": "7f042129fd02d169",
   "origen": "meta-web"
 }

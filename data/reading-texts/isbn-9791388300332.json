@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791388300332",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la teoría jurídica y en la posible autonomía del derecho masónico como disciplina. Su planteamiento se ajusta a quienes estudian los fundamentos del ordenamiento jurídico, más que a quienes buscan una introducción histórica a la masonería o instrucciones para realizar trámites legales.",
+      "texto": "Joan Francesc Pont Clemente se pregunta si lo masónico puede sostenerse como ámbito propio, con principios diferenciados. Sus 324 páginas interesan a quien sigue ese debate concreto sobre masonería y normas, planteado como problema abierto desde el subtítulo.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 324 páginas en castellano dedicadas al estudio del derecho masónico. La edición impresa permite marcar argumentos jurídicos, incorporar anotaciones al margen y recuperar pasajes concretos durante el estudio de la autonomía de esta disciplina.",
+      "texto": "Principios de Derecho Masónico ocupa el número 4 de LIBROS PRÁCTICOS, con 324 páginas en tapa blanda de Editorial Masonica.es. Joan Francesc Pont Clemente plantea allí su pregunta sobre la autonomía masónica en castellano, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Argumentacion Juridica, de Carlos Parma, se acerca por ocuparse de cómo se razona y se fundamenta una posición. Principios de Derecho Masónico: ¿Cabe afirmar la existencia de un Derecho masónico como categoría jurídica autónoma?: 4 (LIBROS PRÁCTICOS) estrecha el foco a la masonería y a si ese ámbito tiene autonomía propia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789564078014"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0146e011571c37cc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "da43d27ac5055d16",
+  "origen": "meta-web"
 }

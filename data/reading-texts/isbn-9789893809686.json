@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "João Paulo Mendes Gonçalves firma Impalpable, una obra de narrativa contemporánea de 278 páginas. Quien prefiera no ficción, poesía o lecturas muy breves quedará fuera de ese perfil.",
+      "texto": "Impalpable, de João Paulo Mendes Gonçalves, se presenta como narrativa contemporánea en la edición de Ibera. Sus 278 páginas lo sitúan entre las novelas adultas de extensión media publicadas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Impalpable, de João Paulo Mendes Gonçalves, suma 278 páginas de narrativa contemporánea y se ofrece en tapa blanda y Kindle en la edición de Ibera en castellano. En papel encaja para leer en casa, prestar el ejemplar o marcar pasajes sin depender de batería. En Kindle se lleva en el móvil o en un lector para avanzar en transporte y esperas, sin sumar un volumen a la bolsa durante varias sesiones de lectura.",
+      "texto": "Impalpable llega en tapa blanda de Ibera con 278 páginas y también en Kindle. Quien elija papel tendrá ese volumen concreto de João Paulo Mendes Gonçalves; quien elija Kindle leerá la misma obra de narrativa contemporánea sin la encuadernación blanda.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ropera, de Javier Díaz Arbizu, aparece junto a Impalpable entre las lecturas afines del catálogo. Frente a ese título, la obra de João Paulo Mendes Gonçalves se identifica por su edición de Ibera y sus 278 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789893808245"
       ]
     }
   ],

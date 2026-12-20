@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la historia del videojuego en España y quiere el tramo 1987-1989 que anuncia el título. No es el punto de arranque de la serie, así que quien empiece desde cero puede preferir el volumen anterior de Diego Vargas.",
+      "texto": "Diego Vargas centra este volumen en el periodo 1987-1989 del videojuego en españa. El título lo identifica como el Vol. 2, así que su lectura se sitúa entre el volumen anterior y el siguiente de Cinco duros.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,18 +12,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en Tapa dura y suma 304 páginas. Ese acabado favorece conservar el tomo junto al resto de la serie, sin alternativa digital entre los formatos disponibles.",
+      "texto": "Con fecha 2025-03-13, Dolmen Games registra Cinco duros: La historia del videojuego en españa para todos (Vol. 2, 1987-1989) en tapa dura. El volumen suma 304 páginas en castellano. La referencia 9788410390560 no aparece asociada a Kindle ni a audiolibro.",
       "evidencias": [
+        "fecha_publicacion",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Cinco Duros: La historia del videojuego en españa para todos vol. 1, de Diego Vargas, por autoría y serie compartidas. La diferencia está en el tramo tratado, ya que este segundo volumen se centra en 1987-1989.",
+      "texto": "Cinco Duros: La historia del videojuego en españa para todos vol. 1 comparte autor y serie, pero precede al tramo 1987-1989 tratado aquí. Cinco Duros: La historia del videojuego en España para todos Vol. 3 continúa esa secuencia, mientras este tomo queda en medio.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410031463",
@@ -33,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8f8952f59be4530",
+  "fuente_hash": "038fe927d0f214d0",
   "origen": "meta-web"
 }

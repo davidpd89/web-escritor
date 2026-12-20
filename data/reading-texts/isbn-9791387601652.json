@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Persiguiendo lo salvaje, de Elliot Rose, encaja con quienes buscan una novela romántica de extensión considerable. Sus 432 páginas permiten dedicarle varias sesiones de lectura; por su género, queda fuera de las preferencias de quienes buscan una historia centrada en el misterio o la aventura.",
+      "texto": "Elliot Rose escribe Persiguiendo lo salvaje dentro del romance adulto en castellano. Con 432 páginas, es una novela extensa para quien busca una historia amorosa de largo recorrido.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 432 páginas de Persiguiendo lo salvaje se presentan en tapa blanda, publicada por Vera. Es una edición física que permite leer sin dispositivos electrónicos y conservar el ejemplar en papel. Su extensión conviene tenerla en cuenta si se busca un libro para transportar habitualmente.",
+      "texto": "432 páginas en tapa blanda forman el volumen de Vera con Persiguiendo lo salvaje, de Elliot Rose. La edición en castellano es del 23 de febrero de 2026 y no lleva asociada una versión en Kindle ni en audiolibro entre los formatos recogidos.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "edicion",
+        "editorial",
+        "titulo",
+        "autores",
+        "idioma",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafiando la tormenta: 2, de Elliot Rose, es la comparación más directa por autor y por el imaginario de naturaleza indómita. Persiguiendo lo salvaje no lleva número en el título, mientras que Desafiando la tormenta: 2 se identifica con un 2.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387601812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c38d21f7571fd23d",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

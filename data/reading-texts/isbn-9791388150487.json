@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Las aventuras del explorador bebuno: 0 (CHIHUAHUA) de Maya Palacios para primeros lectores atraídos por las aventuras. No encaja con quien quiere una novela juvenil larga, porque son 36 páginas en tapa dura.",
+      "texto": "Maya Palacios firma Las aventuras del explorador bebuno: 0 (CHIHUAHUA), un libro infantil de aventuras de 36 páginas. El título lo identifica como el n.º 0 dentro de CHIHUAHUA.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura con 36 páginas en la edición de Editorial Rimpompante de Las aventuras del explorador bebuno: 0 (CHIHUAHUA) de Maya Palacios. Con 36 páginas, el cartonado en tapa dura resiste el uso repetido en casa, se abre plano para lectura compartida y soporta mejor el transporte en la mochila que un cuadernillo fino.",
+      "texto": "Editorial Rimpompante publica Las aventuras del explorador bebuno: 0 (CHIHUAHUA), de Maya Palacios, en tapa dura de 36 páginas en castellano. Su fecha editorial es el 28 de enero de 2027 y esa tapa dura infantil es la única encuadernación recogida.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alberto, el pirata tuerto, de Noelia Serón García, pone a un pirata en el título frente al explorador bebuno de Maya Palacios. El robot perdido: Un álbum ilustrado sobre la identidad, la autoestima y el valor de lo diferente: 14 (Àlbums Locomotora), de Joe Todd-Stanton, se anuncia como álbum ilustrado sobre identidad y autoestima.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387951559",
+        "isbn-9791387883157"
       ]
     }
   ],

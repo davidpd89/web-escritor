@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791388200731",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El interés por el blues y la producción musical de Eme Moragues define el perfil de lector de este volumen. Se aparta de las preferencias de quienes buscan ficción literaria en lugar de publicaciones de temática artística.",
+      "texto": "Con el Blues - I arranca el tramo que el título marca como Vol. XXIX en la obra de Eme Moragues. Sirve como punto de entrada a esa secuencia concreta sobre el Blues dentro de la serie.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 65 páginas en una edición física de poco grosor. El texto en castellano y su extensión reducida facilitan incorporarlo a una colección de publicaciones musicales.",
+      "texto": "65 páginas tiene el Vol. XXIX + el Blues - I en tapa blanda, publicado por El Séptimo Cielo el 2026-10-01. Al ser el I de la secuencia del Blues, su extensión breve lo deja como pieza inicial de ese tramo de Eme Moragues. Los formatos disponibles no añaden Kindle ni audiolibro para esta entrega en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical eme moragues: Vol. XXX + el Blues - II prolonga directamente la secuencia iniciada aquí. Obra musical eme moragues: Vol. XXXI + el Blues - III avanza un paso más, mientras este volumen queda como el I del Blues.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388200748",
+        "isbn-9791388200755",
+        "isbn-9791388200762",
+        "isbn-9791388200779",
+        "isbn-9791388200526"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5283e4146a7f1af1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "292c6a09c672c812",
+  "origen": "meta-web"
 }

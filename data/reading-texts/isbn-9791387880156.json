@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere entender discursos de odio y vulnerabilidad global desde el ensayo de Asunción Bernárdez Rodal. No encaja con quien busca ficción o memoria personal; La fábrica del odio: Discursos de odio y vulnerabilidad global es un título de Ensayo de 326 páginas.",
+      "texto": "La fábrica del odio: Discursos de odio y vulnerabilidad global reúne el análisis de Asunción Bernárdez Rodal en las áreas de ensayo y política y actualidad. Sus 326 páginas en castellano, fechadas el 2026-10-19, apuntan a quien busca estudio temático extenso.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda; con 326 páginas, permite subrayado y lectura de estudio. No hay edición en Kindle ni audiolibro recogida para este libro en el catálogo actual.",
+      "texto": "Plaza y Valdés Editores ofrece La fábrica del odio: Discursos de odio y vulnerabilidad global en tapa blanda con 326 páginas y ISBN 9791387880156. No figura otra edición alternativa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "titulo"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra la Ilustración oscura: Marx y Nietzsche frente al transhumanismo aceleracionista (Ensayo), de Carlos Fernández Liria comparte el eje polémico, aunque La fábrica del odio: Discursos de odio y vulnerabilidad global centra su recorrido en 326 páginas. Como se construye un outsider, de Howard Becker aborda la marginalidad desde otro marco teórico distinto al de Asunción Bernárdez Rodal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432322266",
+        "isbn-9791387833367"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f80a19f1d8d185a2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

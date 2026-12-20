@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miel en la herida (Novela histórica y aventuras) encaja con lectores que disfrutan de la ficción ambientada en el pasado y buscan componentes de aventura dentro de una novela histórica. Responde a intereses distintos de los de quien prefiere estudiar acontecimientos históricos mediante ensayos o biografías documentales.",
+      "texto": "Young-Ja queda sin familia por la violencia del ejército imperial japonés y su don al cocinar la lleva a espiar desde una tetería de Manchuria. Jiyoung Han sigue con ella a varias mujeres coreanas marcadas por la ocupación en el siglo XX.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Corea, Manchuria y Japón recorren una saga familiar con realismo mágico y dones excepcionales. La tetería frecuentada por altos funcionarios japoneses concentra el peligro de espionaje para Young-Ja.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 360 páginas en castellano, una extensión que permite distribuir la novela entre varias jornadas de lectura. La cubierta flexible resulta práctica para quienes alternan la lectura doméstica con los desplazamientos y prefieren transportar un ejemplar físico.",
+      "texto": "Jiyoung Han llega en español con 360 páginas en tapa blanda de Quaterni. Corea, Manchuria y Japón se recorren en ese único volumen impreso. No se ofrece Kindle ni audiolibro para esta saga.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El médico (Trilogía de la familia Cole 1) (Best Seller) también abre una trilogía familiar, la de la familia Cole. Miel en la herida (Novela histórica y aventuras) sitúa su saga entre Corea, Manchuria y Japón, con Young-Ja y su don al cocinar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466394963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7295ffb6f8c80752",
-  "origen": "chatgpt-web"
+  "fuente_hash": "07b17cda674e13c6",
+  "origen": "meta-web"
 }

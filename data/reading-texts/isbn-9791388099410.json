@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Antonio Barberá Fernández escribe historia y entorno en El Palo y San Antón: Historia y entorno, con 406 páginas. Encaja con quien busque historia local extensa; no encaja con quien prefiera una síntesis breve o ficción.",
+      "texto": "El Palo y San Antón: Historia y entorno centra su interés en la historia y el entorno de El Palo y San Antón. José Antonio Barberá Fernández firma un volumen de 406 páginas para quien busca ese ámbito concreto.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para El Palo y San Antón: Historia y entorno, de José Antonio Barberá Fernández. Sus 406 páginas de historia se consultan mejor con el ejemplar apoyado, marcadores y tiempo para volver a pasajes concretos. No hay versión en pantalla para llevarlo con menos peso.",
+      "texto": "Ediciones Algorfa publica El Palo y San Antón: Historia y entorno en tapa blanda. Son 406 páginas en castellano, sin otra opción entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "titulo",
-        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Llegan cartas: Archivo Antonio Fernández Molina, centrado en un archivo personal, este título mira la historia y el entorno de El Palo y San Antón. También se distingue de Los siete días,1862: Lee toma el mando. por no ceñirse a un episodio fechado en 1862.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388386039",
+        "isbn-9791388291029"
       ]
     }
   ],

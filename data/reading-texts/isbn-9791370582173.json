@@ -4,28 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Tim Sale y Jeph Loeb y quiere leer Marvel essentials 50: capitan america: blanco dentro de Aventuras y Cómic y novela gráfica; sus 168 páginas se prestan a una lectura seguida. No encaja con quien evita el cómic de superhéroes o busca texto sin viñetas.",
+      "texto": "La aventura del Capitán América y Bucky Barnes en 1941 es el centro de Marvel essentials 50: capitan america: blanco. El volumen interesa especialmente a quienes siguen las historias de ambos personajes y buscan una narración completa de Jeph Loeb y Tim Sale.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La acción de Marvel essentials 50: capitan america: blanco se sitúa en 1941 y sigue una experiencia decisiva para el Capitán América y Bucky Barnes. La recopilación abarca los episodios 0 a 5 de Captain America White y presenta una historia completa de Jeph Loeb y Tim Sale.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Marvel essentials 50: capitan america: blanco circula como Tapa blanda (Bunko) de Panini Marvel con 168 páginas, manejable para llevar y para guardar en estantería. No hay otros formatos, así que la edición disponible es la de referencia para lectura, préstamo y regalo ligero.",
+      "texto": "Las 168 páginas de Marvel essentials 50: capitan america: blanco se publican en tapa blanda de tipo Bunko. Panini Marvel ofrece esta edición en castellano, firmada por Tim Sale y Jeph Loeb, con fecha de publicación del 17 de diciembre de 2026.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
+        "autores",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblioteca marvel 144. Los 4 fantasticos 20 comparte con Marvel essentials 50: capitan america: blanco el formato de recopilación de aventuras superheroicas de Marvel. La primera obra reúne Fantastic Four 101-104 y The Lost Adventure, vinculados a la despedida de Jack Kirby; la segunda contiene Captain America White 0-5, con una historia del Capitán América y Bucky Barnes situada en 1941.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370582135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d685014720c591e6",
-  "origen": "meta-web"
+  "fuente_hash": "737b72907313be28",
+  "origen": "copilot-web"
 }

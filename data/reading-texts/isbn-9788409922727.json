@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el desarrollo personal y en cuestionar sus propias certezas. Su planteamiento se aleja de lo que busca quien prefiere una novela de ficción o un manual de formación profesional.",
+      "texto": "La reflexión sobre el buen sentido y la posibilidad de que exista algo más es el punto de partida de Ese buen sentido: ¿Y si hubiera algo más?. Luz De Vera Díaz y Hernández plantea esa pregunta desde el ámbito del desarrollo personal. El título orienta la lectura hacia el cuestionamiento de las propias ideas y la búsqueda de sentido.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 126 páginas en un volumen de extensión reducida, con una cubierta rígida para conservarlo o regalarlo. La versión Kindle permite realizar la lectura desde un dispositivo electrónico sin transportar el ejemplar físico.",
+      "texto": "Ese buen sentido: ¿Y si hubiera algo más? ofrece dos formatos: tapa dura y Kindle. El volumen físico, publicado por Luz de los Ángeles de Vera Díaz, suma 126 páginas y lleva el ISBN 9788409922727. La opción Kindle permite acceder al título en formato digital, mientras que la edición impresa presenta encuadernación rígida.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "formato_edicion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A partir de ahora: Repensar el tiempo y el sentido a partir de los 50, de Natalia Martín Cantero, comparte con Ese buen sentido: ¿Y si hubiera algo más? el interés por revisar el sentido de la experiencia personal. Natalia Martín Cantero delimita esa reflexión a una etapa vital concreta, mientras que Luz De Vera Díaz y Hernández plantea una pregunta abierta sobre el buen sentido y la posibilidad de algo más.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388080845"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a78aca8977ca2f25",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

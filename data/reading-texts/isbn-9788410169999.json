@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788410169999",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Capitalismo de datos y políticas públicas se cruzan en el ensayo de Chaime Marcuello Servós. Quien siga debates de economía y política tiene ahí su tema; quien busque narrativa o consejos prácticos encontrará análisis, no historia ni manual.",
+      "texto": "Chaime Marcuello Servós cruza dos objetos en el título: políticas públicas y capitalismo de datos. Prensas de la Universidad de Zaragoza lo edita en castellano con 203 páginas. El interés está en ese cruce, donde la acción pública se lee junto al capitalismo de datos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Chaime Marcuello Servós publica Políticas públicas y capitalismo de datos en Tapa blanda de Prensas de la Universidad de Zaragoza, con 203 páginas. Es un ensayo manejable para leer con lápiz y marcar argumentos sobre datos y políticas públicas; sin versión digital, las notas quedan en el margen y no se buscan por palabra en pantalla.",
+      "texto": "Prensas de la Universidad de Zaragoza fechó el 2026-01-22 Políticas públicas y capitalismo de datos, ISBN 9788410169999. La tirada castellana tiene 203 páginas en tapa blanda. Kindle no figura para Chaime Marcuello Servós en este título.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La evaluación de las políticas públicas (o por qué se deben evaluar por sus efectos y no por sus intenciones), de Juan Luis Jiménez y Javier Campos, comparte el objeto políticas públicas. Políticas públicas y capitalismo de datos añade el capitalismo de datos como segundo eje, ausente del título de Juan Luis Jiménez y Javier Campos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387666279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "492251b99297226a",
+  "fuente_hash": "6aabcc7b78d57f34",
   "origen": "meta-web"
 }

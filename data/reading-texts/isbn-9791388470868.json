@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una historia de culpa y amor firmada por Atxe Cercha, con tono de misterio y 242 páginas en castellano. No encaja con quien espera un manual o un poemario breve, porque propone conflicto sentimental con intriga y está escrita para lector de narrativa contemporánea.",
+      "texto": "Atxe Cercha titula Amarte fue mi pecado una historia de 242 páginas que Editorial Autografía sitúa entre misterio y narrativa contemporánea. El amar y el pecado del título marcan el conflicto, sin una referencia a un lugar o una época en la cubierta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "idioma",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Editorial Autografía, con 242 páginas, resulta manejable para lectura seguida y para llevar en bolsa. Al estar disponible solo en Tapa blanda, no hay alternativa en digital o audio y todo el texto se lee en el mismo ejemplar.",
+      "texto": "242 páginas en castellano forman Amarte fue mi pecado en tapa blanda de Editorial Autografía. No hay tapa dura, Kindle ni audiolibro, así que Atxe Cercha solo consta en esa encuadernación impresa.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "titulo",
+        "edicion",
         "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amigos y amantes (Narrativa) pone amantes en el título, como Amarte fue mi pecado pone el amar en el centro. Iris Murdoch firma Amigos y amantes y Atxe Cercha lleva ese vínculo al terreno del misterio en 242 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788426425690"
       ]
     }
   ],

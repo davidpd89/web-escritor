@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diego el rojo encaja con quien busca biografías y memorias vinculadas también al arte y diseño. Guadalupe Rivera Marín firma una obra de 300 páginas, por lo que no encaja con quien prefiera ficción breve o lectura infantil.",
+      "texto": "Diego el rojo, de Guadalupe Rivera Marín, pertenece al ámbito biográfico y mantiene una relación temática con el arte y el diseño. El título identifica a Diego mediante el calificativo rojo, que distingue el asunto de esta obra. Su clasificación editorial combina biografía y contenido artístico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato disponible para Diego el rojo, de Guadalupe Rivera Marín, así que la elección es leerlo en papel. Sus 300 páginas forman un volumen intermedio para biografías y memorias y arte y diseño, cómodo para llevar en una bolsa y para prestar. Quien prefiera leer en el móvil tendrá que asumir ese ejemplar físico como única opción.",
+      "texto": "Diego el rojo reúne 300 páginas en una encuadernación de tapa blanda. Editorial Atrament publica esta versión en castellano, firmada por Guadalupe Rivera Marín. Su identificador editorial es 9786078738663.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un río dos riveras, de Guadalupe Rivera Marín, es la referencia más cercana a Diego el rojo por su autoría y su relación con las biografías y el arte. La diferencia está en el enfoque que anuncia cada título: Diego el rojo identifica a una figura concreta, mientras que Un río dos riveras utiliza una imagen vinculada al río y sus orillas. Ambas obras están firmadas por Guadalupe Rivera Marín.",
+      "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786078738670"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d90eada15df60738",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

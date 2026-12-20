@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que quieran recorrer una selección de Eloy Sánchez Rosillo. Haber vivido: Antología poética no es una novela ni un ensayo, así que quien busque prosa narrativa la dejará pasar.",
+      "texto": "Haber vivido: Antología poética: 135 (Otras Publicaciones) reúne poesía de Eloy Sánchez Rosillo bajo la clasificación Poesía. UMA Editorial lo publica en castellano con 171 páginas y fecha 2026-04-20. El número 135 y Otras Publicaciones forman parte del título completo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Haber vivido: Antología poética: 135 (Otras Publicaciones) solo se ofrece en tapa blanda, en la edición de UMA Editorial en castellano. Con 171 páginas de poesía, es una antología de extensión media: se lee por poemas sueltos o en varias sesiones y se transporta sin el peso de un tomo grueso. Al no haber otra edición en la ficha, la tapa blanda es la única opción para esta selección de Eloy Sánchez Rosillo.",
+      "texto": "171 páginas en tapa blanda componen la única presentación registrada por UMA Editorial para Haber vivido: Antología poética: 135 (Otras Publicaciones). Eloy Sánchez Rosillo firma esta edición en castellano fechada el 2026-04-20. Su ISBN es 9788413354682.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Este vivir en vilo: Antología poética (Letras Hispánicas), de Rafael Cadenas Cárdenas, comparte la forma de antología poética con Haber vivido. Antologia Poetica-Machado, de Antonio Machado, cambia el autor reunido frente a Eloy Sánchez Rosillo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788437650050",
+        "isbn-9788476401552"
       ]
     }
   ],

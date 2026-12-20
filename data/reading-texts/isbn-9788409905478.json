@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788409905478",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en gestión, liderazgo y transformación digital y quiere un texto centrado en Metodología Kaizen en la Era de la IA como Lead or Leave: Metodología Kaizen en la Era de la IA. No encaja con quien busca una novela, una historia de la economía o un manual fiscal detallado.",
+      "texto": "La aplicación de la metodología Kaizen al contexto de la inteligencia artificial interesa a profesionales de la gestión empresarial. Sergio Martínez Valtueña vincula la mejora continua con el liderazgo mediante el planteamiento de Lead or Leave: Metodología Kaizen en la Era de la IA.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 180 páginas de la edición de Sergio Martínez Valtueña se llevan a reuniones y se anotan con facilidad; en Kindle, del listado de los formatos disponibles, queda disponible en el móvil para consulta rápida entre tareas.",
+      "texto": "Lead or Leave: Metodología Kaizen en la Era de la IA se comercializa tanto en Kindle como en tapa blanda. La versión impresa, publicada por el propio Sergio Martínez Valtueña en castellano, tiene 180 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A fuego lento: La confianza no se comunica, se cocina coincide con el planteamiento de Sergio Martínez Valtueña en el interés por las relaciones vinculadas a la gestión empresarial, pero sitúa la confianza en el centro. Desafíos de la economía: una perspectiva sectorial (Sociedad y Ciencias Sociales) amplía la escala de análisis hacia los sectores económicos, en lugar de centrarse en una metodología de gestión.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409954315",
+        "isbn-9788491597223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fac8c198f8fe8b5d",
-  "origen": "meta-web"
+  "fuente_hash": "9e466895d485c9ec",
+  "origen": "chatgpt-web"
 }

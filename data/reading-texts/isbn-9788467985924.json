@@ -4,33 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en el boxeo, la competición deportiva y la preparación estratégica de los combatientes. Encaja menos con quienes buscan una historia centrada en las relaciones sentimentales o prefieren evitar los enfrentamientos físicos.",
+      "texto": "In-Jae llega al combate contra Lee Siha después de un recorrido marcado por perseverancia y dedicación. Lee Siha, campeón actual, suele absorber información del rival en el primer asalto y resolver en el segundo. Quien sigue The boxer encuentra aquí el desenlace de ese enfrentamiento.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de narrativa gráfica deportiva en la que la capacidad de anticiparse al adversario condiciona el resultado del combate. Lee Siha representa un desafío táctico por su habilidad para estudiar al contrincante y aprovechar después sus debilidades.",
+      "texto": "El combate se plantea como choque entre perseverancia y un campeón que absorbe información para aniquilar en el segundo asalto. La incógnita es qué ha preparado In-jae contra Lee Siha.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 320 páginas de narrativa gráfica en castellano. El formato físico permite seguir la secuencia de viñetas durante los enfrentamientos deportivos y volver a consultar las escenas relacionadas con la estrategia de los boxeadores.",
+      "texto": "Jihun Jung ocupa 320 páginas en tapa blanda de Norma Editorial. El título identifica el volumen como The boxer 13.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "BECK (edición kanzenban) 17 (Shônen) comparte la lectura por entregas numeradas y un protagonista en formación. Aquí la prueba es un combate contra Lee Siha, no una trayectoria musical.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410305922"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6670185fdcc8f318",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

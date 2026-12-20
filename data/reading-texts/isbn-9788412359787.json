@@ -4,21 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aventuras de Blef. Un paquete misterioso: 2 responde a lecturas infantiles breves con 48 páginas firmadas por Eva Clemente. No es la opción más indicada para quien busque un desarrollo extenso ni una obra concebida para adultos.",
+      "texto": "El título lo identifica como el n.º 2 de Aventuras de Blef. Un paquete misterioso: 2, obra infantil de Eva Clemente publicada el 2 de octubre de 2026. Sus 48 páginas encajan con lectores jóvenes interesados en relatos breves de ciencia ficción y aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato en Tapa blanda de Emonautas facilita que los lectores jóvenes sostengan sus 48 páginas sin fatiga. Al no contar con otras variantes en el catálogo, sirve tanto para lectura compartida como para mochila escolar.",
+      "texto": "Con 48 páginas en castellano, Aventuras de Blef. Un paquete misterioso: 2 se ofrece únicamente en tapa blanda dentro del sello Emonautas, sin alternativa digital ni audiolibro en el catálogo. La ficha registra la edición como Tapa blanda · Emonautas con fecha de publicación 2026-10-02, ISBN 9788412359787 y clasificación general en Infantil y juvenil.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids), de Mike Maihack, esta entrega de Eva Clemente se reduce a 48 páginas y carece de referencia a tablas del tiempo. Comparte con Leo Luna 3 - Un Halloween flipante (Jóvenes lectores), de Maestra de pueblo, el enfoque seriado dirigido a público infantil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427222823",
+        "isbn-9791387741341"
       ]
     }
   ],

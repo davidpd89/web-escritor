@@ -1,33 +1,33 @@
 {
   "id": "isbn-9791388535031",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a estudiantes de formación técnica y profesionales que necesitan preparar documentación relacionada con sistemas automatizados. Su finalidad especializada se distancia de los intereses de quienes buscan una introducción divulgativa a la tecnología o una lectura científica de carácter general.",
+      "texto": "Documentación técnica de un sistema automatizado es la tarea que ordena la guía de María Desamparados Hernáiz Pérez. Quien elabora esa documentación en formación técnica encuentra el objeto exacto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 136 páginas y permite trabajar con el manual en papel durante la preparación de documentación técnica. El soporte físico facilita incorporar anotaciones y mantener el ejemplar junto a otros materiales de trabajo o estudio.",
+      "texto": "136 páginas en tapa blanda tiene Guia para la elaboración de la documentación técnica de un sistema automatizado. Palmito Books publica a María Desamparados Hernáiz Pérez en castellano. La fecha editorial indicada es 2026-10-30.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "editorial",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y ámbito técnico con Casos prácticos resueltos mediante GRAFCET: Lógica y Seguridad en la Automatización Industrial. Las dos obras de María Desamparados Hernáiz Pérez se ocupan de la automatización desde perspectivas distintas: una aborda la preparación de documentación técnica y la otra trabaja la lógica y la seguridad mediante casos prácticos.",
+      "texto": "Casos prácticos resueltos mediante GRAFCET: Lógica y Seguridad en la Automatización Industrial resuelve casos con GRAFCET. Guia para la elaboración de la documentación técnica de un sistema automatizado se centra en elaborar documentación técnica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388608025"
@@ -36,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf0daeeb8a1abd5e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "53561a3a278a9955",
+  "origen": "meta-web"
 }

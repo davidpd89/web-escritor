@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores de novela histórica dispuestos a afrontar 688 páginas de Guillermo Arriaga. No encaja con quien prefiera libros cortos o busque una historia contemporánea sin componente histórico.",
-      "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El Hombre (Hispánica), de Guillermo Arriaga, solo consta en tapa blanda en la edición de Alfaguara. Con 688 páginas, el papel exige leerlo sobre una mesa o en un sillón y reservarle un hueco amplio en la estantería. Para desplazarlo a diario resulta voluminoso frente a un libro de bolsillo, así que su uso natural es la lectura continuada en casa y la consulta de pasajes ya leídos marcando páginas.",
+      "texto": "Guillermo Arriaga publica en Alfaguara El Hombre (Hispánica), novela histórica fechada el 2025-06-05. Sus 688 páginas en castellano lo colocan entre las lecturas extensas de la colección Hispánica. El título concentra la atención en El Hombre.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "categorias",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Hispánica acoge una edición en tapa blanda de 688 páginas, fechada el 2025-06-05. Alfaguara no registra tapa dura ni Kindle para El Hombre (Hispánica). La compra se limita a ese volumen en castellano.",
+      "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuarteto de la memoria (Hispánica), de José Carlos Llop, comparte colección Hispánica con El Hombre (Hispánica). La diferencia inmediata está en la autoría y en que Guillermo Arriaga centra el título en El Hombre.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420479125"
       ]
     }
   ],

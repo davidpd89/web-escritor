@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack limitado Cocinando juntas, comiendo juntas, vol. 6, de Sakaomi Yuzaki, encaja con quien ya colecciona romance en cómic y novela gráfica y quiere el vol. 6 con extra de pack. El título lo identifica como el n.º 6, así que no encaja con quien empieza desde cero o busca un tomo suelto estándar.",
+      "texto": "Sakaomi Yuzaki firma este pack limitado del vol. 6 de Cocinando juntas, comiendo juntas. Quien ya sigue la serie y busca ese volumen concreto encuentra aquí su edición en pack, de 168 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La ficha indica tapa blanda de Tomodomo y 168 páginas. Ese formato mantiene el tomo ligero para leer y guardar, y el carácter de pack limitado lo hace más orientado a colección que a lectura de paso.",
+      "texto": "Tomodomo ofrece el pack limitado en tapa blanda, con 168 páginas en castellano. No consta otro formato para esta referencia de Ediciones Tomodomo.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cocinando juntas, comiendo juntas, vol. 6 es la referencia sin la mención de pack limitado, también de Sakaomi Yuzaki. Pack Nieve en verano, vol. 1 y 2, de Haruka Kawachi, reúne en cambio dos volúmenes en su título.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399277753",
+        "isbn-9791399277715"
       ]
     }
   ],

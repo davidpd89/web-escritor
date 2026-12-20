@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que aceptan una obra de 296 páginas identificada por el título como el n.º 6 de arkhiv: archivos. Quien busque un libro infantil, un manual práctico o una lectura breve sin continuidad de colección tendrá que mirar hacia otro título.",
+      "texto": "Jānis Jaunsudrabiņš aparece como autor de esta entrega de 296 páginas, donde el título lo identifica como el n.º 6 dentro de arkhiv: archivos. Encaja con lectores de narrativa extensa dispuestos a seguir una serie numerada sin depender de resúmenes previos.",
       "evidencias": [
-        "categorias",
+        "autores",
         "numero_paginas",
         "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 296 páginas en una edición de La Tortuga Búlgara pensada para leer y transportar sin el peso de una cubierta rígida. Para subrayar o llevar en la mochila resulta manejable; para conservarlo con uso frecuente conviene proteger las esquinas.",
+      "texto": "La Tortuga Búlgara distribuye Danza de la muerte: 6 (arkhiv: archivos) en tapa blanda con 296 páginas en español. Es la única encuadernación registrada en la ficha, sin edición cartoné ni versión electrónica.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Thalassa: 5 (Arkhiv: archivos) comparte el marco editorial de arkhiv: archivos y la numeración correlativa de un catálogo de traducción. La distancia está en el recorrido de cada entrega: aquí se toma el sexto número frente al quinto firmado por Alexandru Macedonski.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387535308"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fdf49f89e183f4b3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo interesados en los mitos patriarcales que anuncia el subtítulo. No encaja con quien busque ficción o una lectura corta, porque alcanza 456 páginas.",
+      "texto": "Los mitos patriarcales y su permanencia en el mundo actual constituyen el tema central de Zorras, brujas, it-girls: la prevalencia de los mitos patriarcales en nuestro mundo. Rebekka Endler plantea una lectura de ensayo y actualidad política para adultos interesados en las representaciones sociales de las mujeres y en las etiquetas que aparecen en el propio título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hay tapa blanda y Kindle para un ensayo de 456 páginas de Rebekka Endler, editado por Tendencias. En papel se pueden subrayar argumentos y anotar márgenes, aunque el volumen resulta grueso para llevarlo a diario. En Kindle se transporta mejor, se busca texto con rapidez y se lee en el móvil.",
+      "texto": "Las 456 páginas de Zorras, brujas, it-girls: la prevalencia de los mitos patriarcales en nuestro mundo corresponden a la edición en tapa blanda de Tendencias. También existe una opción Kindle para leer el ensayo en formato digital; el volumen impreso en castellano se identifica con el ISBN 9788492917518.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "autores",
+        "formatos_disponibles",
         "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección), de Manuel Bellido, comparte con Zorras, brujas, it-girls: la prevalencia de los mitos patriarcales en nuestro mundo el interés por cuestiones de la sociedad contemporánea. El primero se presenta como conversaciones sobre un periodo histórico, mientras que Rebekka Endler concentra su ensayo en la persistencia de los mitos patriarcales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419132697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "12afcd212ebe132f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

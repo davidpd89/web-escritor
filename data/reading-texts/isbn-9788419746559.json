@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles aficionados a Pokémon que prefieren participar en actividades relacionadas con la región de Paldea. Su propósito es lúdico, por lo que responde a una necesidad diferente de la de quienes buscan una novela o una enciclopedia de personajes.",
+      "texto": "Región de Paldea sitúa estas actividades de The Pokémon Company para público infantil. Quien sigue Pokémon y esa región tiene un libro oficial de actividades.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro se utiliza como cuaderno de actividades ambientadas en la región de Paldea. Sus 96 páginas permiten distribuir el entretenimiento en distintas sesiones, realizar actividades de manera individual o compartirlas con otros aficionados a Pokémon.",
+      "texto": "Actividades es la palabra que define el uso: Pokémon. Actividades - Región de Paldea. Libro oficial de actividades se trabaja página a página. Sus 96 páginas dan espacio a esa actividad continuada.",
       "evidencias": [
         "titulo",
         "numero_paginas"
@@ -20,18 +21,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 96 páginas de actividades en castellano. Su encuadernación flexible facilita el manejo del cuaderno sobre una mesa y su transporte para utilizarlo durante desplazamientos o momentos de ocio.",
+      "texto": "Montena lo publica solo en tapa blanda. Esa edición en castellano suma 96 páginas.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
         "idioma",
-        "sinopsis_editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía definitiva de la región Paldea (Libro oficial) (Guía Pokémon): Pokémon Escarlata | Pokémon Púrpura comparte Región de Paldea y carácter oficial. Este es de actividades; Guía definitiva de la región Paldea (Libro oficial) (Guía Pokémon): Pokémon Escarlata | Pokémon Púrpura se presenta como guía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419650443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f98d16dd20d9f1f3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

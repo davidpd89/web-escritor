@@ -1,40 +1,47 @@
 {
   "id": "isbn-9788408227113",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara Madagascar con rutas detalladas, experiencias y mapas en una guía de país de 264 páginas. No encaja con quien busca una lectura narrativa o una guía centrada en otro destino.",
+      "texto": "Madagascar es el destino de esta guía de Joe Bindloss, Mark Eveleigh, Anthony Ham, Nandih Andrianarisoa y Keith Drew. Quien prepara ese viaje tiene rutas, mapas y consejos en un solo volumen.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas detalladas, experiencias, mapas y consejos de expertos componen el contenido anunciado para Madagascar. Pertenece a Guías de País Lonely Planet y el título lo identifica como el n.º 2.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para consultar durante el desplazamiento. Sus 264 páginas permiten llevar rutas y mapas sin cargar con un volumen de tapa dura.",
+      "texto": "Geoplaneta publica Madagascar 2 solo en tapa blanda. La guía suma 264 páginas en castellano.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Argelia 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) por compartir estructura de guía de país y autoría de Anthony Ham. La diferencia principal está en el destino, Madagascar frente a Argelia.",
+      "texto": "Tanzania 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) usa la misma estructura de rutas, mapas y consejos. Cambia el país: Madagascar frente a Tanzania 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet).",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408312352"
+        "isbn-9788408280910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "302d4adbf97af590",
+  "fuente_hash": "c218b84aa03c59a4",
   "origen": "meta-web"
 }

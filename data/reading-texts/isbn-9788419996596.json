@@ -4,18 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien sigue a David Cuevas y se interesa por enigmas y conspiraciones, como anuncia el título Inexplicado. Quien busque ficción o una explicación cerrada de cada caso puede no encontrar aquí lo que espera.",
+      "texto": "Enigmas y conspiraciones dan el marco a este ensayo de David Cuevas. Luciérnaga CAS lo publica con 320 páginas, una extensión contenida frente a otros títulos del autor en el catálogo.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 320 páginas se leen y se marcan en papel por capítulos. En Kindle, el mismo contenido se consulta en el móvil cuando surge una referencia.",
+      "texto": "320 páginas en tapa blanda tiene Inexplicado (ENIGMAS Y CONSPIRACIONES) en Luciérnaga CAS. La otra opción registrada es Kindle; no constan tapa dura ni audiolibro. David Cuevas firma esta edición en castellano fechada el 2024-10-30. Su ISBN 9788419996596 lo separa de Diálogos sobre lo desconocido, también de David Cuevas.",
       "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diálogos sobre lo desconocido comparte a David Cuevas y la atracción por lo desconocido, con más de 40 personalidades. Inexplicado (ENIGMAS Y CONSPIRACIONES) se presenta desde su título como ensayo sobre enigmas y conspiraciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387667849"
       ]
     }
   ],

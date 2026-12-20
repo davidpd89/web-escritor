@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia y en cuestiones relacionadas con el honor nacional, asunto que enuncia su título. Queda fuera de las preferencias de quienes buscan una narración de ficción o una lectura histórica de extensión reducida.",
+      "texto": "Carlos Martínez-Vara de Rey firma El honor de la Nación dentro de historia. Quien busque un libro histórico centrado en el honor nacional, según anuncia el título, tiene ahí su referencia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición en castellano de 336 páginas. Permite abordar la lectura histórica por sesiones y disponer de un ejemplar físico en el que realizar anotaciones, marcar pasajes o recuperar fragmentos durante consultas posteriores.",
+      "texto": "El honor de la Nación, de Carlos Martínez-Vara de Rey, se publica en tapa blanda con Luz de Trento Editorial SL. Son 336 páginas en castellano, con fecha editorial del 19 de octubre de 2026, y no consta otro formato disponible.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gobernar la extranjería. La construcción jurídica de la nacionalidad entre España y américa, siglo XIX: 159 (Carlos III. Historia del Derecho) concreta periodo y asunto jurídico. El honor de la Nación, en cambio, no acota siglo ni territorio en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370475031"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fc57847bb22f94ae",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes que necesitan una introducción clara a Antropología y Sociología de Juan Pedro Lobatón Cebrián, con 152 páginas en castellano. No encaja con quien busca una novela, porque la editorial lo incluye en ensayo y novela juvenil y su estructura es de manual.",
+      "texto": "Antropología y Sociología reúne en su título dos disciplinas dedicadas al estudio de las sociedades y los seres humanos. Juan Pedro Lobatón Cebrián firma una obra de 152 páginas que la editorial sitúa en el ámbito del ensayo y la formación. Su planteamiento temático interesa a quienes buscan una lectura sobre ambas disciplinas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "idioma",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Antropología y Sociología solo figura en Tapa blanda. Con 152 páginas, ese formato pesa poco en la mochila y permite subrayar y tomar notas al margen para clase.",
+      "texto": "Antropología y Sociología, de Juan Pedro Lobatón Cebrián, tiene una edición en tapa blanda de 152 páginas. Editorial Diminúscula publica el volumen en castellano, con ambas disciplinas reunidas bajo un mismo título. La encuadernación indicada para esta publicación es la tapa blanda.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Migración y agricultura en el sistema-mundo (Estudios de economía y sociología), de Yoan Molinero Gerbeau, Takahiko Ueno, Andrés Pedreño Cánovas, Miguel Ángel Sánchez García, Carlos de Castro Pericacho, Yuya Lida, Ana López-Sala, Haruna Fukasawa, Antonio J. Ramírez Melgarejo, Naoko Sunai y Juan Castillo-Rojas-Marcos, comparte con Antropología y Sociología el interés por el estudio de las sociedades. El primero concreta ese enfoque en la migración y la agricultura dentro del sistema-mundo; Juan Pedro Lobatón Cebrián presenta las dos disciplinas generales como asunto de su obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370382568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d560ba1b8bbe5429",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

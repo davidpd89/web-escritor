@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anna Brunet y Alberto Campillo firman una novela histórica con aventuras de 368 páginas. Quien prefiera historia sin ficción o una novela breve tendrá aquí una lectura más extensa y narrativa.",
+      "texto": "Anna Brunet y Alberto Campillo firman a cuatro manos una novela histórica de aventuras. La portadora de la luz (Histórica) pone a una figura femenina sugerida por el título en el centro nominal.",
       "evidencias": [
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Anna Brunet y Alberto Campillo firman 368 páginas de novela histórica y aventuras, un volumen que en Kindle pesa menos en desplazamientos, en la cama o al leer de pie. La tapa blanda mantiene la lectura en papel, se presta y se guarda en la estantería junto a otras novelas históricas. Para sesiones largas fuera de casa manda el digital; para leer en un sillón y conservar el ejemplar, el papel.",
+      "texto": "Ediciones B edita La portadora de la luz (Histórica), de Anna Brunet y Alberto Campillo, en tapa blanda con 368 páginas y en Kindle. Esos son los formatos disponibles para esta novela histórica de aventuras. La publicación editorial es el 28 de mayo de 2026.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La derrota del Dragón (Histórica), de Julio Alejandre, comparte la etiqueta Histórica. Su título anuncia una derrota y un dragón, frente a la portadora de la luz de Anna Brunet y Alberto Campillo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387787530"
       ]
     }
   ],

@@ -1,27 +1,53 @@
 {
   "id": "isbn-9781955890403",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de espiritualidad cristiana interesados en el triunfo de Cristo que anuncia el subtítulo. No encaja con quien busque ficción o un devocionario breve de uso diario.",
+      "texto": "Andrew Stephen Damick escribe sobre el triunfo de Cristo sobre los demonios, el pecado y la muerte. Quien busca una exposición cristiana de ese evangelio tiene aquí 160 páginas en castellano.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Demonios, pecado y muerte son los tres adversarios que el subtítulo pone frente a Cristo. Andrew Stephen Damick presenta su triunfo como evangelio en Levántate, oh Dios, publicado por Ancient Faith Publishing el 2023-06-30.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 160 páginas de Andrew Stephen Damick en un volumen que se subraya, se presta y se lleva en un bolso sin dificultad. El Kindle permite leerlo en el móvil, buscar una palabra y retomar un capítulo en un trayecto corto. Para estudio con notas al margen, el papel resulta más práctico; para lectura diaria fuera de casa, el formato digital evita cargar el ejemplar.",
+      "texto": "160 páginas suma el ejemplar en tapa blanda de Ancient Faith Publishing, ISBN 9781955890403. Kindle es la alternativa digital registrada para Levántate, oh Dios en castellano, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
-        "autores",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De viaje con Jesús 4: Siguiendo la luz de Cristo con el Evangelio de san Juan sigue a Cristo desde el Evangelio de san Juan. Levántate, oh Dios se diferencia por centrarse en demonios, pecado y muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399136272"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8b681370c744c4c",
+  "fuente_hash": "c40584d45e31d53d",
   "origen": "meta-web"
 }

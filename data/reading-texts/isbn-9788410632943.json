@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788410632943",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un libro sobre el sacramento del amor dentro de religión y espiritualidad publicado por Editorial Verbo Divino; resulta menos pertinente para quien no quiere un texto confesional centrado en el paso del yo al nosotros. Su enfoque parte del Proyecto YOUCAT y de la edición Latinoamérica indicada en el título.",
+      "texto": "Proyecto YOUCAT orienta este ejemplar hacia lectores interesados en el matrimonio y la vida en pareja desde la teología sacramental. Sus 248 páginas en castellano se dirigen a quienes buscan formación doctrinal ligada al Proyecto YOUCAT.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El sacramento del amor y el tránsito del yo al nosotros articulan el recorrido de YOUCAT Amor para siempre: Del yo al nosotros por el sacramento del amor [Edición Latinoamérica] (Proyecto YOUCAT). La propuesta se inscribe en la perspectiva de Editorial Verbo Divino para el ámbito hispanohablante.",
+      "evidencias": [
+        "titulo",
         "editorial",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 248 páginas que permiten subrayar y llevar el volumen a grupos o catequesis. Esa presentación en tapa blanda de Editorial Verbo Divino ocupa poco y resiste el uso frecuente, frente a opciones digitales que no figuran entre los formatos disponibles.",
+      "texto": "Tapa blanda reúne las 248 páginas de esta edición en castellano publicada el 2026-10-07 por Editorial Verbo Divino. Responde a la mención Tapa blanda · Editorial Verbo Divino de la ficha y no incorpora alternativas en tapa dura, edición digital ni audiolibro. Quien busque YOUCAT Amor para siempre: Del yo al nosotros por el sacramento del amor [Edición Latinoamérica] (Proyecto YOUCAT) bajo el ISBN 9788410632943 cuenta con este único soporte impreso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "editorial",
         "edicion",
-        "editorial"
+        "titulo",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6837c42d64a2f23f",
-  "origen": "meta-web"
+  "fuente_hash": "6eff60afc4b4c33b",
+  "origen": "gemini-web"
 }

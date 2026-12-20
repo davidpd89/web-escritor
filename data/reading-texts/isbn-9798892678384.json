@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a infancia que busca libro corto en castellano con animales. ¡El Perro no le Hace Honk!, de Alicia Azcona Ayuso, tiene 38 páginas y tono de Infantil y juvenil; no encaja con quien busca capítulo largo o lectura para adultos.",
+      "texto": "Alicia Azcona Ayuso pone en el título a un perro y el sonido Honk en ¡El Perro no le Hace Honk!. Es un libro infantil en castellano de 38 páginas, publicado por Erandique Graficos. Su brevedad y ese juego sonoro del título marcan la propuesta para primeros lectores.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
+        "idioma",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Con 38 páginas de Erandique Graficos resulta ligero para lectura en voz alta y para guardar en estantería infantil.",
+      "texto": "Erandique Graficos edita ¡El Perro no le Hace Honk! únicamente en tapa blanda. Son 38 páginas en castellano para el cuento infantil de Alicia Azcona Ayuso. No consta tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AMA a Ese Perro / Love That Dog, de Sharon Creech, comparte protagonismo canino en el título con ¡El Perro no le Hace Honk!. Hermanas Coscorrón. Agencia de investigación. El misterio de la caca de perro abandonada se diferencia por plantear una agencia de investigación y un misterio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073951548",
+        "isbn-9788483432013"
       ]
     }
   ],

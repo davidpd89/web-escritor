@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Damián Mollá firma una novela juvenil de fantasía y aventuras de 272 páginas. Encaja con quien busca ese género en una extensión media; quien prefiera narrativa realista o lecturas adultas encontrará aquí otro registro.",
+      "texto": "Jano y un talismán del trueno dan título a la aventura fantástica de Damián Mollá en MR Narrativa. Su extensión de 272 páginas sitúa la lectura juvenil en una novela completa, no en un relato breve.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "272 páginas se leen en papel en tapa blanda, fácil de llevar en mochila. En Kindle el mismo texto va en el móvil o en lector electrónico, útil para leer fuera de casa sin cargar el ejemplar.",
+      "texto": "Ediciones Martínez Roca ofrece 272 páginas en tapa blanda y también versión Kindle. La elección queda entre el ejemplar impreso de esa extensión y el archivo digital de Jano y el talismán del trueno (MR Narrativa).",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Paty Centella y el círculo de las hadas (Astor Jr), de Antonio Sánchez-Escalonilla, comparte el terreno fantástico juvenil, con hadas frente al talismán del trueno de Jano. Damián Mollá concentra el título en un objeto y un protagonista, mientras el otro nombra un círculo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413685786"
       ]
     }
   ],

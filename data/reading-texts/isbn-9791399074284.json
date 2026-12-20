@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Samuel Hawley sitúa Daikon (Narrativa) en el cruce entre novela histórica y misterio y thriller, pensada para lectores atraídos por tramas de investigación ambientadas en el pasado. Quienes busquen no ficción, manuales o relatos breves no hallarán aquí su registro.",
+      "texto": "Daikon (Narrativa), de Samuel Hawley, se sitúa entre la novela histórica y el misterio. Su combinación de ficción ambientada en un contexto histórico y elementos de intriga corresponde a lectores adultos interesados en narraciones que relacionan ambos géneros.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Quaterni publica esta novela en Tapa blanda con 384 páginas, una extensión media cómoda para sostener en sesiones largas o llevar de viaje. Carece de variantes en tapa dura, Kindle o audiolibro dentro de los formatos disponibles.",
+      "texto": "Quaterni publica Daikon (Narrativa) en tapa blanda, con una extensión de 384 páginas. Esta edición en castellano de la novela de Samuel Hawley lleva el ISBN 9791399074284 y corresponde a la presentación impresa publicada el 25 de septiembre de 2026.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Flores y funerales: 2 (Crimen y misterio) comparte con Daikon (Narrativa) su vinculación con la intriga. La obra de Kate Khavari se identifica con el crimen y el misterio, mientras que la novela de Samuel Hawley combina la dimensión histórica con elementos propios del género de misterio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387752040"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4073740743842623",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

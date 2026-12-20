@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El erizo y el zorro (Contemporánea), de Isaiah Berlin, encaja con lectores de ensayo y filosofía que aceptan un texto breve y denso en ideas. La edición de Austral Editorial tiene 144 páginas, una extensión asumible para leerlo con atención en pocas sesiones. Quien busque narrativa, diálogos o consejos prácticos encontrará otro registro.",
+      "texto": "Isaiah Berlin firma El erizo y el zorro (Contemporánea), ensayo breve de 144 páginas. Quien lee filosofía en formato corto encuentra aquí el contraste entre el erizo y el zorro anunciado en el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en castellano, dentro de la edición de Austral Editorial. Sus 144 páginas lo hacen fácil de anotar, llevar a una clase o releer por fragmentos. No hay opción en pantalla entre los formatos disponibles, así que la decisión es leerlo en papel o no leer esta edición.",
+      "texto": "Austral Editorial edita El erizo y el zorro (Contemporánea) en tapa blanda con 144 páginas. No consta otro formato para Isaiah Berlin en esta edición en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "idioma",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En las cimas de la desesperación (Contemporánea), de Emil Cioran, comparte colección Contemporánea con El erizo y el zorro (Contemporánea). Isaiah Berlin plantea su ensayo desde dos animales, frente a la desesperación que nombra Emil Cioran.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411077262"
       ]
     }
   ],

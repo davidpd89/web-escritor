@@ -4,32 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las vidas de santos nacidos en España y en su organización dentro del calendario religioso. Su estructura mensual responde a una lectura de consulta, más que a la búsqueda de una biografía individual desarrollada de principio a fin.",
+      "texto": "Eustaquio Ma de Nenclares organiza este repertorio de 796 páginas para lectores interesados en las vidas de santos nacidos en España dispuestas según el año cristiano. Conviene a quien busca consulta cronológica por meses más que una lectura breve o fragmentada.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Reúne biografías de santos nacidos en España y las distribuye por meses siguiendo la forma de un año cristiano. El enfoque combina la recopilación biográfica con la ordenación religiosa del calendario, lo que permite localizar las vidas tratadas según su ubicación temporal.",
+      "texto": "Santoral Español: Colección De Biografias De Todos Los Santos Nacidos En España. Arreglado Por Meses En Forma De Año Cristiano... reúne semblanzas biográficas vinculadas al calendario litúrgico. Legare Street Press lo edita en castellano con fecha del 2023-07-18 bajo un tratamiento documental y devocional.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y contiene 796 páginas, una extensión considerable para una recopilación biográfica. El formato impreso permite consultar distintos meses y volver a las entradas anteriores, aunque su volumen resulta menos cómodo para llevarlo durante desplazamientos.",
+      "texto": "Legare Street Press publica Santoral Español: Colección De Biografias De Todos Los Santos Nacidos En España. Arreglado Por Meses En Forma De Año Cristiano... en tapa blanda, con 796 páginas en castellano y fecha de 2023-07-18. El ISBN 9781021253941 agrupa todo el repertorio anual en un tomo grueso, sin variante digital ni de cubierta rígida en el catálogo. Conviene a quien prefiere un bloque impreso único para consulta continuada frente a lecturas fraccionadas en varios soportes.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Leyenda De Oro Para Cada Dia Del Año: Vidas De Todos Los Santos Que Venera La Iglesia... de Anónimo coincide en el reparto diario o anual de vidas de santos, aunque amplía el marco más allá de España. Cartas De Federico Ozanam: 23 Abril 1813 - 8 Setiembre 1853... de Federico Ozanam, en cambio, ofrece correspondencia de un autor concreto en lugar de un santoral colectivo.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021245984",
+        "isbn-9781021292094"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7042edf5c972648e",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

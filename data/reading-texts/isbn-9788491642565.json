@@ -1,28 +1,38 @@
 {
   "id": "isbn-9788491642565",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere un recorrido por obras y autores de música clásica, popular y de cine con La vuelta al mundo en 80 músicas, de Andrés Amorós, de 408 páginas. No es para quien busca partituras o la biografía de un solo compositor, porque abarca repertorio amplio de distintos estilos.",
+      "texto": "Andrés Amorós reúne obras y autores de música clásica, popular y de cine para quien quiere recorrer esos tres ámbitos en un mismo volumen. El recorrido se ordena como vuelta al mundo en 80 músicas, no como historia de un solo género.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Clásica, popular y cine son los tres territorios que articula el subtítulo de La vuelta al mundo en 80 músicas. Fuera de colección es la colección indicada para esta selección de obras y autores.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda y Kindle, con 408 páginas. La tapa blanda sirve para consulta y préstamo; el Kindle deja tener esas 408 páginas en el móvil para consultar títulos al escuchar música.",
+      "texto": "Andrés Amorós tiene esta obra en tapa blanda y también en Kindle, según los formatos listados. La Esfera de los Libros publicó el impreso en 2018, con 408 páginas en castellano. Fuera de colección es la serie indicada para el recorrido por música clásica, popular y de cine.",
       "evidencias": [
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El arte del toreo: Enciclopedia práctica de la lidia y de sus grandes maestros, de Andrés Amorós, comparte autor y carácter divulgativo, pero aquí el foco es musical, no taurino. Respecto a Las cien mejores poesías taurinas: (De Gonzalo de Berceo a Joaquín Sabina) (Cultura popular), de Andrés Amorós, cambia poesía por repertorio sonoro.",
+      "texto": "Filosofía vulgar: La verdad de los refranes: 66 (Periplos), también de Andrés Amorós, comparte autor pero cambia la música por los refranes. El arte del toreo: Enciclopedia práctica de la lidia y de sus grandes maestros se centra en la lidia, frente al recorrido musical de este libro.",
       "evidencias": [
         "afines_catalogo",
         "autores",
@@ -30,12 +40,12 @@
       ],
       "enlaces": [
         "isbn-9788413847818",
-        "isbn-9788412913347"
+        "isbn-9788419969019"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "165355e2951e4413",
+  "fuente_hash": "84cb73266fe8a756",
   "origen": "meta-web"
 }

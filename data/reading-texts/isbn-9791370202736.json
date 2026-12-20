@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en política y actualidad que prefieren un ensayo breve, de 136 páginas. La pregunta del título, firmada por Fernando Jáuregui, plantea el aguante colectivo como asunto central. No encaja con quien busque ficción, un manual técnico o un análisis extenso de varios cientos de páginas.",
+      "texto": "El agotamiento ante la situación social y política es la cuestión que plantea Quemados: ¿Hasta cuándo vamos a aguantar? (Sociedad actual), de Fernando Jáuregui. El título formula una pregunta sobre los límites de la resistencia y sitúa el debate dentro de Sociedad actual. Su enfoque corresponde al ensayo sobre poder, política y actualidad.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 136 páginas en un volumen ligero para leer en trayectos o llevar a una conversación. Ese tamaño facilita terminarlo en pocas sesiones y prestarlo después. Para conservarlo como referencia, la cubierta flexible exige más cuidado que una tapa dura.",
+      "texto": "Quemados: ¿Hasta cuándo vamos a aguantar? (Sociedad actual) tiene 136 páginas y se publica en tapa blanda. Almuzara firma esta edición en castellano del ensayo de Fernando Jáuregui. El ejemplar lleva el ISBN 9791370202736.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra el liberalismo simbólico: un alegato a favor de la sociología dialógica, de Sari Hanafi, comparte con Quemados: ¿Hasta cuándo vamos a aguantar? (Sociedad actual) el interés por cuestionar aspectos de la sociedad contemporánea. La diferencia está en el planteamiento: Sari Hanafi formula una crítica al liberalismo simbólico y defiende la sociología dialógica, mientras que Fernando Jáuregui centra su ensayo en el agotamiento social expresado mediante una pregunta sobre cuánto se puede aguantar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412919844"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1b5f7125a27da747",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

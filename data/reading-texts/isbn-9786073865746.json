@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juvenil con elementos de fantasía y misterio y thriller es el cruce que define Susy Fang. El caso del novio tóxico / Susy Fang and the Case of the Toxic Boyfriend, de Jaime Alfonso Sandoval. Quien busque un manual técnico o un ensayo histórico quedará fuera de su enfoque.",
+      "texto": "Susy Fang protagoniza El caso del novio tóxico, un caso que Jaime Alfonso Sandoval lleva a 416 páginas. El título bilingüe y el conflicto del novio tóxico marcan una novela juvenil de misterio extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única edición registrada para Susy Fang. El caso del novio tóxico / Susy Fang and the Case of the Toxic Boyfriend, con 416 páginas publicadas por Penguin Random House Grupo Editorial. No figura edición en tapa dura, Kindle ni audiolibro en este catálogo.",
+      "texto": "416 páginas componen Susy Fang. El caso del novio tóxico / Susy Fang and the Case of the Toxic Boyfriend en tapa blanda. Penguin Random House Grupo Editorial es la editorial de esta única opción recogida.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El asesinato del profesor de matemáticas (LECTURAS TOP - Juvenil) plantea un asesinato ligado a un profesor, mientras Susy Fang. El caso del novio tóxico / Susy Fang and the Case of the Toxic Boyfriend pone el caso en el novio tóxico. El puzle de cristal: 2 sugiere un puzle como centro del enigma.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414362846",
+        "isbn-9788408205692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3aef22d4d8c2169a",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

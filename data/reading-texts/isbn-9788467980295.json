@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que prefieren leer en cómic, con una historia de rancho firmada por Calista Brill y Nilah Magruder. No encaja con quien busque una novela solo de texto.",
+      "texto": "Calista Brill y Nilah Magruder presentan Rancho relincho como cómic y novela gráfica para público infantil y juvenil. El rancho del título marca el escenario que anuncia la obra, sin número de serie en portada. Es, por tanto, un volumen que se plantea fuera de una numeración visible.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rancho relincho, de Calista Brill y Nilah Magruder, está en tapa blanda en castellano, con 272 páginas de Norma Editorial. Esa extensión lo convierte en una lectura larga para público infantil, repartible en varias sesiones antes de dormir o durante un viaje. En papel, además, se puede prestar y volver a abrir por la página marcada sin necesidad de dispositivo.",
+      "texto": "272 páginas alcanza Rancho relincho, de Calista Brill y Nilah Magruder, publicado por Norma Editorial el 6 de marzo de 2026 en castellano. Esa extensión lo sitúa como un volumen grueso dentro del cómic y novela gráfica infantil y juvenil, sin número de serie en el título. Solo está recogido en tapa blanda.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animal crossing 08: 8, de Sayori Abe, también es cómic infantil y juvenil, pero forma parte de una serie numerada. Rancho relincho no lleva número en el título y lo firman Calista Brill y Nilah Magruder.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467936148"
       ]
     }
   ],

@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Naomi A. Hintze firma Pesadilla bajo la lluvia, terror en 224 páginas editado por La biblioteca de Carfax. Sirve a quien busca una novela de terror de extensión media; quien evite el género o quiera misterio policial sin terror encontrará aquí otra cosa.",
+      "texto": "Naomi A. Hintze titula Pesadilla bajo la lluvia una obra de terror de 224 páginas publicada por La biblioteca de Carfax. Pesadilla y lluvia fijan una atmósfera nocturna y húmeda desde el título, sin anunciar otro subgénero. Su extensión media lo coloca como novela de terror de una sentada larga.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "224 páginas de terror constan solo en tapa blanda. El ejemplar se sostiene con facilidad para una sesión larga y se guarda sin ocupar mucho; sin Kindle entre los formatos, no hay opción de leerlo en pantalla.",
+      "texto": "Pesadilla bajo la lluvia, de Naomi A. Hintze, sale con La biblioteca de Carfax en tapa blanda y en castellano. Tiene 224 páginas y no figura Kindle entre los formatos disponibles. Tampoco consta tapa dura para esta edición de terror.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartografía interior (DEMETER), de Stephen Graham Jones, comparte terreno de terror y cambia la pesadilla por una cartografía interior. Donde yo termino: 37, de Sophie White, plantea un límite personal en el título frente a la lluvia de Naomi A. Hintze.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399008678",
+        "isbn-9788412822144"
       ]
     }
   ],

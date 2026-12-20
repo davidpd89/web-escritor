@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un Otoño Para Ser Feliz / If It Makes You Happy está dirigido a lectores adultos que buscan una novela romántica extensa. La obra de Julie Olivia tiene 560 páginas y se encuadra en el romance, por lo que encaja menos con quien prefiere relatos breves o historias centradas en otros géneros.",
+      "texto": "Julie Olivia sitúa Un Otoño Para Ser Feliz / If It Makes You Happy en el terreno del romance en castellano. Esta edición de Montena alcanza las 560 páginas y figura con fecha de publicación 2027-01-19. Quienes prefieren relatos extensos dentro de ese género disponen aquí de una entrega de largo aliento.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un Otoño Para Ser Feliz / If It Makes You Happy está disponible en tapa blanda y Kindle. La edición física de Montena reúne sus 560 páginas en un volumen de papel, mientras que Kindle permite leer la misma obra sin cargar con un libro de esa extensión, incluso desde el móvil.",
+      "texto": "Entre Tapa blanda y Kindle se reparten las opciones de Un Otoño Para Ser Feliz / If It Makes You Happy. La edición de Montena en castellano suma 560 páginas en papel, una extensión idéntica en contenido a la variante electrónica del catálogo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
         "editorial",
+        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un otoño para ser feliz, de Julie Olivia: Un otoño para ser feliz, de Julie Olivia. corresponde a la misma autora y al mismo arco romántico que Un Otoño Para Ser Feliz / If It Makes You Happy, pero con un encabezamiento editorial distinto. Tardes de otoño, de Joana Marcús: Tardes de otoño, de Joana Marcús. comparte el motivo estacional en el catálogo sin replicar la firma de Julie Olivia ni las 560 páginas de Montena.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387973148",
+        "isbn-9791387598211"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "236eb88a5e80bd38",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

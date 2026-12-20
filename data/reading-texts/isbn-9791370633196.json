@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pedalazos de un contador de cuentos: 01 (Viajes y aventuras) encaja con lectores que disfrutan los relatos de viaje y las aventuras contadas en primera persona por Nelson Caro. No encaja con quien busca una guía práctica de rutas, porque su propuesta es narrativa.",
+      "texto": "Los viajes asociados al pedaleo y a la narración de historias constituyen el punto de partida de Pedalazos de un contador de cuentos: 01 (Viajes y aventuras). Nelson Caro firma una obra situada en el ámbito de los viajes, cuyo título combina la experiencia de desplazarse en bicicleta con la figura de quien cuenta historias.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,19 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Existe en tapa blanda y en Kindle, la edición de Letrame S.l. en castellano, con 348 páginas de Nelson Caro. La tapa blanda sirve para leer en casa, prestar el ejemplar o regalarlo, y para volver a un pasaje concreto sin depender de la batería. En Kindle, esas mismas 348 páginas viajan en el móvil o en el lector, una opción más práctica cuando el libro acompaña un desplazamiento.",
+      "texto": "Pedalazos de un contador de cuentos: 01 (Viajes y aventuras) cuenta con una edición de Letrame en tapa blanda de 348 páginas y también figura en formato Kindle. La versión impresa presenta una extensión concreta de 348 páginas; Kindle constituye la alternativa digital de esta obra de Nelson Caro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "idioma",
-        "numero_paginas",
         "autores",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Paticarbook: Dos viajes reveladores junto a mi mamá: 01 (Viajes y aventuras), de Constanza Cáceres Carvajal, comparte con Pedalazos de un contador de cuentos: 01 (Viajes y aventuras) la identificación con la colección Viajes y aventuras y el interés por contar desplazamientos. El título de Constanza Cáceres Carvajal destaca dos viajes junto a su madre; el de Nelson Caro pone el acento en el pedaleo y en la figura del contador de cuentos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370632373"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b9894a0de16574d0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,22 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de cocina en castellano firmado por Dimas Arrieta, con 245 páginas centradas en recetas de tradición. No encaja con quien busca cómic o novela, porque su enfoque es de fogones y tiempo libre.",
+      "texto": "La piuranidad delimita el asunto gastronómico de Dimas Arrieta, frente a un recetario de alcance general. Gastronomia de la Piuranidad desarrolla ese tema en 245 páginas en castellano, dentro de cocina y ocio y tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, en edición de Lulu.com, y sus 245 páginas en tapa blanda facilitan tenerlo abierto en la encimera y anotar. Al no existir versión Kindle, no permite llevar todas las recetas en el móvil ni ajustar letra.",
+      "texto": "Lulu.com presenta Gastronomia de la Piuranidad en tapa blanda, con 245 páginas en castellano de Dimas Arrieta. El ISBN 9781471729386 identifica ese volumen de cocina y ocio y tiempo libre, publicado el 2022-04-10.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "autores",
+        "isbn13",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cocina hebrea, La: Alimentación del pueblo judío en la Biblia (Gastronomía) también delimita una tradición alimentaria, la hebrea. Cookies sin drama, de Gisela Cruz Prim, acota su tema a las cookies frente a la piuranidad de Dimas Arrieta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411310352",
+        "isbn-9788467080964"
       ]
     }
   ],

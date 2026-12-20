@@ -4,36 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia, las cartas personales y la investigación a partir de archivos. No encaja con quien busque una novela de intriga inventada o una biografía breve y lineal.",
+      "texto": "Cartas enviadas entre 1939 y 1941 desde los recintos franceses de Gurs y Le Vernet articulan ¿Héroe, traidor o escritor?: La verdad sobre el brigadista Jaroslav Keckan. Marek Toman y David Majtenyi combinan pesquisa documental y correspondencia dirigida a Paquita, una estudiante valenciana. Resulta pertinente para quien sigue la derrota de la República, el exilio y la ejecución en Berlín de septiembre de 1943.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "¿Héroe, traidor o escritor?: La verdad sobre el brigadista Jaroslav Keckan, de Marek Toman, David Majtenyi, aborda la vida de Jaroslav Keckan entre 1939 y 1941, cuando estuvo en campos franceses tras la derrota republicana. El libro combina la búsqueda de Toman en archivos y cafés de Praga con el estudio de Majtenyi sobre los interrogatorios y el juicio, y recupera las misivas que Keckan escribió a Paquita.",
+      "texto": "Investigación archivística y reconstrucción judicial centran el enfoque de Marek Toman y David Majtenyi. El libro reúne la búsqueda de Klecan por Praga y la familia de Paquita, el análisis documental de interrogatorios y juicio, y las cartas recuperadas ochenta años después. Aborda la tensión entre memoria íntima y expediente histórico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda, con 266 páginas, se lee con comodidad y permite volver a las cartas y a los documentos citados. Al ser la única presentación disponible, la elección se centra en ese formato y no en comparar con otras ediciones.",
+      "texto": "Tapa blanda de 266 páginas es la única edición recogida para ¿Héroe, traidor o escritor?: La verdad sobre el brigadista Jaroslav Keckan. Jot Down Books la publicó en castellano el 2026-11-02.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Campo de concentración: 82 (Biblioteca del Exilio), de Eduardo de Ontañón, comparte el escenario de los campos de concentración franceses tras la derrota republicana, pero este volumen suma el estudio documental de David Majtenyi y las cartas a Paquita. Frente a Enemigos del Reich: Los deportados españoles del tren fantasma, de Diego Conte, prioriza el caso individual de Klecan y su proceso en Berlín.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410148659",
+        "isbn-9788467084146"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2af0a793bce35c7b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

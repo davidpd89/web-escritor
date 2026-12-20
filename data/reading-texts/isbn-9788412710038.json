@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que prefieren un libro corto, de 144 páginas, de Gemma Pellicer, para leer en pocas sesiones. No encaja con quien busca una historia muy larga o un título pensado para niños, porque esta edición es breve y se dirige a un público adulto.",
-      "evidencias": [
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Mar de fondo (NARRATIVA), de Gemma Pellicer, se ofrece en tapa blanda en la edición de Jekyll & Jill, con 144 páginas que caben en un bolso y se leen bien en trayectos cortos. Es la opción adecuada para quien prefiere marcar páginas, prestarlo o dejarlo en la mesilla sin cargar un volumen rígido; para leer en pantalla habría que buscar otra edición.",
+      "texto": "Mar de fondo (NARRATIVA), de Gemma Pellicer, lleva el mar al título y se publica en Jekyll & Jill. Son 144 páginas, una extensión contenida para narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "144 páginas en tapa blanda es la edición de Jekyll & Jill para Mar de fondo (NARRATIVA). El título de Gemma Pellicer en castellano solo registra ese formato.",
+      "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La naturaleza nos acabará abrazando (NARRATIVA), de Néstor Reina, comparte colección NARRATIVA y editorial implícita en el título, con otra autoría. Amok, de Stefan Zweig, se diferencia por ser una obra de un autor distinto y título breve sin colección anunciada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412710076",
+        "isbn-9781021186362"
       ]
     }
   ],

@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que buscan una novela de 240 páginas de Gregorio G. Olmos. No encaja con quien prefiera narrativa contemporánea o ciencia ficción, porque el libro se presenta dentro de la novela histórica.",
+      "texto": "Gregorio G. Olmos fue finalista del XLV Premio de Novela Felipe Trigo con El Hospital de la Piedra. Fuera de colección lo sitúa junto a otros títulos de Fundación José Manuel Lara. El hospital nombrado en el título es su referencia espacial declarada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 240 páginas lo hacen cómodo para leer fuera de casa y para la lectura continuada. En Kindle se lleva entero en el móvil y permite retomar la lectura sin cargar con el ejemplar físico.",
+      "texto": "240 páginas en tapa blanda componen El Hospital de la Piedra, fechado en 2026-04-15. Kindle acompaña a la edición de Fundación José Manuel Lara. No consta audiolibro para Gregorio G. Olmos en este título.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "fecha_publicacion",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arde Malta (Histórica) comparte la marca histórica con El Hospital de la Piedra. José Manuel Sala Martí nombra Malta en el título; Gregorio G. Olmos nombra un hospital y la piedra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387787929"
       ]
     }
   ],

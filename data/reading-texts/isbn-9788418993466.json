@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que buscan un libro breve, de 64 páginas, de Carlos García Mera. Quien prefiera narrativa, una historia continuada o una extensión mayor encontrará aquí un formato distinto.",
+      "texto": "Carlos García Mera publica Jardín Cerrado como libro de poesía de 64 páginas. El título lo vincula al Premio Internacional e Poesía \"Miguel Hernández-Comunidad Valenciana-2025, dato que lo sitúa entre poemarios recientes.",
       "evidencias": [
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Fundación Devenir, Poesía y Ensayo, y sus 64 páginas lo convierten en un poemario fino para llevar en un bolso o dejar junto a la cama. Para regalar poesía de Carlos García Mera sin entregar un volumen aparatoso, ese tamaño juega a favor; para quien busque leer en pantalla, no hay alternativa en Kindle entre los formatos disponibles.",
+      "texto": "64 páginas en tapa blanda forman Jardín Cerrado, de Carlos García Mera, en Fundación Devenir, Poesía y Ensayo. La edición en castellano tiene fecha de publicación 2025-09-05. Kindle y audiolibro no figuran entre los formatos disponibles del poemario.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "categorias",
-        "autores"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo inconmensurable: Premio Internacional e Poesía \"Miguel Hernández-Comunidad Valenciana-2025: 341, de Isabel Rezola Zenoz, comparte referencia al premio y numeración cercana. Refugio y desgarro: 343, de Javier Pérez Bazo, cambia de autor y de imagen titular frente a Jardín Cerrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418993428",
+        "isbn-9788418993503"
       ]
     }
   ],

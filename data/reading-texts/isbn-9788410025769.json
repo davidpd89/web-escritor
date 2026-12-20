@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía y clásicos dispuestos a afrontar 640 páginas de Dante Alighieri. Quien busque una novela breve o una lectura ligera de entretenimiento encontrará una extensión y un tono muy distintos.",
+      "texto": "Dante Alighieri y el Infierno delimitan Divina comedia liberada. Infierno, volumen de 640 páginas de Clásicos Liberados. Publicado el 25 de septiembre de 2024, se clasifica entre clásicos y narrativa contemporánea, centrado en esa parte concreta.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la opción disponible para Divina comedia liberada. Infierno, de Dante Alighieri, y protege un volumen de 640 páginas que se abrirá muchas veces si se lee por partes. Conviene para dejarlo en casa, marcar pasajes y volver a él sin que la cubierta se doble. Para llevarlo a diario pesa demasiado frente a una lectura en ratos cortos fuera de casa.",
+      "texto": "640 páginas en tapa dura componen Divina comedia liberada. Infierno, de Dante Alighieri. Clásicos Liberados lo publicó en castellano en 2024 y esa tapa dura es la única opción recogida.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es Divina comedia liberada. Purgatorio, también de Dante Alighieri, porque el título marca otra parte frente a Infierno. La divina comedia, de Dante Alighieri, comparte autoría y núcleo del título, pero se presenta sin esa división en el nombre.",
+      "texto": "Divina comedia liberada. Purgatorio comparte autor, Dante Alighieri, y la denominación liberada. La diferencia está en la parte: Purgatorio frente al Infierno de Divina comedia liberada. Infierno.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388154706",
-        "isbn-9791399290806"
+        "isbn-9791388154706"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97143a20911a1903",
+  "fuente_hash": "2df4ce94351ca0b0",
   "origen": "meta-web"
 }

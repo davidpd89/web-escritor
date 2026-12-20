@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791387625498",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Desafío de los hechos, el: Historia, identidad y misión de la iglesia (Colección n. T. Wright) para profundizar en religión y espiritualidad. No encaja con quien quiere ficción o lectura devocional extensa.",
+      "texto": "Historia, identidad y misión de la iglesia son los ejes anunciados en Desafío de los hechos, el para una lectura teológica breve. Sus 176 páginas concentran ese recorrido histórico e identitario sin convertirlo en un tratado extenso.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 176 páginas permiten una lectura en pocas sesiones y el traslado en bolso. Desafío de los hechos, el: Historia, identidad y misión de la iglesia (Colección n. T. Wright) mantiene en ese formato todo el contenido de la edición.",
+      "texto": "176 páginas en tapa blanda componen Desafío de los hechos, el en la edición de Clie fechada el 2026-10-13. El isbn13 9791387625498 identifica ese volumen en castellano sobre historia, identidad y misión de la iglesia. Kindle y audiolibro no aparecen como opciones registradas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Visión de efesios, la: La tarea de la Iglesia y la gloria de dios (Colección n. T. Wright), de N. T. Wright, comparte autor y colección. Desafío de los hechos, el se diferencia por poner historia, identidad y misión en su subtítulo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387625450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4394854efc43bfbc",
+  "fuente_hash": "63934c52d4fa1926",
   "origen": "meta-web"
 }

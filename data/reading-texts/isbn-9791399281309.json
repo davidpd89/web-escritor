@@ -1,30 +1,44 @@
 {
   "id": "isbn-9791399281309",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y drogas en los siglos XIX-XX, tema del título de María Santana Fernández, Antonio Ramírez Collado. Quien busque ficción no encontrará aquí una novela.",
+      "texto": "María Santana Fernández y Antonio Ramírez Collado firman un ensayo de 124 páginas sobre arte y drogas en los siglos XIX-XX. Iluminación Profana: Arte y drogas en los siglos XIX-XX: 1 acota el tema a ese periodo y lleva el 1 en el título. Es lectura de arte y diseño con enfoque histórico, no una historia general del arte.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, ligera para las 124 páginas de María Santana Fernández, Antonio Ramírez Collado sobre arte y drogas en los siglos XIX-XX. Esa extensión se lleva bien para leer fuera de casa y subrayar sin cargar un tomo grande. La cubierta flexible, eso sí, se marca si se guarda apretada entre libros rígidos.",
+      "texto": "Iluminación Profana: Arte y drogas en los siglos XIX-XX: 1 sale en castellano con Óxido Lento, en tapa blanda y 124 páginas. María Santana Fernández y Antonio Ramírez Collado no tienen Kindle ni audiolibro para este ensayo. Queda el papel breve de Óxido Lento como única vía.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atrapados por la prehistoria: Investigación sobre el arte y los tiempos modernos (PIGMALION) también cruza arte e historia cultural. Iluminación Profana se acota a arte y drogas en los siglos XIX-XX, con dos autores firmando el ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399236422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07ad5b91dc5265da",
+  "fuente_hash": "196512849cfa0bc1",
   "origen": "meta-web"
 }

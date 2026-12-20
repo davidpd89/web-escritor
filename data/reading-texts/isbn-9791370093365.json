@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791370093365",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores de manuales y formación interesados en arte y diseño que quieran un estudio de 616 páginas sobre Haydn, Mozart y Beethoven con Charles Rosen. No es lo que busca quien evita los manuales extensos o quien no quiere un libro incluido en ensayo, historia, arte y diseño.",
+      "texto": "Haydn, Mozart y Beethoven concretan el estilo clásico estudiado por Charles Rosen en la colección Sendas. La lectura se ordena en torno a esos tres compositores nombrados en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El estilo clásico: Haydn, Mozart, Beethoven (Sendas) despliega sus 616 páginas de Alianza Editorial con espacio para notas al margen. En Kindle, esas mismas 616 páginas se consultan en el móvil sin cargar peso.",
+      "texto": "Charles Rosen aparece en Alianza Editorial, dentro de Sendas, en tapa blanda de 616 páginas y en Kindle. La edición en castellano sobre Haydn, Mozart y Beethoven está fechada el 2026-10-15.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dialéctica de la estetización: Ensayos sobre la relación entre el arte y la vida (Biblioteca de Filosofía) comparte ensayo sobre arte. Varios autores tratan la estetización y la vida, frente al estilo clásico de Haydn, Mozart y Beethoven en Charles Rosen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425454257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b141653dcb2036d",
+  "fuente_hash": "48a572a269a259b7",
   "origen": "meta-web"
 }

@@ -4,19 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica y aventuras en 154 páginas, con navegantes de Grecia en marsella como referencia del título. No encaja con quien quiera una novela histórica larga o ambientada en el presente.",
+      "texto": "Grecia y marsella sitúan el interés de Navegantes de Grecia en marsella, de Mikel de Flandes. Quien busca navegantes vinculados a Grecia en ese escenario tiene aquí el núcleo anunciado por el título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle: el papel da un ejemplar breve de 154 páginas y el Kindle permite llevarlo en el móvil. Para una lectura corta, la diferencia práctica está en si se quiere conservar el objeto físico.",
+      "texto": "154 páginas tiene la edición de Editorial Letra Minúscula en tapa blanda. También consta Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon, de Valerio Massimo Manfredi, comparte el referente griego del nombre Aléxandros. Aléxandros III: El Confín del Mundo / Aléxandros III: The Ends of the Earth continúa esa numeración, mientras Navegantes de Grecia en marsella pone el foco en navegantes y en marsella.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786287897090",
+        "isbn-9786287897106"
       ]
     }
   ],

@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Finding Freedom: The Tale of the First Free Settlement in the Americas es para lectores adultos de novela histórica que aceptan el título en inglés de Luis A. Barroso. Sus 74 páginas lo convierten en una lectura breve y lo alejan de quien busca una novela histórica extensa.",
+      "texto": "First Free Settlement in the Americas es el asunto que anuncia Finding Freedom: The Tale of the First Free Settlement in the Americas, de Luis A. Barroso. Sus 74 páginas lo hacen un relato histórico breve, en castellano según la edición.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, en la edición de Lulu.com de 74 páginas. Es un volumen fino en papel, fácil de llevar y de terminar en pocas sesiones, sin opción de tapa dura en los formatos disponibles.",
+      "texto": "74 páginas en tapa blanda componen Finding Freedom: The Tale of the First Free Settlement in the Americas, de Luis A. Barroso, en Lulu.com desde el 2024-12-12. Aunque el título está en inglés, la edición consta en castellano y no ofrece Kindle ni audiolibro.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carolina, una mujer de su tiempo, de Sindo Carbó, centra su título en Carolina y su época. Finding Freedom: The Tale of the First Free Settlement in the Americas pone en cambio el foco en el asentamiento que nombra su subtítulo en inglés, First Free Settlement in the Americas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399336108"
       ]
     }
   ],

@@ -1,28 +1,44 @@
 {
   "id": "isbn-9791370604912",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Nombre Eterno: La Gnosis, de Manuel Alfaro Conde, encaja con lectores adultos interesados en religión y espiritualidad y, en concreto, en la gnosis. Sus 232 páginas plantean una lectura sostenida y con pausas para reflexionar. Quien busque narrativa, una guía práctica paso a paso o un texto breve encontrará otro enfoque.",
+      "texto": "La gnosis constituye el tema central de El Nombre Eterno: La Gnosis, de Manuel Alfaro Conde. Su enfoque se sitúa en el ámbito de la religión y la espiritualidad, con una orientación temática hacia el conocimiento espiritual asociado a la tradición gnóstica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle, con 232 páginas en papel. La tapa blanda facilita subrayar y anotar al margen durante una lectura pausada. El Kindle permite llevarlo en el móvil o en un lector y consultarlo fuera de casa sin cargar el volumen.",
+      "texto": "El Nombre Eterno: La Gnosis puede adquirirse en tapa blanda o Kindle. La edición impresa de Grupo Editorial Círculo Rojo tiene 232 páginas en castellano y está firmada por Manuel Alfaro Conde. Las opciones corresponden al mismo título dedicado a la gnosis.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dios está vivo y El Nombre Eterno: La Gnosis comparten el interés por cuestiones religiosas y espirituales. El título de Noe plantea una afirmación directa sobre Dios, mientras que Manuel Alfaro Conde sitúa la gnosis como asunto principal. La diferencia está en el concepto religioso que cada obra anuncia como centro de su contenido.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370605247"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3121b9b2d7736dad",
-  "origen": "meta-web"
+  "fuente_hash": "9dd913e829400bbf",
+  "origen": "copilot-web"
 }

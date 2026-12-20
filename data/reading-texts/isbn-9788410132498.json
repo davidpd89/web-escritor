@@ -1,27 +1,52 @@
 {
   "id": "isbn-9788410132498",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el cine sensorial de Pablo Berger y en las posibilidades expresivas de la imagen. Su estructura basada en conversaciones encaja con quienes buscan una lectura sobre creación cinematográfica, más que con quienes prefieren una historia de ficción o un manual de técnicas audiovisuales.",
+      "texto": "Pablo Berger y su cine sensorial son el centro de Escribir en imágenes, de Vicente Rodríguez Ortega. Cuadernos Tecmerin acoge el volumen como número 23, orientado a quien sigue el cine de Pablo Berger desde conversaciones y no desde una biografía.",
       "evidencias": [
         "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Conversaciones sobre el cine sensorial de Pablo Berger dan forma a Escribir en imágenes: Conversaciones sobre el cine sensorial de Pablo Berger: 23 (Cuadernos Tecmerin). Vicente Rodríguez Ortega lo firma para Universidad Carlos III de Madrid, dentro de Arte y diseño.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 168 páginas, una extensión manejable para alternar la lectura en casa con las consultas fuera de ella. El soporte impreso permite subrayar fragmentos de las conversaciones sobre cine sensorial y señalar pasajes para retomarlos durante el estudio.",
+      "texto": "168 páginas en tapa blanda edita Universidad Carlos III de Madrid para Escribir en imágenes, de Vicente Rodríguez Ortega. No consta Kindle, tapa dura ni audiolibro; la edición registrada es en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia del cine en España: El nacimiento de una industria cultural (1896-1931): 47 (Hispanoscope) comparte el cine como objeto de estudio. Juan Carlos De la Madrid y Christian Franco Torre abarcan 1896-1931, frente a las conversaciones sobre Pablo Berger de Vicente Rodríguez Ortega.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399033120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48ec2429fb311c8b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a46327f1866fc82f",
+  "origen": "meta-web"
 }

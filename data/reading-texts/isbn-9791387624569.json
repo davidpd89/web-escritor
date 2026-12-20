@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una bofetada a tiempo: 29 (MínimaTeatro), de Marta Buchaca Alemany, encaja con quien lee teatro y busca una obra breve en la colección MínimaTeatro. No encaja con quien busca una novela o un ensayo sobre arte y diseño.",
+      "texto": "Marta Buchaca Alemany firma Una bofetada a tiempo: 29 (MínimaTeatro), texto teatral numerado con el 29 en MínimaTeatro. Quien lee teatro contemporáneo en ediciones breves tiene aquí 120 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una bofetada a tiempo: 29 (MínimaTeatro), de Marta Buchaca Alemany, solo se ofrece en tapa blanda. La edición de Punto de Vista Editores, con 120 páginas en castellano, permite leer la obra en una sentada y localizar pasajes concretos para ensayar o estudiar. Al no haber edición digital en los formatos disponibles, la consulta pasa por el ejemplar en papel.",
+      "texto": "120 páginas en tapa blanda forman el número 29 de MínimaTeatro firmado por Marta Buchaca Alemany. Punto de Vista Editores publica Una bofetada a tiempo: 29 (MínimaTeatro) en castellano, con fecha 2026-04-29 e ISBN 9791387624569. La obra no se ofrece en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hamlet.01: 31 (MínimaTeatro), de Sergi Belbel, comparte colección con Una bofetada a tiempo: 29 (MínimaTeatro) y cambia la bofetada por Hamlet.01. El mosaico de las termas / Dios Nijinsky: 28 (MínimaTeatro) precede en numeración, con el 28 frente al 29 de Marta Buchaca Alemany.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387624262",
+        "isbn-9791387624347"
       ]
     }
   ],

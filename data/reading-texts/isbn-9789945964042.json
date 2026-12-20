@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y en figuras presentadas como terribles, en 368 páginas de Rannel Báez. Quien busque una novela o un libro infantil breve encontrará aquí un planteamiento distinto.",
+      "texto": "Seis dioses, seis demonios y seis reyes componen el repertorio de Rannel Báez bajo el número 666. Quien busque figuras terribles agrupadas por tipos encontrará esa estructura tripartita.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, manejable para leer en casa o llevar encima pese a sus 368 páginas. Para conservarlo o regalarlo, la cubierta flexible es menos resistente que una rígida.",
+      "texto": "La Portela Editorial publica 368 páginas en tapa blanda. Es el único formato disponible para 666.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mitos de Babilonia y Asiria: Dioses, héroes y reyes entre el Tigris y el Éufrates (El velo de Isis) se limita a Babilonia y Asiria entre el Tigris y el Éufrates. El libro de Rannel Báez amplía el foco a dioses, demonios y reyes de todo el mundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413055589"
       ]
     }
   ],

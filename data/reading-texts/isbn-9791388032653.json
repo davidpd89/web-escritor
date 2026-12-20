@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Poesía que buscan Diario bizantino: Poesía 1945-1977: 117 (El Árbol del Paraíso) de Cristina Campo en castellano, con arco temporal 1945-1977. No encaja con quien busca narrativa o con quien evita la poesía reunida.",
+      "texto": "La poesía de Cristina Campo correspondiente al periodo 1945-1977 constituye el contenido identificado en Diario bizantino: Poesía 1945-1977: 117 (El Árbol del Paraíso). La obra reúne bajo un mismo título una referencia temporal amplia y pertenece a la colección El Árbol del Paraíso de Ediciones Siruela.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 184 páginas de Ediciones Siruela resultan ligeras para llevar y subrayar, según la edición Tapa blanda · Ediciones Siruela. Es el único formato, con manejo sencillo en 184 páginas.",
+      "texto": "Las 184 páginas de Diario bizantino: Poesía 1945-1977: 117 (El Árbol del Paraíso) están encuadernadas en tapa blanda. Ediciones Siruela publica esta edición de Cristina Campo en castellano, con el ISBN 9791388032653 como identificador del volumen.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "edicion",
+        "formatos_disponibles",
         "editorial",
-        "formatos_disponibles"
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "66 noches con Luna: 1 (Poesía) comparte con Diario bizantino: Poesía 1945-1977: 117 (El Árbol del Paraíso) su identificación como obra poética y el uso de una referencia temporal en el título. Mercedes Morón Alonso presenta una secuencia de noches vinculadas a Luna, mientras que Cristina Campo reúne poesía identificada con el periodo 1945-1977 y la colección El Árbol del Paraíso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788494901331"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "abe851904995c271",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

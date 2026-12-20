@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles aficionados a los cómics de superhéroes con protagonistas animales. La acción combina enfrentamientos con enemigos y una misión de rescate, por lo que se aleja de las historias sobre mascotas centradas en situaciones cotidianas.",
+      "texto": "Catninja y Adonis protagonizan una aventura más allá de Metro City para que Adonis deje de ser un perro malo. Matthew Cody firma Catninja 7: Cuidado con el perro, cuyo título lo identifica como el n.º 7.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 160 páginas se presentan en tapa dura y en castellano. La cubierta rígida aporta protección durante el manejo frecuente del cómic y permite conservarlo como parte de una colección de aventuras.",
+      "texto": "Matthew Cody firma Catninja 7: Cuidado con el perro en una sola presentación de Ediciones SM: Tapa dura. El cómic suma 160 páginas en castellano. No consta una alternativa en tapa blanda para este volumen de Catninja y Adonis.",
       "evidencias": [
-        "numero_paginas",
+        "autores",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En busca de la piedra limosa (Félix y Calcita 3): Mi primer cómic, de Artur Laperla, comparte la aventura en cómic con protagonistas nombrados en el título. Catninja 7: Cuidado con el perro se diferencia por el superhéroe felino y por Adonis buscando a su creador.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788448856809"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "686b1756edee19ca",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

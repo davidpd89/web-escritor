@@ -1,32 +1,45 @@
 {
   "id": "isbn-9781021257055",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por la farmacopea homeopática y quiere conocer la obra de Franz Hartmann. Quien busque un vademécum farmacéutico actual, un manual de fitoterapia o una guía de autocuidado encontrará un texto histórico y de consulta especializada.",
+      "texto": "Franz Hartmann firma Farmacopea Homeopática..., un texto breve para consultar la materia propia de una farmacopea homeopática. Su extensión lo separa de manuales homeopáticos divididos en materia médica y repertorio.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación es una sola: tapa blanda de Legare Street Press, en castellano. Farmacopea Homeopática..., de Franz Hartmann, tiene 146 páginas, un tamaño que permite tenerlo junto a otros manuales y localizar una preparación sin abrir un tomo pesado. Para quien lo consulte de forma puntual, esa brevedad es su principal ventaja práctica.",
+      "texto": "146 páginas en tapa blanda recogen Farmacopea Homeopática..., de Franz Hartmann, en la edición en castellano de Legare Street Press del 2023-07-18. Es el único formato disponible, sin tapa dura ni versión digital entre los formatos registrados. Su extensión breve lo diferencia de una farmacopea homeopática planteada también como historia natural y preparación de medicamentos.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nueva Farmacopea Homeopatica Ó Historia Natural Y Preparación E Los Medicamentos Homeopáticos......, de G H G Jahr, también trata medicamentos homeopáticos. Añade historia natural y preparación en el título, mientras Farmacopea Homeopática... se presenta solo como farmacopea.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021232243",
+        "isbn-9781021293268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "060ab825bbf96a91",
+  "fuente_hash": "9db6366e49a195cb",
   "origen": "meta-web"
 }

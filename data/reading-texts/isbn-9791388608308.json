@@ -1,26 +1,47 @@
 {
   "id": "isbn-9791388608308",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales que necesitan formarse o reciclarse en la actuación en siniestros viales. No encaja con quien busque un manual de conducción para el examen o una lectura sobre seguridad vial en general.",
+      "texto": "Formación y reciclaje sobre siniestros viales firman la propuesta de Armindo Miguel Cabrera López en Plan de formación básico y estrategia de reciclaje sobre actuación en siniestros viales. Está pensado para quienes necesitan un temario breve de actualización en castellano, con 88 páginas editadas por Palmito Books el 2026-11-20.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato útil para usar en cursos y sesiones de reciclaje. Con sus 88 páginas, se lee en poco tiempo y sirve como material de apoyo durante la formación.",
+      "texto": "Edición en tapa blanda de Palmito Books, S.l. con 88 páginas en español para Plan de formación básico y estrategia de reciclaje sobre actuación en siniestros viales. No dispone de tapa dura, Kindle ni audiolibro en el catálogo.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Procesos de Gestión Administrativa en Formación Profesional: estrategias didácticas para un aprendizaje conectado con la empresa., de Ana María López Martínez, trata la gestión administrativa y la didáctica, mientras Plan de formación básico y estrategia de reciclaje sobre actuación en siniestros viales se centra en la intervención ante siniestros viales. Frente a Competencia digital docente: guía práctica para enseñar en la era digital., de Noemí Alonso Monzó, cambia la docencia en entornos digitales por la actuación en siniestros viales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388402333",
+        "isbn-9791388608032"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3720e17eedab47c6",
-  "origen": "meta-web"
+  "fuente_hash": "21e394eb51184e0b",
+  "origen": "gemini-web"
 }

@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788488267559",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en la pintura, los catálogos artísticos y la documentación de exposiciones. Su vinculación con una muestra concreta lo diferencia de los manuales destinados a aprender técnicas pictóricas o de las introducciones generales a la historia del arte.",
+      "texto": "XXIX salón de otoño de pintura: Catálogo de la exposición recoge el catálogo de esa exposición de pintura. Ayuntamiento de Huelva_Concejalía de Cultura y Patrimonio Arqueológico figuran como autores.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 71 páginas y permite consultar el catálogo sin manejar un volumen extenso. El formato facilita su incorporación a una colección personal de publicaciones sobre exposiciones y pintura.",
+      "texto": "71 páginas en tapa blanda forman el catálogo del XXIX salón de otoño de pintura, editado por Ayuntamiento de Huelva en castellano. Como catálogo de exposición de arte y diseño, su consulta queda en ese volumen impreso breve, sin Kindle ni audiolibro que lo sustituyan.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una mirada al Catálogo de Elementos Protegidos de Madrid también es un catálogo, pero de elementos protegidos de Madrid. XXIX salón de otoño de pintura: Catálogo de la exposición se limita al salón de otoño de pintura.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788478128891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2077b99ce1943a6b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "064939ec2ea63ee9",
+  "origen": "meta-web"
 }

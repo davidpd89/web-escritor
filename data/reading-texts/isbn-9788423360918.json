@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788423360918",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en economía, ensayo una lectura sobre liderazgo femenino planteado como cambio de postura; el libro de Patrycia Centeno tiene 272 páginas y se encuadra en economía. No encaja con quien busca un manual práctico de gestión del talento con metodologías y transformación digital.",
+      "texto": "Patrycia Centeno aborda el liderazgo femenino en Poderío: Liderazgo femenino: un cambio de postura (tan imprescindible como impostergable) (Imago Mundi). Ediciones Destino lo incluye en economía y empresa, con el cambio de postura como eje del subtítulo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 272 páginas de Ediciones Destino permiten subrayar y llevar el libro en la bolsa; en Kindle se lleva entero en el móvil y facilita búsquedas y notas. La decisión depende de si se prioriza anotar en papel o consultar en digital.",
+      "texto": "272 páginas tiene la edición en tapa blanda de Ediciones Destino, también disponible en Kindle. Ambas opciones corresponden a Poderío: Liderazgo femenino: un cambio de postura (tan imprescindible como impostergable) (Imago Mundi).",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ACTIVA desde tu liderazgo consciente: Método DAS - El método que ha acompañado a miles de líderes a impulsar el cambio evolutivo en sus vidas y empresas., de Nona Martín Falcon, propone un Método DAS frente al liderazgo femenino de Patrycia Centeno. Aprender de lideres neurodivergentes (Liderazgo y empresa): 0, de Nancy Doyle, centra el aprendizaje en lideres neurodivergentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409907786",
+        "isbn-9788433039781"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6aa5452d64b3c7b0",
+  "fuente_hash": "a42268415a83aa2e",
   "origen": "meta-web"
 }

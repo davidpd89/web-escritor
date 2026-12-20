@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Radio Sarajevo: 369 encaja con lectores de narrativa contemporánea que buscan una obra de extensión moderada. Sus 200 páginas se ajustan menos a quienes prefieren lecturas de largo recorrido o novelas de gran extensión.",
+      "texto": "Radio Sarajevo: 369, de Tijan Sila, es narrativa contemporánea de 200 páginas con Sarajevo y una radio en el título. El 369 que acompaña a Radio Sarajevo lo sitúa en una numeración visible, y sus 200 páginas lo dejan como lectura breve frente a novelas extensas. Quien busque una obra anclada en Sarajevo encuentra ese nombre propio desde la cubierta.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Libros del Asteroide contiene 200 páginas en castellano. Su extensión y encuadernación permiten llevar el ejemplar en una bolsa para leer durante desplazamientos o reservarlo para la lectura en casa.",
+      "texto": "Libros del Asteroide publica Radio Sarajevo: 369, de Tijan Sila, en tapa blanda y 200 páginas en castellano. No hay Kindle ni audiolibro entre los formatos disponibles, de modo que esta narrativa contemporánea se lee en ese impreso de 200 páginas. La numeración 369 forma parte del título de esta edición.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "sinopsis_editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "August: 360, de Christa Wolf, y Dormida: 372, de Honor Jones, comparten numeración cercana a Radio Sarajevo: 369. La diferencia está en el ancla del título: August y Dormida frente a Radio Sarajevo, de Tijan Sila.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410178991",
+        "isbn-9788410178960"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "74de79255a5ecec4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

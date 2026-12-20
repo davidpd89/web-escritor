@@ -4,19 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic de misterio y aventuras que siguen la Coleccion XIII, porque el título lo identifica como el n.º 28. No encaja como primer contacto si se busca empezar la serie desde el inicio.",
+      "texto": "Cuba da título a XIII 28. Cuba, donde todo comenzo (Coleccion XIII), de Sente y Jigounov. El título lo identifica como el n.º 28, así que presupone seguir la Coleccion XIII hasta ese punto.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de Norma Editorial de 48 páginas. La cubierta rígida protege un álbum corto pensado para guardar junto al resto de la colección.",
+      "texto": "Norma Editorial publica 48 páginas en tapa dura de XIII 28. Cuba, donde todo comenzo (Coleccion XIII). Es el único formato recogido para esta entrega de Sente y Jigounov.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El asunto Tornasol E.E. (LAS AVENTURAS DE TINTIN CARTONE), de Hergé, comparte el álbum de aventuras en cómic. XIII 28. Cuba, donde todo comenzo (Coleccion XIII) se diferencia por situarse en Cuba y por ser el n.º 28 de su colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426149862"
       ]
     }
   ],

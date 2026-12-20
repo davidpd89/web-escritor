@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee vidas reales ligadas a la fe y busca el relato de Francisco Rey Alamillo sobre Hélder cámara. No encaja con quien quiere una novela romántica o un manual de instrucciones, porque es un libro de 157 páginas centrado en una trayectoria personal.",
+      "texto": "Hélder cámara da título al libro de Francisco Rey Alamillo en Emmanuel Mounier, Fundacion. Con 157 páginas, quien busca una biografía breve sobre esa figura tiene aquí esa extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 157 páginas se leen en una tarde y se llevan fácil en bolso o mochila. Al figurar solo ese formato, no hay alternativa en tapa dura, Kindle o audio.",
+      "texto": "157 páginas tiene Emmanuel Mounier, Fundacion en tapa blanda para Hélder cámara. No consta otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección), de Emilia Robles, comparte figura religiosa biografiada. Cambia la persona: Alberto Iniesta frente a Hélder cámara en Francisco Rey Alamillo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425439919"
       ]
     }
   ],

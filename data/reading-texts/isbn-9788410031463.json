@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca la historia del videojuego en España contada por Diego Vargas en un primer volumen. Quien prefiera una obra cerrada en un solo tomo encontrará aquí solo la entrega inicial de Cinco Duros: La historia del videojuego en españa para todos vol. 1.",
+      "texto": "Diego Vargas abre con vol. 1 la historia del videojuego en españa para todos, según el título completo. Quien quiere empezar esa serie por el principio tiene aquí el primer volumen, de 224 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa dura, formato que protege mejor sus 224 páginas para consultarlas y releerlas. No hay otra opción entre los formatos disponibles para llevarlo en el móvil o escucharlo.",
+      "texto": "Cinco Duros: La historia del videojuego en españa para todos vol. 1, de Diego Vargas, consta solo en tapa dura de Dolmen Games. El volumen suma 224 páginas en castellano y su fecha registrada es 2024-03-28.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cinco duros: La historia del videojuego en españa para todos (Vol. 2, 1987-1989), de Diego Vargas, continúa la serie y acota los años 1987-1989. Cinco Duros: La historia del videojuego en España para todos Vol. 3 avanza al tercer volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410390560",
+        "isbn-9791387689865"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0623b290f86dff24",
+  "fuente_hash": "26653f99d74ae064",
   "origen": "meta-web"
 }

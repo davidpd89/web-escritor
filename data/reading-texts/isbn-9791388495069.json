@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue series de romance en cómic y busca la entrega vol 3 de Nagisa Furuya con 210 páginas. No encaja con quien quiere una novela autoconclusiva en prosa, porque The Blue summer and you, vol 3 está incluido en cómic y novela gráfica.",
+      "texto": "The Blue summer and you, vol 3, de Nagisa Furuya, es una obra de romance en formato de cómic. El título lo identifica como el n.º 3, un dato relevante para localizar esta entrega dentro de la serie. Su clasificación como romance sitúa las relaciones afectivas en el centro de la lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda con 210 páginas, un formato ligero para coleccionar y llevar en mochila. Al estar solo como Tapa blanda, no hay opción en tapa dura ni en audiolibro para esta entrega.",
+      "texto": "Milky Way Ediciones ofrece The Blue summer and you, vol 3 en tapa blanda, con 210 páginas en castellano. La edición lleva el ISBN 9791388495069 y tiene fecha de publicación del 29 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La nobleza de las flores, vol 20, de Saka Mikami, comparte con The Blue summer and you, vol 3, de Nagisa Furuya, el ámbito del romance en entregas numeradas. La diferencia comprobable está en la identificación de cada volumen: el título de Nagisa Furuya señala el n.º 3 y el de Saka Mikami, el n.º 20. Enamoraos,falsos ángeles, vol. 7, de Coco Uzuki, ofrece otra referencia de romance seriado cuyo título señala el n.º 7.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495168",
+        "isbn-9791388495175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5353bf5dbe15e4f9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

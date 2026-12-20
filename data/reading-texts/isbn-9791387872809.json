@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la filosofía y el ensayo de Henri Lefebvre. Quien busque una narración o una lectura breve tiene aquí un volumen de 324 páginas centrado, según su título, en la vida cotidiana.",
+      "texto": "Henri Lefebvre pone la vida cotidiana en el centro de Crítica de la vida cotidiana: vol. 1 (GENERAL), con 324 páginas. Radical Books lo incluye en filosofía y ensayo. Quien lee ensayo filosófico sobre lo cotidiano, y acepta empezar por el vol. 1, tiene aquí ese planteamiento.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 324 páginas. Ese formato facilita llevar Crítica de la vida cotidiana: vol. 1 (GENERAL) fuera de casa y leerlo con anotaciones, frente a un ejemplar pensado solo para estantería.",
+      "texto": "324 páginas en tapa blanda edita Radical Books de Crítica de la vida cotidiana: vol. 1 (GENERAL). La edición en castellano es del 9 de marzo de 2026. Entre los formatos disponibles figura solo la tapa blanda.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Modernismo marxista: La Teoría Crítica de la Escuela de Fráncfort (GENERAL) comparte la colección GENERAL, aunque su título nombra a la Escuela de Fráncfort. Una teoría crítica de la inteligencia artificial- rústica (Ensayo) se diferencia porque su título pone la inteligencia artificial en el centro, frente a la vida cotidiana del vol. 1.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388019685",
+        "isbn-9791387872922"
       ]
     }
   ],

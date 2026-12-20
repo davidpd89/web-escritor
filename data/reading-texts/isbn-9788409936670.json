@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el origen, la mitología y la evolución de la fiesta de difuntos. No encaja con quien busque cuentos de miedo o manualidades para una fiesta.",
+      "texto": "Halloween se examina aquí desde su origen, su mitología y su evolución como fiesta de difuntos. Sra Ruth Edna Kelley plantea una lectura histórica de esa celebración, no un repertorio de disfraces.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura conviene para un libro de historia de 185 páginas sobre origen, mitología y evolución de la fiesta de difuntos, porque se consulta y se guarda mejor. Es el único formato, así que no hay lectura en pantalla. Su extensión permite leerlo por capítulos y volver a apartados concretos sin que resulte un tomo pesado.",
+      "texto": "185 páginas en tapa dura tiene El libro de Halloween: Origen, mitología y evolución de la fiesta de difuntos, de Sra Ruth Edna Kelley. Nuevo Orden Editorial lo edita en castellano. Frente a una edición blanda o digital, aquí la compra es ese volumen rígido centrado en origen, mitología y evolución.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Halloween: La muerte sale de fiesta: 21 comparte Halloween como objeto central con El libro de Halloween. Arte y fiesta en la celebración de la Semana Santa: Desde los primeros cristianos hasta las más antiguas cofradías pasionistas cambia de fiesta y se desplaza a la Semana Santa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417645304",
+        "isbn-9788484654650"
       ]
     }
   ],

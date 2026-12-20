@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en los sueños y los deseos como motivos literarios. Sus 60 páginas permiten una lectura pausada y fragmentaria, distinta de la experiencia que busca quien prefiere una narración extensa con una trama continuada.",
+      "texto": "Dieciseis sueños y cinco deseos cumplidos reúne poesía de Gloria Nistal en 60 páginas. Quien busca un poemario breve organizado en torno a sueños y deseos tiene aquí el de Gloria Nistal.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 60 páginas en tapa blanda, el poemario tiene una extensión reducida que facilita llevarlo fuera de casa. El formato impreso permite marcar versos, volver sobre determinadas páginas y espaciar la lectura según el tiempo disponible.",
+      "texto": "60 páginas tiene la edición en tapa blanda de Ondina Ediciones. Dieciseis sueños y cinco deseos cumplidos no consta en otro formato.",
       "evidencias": [
         "numero_paginas",
+        "editorial",
         "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amorfosis, de Lucía Ramírez Reina, comparte el terreno poético con un título de una sola palabra. Dieciseis sueños y cinco deseos cumplidos se diferencia por contar sueños y deseos ya en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388599415"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7a21af0bf80e9ac5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

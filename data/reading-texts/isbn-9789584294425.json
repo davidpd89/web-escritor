@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo esto era nuestro, de Paula Carvajal, encaja con quien busca una novela gráfica romántica breve para leer en una tarde. Sus 128 páginas y su formato de cómic la alejan de quien prefiere una novela larga solo con texto.",
+      "texto": "Todo esto era nuestro (Novela grafica) combina romance con cómic y novela gráfica en la propuesta de Paula Carvajal. Planeta Cómic lo edita en castellano con 128 páginas, una extensión breve para una historia contada en viñetas. Paula Carvajal queda así situada entre romance y novela gráfica, no en narrativa solo en prosa.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 128 páginas se llevan con facilidad y se prestan bien. En Kindle se lee entero en el móvil sin cargar con el ejemplar físico.",
+      "texto": "Kindle figura junto a tapa blanda entre los formatos de 9789584294425, así que cabe elegir entre lectura digital e impresa. 2022-05-11 es la fecha de publicación registrada para la opción en tapa blanda.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "isbn13",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bloom nº 01 (Cómic infantil juvenil) comparte formato de cómic numerado, frente a Todo esto era nuestro (Novela grafica) de Paula Carvajal. Kevin Panetta y Savanna Ganucheau firman Bloom nº 01 (Cómic infantil juvenil), con público infantil juvenil en el propio título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413426129"
       ]
     }
   ],

@@ -1,29 +1,38 @@
 {
   "id": "isbn-9791388219238",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga tradiciones y formas de vida de los extremeños y quiere un cuestionario etnográfico de Javier Marcos Arévalo para trabajo de campo. Tiene 124 páginas y lo publica Editamás, Edición de Contenidos Digitales; no encaja con quien busca novela o memoria personal.",
+      "texto": "Javier Marcos Arévalo reúne un cuestionario etnográfico sobre las tradiciones y formas de vida de los extremeños. Su utilidad está en las preguntas para recoger esas tradiciones, con los extremeños como población estudiada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en Tapa blanda, con 124 páginas que se llevan a entrevistas y archivo. El formato de Editamás, Edición de Contenidos Digitales permite anotar respuestas al margen.",
+      "texto": "124 páginas suma la edición en tapa blanda de Editamás, Edición de Contenidos Digitales. Es el único formato disponible, pese al nombre digital de la editorial.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arendt y la antropología de la condición plural en doble movimiento también se mueve en antropología, pero alrededor de Hannah Arendt según su descripción. Cuestionario etnográfico sobre las tradiciones y formas de vida de los extremeños se diferencia por ser un cuestionario y por centrarse en los extremeños.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399308358"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6dec6d9a4afd7481",
+  "fuente_hash": "0d63fcb2f2a81e25",
   "origen": "meta-web"
 }

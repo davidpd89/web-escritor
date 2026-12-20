@@ -1,30 +1,49 @@
 {
   "id": "isbn-9791388200779",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quien sigue Obra musical eme moragues: Vol. Xxxiii + el Blues - V de Eme Moragues y busca un volumen de Arte y diseño centrado en el Blues. No es lectura narrativa; con 75 páginas funciona como entrega temática dentro de una colección más amplia.",
+      "texto": "Vol. Xxxiii + el Blues - V encaja en la lectura continuada del Blues dentro de Obra musical eme moragues, como quinta entrega. Eme Moragues la fecha editorialmente el 2026-10-01 y la edita en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 75 páginas pesan poco y permiten subrayar o marcar páginas para estudio. El libro de El Séptimo Cielo se guarda fácil junto a los demás volúmenes de Eme Moragues sin cambiar de formato.",
+      "texto": "75 páginas componen el Vol. Xxxiii en tapa blanda de El Séptimo Cielo, con ISBN 9791388200779 y texto en castellano. Para el Blues - V, la lista de formatos recoge únicamente esa tapa blanda. La fecha editorial de esta entrega de Eme Moragues es 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "autores"
+        "isbn13",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical eme moragues: Vol. Xxxii + el Blues - IV, de Eme Moragues, es la entrega inmediatamente anterior dentro del Blues. Obra musical eme moragues: Vol. XXIX + el Blues - I abre esa línea, mientras este Vol. Xxxiii la lleva hasta el V.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388200731",
+        "isbn-9791388200748",
+        "isbn-9791388200755",
+        "isbn-9791388200762",
+        "isbn-9791388200526"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9eb3eab34a4fccf0",
+  "fuente_hash": "9738d9357744a8e4",
   "origen": "meta-web"
 }

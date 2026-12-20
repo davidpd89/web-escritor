@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alexandria Warwick firma El viento del Sur en 528 páginas, una historia extensa para quien ya sigue sus libros de los vientos y lee tomos largos de una sentada o por entregas. Quien busque una lectura breve, cerrada en pocas tardes y sin continuidad con otros títulos de la misma autora, encontrará aquí demasiada extensión.",
+      "texto": "Alexandria Warwick firma El viento del Sur dentro de una secuencia de títulos cardinales que incluye El viento del Norte y El viento del Oeste. Quien sigue ese conjunto de fantasía y romance juvenil tiene aquí el volumen del Sur, con 528 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El viento del Sur, de Alexandria Warwick, tiene 528 páginas en tapa blanda de Faeris o en Kindle, una extensión que se nota al llevar el tomo en la mochila. Kindle permite seguir la novela en el móvil, de viaje o en ratos cortos, sin cargar ese grosor. La tapa blanda queda para quien prefiera papel, marcar páginas y guardar el volumen junto a otros de Alexandria Warwick, asumiendo su peso.",
+      "texto": "Faeris publica El viento del Sur, de Alexandria Warwick, en tapa blanda y en Kindle, en castellano, con ISBN 9791388108167 para la edición impresa. Esa edición suma 528 páginas y tiene fecha editorial de 2026-06-25, así que el papel es un tomo extenso frente a la lectura en Kindle del mismo título. No se recoge audiolibro entre los formatos disponibles, y la tapa blanda es la única encuadernación impresa anunciada por Faeris.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El viento del Norte, de Alexandria Warwick, comparte autora y la serie de los vientos, cambiando el Sur por el Norte. El viento del Este, de Alexandria Warwick, mezcla el cuento de Rapunzel con el mito de Psique y Cupido, un punto de partida distinto dentro del mismo conjunto.",
+      "texto": "El viento del Este, de Alexandria Warwick, se presenta como romantasy autoconclusivo con Rapunzel, Psique y Cupido y unos juegos mortales. El viento del Sur comparte autora y serie cardinal, pero su título no anuncia ese cruce concreto de cuento y mito.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388108433",
-        "isbn-9788419988164"
+        "isbn-9791388108433"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab0ac004710d555f",
+  "fuente_hash": "a9335abd6a5687c9",
   "origen": "meta-web"
 }

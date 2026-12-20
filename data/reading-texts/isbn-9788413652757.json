@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las consecuencias de la inteligencia artificial para el futuro colectivo. Su enfoque resulta más próximo a la reflexión sobre los cambios tecnológicos y sociales que a las necesidades de quien busca instrucciones para programar o manejar aplicaciones concretas.",
+      "texto": "Sven Tarp plantea la inteligencia artifical y el futuro de la humanidad desde el marco de Universitat Rovira i Virgili. El número 124 en el título lo sitúa dentro de una serie universitaria, con un enfoque de ensayo y no de manual técnico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 284 páginas y permite repartir la lectura del ensayo en varias sesiones. El papel facilita subrayar argumentos sobre la inteligencia artificial, señalar pasajes para debatir y recuperar ideas durante una relectura.",
+      "texto": "284 páginas en tapa blanda definen la edición de Publicacions URV de La calma antes de la tormenta: La inteligencia artifical y el futuro de la humanidad: 124 (Universitat Rovira i Virgili). Sven Tarp aparece solo en ese impreso en castellano, con fecha editorial 2026-10-01 y sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
-        "categorias"
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El futuro de los humanos con la IA (Ágora), de Andrés Pedreño Muñoz, este volumen une inteligencia artifical y futuro de la humanidad en una colección universitaria. A toda máquina: China y la gran carrera por el futuro, de Dan Wang, desplaza el foco hacia China, mientras Sven Tarp mantiene el eje en la humanidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370387044",
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "849222e83a25720a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

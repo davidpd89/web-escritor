@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan incorporar a Teo Serna a sus lecturas. Sus 120 páginas permiten distribuir la lectura en sesiones breves, mientras que quienes prefieren una historia narrativa continuada encontrarán un género diferente.",
+      "texto": "Tratado de aguas: 114 (Los Versos de Cordelia), de Teo Serna, pertenece a la poesía y utiliza el agua como referencia central de su título. Interesa a lectores que siguen la colección Los Versos de Cordelia o buscan obras poéticas vinculadas a este motivo. El título identifica el volumen con el número 114.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita llevar consigo este volumen de 120 páginas. Su extensión contenida permite consultarlo durante los desplazamientos, marcar pasajes y volver a ellos sin manejar un libro especialmente voluminoso.",
+      "texto": "Tratado de aguas: 114 (Los Versos de Cordelia) tiene 120 páginas en tapa blanda. Reino de Cordelia publica esta edición en castellano, firmada por Teo Serna. El volumen se identifica mediante el ISBN 9791387599607 y corresponde a la publicación del 8 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cinco islas: 113 (Los Versos de Cordelia), de Maru Bernal, comparte con Tratado de aguas: 114 (Los Versos de Cordelia) la colección y el uso de referencias vinculadas al agua. La diferencia está en el motivo anunciado: Maru Bernal sitúa las islas en el título, mientras que Teo Serna presenta el agua como asunto de un tratado poético. Los títulos identifican los volúmenes 113 y 114, respectivamente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387599591"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "faf0fd5173ab0af2",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

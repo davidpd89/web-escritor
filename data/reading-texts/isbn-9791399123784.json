@@ -1,32 +1,45 @@
 {
   "id": "isbn-9791399123784",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen a Lui Mort y disfrutan del cómic vinculado a arte y diseño. No encaja si busca biografías o economía, porque Mantra, de Lui Mort, figura en la edición de La Granja Editorial como obra de cómic y novela gráfica con foco en arte y diseño.",
+      "texto": "Mantra, de Lui Mort, pertenece al ámbito del arte y el diseño. Su clasificación editorial también lo vincula con el cómic y la novela gráfica, por lo que reúne dos referencias para lectores interesados en la creación visual.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura. Con 160 páginas en la edición de La Granja Editorial, ese soporte en tapa dura facilita la conservación y el regalo de una obra de arte y diseño.",
+      "texto": "Mantra se publica en tapa dura, con una extensión de 160 páginas. La Granja Editorial firma esta edición en castellano, fechada el 17 de septiembre de 2026 e identificada con el ISBN 9791399123784.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Isla, de Mariana Ruiz Johnson y Lui Mort, comparte con Mantra la participación de Lui Mort en una obra del catálogo. La diferencia identificable está en la autoría: Mantra aparece firmado únicamente por Lui Mort, mientras que Isla reúne a Mariana Ruiz Johnson y Lui Mort; ambos títulos permiten explorar trabajos con distinta composición autoral.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399026566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d755c1b0f3ced4c8",
-  "origen": "meta-web"
+  "fuente_hash": "2e342e3ecacd4dd9",
+  "origen": "copilot-web"
 }

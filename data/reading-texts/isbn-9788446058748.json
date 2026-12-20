@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca divulgación científica en castellano y de forma breve, con el enfoque de Dulcinea Otero-Piñeiro. No encaja con quien espera una novela o una historia de ficción, porque El cerebro SIMPLY: 6 se encuadra en ciencia, psicología y ensayo.",
+      "texto": "El cerebro es el tema de Dulcinea Otero-Piñeiro en El cerebro SIMPLY: 6, dentro de divulgación científica. Quien busca una explicación divulgativa sobre el cerebro parte de ese título directo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, con 160 páginas según la edición de Ediciones Akal. Ese formato protege mejor el ejemplar para consulta y préstamo, y su extensión corta lo hace manejable para llevar y releer.",
+      "texto": "Ediciones Akal publica El cerebro SIMPLY: 6, de Dulcinea Otero-Piñeiro, en tapa dura con 160 páginas en castellano. No consta otro formato disponible para este libro de divulgación científica sobre el cerebro.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cerebro y emociones, de Irene García Mendoza y Silvia Pueyo Villa, comparte el cerebro como eje, pero lo une a las emociones. El cerebro en danza: 39 (ensayo), de Nazareth Castellanos y Joaquín de Luz, lo vincula a la danza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411024723",
+        "isbn-9788418657887"
       ]
     }
   ],

@@ -1,27 +1,48 @@
 {
   "id": "isbn-9781963744712",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido tanto a quienes preparan la puesta en marcha de un negocio como a quienes desean ampliar una actividad empresarial existente. Su enfoque estratégico responde a necesidades de emprendimiento, no a las de quienes buscan una introducción general a la teoría económica.",
+      "texto": "José Antonio Pastor Luque se dirige a quien inicia un emprendimiento o quiere maximizarlo. El subtítulo ordena la lectura como tácticas efectivas para potenciar un negocio, no como historia empresarial.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Iniciar y maximizar son los dos momentos que anuncia el subtítulo de José Antonio Pastor Luque. Las tácticas efectivas para el emprendimiento forman el contenido declarado de Estrategias para potenciar tu negocio.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura tiene 360 páginas y ofrece un soporte físico resistente para consultar estrategias empresariales de forma recurrente. La versión Kindle permite acceder al contenido desde dispositivos compatibles y recuperar fragmentos mediante búsquedas de texto.",
+      "texto": "360 páginas en tapa dura publica Lioc Editorial para Estrategias para potenciar tu negocio. Kindle consta como alternativa para el libro de José Antonio Pastor Luque sobre emprendimiento.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El método Taylor Swift: Y otros antimanuales de innovación extrema para potenciar tu negocio (Crecimiento personal) plantea antimanuales de innovación para negocios. Estrategias para potenciar tu negocio se presenta, en cambio, como tácticas para iniciar o maximizar un emprendimiento.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425375187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be5b3d431f029be5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "14161e99ee30e15b",
+  "origen": "meta-web"
 }

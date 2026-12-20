@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los opúsculos, las discusiones y los discursos dan forma a Opúsculos Discusiones Y Discursos..., de Gabino Barreda. Su clasificación entre el ensayo y la filosofía lo sitúa entre las lecturas para adultos interesados en textos argumentativos y reflexión intelectual. No encaja con quien busque una novela de ficción o un manual de ejercicios prácticos.",
+      "texto": "Los opúsculos, las discusiones y los discursos constituyen las formas de escritura reunidas en Opúsculos Discusiones Y Discursos..., de Gabino Barreda. La obra pertenece al ensayo y la filosofía, con una organización que combina textos breves, intervenciones discursivas y discusiones.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,13 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 164 páginas hacen de Opúsculos Discusiones Y Discursos... el volumen más breve de este lote. Está disponible en tapa blanda, en una edición de Legare Street Press publicada el 18 de julio de 2023. El formato impreso permite consultar los distintos textos y volver a sus argumentos sin utilizar una pantalla.",
+      "texto": "Opúsculos Discusiones Y Discursos... tiene 164 páginas en la edición de tapa blanda de Legare Street Press. El volumen está publicado en castellano, lleva el ISBN 9781021232069 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "idioma",
+        "isbn13",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En Mis Ratos De Soledad: Pensamientos Filosóficos, de Manuel Márquez de León, comparte con Opúsculos Discusiones Y Discursos... el interés por la reflexión filosófica, pero presenta sus contenidos como pensamientos personales. Observaciones Relijiosas, Morales, Sociales, Políticas, Históricas Y Literarias..., de Louis-Gabriel-Ambroise Bonald, reúne observaciones sobre materias concretas, mientras que Gabino Barreda organiza su obra mediante opúsculos, discusiones y discursos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781021222824",
+        "isbn-9781021297099"
       ]
     }
   ],

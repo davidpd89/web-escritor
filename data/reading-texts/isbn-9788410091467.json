@@ -1,29 +1,53 @@
 {
   "id": "isbn-9788410091467",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren gestionar y montar un obrador de repostería, como anuncia Diana Verdú Griñan. Quien busque recetas para cocinar en casa o una novela no encontrará ese objetivo en sus 116 páginas.",
+      "texto": "Quienes planean montar o administrar un obrador de repostería encuentran en esta guía de Diana Verdú Griñan un enfoque centrado en la gestión del negocio. Con 116 páginas en castellano, parte de la relación entre repostería y organización empresarial que figura en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La gestión, organización y puesta en marcha de un obrador de repostería centran el planteamiento de Diana Verdú Griñan. El título vincula la actividad pastelera con criterios de éxito empresarial, y la ficha la asocia a economía y cocina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 116 páginas de Diana Verdú Griñan se consultan en el obrador o en el despacho con las manos libres para tomar notas sobre gestión y organización. En Kindle, la guía para montar tu Obrador de Repostería se lleva en el móvil a visitas a locales, proveedores o bancos.",
+      "texto": "Entre Tapa blanda y Kindle figura esta edición de Diana Verdú publicada el 2024-05-27. La copia impresa en castellano reúne 116 páginas bajo la referencia Tapa blanda · Diana Verdú.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "autores",
-        "titulo"
+        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo crear y gestionar tu proyecto craft. Guía de negocios para makers y artesanos (GGDIY) comparte el foco en sacar adelante un oficio manual, mientras GESTIONA, ORGANIZA Y MONTA TU OBRADOR: Convierte tu pasión en éxito: La guía definitiva para gestionar y triunfar con tu Obrador de Repostería se ciñe al obrador pastelero. Frente a A fuego lento: La confianza no se comunica, se cocina, aquí el peso recae en la gestión operativa y no solo en el vínculo de confianza.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409954315",
+        "isbn-9788425229626"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3136887ccb9da942",
-  "origen": "meta-web"
+  "fuente_hash": "94edaf3ddfa3f295",
+  "origen": "gemini-web"
 }

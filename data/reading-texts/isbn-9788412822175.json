@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan terror en formato de relatos, con Estadísticas anormales: 39 de Max Booth como referencia de autor único. Quien prefiera una novela larga con una sola trama encontrará aquí una propuesta distinta, de 288 páginas.",
+      "texto": "Estadísticas anormales: 39, de Max Booth, pertenece al terror y está vinculado también a los relatos. La combinación sitúa la obra en el terreno de la narrativa breve de terror, con una extensión total de 288 páginas y publicación a cargo de La biblioteca de Carfax.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estadísticas anormales: 39, de Max Booth, consta solo en tapa blanda en la edición de La biblioteca de Carfax. Sus 288 páginas de terror en relatos se pueden leer por piezas sueltas sin cargar un volumen rígido. Para regalar a un lector de terror que relee, conviene valorar que la cubierta es flexible y se marca con más facilidad en la bolsa.",
+      "texto": "Las 288 páginas de Estadísticas anormales: 39 se presentan en tapa blanda. La biblioteca de Carfax publica esta edición en castellano, con ISBN 9788412822175 y fecha de publicación 2025-06-23.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bocadáver y otras autobiografías: 34, de John Langan, comparte con Estadísticas anormales: 39 su vinculación a La biblioteca de Carfax y a una narrativa de terror asociada a textos breves. Los títulos identifican números distintos, 34 y 39, mientras que el de John Langan anuncia varias autobiografías y el de Max Booth utiliza las estadísticas anormales como referencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "categorias",
         "editorial",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412564099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "deed9a7966462c77",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

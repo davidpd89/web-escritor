@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que se acerquen a El hilo rojo de la felicidad, de Thais Alonso. No es la opción para quien busque un texto infantil o una lectura muy corta, con 294 páginas.",
+      "texto": "El hilo rojo une en el título de Thais Alonso una imagen de vínculo con la felicidad. Quien busque una novela contemporánea construida alrededor de esa metáfora tiene en El hilo rojo de la felicidad su señal más clara. Thais Alonso firma una historia presentada sin serie ni número de tomo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como libro físico de 294 páginas y se presta o se regala con facilidad. En Kindle se lleva entero en el móvil o en el lector electrónico sin cargar el volumen.",
+      "texto": "294 páginas en castellano forman El hilo rojo de la felicidad, de Thais Alonso, en Ediciones Isthar Luna Sol. Se publica en tapa blanda y en Kindle, con fecha 2026-03-19. La novela completa cabe en ese volumen de 294 páginas o en su edición Kindle.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Felicidad y amor: 68 (Contemporánea) comparte la palabra felicidad, pero suma amor y un 68 en el título. Atentado (Narrativa (Circe)), de Amélie Nothomb, cambia ese hilo rojo por un atentado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788477653288",
+        "isbn-9788411782265"
       ]
     }
   ],

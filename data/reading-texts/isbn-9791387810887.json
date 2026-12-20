@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan narrativa de misterio con elementos vinculados a la ciencia ficción. Su combinación de géneros se aparta de las preferencias de quienes buscan historias estrictamente realistas o lecturas centradas exclusivamente en las relaciones sentimentales.",
+      "texto": "El Umbral, de Miguel Aute, combina misterio y ciencia ficción. Su clasificación reúne la intriga propia del thriller con elementos del género especulativo. Contraluz publica esta obra en castellano, dentro de una propuesta narrativa que incorpora ambos registros.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un volumen de 432 páginas en castellano, con una cubierta rígida que protege el ejemplar durante su conservación y uso continuado. La edición Kindle permite leer esa obra sin transportar el volumen físico y ajustar el tamaño de letra a las preferencias del lector.",
+      "texto": "El Umbral tiene una edición de 432 páginas en tapa dura y también figura en Kindle. Contraluz publica el volumen impreso en castellano, firmado por Miguel Aute. La extensión indicada corresponde a esa edición física de la obra.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Expediente Hermes: Premio Minotauro 2025 (Ciencia Ficción), de Sabino Cabeza Abuín, comparte con El Umbral, de Miguel Aute, su vinculación con la ciencia ficción. La diferencia está en la presentación: Expediente Hermes utiliza la referencia a un expediente, mientras que El Umbral se clasifica también como misterio y thriller. Ambos títulos permiten aproximarse a la ficción especulativa desde planteamientos anunciados de forma distinta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445022450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fd92e86507beb7db",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

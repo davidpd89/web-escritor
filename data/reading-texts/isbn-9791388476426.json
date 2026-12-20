@@ -1,31 +1,48 @@
 {
   "id": "isbn-9791388476426",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quien sigue Obra musical flor de espino: Vol. Xxviii + el country XIII de Flor de Espino y quiere el volumen sobre el country XIII. No interesa a quien busca manual de guitarra country, porque es un libro de 96 páginas incluido en arte y diseño dentro de una serie musical.",
+      "texto": "La referencia al country identifica el ámbito musical de Obra musical flor de espino: Vol. Xxviii + el country XIII, de Flor de Espino. El título lo identifica como el n.º Xxviii de la obra general y utiliza XIII para distinguir esta entrega dentro del conjunto dedicado al country.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda, con 96 páginas en castellano editado por El Séptimo Cielo. Al ser tapa blanda se guarda fácil junto a los demás volúmenes de Flor de Espino y se hojea sin peso.",
+      "texto": "Sus 96 páginas se presentan en tapa blanda bajo el sello de El Séptimo Cielo. Obra musical flor de espino: Vol. Xxviii + el country XIII está publicada en castellano, lleva el ISBN 9791388476426 y tiene como fecha editorial 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "titulo",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical flor de espino: Vol. XVII + el country XII comparte con Obra musical flor de espino: Vol. Xxviii + el country XIII la autoría de Flor de Espino y la referencia musical al country. El primer título combina XVII con country XII, mientras que el segundo utiliza Xxviii y country XIII, por lo que sus denominaciones distinguen entregas diferentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388476105",
+        "isbn-9791388476082",
+        "isbn-9791388476419",
+        "isbn-9791388476129",
+        "isbn-9791388476136"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d89adb22ac4724f7",
-  "origen": "meta-web"
+  "fuente_hash": "6d3b0efc3d9d6e18",
+  "origen": "copilot-web"
 }

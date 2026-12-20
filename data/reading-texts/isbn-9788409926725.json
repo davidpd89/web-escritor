@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788409926725",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de arte y diseño interesados en geometría, materia y vacío. Su extensión de 66 páginas lo aleja de quien busque un manual amplio o una historia general del diseño.",
+      "texto": "Geometría, materia y vacío son los tres términos con los que Francisco Javier Arias Santos subtitula Piel de Hierro. Su brevedad, 66 páginas, lo deja como un volumen corto de arte y diseño.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 66 páginas sobre geometría, materia y vacío, un tamaño breve que se lee sin cargar un tratado de arte y diseño. Se lleva bien a clase, a una exposición o a una lectura corta, y permite anotar al margen con facilidad. Al ser tan corto, su ventaja es la consulta rápida y el transporte, no la conservación como volumen de referencia pesado.",
+      "texto": "66 páginas en tapa blanda forman Piel de Hierro: Geometría, materia y vacío, de Francisco Javier Arias Santos, en Autor-editor. Es un volumen breve y solo consta ese formato impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Francisco salzillo a través del fuego se centra en Francisco salzillo, mientras Piel de Hierro: Geometría, materia y vacío se organiza por esos tres conceptos. El silencio de una artista, la pianista Sara Guzman (Ensayo y biografias) pone el foco en una pianista concreta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412408072",
+        "isbn-9791388431357"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4682b68bd1d69125",
+  "fuente_hash": "4b95a113db555623",
   "origen": "meta-web"
 }

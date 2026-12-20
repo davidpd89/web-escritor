@@ -1,10 +1,20 @@
 {
   "id": "isbn-9788409967278",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con lectores adultos atraídos por el testimonio vital, las memorias y el desarrollo personal. Quienes prefieran manuales técnicos, ensayos académicos o narrativa de ficción encontrarán un enfoque distinto.",
+      "texto": "Débora Alasraki Benach relata una experiencia cercana a la muerte en Del fuego al cielo. La conexión que lo cambia todo es el segundo eje que anuncia el subtítulo para quien busca ese tipo de testimonio. Javier Rial Sánchez edita el relato en castellano.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Experiencia cercana a la muerte y conexión posterior estructuran Del fuego al cielo, de Débora Alasraki Benach. Ambos elementos aparecen unidos en el subtítulo como un mismo recorrido, del fuego al cielo. Biografías y memorias y religión y espiritualidad son sus ámbitos asignados.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +23,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 136 páginas editadas por Javier Rial Sánchez. Su extensión contenida y encuadernación flexible facilitan leerlo de un tirón o regalarlo como volumen breve.",
+      "texto": "Javier Rial Sánchez edita 136 páginas en tapa blanda, único formato citado para Del fuego al cielo. Esa brevedad corresponde al relato de Débora Alasraki Benach sobre su experiencia cercana a la muerte. La fecha editorial es el 2026-12-14.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Consentido de Dios: Una historia de vida, fe y caminos inesperados también se presenta como historia de vida y fe. Del fuego al cielo se distingue por partir de una experiencia cercana a la muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798982642424"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a5365f269107d19",
-  "origen": "gemini-web"
+  "fuente_hash": "897ed68f229965fa",
+  "origen": "meta-web"
 }

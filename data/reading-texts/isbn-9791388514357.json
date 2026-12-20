@@ -1,31 +1,42 @@
 {
   "id": "isbn-9791388514357",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales que necesitan el protocolo que anuncia Ecografía doppler de los troncos supraaórticos: Protocolo de exploración de Playformación SL. Con 99 páginas en tapa blanda, es un manual de consulta técnica, no una lectura de historia, crianza o narrativa general.",
+      "texto": "El estudio Doppler de los troncos supraaórticos centra Ecografía doppler de los troncos supraaórticos: Protocolo de exploración, redactado por Playformación SL. Encaja con quienes necesitan un protocolo específico de ese territorio vascular.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, con 99 páginas publicadas por Playformación Editorial Docente. Ese formato facilita llevar esquemas a sala, anotar pasos del protocolo y consultarlo junto al equipo.",
+      "texto": "Esta referencia cuenta con 99 páginas en tapa blanda bajo el sello Playformación Editorial Docente, con fecha 2026-10-13. La ficha de los formatos disponibles recoge únicamente la edición impresa en castellano descrita.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ecografía doppler venoso de miembros inferiores: Protocolo de exploración es su paralelo más cercano en técnica Doppler de Playformación SL, aunque enfocado en el retorno venoso de las piernas. Respecto a Ecografía de la pared abdominal: Protocolo de exploración (PROTOCOLOS DE ECOGRAFIA), cambia tanto la modalidad Doppler como la región anatómica.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388514364",
+        "isbn-9791388514166"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b69cbef52d4cb9f4",
-  "origen": "meta-web"
+  "fuente_hash": "b6ba364c19cd9452",
+  "origen": "gemini-web"
 }

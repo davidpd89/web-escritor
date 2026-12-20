@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791388608216",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gamificación en el aula de música, de Gustavo Verdú Chover, encaja con docentes de música que buscan aplicar la gamificación en clase. Sus 136 páginas lo hacen manejable como material de trabajo. Quien busque una novela, un repertorio de canciones o un método general de pedagogía no encontrará eso aquí.",
+      "texto": "Gamificación en el aula de música es la propuesta que Gustavo Verdú Chover pone en el título. Quien enseña música y quiere aplicar gamificación en clase encuentra aquí ese planteamiento concreto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para llevarlo al aula y consultarlo entre clases. Con 136 páginas, se transporta sin peso y se puede subrayar o marcar. La edición es de Palmito Books, en castellano.",
+      "texto": "Gamificación en el aula de música, de Gustavo Verdú Chover, sale en tapa blanda. Palmito Books fija la edición en castellano en 136 páginas, con fecha 2026-11-06. No aparece Kindle entre los formatos de esta propuesta sobre gamificación.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Flipped Classroom en el aula de música: Un estudio aplicado en Educación Secundaria, de Eva Sifre Flores, comparte el aula de música como escenario. Gamificación en el aula de música se diferencia por elegir la gamificación frente al modelo que anuncia el otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388608407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "642cf117e756c21e",
+  "fuente_hash": "7ba1fc249f7120cb",
   "origen": "meta-web"
 }

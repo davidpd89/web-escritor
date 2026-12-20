@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Infantil y juvenil que quieren divulgación científica sobre dinosaurios y la excavación. No encaja con quien busque ficción o relato largo, porque son 34 páginas de texto informativo de la colección Smithsonian®: Informational Text.",
+      "texto": "Curtis Slepian junta excavación y dinosaurios en Excavación de dinosaurios (Smithsonian®: Informational Text), para lectores infantiles atraídos por buscar restos y no solo por mirar dinosaurios. Son 34 páginas en castellano de Teacher Created Materials, Inc, del 31 de mayo de 2022. La colección Smithsonian®: Informational Text marca una lectura informativa corta sobre esa excavación.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 34 páginas de Excavación de dinosaurios (Smithsonian®: Informational Text) se manejan fácil en el aula y como lectura corta. En Kindle, el mismo contenido se lleva entero en el móvil para consultas rápidas.",
+      "texto": "Se puede elegir entre tapa blanda y Kindle en la edición de Teacher Created Materials, Inc. El impreso tiene 34 páginas en castellano.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Explorar la actividad volcánica (Smithsonian®: Informational Text) comparte el trabajo sobre el terreno, pero con volcanes en lugar de dinosaurios. La ciencia del vidrio (Smithsonian®: Informational Text) cambia la excavación por un material, el vidrio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781087643762",
+        "isbn-9781087644530"
       ]
     }
   ],

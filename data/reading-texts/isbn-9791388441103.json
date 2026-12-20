@@ -4,33 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a seguidores de aventuras y ciencia ficción ilustrada con el tándem Jerry Siegel y Reg Bunn, y poco recomendable para quien rechaza el cómic o busca prosa tradicional. Reúne 200 páginas en castellano editadas por Plan B Publicaciones, S.l.",
+      "texto": "Jerry Siegel y Reg Bunn comparten la autoría de Pack 02 - spider, un pack numerado como 02. Sus 200 páginas se clasifican en aventuras, ciencia ficción y cómic y novela gráfica. Plan B Publicaciones lo fecha el 2026-09-03.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pack 02 - spider se edita en castellano con encuadernación Tapa dura bajo Plan B Publicaciones, S.l., una opción firme para conservar sus 200 páginas en estantería o entregarla como regalo. La edición corresponde a la ficha 9791388441103, con fecha de publicación 2026-09-03, y no incluye alternativas en tapa blanda, Kindle ni audiolibro.",
+      "texto": "Doscientas páginas en tapa dura forman Pack 02 - spider, de Plan B Publicaciones, S.l., con fecha 2026-09-03. Es el único formato registrado para el ISBN 9791388441103. Jerry Siegel y Reg Bunn quedan así reunidos en un solo tomo duro en castellano.",
       "evidencias": [
         "titulo",
-        "idioma",
-        "formatos_disponibles",
-        "editorial",
+        "autores",
         "edicion",
+        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
         "isbn13",
-        "fecha_publicacion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pack - flash gordon, de Mac Raboy, Dan Barry, Harry Harrison, comparte la fórmula pack, pero nombra a flash gordon en lugar de spider. Pack 2 - perro de estroncio, de John Wagner, Alan Grant, también es un pack 2, con perro de estroncio como reclamo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388441417",
+        "isbn-9791388074868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f7e8a20a1c789337",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

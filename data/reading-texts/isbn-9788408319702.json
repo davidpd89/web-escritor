@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788408319702",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara una escapada a Bolonia y quiere una guía manejable de 176 páginas firmada por Adriana Malandrino. No encaja con quien busca narrativa de viajes o historia urbana extensa, porque es una guía De cerca Lonely Planet de Geoplaneta.",
+      "texto": "Quien prepara una visita a Bolonia tiene en Bolonia De cerca 2 (Guías De cerca Lonely Planet) una guía de 176 páginas escrita por Adriana Malandrino. Pertenece a la colección Guías De cerca Lonely Planet, y el título lo identifica como el número 2.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bolonia De cerca 2 (Guías De cerca Lonely Planet) se ofrece en Tapa blanda, con 176 páginas que facilitan llevarlo en mano y consultar mapas sobre el terreno. Es el formato habitual de la colección para uso en la calle.",
+      "texto": "Geoplaneta edita Bolonia De cerca 2 (Guías De cerca Lonely Planet) en tapa blanda con 176 páginas en castellano, con fecha 2026-09-23. Es el único formato listado para esta guía de Adriana Malandrino.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La colección Guías De cerca Lonely Planet reúne también Atenas De cerca 6: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet), de Alexis Averbuck, y Berlín de cerca 7 (Guías De cerca Lonely Planet), de Andrea Schulte-Peevers. La obra de Adriana Malandrino aplica ese mismo formato de guía breve a Bolonia, mientras que los otros dos volúmenes se centran en Atenas y Berlín respectivamente.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408301691",
+        "isbn-9788408269908"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "003c221df5524b92",
-  "origen": "meta-web"
+  "fuente_hash": "ec63dc97f7821152",
+  "origen": "gemini-web"
 }

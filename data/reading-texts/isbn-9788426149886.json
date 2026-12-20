@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles que sienten curiosidad por las enfermedades, las vacunas y las defensas del organismo. Su enfoque ilustrado y divulgativo responde a preguntas cotidianas, frente a las necesidades de quienes buscan formación médica especializada.",
+      "texto": "Edward Jenner guía esta explicación infantil de vacunas, mocos, alergias, fiebre e inflamaciones. Pablo Barrecheguren incluye también a Louis Pasteur y Katalin Karikó en un libro profusamente ilustrado.",
       "evidencias": [
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 48 páginas ilustradas durante el uso frecuente. Su extensión permite alternar la lectura compartida con consultas puntuales sobre cuestiones como la fiebre, las alergias o las vacunas.",
+      "texto": "Editorial Juventud lo encuaderna en tapa dura dentro de CONOCER Y COMPRENDER, en castellano. Pablo Barrecheguren suma 48 páginas profusamente ilustradas, fechadas el 2026-11-05, sin versión Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curiosidades de los dinosaurios en 5 minutos, de Cristina Banfi, acerca la ciencia infantil a los dinosaurios. La inmunología. Explicada por Edward Jenner (CONOCER Y COMPRENDER) se ocupa del sistema inmunológico, las vacunas y las alergias.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387708399"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7d998a34421da723",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

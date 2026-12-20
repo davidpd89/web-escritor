@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que empiezan a poner nombre a lo que sienten y con familias que quieren trabajar la empatía desde temprano; Mi primer libro de la empatía y las emociones de Aurélie Sarrazin está planteado para esa etapa. No encaja con quien busca trama narrativa o texto largo, porque son 22 páginas dentro de Infantil y juvenil.",
+      "texto": "Aurélie Sarrazin plantea Mi primer libro de la empatía y las emociones como una iniciación breve a los afectos en castellano. El catálogo lo sitúa en Infantil y juvenil y la editorial añade autoayuda en su ficha. Su extensión de 22 páginas lo deja en un primer acercamiento muy corto.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Mi primer libro de la empatía y las emociones aguanta el uso repetido y el manejo infantil con sus 22 páginas. Al estar disponible solo en Tapa dura, se guarda bien de pie y se abre plano para leer acompañado.",
+      "texto": "Con 22 páginas en tapa dura, la edición de Ediciones SM es la única opción registrada para Mi primer libro de la empatía y las emociones. Publicado el 2026-10-15 bajo el ISBN 9788410555471, figura como Tapa dura · Ediciones SM.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Rosa, el arcoíris Iris y el gato Rosalino: Un cuento de emociones sobre la alegría de Rosa y Rosalino: 16, de David Valcárcel Crespo, este título no aísla una sola emoción en su enunciado. También se aproxima a Rosa, la nube Lupe y el gato Rosalino: Un cuento de emociones sobre la tristeza de Rosa y Rosalino: 14 (Rosa y el gato Rosalino), de David Valcárcel Crespo, aunque aquí la obra de Aurélie Sarrazin reúne el tema en un volumen de 22 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399320084",
+        "isbn-9791399320060"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bf31210c4b116f94",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

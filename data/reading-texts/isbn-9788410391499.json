@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Triángulo, de Pablo Wessling, pertenece al romance y cuenta con 256 páginas. Su clasificación lo sitúa entre las lecturas centradas en las relaciones sentimentales, por lo que responde a ese interés antes que al de quienes buscan una novela de misterio o aventuras.",
+      "texto": "Triángulo, de Pablo Wessling, es romance de 256 páginas publicado por Titania. Una sola palabra como título anuncia una relación triangular como eje, sin serie ni colección indicada junto a Triángulo. Quien busque romance concentrado en esa figura y en 256 páginas tiene aquí la propuesta de Pablo Wessling.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Triángulo está disponible en tapa blanda y Kindle, dos formas de leer sus 256 páginas. La primera ofrece un ejemplar físico para conservar o regalar; la segunda permite llevar la novela en un lector electrónico o dispositivo compatible y ajustar la presentación del texto.",
+      "texto": "Titania publica Triángulo, de Pablo Wessling, en tapa blanda y en Kindle, con 256 páginas en el impreso en castellano. No consta audiolibro entre los formatos disponibles para este romance de 256 páginas. La elección queda entre el volumen en tapa blanda y la lectura digital.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A siete años de ti, de Ashley Poston, marca una distancia de siete años en el título, frente a la figura cerrada de Triángulo. Lo que pasa en Amsterdam, de Rachel Lynn Solomon, ancla el romance en Amsterdam; Pablo Wessling lo ancla en el triángulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410391154",
+        "isbn-9788410391475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "07a014a4af570265",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

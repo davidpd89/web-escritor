@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788410502000",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana Marín Blanco estudia El tránsito a la profesión docente: Una mirada comparada (PEDAGOGIES UB) en 218 páginas. Interesa a quien se forma o trabaja en docencia y quiere una mirada comparada; quien busque consejos rápidos para el aula encontrará un enfoque más analítico.",
+      "texto": "Ana Marín Blanco estudia el tránsito a la profesión docente desde una mirada comparada en El tránsito a la profesión docente: Una mirada comparada (PEDAGOGIES UB). Interesa a quien trabaja o se forma en educación y busca ese enfoque comparado.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "218 páginas se manejan bien en papel flexible para estudiar El tránsito a la profesión docente: Una mirada comparada (PEDAGOGIES UB) con anotaciones. Ana Marín Blanco queda así en un ejemplar ligero de consulta, sin alternativa digital en esta ficha.",
+      "texto": "218 páginas en tapa blanda forman este volumen de PEDAGOGIES UB firmado por Ana Marín Blanco. Salió en castellano el 22 de diciembre de 2025, dentro de Manuales y formación, con ISBN 9788410502000. Para El tránsito a la profesión docente no consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
+        "fecha_publicacion",
+        "categorias",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pedagogía de lo posible: IA, arte y cultura digital transformadoras (Innovación y Formación) comparte el terreno educativo con El tránsito a la profesión docente: Una mirada comparada (PEDAGOGIES UB). El contraste está en el objeto: profesión docente y comparación frente a IA, arte y cultura digital.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788471339720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d4575d3a6428fd4",
+  "fuente_hash": "b2b4c78a56b1a3f4",
   "origen": "meta-web"
 }

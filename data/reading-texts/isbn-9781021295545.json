@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El manual de Juan Nicasio Gallego encaja con lectores interesados en la enseñanza de la geografía y sus contenidos políticos. Su propósito didáctico lo distingue de las guías destinadas a organizar desplazamientos turísticos.",
+      "texto": "Escuelas y colegios son el uso declarado de este Manual Geográfico de Juan Nicasio Gallego. Quien estudia la geografía universal con arreglo a la nueva división y al actual estado político encuentra aquí el compendio.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,23 +12,43 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El contenido ofrece una exposición de la geografía universal concebida para el ámbito escolar. Su enfoque incorpora la división territorial y la situación política correspondientes al contexto en el que se redactó el manual.",
+      "texto": "Geografia Universal para uso de las escuelas y colegios es la materia del compendio de Juan Nicasio Gallego. El arreglo a la nueva división y al actual estado político indica que la organización territorial responde al momento de redacción del manual. Catalogado en Guías y referencia, ocupa 214 páginas en castellano.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato en tapa blanda reúne las 214 páginas del manual geográfico en un ejemplar físico. Permite alternar la lectura continuada con consultas concretas y realizar anotaciones durante el estudio.",
+      "texto": "Juan Nicasio Gallego suma 214 páginas en tapa blanda de Legare Street Press para su Manual Geográfico, publicado el 2023-07-18 en castellano. El ISBN 9781021295545 identifica el compendio destinado a escuelas y colegios. No figuran Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario Geográfico, Estadístico, Histórico De Las Islas Filipinas, Dedicado A S.m. El Rey, Volume 1... se limita a las Islas Filipinas en forma de diccionario. Manual Geográfico abarca la Geografia Universal para escuelas y colegios.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021186638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e5185e05eb44985a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

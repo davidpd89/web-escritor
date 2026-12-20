@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el desarrollo personal y en cuestiones relacionadas con la psicología. Su orientación hacia la autoayuda lo diferencia de una novela de ficción o de un manual académico especializado en investigación psicológica.",
+      "texto": "Sebastian Uribe Chinkovsky nombra El estado de obmoción / The State of Obmotion como tema central. Quien busca psicología y desarrollo personal alrededor de ese estado, y no técnicas contra la ansiedad, tiene ese foco.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 192 páginas de El estado de obmoción / The State of Obmotion en un volumen impreso. Es una opción para leerlo en papel, conservarlo en una biblioteca personal y volver a consultar sus contenidos sobre desarrollo personal.",
+      "texto": "192 páginas en tapa blanda forman El estado de obmoción / The State of Obmotion, de Sebastian Uribe Chinkovsky, en Ediciones B. La edición en castellano del 2027-03-16 recoge solo ese impreso, clasificado en Desarrollo personal y Psicología.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Zona: Conéctate Con El Estado Mental En El Que Todo Fluye, En El Trabajo Y En La Vida / The Zone: Unlock the Flow State to Thrive at Work and in Life, de Tomás Navarro, habla de un estado mental en el que todo fluye. Ansiedad: 50 técnicas para su tratamiento, de Dr. Carlos Kam Chai Sánchez Ibarra, ofrece 50 técnicas, mientras Sebastian Uribe Chinkovsky se centra en la obmoción.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786076393307",
+        "isbn-9789709688979"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0e196a3e7d6f457a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

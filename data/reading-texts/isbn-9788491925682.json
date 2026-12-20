@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788491925682",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la narrativa hispánica contemporánea y en cómo la literatura expresa la intimidad en una sociedad marcada por la exposición pública. Su enfoque reflexivo encaja menos con quienes buscan una historia de ficción o una lectura centrada en la acción.",
+      "texto": "Escrituras radicales y la comunicación de la intimidad frente a la hiperexposición y la inteligencia artificial centran Decir la intimidad: o la presencia de la excepción en la narrativa hispánica contemporánea (Barba, Castagnet, Harwicz, Mesa, Schweblin y Neuman), de Silvia Rosa. Encaja con lectores de crítica literaria interesados en ese corpus de autoras y autores.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de 282 páginas que permite subrayar argumentos y añadir anotaciones manuscritas durante el estudio. El formato Kindle facilita la búsqueda de términos, el marcado digital de fragmentos y la consulta desde dispositivos compatibles.",
+      "texto": "Doscientas ochenta y dos páginas en tapa blanda publica Iberoamericana Editorial Vervuert para Decir la intimidad: o la presencia de la excepción en la narrativa hispánica contemporánea (Barba, Castagnet, Harwicz, Mesa, Schweblin y Neuman), que también cuenta con edición Kindle. La tapa blanda fija la edición impresa del sello y Kindle aporta la alternativa digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aunque GuÍA. Dele contexto a la IA, de Camilo Chacón Sartori, toca la inteligencia artificial, Decir la intimidad: o la presencia de la excepción en la narrativa hispánica contemporánea (Barba, Castagnet, Harwicz, Mesa, Schweblin y Neuman) la aborda como telón de fondo de la narrativa hispánica y no como guía de uso. Frente a Realidad extendida e inteligencia artificial, de Leticia Victoria Fraga Colman y coautores, prioriza la excepción literaria frente al enfoque tecnológico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426742889",
+        "isbn-9788411024754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91fbab0e1174a43d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c3f8bacd711a971f",
+  "origen": "gemini-web"
 }

@@ -1,40 +1,53 @@
 {
   "id": "isbn-9788408311850",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con viajeros que preparan un recorrido por Egipto y quieren una guía de la serie Guías Explora Lonely Planet. No encaja con quien busca narrativa de viajes o una guía de otro país, porque el título limita el contenido a Egipto en 258 páginas.",
+      "texto": "Mary Fitzpatrick, Paula Hardy, Lauren Keith, Jenny Walker, Jessica Buxbaum, Anthon Jackson, Lama Obeid y Sanad Tabbaa firman Explora Egipto 1 (Guías Explora Lonely Planet) para planificar un viaje al país. Sus 258 páginas atienden a quien prepare desplazamientos por ese destino.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 258 páginas se consultan sobre la mesa o en ruta sin depender de batería. En Kindle se lleva en el móvil o en el lector y ocupa menos en la mochila, aunque la consulta rápida de una guía suele ser más ágil en papel.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Egipto centra esta entrega de Geoplaneta publicada en abril de 2026 dentro de la línea Guías Explora Lonely Planet. El enfoque se concentra en información de viajes en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Geoplaneta publica 258 páginas en tapa blanda y también dispone de edición en Kindle. No consta versión en audiolibro para este título.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Explora Marruecos 1 (Guías Explora Lonely Planet) en serie y planteamiento de guía, con Paula Hardy entre sus autoras, pero cambia el país de destino. Frente a Argelia 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), esta pertenece a Guías Explora Lonely Planet y se centra en Egipto.",
+      "texto": "Frente a Explora Marruecos 1 (Guías Explora Lonely Planet), de Jade Bremner, Narina Exelby, Sarah Gilbert, Paula Hardy, Tharik Hussain, Helen Ranger, Tara Stevens, cambia el país de destino dentro de la misma colección. Con Argelia 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), de Anthony Ham, Virginia Maxwell, Jenny Walker comparte el sello Lonely Planet con otro encuadre de serie.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408312352",
-        "isbn-9788408311874"
+        "isbn-9788408311874",
+        "isbn-9788408312352"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db5ddcc4e4ef01b2",
-  "origen": "meta-web"
+  "fuente_hash": "4d331ca3b5d21caa",
+  "origen": "gemini-web"
 }

@@ -1,39 +1,40 @@
 {
   "id": "isbn-9788410418578",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a personas adultas interesadas en trabajar sus habilidades mentales mediante la estimulación cognitiva. Pertenece al nivel verde y responde a una finalidad diferente de la lectura recreativa o de ficción.",
+      "texto": "Nivel verde. Vol. II identifica este cuaderno de estimulación cognitiva para adultos de Javier Guillem Saiz y Enrique Rubio Polo Sl. El título lo identifica como el n.º 2, dentro de ese nivel verde.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 48 páginas y permite trabajar con un ejemplar físico. Su extensión facilita distribuir la actividad de estimulación cognitiva en sesiones separadas.",
+      "texto": "Editorial Rubio publica Habilidades mentales. Estimulación cognitiva para adultos. (Nivel verde. Vol. II): 2 en tapa blanda. Son 48 páginas en castellano, sin otro formato disponible.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y finalidad con Habilidades mentales RUBIO | Nivel amarillo. Deterioro leve Vol. II | Estimulación cognitiva para adultos: 2 y Habilidades mentales RUBIO | Nivel rojo. Deterioro moderado. Vol. II | Estimulación cognitiva para adultos: 2. La diferencia está en la identificación de los niveles: verde en esta obra, amarillo para deterioro leve y rojo para deterioro moderado en las otras.",
+      "texto": "Habilidades mentales RUBIO | Nivel amarillo. Deterioro leve Vol. II | Estimulación cognitiva para adultos: 2 comparte autores y estimulación cognitiva para adultos, pero es nivel amarillo y deterioro leve. Este volumen es nivel verde, sin esa indicación de deterioro en su título.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410418585",
-        "isbn-9788410418592"
+        "isbn-9788410418585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48396b62223b15c8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "97bc666801891371",
+  "origen": "meta-web"
 }

@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia situada en España, 1939, donde la República ha ganado, dentro de República de Sombras y con 298 páginas. No encaja con quien busca ensayo o crónica directa de 1939, porque el libro se presenta como Salazar con formato de ficción.",
+      "texto": "Norberto Viñas sitúa Salazar: España, 1939. La República ha ganado: 1 (República de Sombras) en una España de 1939 donde la República ha ganado. El título lo identifica como el n.º 1 de República de Sombras.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 298 páginas, la edición en tapa blanda de Los Libros del Salvaje se lee como novela de corrido y se conserva bien en estantería.",
+      "texto": "Los Libros del Salvaje publica Salazar: España, 1939. La República ha ganado: 1 (República de Sombras), de Norberto Viñas, en tapa blanda. El volumen tiene 298 páginas en castellano. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de la reina, de M.ª Concepción Regueiro Digón, figura entre las lecturas afines de Salazar: España, 1939. La República ha ganado: 1 (República de Sombras). Norberto Viñas parte de 1939 y de una República vencedora, un escenario distinto al secreto de una reina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419879738"
       ]
     }
   ],

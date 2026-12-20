@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Helen Scheuerer combina fantasía y romance en clave New Adult, con 480 páginas para quien sigue ese cruce de géneros. Quien evite el romance o busque fantasía infantil quedará fuera por tono y extensión.",
+      "texto": "Lit - New Adult enmarca Destino y furias (Lit - New Adult), de Helen Scheuerer, dentro de la fantasía con romance. Son 480 páginas donde destino y furias nombran las fuerzas del relato. RBA Libros la publica en castellano en 2026.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "480 páginas en tapa dura aguantan bien la relectura y lucen como regalo para quien colecciona romantasy. Para leer en el metro pesa más que una edición flexible, así que encaja mejor en casa o en mochila amplia.",
+      "texto": "480 páginas en tapa dura forman la edición de RBA Libros de Destino y furias. No figura tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una alquimia prohibida, de Stacey McEwan, comparte el terreno de la fantasía con un elemento prohibido en el título. Destino y furias, de Helen Scheuerer, se presenta además como Lit - New Adult y combina fantasía y romance.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399060843"
       ]
     }
   ],

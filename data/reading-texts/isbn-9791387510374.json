@@ -1,26 +1,44 @@
 {
   "id": "isbn-9791387510374",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pedro Miralles Martínez aborda la historia en Bachillerato desde el currículo, los recursos didácticos y las pruebas pau. Quien busque un relato histórico general, sin relación con la enseñanza, encontrará un enfoque demasiado aplicado.",
+      "texto": "Bachillerato, currículo y pruebas pau centran Los retos de la historia en Bachillerato. Currículo, recursos didácticos y pruebas pau, de Pedro Miralles Martínez. Educación lo publica como manual de formación.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "220 páginas en tapa blanda resultan prácticas para llevarlas a clase o a una sesión de preparación. Sin versión digital en la ficha, buscar un apartado concreto depende de hojear el ejemplar en papel.",
+      "texto": "Educación ofrece el libro de Pedro Miralles Martínez sobre historia en Bachillerato en tapa blanda, con 220 páginas en castellano. La fecha editorial es el 26 de marzo de 2026 y no consta Kindle ni tapa dura. El único volumen reúne currículo, recursos didácticos y pruebas pau.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Camino hacia la madurez personal: Plan de acción tutorial para la Educación Secundaria Obligatoria y Bachillerato (Aprender a ser) comparte el nivel de Bachillerato, con un plan tutorial. El libro de Pedro Miralles Martínez se centra en la historia y las pruebas pau.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433023209"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bad088d440ff795",
+  "fuente_hash": "97a29b14757086d2",
   "origen": "meta-web"
 }

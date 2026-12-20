@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que se acercan a los Reyes Magos en un libro de solo 10 páginas de Equipo Todolibro. Quien busque un cuento largo o una novela infantil con capítulos encontrará un formato mucho más breve.",
+      "texto": "Equipo Todolibro pone a Los Reyes Magos como protagonistas de un libro infantil de 10 páginas en tapa dura. Todolibro lo publica en castellano, con ese tema navideño como único asunto nombrado.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, una encuadernación resistente para un libro infantil de 10 páginas. Ese formato ayuda a que soporte mejor la manipulación repetida y a que se conserve como ejemplar de regalo.",
+      "texto": "Los Reyes Magos, de Equipo Todolibro, se edita solo en tapa dura con 10 páginas en castellano. Todolibro lo fecha el 2026-03-25 y lo clasifica en infantil y juvenil. No hay tapa blanda, Kindle ni audiolibro para este título.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas de animales con solapas, de Equipo Todolibro, también se manipula abriendo elementos de la página. Su contenido son animales en formato atlas, frente a Los Reyes Magos como protagonistas únicos aquí.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410693111"
       ]
     }
   ],

@@ -1,39 +1,50 @@
 {
   "id": "isbn-9798182856591",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en comprender la psicosis, sus manifestaciones y el proceso de recuperación. Su temática específica responde a una inquietud diferente de la de quienes buscan ejercicios de crecimiento personal o consejos generales de bienestar emocional.",
+      "texto": "René González explica la psicosis como ruptura con la realidad, atendiendo a causas, síntomas y recuperación. La Verdad Sobre La Psicosis se clasifica en psicología y forma parte de Psicología Moderna. Sus 358 páginas lo sitúan como volumen extenso dentro de esa colección.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Causas, síntomas y camino hacia la recuperación ordenan el subtítulo de La Verdad Sobre La Psicosis. La ruptura con la realidad nombra el fenómeno que René González se propone comprender. Psicología Moderna es la colección indicada en el título.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física consta de 358 páginas en tapa blanda y permite distribuir la lectura en varias sesiones. El papel facilita señalar pasajes relacionados con los síntomas, las causas y la recuperación para consultarlos posteriormente.",
+      "texto": "Ediciones Rene Gonzalez publica La Verdad Sobre La Psicosis en tapa blanda y en castellano, con 358 páginas. La fecha editorial indicada es 2026-10-02. Los formatos disponibles no incluyen Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y colección con La Ley de Festinger: La mente que se engaña para no enfrentar la verdad: 4 (Psicología Moderna). Ambos títulos de René González abordan fenómenos psicológicos relacionados con la percepción de la realidad, aunque este volumen se centra específicamente en la psicosis y el proceso de recuperación.",
+      "texto": "Cuando el cuerpo habla: Un abordaje integrador del trastorno conversivo (Psicología Psiquiatría Psicoterapia) se centra en el trastorno conversivo. La Verdad Sobre La Psicosis se diferencia por la ruptura con la realidad, sus causas y sus síntomas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9798182928366"
+        "isbn-9788449338663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47d37ac83d188aa3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d38cc14d9a71f570",
+  "origen": "meta-web"
 }

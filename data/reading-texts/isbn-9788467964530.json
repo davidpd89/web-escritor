@@ -1,41 +1,43 @@
 {
   "id": "isbn-9788467964530",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el arte y el diseño vinculados a Dune parte 2, en un volumen de 240 páginas de Tanya Lapointe y Stefanie Broos. No es una novela de la saga ni una lectura infantil.",
+      "texto": "Tanya Lapointe y Stefanie Broos firman El arte y el alma de Dune parte 2 en Norma Editorial. Quien sigue Dune parte 2 y busca su apartado visual tiene aquí 240 páginas centradas en arte y diseño.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda, con 240 páginas para consultar en papel. No consta en tapa dura ni en Kindle entre los formatos disponibles, así que la lectura es en ejemplar físico.",
+      "texto": "Norma Editorial lo edita en tapa blanda con 240 páginas. Ese formato único es el registrado para El arte y el alma de Dune parte 2.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su comparación directa es El arte y el alma de Dune. Parte tres, de Stefanie Broos Broos y Tanya Lapointe, por compartir autoras y universo. Este volumen se centra en la parte 2, como indica su título, y tiene 240 páginas.",
+      "texto": "El arte y el alma de Dune. Parte tres comparte autoras y fórmula de título, pero corresponde a la parte tres frente a parte 2. Como dibujar chicas manga: 1 (Como dibujar manga) cambia el foco hacia aprender a dibujar, no hacia Dune.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467986211"
+        "isbn-9788467986211",
+        "isbn-9788467959512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a77d4811a6c2aba",
+  "fuente_hash": "5cb5c1b69d998c0b",
   "origen": "meta-web"
 }

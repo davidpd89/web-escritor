@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores habituales de terror que buscan una lectura condensada encajan con Sky, de Kaaron Warren, editado en castellano por La biblioteca de Carfax en 176 páginas. Quien prefiera sagas extensas, manuales técnicos o ensayos académicos no encontrará aquí su enfoque.",
+      "texto": "Sky, de Kaaron Warren, pertenece a la narrativa de terror para adultos. La obra tiene 176 páginas y forma parte del catálogo de La biblioteca de Carfax, con una extensión breve dentro de la ficción de este género.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Edición en tapa blanda de 176 páginas es lo que ofrece Sky en este catálogo, editado por La biblioteca de Carfax. Su brevedad facilita llevarlo en mochila o bolso, sin constar formatos electrónicos ni de audio.",
+      "texto": "El volumen de Sky publicado por La biblioteca de Carfax tiene 176 páginas y encuadernación en tapa blanda. Es una edición en castellano de la obra de Kaaron Warren, con fecha editorial del 22 de junio de 2026. La presentación corresponde al formato impreso recogido para este título.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como aceite en sus huesos: 8 (Deméter), de Kaaron Warren, permite comparar otra obra de la misma autora con Sky. La diferencia visible está en el planteamiento de los títulos: Como aceite en sus huesos utiliza una imagen corporal inquietante y aparece vinculado a Deméter, mientras que Sky presenta una denominación breve sin referencias corporales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412822151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fed60d226f9c1c28",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

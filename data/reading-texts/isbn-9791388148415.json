@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en biografías y memorias y en historia, que busquen un relato de vidas en el contexto de su época. No encaja con quien busque ficción, porque la obra de Antonio Díaz Medina se presenta como biografía y memoria. Sus 252 páginas piden una lectura pausada, no un repaso breve.",
+      "texto": "El amanecer de dos colosos, de Antonio Díaz Medina, pertenece al ámbito de la historia y las biografías. El título anuncia una aproximación a dos figuras de gran relevancia, con especial atención a sus comienzos. Su enfoque corresponde a lectores interesados en relatos históricos relacionados con trayectorias personales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 252 páginas de El amanecer de dos colosos resultan cómodas para leer en casa y llevar en la mochila. En Kindle, el mismo texto se lleva entero en el móvil y permite buscar nombres y pasajes. Quien prefiera el papel para subrayar y volver atrás elegirá la tapa blanda.",
+      "texto": "El amanecer de dos colosos se ofrece en tapa blanda y Kindle. La edición impresa de Uno Editorial tiene 252 páginas en castellano y está identificada con el ISBN 9791388148415. Ambos formatos corresponden a la obra histórica de Antonio Díaz Medina.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antonio Olaguer Feliú: Un Villafranquino Gobernador de Montevideo, Virrey del Río de la Plata y Ministro de la Guerra, de Francisco José Ramos Lobato, comparte con El amanecer de dos colosos su vinculación con la historia y las figuras biográficas. El primero reconstruye una trayectoria identificada mediante cargos y lugares concretos; el segundo anuncia una aproximación conjunta a dos colosos desde la idea de sus comienzos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399222425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6c48675dd6447a70",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

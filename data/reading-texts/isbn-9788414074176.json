@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un enigma anónimo encaja con público juvenil y con lectores que buscan romance, misterio y aventuras. Puede resultar menos afín para quienes prefieran no ficción o relatos adultos sin componente de intriga.",
+      "texto": "Un enigma anónimo, de Estela Bescós, combina el misterio anunciado en su título con una clasificación temática que incluye romance y narrativa juvenil. La obra se sitúa en el cruce entre el componente romántico y la intriga, dentro de una propuesta de ficción para lectores jóvenes.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un enigma anónimo, de Estela Bescós, se publica en edición de tapa blanda de Shh! con fecha editorial 2026-10-22. Sus 358 páginas en castellano ofrecen un volumen manejable para lectura física continuada y adecuado para regalar en papel o guardar en estantería. Al figurar únicamente Tapa blanda entre sus formatos disponibles, la compra se orienta a quienes prefieren el libro impreso frente a la lectura en pantalla o en audio.",
+      "texto": "Shh! publica Un enigma anónimo en tapa blanda, con 358 páginas en castellano. Esta edición de Estela Bescós, fechada el 22 de octubre de 2026, reúne la novela en un volumen impreso de esa extensión.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "edicion",
-        "editorial",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover), de Emma Colt, comparte con Un enigma anónimo, de Estela Bescós, la combinación de intriga y romance. Emma Colt introduce una cuenta atrás y páginas selladas como rasgos identificativos; Estela Bescós plantea desde el título un enigma relacionado con el anonimato.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427255876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0baa8dfc5efea6c1",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

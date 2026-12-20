@@ -1,33 +1,44 @@
 {
   "id": "isbn-9791388477454",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere iniciar un proyecto editorial y busca una guía práctica de empresa. Pack avanzado éxito editorial - empresa a pulso, de Juan Manuel Delgado Lope, con 222 páginas, encaja menos con quien busca novela o poesía.",
+      "texto": "Pack avanzado éxito editorial - empresa a pulso, de Juan Manuel Delgado Lope, se sitúa en el ámbito de la economía y la empresa. El título relaciona el éxito editorial con la expresión empresa a pulso, por lo que su identificación temática se vincula con la actividad empresarial y editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pack avanzado éxito editorial - empresa a pulso, de Juan Manuel Delgado Lope, se edita en tapa blanda en Editorial Numancia con 222 páginas. Solo en tapa blanda, queda abierto sobre mesa para consultar y subrayar procesos. Con 222 páginas en castellano, ocupa poco y permite tomar notas de gestión editorial al lado.",
+      "texto": "Editorial Numancia publica Pack avanzado éxito editorial - empresa a pulso en tapa blanda, con 222 páginas en castellano. Esta edición de Juan Manuel Delgado Lope lleva fecha del 24 de octubre de 2026 y reúne el contenido bajo un único título editorial.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
         "formatos_disponibles",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "DISEÑO, INNOVACIÓN Y EMPRESA: La arquitectura del éxito empresarial, de Lluís Sáiz, Artur Ortiz, Alejandro Mora, Rodolfo Pérez-Martos, Juan Guaita, Miquel Àngel Julià Hierro y Andrea Garrido Espinosa, comparte con Pack avanzado éxito editorial - empresa a pulso el interés por el éxito empresarial. El primero lo relaciona con el diseño y la innovación; Juan Manuel Delgado Lope lo vincula expresamente con el ámbito editorial y la idea de construir una empresa a pulso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419555571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9cc1b006fa55724",
-  "origen": "meta-web"
+  "fuente_hash": "fc3b41318b2771ef",
+  "origen": "copilot-web"
 }

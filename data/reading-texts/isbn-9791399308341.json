@@ -1,28 +1,46 @@
 {
   "id": "isbn-9791399308341",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el cine español, la representación de la maternidad y la historia cultural del tardofranquismo y la Transición democrática. Su enfoque político, social y cultural se aleja tanto de la narrativa de ficción como de las guías prácticas sobre maternidad.",
+      "texto": "Christophe Rabiet interesa a quien estudia cómo el cine español representó a las madres bajo el tardofranquismo. Su análisis continúa hasta la Transición democrática y atiende al contexto político y social.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Representación de la maternidad y contexto político, social y cultural de España se relacionan en el análisis. El corpus queda limitado al cine metafórico del Tardofranquismo y la Transición Democrática.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 152 páginas y permite abordar el estudio en sesiones de lectura relativamente breves. El formato físico facilita marcar pasajes y recuperar observaciones sobre el contexto histórico y cinematográfico.",
+      "texto": "Ápeiron Ediciones publica 152 páginas en tapa blanda. No hay otra presentación recogida para el trabajo de Christophe Rabiet.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La representación del flamenco en el cine musical español: de Embrujo a la Trilogía Flamenca de Carlos Saura comparte el estudio de una representación en el cine español. Aquí el objeto es la maternidad durante el tardofranquismo y la Transición democrática.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399308938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26238335bf28f75e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bf964b5117942fd6",
+  "origen": "meta-web"
 }

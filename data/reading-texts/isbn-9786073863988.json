@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El fútbol y los relatos vinculados a este deporte son el punto de partida de ¡Bendito futbol! / Blessed Soccer!, de Fernando Quirarte. Sus 256 páginas encajan con quien busca una lectura de no ficción relacionada con el ámbito futbolístico y las biografías. Quien prefiera una novela de ficción o una guía de ejercicios deportivos encontrará aquí un enfoque distinto.",
+      "texto": "Fernando Quirarte firma ¡Bendito futbol! / Blessed Soccer!, incluido en biografías y memorias y en tiempo libre. El título bilingüe, en castellano e inglés, pone el futbol en el centro de un relato personal de 256 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 256 páginas de ¡Bendito futbol! / Blessed Soccer! se presentan en tapa blanda, publicada por Penguin Random House Grupo Editorial. Es una edición física que permite consultar el contenido y volver a determinados pasajes sin depender de un dispositivo electrónico. El formato resulta adecuado para quien prefiere conservar sus lecturas deportivas en papel.",
+      "texto": "Penguin Random House Grupo Editorial publicó el 2026-03-24 ¡Bendito futbol! / Blessed Soccer!, de Fernando Quirarte, en tapa blanda y en castellano. Son 256 páginas, con ISBN 9786073863988, para este título bilingüe sobre futbol. Kindle y audiolibro no aparecen entre las opciones, así que la compra se limita a ese impreso.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi vida es el fútbol / Soccer Is My Life, de Raúl Orvañanos, también usa título bilingüe y une vida y fútbol. ¡Bendito futbol! / Blessed Soccer! no formula esa unión en primera persona.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073868129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "da274519ec86e21e",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

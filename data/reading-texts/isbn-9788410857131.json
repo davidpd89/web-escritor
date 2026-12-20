@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788410857131",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Menores, jóvenes y adicciones (Gran tratado), de Jose Antonio Garcia Castillo y Francisco L, aborda una materia especializada vinculada a la juventud y las adicciones. Su clasificación en derecho y manuales, junto con sus 1062 páginas, orienta la obra hacia lectores adultos que necesitan profundizar en ese ámbito. No tiene el planteamiento de una lectura infantil sobre prevención de adicciones.",
+      "texto": "Jose Antonio Garcia Castillo y Francisco L firman Menores, jóvenes y adicciones (Gran tratado) en Aranzadi. Sus 1062 páginas separan esta consulta sobre menores, jóvenes y adicciones de una monografía breve. La etiqueta Gran tratado refuerza ese alcance extenso de la materia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 1062 páginas de Menores, jóvenes y adicciones (Gran tratado) se publican en tapa dura. Esta encuadernación resulta práctica para mantener un volumen extenso en una biblioteca de consulta profesional, especialmente cuando se utiliza de forma recurrente. La edición de Aranzadi está escrita en castellano.",
+      "texto": "Aranzadi encuaderna en tapa dura sus 1062 páginas. Menores, jóvenes y adicciones (Gran tratado) no aparece en otro formato disponible.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Práctica del Proceso Penal (Gran tratado) comparte la etiqueta Gran tratado con Menores, jóvenes y adicciones (Gran tratado). La materia cambia: proceso penal frente a menores, jóvenes y adicciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410856516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c40a75ecf196347",
-  "origen": "copilot-web"
+  "fuente_hash": "53776275f3f2f54d",
+  "origen": "meta-web"
 }

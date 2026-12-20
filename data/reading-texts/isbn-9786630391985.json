@@ -1,28 +1,42 @@
 {
   "id": "isbn-9786630391985",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en finanzas y quiere una revisión sintética sobre tecnologías emergentes, impacto y riesgos. No encaja con quien busca una novela ni con quien espera un manual operativo largo de implementación técnica.",
+      "texto": "Nelson William Luque Quispe revisa el impacto, las aplicaciones, las oportunidades y los riesgos de las tecnologías emergentes en las finanzas. Sus 68 páginas lo plantean como una revisión breve sobre ese tema concreto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, y sus 68 páginas lo hacen manejable para consulta rápida en mesa de trabajo. Tecnologías emergentes en las finanzas: Una revisión de su impacto, aplicaciones, oportunidades y riesgos se lee de una sentada y se anota sin peso extra.",
+      "texto": "Tecnologías emergentes en las finanzas se publica con Editorial Academica Espanola en tapa blanda. Son 68 páginas para la revisión de Nelson William Luque Quispe sobre impacto, aplicaciones, oportunidades y riesgos. Su fecha de publicación es 2026-08-25 y el formato registrado es ese impreso.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Economía política: teoría y aplicaciones aborda la economía desde la teoría y sus aplicaciones, según su título. Tecnologías emergentes en las finanzas se centra, en cambio, en tecnologías concretas y en sus oportunidades y riesgos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490452011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3da5e3a2da43cca6",
+  "fuente_hash": "608d8273519f22de",
   "origen": "meta-web"
 }

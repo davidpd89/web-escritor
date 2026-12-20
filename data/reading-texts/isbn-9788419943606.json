@@ -4,33 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la poesía experimental, los juegos lingüísticos y la sátira política. Se aleja de quienes buscan composiciones líricas convencionales o poemas construidos alrededor de sentimientos expresados de forma directa.",
+      "texto": "Decesura: 72 (ποίησις [poíesis]), de Julio Prieto, experimenta con la poesía mediante la recombinación de letras procedentes de un nombre político. El procedimiento elimina verbos, adjetivos, adverbios, artículos y sustantivos comunes para construir nuevas identidades. Su planteamiento corresponde a lectores adultos interesados en poesía experimental, lenguaje y sátira política.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Julio Prieto propone una forma de poesía basada en la recombinación de las letras de un nombre. La construcción de identidades ficticias prescinde de verbos, adjetivos y nombres comunes para explorar las posibilidades expresivas del lenguaje.",
+      "texto": "La permutación de caracteres constituye el procedimiento compositivo de Decesura: 72 (ποίησις [poíesis]). Julio Prieto genera nombres como Pedor Ezschan y Seron Pachezd a partir de las letras de una identidad política. El resultado desplaza la expresión poética hacia la creación de personajes imaginarios mediante combinaciones de nombres propios, sin recurrir a las estructuras gramaticales habituales.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 136 páginas y permite consultar las combinaciones lingüísticas sobre papel. Su extensión facilita volver a determinadas composiciones y comparar los nombres que construye el autor.",
+      "texto": "Decesura: 72 (ποίησις [poíesis]) se publica en tapa blanda bajo el sello de Libros de la Resistencia. El volumen de Julio Prieto tiene 136 páginas en castellano y corresponde al ISBN 9788419943606. El título lo identifica como el número 72 de ποίησις [poíesis] y su publicación está fechada el 10 de noviembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arruma: 71 (ποίησις [poíesis]), de Miguel Ángel Gara, comparte con Decesura: 72 (ποίησις [poíesis]), de Julio Prieto, el interés por alterar las convenciones del lenguaje poético. Arruma: 71 (ποίησις [poíesis]) se relaciona con el neologismo y la discusión sobre la pureza del idioma; Decesura: 72 (ποίησις [poíesis]) utiliza combinaciones de letras para crear nombres y personajes con resonancias políticas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419943569"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9558d36d6ecc6e5e",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

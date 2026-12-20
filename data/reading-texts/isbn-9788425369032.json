@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Emma Ribas encaja con quien busca desarrollo personal y psicología en 320 páginas, con un planteamiento centrado en la consciencia. No encaja con quien busca una novela, porque la editorial lo sitúa en desarrollo personal y psicología.",
+      "texto": "La mente cuántica y la consciencia articulan la propuesta de Emma Ribas en Crecimiento personal. Su subtítulo plantea transformar la realidad desde esa psicología. Autoayuda, ensayo y psicología enmarcan un libro de 320 páginas sobre ese planteamiento.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Grijalbo en castellano del libro de Emma Ribas se ofrece en tapa blanda y en Kindle. En tapa blanda, sus 320 páginas permiten volver a los capítulos y subrayar con el libro abierto. En Kindle, el texto completo cabe en el móvil y se consulta en trayectos o fuera de casa.",
+      "texto": "Con 320 páginas, Grijalbo lo edita en tapa blanda. Kindle completa los formatos disponibles.",
       "evidencias": [
-        "autores",
-        "editorial",
         "numero_paginas",
-        "idioma",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En relación con Frena tu cabeza (Crecimiento personal), de Marina Mammoliti, los dos ponen la mente en primer plano. Ribas la califica de cuántica y la liga a la consciencia; Mammoliti usa el imperativo de frenar la cabeza.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425373053"
       ]
     }
   ],

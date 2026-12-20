@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector de fantasía y aventuras dentro de infantil y juvenil que busca El señor del cormorán, de Iñaki de Pablo, en castellano y tapa blanda de Malas Artes. No encaja con quien busca poesía, arte y diseño o ensayo adulto sin componente fantástico, porque la editorial la incluye en fantasía y consta de 228 páginas.",
+      "texto": "Quienes busquen fantasía y aventuras breves con un protagonista vinculado al cormorán tienen en El señor del cormorán una propuesta de 228 páginas. Iñaki de Pablo lo firma dentro del sello Malas Artes con encuadre infantil y juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda, con 228 páginas en la edición de Malas Artes, cómodo para llevar y para lectura continuada. El señor del cormorán, de Iñaki de Pablo, no consta en esta ficha en tapa dura, Kindle ni audiolibro.",
+      "texto": "Con 228 páginas en castellano y encuadernación flexible, la tirada de Malas Artes para El señor del cormorán se ofrece como única opción registrada en el catálogo. El código ISBN 9791387681586 corresponde a la publicación prevista para 2026-11-01, sin variante en cartoné, audiolibro ni libro electrónico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Academia Unicornio. El templo secreto: Narrativa 1, que abre una serie numerada de fantasía escolar, El señor del cormorán se presenta como un único título en catálogo. Respecto a Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids), cambia el formato de novela gráfica por la narrativa en prosa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408314707",
+        "isbn-9788427223516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c98b9d4210c45825",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Antje Gerstenecker y quiere localizar lugares reales que inspiraron novelas de Jane Austen en una guía de 224 páginas. No encaja con quien busque ficción romántica o biografía extensa, porque el libro es una guía en tapa blanda para preparar visitas.",
+      "texto": "Jane Austen centra esta guía no oficial de Antje Gerstenecker sobre lugares reales que inspiraron sus novelas. Geoplaneta la presenta entre clásicos y tiempo libre, como recorrido por esos lugares.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 224 páginas de Geoplaneta funcionan como guía de bolsillo para llevar en la mochila y anotar. En Kindle, el mismo contenido viaja en el móvil y ocupa menos en la maleta.",
+      "texto": "La guía no oficial de Jane Austen está en tapa blanda y en Kindle. Geoplaneta edita el impreso con 224 páginas en castellano, como viaje por los lugares reales que inspiraron sus novelas. Antje Gerstenecker firma esta guía, sin tapa dura recogida.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La guía no oficial de lugares mágicos para fans de Harry Potter: Un viaje por los escenarios reales de la saga comparte fórmula de guía no oficial y escenarios reales. Cambia el referente: Jane Austen y sus novelas frente a Harry Potter y su saga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408320814"
       ]
     }
   ],

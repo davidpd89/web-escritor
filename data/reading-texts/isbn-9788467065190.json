@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo y política y actualidad interesados en corrección política y posverdad según el título de Darío Villanueva. No encaja con quien busca narrativa o un texto breve, porque son 384 páginas.",
+      "texto": "Darío Villanueva examina corrección política y posverdad en Morderse la lengua: Corrección política y posverdad (Ciencias Humanas y Sociales). Booket lo incluye en ensayo, dentro de Ciencias Humanas y Sociales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda como libro de bolsillo de Booket, con 384 páginas y fecha 2022-03-02. Morderse la lengua: Corrección política y posverdad (Ciencias Humanas y Sociales) en ese formato de Darío Villanueva facilita el transporte diario y el subrayado por capítulos de ensayo.",
+      "texto": "Booket lo edita en libro de bolsillo en tapa blanda con 384 páginas. Es el único formato indicado para Morderse la lengua: Corrección política y posverdad (Ciencias Humanas y Sociales).",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "fecha_publicacion",
         "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mente de los justos: Por qué la política y la religión dividen a la gente sensata (Ciencias Humanas y Sociales), de Jonathan Haidt, comparte colección, pero pregunta por política y religión frente a corrección política y posverdad. La justicia amenazada: Retos del derecho en una sociedad en conflicto (Ciencias Humanas y Sociales), de Manuel Marchena, centra su subtítulo en retos del derecho.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467082012",
+        "isbn-9788423440924"
       ]
     }
   ],

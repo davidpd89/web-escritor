@@ -4,22 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vuelo Del Lugano de Fernando Sarria encaja con lectores de poesía que prefieren un volumen corto, de 94 páginas, firmado por un solo autor. La editorial lo ubica en Poesía, no en narrativa ni en ensayo. No encaja con quien busque novela, crónica de naturaleza extensa o antología coral.",
+      "texto": "Poesía es la clasificación de Vuelo Del Lugano, de Fernando Sarria, publicado por Olifante. Ediciones de Poesia. Sus 94 páginas en castellano forman un poemario breve en torno a la imagen del lugano.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, en edición Tapa blanda (Bunko) de Olifante. Ediciones de Poesia. Con 94 páginas, resulta ligero para lectura en trayectos y para marcar poemas. No hay en este listado alternativa en tapa dura, Kindle o audiolibro.",
+      "texto": "94 páginas en tapa blanda (Bunko) componen Vuelo Del Lugano, de Fernando Sarria. Olifante. Ediciones de Poesia lo publica en castellano como libro de poesía, con publicación editorial el 2026-09-09. Esa tapa blanda (Bunko) es el único formato, con ISBN 9791399217827.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "edicion",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almendro Amargo, de Ángel Guinda, comparte vecindad poética con Vuelo Del Lugano. La diferencia está en la imagen del título: almendro frente a lugano, y en la firma de Fernando Sarria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399002584"
       ]
     }
   ],

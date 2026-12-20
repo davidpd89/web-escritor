@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela breve de Colson Whitehead. Sus 224 páginas dejan fuera a quien prefiera una lectura extensa o un género distinto.",
+      "texto": "Colson Whitehead sitúa Los chicos de la Nickel en la ficción contemporánea de Penguin Bolsillo. Sus 224 páginas dan una novela breve frente a otros títulos extensos de narrativa contemporánea.",
       "evidencias": [
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda corresponde a la edición de Penguin Bolsillo, pensada para llevar y leer en papel. En Kindle, las 224 páginas quedan en el móvil o en el lector electrónico sin cargar el ejemplar.",
+      "texto": "Penguin Bolsillo ofrece tapa blanda y Kindle para Los chicos de la Nickel. El impreso consta de 224 páginas; el Kindle es la alternativa digital consignada.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
+        "titulo",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ferrocarril subterráneo (Best Seller | Ficción) comparte autor, Colson Whitehead, y sello de ficción. La diferencia inmediata está en el título y su referente: Nickel frente a ferrocarril subterráneo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466353410"
       ]
     }
   ],

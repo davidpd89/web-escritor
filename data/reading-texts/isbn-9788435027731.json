@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Henry A. Turner firma A treinta días del poder (Ensayo histórico), con 320 páginas de historia. Quien busque ficción, lectura infantil o un texto muy breve no encontrará aquí ese perfil.",
+      "texto": "Henry A. Turner escribe A treinta días del poder (Ensayo histórico) para lectores de historia en formato de ensayo histórico. El plazo de treinta días del título acota el enfoque temporal anunciado.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Henry A. Turner aparece en Editora y Distribuidora Hispano Americana con A treinta días del poder (Ensayo histórico), en tapa blanda y con 320 páginas. El formato flexible facilita estudiarlo con notas adhesivas, llevarlo a una biblioteca o prestarlo tras la lectura. Quien lo quiera en tapa dura para conservarlo, o en Kindle y audiolibro para desplazamientos, no encuentra esas opciones aquí.",
+      "texto": "320 páginas en tapa blanda forman A treinta días del poder (Ensayo histórico), de Henry A. Turner, en Editora y Distribuidora Hispano Americana, S.a. Es un volumen flexible en castellano, de extensión media-larga, sin alternativa en tapa dura, Kindle o audiolibro entre los formatos disponibles. Quien compare presentaciones debe identificarlo por ese sello completo y por el plazo de treinta días del título.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Waterloo: La historia de cuatro días, tres ejércitos y tres batallas (Ensayo histórico), de Bernard Cornwell, comparte la etiqueta Ensayo histórico con A treinta días del poder (Ensayo histórico). Bernard Cornwell concreta Waterloo y sus batallas, mientras Henry A. Turner anuncia treinta días junto al poder.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788435027755"
       ]
     }
   ],

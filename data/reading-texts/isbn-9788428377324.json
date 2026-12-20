@@ -1,42 +1,43 @@
 {
   "id": "isbn-9788428377324",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a estudiantes y profesionales que necesitan formación básica sobre seguridad laboral en el transporte y el mantenimiento de vehículos. Su especialización sectorial lo hace menos adecuado para quienes buscan contenidos preventivos centrados en otras actividades profesionales.",
+      "texto": "MP1782 identifica el nivel básico de Prevención de riesgos laborales al que pertenece este manual de Javier Rodrigo Agulló. La rama concreta es Mantenimiento de vehículos, dato que lo separa de otras variantes del mismo código.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 150 páginas en tapa blanda permiten utilizar el manual como material de estudio y consulta durante la formación. El soporte impreso facilita marcar conceptos preventivos y añadir anotaciones relacionadas con la actividad profesional.",
+      "texto": "150 páginas componen el volumen de Ediciones Paraninfo en tapa blanda. MP1782 no aparece con Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y nivel formativo con MP 1782. Nivel básico de Prevención de riesgos laborales (Fabricación Mecánica). La diferencia reside en el ámbito profesional: este manual se orienta al transporte y al mantenimiento de vehículos, mientras que el otro se centra en la fabricación mecánica.",
+      "texto": "MP1782. Nivel básico de Prevención de riesgos laborales - Agraria comparte código, nivel y autor, Javier Rodrigo Agulló, pero cambia la rama profesional. MP1782. Nivel básico de Prevención de riesgos laborales - Energía y Agua sigue el mismo patrón y tampoco trata de Mantenimiento de vehículos.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788428377379",
-        "isbn-9788428377355",
-        "isbn-9788428377348",
-        "isbn-9788428377416"
+        "isbn-9788428377409",
+        "isbn-9788428377362",
+        "isbn-9788428377393",
+        "isbn-9788428377386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7baac56fdd1d9d0d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "518e4840d93ac7f5",
+  "origen": "meta-web"
 }

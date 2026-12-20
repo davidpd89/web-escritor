@@ -1,40 +1,43 @@
 {
   "id": "isbn-9798901510421",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes y profesionales interesados en la construcción con madera, especialmente en las estructuras reticuladas aporticadas. Su atención al eucalipto y al secado solar responde a intereses técnicos específicos, alejados de la lectura recreativa o de la decoración doméstica.",
+      "texto": "Paula Peyloubet escribe para quien trabaja construcción en madera con estructura reticulada aporticada. El Tomo 04 se concentra en Eucalipto Grandis-Concordia y en un secadero solar para madera.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 116 páginas en castellano. Su extensión y encuadernación flexible facilitan el transporte entre el aula, el estudio de arquitectura y otros espacios de trabajo donde se necesite consultar el manual.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "autores",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autora y enfoque constructivo con Sistema Constructivo en Madera. Estructura Reticulada Aporticada. Tomo 05: Álamo - Villa Paranacito. Showroom y Viviendas (Colección Manuales Técnicos), centrado en el álamo y las viviendas frente al estudio del eucalipto y el secado solar del presente volumen.",
+      "modulo": "que_formato_elegir",
+      "texto": "Dentro de Colección Manuales Técnicos, Cp67 deja el Tomo 04 en tapa blanda de 116 páginas, fechado el 20 de junio de 2026. Paula Peyloubet trata ahí Eucalipto Grandis-Concordia y el secadero solar para madera, sin otra versión entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sistema Constructivo en Madera. Estructura Reticulada Aporticada. Tomo 05: Álamo - Villa Paranacito. Showroom y Viviendas (Colección Manuales Técnicos) continúa la serie de Paula Peyloubet con álamo. Este Tomo 04 cambia especie y caso: Eucalipto Grandis-Concordia y secadero solar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9798901510438"
+        "isbn-9798901510438",
+        "isbn-9798901510445"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b00f983f07ff4302",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c7b63b760840aed6",
+  "origen": "meta-web"
 }

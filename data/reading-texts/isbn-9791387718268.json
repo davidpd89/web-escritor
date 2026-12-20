@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La carne como alimento es el tema de Toda la carne en el asador: Lo que debes saber si te gusta la carne, de Christoph Drösser. Sus 120 páginas se sitúan en la divulgación científica para público infantil y responden al interés por conocer mejor aquello que se come. No está planteado como una historia de ficción ni como un recetario de cocina.",
+      "texto": "Christoph Drösser firma Toda la carne en el asador: Lo que debes saber si te gusta la carne. Takatuka lo incluye en infantil y lo publica en 120 páginas. La carne es el tema divulgativo concreto, planteado desde el gusto por comerla.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Toda la carne en el asador: Lo que debes saber si te gusta la carne se presenta en tapa dura, con 120 páginas publicadas por Takatuka. El formato rígido favorece su conservación y permite utilizarlo como libro físico de consulta sobre alimentación. Su extensión facilita repartir la lectura en varias sesiones sin tener que manejar un volumen especialmente largo.",
+      "texto": "Toda la carne en el asador: Lo que debes saber si te gusta la carne, de Christoph Drösser, se edita en tapa dura con 120 páginas en castellano. Takatuka no ofrece tapa blanda, Kindle ni audiolibro entre los formatos disponibles. El ISBN es 9791387718268 y la fecha editorial, el 16 de febrero de 2026.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todo lo que debes saber sobre caramelos, helados y golosinas (No ficción), de Mark Traa, comparte la fórmula de explicar un alimento a público infantil. Cambia el alimento: caramelos, helados y golosinas frente a la carne de Christoph Drösser.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387718374"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d58cd521bc319572",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo que prefieren textos breves, de 178 páginas. Quien busque ficción, personajes o una trama encontrará en Notas para p (Ensayo) un planteamiento distinto, propio del ensayo.",
+      "texto": "Alberto Ciscar presenta Notas para p (Ensayo) como ensayo, ya desde el paréntesis del título. Quien lee ensayo breve en castellano tiene aquí una obra de Ediciones Carena.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Ediciones Carena, publicada el 15 de abril de 2026, conviene si se va a subrayar, doblar esquinas o prestar Notas para p (Ensayo) tras leer sus 178 páginas. El Kindle conviene para leerlo a ratos fuera de casa, ajustar la letra y llevarlo junto a otros ensayos sin sumar peso; a cambio, las anotaciones quedan dentro del lector o del móvil y no en el ejemplar que se regala o se deja en la estantería.",
+      "texto": "178 páginas componen la tapa blanda de Ediciones Carena para Notas para p (Ensayo). Kindle es la segunda vía disponible, mientras que no constan tapa dura ni audiolibro. El ISBN 9791387623494 corresponde a la edición impresa en castellano de Alberto Ciscar.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "isbn13",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un viaje a todos los viajes (Ensayo), de Santiago Tejedor, comparte la marca de ensayo en el título. Notas para p (Ensayo) se separa por su título de notas y por la autoría de Alberto Ciscar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387623517"
       ]
     }
   ],

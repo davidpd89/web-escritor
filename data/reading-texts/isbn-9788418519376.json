@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vortex: la espiral del silencio encaja con lectores que buscan misterio dentro de la narrativa contemporánea. Sus 362 páginas ofrecen una lectura de extensión media, menos ajustada a quienes prefieren resolver enigmas breves o leer historias independientes en sesiones cortas.",
+      "texto": "Richard Bueno Hudson firma Vortex: la espiral del silencio, incluido por Editorial SG en misterio y narrativa contemporánea. La espiral del silencio del subtítulo marca el eje que anuncia el título.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vortex: la espiral del silencio se presenta en tapa blanda, con 362 páginas en castellano. La cubierta flexible facilita su transporte y el ejemplar físico permite señalar pasajes o volver a páginas anteriores durante la lectura del misterio.",
+      "texto": "Editorial SG concentra Vortex: la espiral del silencio en un tomo de 362 páginas con cubierta blanda. Al no figurar otra versión entre los formatos disponibles, quien busque Kindle o audiolibro no encontrará esa alternativa para el título de Richard Bueno Hudson.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El juego del silencio (Roja y negra) comparte el silencio como palabra central, pero lo plantea como juego frente a la espiral de Vortex: la espiral del silencio. Resolvemos asesinatos nombra asesinatos en el título, un foco distinto del silencio que destaca Richard Bueno Hudson.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387740856",
+        "isbn-9788408300496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "babca2fbd17aa29c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

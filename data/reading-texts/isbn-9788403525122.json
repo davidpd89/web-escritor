@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano No todo es urgente: Cómo recuperar tu vida cuando el trabajo la invade por completo (Divulgación) de Guy Winch, dentro de Desarrollo personal y Psicología. No encaja con quien espera ficción o un tratado académico. Son 256 páginas pensadas para lectura aplicada, con pausas.",
+      "texto": "Recuperar el equilibrio entre trabajo y vida personal es el objetivo de No todo es urgente: Cómo recuperar tu vida cuando el trabajo la invade por completo (Divulgación), de Guy Winch. Su enfoque combina psicología y desarrollo personal para tratar la invasión del tiempo privado por las obligaciones laborales.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para No todo es urgente: Cómo recuperar tu vida cuando el trabajo la invade por completo (Divulgación) consta Tapa blanda, con 256 páginas en Tapa blanda · Aguilar. Esa edición de Aguilar en tapa blanda pesa poco, se abre bien en trayectos y deja subrayar y doblar esquina sin miedo al lomo.",
+      "texto": "No todo es urgente: Cómo recuperar tu vida cuando el trabajo la invade por completo (Divulgación) se publica en tapa blanda, con 256 páginas. Aguilar firma esta edición en castellano, fechada el 17 de septiembre de 2026 e identificada con el ISBN 9788403525122.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No todo es urgente / Mind Over Grind: How to Break Free When Work Hijacks Your Life, de Guy Winch Ph.D., comparte con No todo es urgente el problema de la invasión de la vida personal por el trabajo. La diferencia identificable está en la presentación: el título afín incorpora la denominación inglesa Mind Over Grind, mientras que la edición de Aguilar de Guy Winch utiliza el subtítulo Cómo recuperar tu vida cuando el trabajo la invade por completo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073875882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c44c6011f1cd98d8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

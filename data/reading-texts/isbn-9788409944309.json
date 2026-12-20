@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias y lectores infantiles que buscan un relato breve con fantasía en torno al uso de pantallas, menos indicado para adultos que esperen una novela extensa. Leo y el Reino Sin Tiempo: Un cuento infantil sobre las pantallas, de Matías Núñez, ocupa 61 páginas. Quienes prefieran obras técnicas o de investigación no encontrarán aquí ese formato.",
+      "texto": "Leo y el Reino Sin Tiempo: Un cuento infantil sobre las pantallas une a Leo, un reino sin tiempo y el tema de las pantallas. Matías Núñez lo cuenta en 61 páginas. La editorial lo vincula además a familia y crianza y a fantasía.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 61 páginas facilitan una lectura compartida en voz alta o un regalo sencillo de Krearte. Kindle resulta práctico para tener Leo y el Reino Sin Tiempo: Un cuento infantil sobre las pantallas a mano en viajes cortos desde el móvil.",
+      "texto": "Krearte combina tapa blanda de 61 páginas con Kindle. Son las dos vías para este cuento de Leo.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El castillo fantasma: Cuento infantil sobre valentía, identidad y memoria trata valentía, identidad y memoria. Leo y el Reino Sin Tiempo se diferencia por poner las pantallas en el subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399091823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e913e07b594fbdb",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

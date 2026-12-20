@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos en castellano y textos breves de una sola sentada. ¿Qué tan corto puede ser un para siempre?, de Camila Alejandra Vera Chiluiza, consta de 136 páginas en tapa blanda, así que no encaja si se quiere novela larga o un género fuera de relatos.",
+      "texto": "Camila Alejandra Vera Chiluiza pregunta ¿Qué tan corto puede ser un para siempre? en un libro de relatos. Las 136 páginas reparten la lectura en piezas breves, no en una novela continua.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 136 páginas de Lulu.com que se leen y transportan con facilidad. Es la opción en papel para quien quiere marcar páginas sin depender de dispositivo.",
+      "texto": "136 páginas en castellano componen el volumen flexible de Lulu.com fechado el 23 de junio de 2021. Camila Alejandra Vera Chiluiza firma ¿Qué tan corto puede ser un para siempre?, clasificado en relatos. No figuran Kindle ni cubierta rígida para el ISBN 9781008947580, así que solo cabe el ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "autores",
+        "titulo",
+        "categorias",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Allende lo breve, de Alberto Benito Fernández, comparte la idea de brevedad que sugiere ¿Qué tan corto puede ser un para siempre?. El libro de Camila Alejandra Vera Chiluiza se clasifica en relatos y formula esa brevedad como pregunta sobre un para siempre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387720186"
       ]
     }
   ],

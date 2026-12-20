@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788411004824",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que se reconocen en el camuflaje en autismo, altas capacidades y TDAH, o que conviven con personas que lo practican. No encaja con quien busque un manual clínico ni con quien quiera un libro centrado solo en la infancia.",
+      "texto": "Camuflaje en autismo, altas capacidades y TDAH es el centro de Pues no se te nota, de Bea Sánchez. Quien busca divulgación sobre ese camuflaje encuentra aquí el tema nombrado desde el subtítulo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 464 páginas sirven para una lectura pausada y para volver a pasajes sobre el camuflaje en autismo, altas capacidades y TDAH. En Kindle, ese mismo texto se lleva entero en el móvil y facilita subrayar y buscar un tema concreto.",
+      "texto": "Ediciones Península publica el 15 de abril de 2026 Pues no se te nota, de Bea Sánchez, con ISBN 9788411004824 y 464 páginas en tapa blanda. Kindle acompaña a esa edición en castellano sobre camuflaje en autismo, altas capacidades y TDAH. Audiolibro no aparece listado.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "isbn13",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Así que era eso: soy neurodivergente: Todo sobre Autismo, Altas Capacidades y (T)DAH (No ficción crossover) comparte autismo, altas capacidades y TDAH con Pues no se te nota. La diferencia está en el foco: Bea Sánchez pone el camuflaje en primer plano, mientras Jimena González formula un descubrimiento personal en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427254602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "893fb2e33824ebff",
+  "fuente_hash": "1cf5ffb6b2981a76",
   "origen": "meta-web"
 }

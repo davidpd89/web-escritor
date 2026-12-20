@@ -1,27 +1,43 @@
 {
   "id": "isbn-9789507548062",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en educación y terapia y busca experiencias centradas en la infancia, como plantea Experiencias de placer en la infancia en educación y terapia; su encuadre en Manuales y formación lo aleja de la ficción. No encaja con quien espera una novela juvenil con trama y personajes.",
+      "texto": "Experiencias de placer en la infancia en educación y terapia reúne a Francis Rosemberg, Liliana Gruss y Raquel Fransolini. La doble mirada de educación y terapia marca a quién sirve: profesionales que trabajan con infancia desde esos dos campos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 160 páginas según la edición de Libros Indie, se maneja con facilidad en aula y consulta y permite subrayar y marcar ejercicios. Al ser el único formato disponible, concentra todo el contenido sin repartirlo entre soportes.",
+      "texto": "160 páginas en tapa blanda reúnen el trabajo de Francis Rosemberg, Liliana Gruss y Raquel Fransolini sobre infancia, educación y terapia. Libros Indie lo publica en castellano con fecha 2026-10-21, clasificado en Manuales y formación. No consta Kindle ni audiolibro entre los formatos disponibles para Experiencias de placer en la infancia en educación y terapia.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Experimentar para crecer: favoreciendo el desarrollo integral en la infancia a través de la neuroestimulación (Márgenes) también trata la infancia, pero desde la neuroestimulación. Experiencias de placer en la infancia en educación y terapia pone el centro en el placer y en el cruce entre educación y terapia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370384906"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71867b2a17cd9c02",
+  "fuente_hash": "70dffd8748bee4e1",
   "origen": "meta-web"
 }

@@ -4,32 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novelas sobre fortunas familiares, corrupción empresarial y conflictos de conciencia. Quienes prefieren historias románticas centradas en relaciones saludables encontrarán aquí vínculos afectivos deteriorados y decisiones condicionadas por intereses económicos.",
+      "texto": "El dilema moral de Alonso Vega tras la muerte de su padre conecta con lectores de dramas corporativos y familiares. Entre una OPA hostil, pesquisas de la UCO y vínculos afectivos deteriorados, la novela exige interés por el poder económico y sus grietas íntimas.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela contemporánea de conflicto moral con elementos de intriga empresarial. La investigación de irregularidades económicas y la amenaza sobre el patrimonio familiar introducen tensión, mientras las relaciones personales del protagonista permiten examinar las consecuencias íntimas del abuso de poder.",
+      "texto": "Miseria (Conrad) cruza narrativa contemporánea, corrupción empresarial y tensiones sucesorias alrededor del grupo PUENTIA. María Zabay articula el conflicto en torno a una patente robada y a la redención pendiente frente a una familia arruinada.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 264 páginas, una extensión intermedia para una novela que combina conflictos familiares e intriga económica. El formato permite repartir la lectura en varias sesiones y recuperar pasajes anteriores para seguir las conexiones entre personajes y negocios.",
+      "texto": "Editorial Berenice edita este título en tapa blanda de 264 páginas y también lo pone a disposición en Kindle. No figura audiolibro entre las opciones de esta publicación fechada el 2026-10-27.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los regresos de María, de Carmina Roura Dalmau, coincide con Miseria (Conrad) en el peso de la memoria familiar y el desplazamiento, pero carece del pulso corporativo y judicial de PUENTIA. Frente a Cecilia (Clásicos), de Frances Burney, el legado y la herencia operan aquí bajo sospecha financiera y presión mediática.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410481602",
+        "isbn-9791388445729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39abdcc735e88455",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b6b8ee02da5f0f08",
+  "origen": "gemini-web"
 }

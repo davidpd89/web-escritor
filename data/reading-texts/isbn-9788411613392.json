@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y juveniles que leen cómic de fantasía y aventuras. El título lo identifica como el n.º 01, así que conviene empezar por este volumen y no buscar una novela solo en texto.",
+      "texto": "Christopher Lincoln abre con La bibliotecaria nocturna nº 01: 1 (Cómic infantil juvenil), identificado por el título como el n.º 01. Público infantil y juvenil, fantasía y aventuras se juntan en un cómic de 256 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y suma 256 páginas. Para un cómic infantil juvenil, ese grosor da lectura para varias sesiones y la cubierta flexible facilita llevarlo en la mochila.",
+      "texto": "Planeta Cómic edita La bibliotecaria nocturna nº 01: 1 (Cómic infantil juvenil) en tapa blanda. El volumen suma 256 páginas y no aparece en otro formato disponible.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nadie regresa del bosque encantado (Cómic infantil juvenil), de Robin Robinson, coincide en cómic infantil juvenil con La bibliotecaria nocturna nº 01: 1 (Cómic infantil juvenil). Cambia el escenario del título, de una bibliotecaria nocturna a un bosque encantado del que nadie regresa.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411408554"
       ]
     }
   ],

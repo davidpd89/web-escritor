@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con alumnado de Grade 4 que usa Eureka Math en castellano y necesita el libro de los Modules 3 & 4. Sus 328 páginas se trabajan en la parte central del curso. Quien busque un libro de lectura o un cuento encontrará otro tipo de obra.",
+      "texto": "Grade 4 llega a Modules 3 & 4 en Student Edition Book #2, después del Book #1 de Modules 1 & 2. Spanish - Eureka Math - Grade 4 Student Edition Book #2 (Modules 3 & 4), de Great Minds, está en castellano. Sus 328 páginas corresponden a ese tramo intermedio del curso.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 328 páginas y para el trabajo escolar continuado. La edición de Great Minds en castellano está pensada para el uso en clase. Al ser el único formato, la elección es esa edición en papel.",
+      "texto": "328 páginas contiene el Book #2 de Grade 4, en tapa blanda. La presentación de Great Minds data del 2021-03-15.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Spanish - Eureka Math - Grade 3 Student Edition Book #3 (Modules 4 & 5) pertenece al curso anterior y a un volumen posterior. Spanish - Eureka Math - Grade 2 Student Edition Book #3 (Modules 5 & 6) también queda por debajo de Grade 4.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781683862055",
+        "isbn-9781683862109"
       ]
     }
   ],

@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un verano para morir combina romance, misterio y aventuras en una novela juvenil de 343 páginas. La obra de Roscoe encaja con lectores que buscan relaciones sentimentales acompañadas de intriga. Su mezcla de géneros la diferencia de las historias exclusivamente románticas y de los misterios sin componente sentimental.",
+      "texto": "Un verano para morir, de P. C. Roscoe, junta romance, misterio y novela juvenil según su clasificación editorial. Quien lee juvenil con tensión romántica y misterio encuentra esa mezcla ya anunciada en el título veraniego.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un verano para morir está disponible en tapa blanda, con 343 páginas y edición de Shh!. El formato físico permite leer la novela sin dispositivos y conservarla como ejemplar de biblioteca o regalarla. La extensión corresponde a una novela de varios cientos de páginas, por lo que conviene tener en cuenta su tamaño frente a libros más breves.",
+      "texto": "Shh! lo edita únicamente en tapa blanda, con 343 páginas. Un verano para morir no figura en Kindle ni en audiolibro, así que la lectura es en papel.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover) anuncia misterio romántico y páginas selladas; Un verano para morir anuncia un verano y morir. Ambos cruzan romance y misterio, con un recurso físico en uno y una estación en el otro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788427255876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aed9f0abbd32152d",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

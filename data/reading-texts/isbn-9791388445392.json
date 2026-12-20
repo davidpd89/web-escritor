@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de divulgación científica que quieran una aproximación en castellano a través de una piedra, firmada por Pedro González Lejarriaga. No es un manual de geología ni una novela; son 336 páginas publicadas por Exlibric.",
+      "texto": "Pedro González Lejarriaga convierte una piedra en hilo para recorrer el tiempo. Exlibric lo ubica en divulgación científica y le da 336 páginas. Quien busque ciencia narrada desde un objeto concreto encuentra aquí ese punto de partida literal.",
       "evidencias": [
-        "categorias",
-        "titulo",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "titulo",
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 336 páginas editadas por Exlibric. Ese formato sostiene bien las 336 páginas para lectura continuada y para consulta en mesa.",
+      "texto": "Pedro González Lejarriaga publica Viaje en el tiempo a través de una piedra solo en tapa blanda con Exlibric. Son 336 páginas en castellano, código 9791388445392 y fecha 2026-09-21. No consta Kindle para esta divulgación científica construida alrededor de una piedra.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El observador y la reflexión de la luz, de Pedro Geldart, comparte el enfoque divulgativo sobre un fenómeno concreto. Pedro González Lejarriaga parte de una piedra; Geldart, de la luz.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781998321605"
       ]
     }
   ],

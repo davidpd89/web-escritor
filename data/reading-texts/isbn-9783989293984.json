@@ -1,30 +1,46 @@
 {
   "id": "isbn-9783989293984",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien empieza con Aprende Java desde cero hasta avanzado - El libro completo de la programacion Java para principiantes: Con ejercicios prácticos y contenido bonus, de Xavier Reyes Ochoa, y quiere un manual de 320 páginas con ejercicios. No encaja con quien busca narrativa o ensayo y no necesita un texto de Manuales y formación.",
+      "texto": "Principiantes en Java que quieren llegar hasta un nivel avanzado son el destinatario declarado por Xavier Reyes Ochoa. El recorrido parte desde cero, según anuncia el título completo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Ejercicios prácticos y contenido bonus acompañan al temario completo de programacion Java. Esa combinación marca el uso del manual: avanzar desde cero hasta avanzado practicando, no solo leyendo teoría.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, el libro de Xavier Reyes Ochoa ofrece 320 páginas para tener a mano, hacer anotaciones y consultar los ejercicios. En Kindle, ese mismo contenido se lleva entero en el móvil y permite buscar términos de código sin cargar peso.",
+      "texto": "Book Shelter Gmbh edita 320 páginas en tapa blanda, con alternativa en Kindle. Los ejercicios prácticos y el contenido bonus forman parte de la propuesta en cualquiera de los dos formatos citados.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carpintería de PVC: Con ejercicios prácticos resueltos (SIN COLECCION) comparte el recurso de ejercicios prácticos, pero aplicados a la carpintería de PVC. Aquí los ejercicios sirven para aprender Java desde cero hasta avanzado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412643350"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bfe5fa0404c62ff",
+  "fuente_hash": "e41eaccfae5c9310",
   "origen": "meta-web"
 }

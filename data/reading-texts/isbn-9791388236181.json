@@ -4,45 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poeta en Nueva York- 2026 reúne poesía de Federico García Lorca con introducción y notas de Andrew A. Anderson. Quien prefiere leer los poemas sin aparato crítico encontrará aquí un volumen de 320 páginas con ese acompañamiento.",
+      "texto": "Poeta en Nueva York se presenta en esta publicación como una obra poética acompañada de introducción y notas. La intervención de Andrew A. Anderson permite abordar el texto de Federico García Lorca mediante una edición que incorpora materiales explicativos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Galaxia Gutenberg presenta esta como Primera edición del original, con introducción y notas de Andrew A. Anderson. Esos dos datos distinguen el volumen de otras presentaciones de Poeta en Nueva York- 2026.",
+      "texto": "La introducción y las notas de Andrew A. Anderson distinguen esta publicación de Poeta en Nueva York, identificada en el título como primera edición del original. Galaxia Gutenberg la publica en castellano el 23 de septiembre de 2026, con el ISBN 9791388236181.",
       "evidencias": [
         "titulo",
-        "editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "320 páginas en tapa blanda permiten consultar poemas y notas en papel sin el peso de un volumen mayor. Este catálogo no ofrece Kindle ni audiolibro para esta edición.",
+      "texto": "Las 320 páginas de Poeta en Nueva York- 2026 se presentan en tapa blanda. Galaxia Gutenberg publica esta edición de Federico García Lorca en castellano, con encuadernación flexible y los materiales de Andrew A. Anderson anunciados en el título.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "edicion",
+        "editorial",
+        "autores",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Llanto por Ignacio Sánchez Mejías (edición glosada): 47 también es de Federico García Lorca y anuncia una edición glosada. Poeta en Nueva York- 2026 se diferencia por su introducción y notas de Andrew A. Anderson y por presentarse como primera edición del original.",
+      "texto": "Poesía completa (Obras Completas) comparte con Poeta en Nueva York- 2026 la autoría de Federico García Lorca y el interés por su producción poética. La diferencia está en el alcance: Poesía completa reúne la obra poética del autor, mientras que la publicación de Galaxia Gutenberg se concentra en Poeta en Nueva York y añade una introducción y notas de Andrew A. Anderson.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788419188632"
+        "isbn-9791388236099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e0b62e4f127c0f38",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

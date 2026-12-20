@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien entrena y quiere una agenda para registrarlo, como anuncia Agenda para entrenar: Go to the gym. No encaja con quien busca leer una historia, porque Diana Soto firma 54 páginas de agenda.",
+      "texto": "Agenda para entrenar: Go to the gym, de Diana Soto, se anuncia como agenda para entrenar. Diana Soto Arellano la incluye en salud y tiempo libre, con el gimnasio en el subtítulo en inglés.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Diana Soto Arellano, en castellano y con 54 páginas de Diana Soto como agenda para entrenar. El papel es el uso principal: escribir entrenamientos a mano, tachar o completar registros y llevarla en la bolsa del gimnasio sin depender del móvil. Con 54 páginas conviene pensar cuánto se anota por sesión, porque el espacio total es limitado.",
+      "texto": "54 páginas en castellano componen Agenda para entrenar: Go to the gym, de Diana Soto. Diana Soto Arellano la publicó el 29 de agosto de 2024 únicamente en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi súper agenda kawaii 2027 (Papeleria creativa) también es una agenda, pero se presenta como kawaii y de papelería creativa. 50 viajes en bicicleta por españa propone viajes en bicicleta, mientras Agenda para entrenar: Go to the gym se orienta al entrenamiento.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791039583442",
+        "isbn-9788409893836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2364c9303869fb10",
+  "fuente_hash": "a3927139c93d1034",
   "origen": "meta-web"
 }

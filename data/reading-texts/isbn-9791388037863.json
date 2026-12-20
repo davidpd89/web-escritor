@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Joaquín Cotán Pérez combina misterio y narrativa juvenil en Las letras de Björn Valberg, de 194 páginas. Quien busque fantasía o una novela adulta extensa no tiene aquí ese registro.",
+      "texto": "Björn Valberg da título a esta novela juvenil de misterio de Joaquín Cotán Pérez, con 194 páginas. Encaja en lector juvenil que sigue intriga sin pasar a una novela adulta extensa.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "194 páginas de misterio juvenil caben bien en la mochila en Tapa blanda, formato de Las letras de Björn Valberg pensado para leer y prestar el ejemplar. Kindle elimina ese volumen y permite seguir la lectura en el móvil en trayectos cortos, aunque se pierde el objeto impreso de Editorial Samarcanda.",
+      "texto": "Editorial Samarcanda lo publica en tapa blanda y Kindle. Las letras de Björn Valberg tiene 194 páginas en su edición impresa en castellano.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "categorias",
+        "edicion",
         "formatos_disponibles",
-        "edicion"
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La chica invisible, de Blue Jeans, comparte intriga juvenil con otro autor de referencia del género. El campamento (Bestseller), de Blue Jeans, cambia el escenario a un campamento frente a las letras de Björn Valberg.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408254966",
+        "isbn-9788408184782"
       ]
     }
   ],

@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de narrativa contemporánea interesados en la figura que da título a Pigafetta: 48 (Narrativa), de Luís Cardoso de Noronha. No encaja con quien busca una lectura infantil o un texto breve de consulta.",
+      "texto": "Pigafetta da nombre a la novela de Luís Cardoso de Noronha que Armaenia Editorial sitúa en narrativa contemporánea. El título lo identifica como el n.º 48 de Narrativa y su extensión es de 242 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Armaenia Editorial es en tapa blanda y reúne 242 páginas de Pigafetta: 48 (Narrativa), de Luís Cardoso de Noronha. La cubierta flexible facilita llevar la novela a diario y leerla con una mano en trayectos, frente a una tapa dura más pesada. Para subrayar mucho o prestarla varias veces, conviene asumir que las esquinas se marcarán antes.",
+      "texto": "242 páginas en tapa blanda forman el n.º 48 de Narrativa publicado por Armaenia Editorial el 2025-04-30. Pigafetta: 48 (Narrativa) se ofrece en castellano, sin otro formato entre los disponibles.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La aldea escondida: 49 (Narrativa) sigue en numeración a Pigafetta: 48 (Narrativa) dentro de la misma colección. Se diferencian en el referente del título: una aldea escondida frente a Pigafetta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418994494"
       ]
     }
   ],

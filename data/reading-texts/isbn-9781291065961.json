@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Delamalaz, de Nuria Garcia Cuevas, se presenta como una obra vinculada a las biografías y memorias, por lo que su orientación editorial apunta a lectores interesados en relatos de carácter personal. Sus 206 páginas ofrecen una extensión mayor que la de una publicación breve, aunque el título no delimita por sí mismo una trayectoria vital concreta.",
+      "texto": "Delamalaz, de Nuria Garcia Cuevas, se sitúa en biografías y memorias y suma 206 páginas en castellano. Lulu.com lo publicó el 8 de septiembre de 2012, con un título de una sola palabra y sin subtítulo que acote persona, época o lugar.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Delamalaz cuenta con una edición de 206 páginas en tapa blanda publicada por Lulu.com. El libro de Nuria Garcia Cuevas está en castellano y se identifica con el ISBN 9781291065961.",
+      "texto": "Delamalaz, de Nuria Garcia Cuevas, se vende en la tapa blanda de Lulu.com con 206 páginas en castellano e ISBN 9781291065961. La fecha editorial recogida es el 8 de septiembre de 2012. Esa presentación impresa es la que corresponde a este título clasificado en Biografías y memorias.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
         "editorial",
-        "autores",
+        "numero_paginas",
         "idioma",
-        "isbn13"
+        "isbn13",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carolina: Crónica de la mejor deportista española de todos los tiempos, de Tomás García Serrano, es una referencia cercana a Delamalaz por su presencia en el catálogo de lecturas relacionadas con biografías y memorias. La primera identifica expresamente a Carolina y su trayectoria deportiva, mientras que Delamalaz presenta un título sin referencia explícita a una persona o actividad concreta.",
+      "texto": "Ahora Inmigrante La Llegada anuncia en su título una llegada migrante, un eje distinto al de Delamalaz. Carolina: Crónica de la mejor deportista española de todos los tiempos se presenta como crónica deportiva, mientras Delamalaz no lleva subtítulo temático.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9781300208983",
         "isbn-9791399248586"
       ]
     }
@@ -42,5 +48,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "8298b679abd6edc5",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

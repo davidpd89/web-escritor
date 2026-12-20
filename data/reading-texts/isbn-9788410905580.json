@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "766 páginas de fantasía y aventuras trae ALEMENTUM, Libro segundo, La Caída: 2, de Jordi Trenzano Bardisa. El título lo identifica como el n.º 2, así que quien busque un libro autoconclusivo entra a mitad de serie.",
+      "texto": "ALEMENTUM continúa con Libro segundo, La Caída, de Jordi Trenzano Bardisa. El título lo identifica como el n.º 2, dentro de la fantasía y las aventuras. Sus 766 páginas exigen haber situado antes el inicio de ALEMENTUM para seguir la caída anunciada.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "766 páginas de ALEMENTUM, Libro segundo, La Caída: 2, de Jordi Trenzano Bardisa, vienen en tapa blanda de Editorial Letra Minúscula. Sin tapa dura ni Kindle, es un tomo para apoyar en las piernas o en una mesa y avanzar por sesiones; en mochila ocupa y pesa como dos novelas corrientes.",
+      "texto": "766 páginas componen ALEMENTUM, Libro segundo, La Caída: 2 en tapa blanda. Editorial Letra Minúscula publica a Jordi Trenzano Bardisa en castellano, con ISBN 9788410905580. La fecha editorial es el 18 de febrero de 2026 y esa es la única presentación disponible.",
       "evidencias": [
         "numero_paginas",
         "titulo",
-        "autores",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los torneos del destino: El ópalo de fuego, de Juanma Giménez Cabello, anuncia torneos y un ópalo, frente a la caída que nombra Jordi Trenzano Bardisa. Sombra de Eternidad: Reinicio del mundo I, de Víctor Daniel Montenegro, plantea un reinicio del mundo desde su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410905672",
+        "isbn-9788410903937"
       ]
     }
   ],

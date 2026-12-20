@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791399300604",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una conjetura de brauer: Investigación en álgebra se orienta a lectores con interés académico por las matemáticas. Su objeto de estudio es una conjetura algebraica concreta, por lo que responde a una necesidad especializada antes que a la búsqueda de una introducción general a las matemáticas.",
+      "texto": "Matemáticos, docentes universitarios o investigadores centrados en estructuras algebraicas tienen en el volumen de Gabriel Navarro Ortega un estudio conciso de 44 páginas. La obra se adentra en la conjetura de Brauer con un enfoque especializado, alejado de la divulgación general.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 44 páginas y aborda una investigación algebraica específica. Su reducida extensión facilita el manejo del ejemplar durante el estudio, la anotación de pasajes y la consulta junto a otros materiales matemáticos.",
+      "texto": "El ejemplar de 44 páginas editado en rústica por la institución científica madrileña recoge el contenido en lengua castellana sin variantes electrónicas ni sonoras. Consta como lanzamiento previsto para el 24 de febrero de 2027 bajo el ISBN 9791399300604.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 350 problemas de álgebra lineal: (2ª Edición), de Antonio Valdés Morales, centrada en ejercitación práctica, Una conjetura de brauer: Investigación en álgebra plantea un desarrollo breve de 44 páginas. Con Bioagroquímicos para una agricultura sostenible, de Simón Navarro García, Ginés Navarro García, Gabriel Pérez Lucas comparte el tono técnico especializado, aunque el enfoque aquí es algebraico.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419934543",
+        "isbn-9788410409477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b517c9b4727e3d19",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3daa057f6465dc53",
+  "origen": "gemini-web"
 }

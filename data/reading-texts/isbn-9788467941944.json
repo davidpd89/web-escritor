@@ -1,41 +1,56 @@
 {
   "id": "isbn-9788467941944",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes dibujan manga y quieren trabajar cánones y proporciones con pautas concretas. Sus 176 páginas sirven para practicar por partes, con el cuaderno al lado. No encaja con quien busque un manga para leer ni un libro de historia del arte.",
+      "texto": "Cánones y proporciones del manga centran Técnicas de dibujo manga 2: Cánones y Proporciones (SIN COLECCION) para quienes practican ilustración de este estilo. Hikaru Hayashi firma un volumen técnico de 176 páginas en castellano. Encaja con dibujantes que buscan referencias de medida y construcción anatómica.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Pautas sobre cánones y proporciones estructuran esta segunda entrega publicada por Norma Editorial el 2020-08-28. El ejemplar reúne 176 páginas en castellano dentro de las áreas de arte y diseño y manuales. Sirve como apoyo de consulta para resolver proporciones al dibujar manga.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición de Norma Editorial. Sus 176 páginas se manejan bien abierto sobre la mesa mientras se dibuja. Conviene elegirlo si se quiere el manual físico para consultar y practicar con él.",
+      "texto": "Tapa blanda de Norma Editorial es la única edición registrada para Técnicas de dibujo manga 2: Cánones y Proporciones (SIN COLECCION). Cuenta con 176 páginas en castellano y fecha de publicación del 2020-08-28.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo aparece junto a Figurines de moda: Patrones para ilustración de moda, de F. Volker Feyerabend, pero este libro se centra en el dibujo manga. El afín trabaja patrones para ilustración de moda, mientras Técnicas de dibujo manga 2: Cánones y Proporciones, de Hikaru Hayashi, trabaja proporciones del cuerpo en manga. Quien dibuje manga encontrará aquí las pautas específicas.",
+      "texto": "Figurines de moda: Patrones para ilustración de moda, de F. Volker Feyerabend comparte el trabajo sobre proporciones y patrones gráficos, pero se dirige a la figuración de moda y no al manga. La biblia de la manipulación de tejidos. Técnicas de plisado, fruncido, corte y acolchado, de Floriane Schmitt trata técnicas aplicadas sobre textiles en lugar del dibujo de personajes.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788410650558",
         "isbn-9788425222139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c74d714c1f14a60",
-  "origen": "meta-web"
+  "fuente_hash": "6877998a865ef8fd",
+  "origen": "gemini-web"
 }

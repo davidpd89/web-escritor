@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y romance que aceptan una novela de 656 páginas identificada en el título como la segunda parte. No encaja con quien busque empezar una serie o una lectura corta.",
+      "texto": "Reino de garras (De las cenizas 2) (Ficción crossover) corresponde a lectores juveniles interesados en fantasía con elementos románticos. El título lo identifica como el n.º 2 de De las cenizas, por lo que la numeración importa para situarlo dentro de la serie. Demi Winters firma esta obra vinculada a la fantasía y el romance.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Reino de garras (De las cenizas 2) (Ficción crossover), de Demi Winters, se ofrece en tapa blanda con Molino. Con 656 páginas, la cubierta flexible aligera el tomo, pero su grosor lo hace más cómodo para leer en casa que en transporte. Para llevarlo en la mochila, el espacio que ocupa pesa tanto como el formato.",
+      "texto": "Reino de garras (De las cenizas 2) (Ficción crossover) tiene 656 páginas en tapa blanda. Molino publicó esta edición de Demi Winters en castellano en febrero de 2025, con ISBN 9788427247864. El volumen mantiene en su título la referencia a De las cenizas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hija de la tierra (Historias de Cathalian 1) (Sin límites) comparte con Reino de garras (De las cenizas 2) (Ficción crossover) la presentación de una historia vinculada a una serie de fantasía. Andrea Longarela identifica su obra mediante Historias de Cathalian, mientras que Demi Winters utiliza De las cenizas. Los títulos identifican respectivamente el n.º 1 y el n.º 2, aunque pertenecen a series diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419507402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d09856b9ac39fb02",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

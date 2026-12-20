@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791370621483",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien prepara oposiciones al cuerpo general auxiliar encuentra aquí un paquete orientado a ese proceso. La referencia a comunidad canta en el título delimita el ámbito frente a temarios de otros cuerpos.",
+      "texto": "Paquete oposiciones cuerpo general auxiliar comunidad canta anuncia un paquete de oposiciones para el cuerpo general auxiliar. Editorial MAD lo firma con Varios autores y lo clasifica como manual de formación.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "500 páginas componen el paquete de oposiciones al cuerpo general auxiliar publicado por Editorial MAD el 1 de diciembre de 2026. Se vende en tapa blanda en castellano y no figura una versión en tapa dura, Kindle o audiolibro.",
+      "texto": "500 páginas alcanza el paquete de Editorial MAD en tapa blanda. No hay otro formato registrado para Paquete oposiciones cuerpo general auxiliar comunidad canta.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Temario auxiliar administrativo/a comparte la preparación de oposiciones auxiliares, pero se nombra como temario administrativo. Policia local test del temario comunidad autonoma de Galicia se centra en test de policía local en Galicia, frente al cuerpo general auxiliar de este paquete.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370622633",
+        "isbn-9791370623203"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0c846fcdc03a858",
+  "fuente_hash": "4540f75986169269",
   "origen": "meta-web"
 }

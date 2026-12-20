@@ -1,32 +1,35 @@
 {
   "id": "isbn-9791399336221",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a las necesidades de quienes se forman en las operaciones previas a la atención de clientes en restaurantes. La materia se centra en el equipamiento y la preparación del servicio, no en la elaboración de recetas.",
+      "texto": "Manuel Liberal García desarrolla UF0058 para quien cursa o prepara la unidad sobre dotación básica del restaurante y asistencia en el preservicio. Liberial publica este manual en castellano, con 103 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 103 páginas permite compaginar el estudio teórico con las prácticas de restauración. El ejemplar impreso puede utilizarse para anotar indicaciones sobre el manejo del equipamiento del restaurante y señalar los contenidos relacionados con la preparación previa al servicio. Su extensión facilita transportarlo entre el aula y los espacios de prácticas.",
+      "texto": "103 páginas en tapa blanda componen UF0058. Uso de la dotación básica del restaurante y asistencia en el preservicio. Liberial lo edita en castellano y es la única opción entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su equivalente dirigido al profesorado es Guía del docente UF0058. Uso de la dotación básica del restaurante y asistencia en el preservicio. Los dos libros de Manuel Liberal García comparten materia, pero la guía presenta una orientación docente específica.",
+      "texto": "Guía del docente UF0058. Uso de la dotación básica del restaurante y asistencia en el preservicio comparte código y contenido temático. Este volumen prescinde de la indicación de guía del docente y se presenta directamente como UF0058.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399336238"
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4158f35e57a38fa5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f95de29f9c05097c",
+  "origen": "meta-web"
 }

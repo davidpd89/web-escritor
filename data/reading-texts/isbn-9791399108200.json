@@ -1,29 +1,55 @@
 {
   "id": "isbn-9791399108200",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que practican Mindfulness y buscan un manual centrado en la respiración, como indica Hacia la atención con la respiración: Manual para practicantes serios de Mindfulness.: 1 (Tradición Theravada). No encaja con quien busca una introducción general sin práctica, porque Buddhadasa Bhikkhu lo dirige a practicantes serios.",
+      "texto": "Buddhadasa Bhikkhu firma una guía de práctica respiratoria en 1 (Tradición Theravada) pensada para quienes sostienen una rutina de atención plena. El planteamiento combina reflexión doctrinal y ejercicio metódico, en la línea de tratados contemplativos de largo recorrido. El ejemplar alcanza las 188 páginas en castellano bajo el sello de Ediciones Amara.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ediciones Amara es la opción para quien va a consultar Hacia la atención con la respiración: Manual para practicantes serios de Mindfulness.: 1 (Tradición Theravada) antes o después de practicar, no solo leerlo una vez. Sus 188 páginas dan un volumen manejable para dejarlo junto al cojín, abrirlo por un pasaje concreto de Buddhadasa Bhikkhu y cerrarlo sin ocupar mucho espacio. Al ser flexible, también se transporta mejor que un tomo rígido si la práctica se hace fuera de casa.",
+      "texto": "Ediciones Amara ofrece este manual en tapa blanda, en castellano, con 188 páginas. Solo figura ese soporte en el catálogo, sin edición electrónica ni audiolibro. Quien necesite el ejemplar recurre a esa tirada impresa.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "titulo",
+        "idioma",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Huellas en el polvo: La vida del Buda según las fuentes más antíguas.: 2 (Tradición Theravada), de Shravasti Dhammika, este volumen se centra en el ejercicio respiratorio y no en la biografía fundacional. Con El arte de soltar: Un manual de sabiduría budista para vivir con desapego (Sabiduría Clásica), de Buda, comparte el tono instructivo, pero anclado en la Tradición Theravada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399108217",
+        "isbn-9788410358355"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El trabajo con la atención sostenida mediante la respiración vertebra este manual de 1 (Tradición Theravada). El planteamiento dialoga con religión y espiritualidad, filosofía y ensayo desde una perspectiva práctica. El texto completo suma 188 páginas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f41e34ac6053ce26",
-  "origen": "meta-web"
+  "fuente_hash": "2681951f63c36acf",
+  "origen": "gemini-web"
 }

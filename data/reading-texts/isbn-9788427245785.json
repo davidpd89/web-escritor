@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles aficionados a los cómics humorísticos, los superhéroes y las situaciones absurdas. Sus protagonistas son alimentos antropomorfos que deben resolver una amenaza extraterrestre, lejos de las aventuras realistas o del tratamiento solemne de los héroes.",
+      "texto": "Nachín y Renacho 1 - Mutantes en la ciudad (Ficción Kids), de Jota Jota, es un cómic infantil de aventuras y humor. Nachín y Renacho, dos nachos sin superpoderes, deben salvar Ciudad Nacho de los mutantes.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 176 páginas de cómic ilustrado. La cubierta rígida protege el volumen durante las consultas y relecturas, mientras que el formato físico permite recorrer las ilustraciones directamente sobre el papel.",
+      "texto": "Nachín y Renacho 1 - Mutantes en la ciudad (Ficción Kids), de Jota Jota, llega en Molino en tapa dura. Son 176 páginas de cómic con ilustraciones sobre Nachín, Renacho y Ciudad Nacho. La edición en castellano está fechada el 2027-02-04.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Malicia y Caos 1 - Malos supermalos (Ficción Kids), de Ken Lamug, comparte Ficción Kids y el arranque numerado con Nachín y Renacho 1 - Mutantes en la ciudad (Ficción Kids). Aquí los héroes son nachos en Ciudad Nacho; allí mandan Malicia y Caos.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427223554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "688f002ca5cc8d0a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

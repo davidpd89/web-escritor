@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Matar a Sócrates: El filósofo que desafía la ciudad está pensado para lectores adultos interesados en Sócrates, la filosofía y las relaciones entre pensamiento y vida pública. Gregorio Luri dedica 336 páginas a una obra clasificada editorialmente como filosofía y ensayo. No responde a la búsqueda de una novela de aventuras ni de una introducción general a todas las corrientes filosóficas.",
+      "texto": "Sócrates desafiando a la ciudad es el centro de Matar a Sócrates: El filósofo que desafía la ciudad, de Gregorio Luri. Quien quiere filosofía narrada desde ese conflicto con la ciudad, y no un manual general, parte de ahí.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Matar a Sócrates: El filósofo que desafía la ciudad se publica en tapa blanda y Kindle, con una extensión de 336 páginas. El papel permite mantener el volumen a mano para consultar y releer pasajes durante el estudio de la filosofía. Kindle facilita llevar el texto de Gregorio Luri en un dispositivo de lectura sin transportar el ejemplar físico.",
+      "texto": "336 páginas separan la tapa blanda de Editorial Ariel de su alternativa Kindle para Gregorio Luri. Matar a Sócrates: El filósofo que desafía la ciudad salió en castellano el 15 de abril de 2026, con ISBN 9788434440364. No hay audiolibro para escuchar a Sócrates ni tapa dura entre los formatos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curso de filosofía: De Sócrates a Foucault (Argumentos) recorre de Sócrates a Foucault; Matar a Sócrates: El filósofo que desafía la ciudad se queda en Sócrates y la ciudad. Uno abarca siglos de filosofía y el otro concentra el conflicto en un filósofo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433949370"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0d572fcdffdecb1f",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

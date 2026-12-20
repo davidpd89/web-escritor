@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791370116453",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ciberviolencia de género y el derecho (monografico), de Noelia Igareda González, se orienta a lectores adultos interesados en el tratamiento jurídico de la violencia de género en entornos digitales. Por su temática y sus 188 páginas, responde a una búsqueda de contenido especializado sobre derecho, no a quien busca una novela de ficción o una guía general de crianza.",
+      "texto": "Ciberviolencia de género y derecho se unen en La ciberviolencia de género y el derecho (monografico), de Noelia Igareda González, clasificado en derecho. Son 188 páginas en formato monografico, fechadas el 2026-02-27 en Colex.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 188 páginas se presentan en tapa blanda, publicada por Colex. Es una edición física que permite consultar el contenido jurídico en papel, marcar pasajes y volver a apartados concretos durante el estudio. El formato responde a un uso de lectura y consulta, con el volumen completo reunido en un solo ejemplar.",
+      "texto": "188 páginas en tapa blanda forman el monografico de Noelia Igareda González en Colex, fechado el 2026-02-27. La ciberviolencia de género y el derecho (monografico) no suma Kindle ni audiolibro a ese impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafíos de la seguridad y la criminología en la era global (monografico) comparte el formato monografico y el ámbito jurídico-criminológico. Noelia Igareda González se centra en ciberviolencia de género y derecho; ese otro título se centra en seguridad y criminología en la era global.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370117085"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46fe131f3354531b",
-  "origen": "copilot-web"
+  "fuente_hash": "54491be2b92b36b3",
+  "origen": "meta-web"
 }

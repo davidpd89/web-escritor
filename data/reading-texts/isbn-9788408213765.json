@@ -1,28 +1,56 @@
 {
   "id": "isbn-9788408213765",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara un viaje largo a Indonesia y necesita guía detallada, con 872 páginas para consultar sobre el terreno. No encaja con quien busque novela o relato de viaje breve, porque es una guía de país de Editorial Planeta incluida en viajes.",
+      "texto": "Viajeros que necesiten cobertura amplia sobre Indonesia hallan en Indonesia 5 (Guías de País Lonely Planet) una obra de 872 páginas. El título lo identifica como el n.º 5 de Guías de País Lonely Planet, con Stuart Butler, David Eimer, Ray Bartlett y otros autores. Editorial Planeta publica esta edición en castellano.",
       "evidencias": [
-        "categorias",
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Indonesia como destino nacional vertebra esta guía de Editorial Planeta, registrada el 19 de noviembre de 2019. Sus 872 páginas responden a una consulta detallada bajo el ISBN 9788408213765. El tratamiento se mantiene en castellano dentro de la línea de países.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La tapa blanda, con 872 páginas, sirve como volumen de referencia en mochila; en Kindle permite llevar el contenido en el móvil y buscar dentro del texto.",
+      "texto": "Kindle acompaña a Tapa blanda en los formatos disponibles de Indonesia 5 (Guías de País Lonely Planet). El volumen físico de Editorial Planeta suma 872 páginas, sin mención de tapa dura ni audiolibro. Quien combine lectura en pantalla y papel tiene ambas vías anotadas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Australia 4 (Guías de País Lonely Planet) comparte el formato de guía de país y nombres como Ray Bartlett o Virginia Maxwell, pero desplaza el foco geográfico a otro archipiélago y continente. Costa este de EE UU 3: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet) cambia la escala a una franja regional. La comparación enfrenta coberturas nacionales y regionales dentro del mismo sello.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408222569",
+        "isbn-9788408178965"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "600614404fae6025",
-  "origen": "meta-web"
+  "fuente_hash": "1e0b1ba8ab02e2a0",
+  "origen": "gemini-web"
 }

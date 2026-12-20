@@ -1,27 +1,50 @@
 {
   "id": "isbn-9788411724340",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a responsables de equipos, empresarios y profesionales interesados en mejorar las relaciones laborales sin descuidar el rendimiento económico. Su atención a la confianza, la inclusión y la gestión de errores lo aleja de los tratados centrados exclusivamente en finanzas o contabilidad.",
+      "texto": "El apuro extremo de Softway sirve de base a Mohammad F. Anwar y E. Danna, Frank para orientar a responsables de equipos que buscan pautas prácticas de gestión. El texto propone trabajar inclusión, empatía, vulnerabilidad, confianza, empoderamiento y perdón sin rebajar el nivel exigido.",
       "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Errores reales y decisiones difíciles articulan El amor como estrategia empresarial: Resiliencia, pertenencia y éxito desde una perspectiva práctica. El enfoque vincula el trato a las personas con la resiliencia, el rendimiento y el crecimiento sostenible.",
+      "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 296 páginas sobre liderazgo y transformación empresarial. El formato físico permite subrayar las herramientas de gestión, anotar posibles aplicaciones al propio entorno laboral y recuperar los casos empresariales durante consultas posteriores.",
+      "texto": "Ediciones Obelisco S.l. distribuye El amor como estrategia empresarial: Resiliencia, pertenencia y éxito únicamente en tapa blanda, con 296 páginas. No se consignan ediciones digitales ni en audiolibro para este ISBN.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La exigencia idónea: Separar el Yo Persona del Yo Profesional para dirigir personas, construir equipos y decidir bajo presión coincide en el trabajo sobre equipos y liderazgo, pero separa lo personal de lo profesional donde El amor como estrategia empresarial: Resiliencia, pertenencia y éxito integra la vulnerabilidad. Frente a Incorruptibles: Por qué las buenas empresas desaparecen y las excelentes siguen creciendo, el foco aquí recae en la crisis de Softway.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409949113",
+        "isbn-9788423441204"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2344def11f9b852",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3e1f307c591bbe42",
+  "origen": "gemini-web"
 }

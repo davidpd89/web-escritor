@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788423369799",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una guía de Barcelona relacionada con Carlos Ruiz Zafón. La Barcelona de Carlos Ruiz Zafón. Una guía (Imago Mundi), de Sergi Doria, tiene 264 páginas; no encaja con quien busca una novela.",
+      "texto": "Barcelona a través de Carlos Ruiz Zafón organiza La Barcelona de Carlos Ruiz Zafón. Una guía (Imago Mundi), de Sergi Doria. Ediciones Destino lo clasifica en Viajes, con 264 páginas en castellano. Encaja con quien quiere recorrer Barcelona desde ese referente literario concreto, no desde una guía general de la ciudad.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 264 páginas se conservan como volumen de consulta y regalo. En Kindle, la guía se lleva en el móvil durante el recorrido por Barcelona.",
+      "texto": "Ediciones Destino ofrece La Barcelona de Carlos Ruiz Zafón. Una guía (Imago Mundi), de Sergi Doria, en Tapa dura y Kindle. El impreso suma 264 páginas en castellano, con ISBN 9788423369799. La elección queda entre la Tapa dura de Ediciones Destino y su edición Kindle.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas desde Estambul: 3 (Meridianos), de Lady Mary Wortley Montagu, sitúa el viaje en Estambul y en forma de cartas. Sergi Doria, en cambio, organiza una guía de Barcelona vinculada a Carlos Ruiz Zafón.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399142549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b91292c576fac2b",
+  "fuente_hash": "ebfffa4278d082b9",
   "origen": "meta-web"
 }

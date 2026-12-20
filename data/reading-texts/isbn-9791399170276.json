@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atlas de los espacios mineros de Asturias (EN LA MEMORIA) de Manuel Maurín Álvarez encaja con quien busca un atlas de referencia sobre espacios mineros asturianos en 176 páginas. La editorial lo incluye en Guías y referencia y en ciencia, no en relato de viajes o en novela. No encaja con quien espere memorias personales o ficción ambientada en la mina.",
+      "texto": "Asturias y sus espacios mineros ordenan este atlas de Manuel Maurín Álvarez, incluido en EN LA MEMORIA. Dentro de guías y referencia, sus 176 páginas se concentran en esos espacios mineros asturianos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está registrado solo en Tapa blanda, con 176 páginas de Delallama Editorial. El formato blando facilita consultar mapas y llevarlo en salidas de campo. No figura edición en tapa dura, Kindle o audiolibro.",
+      "texto": "176 páginas en tapa blanda forman Atlas de los espacios mineros de Asturias (EN LA MEMORIA), de Manuel Maurín Álvarez. Delallama Editorial lo publica en castellano como único formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas histórico y geográfico universitario (UNIDAD DIDÁCTICA) comparte la forma de atlas. Este se diferencia por limitarse a los espacios mineros de Asturias y por la autoría de Manuel Maurín Álvarez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436281712"
       ]
     }
   ],

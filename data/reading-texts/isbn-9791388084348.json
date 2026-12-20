@@ -1,39 +1,45 @@
 {
   "id": "isbn-9791388084348",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la doctrina católica dentro de una tormenta geopolítica. Josep Baqués Quesada firma un volumen de 242 páginas; quien no busque religión y política juntas encontrará el tema ajeno.",
+      "texto": "La doctrina católica en plena tormenta geopolítica es el eje de Un mundo en crisis, de Josep Baqués Quesada. Forma parte de Colección Seguridad y Defensa, un dato que orienta su lectura hacia política y religión.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de J.m. Bosch Editor viene en tapa blanda. Con 242 páginas es un formato ligero para subrayar y llevar a una sesión de estudio, menos resistente que una cubierta rígida.",
+      "texto": "Un mundo en crisis: La doctrina católica en plena tormenta geopolítica: 8 (Colección Seguridad y Defensa), de Josep Baqués Quesada, sale en tapa blanda con J.m. Bosch Editor. Son 242 páginas en castellano dentro de Colección Seguridad y Defensa. La edición de 2026 no suma Kindle ni audiolibro a esa tapa blanda.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a FE armada, la: Católicos y violencia política en el siglo XX (Estudios), de Lucia Ceci, por cruzar catolicismo y política. Se distingue porque Un mundo en crisis: La doctrina católica en plena tormenta geopolítica: 8 (Colección Seguridad y Defensa) pone el acento en la geopolítica, según su título.",
+      "texto": "Asalto evangélico. Una religión al servicio del poder: 6 (A fondo), de Alejandro Pérez Polo, pone el acento en lo evangélico y el poder. FE armada, la: Católicos y violencia política en el siglo XX (Estudios), de Lucia Ceci, se sitúa en el siglo XX, mientras Josep Baqués Quesada habla de tormenta geopolítica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788446059202",
         "isbn-9788419892768"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd50f72b56f4305c",
+  "fuente_hash": "9df52fbe19d8fa3c",
   "origen": "meta-web"
 }

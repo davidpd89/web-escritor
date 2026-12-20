@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Judith Kerr cuenta la visita de un tigre a tomar el té en un álbum infantil de 32 páginas. Encaja con peques que escuchan cuentos cortos; quien busque lectura larga para primaria avanzada necesitará más texto.",
+      "texto": "Judith Kerr firma El tigre que vino a tomar el té / The tiger who came to tea (PEQUES), cuento infantil de 32 páginas. El tigre que llega a tomar el té marca la escena que anuncia el título en español e inglés.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "32 páginas en tapa dura de Tutifruti Editorial hacen de El tigre que vino a tomar el té / The tiger who came to tea (PEQUES), de Judith Kerr, un álbum infantil resistente al uso repetido. La cubierta rígida aguanta mejor manos pequeñas, estanterías bajas y lecturas compartidas antes de dormir. Para regalar a peques, ese acabado se conserva mejor que un cuento flexible.",
+      "texto": "32 páginas en tapa dura forman El tigre que vino a tomar el té / The tiger who came to tea (PEQUES), de Judith Kerr, publicado por Tutifruti Editorial el 29 de enero de 2026. Es un álbum infantil breve en castellano y solo figura en tapa dura, sin tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alberto, el pirata tuerto, de Noelia Serón García, también pone un personaje en el título para público infantil. Cuando me dices que no (Salud y bienestar para peques) se aparta al anunciar salud y bienestar para peques.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408313687",
+        "isbn-9791387951559"
       ]
     }
   ],

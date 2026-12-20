@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791388586040",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien empieza en jardinería y necesita Operaciones generales de jardinería-AGAJ004PO, de Ana Galán Sánchez, código AGAJ004PO. No encaja con quien busque narrativa de ocio o jardinería de autor, porque es un manual de operaciones generales.",
+      "texto": "Los contenidos formativos de Operaciones generales de jardinería-AGAJ004PO se orientan a quienes buscan nociones de jardinería bajo el enfoque de Manuales y formación. El manual figura firmado por Ana Galán Sánchez y publicado por Ediciones Playa Blanca el 2026-10-15.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 142 páginas que se consultan en campo sin cargar peso, pensado para Operaciones generales de jardinería-AGAJ004PO. El blando de Ediciones Playa Blanca permite llevarlo al jardín y marcar procedimientos.",
+      "texto": "Esta referencia cuenta con Tapa blanda y reúne 142 páginas en castellano. Ediciones Playa Blanca identifica la edición como Tapa blanda · Ediciones Playa Blanca con ISBN 9791388586040.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "editorial"
+        "idioma",
+        "editorial",
+        "edicion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Orientación y formación a personas migrantes-SSCG0003, de Ana Galán Sánchez: Orientación y formación a personas migrantes-SSCG0003, de Ana Galán Sánchez. comparte autoría y sello editorial, mientras que Cocina de caza, setas y trufas-HOTR0005, de Javier Sainz Sánchez: Cocina de caza, setas y trufas-HOTR0005, de Javier Sainz Sánchez. desplaza el foco hacia recetas culinarias. Entre ambos contrastes, la obra de jardinería mantiene la codificación AGAJ004PO.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388586644",
+        "isbn-9791388586453"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89a2f2007794d8ea",
-  "origen": "meta-web"
+  "fuente_hash": "4b67a7f928c1ad0a",
+  "origen": "gemini-web"
 }

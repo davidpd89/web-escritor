@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para aficionados a las biografías y memorias que busquen una lectura breve de 96 páginas. Quienes esperen una obra extensa o ficción ajena al recuerdo quedarán fuera de su registro.",
+      "texto": "Noventa y seis páginas reúne Onésimo: El penúltimo regate: 06 (Cromos), firmado por Iván Vargas y editado por Altamarea Ediciones. El título lo identifica como el n.º 06 dentro de Cromos, publicado el 2026-09-16.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda concentra las 96 páginas de Altamarea Ediciones en un ejemplar fino, cómodo para llevar encima o leer de una sentada. No figura edición en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Tapa blanda es el único formato de Altamarea Ediciones para Onésimo: El penúltimo regate: 06 (Cromos), con 96 páginas. La edición en castellano figura con fecha de publicación 2026-09-16.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Djalminha: ¡Es de otra galaxia!: 05 (Cromos), de Javier Guillén, coincide en la numeración correlativa de Cromos, mientras que Onésimo: El penúltimo regate: 06 (Cromos) suma 96 páginas. Frente a El doblete: 30 años de emoción colchonera (Córner), de Rubén Uría, Iván Vargas, aquí el foco recae en una sola entrega.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387905835",
+        "isbn-9791387938888"
       ]
     }
   ],

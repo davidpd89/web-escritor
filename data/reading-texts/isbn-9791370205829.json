@@ -1,29 +1,47 @@
 {
   "id": "isbn-9791370205829",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Psicología de la equitación de Manuel Acosta Contreras encaja con quien trabaja con caballos y quiere entender la parte mental del binomio jinete-caballo. Quien busque una guía breve de monta o una lectura infantil se encontrará con 538 páginas dentro de psicología y manuales y formación.",
+      "texto": "La relación psicológica con la equitación vertebra este estudio de Manuel Acosta Contreras de 538 páginas. Encaja con quienes buscan un tratamiento extenso y académico del vínculo ecuestre.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Psicología de la equitación ofrece 538 páginas manejables para subrayar, llevar a la cuadra o usar en clase. Al ser el único formato disponible, es el que sirve tanto para consulta como para lectura seguida.",
+      "texto": "Almuzara Universidad edita Psicología de la equitación solo en tapa blanda, con 538 páginas en castellano y ISBN 9791370205829. El trabajo de Manuel Acosta Contreras carece de variante electrónica o en tapa dura en el catálogo. Publicado el 24 de noviembre de 2026, concentra todo su volumen en un único formato impreso.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casos clínicos desde las terapias contextuales (Psicología), de Luis Valero Aguayo, Antonio Ruiz García, Davinia María Resurrección Mena se acerca por su anclaje disciplinar en la psicología, pero se apoya en casos clínicos en lugar de centrarse en la equitación. Frente a Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar), de Matthew D. Selekman, este volumen no plantea protocolos de intervención familiar sino un marco teórico sobre la monta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425453595",
+        "isbn-9788436849967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a68a9aa5edf58ca3",
-  "origen": "meta-web"
+  "fuente_hash": "7c05d647ecdcc97d",
+  "origen": "gemini-web"
 }

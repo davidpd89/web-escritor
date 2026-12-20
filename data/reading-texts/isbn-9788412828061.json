@@ -4,25 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El público infantil es el destinatario natural de El bosque de coquito, obra de Martin Leon Barreto. Quienes busquen ensayo para adultos o novelas extensas sin componente infantil no encajan con esta ficha.",
+      "texto": "El bosque de coquito, de Martin Leon Barreto, es una historia infantil sobre la construcción de hogares y las consecuencias de un huracán. Los personajes ejercen distintos oficios y utilizan árboles para levantar sus casas, hasta que una tormenta altera la vida del bosque. El conflicto introduce la pérdida y el cambio mediante una situación concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editado en tapa dura por Publicaciones Ilustradas TTT con 48 páginas, soporta bien el manejo repetido y el regalo infantil. Carece de tapa blanda, Kindle y audiolibro para lectura digital o en audio.",
+      "texto": "El bosque de coquito se presenta en tapa dura, con 48 páginas en castellano. Publicaciones Ilustradas TTT publica esta edición de Martin Leon Barreto, identificada con el ISBN 9788412828061.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4ddd408be779264b",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

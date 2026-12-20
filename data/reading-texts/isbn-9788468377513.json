@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Público infantil inclinado a crear con unicornios, dibujo y manualidades cuenta en Pulsa el botón mágico: Unicornios (Dibujo y manualidades), de Lucie Austin, con un cuaderno ajustado a ese interés. No encaja con adultos que busquen ensayo ni con lectores que rechacen las actividades guiadas.",
+      "texto": "Unicornios centra las actividades de dibujo y manualidades de Lucie Austin en este cuaderno infantil. Sus 48 páginas lo sitúan como una propuesta breve de tiempo libre, no como un cuento para leer seguido.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen de Pulsa el botón mágico: Unicornios (Dibujo y manualidades) llega en Tapa dura con 48 páginas, una extensión corta pensada para sesiones puntuales de actividad. Su cubierta firme, editada por Edebé con fecha 15 de abril de 2026, protege las hojas durante el uso repetido y facilita ordenarlo en la estantería. Quien busque edición de bolsillo, descarga en Kindle o audiolibro no encontrará esas opciones disponibles.",
+      "texto": "48 páginas en tapa dura componen la edición de Edebé de Pulsa el botón mágico: Unicornios (Dibujo y manualidades), de Lucie Austin. Es un cuaderno infantil de dibujo y manualidades centrado en unicornios, publicado en castellano.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pulsa el botón mágico: Dinosaurios (Dibujo y manualidades) comparte autora, Lucie Austin, y planteamiento de actividades, cambiando los unicornios por dinosaurios. Máscaras para decorar. El baile de los unicornios (Dibujo y manualidades) mantiene el motivo, pero se orienta a realizar máscaras para decorar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788468377506",
+        "isbn-9788468383415"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ab8ecb38a2b5fc57",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

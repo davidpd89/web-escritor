@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para hogares con niños pequeños que quieren un álbum sobre el hogar y el vínculo. No es una novela ni un libro de actividades. El hogar es un latido / Home is a Heartbeat, de Laekan Zea Kemp, entra por imagen y texto breve.",
+      "texto": "El hogar y su dimensión afectiva son el centro de El hogar es un latido / Home is a Heartbeat, de Laekan Zea Kemp. Es una lectura infantil de 32 páginas vinculada a la familia y al bienestar emocional, con un título que relaciona la idea de hogar con el latido del corazón.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa dura, edición de Vintage Espanol en castellano, con 32 páginas. La tapa dura resiste manos pequeñas y lecturas repetidas antes de dormir. Ese número de páginas lo hace manejable para leer de una sentada.",
+      "texto": "El hogar es un latido / Home is a Heartbeat tiene 32 páginas en tapa dura. Vintage Espanol publica esta edición de Laekan Zea Kemp en castellano, con el ISBN 9798890985767 y fecha del 22 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "edicion"
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De mayor quiero ser... feliz. ¿Qué hago con mis emociones? (Emociones, valores y hábitos), de Anna Morató García, comparte con El hogar es un latido / Home is a Heartbeat el interés por las emociones en la literatura infantil. El primero plantea directamente cómo gestionar las emociones; Laekan Zea Kemp sitúa el hogar y su dimensión afectiva en el centro de su propuesta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448866655"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a68b2e0691cfe5c7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en la relación entre dinero y escritura, planteada desde el ensayo breve. No encaja con quien busque una novela o un tratado extenso, porque Dinero y escritura (Ensayos chiquitos) tiene 100 páginas.",
+      "texto": "Olivia Teroba cruza dinero y escritura en Dinero y escritura (Ensayos chiquitos), de 100 páginas. La colección Ensayos chiquitos y esa extensión marcan un ensayo breve sobre escribir y cobrar.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dinero y escritura (Ensayos chiquitos), de Olivia Teroba, se ofrece en tapa blanda en la edición de Las afueras, en castellano. Con 100 páginas, es un volumen fino para llevar a diario, subrayar y prestar, y también para regalar a quien escribe sin imponerle una lectura larga. Quien prefiera leer en pantalla o escuchar no tiene aquí otra opción entre los formatos disponibles.",
+      "texto": "Olivia Teroba publica en Las afueras Dinero y escritura (Ensayos chiquitos) en tapa blanda. Son 100 páginas en castellano, con fecha de publicación 2026-03-16. No consta Kindle ni audiolibro, así que Ensayos chiquitos se presenta solo en ese impreso breve sobre dinero y escritura.",
       "evidencias": [
-        "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atentamente: El placer de la escritura cotidiana (NO FICCIÓN), de Blanca Lacasa, también habla de escritura, pero cotidiana y no del dinero. Con el sudor de tu frente (3ra ed) (ZONA DE ENSAYOS), de Osvaldo Baigorria, desplaza el foco hacia el trabajo del título.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387839529",
+        "isbn-9789877901399"
       ]
     }
   ],

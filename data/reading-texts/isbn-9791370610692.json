@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791370610692",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o ejerce el derecho y necesita entender la tutela cautelar aplicada al cibercrimen y la conservación de pruebas digitales. No encaja con quien busca narrativa, divulgación general o un manual de uso informático.",
+      "texto": "Cibercrimen, tutela cautelar y conservación de pruebas digitales se cruzan con la cooperación judicial internacional en esta monografía. Maria Dolores Garcia Sanchez la firma en 360 páginas para Aranzadi, un foco procesal y transfronterizo a la vez.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición de Aranzadi, con 360 páginas. Ese formato facilita el subrayado, las notas al margen y el manejo continuado en despacho o biblioteca.",
+      "texto": "360 páginas en tapa blanda componen la edición de Aranzadi de Cooperación Judicial Internacional y Cibercrimen: Especialidades de la tutela cautelar (Monografía). No consta Kindle entre los formatos disponibles para este título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gobernanza algorítmica de la justicia y el delito en el marco europeo de la IA: IA, mitos, realidad y desafíos (Monografía), de Miriam Esther Garcia Perez, mira la inteligencia artificial en justicia y ámbito penal europeo. Maria Dolores Garcia Sanchez se centra en cooperación judicial, cibercrimen y pruebas digitales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610340"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "681e0f680ef07e6f",
+  "fuente_hash": "7cc9b380efddd3e6",
   "origen": "meta-web"
 }

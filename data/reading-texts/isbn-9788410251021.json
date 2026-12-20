@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José María Gil: 10 (Islas de Memoria) se dirige a lectores interesados en las biografías vinculadas al ámbito artístico y cultural. Su enfoque biográfico lo distingue de los manuales de técnicas artísticas y de las novelas de ficción.",
+      "texto": "El recorrido vital y artístico de José María Gil articula José María Gil: 10 (Islas de Memoria), obra de Benito Cabrera Hernández. Resulta adecuado para quien sigue la memoria insular y la creación vinculada al entorno de Fundación César Manrique.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Fundación César Manrique reúne 168 páginas en castellano. Su extensión permite distribuir la lectura biográfica en varias sesiones, mientras que la cubierta flexible facilita el transporte y la consulta fuera de casa.",
+      "texto": "Fundación César Manrique ofrece este ejemplar en tapa blanda con 168 páginas en castellano. El catálogo no recoge alternativas digitales ni de cubierta rígida para el ISBN 9788410251021, fechado el 2026-11-19.",
       "evidencias": [
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo bailado, nadie me lo quita: Memoria y experiencia de una bailarina se acerca por el peso del testimonio personal y la trayectoria artística, frente al marco de la serie Islas de Memoria. Lola Millanes: Una tiple de zarzuela entre España y América: 14 (Artes & Estudio) amplía el foco hacia la escena lírica transatlántica, mientras José María Gil: 10 (Islas de Memoria) concentra su retrato en una sola entrega.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786075948225",
+        "isbn-9791388357343"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b0d2471664552fbe",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

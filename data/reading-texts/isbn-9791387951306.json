@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Misterio y thriller clasifica Terminará con la tormenta: 58 (Cum Sideris Narrativa), de Javier Lacomba. Sus 448 páginas exigen más tiempo que una novela breve y no apuntan a público infantil.",
+      "texto": "Javier Lacomba publica Terminará con la tormenta: 58 (Cum Sideris Narrativa) dentro de Cum Sideris Narrativa, con el 58 en el título. Olé Libros lo vincula al misterio y a la novela juvenil.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Olé Libros ofrece Terminará con la tormenta: 58 (Cum Sideris Narrativa) en tapa blanda, con 448 páginas que forman un volumen grueso para leer en casa. Las cubiertas flexibles reducen peso frente a una edición rígida, aunque sigue ocupando espacio en la mochila. No hay Kindle entre los formatos disponibles para llevarlo en el móvil.",
+      "texto": "Olé Libros ofrece Terminará con la tormenta: 58 (Cum Sideris Narrativa), de Javier Lacomba, en castellano y tapa blanda. Sus 448 páginas lo convierten en un volumen extenso dentro de Cum Sideris Narrativa, con ISBN 9791387951306. La fecha indicada es 2026-02-10 y no consta Kindle ni audiolibro.",
       "evidencias": [
         "editorial",
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de Madama Butterfly: 69 (Cum Sideris Narrativa), de José María García González, comparte colección Cum Sideris Narrativa con Terminará con la tormenta: 58 (Cum Sideris Narrativa). La diferencia visible está en el secreto de Madama Butterfly frente a la tormenta que nombra Javier Lacomba.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388285257"
       ]
     }
   ],

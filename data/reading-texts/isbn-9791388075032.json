@@ -4,33 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en la historia de los descubrimientos científicos y en los orígenes de la física nuclear. Su enfoque histórico y divulgativo responde a intereses distintos de los de quien busca un manual de ejercicios o cálculos especializados.",
+      "texto": "José Luis Gutiérrez Villanueva cuenta cómo la radiactividad abrió camino a la física nuclear. Quien busque historia de la ciencia con ese descubrimiento como eje tiene 272 páginas. El marco final es la ciencia contemporánea.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El tema central es la historia de la radiactividad y su influencia en la evolución del conocimiento científico. El enfoque relaciona este descubrimiento con el nacimiento de la física nuclear y las transformaciones posteriores de la ciencia.",
+      "texto": "Historia de la radiactividad sigue un descubrimiento y sus consecuencias. Física nuclear y ciencia contemporánea marcan el destino de ese recorrido. Editorial Pinolia lo presenta como divulgación científica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 272 páginas, una extensión que permite distribuir la lectura en varias sesiones. El formato impreso facilita marcar referencias y volver sobre las explicaciones científicas que susciten mayor interés.",
+      "texto": "Editorial Pinolia publica Historia de la radiactividad en tapa blanda. Es el único formato recogido para el libro de José Luis Gutiérrez Villanueva, con 272 páginas. La fecha editorial es el 20 de marzo de 2026. Su ISBN es 9791388075032.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ECLIPSES; HISTORIA Y CIENCIA DE LA SOMBRA LUNAR: Historia y ciencia de la ocultación extemporánea del Sol (Divulgación Científica) también cruza historia y ciencia, con el Sol como objeto. Historia y ciencia del perfume (Divulgacion cientifica) aplica esa fórmula al perfume.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387941055",
+        "isbn-9788419414984"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "72a6e4d626e6ae8e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

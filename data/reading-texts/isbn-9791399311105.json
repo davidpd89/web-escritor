@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791399311105",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere aprender a componer canciones y busca una guía práctica. Songwriting: TÚ puedes escribir canciones, de Vicente Carrasco Montahud, se incluye en arte y diseño y en ocio y aficiones, no en teoría musical académica.",
+      "texto": "Vicente Carrasco Montahud titula Songwriting: TÚ puedes escribir canciones como invitación práctica a componer. Quien quiere escribir canciones encuentra un manual de 214 páginas centrado en esa tarea.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura y en Kindle. La Tapa dura, con 214 páginas, aguanta mejor el uso en mesa de trabajo; el Kindle permite llevar las 214 páginas en el móvil y consultar mientras se ensaya.",
+      "texto": "Zip Zap Producciones Audiovusuales S.l.u. publica Songwriting: TÚ puedes escribir canciones en tapa dura y Kindle. La edición impresa suma 214 páginas frente a la lectura en Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desarrolla tu creatividad en 1', de Sra Arantxa Ferrer Carrasco, comparte impulso creativo con el songwriting de Vicente Carrasco Montahud. Aprende a dibujar animales en 50 modelos. Guías de dibujo paso a paso, de Niels Roman, cambia canciones por dibujo de animales en 50 modelos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409671052",
+        "isbn-9788410650640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b5d886a29d63d12",
+  "fuente_hash": "c736b784bab0eb72",
   "origen": "meta-web"
 }

@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crimen, Venganza Y Expiación: Novela Original..., de José María Martínez Iñíguez, encaja con quien lee misterio y thriller con crimen, venganza y expiación. Sus 674 páginas no encajan con quien busque una novela corta o un thriller contemporáneo ágil.",
+      "texto": "Crimen, venganza y expiación marcan el conflicto de esta novela original de José María Martínez Iñíguez. Quien busca una trama larga de misterio tiene aquí esos tres motores anunciados desde el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 674 páginas se prestan a la lectura larga en casa y a marcar capítulos. Es la única opción disponible, por lo que no hay que decidir entre tapa dura, Kindle o audiolibro.",
+      "texto": "674 páginas componen la edición en tapa blanda de Legare Street Press. Es una novela extensa ofrecida en castellano en ese solo formato.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Pequeños Misterios De Paris..., de Eugène Sue, anuncia misterios ligados a Paris ya desde el título. Crimen, Venganza Y Expiación: Novela Original... pone en cambio el acento en tres acciones encadenadas y en José María Martínez Iñíguez como autor. Ambos prometen intriga, pero uno se vende por la ciudad y el otro por el conflicto moral.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021314550"
       ]
     }
   ],

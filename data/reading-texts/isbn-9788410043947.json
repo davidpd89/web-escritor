@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788410043947",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Banksy. Una guía poco convencional se dirige a lectores interesados en el arte y su dimensión histórica, especialmente a quienes desean centrar la lectura en un artista concreto. Su planteamiento monográfico encaja menos con quienes buscan una panorámica general de diferentes disciplinas artísticas.",
+      "texto": "Banksy. Una guía poco convencional, de Luca Greco, se centra en Banksy desde una perspectiva vinculada al arte y su historia. Su planteamiento como guía interesa a quienes buscan conocer esta figura artística mediante una obra monográfica. Editorial Base publica el libro dentro del ámbito del arte y el diseño.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en tapa dura protege las 306 páginas de esta guía artística en castellano durante las consultas repetidas. La rigidez de las cubiertas favorece su conservación como ejemplar de biblioteca personal o de regalo, frente a la flexibilidad que se busca en un libro de transporte habitual.",
+      "texto": "Banksy. Una guía poco convencional tiene 306 páginas en tapa dura. Editorial Base publica esta edición en castellano, firmada por Luca Greco. El volumen impreso está dedicado a Banksy y se presenta con encuadernación de cubierta rígida.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Banksy: I want to be what you saw in me (MISCELANEAS), de Varios autores, comparte con Banksy. Una guía poco convencional el interés monográfico por Banksy. La diferencia está en la presentación: el título de Varios autores utiliza una frase en inglés, mientras que Luca Greco propone expresamente una guía poco convencional sobre la misma figura artística.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789509509504"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfc1f9f53fed853e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5ed8d97480b54533",
+  "origen": "copilot-web"
 }

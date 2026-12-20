@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores juveniles de romance que ya siguen Serie Green Valley, pues el título lo identifica como el n.º 2. Quien empiece por aquí sin el primer volumen entrará en la serie ya empezada.",
+      "texto": "Serie Green Valley 2 identifica este romance de Lilly Lucas como segunda entrega según el título. Quien sigue la serie necesita situarlo después del volumen inicial, en una novela de 368 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Editorial Planeta. Sus 368 páginas mantienen un formato flexible para lectura continuada.",
+      "texto": "Editorial Planeta publica 368 páginas en tapa blanda como único formato. Nuevos deseos (Serie Green Valley 2) no consta en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nuevos comienzos (Serie Green Valley 1), de Lilly Lucas, es el volumen anterior de la misma serie. Nuevos deseos (Serie Green Valley 2) se diferencia por ocupar el segundo lugar y tener 368 páginas.",
+      "texto": "Nuevos comienzos (Serie Green Valley 1), de Lilly Lucas, precede a este volumen dentro de la misma serie. Alguien nuevo (Serie Alguien 1) (Ficción crossover), de Laura Kneidl, también abre serie, mientras Nuevos deseos (Serie Green Valley 2) continúa una ya empezada.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408305033"
+        "isbn-9788408305033",
+        "isbn-9788427224643"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e15666ffd0fe1500",
+  "fuente_hash": "5bbd910c562a2d07",
   "origen": "meta-web"
 }

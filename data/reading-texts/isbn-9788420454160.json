@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dos soledades: Un diálogo sobre la novela en América Latina (Hispánica), de Mario Vargas Llosa, Gabriel García Márquez, encaja con quien quiere leer un diálogo sobre la novela en América Latina. Sus 168 páginas lo hacen abordable para quien busca ensayo sin una extensión excesiva. Quien busque una novela de cualquiera de los dos autores no encontrará aquí una ficción.",
+      "texto": "Mario Vargas Llosa y Gabriel García Márquez conversan aquí sobre la novela en América Latina. Quien busca esa conversación entre ambos autores, en clave de ensayo, tiene el centro del libro en el propio diálogo anunciado en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dos soledades se presenta en tapa blanda, un formato cómodo para sus 168 páginas y para la lectura con notas. La edición de Alfaguara facilita llevarlo y consultarlo sin un volumen pesado. No hay en los datos otra presentación entre la que elegir para este título.",
+      "texto": "Alfaguara publica Dos soledades: Un diálogo sobre la novela en América Latina (Hispánica) en tapa blanda. Son 168 páginas en castellano, sin otra encuadernación entre las opciones citadas.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La verdad de las mentiras (Hispánica), también de Mario Vargas Llosa, este volumen pone el acento en el diálogo con Gabriel García Márquez. La diferencia visible está en esa autoría compartida y en el tema concreto de la novela en América Latina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410496088"
       ]
     }
   ],

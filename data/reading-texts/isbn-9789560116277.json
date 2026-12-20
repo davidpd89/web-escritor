@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo y filosofía que aceptan una pregunta directa en el título, Dinos, José, cómo es tu mundo. No encaja con quien busca ficción, porque la edición de Osvaldo Elorza Contreras se incluye en ensayo y suma 254 páginas.",
+      "texto": "Osvaldo Elorza Contreras titula Dinos, José, cómo es tu mundo un ensayo de 254 páginas publicado por RIL Editores. José aparece en el título como interlocutor y el libro se clasifica en Ensayo y Filosofía. La edición en castellano lleva fecha 2025-01-05 e ISBN 9789560116277.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dinos, José, cómo es tu mundo, de Osvaldo Elorza Contreras, viene en Tapa blanda de RIL Editores con 254 páginas. Ese formato encaja con lectura seguida y anotación de ideas de ensayo y filosofía, con margen para subrayar y volver a capítulos; para transportarlo a diario ocupa más que un libro de bolsillo breve.",
+      "texto": "RIL Editores publica Dinos, José, cómo es tu mundo en tapa blanda, con 254 páginas y fecha 2025-01-05. Osvaldo Elorza Contreras firma esta edición en castellano, con ISBN 9789560116277. No constan tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Teoría del presente de Francisco Javier Contardo C. comparte vecindad ensayística y cambia la pregunta a José por una teoría del presente. Concord 1845: Un paseo con Emerson y Thoreau: 61 (Historia y pensamiento) de Diego Cobo nombra lugar, año y dos autores en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789560116024",
+        "isbn-9791387624446"
       ]
     }
   ],

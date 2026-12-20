@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 48 páginas y una clasificación que incluye cómic, aventuras y relatos infantiles, La noche se hace día se orienta a lectores que buscan una obra breve de Richard McGuire. Por su extensión y clasificación editorial, se distingue de las novelas juveniles largas y de los libros de narrativa adulta.",
+      "texto": "Richard McGuire firma La noche se hace día, un libro infantil de 48 páginas publicado por Salamandra. Su brevedad y el paso de la noche al día marcan una lectura corta para público infantil.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 48 páginas de La noche se hace día están disponibles en tapa dura y Kindle. La edición física de Salamandra permite conservar el libro como volumen encuadernado, mientras que Kindle facilita llevarlo en formato digital. Al estar clasificado también como cómic y novela gráfica, conviene considerar el tamaño de la pantalla utilizada para leer.",
+      "texto": "48 páginas en tapa dura o en Kindle son las dos vías para La noche se hace día, de Richard McGuire, en Salamandra. El impreso conserva la extensión breve de 48 páginas propia de este título infantil, fechado el 21 de mayo de 2026. La opción Kindle reproduce ese mismo volumen en digital, sin audiolibro.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La noche se hace día puede ponerse junto a Cata lla surica la suricata la bota del gigante extraterrestre (Álbumes ilustrados) por su relación con la lectura infantil y los formatos vinculados a la narración visual. Richard McGuire firma una obra clasificada como cómic y novela gráfica de 48 páginas, mientras que el título de Mireia Aleu se presenta como álbum ilustrado.",
+      "texto": "Ajax 3. ¡Gatocórcholis!, de Mr Tan, nombra a Ajax en su tercera entrega, mientras Richard McGuire concentra el título en el cambio de la noche al día. Uno se presenta como serie numerada y el otro como volumen de 48 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788484707042"
+        "isbn-9791387744205"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee767703fbf7b69e",
-  "origen": "copilot-web"
+  "fuente_hash": "0cd0e983c579db40",
+  "origen": "meta-web"
 }

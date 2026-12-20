@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la divulgación sobre aves y de libros visuales sobre nidos y huevos, como propone Aves, nidos y huevos: Los más extraordinarios hogares de las aves de Walter de Raedt. No encaja con quien busca narrativa o un manual de dibujo, pues la obra se encuadra en Divulgación científica y Arte y diseño.",
+      "texto": "Nidos y huevos como hogares de las aves centran Aves, nidos y huevos: Los más extraordinarios hogares de las aves, de Walter de Raedt. Divulgación científica y arte y diseño conviven en su clasificación.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,13 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, formato que sostiene las 112 páginas de Aves, nidos y huevos: Los más extraordinarios hogares de las aves de Walter de Raedt y favorece la visualización de imágenes. Ese acabado de Folioscopio aguanta mejor el uso como libro de consulta y regalo.",
+      "texto": "Walter de Raedt firma Aves, nidos y huevos: Los más extraordinarios hogares de las aves en tapa dura de 112 páginas de Folioscopio. La edición en castellano está fechada el 2026-10-07, lleva ISBN 9788410380226 y se clasifica en divulgación científica y arte y diseño. No hay tapa blanda, Kindle ni audiolibro entre los formatos disponibles. Es un volumen breve y rígido, el único formato citado para esos hogares de las aves.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "isbn13",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro-diorama de las flores (Ciencia y Naturaleza) comparte el interés por la naturaleza, pero se centra en flores y en formato diorama. Walter de Raedt se ocupa de aves, nidos y huevos como hogares.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410380127"
       ]
     }
   ],

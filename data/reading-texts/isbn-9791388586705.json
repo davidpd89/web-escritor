@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791388586705",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita formación técnica en el sector agrario y busca el contenido AGAU018PO de Elsa Rubio Duce. No encaja con quien espera relato o ensayo divulgativo, porque Trazabilidad en el sector agrario-AGAU018PO está incluido en economía y empresa, manuales y formación.",
+      "texto": "Trazabilidad en el sector agrario, código AGAU018PO, es la materia que firma Elsa Rubio Duce. Atiende a quien registra el recorrido de productos agrarios y debe documentarlo, con un manual de 172 páginas. Ediciones Playa Blanca lo publicó el 2026-10-15.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 172 páginas de Trazabilidad en el sector agrario-AGAU018PO se manejan bien en el aula o en campo y permiten subrayar y marcar procesos. Es el único formato disponible en Ediciones Playa Blanca.",
+      "texto": "172 páginas en tapa blanda publica Ediciones Playa Blanca para Trazabilidad en el sector agrario-AGAU018PO, en castellano. Elsa Rubio Duce firma la edición de fecha 2026-10-15. AGAU018PO se ofrece solo impreso, sin Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Prevención de riesgos laborales y ergonomía en hostelería-SEAD02 comparte autora y formato de curso codificado. Cambia el sector: hostelería y riesgos laborales allí; trazabilidad agraria en AGAU018PO aquí.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388586651"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "063d8deaefa06a1a",
+  "fuente_hash": "0a0a9b8a0aa334c9",
   "origen": "meta-web"
 }

@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan explorando libros mediante estímulos visuales y táctiles, en consonancia con la denominación Brillos y relieves. Su extensión de 20 páginas responde menos a los intereses de quienes prefieren historias largas.",
+      "texto": "Mi mundo plantea un recorrido por el entorno inmediato en Susaeta - Mi mundo (Brillos y relieves) para público infantil. Susaeta Ediciones lo publicó en castellano el 8 de octubre de 2026.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece el manejo frecuente durante la lectura compartida. Las 20 páginas permiten dedicar tiempo a la exploración de los brillos y relieves sin necesidad de prolongar la sesión.",
+      "texto": "20 páginas en Tapa dura forman la presentación registrada con el código 9791370342050 para Susaeta - Mi mundo (Brillos y relieves). Susaeta Ediciones no registra otra presentación para ese código.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Animales (Brillos y relieves) comparte Brillos y relieves con Susaeta - Mi mundo, pero acota el tema a los animales citados en su título. Susaeta - Zumm (Brillos y relieves) mantiene la colección y cambia Mi mundo por Zumm.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370342036",
+        "isbn-9791370342067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "92dd3508b095644e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

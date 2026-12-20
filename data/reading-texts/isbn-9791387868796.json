@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias para dormir tranquilo (NARRATIVA), de Juan V. Llau, reúne relatos en 168 páginas. Quien busca una sola trama larga y cerrada encontrará una lectura fragmentada en historias.",
+      "texto": "Historias para dormir tranquilo (NARRATIVA) se presenta como una publicación de relatos de Juan V. Llau. Su título relaciona las historias con el descanso y la tranquilidad, una orientación temática que permite distinguirla dentro de la narrativa breve destinada a lectores adultos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Historias para dormir tranquilo (NARRATIVA) reúne relatos de Juan V. Llau en 168 páginas. La Tapa blanda de Npq Editores funciona junto a la cama porque se puede cerrar al terminar una historia y retomar otra noche sin perder el hilo de una trama larga. También cabe en un bolso sin el peso de una novela extensa.",
+      "texto": "Historias para dormir tranquilo (NARRATIVA) reúne 168 páginas en formato de tapa blanda. Npq Editores publicó esta edición en castellano el 16 de febrero de 2026, con Juan V. Llau como autor.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "43 Relatos cortos e incomodos comparte con Historias para dormir tranquilo (NARRATIVA) el planteamiento de reunir historias bajo un título colectivo. El libro de Gerardo Cosp Oliva anuncia expresamente 43 relatos breves de carácter incómodo, mientras que el de Juan V. Llau vincula sus historias con la tranquilidad y el descanso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388391033"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7a23a5666ad25977",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de manga yuri y romance que siguen a Kase, ya que el título lo identifica como el n.º 05/05. No encaja con quien quiera empezar la historia desde el principio ni con quien busque una novela sin dibujos, porque tiene 162 páginas en formato cómic.",
+      "texto": "Hiromi Takashima cierra con el título lo identifica como el n.º 05/05 en Kase y la flor de cerezo nº 05/05: 5 (Manga Yuri). Son 162 páginas de cómic juvenil publicadas por Planeta Cómic.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se vende en tapa blanda, el formato habitual para leer y coleccionar un tomo manga de 162 páginas en la estantería junto al resto de la serie. No figuran otros formatos para esta edición de Planeta Cómic.",
+      "texto": "162 páginas en tapa blanda definen Kase y la flor de cerezo nº 05/05: 5 (Manga Yuri), de Hiromi Takashima. Planeta Cómic lo publica en castellano con el ISBN 9791387918354. La fecha editorial es 2026-03-25 y no figura en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kase y Yamada nº 01: 1 (Manga Yuri), de Hiromi Takashima, abre la numeración frente al 05/05 de Kase y la flor de cerezo. Donde florecen los cerezos (Manga Yuri), de Tokuwotsumo, comparte los cerezos del título, pero cambia de autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387920760",
+        "isbn-9791387920340"
       ]
     }
   ],

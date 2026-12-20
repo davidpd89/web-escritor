@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que prefieren un libro breve, de 92 páginas, para leer por poemas sueltos o de una sentada. No encaja con quien busca narrativa con personajes y trama, porque Magma, de Demetrio Fernández Muñoz, se clasifica como poesía.",
+      "texto": "Magma reúne poesía de Demetrio Fernández Muñoz en un volumen breve. Quien busca un poemario concreto de este autor, sin una antología de varios nombres, encuentra aquí esa unidad de firma.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Cypress. Con 92 páginas resulta ligero para llevar encima y releer, y no consta en Kindle ni en audiolibro entre los formatos disponibles.",
+      "texto": "92 páginas en tapa blanda definen el Magma de Demetrio Fernández Muñoz publicado por Cypress en diciembre de 2026. Su ISBN 9791387504403 corresponde a esa única presentación en castellano.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanecer en Bilbao sitúa su título en Bilbao, mientras Magma nombra una materia sin lugar en la portada. El naranjal, de Jerónimo Muñoz Palma, también parte de un sustantivo concreto, aunque vegetal frente al término geológico de Demetrio Fernández Muñoz.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387806583",
+        "isbn-9781300575740"
       ]
     }
   ],

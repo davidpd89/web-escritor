@@ -1,39 +1,42 @@
 {
   "id": "isbn-9791388334627",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita aplicar herramientas de análisis coste/beneficio a la eficiencia energética dentro de formación técnica. No encaja con quien busca un manual general de electricidad o una guía de consumo doméstico sin cálculo coste/beneficio.",
+      "texto": "Nelson Pompeyo Martínez Rodríguez enseña herramientas de análisis coste/beneficio aplicadas a la eficiencia energética. El código ENAC0019 identifica el manual y lo distingue de otros del mismo autor. Tiene 308 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 308 páginas permiten subrayar y consultar tablas de coste y beneficio con comodidad. Al figurar solo Tapa blanda entre los formatos disponibles, es el soporte previsto para estudio continuo.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Ra-ma S.a. Editorial y Publicaciones saca las 308 páginas en tapa blanda, con fecha 2026-10-19. El código del título es ENAC0019. No constan tapa dura, Kindle ni audiolibro.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "(ENAC001PO) Eficiencia energética, de Nelson Pompeyo Martínez Rodríguez, comparte autor y editorial con (ENAC0019) Herramientas de análisis coste/beneficio aplicadas a la eficiencia energética y mantiene el eje de eficiencia energética, con enfoque más general. Eficiencia Energética. Gestión, tecnología y estrategias, de Nelson Pompeyo Martínez Rodríguez, del mismo autor, amplía hacia gestión y estrategia mientras este título se centra en herramientas de análisis coste/beneficio.",
+      "texto": "(ENAC001PO) Eficiencia energética, del mismo Nelson Pompeyo Martínez Rodríguez, trata la eficiencia energética con otro código. Este volumen se diferencia porque nombra el análisis coste/beneficio en su título.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791388334559",
-        "isbn-9791388334535"
+        "isbn-9791388334559"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a32d28a4f101c75",
+  "fuente_hash": "aa839c73e51f3c39",
   "origen": "meta-web"
 }

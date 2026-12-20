@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que quieren una obra breve, de 68 páginas. Quien busque una novela solo en texto o una lectura extensa no encontrará ese formato aquí.",
+      "texto": "Filipe Abranches firma ¡Selva! como cómic y novela gráfica de 68 páginas en Cartem Cómics. La extensión es breve para el formato gráfico, así que la decisión pasa por querer una obra corta y cerrada en ese número de páginas. También aparece vinculado a ensayo en la descripción editorial, un dato que lo separa de un álbum infantil.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, ¡Selva! se lee en papel con sus 68 páginas protegidas por una cubierta rígida, algo útil en un cómic breve que se hojea y se revisita por escenas. El formato favorece ver las páginas completas sin depender de una pantalla. Es el único formato disponible, sin alternativa en tapa blanda ni digital.",
+      "texto": "¡Selva! se ofrece en tapa dura de Cartem Cómics, con 68 páginas en castellano. No hay tapa blanda ni Kindle entre los formatos disponibles, de modo que la compra se limita a ese volumen impreso. La combinación de tapa dura y solo 68 páginas define físicamente esta edición.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trilogía americana (Clásicos), de Hermann e Yves H., también pertenece al terreno del cómic, aunque su título anuncia una trilogía. ¡Selva! se diferencia por presentarse como volumen único de 68 páginas de Filipe Abranches.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388003219"
       ]
     }
   ],

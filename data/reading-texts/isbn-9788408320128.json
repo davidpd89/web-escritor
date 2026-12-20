@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie After de Anna Todd y quiere continuar con su tercera entrega. Quien no haya leído las anteriores entrará a mitad de una historia en curso, con 800 páginas de recorrido.",
+      "texto": "800 páginas y el n.º 3 en el título marcan After. Almas perdidas (Serie After, 3) (Bestseller) como entrega intermedia de Anna Todd. Quien entra aquí sin los volúmenes previos se encuentra una relación romántica ya en curso.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de bolsillo de Booket en castellano. Con 800 páginas, es un volumen grueso: pesa en el bolso y se maneja mejor con las dos manos o apoyado. Quien lo lea fuera de casa cargará con un libro voluminoso, mientras en casa permite sesiones largas sin cambiar de volumen.",
+      "texto": "Booket reúne esas 800 páginas en libro de bolsillo en tapa blanda. La alternativa disponible es Kindle, sin audiolibro para esta entrega.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "idioma",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a After. Amor infinito (Serie After, 4) (Bestseller), también de Anna Todd, este es el tercer volumen y aquel el cuarto, así que el orden importa para seguir la serie. Comparten autora y serie, y este tiene 800 páginas.",
+      "texto": "After. En mil pedazos: Serie After, 2 (Bestseller) precede a este tercer volumen y After. Amor infinito (Serie After, 4) (Bestseller) lo continúa. Ambos comparten serie y autora, con el orden marcado por la numeración del título.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408320111"
+        "isbn-9788408320111",
+        "isbn-9788408187073"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1272590ae2396daf",
+  "fuente_hash": "f8f6a09453c44b8d",
   "origen": "meta-web"
 }

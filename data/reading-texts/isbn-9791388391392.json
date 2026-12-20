@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller breve de L. Rozas en castellano para lectura rápida. No encaja con quien quiere ensayo extenso o poesía pura, porque Tres de Tres tiene 168 páginas y la editorial lo incluye en novela juvenil.",
+      "texto": "Tres de Tres, firmado por L. Rozas, encaja con lectores que buscan una lectura breve de 168 páginas bajo el sello de Editorial Cuadranta. Su propuesta mezcla el registro de misterio y thriller con las etiquetas de novela juvenil y poesía que señala la editorial. Resulta adecuado para quien prefiere una extensión contenida frente a novelas extensas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 168 páginas fáciles de llevar y terminar en pocos días. La edición de Editorial Cuadranta no lista Kindle ni audiolibro, así que la opción física es la disponible.",
+      "texto": "Editorial Cuadranta edita Tres de Tres en tapa blanda con 168 páginas y fecha de publicación 2026-11-04. No figuran alternativas digitales ni en audio dentro de los formatos disponibles. La edición en castellano mantiene un formato compacto de bolsillo o rústica estándar.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Alarcón y el caso protestante, comparte el terreno del misterio y el enigma, aunque se diferencia por su brevedad de 168 páginas y por el cruce con poesía y novela juvenil. Con American rancio (El asesino de las Holy Cards) se separa en registro al no apoyarse en una investigación policíaca con ese mismo tono.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388290671",
+        "isbn-9788419188816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6ce5328f335b744c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

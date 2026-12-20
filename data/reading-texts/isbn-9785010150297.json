@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mijaíl Kalinin: Relato biográfico, de V. Uspenski, encaja con quien busca una biografía de 328 páginas incluida en biografías y memorias e historia. Quien no busca biografías y memorias o historia encuentra poco aquí.",
+      "texto": "El recorrido vital de Mijaíl Kalinin da forma a Mijaíl Kalinin: Relato biográfico, de V. Uspenski. Se ajusta a quienes buscan biografías y memorias vinculadas con la historia, en un volumen de 328 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Mijaíl Kalinin: Relato biográfico mantiene las 328 páginas en papel de Editorial Progreso. En Kindle, el mismo texto se lleva entero en el móvil sin añadir volumen.",
+      "texto": "Editorial Progreso reúne 328 páginas en Tapa blanda para Mijaíl Kalinin: Relato biográfico y también distribuye el título en Kindle. La edición impresa ofrece el texto en castellano en encuadernación rústica, y la digital permite acceder al mismo relato sin papel.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El retrato de figura histórica vincula Mijaíl Kalinin: Relato biográfico con Brianda de Villavicencio: Retrato de una viuda y su tiempo: 8 (Biografías AH), de Silvia María Pérez González. Mientras V. Uspenski traza la trayectoria de Mijaíl Kalinin, el libro de Silvia María Pérez González sitúa su retrato dentro de la serie Biografías AH.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410064287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "78406d7c18c3cf05",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

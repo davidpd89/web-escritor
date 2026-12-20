@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance en castellano de 332 páginas firmado por M. Marlo en tapa blanda. Cuando suena tu recuerdo lo edita Editorial Letra Minúscula en idioma es y la editorial lo incluye en romance, así que no encaja con quien evita relaciones románticas como eje o quiere cómic y novela gráfica.",
+      "texto": "Cuando suena tu recuerdo, de M. Marlo, se clasifica en romance y suma 332 páginas en Editorial Letra Minúscula. El título pone un recuerdo que suena en el centro, dato concreto frente a una historia de amor anunciada con nombres de protagonistas o un lugar.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
         "editorial",
-        "idioma",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son los formatos disponibles para Cuando suena tu recuerdo. Con sus 332 páginas, la tapa blanda queda como ejemplar físico y el Kindle permite llevarlo entero en el móvil.",
+      "texto": "Editorial Letra Minúscula ofrece tapa blanda y Kindle para Cuando suena tu recuerdo. La edición impresa suma 332 páginas; el Kindle es la alternativa digital de la misma novela de M. Marlo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todo lo que sé del amor me lo has enseñado tú pone el amor en el título de forma explícita, como el recuerdo de M. Marlo sugiere un vínculo pasado. No siempre llueve en París sitúa su historia en París desde el título, un dato geográfico que Cuando suena tu recuerdo no anuncia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410908185",
+        "isbn-9788410908802"
       ]
     }
   ],

@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción y relatos interesados en una novela metafísica de Hugo Noël Santander Ferreira. Sus 240 páginas dan espacio a una propuesta especulativa sin llegar a un volumen muy extenso. No encaja con quien busque realismo cotidiano, lectura infantil o un ensayo académico al uso.",
+      "texto": "Novela metafísica es la etiqueta del propio título de Hugo Noël Santander Ferreira, sobre los límites de la eternidad. Sus 240 páginas se clasifican entre ensayo, relatos y ciencia ficción.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Editorial Santaley, con 240 páginas en castellano. Es transportable para leer en papel y marcar pasajes, con un grosor todavía manejable en bolsa. No consta opción digital entre los formatos disponibles, así que no sirve para leer en el móvil.",
+      "texto": "Editorial Santaley deja Los límites de la eternidad: Novela metafísica, de Hugo Noël Santander Ferreira, solo en tapa blanda. Son 240 páginas en castellano, sin Kindle ni tapa dura para esta novela clasificada entre ciencia ficción y relatos.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Clima futuro: Antología de ficción climática (Pluma futura) comparte la ficción especulativa con Los límites de la eternidad: Novela metafísica. Aquel título es una antología climática con varios autores, mientras Hugo Noël Santander Ferreira firma en solitario una novela metafísica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412382877"
       ]
     }
   ],

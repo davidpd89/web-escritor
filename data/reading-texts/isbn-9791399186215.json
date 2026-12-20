@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción en formato de relatos que buscan una lectura de 244 páginas. Quien prefiera una novela larga y continuada encontrará aquí otra estructura, la de los relatos.",
+      "texto": "Francisco Platero Campos reúne Objetivo reordenación entre relatos y ciencia ficción. Quien prefiere piezas de relatos frente a una novela larga de ciencia ficción tiene aquí esa estructura.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Stella Gemella Editorial. Sus 244 páginas se prestan a llevarlo en el bolso y a leerlo por partes sin cargar con un volumen pesado.",
+      "texto": "244 páginas en tapa blanda definen la salida de Stella Gemella Editorial fechada el 15 de abril de 2026. Objetivo reordenación, de Francisco Platero Campos, no suma Kindle ni audiolibro. Su ISBN 9791399186215 identifica esa única edición en castellano.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Clima futuro: Antología de ficción climática (Pluma futura) también trabaja la ficción especulativa en forma de antología. Objetivo reordenación lleva una sola firma, Francisco Platero Campos, frente a la autoría múltiple de Clima futuro: Antología de ficción climática (Pluma futura).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412382877"
       ]
     }
   ],

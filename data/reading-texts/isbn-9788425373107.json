@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela de 288 páginas ambientada en torno a un club y un café según su título. No encaja con quien busque género fantástico o de misterio.",
+      "texto": "El club del Café Machikane, de Minoru Masuyama, pertenece a la narrativa contemporánea y sitúa un club vinculado al Café Machikane como referencia central. La obra se presenta como ficción contemporánea, con ese establecimiento y su club como elementos identificativos del título. Su planteamiento corresponde a lectores interesados en historias de este género.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grijalbo lo publica en tapa blanda, con 288 páginas de Minoru Masuyama en castellano. Es una extensión media para leer en papel en casa o en transporte sin un volumen demasiado pesado. Quien lee a diario puede llevarlo en el bolso y avanzar por sesiones sin depender de pantalla.",
+      "texto": "El club del Café Machikane tiene 288 páginas en tapa blanda. Grijalbo publica esta edición de Minoru Masuyama en castellano, identificada con el ISBN 9788425373107. El volumen reúne la obra dedicada al club del Café Machikane en esa presentación impresa.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "autores",
-        "idioma"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Theo de Golden (Ficción), de Allen Levi, comparte con El club del Café Machikane, de Minoru Masuyama, su presentación como ficción vinculada a un referente concreto. Theo de Golden identifica a una figura individual desde el título, mientras que El club del Café Machikane sitúa un club y un café en el centro de su denominación. La diferencia está entre una referencia personal y otra colectiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425373473"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "399e13f4dac2145a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

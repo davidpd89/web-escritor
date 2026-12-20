@@ -4,32 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una guía de escaladas de Patones, Pontón de la Oliva, Los Alcores, Peñarrubia, Cañón de Uceda y Patones pueblo. No encaja con quien espera una lectura narrativa o una guía general de otra zona, porque el título delimita esos sectores concretos.",
+      "texto": "Escaladores que planifican salidas en Pontón de la Oliva, Los Alcores, Peñarrubia, Cañón de Uceda o Patones pueblo cuentan con 160 páginas de referencia. José Manuel Velázquez-Gaztelu Pérez publica esta guía con Ediciones Desnivel.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la escalada en Patones desde el formato de guía, con Pontón de la Oliva, Los Alcores, Peñarrubia, Cañón de Uceda y Patones pueblo como ámbitos nombrados. José Manuel Velázquez-Gaztelu Pérez firma una obra de 160 páginas centrada en esos lugares.",
+      "texto": "El mapeo de sectores de escalada en el entorno de Patones vertebra un libro catalogado en Guías y referencia y Ocio y aficiones. La edición de Ediciones Desnivel, S. L data del 27 de febrero de 2026.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "edicion",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 160 páginas. Ese formato facilita llevarla en la mochila y consultarla fuera de casa; quien prefiera leer en el móvil o escuchar no tiene aquí otra opción indicada.",
+      "texto": "Con 160 páginas en tapa blanda, Patones, guía de escaladas: Pontón de la Oliva / Los Alcores / Peñarrubia / Cañón de Uceda / Patones pueblo solo dispone de esa edición en este catálogo. Ediciones Desnivel la registra en español bajo el ISBN 9788498297287.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Torcas de Chodes. Guía de escalada.: Chodes - Morata de Jalón - Arándiga, de Mikel Silván, comparte el formato de guía de roca, pero delimita otras zonas de escalada. Respecto a El arte de saber dónde: Tratado del buen gusto. Agenda de un caballero: referencias y direcciones en Madrid para una vida con criterio, de Víctor Manuel Caro Gil, sustituye el repertorio de vías por direcciones urbanas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409944712",
+        "isbn-9788483216491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3509bec3136c1257",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -1,31 +1,50 @@
 {
   "id": "isbn-9788449602122",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madrid siglo 21: Arquitectura Urbanismo Paisaje, de Raul Rispa, Iñaki Abalos y otros, encaja con quien quiere un repaso visual y textual de arquitectura, urbanismo y paisaje centrado en Madrid. No encaja con quien busca novela o guía de viaje con itinerarios, porque es un volumen de 128 páginas incluido en arte y diseño.",
+      "texto": "Raul Rispa, Iñaki Abalos, Angel Borrego e Izaskun Chinchilla figuran entre los autores de Madrid siglo 21: Arquitectura Urbanismo Paisaje. Quien sigue arquitectura, urbanismo y paisaje de Madrid tiene aquí esa triple mirada reunida.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Arquitectura, urbanismo y paisaje ordenan el planteamiento sobre Madrid siglo 21. Carmen Espegel, José María Ezquiaga, Ester Higueras, Almudena Ribot y Belinda Tato completan la autoría colectiva.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa dura y en Tapa blanda, con 128 páginas de Tanais.architecta. La tapa dura protege mejor planos y fotos para consulta y regalo; la tapa blanda aligera el peso para llevar a obra o clase.",
+      "texto": "128 páginas y dos encuadernaciones, tapa dura o tapa blanda, ofrece Tanais.architecta para Madrid siglo 21: Arquitectura Urbanismo Paisaje. La edición descrita es la de tapa blanda, fechada el 2026-11-13. Kindle y audiolibro quedan fuera de los formatos listados.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
-        "editorial"
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arquitectura de Madrid. Siglo XXI comparte ciudad y siglo, centrado en arquitectura. Madrid siglo 21: Arquitectura Urbanismo Paisaje amplía el foco al urbanismo y al paisaje, con autoría colectiva encabezada por Raul Rispa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788478128778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d52a1437c1e754f",
+  "fuente_hash": "6d62bcbdcd93a06b",
   "origen": "meta-web"
 }

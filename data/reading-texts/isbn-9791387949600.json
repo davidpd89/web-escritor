@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las leyendas más terroríficas de España (Sin límites), de Rubén Fernández, encaja con quien busca relatos de terror anclados en España. La editorial lo sitúa en historia, relatos, narrativa contemporánea, novela juvenil y tiene 160 páginas. No encaja con quien evita el miedo o prefiere novela extensa de un solo arco.",
+      "texto": "Rubén Fernández reúne leyendas terroríficas vinculadas a España en la colección Sin límites. Su clasificación juvenil y de relatos orienta la lectura hacia piezas breves de terror, no hacia una novela continuada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las leyendas más terroríficas de España (Sin límites), de Rubén Fernández, solo figura en tapa dura entre los formatos disponibles, en edición de Alfaguara. Con 160 páginas y enfoque en historia, relatos y novela juvenil, esa encuadernación resiste mejor el préstamo y la lectura por entregas. No consta en tapa blanda ni en Kindle.",
+      "texto": "Alfaguara edita Las leyendas más terroríficas de España (Sin límites) en tapa dura, con 160 páginas en castellano. Rubén Fernández firma esta edición fechada el 2026-09-03, presentada únicamente en tapa dura.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Leyendas de Bécquer: Ilustradas por Teresa Guzmán (Biblioteca Infantil y Juvenil) también trabaja con leyendas, aunque su título destaca las ilustraciones de Teresa Guzmán. Relatos de terror: Con espectaculares ilustraciones góticas. (Inclasificables) se acerca por el terror breve y se separa por ese componente gótico ilustrado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
-        "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410286641",
+        "isbn-9788413615462"
       ]
     }
   ],

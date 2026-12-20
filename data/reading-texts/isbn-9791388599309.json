@@ -4,26 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes prefieren las historias breves de terror y fantasía escritas por Tino Figueiras. Quien busque una novela con un único arco argumental continuo o un texto académico encontrará otra estructura.",
+      "texto": "Resulta afín a lectores de cuentos breves que toleran el cruce entre lo siniestro, lo fantástico y lo insólito. Relatos del lado oscuro reúne piezas sobre secretos olvidados, miedos ancestrales y episodios con animales o vuelos fuera de lo común. El conjunto alterna tensión sombría con aperturas líricas y juveniles.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una antología de terror y relatos de registro variado en lugar de una novela continuada. Tino Figueiras aborda enigmas sin explicación cerrada y zonas incómodas de la conducta humana, con presencia puntual de poesía.",
+      "evidencias": [
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 266 páginas en castellano. Ese formato permite alternar cuentos entre pausas y resulta práctico para regalar en papel, sin incluir versiones en Kindle ni audiolibro.",
+      "texto": "Relatos del lado oscuro se ofrece en tapa blanda bajo el sello Aliar 2015 Ediciones. Alcanza las 266 páginas en castellano y no presenta edición en tapa dura, e-book ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Ecos de Medianoche: Cuentos clásicos del siniestro fantástico: 1 (Ultravioleta) por el formato de cuento breve inquietante, aunque Relatos del lado oscuro incorpora motivos de aventura juvenil y poesía. A diferencia de Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas), no es una recopilación clásica conmemorativa ni viene en tapa dura.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399293517",
+        "isbn-9788491058458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44602e0fbfe807b2",
+  "fuente_hash": "ecd2d01e82cb52eb",
   "origen": "gemini-web"
 }

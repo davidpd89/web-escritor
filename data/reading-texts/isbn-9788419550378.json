@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Lovecraft y en Cthulhu desde un enfoque de ensayo. Sus 448 páginas piden una lectura pausada, por lo que encaja menos con quien busca una novela de terror o una biografía breve.",
+      "texto": "La sombra de Lovecraft: Vivir en tiempos de Cthulhu (libros singulares), de W. Scott Poole, relaciona la figura de Lovecraft con el imaginario de Cthulhu. Su clasificación combina ensayo y biografías y memorias, mientras que el título plantea una conexión entre ese universo literario y el presente. Pertenece a la colección libros singulares.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato manejable para un volumen de 448 páginas que se consulta y se relee por partes. Al no figurar otra opción entre los formatos disponibles, la elección es entre leerlo en papel o no leer esta edición.",
+      "texto": "La sombra de Lovecraft: Vivir en tiempos de Cthulhu (libros singulares) cuenta con 448 páginas en tapa blanda. Aristas Martínez publica esta obra de W. Scott Poole en castellano, con fecha editorial de 2026-09-30. El ejemplar lleva el ISBN 9788419550378.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escribir contra los hombres. Cartas de H. P. Lovecraft, Vol. I: 4 (Centellas) comparte con La sombra de Lovecraft: Vivir en tiempos de Cthulhu (libros singulares) la atención a Lovecraft. La primera obra reúne correspondencia identificada como cartas, mientras que W. Scott Poole plantea una lectura de su influencia mediante la referencia a Cthulhu y al presente. La diferencia está entre el material epistolar y el enfoque ensayístico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419550392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "238471666c220a0d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

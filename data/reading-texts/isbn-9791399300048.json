@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro olvidado: 1 (La saga de la luz) encaja con lectores de infantil y juvenil que buscan Aventuras y Ciencia ficción con preguntas sobre libertad y sentido de la vida. KIN, Ana y el enigmático Jon dejan atrás un entorno de control para adentrarse en una realidad antigua olvidada. No encaja con quien evita distopías donde se han silenciado historias durante generaciones.",
+      "texto": "Kin vive bajo un control que alcanza decisiones, pensamientos, sueños y hasta preguntas, junto a Ana y el enigmático Jon. El título lo identifica como el n.º 1 de La saga de la luz, el arranque de la serie de Vanesa Roca Pallarès.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro olvidado: 1 (La saga de la luz) está disponible en Tapa blanda en la edición de Cometas y consta de 129 páginas. Ese formato de tapa blanda se lleva en la mochila, permite subrayar y prestar sin depender de batería. Con esa extensión se lee en pocas tardes y ocupa poco en la estantería.",
+      "texto": "El libro olvidado: 1 (La saga de la luz) apareció en Cometas el 23 de noviembre de 2026 con 129 páginas en tapa blanda. Vanesa Roca Pallarès firma esa edición en castellano, ISBN 9791399300048, sin tapa dura ni Kindle.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La promesa de la esperanza: 2 (La saga de la luz) continúa con Kin, Ana y Jon tras descubrir que su mundo no era toda la verdad. Este volumen abre esa historia; aquel la prosigue como segunda entrega.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399300055"
       ]
     }
   ],

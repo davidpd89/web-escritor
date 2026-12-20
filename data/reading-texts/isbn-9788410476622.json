@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere Ensayo de historia y política y busca La otra historia de los Estados Unidos: 97 (ensayo) de Howard Zinn. No encaja con quien busca ficción, porque la obra se incluye en ensayo, historia y poder y política.",
+      "texto": "La revisión de la historia de los Estados Unidos desde una perspectiva alternativa es el eje de La otra historia de los Estados Unidos: 97 (ensayo), de Howard Zinn. Su enfoque histórico y político se dirige a adultos interesados en interpretaciones críticas del pasado estadounidense.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 774 páginas piden lectura por tramos y subrayado, propio del ensayo de Pepitas de calabaza. Es el formato recogido para la edición del 2026-09-23.",
+      "texto": "Las 774 páginas de La otra historia de los Estados Unidos: 97 (ensayo) se presentan en tapa blanda. Pepitas de calabaza publica esta edición en castellano, identificada con el ISBN 9788410476622; el título incorpora el número 97 dentro de ensayo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "titulo",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuba no existe: Historia crítica de la Revolución (ENSAYO) comparte con La otra historia de los Estados Unidos: 97 (ensayo) la revisión crítica de procesos históricos con dimensión política. José Antonio García Simón centra su estudio en la Revolución cubana, mientras Howard Zinn plantea una interpretación alternativa de la historia de los Estados Unidos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399182019"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7516866b2c6aa6f6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

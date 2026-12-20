@@ -4,35 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere en castellano un primer contacto con dinosaurios en un formato manipulable. Susaeta - Dinosaurios (Busca, encuentra y escucha), de Susaeta Ediciones, es un libro de cartón de 16 páginas que funciona por observación y búsqueda, no para quien busca capítulos largos.",
+      "texto": "Dinosaurios son el objeto de búsqueda de este título de Susaeta Ediciones, en 16 páginas de cartón. Quien busca dinosaurios para mirar y escuchar encuentra esa doble acción en el título.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como Busca, encuentra y escucha: libro de cartón de Susaeta Ediciones para buscar elementos en la página y nombrarlos. Sus 16 páginas en tapa dura se abren y cierran con facilidad y permiten jugar a encontrar en cada ilustración.",
+      "texto": "Busca, encuentra y escucha ordena el juego con los dinosaurios en 16 páginas. Primero se busca, después se encuentra y se escucha, según la secuencia del título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura como libro de cartón de 16 páginas de la serie Busca, encuentra y escucha, edición de Susaeta Ediciones. Con ese grosor y la cubierta rígida aguanta el paso de manos, la apertura repetida y el transporte en mochila sin doblarse.",
+      "texto": "16 páginas en libro de cartón en tapa dura componen Susaeta - Dinosaurios (Busca, encuentra y escucha), de Susaeta Ediciones, con fecha 2026-09-09. La escucha que anuncia el título pertenece al ejemplar impreso. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "edicion",
+        "formatos_disponibles",
         "titulo",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Busca y encuentra los dinosaurios comparte dinosaurios y búsqueda, pero su título no añade escuchar. Susaeta - Dinosaurios (Busca, encuentra y escucha) suma esa escucha, a diferencia de Susaeta - Dragones (En busca de...), centrado en dragones.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370346270",
+        "isbn-9791370345877"
       ]
     }
   ],

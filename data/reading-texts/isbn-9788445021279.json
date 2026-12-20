@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción que buscan una novela de 400 páginas de William Gibson. Quien prefiera realismo contemporáneo o una lectura breve encontrará otro género y otra extensión.",
+      "texto": "William Gibson firma Neuromante (Ciencia Ficción), novela de ciencia ficción en edición de bolsillo. Quien busca un título suelto de Gibson, sin número de serie en portada, tiene este.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Neuromante (Ciencia Ficción), de William Gibson, se publica en tapa blanda como libro de bolsillo de Booket, con 400 páginas en castellano. Ese formato reduce el volumen para llevar ciencia ficción en la mochila y leer fuera de casa, aunque la cubierta flexible se marca antes si se presta o se guarda apretada. Los formatos disponibles recogen solo el papel, por lo que leer en móvil queda fuera de esta edición.",
+      "texto": "400 páginas en tapa blanda de Booket componen Neuromante (Ciencia Ficción). No hay otro formato disponible para esta edición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Japan Sinks (Ciencia Ficción), de Sakyo Komatsu, comparte el rótulo Ciencia Ficción entre paréntesis. Neuromante (Ciencia Ficción) se diferencia por la autoría de William Gibson frente a Sakyo Komatsu.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445021262"
       ]
     }
   ],

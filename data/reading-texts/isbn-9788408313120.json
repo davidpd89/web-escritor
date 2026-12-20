@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeñas alegrías y un gato protagonista marcan Cozy Cat. Pequeñas alegrías: Feel Good Coloring Books (Varios) para quien quiere colorear. No encaja con quien busque leer una historia seguida.",
+      "texto": "Cozy Cat. Pequeñas alegrías: Feel Good Coloring Books (Varios) es un libro para colorear de Planeta Junior. Estudio PE S.A.C. firma un volumen infantil y juvenil vinculado a arte y diseño.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "48 páginas para colorear piden mesa y lápices: la tapa blanda de Planeta Junior se apoya plana por sesiones cortas. No consta versión digital entre los formatos disponibles, porque la actividad de Cozy Cat. Pequeñas alegrías: Feel Good Coloring Books (Varios) se hace sobre el papel. Para llevar de viaje ocupa poco, aunque necesita material de colorear aparte.",
+      "texto": "Pequeñas alegrías se reconoce por el ISBN 9788408313120 y por la firma de Estudio PE S.A.C. en Planeta Junior. El cuaderno de Feel Good Coloring Books (Varios) salió el 2026-01-14 en tapa blanda, con 48 páginas en castellano. No consta una versión Kindle para colorear en pantalla ni un audiolibro asociado.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cozy Cat. Días felices: Feel Good Coloring Books (Varios), de Estudio PE S.A.C., comparte serie y planteamiento para colorear, con otro subtítulo. Mimos y meriendas. Cozy coloring (Varios), de Varios autores, cambia el foco hacia mimos y meriendas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408321392",
+        "isbn-9788408306955"
       ]
     }
   ],

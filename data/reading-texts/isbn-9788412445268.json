@@ -4,22 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que prefieren relatos a una novela seguida, en un volumen de 210 páginas de Ana Francés De Velasco. Quien busque una única trama larga quizá prefiera otro formato narrativo.",
+      "texto": "Ana Francés De Velasco firma 29 minutos y medio, un libro de relatos publicado por Editorial Amarante el 2021-11-01. La editorial lo sitúa también junto a historia y narrativa contemporánea, pero la forma es de piezas cortas. Sus 210 páginas se leen relato a relato, sin exigir seguir una única trama de novela.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "29 minutos y medio, de Ana Francés De Velasco, está solo en tapa blanda, con 210 páginas de relatos. Ese formato permite abrirlo por una pieza suelta en casa o llevarlo en el bolso para lecturas interrumpidas. Quien quiera leerlo en el móvil o en un lector electrónico no tiene versión digital entre las opciones.",
+      "texto": "Editorial Amarante edita 29 minutos y medio en tapa blanda y en castellano, con fecha 2021-11-01. El volumen impreso reúne 210 páginas de relatos de Ana Francés De Velasco. No consta edición en Kindle ni en audiolibro para este título.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
         "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
         "numero_paginas",
+        "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "43 Relatos cortos e incomodos, de Gerardo Cosp Oliva, comparte la estructura por piezas con 29 minutos y medio. La ciudad es nuestra reúne a muchos autores, mientras Ana Francés De Velasco firma sola su libro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412878851",
+        "isbn-9791388391033"
       ]
     }
   ],

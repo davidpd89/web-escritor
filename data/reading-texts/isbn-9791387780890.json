@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de la novela gráfica con misterio y fantasía y quieren empezar una serie por su primer tomo. No encaja con quien busque una novela sin ilustraciones o una historia cerrada en un solo volumen.",
+      "texto": "Yan nº 01 (Novela gráfica) combina fantasía y misterio en formato de novela gráfica. Chang Sheng firma una obra vinculada editorialmente a la narrativa juvenil; el título la identifica como el n.º 01, un dato relevante para situarla dentro de su numeración.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato habitual para leer sus 344 páginas de novela gráfica con comodidad. El título lo identifica como el n.º 01, así que conviene guardarlo junto a los siguientes tomos de Chang Sheng.",
+      "texto": "Yan nº 01 (Novela gráfica) tiene 344 páginas en tapa blanda. Planeta Cómic publica esta edición de Chang Sheng en castellano, con fecha de junio de 2026 y presentación identificada expresamente como novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bungou stray dogs 10 (Nuevo pvp) comparte con Yan nº 01 (Novela gráfica) el formato de narrativa gráfica y la identificación mediante una numeración. Kafka Asagiri y Sango Harukawa firman la primera obra, mientras Chang Sheng presenta una novela gráfica vinculada a la fantasía y el misterio. Los títulos permiten distinguir sus respectivas numeraciones sin establecer una relación de continuidad entre ambas obras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467984675"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1bbb6dcbc1f6553d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

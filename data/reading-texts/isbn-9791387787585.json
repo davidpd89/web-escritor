@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bourbon Lullaby: 1 (Phoebe), de Walker Rose, encaja con lectores de romance que siguen series y quieren empezar por el primer volumen de Phoebe. Quien busque una historia autoconclusiva sin continuidad con otros libros puede notar que el título lo identifica como el n.º 1.",
+      "texto": "Walker Rose abre con Bourbon Lullaby: 1 (Phoebe) una línea de romance identificada por el título como el n.º 1. Quien empieza por el principio de Phoebe parte de este volumen de 336 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es la tapa blanda de Ediciones Pàmies, en castellano y con 336 páginas. El título lo identifica como el n.º 1 de Phoebe, así que quien siga la serie en papel puede empezar por este volumen. Al no haber Kindle ni audiolibro entre los formatos disponibles, la lectura se hace con el ejemplar físico.",
+      "texto": "Ediciones Pàmies fecha Bourbon Lullaby: 1 (Phoebe) el 2026-04-20, con ISBN 9791387787585. Walker Rose aparece en tapa blanda y en castellano, en un volumen de 336 páginas. Kindle y audiolibro no están entre los formatos de esta entrega de Phoebe.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "fecha_publicacion",
+        "isbn13",
+        "autores",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bourbon Runaway: 1 (Phoebe), también de Walker Rose, repite Bourbon y Phoebe en el título. Amor intenso (Phoebe), de Louise Bay, comparte Phoebe pero cambia de autora y de planteamiento nominal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387787851",
+        "isbn-9791387787592"
       ]
     }
   ],

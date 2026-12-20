@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan ensayo breve, de 158 páginas, en una colección llamada Libros Chiquitos. Quien espere una novela o un manual práctico encontrará otro tipo de texto.",
+      "texto": "Penélope Córdova publica Texere (Libros Chiquitos) como ensayo vinculado también a poesía según la editorial. Quien busca un texto breve de 158 páginas en Libros Chiquitos encaja con ese formato de colección.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Texere (Libros Chiquitos), de Penélope Córdova, tiene 158 páginas en tapa blanda en la edición de Las afueras. Es un volumen manejable para llevar encima, releer por partes y subrayar sin el peso de una tapa dura. Es el único formato disponible, así que no hay opción de lectura en pantalla.",
+      "texto": "Las afueras lo saca en tapa blanda con 158 páginas en castellano. Consta únicamente en ese impreso, sin edición digital listada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apocalipsis cine, de Peter Szendy, anuncia el cine en el título, mientras Texere (Libros Chiquitos) se presenta en Libros Chiquitos. Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte el terreno del ensayo, pero su título apunta a un alfabeto natural frente al Texere de Penélope Córdova.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399263213",
+        "isbn-9789566439059"
       ]
     }
   ],

@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan poesía de Eva Lucía Armas en un volumen contenido, de 120 páginas. Es una lectura para abrir por partes y detenerse en textos breves, no para seguir una trama continuada como en una novela. Quien prefiera narrativa, ensayo o una historia con personajes y desenlace encontrará aquí un planteamiento distinto.",
+      "texto": "Eva Lucía Armas firma Desangelando a angélica, un libro de poesía de 120 páginas. Su extensión breve lo sitúa como lectura poética concentrada, sin el desarrollo propio de una novela.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -13,10 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 120 páginas. Es ligero para llevarlo y abrirlo en lecturas cortas.",
+      "texto": "9781300403968 corresponde al ejemplar en tapa blanda de Desangelando a angélica que Lulu.com fechó en 2025. Son 120 páginas en castellano de Eva Lucía Armas, y la lista de formatos no añade Kindle ni audiolibro a esa poesía impresa.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amorfosis, de Lucía Ramírez Reina, permite comparar otra propuesta breve frente a Desangelando a angélica. Aquí la autoría es solo de Eva Lucía Armas y el título se centra en angélica, mientras que Amorfosis pone el acento en su propio término.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388599415"
       ]
     }
   ],

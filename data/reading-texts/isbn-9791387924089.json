@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles que disfrutan de las aventuras con misterios por resolver. Sus 160 páginas ofrecen una extensión intermedia para quienes empiezan a leer libros más largos y buscan entretenimiento narrativo en lugar de actividades o cuentos breves.",
+      "texto": "Raptor y Alexy 1 - Misterio en Crazy Pizza (Lo más visto), de Raptor Gamer y Alexy, se orienta al público infantil interesado en aventuras con misterios. El título lo identifica como el n.º 1 y sitúa la incógnita en Crazy Pizza. La combinación de aventura y misterio define el tipo de historia anunciado.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 160 páginas en un volumen de encuadernación flexible. Su extensión permite repartir la lectura entre varios días y llevar el libro al colegio o durante las vacaciones sin cargar con una edición voluminosa.",
+      "texto": "Raptor y Alexy 1 - Misterio en Crazy Pizza (Lo más visto) tiene 160 páginas en tapa blanda. Montena publica esta edición de Raptor Gamer y Alexy en castellano, con fecha editorial de mayo de 2026. El ISBN 9791387924089 identifica el volumen impreso de la colección Lo más visto.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arta Máximo Squad 2 - Misterio en el maldito campamento (Lo más visto), de Arta Game y Máximo Squad, comparte con Raptor y Alexy 1 - Misterio en Crazy Pizza (Lo más visto) una aventura infantil construida alrededor de un misterio localizado. La diferencia está en el escenario y la numeración: Arta Game y Máximo Squad sitúan la incógnita en un campamento, mientras que Raptor Gamer y Alexy la trasladan a Crazy Pizza. Ambos títulos pertenecen a Lo más visto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419501929"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "23eef66589021ce3",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

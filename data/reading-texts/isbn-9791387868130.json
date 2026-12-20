@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luis Ángel de Pablo firma La cruz de san Isidoro, misterio con novela histórica entre sus registros y 276 páginas. Quien evita el misterio o lo histórico en la ficción queda fuera de esa combinación.",
+      "texto": "Luis Ángel de Pablo construye La cruz de san Isidoro como misterio con componentes de novela histórica y narrativa contemporánea. La cruz y san Isidoro marcan el objeto y la referencia que dan título a la intriga.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La cruz de san Isidoro, de Luis Ángel de Pablo, ocupa 276 páginas de misterio con novela histórica entre sus registros. La Tapa blanda de Npq Editores se lee bien en casa y todavía se puede llevar de viaje sin convertir la maleta en biblioteca. Al no figurar Kindle entre los formatos, quien lo elija debe contar con leerlo en papel.",
+      "texto": "276 páginas en tapa blanda recogen La cruz de san Isidoro, de Luis Ángel de Pablo, editada por Npq Editores en castellano. La extensión corresponde a una novela de misterio con componentes históricos y contemporáneos citados para la obra. Su fecha editorial es 2026-02-16 y el formato disponible es la tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial",
         "formatos_disponibles",
-        "editorial"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El juego de Dante (Matchstories thriller) comparte la mecánica de thriller, pero su referencia es Dante frente a san Isidoro. Ocaso en las columnas de Hércules, de María José Vidal Castillo, sitúa su evocación histórica en las columnas de Hércules, no en una cruz.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408320302",
+        "isbn-9791388037610"
       ]
     }
   ],

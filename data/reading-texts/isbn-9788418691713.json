@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Almería y sus ventas y posadas ocupan las 672 páginas de Andrés Cabrera López. Quien busque historia general o una guía actual de alojamientos encontrará un estudio local e histórico muy extenso, centrado en Ventas y posadas de Almería.",
+      "texto": "Almería y sus ventas y posadas ocupan las 672 páginas de Ventas y posadas de Almería, de Andrés Cabrera López, clasificado en historia. Es una extensión larga para un objeto local concreto, con fecha 2026-02-27 y edición de Entorno Grafico S.l.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ventas y posadas de Almería, de Andrés Cabrera López, alcanza 672 páginas de historia en tapa blanda de Entorno Grafico S.l. Es un volumen de consulta en mesa, para abrir por partes y tomar notas; no figura Kindle que aligere ese peso en desplazamientos.",
+      "texto": "672 páginas en tapa blanda forman el único formato de Ventas y posadas de Almería, de Andrés Cabrera López, en Entorno Grafico S.l. La fecha 2026-02-27 corresponde a ese volumen impreso, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almería legendaria: 2 (Colección Hércules), de Diego Fernández López, comparte Almería como territorio. Andrés Cabrera López se ocupa de ventas y posadas; Diego Fernández López presenta Almería legendaria: 2 (Colección Hércules).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412983876"
       ]
     }
   ],

@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soy un narval, de Rosie Greening, pertenece a la literatura infantil y presenta al narval como tema central desde el título. Sus 32 páginas ofrecen una extensión reducida para compartir la lectura o abordarla en sesiones breves. No responde a quien busca una novela juvenil extensa o una obra de consulta técnica sobre animales.",
+      "texto": "Rosie Greening pone un narval como protagonista de Soy un narval, un álbum infantil de 32 páginas. Su extensión corta lo sitúa en lecturas compartidas y en primeros contactos con animales marinos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Soy un narval se presenta en tapa dura, con 32 páginas y edición de Susaeta Ediciones. La encuadernación rígida permite conservar el ejemplar en una biblioteca infantil y manipularlo durante lecturas compartidas. Su extensión facilita terminar el libro en pocas sesiones, sin necesidad de dividir una narración larga.",
+      "texto": "Susaeta Ediciones registra Soy un narval el 18 de mayo de 2026 con ISBN 9791370343743. El álbum de Rosie Greening suma 32 páginas en tapa dura y en castellano. No consta Kindle ni audiolibro junto a esa edición infantil.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pequeño narval (Acaríciame y verás...), de Susaeta Ediciones, también gira en torno a un narval. Soy un narval lleva la firma de Rosie Greening y se anuncia desde la voz del animal en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "354a4909b56b2432",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

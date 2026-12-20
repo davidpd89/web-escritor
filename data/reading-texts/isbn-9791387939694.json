@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía amorosa que buscan un volumen breve de Catulo, de 84 páginas. Quien prefiera narrativa actual o un libro extenso encontrará aquí poemas en una edición corta.",
+      "texto": "Catulo protagoniza Poemas de amor: 15 (Poesía Universal, Serie menor), con el amor como tema declarado desde el título. Sus 84 páginas y la Serie menor lo presentan como una entrega breve dentro de Poesía Universal.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace manejable un libro de 84 páginas para leerlo fuera de casa o llevarlo en el bolso. Si se va a consultar a menudo, las cubiertas flexibles exigen más cuidado al guardarlo.",
+      "texto": "84 páginas en tapa blanda componen Poemas de amor: 15 (Poesía Universal, Serie menor), de Catulo, en Editorial Renacimiento. Tapa blanda es el único formato disponible para esta entrega.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poemas, de Alfonsina Storni, comparte la presentación escueta como poemario. Poemas de amor: 15 (Poesía Universal, Serie menor) precisa el amor y la serie, frente al título general de Alfonsina Storni.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798313254234"
       ]
     }
   ],

@@ -1,40 +1,51 @@
 {
   "id": "isbn-9788428575577",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que desean acompañar los tiempos litúrgicos de 2027 con textos evangélicos y reflexiones del Papa León XIV. La letra grande favorece a quienes prefieren caracteres de mayor tamaño, mientras que su organización litúrgica responde menos a una búsqueda de narrativa religiosa.",
+      "texto": "Ciclo B, letra grande y año 2027 definen el Evangelio que prepara Equipo San Pablo. Comentarios y discursos del Papa León XIV a los tiempos litúrgicos acompañan a quien sigue ese ciclo en 480 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Tiempos litúrgicos y discursos del Papa León XIV enmarcan los comentarios del Evangelio 2027. Equipo San Pablo lo integra en Evangelios y Misales, con Editorial San Pablo y fecha 2026-09-16.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda combina 480 páginas con una presentación en letra grande. El tamaño de los caracteres facilita la lectura frecuente, mientras que la cubierta flexible permite manejar el volumen durante las consultas vinculadas al calendario litúrgico.",
+      "texto": "480 páginas en tapa blanda y letra grande forman la presentación de Editorial San Pablo para Evangelio 2027. Ciclo B y comentarios del Papa León XIV se leen en esa única encuadernación entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nuevo Testamento: Edición popular y Nuevo Testamento Ilustrado para Niños: Recuerdo de mi Primera Comunión comparten con esta obra la autoría de Equipo San Pablo y su fundamento cristiano. Frente a la edición popular y la destinada al público infantil, este volumen incorpora intervenciones del Papa León XIV y se vincula al calendario litúrgico de 2027.",
+      "texto": "Nuevo Testamento: Edición popular comparte Equipo San Pablo, pero se anuncia como edición popular y no como Ciclo B. Evangelio 2027 añade letra grande y discursos del Papa León XIV.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788428574259",
         "isbn-9788428574594"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f28ba7c4914881b8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "47cb734e0e2a607e",
+  "origen": "meta-web"
 }

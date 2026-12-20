@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la geodesia y su dimensión histórica y científica. El enfoque anunciado en el título, que combina 50 años de ciencia y experiencia, se aleja de los libros de historia general y de las lecturas de entretenimiento.",
+      "texto": "Geodesia: 50 años de ciencia y vivencia abarca medio siglo ligado a la geodesia. Melvin J. Hoyer R. firma el libro que Athena Ediciones incluye en ciencia.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 263 páginas en castellano. Su extensión permite abordar la trayectoria científica anunciada en el título mediante una lectura continuada o distribuirla en varias sesiones de estudio.",
+      "texto": "Athena Ediciones publica Geodesia: 50 años de ciencia y vivencia, de Melvin J. Hoyer R., en tapa blanda de 263 páginas y también en Kindle. El impreso en castellano lleva ISBN 9789808029055 y publicación editorial 2026-11-02. No figuran tapa dura ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antropología e Historia. Intersecciones teóricas (SIN COLECCION), de Arsenio Dacosta Martínez, cruza antropología e historia desde las intersecciones teóricas. Geodesia: 50 años de ciencia y vivencia se acota a una disciplina, la geodesia, y a un arco de 50 años.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788416335589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "663e02a38d64c205",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c7d1156e14089091",
+  "origen": "meta-web"
 }

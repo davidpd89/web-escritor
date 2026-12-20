@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde la etapa juvenil que siguen sagas de Misterio y thriller en el colegio o instituto. No encaja con quien evita las continuaciones, porque Hermana desaparecida/ Sister, Missing: La impactante secuela del thriller juvenil superventas y multipremiado \"Chica desaparecida\", que ha vendido más ... de ejemplares.: 2 (Trilogía Desaparecida) requiere conocer la entrega anterior.",
+      "texto": "Sophie McKenzie continúa Chica desaparecida con Hermana desaparecida, secuela de thriller juvenil. El título lo identifica como el n.º 2 de Trilogía Desaparecida. Son 300 páginas, así que el orden de lectura importa antes de empezarlo.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de thriller juvenil en formato de secuela. El título lo identifica como el n.º 2 de Trilogía Desaparecida y la editorial lo incluye en aventuras, misterio, narrativa contemporánea y novela juvenil, con 300 páginas.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Con 300 páginas, es una edición ligera para mochila y lectura seguida de la saga de Sophie McKenzie.",
+      "modulo": "encaje_documentado",
+      "texto": "Hermana desaparecida / Sister, Missing mantiene el thriller juvenil de Chica desaparecida. La desaparición pasa de una chica a una hermana en el propio título. Esa continuidad define su lugar en Trilogía Desaparecida.",
       "evidencias": [
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial el Pirata publica Hermana desaparecida en tapa blanda, sin Kindle ni audiolibro recogidos. Esta versión en castellano tiene 300 páginas. Su fecha es el 25 de marzo de 2026.",
+      "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "autores"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La chica invisible comparte el protagonismo juvenil sugerido por su título, sin anunciarse como secuela. El puzle de cristal: 2 también lleva un 2, aunque su título pone el acento en un puzle.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408184782",
+        "isbn-9788408205692"
       ]
     }
   ],

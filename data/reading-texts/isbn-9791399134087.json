@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antología Mundial de poesía y narrativa: 2026, de Leo Zelada, encaja con quien disfruta de poesía y relatos breves reunidos en un mismo volumen. Quien busque novela larga de una sola trama no encontrará aquí esa continuidad.",
+      "texto": "Leo Zelada reúne piezas breves de 130 páginas pensadas para quienes leen selecciones corales de verso y prosa breve. La presencia simultánea de poesía y narrativa la acerca a lectores interesados en el cruce de registros más que en una novela lineal.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Antología Mundial de poesía y narrativa: 2026 circula en tapa blanda y suma 130 páginas. El formato ligero facilita la lectura por piezas y el transporte, y la extensión corta permite terminarlo en pocas sesiones.",
+      "texto": "Aebius edita el ejemplar en Tapa blanda, en castellano, con 130 páginas y fecha de publicación 2026-11-03. El catálogo recoge únicamente esta edición impresa bajo el ISBN 9791399134087.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en el formato antológico con En un mundo raro: Antología de voces LGTBIQ+ en español, aunque aquí el foco recae en la curaduría de Leo Zelada frente a ese repertorio coral. Respecto a Palabras en Sinfonía: Casi Poesía y Relatos, mantiene la mezcla de poema y relato con un marco de compilación anual.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412862225",
+        "isbn-9798397217422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "783e3027434dc0e0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

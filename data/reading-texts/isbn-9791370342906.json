@@ -4,33 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que empiezan a nombrar colores y animales del bosque en un libro de 12 páginas; Susaeta Ediciones lo edita como libro de cartón. No encaja con quien busca una historia larga de aventuras con trama y diálogos.",
+      "texto": "Colores del bosque (Cintas de colores) aprende colores dentro del bosque, en 12 páginas con cintas que los refuerzan. Cada color se nombra vinculado a ese entorno, no en una lista abstracta de colores. Sirve para quien quiere asociar color y escenario natural en un álbum breve de cartón.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "categorias",
-        "autores"
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro de cartón con cintas de colores que se pueden tirar y mover para descubrir el bosque. Cada doble página propone señalar un color, seguir la cinta con el dedo y nombrar lo que aparece.",
+      "texto": "Señalar la cinta, nombrar su color y buscar ese mismo color en la página del bosque ordena la actividad. Las cintas de colores acompañan las 12 páginas y dan un apoyo táctil y visual a cada nombre. Al repetir el recorrido, se puede pedir que se encuentre la cinta del color que se diga.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura como libro de cartón de Susaeta Ediciones; son 12 páginas con cintas de colores del bosque que se tiran y se deslizan para nombrar cada tono. El cartón rígido aguanta el uso diario en el suelo y se limpia con un paño, y el formato de 12 páginas se lee en dos minutos y cabe en la mochila del parque.",
+      "texto": "Cintas de colores y páginas de cartón definen la edición en tapa dura de Susaeta Ediciones, fechada el 2026-04-14. Colores del bosque tiene 12 páginas en castellano y no consta en tapa blanda. Tampoco hay versión digital, porque las cintas forman parte del objeto físico que se manipula.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formato_edicion",
-        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colores de la granja (Cintas de colores) comparte cintas y aprendizaje de colores, pero traslada la escena a la granja. Colores del mar (Cintas de colores) lleva esos colores al mar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370342890",
+        "isbn-9791370342913"
       ]
     }
   ],

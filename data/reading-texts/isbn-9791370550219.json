@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Psicología y de Manuales y formación que quieran una introducción a la psicoterapia como ciencia y arte con Ana González Isasi. No encaja con quien busque novela, autoayuda general o un relato de casos personales, porque Psicoterapia esencial: ciencia y arte: 35 (Psicología) es un texto formativo.",
+      "texto": "Psicoterapia clínica y técnica formativa convergen en Psicoterapia esencial: ciencia y arte: 35 (Psicología), obra de Ana González Isasi. Responde a quienes consultan material de consulta y estudio vinculado a la práctica terapéutica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Psicoterapia esencial: ciencia y arte: 35 (Psicología) está en Tapa blanda, con 162 páginas en edición de Sintesis. Con 162 páginas, la Tapa blanda resulta manejable para estudio y para llevar a clase o a consulta.",
+      "texto": "Ciento sesenta y dos páginas reúne la edición de Sintesis en tapa blanda, con ISBN 9791370550219 y fecha del 2026-10-22. Psicoterapia esencial: ciencia y arte: 35 (Psicología), de Ana González Isasi, se publica en castellano sin edición en tapa dura ni alternativa digital.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a EMDR y Procesamiento emocional: Trabajando en pacientes con desregulación grave, de Anabel Gonzalez, este libro mantiene el eje psicoterapéutico pero se presenta como síntesis general y no como intervención focalizada en desregulación grave. Con Neurociencia y psicoterapia: 1, de Fernando Mansilla Izquierdo, difiere en el peso del cruce neurobiológico frente al planteamiento de Ana González Isasi.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409146246",
+        "isbn-9791388125836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f28143cf78a9ac78",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

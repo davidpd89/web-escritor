@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Ármonsin. Ángel caído: 1 encaja con lectores que disfrutan de las aventuras fantásticas y de la combinación entre fantasía y romance. Se aleja de los gustos de quienes prefieren historias estrictamente realistas o relaciones sentimentales sin componentes sobrenaturales.",
+      "texto": "Ángel caído abre El libro de Ármonsin, identificado en el título como el n.º 1, dentro de la fantasía de Pedro J. G. Vilchez. Edición Punto Didot lo presenta en 190 páginas, punto de entrada a Ármonsin antes de entregas posteriores.",
       "evidencias": [
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 190 páginas, la edición en tapa blanda ofrece una lectura de extensión moderada en castellano. El formato físico permite conservar el ejemplar junto a otros libros de fantasía sin ocupar demasiado espacio en la estantería.",
+      "texto": "Edición Punto Didot edita El libro de Ármonsin. Ángel caído: 1 en tapa blanda. El volumen en castellano alcanza 190 páginas, sin Kindle ni audiolibro en los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "formato_edicion",
         "idioma",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El multiverso y los portales mágicos, de Héctor Belmar Garrido, pone los portales en primer plano frente al ángel caído de Pedro J. G. Vilchez. Magia Perdida 3 - Revelaciones, de Daniel Rocal, se presenta como tercera entrega, mientras este título lleva el n.º 1.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388206771",
+        "isbn-9781326801700"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5cfc58f06a6b371",
-  "origen": "chatgpt-web"
+  "fuente_hash": "10142366b6a26a13",
+  "origen": "meta-web"
 }

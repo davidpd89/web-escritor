@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Ensayo, Filosofía y Política y actualidad en Fuego amigo, de Luisa Posada Kubissa. Con 128 páginas, no encaja con quien busca una novela extensa.",
+      "texto": "128 páginas concentran Fuego amigo, de Luisa Posada Kubissa, publicado por Editorial Comares. Su título breve y esa extensión corta lo sitúan como lectura ensayística de una sentada larga, entre filosofía y política y actualidad. Quien busque un texto extenso y sistemático encontrará aquí, en cambio, un volumen de 128 páginas.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, la edición de Comares suma 128 páginas en castellano, un volumen breve para anotar, subrayar y dejar sobre la mesa de trabajo. En Kindle se lee en el móvil o en un lector electrónico sin cargar el ejemplar, práctico si se consulta por partes fuera de casa. Para marcar pasajes con bolígrafo conviene el papel; para llevarlo siempre encima, el Kindle.",
+      "texto": "Comares ofrece Fuego amigo en tapa blanda y en Kindle, las dos opciones recogidas. El impreso de Luisa Posada Kubissa suma 128 páginas, mientras el Kindle evita esa encuadernación flexible. La elección se reduce a papel breve o lectura digital del mismo título.",
       "evidencias": [
-        "formatos_disponibles",
         "edicion",
-        "numero_paginas",
-        "idioma"
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Filosofía política de un ignorante inquieto, de Juan M Blanco, nombra de forma explícita la filosofía política en su título. Fuego amigo, de Luisa Posada Kubissa, usa en cambio una expresión breve sin subtítulo explicativo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370082291"
       ]
     }
   ],

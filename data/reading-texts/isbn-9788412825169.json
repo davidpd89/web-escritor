@@ -4,18 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores juveniles que buscan fantasía con romance en una novela de 356 páginas. No encaja igual con quien quiera fantasía adulta sin componente romántico o una lectura muy breve.",
+      "texto": "Clara Gilman firma Entre dulces y plastilina: La cinta de la vida (VALKIRIA), situada entre fantasía, romance y narrativa juvenil. Sus 356 páginas plantean una lectura juvenil extensa en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 356 páginas se llevan mejor que en un volumen rígido para leer fuera de casa. Es el único formato disponible, por lo que no hay opción de lectura en el móvil.",
+      "texto": "Valhalla Ediciones edita Entre dulces y plastilina: La cinta de la vida (VALKIRIA) en tapa blanda. El volumen tiene 356 páginas y no aparece en Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Thorn Season nº 01/03 Thorn Season: 1 (Romantasy), de Kiera Azar, comparte el terreno del romantasy con Entre dulces y plastilina: La cinta de la vida (VALKIRIA). El libro de Clara Gilman se distingue por la imagen de los dulces y la plastilina en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445018781"
       ]
     }
   ],

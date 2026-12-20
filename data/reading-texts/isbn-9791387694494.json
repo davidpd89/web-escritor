@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando Ariza González examina la correspondencia editorial con Estados Unidos vinculada a Pío Baroja y Vicente Blasco Ibáñez, en 188 páginas de ensayo. No encaja con quien busque una novela de ninguno de los dos escritores ni una lectura ligera de ficción.",
+      "texto": "Fernando Ariza González estudia la correspondencia editorial de Pío Baroja y Vicente Blasco Ibáñez con Estados Unidos. Quien sigue la historia editorial de ambos autores encuentra aquí ese vínculo concreto.",
       "evidencias": [
         "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 188 páginas se ofrecen en tapa blanda, un formato cómodo para subrayar y consultar pasajes concretos. Al tratarse de un ensayo breve, el ejemplar impreso facilita volver atrás sin depender de pantalla.",
+      "texto": "Sílex Ediciones publica las 188 páginas solo en tapa blanda. Esa encuadernación es la única disponible para el estudio de Fernando Ariza González.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La otra historia de los Estados Unidos: 97 (ensayo) comparte Estados Unidos como referencia, pero anuncia una historia general de ese país. Pío Baroja y Vicente Blasco Ibáñez:: Correspondencia editorial con Estados Unidos se concentra en la correspondencia editorial de Pío Baroja y Vicente Blasco Ibáñez.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410476622"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17292123a5bd2e45",
+  "fuente_hash": "0c89143429d22190",
   "origen": "meta-web"
 }

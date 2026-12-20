@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tren a Jasenovac, de Alejandra Arévalo, pertenece a la novela histórica y sitúa Jasenovac como referencia central desde el título. Sus 292 páginas ofrecen una extensión intermedia para lectores de ficción vinculada a escenarios históricos; encaja menos con quienes buscan una obra de historia documental o un relato de ambientación contemporánea.",
+      "texto": "Jasenovac es la referencia geográfica central de Tren a Jasenovac, de Alejandra Arévalo. La obra pertenece a la novela histórica y utiliza un trayecto ferroviario hacia ese lugar como elemento de identificación de su planteamiento narrativo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 292 páginas, Tren a Jasenovac se presenta en tapa blanda, publicada por Fabula Nova en castellano. Esta edición permite leer y conservar la novela en papel, con una extensión menor que la de muchas narraciones históricas de varios volúmenes; también facilita volver a pasajes concretos sin utilizar dispositivos.",
+      "texto": "Tren a Jasenovac ocupa 292 páginas en la edición de tapa blanda publicada por Fabula Nova. El volumen está en castellano, lleva el ISBN 9788412719444 y tiene fecha editorial del 15 de septiembre de 2023.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A donde te lleve el tiempo / Wherever Time Takes You, de Ana Lilia Cepeda, comparte con Tren a Jasenovac la referencia a un desplazamiento como elemento del título, aunque el primero lo relaciona con el tiempo y el segundo señala un destino geográfico concreto. A orillas del destino: Cuando no se olvida el camino (Vidas pasadas), de Isabel Casco, también introduce la idea de un recorrido, pero incorpora expresamente las vidas pasadas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073862240",
+        "isbn-9788409930098"
       ]
     }
   ],

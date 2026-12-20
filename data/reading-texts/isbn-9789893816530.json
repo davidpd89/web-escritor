@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y sigue a Carla Parcero Almeida, con un libro breve de 104 páginas publicado por Ibera. No encaja con quien busca narrativa extensa o un manual de economía y empresa, porque El canto de la flor pertenece a poesía y su extensión no da para desarrollo argumental largo.",
+      "texto": "Una flor que canta da imagen y título al poemario de Carla Parcero Almeida, clasificado en Poesía. Con 104 páginas, El canto de la flor se sitúa en una extensión media para leer versos sin llegar a un volumen extenso.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura entre los formatos disponibles. Sus 104 páginas de Ibera se sostienen bien en estantería y resisten el paso de lecturas.",
+      "texto": "104 páginas en tapa dura componen la única edición de Ibera de El canto de la flor. No aparece tapa blanda, Kindle ni audiolibro, de modo que la poesía de Carla Parcero Almeida se ofrece en ese volumen rígido en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canto de silencio (Poesía), de Paz Martín-Pozuelo, opone silencio al canto de la flor de Carla Parcero Almeida. Canto a mi tierra, de Juan Pérez García, dirige el canto a la tierra de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388532344",
+        "isbn-9791387838461"
       ]
     }
   ],

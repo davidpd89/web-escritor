@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca a Alex Landragin y una historia de dos almas con cruces en el tiempo; Historia de dos almas. Cruces (NEFELIBATA) se inscribe en fantasía, romance y novela histórica. No encaja con quien quiere ensayo puro o una novela contemporánea sin elemento fantástico.",
+      "texto": "Historia de dos almas. Cruces (NEFELIBATA), de Alex Landragin, se sitúa en el cruce entre fantasía, romance y novela histórica. Su clasificación temática reúne estos tres ámbitos narrativos, mientras que el título coloca la relación entre dos almas en el centro de la identificación de la obra.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 400 páginas de Duomo Ediciones dan para una lectura seguida sin un volumen excesivo. Al aparecer solo Tapa blanda, esa edición en castellano concentra la oferta para este título.",
+      "texto": "Duomo Ediciones publica Historia de dos almas. Cruces (NEFELIBATA) en tapa blanda, con 400 páginas en castellano. El volumen pertenece a la colección NEFELIBATA y corresponde a la edición de Alex Landragin fechada el 26 de octubre de 2026.",
       "evidencias": [
-        "numero_paginas",
         "editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Thistlemarsh. Los fae se están mudando (Ficción crossover), de Moorea Corrigan, permite comparar dos propuestas con elementos fantásticos. La diferencia está en sus puntos de partida: Thistlemarsh anuncia la llegada de los fae, mientras que Historia de dos almas. Cruces (NEFELIBATA), de Alex Landragin, se presenta mediante una combinación de fantasía, romance y novela histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427256385"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d49bc1889995ed6d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

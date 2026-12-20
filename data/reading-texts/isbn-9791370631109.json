@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica que prefieren una extensión contenida, de 200 páginas. Quien busque historia ensayística o ciencia ficción encontrará aquí una propuesta narrativa de otro tipo.",
+      "texto": "Encarna Hernández Vizcaíno construye una novela histórica de extensión contenida, con 200 páginas en castellano. Letrame la publicó el 2026-10-19 dentro de su línea de ficción histórica.",
       "evidencias": [
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Niño de noche, de Encarna Hernández Vizcaíno, tiene tapa blanda y Kindle. En papel, sus 200 páginas forman una novela histórica manejable para bolso o mochila y para prestar una vez terminada. En Kindle se lee en el móvil en trayectos y se evita cargar el volumen, a cambio de no tener ejemplar físico.",
+      "texto": "Tapa blanda y Kindle conviven en la ficha de Niño de noche, publicada el 2026-10-19 en castellano. El ejemplar impreso de Letrame reúne 200 páginas de novela histórica, mientras que Kindle ofrece la edición electrónica del mismo título de Encarna Hernández Vizcaíno. Elegir entre ambos depende de si se prefiere el volumen físico de 200 páginas o el acceso digital.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
+        "titulo",
+        "fecha_publicacion",
+        "idioma",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El barro dorado: Balada de manises, de José Andrés Muniain Hernández, esta novela no ancla su título en un oficio artesanal concreto. En comparación con El dios hambriento / The Hungry God, de Enrique Serna, mantiene el marco de novela histórica sin recurrir a una edición bilingüe en el encabezamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388202391",
+        "isbn-9786073876636"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74bced718db56288",
-  "origen": "meta-web"
+  "fuente_hash": "59b3aa44eae4bb63",
+  "origen": "gemini-web"
 }

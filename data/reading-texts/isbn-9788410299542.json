@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una narración basada en hechos reales escrita por Daniel Verdú, con el enfoque de biografías y memorias. Quien busque una novela inventada o un ensayo académico no encontrará aquí ese planteamiento.",
+      "texto": "La bola (Narrativa basada en hechos reales), de Daniel Verdú, se presenta como una obra vinculada a acontecimientos reales. Su clasificación biográfica y el subtítulo editorial la sitúan dentro de la narración de experiencias o sucesos documentales. El enfoque anunciado combina tratamiento narrativo y referencia a hechos reales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,21 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La bola, de Daniel Verdú, solo se ofrece en tapa blanda, con 224 páginas en castellano en la edición de Alfaguara. Esa extensión se lee en pocas sesiones y la encuadernación blanda lo hace cómodo de llevar y de sostener durante una lectura seguida. Al ser una narración basada en hechos reales, el formato acompaña una lectura de principio a fin más que una consulta por fragmentos.",
+      "texto": "Alfaguara publica La bola (Narrativa basada en hechos reales) en tapa blanda, con 224 páginas. La edición en castellano de Daniel Verdú lleva el ISBN 9788410299542. El volumen pertenece a la línea identificada como Narrativa basada en hechos reales.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hay algo que no es como me dicen: El caso de Nevenka Fernández contra la realidad (Narrativa basada en hechos reales), de Juan José Millás, comparte con La bola (Narrativa basada en hechos reales) el tratamiento narrativo de acontecimientos reales. La diferencia está en la identificación del asunto: Juan José Millás presenta expresamente el caso de Nevenka Fernández, mientras que Daniel Verdú utiliza La bola como título sin señalar en él un caso concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410299160"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "debfbfac38ca6b1a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

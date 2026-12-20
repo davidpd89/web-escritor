@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sinsentido: 01 (Ficción), de María Sánchez, se sitúa en narrativa contemporánea y suma 210 páginas. El 01 del título conviene tenerlo presente si se busca un volumen identificado con ese número. Quien quiera poesía, ensayo o una historia de otro género encontrará aquí ficción contemporánea en castellano.",
+      "texto": "Sinsentido: 01 (Ficción), de María Sánchez, pertenece a la narrativa contemporánea. El título introduce el sinsentido como referencia temática y lo identifica como el n.º 01 de Ficción, una indicación para lectores adultos que siguen esta línea de publicaciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Elísea ofrece tapa blanda para un texto de 210 páginas. Ese tamaño permite leer en el transporte, guardar el ejemplar en un bolso y retomarlo sin cargar un tomo grueso. Para quien lee solo en móvil, la decisión pasa por aceptar el papel.",
+      "texto": "Sinsentido: 01 (Ficción) ofrece 210 páginas en una edición de tapa blanda. Editorial Elísea publica esta obra de María Sánchez en castellano, con fecha editorial de marzo de 2026 y el número 01 incorporado al título.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Flores que crecen en la sombra: 1 (Ficción) comparte con Sinsentido: 01 (Ficción) la identificación mediante un número y la referencia a Ficción. Charo Santana utiliza una imagen vegetal asociada a la sombra, mientras que María Sánchez sitúa el sinsentido en el centro de su título; ambas obras se presentan dentro de la narrativa de ficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370296940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2b94da663d5262c9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

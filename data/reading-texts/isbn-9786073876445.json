@@ -1,27 +1,43 @@
 {
   "id": "isbn-9786073876445",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la economía y el desarrollo de habilidades empresariales desde una perspectiva práctica. Se aleja de las preferencias de quienes buscan ficción o entretenimiento narrativo.",
+      "texto": "Quienes trabajan en economía, ventas o gestión comercial hallan en El método Briones / The Briones Method una propuesta breve firmada por Beltrán Briones. La obra cruza formación práctica con el enfoque de autoayuda económica que señala la editorial.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 144 páginas, la edición en tapa blanda resulta manejable para alternar la lectura con la toma de apuntes. El soporte impreso permite marcar pasajes y recuperarlos durante consultas posteriores.",
+      "texto": "Penguin Random House Grupo Editorial publica esta referencia en tapa blanda con 144 páginas, sin alternativa digital ni audiolibro en el catálogo. Es una extensión compacta pensada para revisar conceptos de principio a fin en pocas sesiones.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El Método Briones: Cómo promocionar y vender cualquier cosa (Economía y finanzas), de Beltrán Briones, comparte autoría y foco comercial, pero esta edición bilingüe en el título plantea un recorrido más acotado en extensión. A diferencia de El libro rojo de la venta consultiva: 100 claves para vender más y mejor, de Cosimo Chiesa, no se organiza como repertorio numerado de cien pautas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387513535",
+        "isbn-9791388080784"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3514041c08f01fcf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "577faede63c8c6fd",
+  "origen": "gemini-web"
 }

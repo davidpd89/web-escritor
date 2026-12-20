@@ -1,28 +1,47 @@
 {
   "id": "isbn-9791388431357",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El interés por el arte y el diseño define al lector de este volumen de 190 páginas escrito por Antonio Perez Bayonas sobre Francisco salzillo. No responde a quien busque ficción narrativa, novelas de entretenimiento o guías prácticas de uso inmediato.",
+      "texto": "Dirigido a lectores interesados en la escultura y el patrimonio artístico vinculados a Francisco salzillo a través del fuego. Antonio Perez Bayonas reúne este estudio de 190 páginas bajo el sello Diego Marin Librero Editor SL.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Únicamente se comercializa en tapa blanda, un formato ligero para manejar sus 190 páginas con comodidad durante la lectura en casa o en desplazamiento. Quienes prefieran ediciones en tapa dura, libro electrónico o audiolibro no cuentan con alternativa en esta ficha.",
+      "texto": "Diego Marin Librero Editor SL edita Francisco salzillo a través del fuego en tapa blanda y en castellano. La tirada fechada el 2026-10-05 reúne 190 páginas sin alternativa digital ni cartoné en el catálogo.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Piel de Hierro: Geometría, materia y vacío, de Francisco Javier Arias Santos comparte con Francisco salzillo a través del fuego la atención a la escultura y al trabajo sobre la materia, pero aquí el eje es la figura de Antonio Perez Bayonas. Frente a Diego el rojo, de Guadalupe Rivera Marín, se aleja del retrato biográfico de una figura histórica para centrarse en un estudio de arte y diseño.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786078738663",
+        "isbn-9788409926725"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba752d0c9c1a6124",
+  "fuente_hash": "858a5b08f80e245e",
   "origen": "gemini-web"
 }

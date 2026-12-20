@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Contrapaso. Los Hijos De Los otros un cómic de 152 páginas de misterio con base histórica, obra de Teresa Valero. No encaja con quien evita la novela gráfica o las historias ambientadas en un contexto de investigación con trasfondo histórico.",
+      "texto": "Teresa Valero firma Contrapaso. Los Hijos De Los otros, incluido en cómic y novela gráfica. Norma Editorial también lo sitúa en historia y misterio.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, las 152 páginas de Contrapaso. Los Hijos De Los otros quedan protegidas y lucen mejor en estantería y regalo. En Kindle se lleva completo en el móvil y permite ampliar viñetas y textos de apoyo.",
+      "texto": "152 páginas y tapa dura definen el impreso de Norma Editorial del 2021-03-26. Contrapaso. Los Hijos De Los otros consta además en Kindle.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blacksad 6. Todo cae - Primera parte se identifica como Primera parte y lleva el 6 en el título. Contrapaso. Los Hijos De Los otros, de Teresa Valero, no lleva numeración en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467947502"
       ]
     }
   ],

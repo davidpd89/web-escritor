@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía breve en castellano con aire de fábula, de 136 páginas. Resulta menos indicada para quienes prefieren novelas extensas o registros ajenos a lo fantástico.",
+      "texto": "Nicolás Fernández Medrano presenta Malebolge y los Niños Perdidos como una nueva fábula. Sus 136 páginas combinan fantasía y aventuras en una extensión breve.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 136 páginas ofrecen una edición física resistente para estantería o regalo. Al ser el único formato disponible en esta ficha, no hay alternativa digital ni de audio en el catálogo.",
+      "texto": "136 páginas en tapa dura forman Nueva fábula: Malebolge y los Niños Perdidos, de Nicolás Fernández Medrano. Grupo Editorial Arcanas lo publica en castellano el 21 de diciembre de 2026. No consta en tapa blanda ni en digital, así que la fábula breve se adquiere encuadernada en duro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., forma parte de una trilogía declarada. Crónicas de un viaje por la Atlántida, de Héctor Belmar Garrido, sitúa la aventura en la Atlántida.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781953540522",
+        "isbn-9791388449482"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7442d2c0fd552dfb",
-  "origen": "gemini-web"
+  "fuente_hash": "e912b0458135632b",
+  "origen": "meta-web"
 }

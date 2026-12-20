@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788448043698",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la música de Prince y en la conmemoración del aniversario de Purple Rain. Su atención a una referencia musical concreta lo diferencia de los libros destinados al aprendizaje de instrumentos o al estudio general de la teoría musical.",
+      "texto": "Prince y Purple Rain ocupan el título en su 40 Aniversario, dentro de Música. Andrea Swensson escribe para quien sigue a Prince y quiere un volumen centrado en ese disco y esa etapa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible en tapa dura consta de 176 páginas y cuenta con una cubierta rígida que protege el volumen durante su conservación. Es un formato físico adecuado para regalar o incorporar a una colección de libros sobre música.",
+      "texto": "Prince & Purple Rain. 40 Aniversario (Música), de Andrea Swensson, sale en Libros Cúpula en tapa dura con 176 páginas. Es el único formato disponible, sin Kindle ni audiolibro, para un volumen centrado en Prince y en Purple Rain. Quien lo quiera leer tendrá que hacerlo en esa edición impresa en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Mr. Moonlight: Brian Epstein y la creación de los Beatles (Música), de Philip Norman, ambos miran la música desde una figura y un momento concretos. Prince & Purple Rain. 40 Aniversario se ancla en un álbum; el otro, en Brian Epstein y la creación de los Beatles.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448049461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fc264aa288a54ed",
-  "origen": "chatgpt-web"
+  "fuente_hash": "159cd915439721d3",
+  "origen": "meta-web"
 }

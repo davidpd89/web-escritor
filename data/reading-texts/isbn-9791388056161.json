@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que quieren una novela de 288 páginas de Charlotte Wood. Quien busque fantasía, romance de género o un ensayo encontrará otra clase de lectura.",
+      "texto": "Charlotte Wood firma El retiro: 370, novela contemporánea de 288 páginas publicada por Libros del Asteroide. El 370 que acompaña al título lo identifica dentro de la numeración de la editorial y evita confundirlo con otro retiro. El asunto queda anunciado por una sola palabra, retiro, sin subtítulo que lo explique.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El retiro se maneja como novela de lectura diaria, con 288 páginas en un ejemplar flexible de Charlotte Wood para llevar y retomar. El papel permite subrayar y prestar, aunque ocupará sitio en la bolsa frente a una edición digital. Es el único formato disponible, sin tapa dura ni lectura en pantalla.",
+      "texto": "Libros del Asteroide edita El retiro: 370, de Charlotte Wood, en tapa blanda y en castellano. Son 288 páginas, con fecha de publicación 2026-09-07. No consta Kindle ni audiolibro junto a esta edición impresa.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "August: 360, de Christa Wolf, comparte la numeración en el título con El retiro: 370, pero con el 360. Dormida: 372, de Honor Jones, se sitúa en el 372 y cambia el retiro por el estado de dormida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410178991",
+        "isbn-9788410178960"
       ]
     }
   ],

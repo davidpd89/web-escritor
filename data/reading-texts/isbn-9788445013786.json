@@ -1,38 +1,41 @@
 {
   "id": "isbn-9788445013786",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el tarot y en el universo de fantasía que evoca su título. No encaja con quien busque una novela para leer de principio a fin o un texto religioso.",
+      "texto": "Tomás Hijo firma este tarot de El Señor de los Anillos para quien busca ese universo en formato de cartas. No es una novela, sino un producto de tarot vinculado a ese título y a la Biblioteca Tolkien.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa dura, un formato pensado para conservar el objeto y usarlo sobre una mesa. Sus 2 páginas indican que no se elige como libro de lectura extensa, sino como pieza física.",
+      "texto": "Minotauro presenta este tarot de El Señor de los Anillos solo en tapa dura, dentro de la Biblioteca Tolkien. La ficha le asigna 2 páginas, señal de producto de cartas y no de libro para leer seguido. No consta Kindle ni tapa blanda.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su comparación natural es Tarot La casa del dragón, también de Tomás Hijo, porque ambos se presentan como tarot y comparten autoría. La diferencia para quien elige está en el universo que anuncia cada título, aquí vinculado a la biblioteca que figura en el nombre de esta edición y allí a la casa del dragón.",
+      "texto": "Tarot Tolkien edición especial (Biblioteca J. R. R. Tolkien) es la comparación más directa, también con Tomás Hijo. Tarot La casa del dragón cambia el universo de referencia manteniendo el formato de tarot.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788445019771",
         "isbn-9788445019597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3740d34fc66a8f4e",
+  "fuente_hash": "5f138aeba4e90827",
   "origen": "meta-web"
 }

@@ -4,31 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca el libro de Equipo Todolibro en libro de cartón de 10 páginas incluido en Infantil y juvenil. Acompaña lectura compartida de primeras edades con interacción de pestañas; no encaja con quien quiera texto largo sin manipulación.",
+      "texto": "El Principito llega a público infantil en Mi pequeño planeta, un libro de cartón de Equipo Todolibro con 10 páginas. Todolibro Ediciones lo publica en castellano dentro de la serie dedicada a ese personaje.",
       "evidencias": [
-        "autores",
+        "titulo",
         "edicion",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa levantando las pestañas que esconde cada una de las 10 páginas. La edición en libro de cartón de Todolibro organiza una acción por página para abrir y cerrar con la mano.",
+      "texto": "Levantar solapas organiza las 10 páginas de cartón de Mi pequeño planeta. Cada levantamiento deja ver una parte nueva vinculada a El Principito, en la edición de Todolibro Ediciones firmada por Equipo Todolibro.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
-        "editorial"
+        "edicion",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa dura como libro de cartón de Todolibro Ediciones. Sus 10 páginas resisten el uso diario y se sostienen de pie como pequeño expositor, sin necesidad de Kindle.",
+      "texto": "Libro de cartón catalogado en tapa dura es la presentación de Todolibro Ediciones, con 10 páginas en castellano. Mi pequeño planeta no se ofrece en tapa blanda ni en formato digital.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blancanieves y los siete enanitos (Levanta las solapas) también propone levantar para descubrir. La diferencia está en el personaje, El Principito frente a Blancanieves y los siete enanitos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410697201"
       ]
     }
   ],

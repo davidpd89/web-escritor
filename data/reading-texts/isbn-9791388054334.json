@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Marina Tsvietáieva en castellano en una antología de 208 páginas. No encaja con quien busque novela o memorias en prosa, porque es poesía reunida en La Cruz del Sur.",
+      "texto": "La lectura de una selección de poemas de Marina Tsvietáieva es la propuesta de Es ligera mi marcha: Antología poética (La Cruz del Sur). Su estructura de antología responde al interés de lectores adultos por conocer la escritura poética de esta autora mediante una recopilación, dentro de la colección La Cruz del Sur.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 208 páginas de Editorial Pre-Textos. La tapa blanda permite tener el libro a mano y leer poemas sueltos sin depender de pantalla.",
+      "texto": "Editorial Pre-Textos publica Es ligera mi marcha: Antología poética (La Cruz del Sur) en tapa blanda, con 208 páginas. El volumen en castellano corresponde a la edición del 26 de agosto de 2026 y lleva el ISBN 9791388054334.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi Soniechka, de Marina Tsvietáieva, comparte con Es ligera mi marcha: Antología poética (La Cruz del Sur) una escritura vinculada a la expresión literaria de la misma autora. La diferencia está en la estructura: Mi Soniechka desarrolla el recuerdo de una relación amorosa y su separación, mientras Es ligera mi marcha presenta una recopilación de poemas independientes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399280128",
+        "isbn-9788477894421"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eebb431d7b3415e0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

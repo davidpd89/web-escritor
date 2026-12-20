@@ -4,33 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer sobre fantasmas y espectros desde una mirada antropológica y con curiosidad por los espantos literarios. No encaja con quien espera novela de terror al uso, porque es un ensayo de 144 páginas en tapa blanda de Celya Editorial",
+      "texto": "Los fantasmas y los espantos asociados a M. R. James son el punto de partida de este ensayo de Gerardo Fernández Juárez. Su planteamiento antropológico interesa a quienes buscan examinar las representaciones de lo sobrenatural desde una perspectiva cultural, vinculada a los relatos de miedo.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata los espantos de M. R. James y otros fantasmas y espectros. El subtítulo lo define como un divertimento antropológico y la edición de Celya Editorial lo sitúa entre ciencia ficción, terror y ensayo.",
+      "texto": "Fantasmas y Espectros: Los espantos de M. R. James y otros. Un divertimento antropológico: 154 (Lunaria) relaciona las figuras espectrales con una mirada antropológica. La referencia a M. R. James sitúa los espantos literarios en el centro del planteamiento, mientras la expresión divertimento antropológico anuncia una aproximación cultural al tema.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda con 144 páginas, cómodo para llevar a clase o a una lectura corta. La edición de Celya Editorial en tapa blanda aguanta bien el subrayado y las notas al margen.",
+      "texto": "Las 144 páginas de Fantasmas y Espectros: Los espantos de M. R. James y otros. Un divertimento antropológico: 154 (Lunaria) se presentan en tapa blanda. Celya Editorial publica esta edición en castellano, fechada el 23 de enero de 2026, con el ISBN 9788419933348.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b18b49d7052c4833",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,29 +1,50 @@
 {
   "id": "isbn-9781021300324",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La conciencia, la ciencia divina y la bienaventuranza son los asuntos que anuncia Triumpho Sagrado De La Conciencia: Ciencia Divina Del Humano Regocijo, Bienaventuranza De Los Pueblos, Ciudades Y Reinos, Cifrada En Aquellas Palabras Celestiales ... Su orientación religiosa encaja con lectores adultos interesados en la espiritualidad y la reflexión doctrinal. No responde a quien busque una novela de acción o una narración romántica.",
+      "texto": "Quienes rastrean tratados espirituales en castellano hallan en Triumpho Sagrado De La Conciencia: Ciencia Divina Del Humano Regocijo, Bienaventuranza De Los Pueblos, Ciudades Y Reinos, Cifrada En Aquellas Palabras Celestiales ... una reflexión doctrinal sobre la conciencia y el bien común. Francisco de Moya Y Correa articula el texto en torno a la dicha interior y el orden de pueblos y reinos. Responde a un interés teológico y moral antes que a una lectura narrativa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La conciencia moral, el regocijo humano y la bienaventuranza de ciudades y reinos articulan este tratado de Francisco de Moya Y Correa. El planteamiento parte de fórmulas doctrinales presentadas como ciencia divina. Su desarrollo se sitúa en la tradición de prosa religiosa en castellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 424 páginas, Triumpho Sagrado De La Conciencia: Ciencia Divina Del Humano Regocijo, Bienaventuranza De Los Pueblos, Ciudades Y Reinos, Cifrada En Aquellas Palabras Celestiales ... se presenta en tapa blanda. La edición de Legare Street Press permite leer y consultar el volumen en papel. Su extensión invita a tener en cuenta el tamaño de la lectura antes de elegirlo para transportarlo habitualmente.",
+      "texto": "Tapa blanda reúne las 424 páginas de este ejemplar editado por Legare Street Press el 2023-07-18. La ficha no recoge alternativas en tapa dura, audiolibro ni formato digital. Todo el acceso al texto pasa por esa tirada impresa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conducta De Confesores En El Tribunal De La Penitencia: Según Las Instrucciones De San Cárlos Borromeo Y La Doctrina De San Francisco De Sales ..., de Anselmo Petite ((O S B )) comparte el anclaje en la moral eclesiástica, pero orienta la lectura a la práctica confesional. Cartas De S. Francisco Xavier, Apostol De Las Indias: En Que Se Dexa Ver Un Vivo Retrato De Su Fervoroso Espiritu Respirando En Sus Clausulas Un ... La Virtud, Y Un Implacable Odio De Los Vicios, de Francisco Javier (Santo) aporta un registro epistolar y misional distinto del tratado de Francisco de Moya Y Correa.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021224620",
+        "isbn-9781021220387"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "197a8ca20c2e8fda",
-  "origen": "copilot-web"
+  "fuente_hash": "cdf272cb7f335a91",
+  "origen": "gemini-web"
 }

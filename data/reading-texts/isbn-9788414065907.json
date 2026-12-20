@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de la fantasía con un punto de terror, en una historia de 112 páginas. El título lo identifica como el n.º 4, así que quien busque empezar desde el principio debe tenerlo en cuenta.",
+      "texto": "Malada Madrina: El gran secreto: 4, de Javier Ruescas y Andrés Quinzaños, pertenece a la fantasía infantil con elementos de terror. El título lo identifica como el n.º 4, un dato relevante para quienes siguen Malada Madrina y quieren situar El gran secreto dentro de la serie.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Malada Madrina: El gran secreto: 4, de Javier Ruescas y Andrés Quinzaños, se ofrece en tapa blanda en la edición de Editorial Luis Vives. Sus 112 páginas dan un ejemplar fino para llevar en la mochila y retomar la lectura en trayectos cortos. Al ser el único formato disponible, la elección queda entre este papel flexible y esperar a otra edición si se prefiere leer en pantalla o escuchar.",
+      "texto": "Malada Madrina: El gran secreto: 4 cuenta con 112 páginas en tapa blanda. Editorial Luis Vives publica esta edición en castellano, firmada por Javier Ruescas y Andrés Quinzaños, con fecha del 15 de marzo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Academia Unicornio. El templo secreto: Narrativa 1 comparte con Malada Madrina: El gran secreto: 4 el interés por los secretos dentro de propuestas infantiles de fantasía. La diferencia está en sus referencias narrativas: Academia Unicornio sitúa el secreto en un templo, mientras Malada Madrina lo presenta como El gran secreto y el título identifica esta entrega como el n.º 4.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408314707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ad31d4aaa4825546",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

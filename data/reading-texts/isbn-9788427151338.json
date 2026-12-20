@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788427151338",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en educación, cuidado, empatía y compasión en el ámbito escolar. Es una guía pedagógica de Miguel Ángel Millán Asín, orientada a aplicar esos valores en la escuela. Quien busque una novela o una lectura de ficción no encontrará ese tipo de texto aquí.",
+      "texto": "Miguel Ángel Millán Asín firma una guía pedagógica sobre cuidado, empatía y compasión en el ámbito escolar. Cuidadanía y compasión (EDUCACION Y APRENDIZAJE) lleva el número 35 en su título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda de Ediciones Mensajero. Con 228 páginas, resulta práctica para consultar, subrayar y llevar a sesiones de trabajo o formación. Al ser cubierta flexible, conviene protegerla si va a circular mucho en mochilas o mesas compartidas.",
+      "texto": "Ediciones Mensajero publica esta guía de Miguel Ángel Millán Asín en tapa blanda, con 228 páginas. No consta edición en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que aprendí del liderazgo (EDUCACION Y APRENDIZAJE): Ideas emergentes: 36, de Aurelio Villa Sánchez, sigue a este número 35 en la misma colección. Aquel se ocupa del liderazgo; Cuidadanía y compasión se ocupa del cuidado en la escuela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788427151529"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1faec1582671548",
+  "fuente_hash": "14a88499ae5c9105",
   "origen": "meta-web"
 }

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciencia con nombre de mujer: el legado de Aurora Sampedro se dirige a lectores interesados en las trayectorias femeninas vinculadas a la ciencia. Su orientación biográfica encaja menos con quienes buscan un manual científico, ejercicios técnicos o una introducción académica a una disciplina.",
+      "texto": "Aurora Sampedro es el centro de Ciencia con nombre de mujer: el legado de Aurora Sampedro. P edro José Rivero Fuente y Manuel Rivero Pérez firman 154 páginas de biografías y memorias.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 154 páginas dedicadas a una figura vinculada al ámbito científico. Su extensión permite abordar la lectura en varias sesiones y utilizar el ejemplar físico para marcar pasajes de interés biográfico.",
+      "texto": "154 páginas suma el legado de Aurora Sampedro en la salida de Eoditorial del 2026-10-30. Ciencia con nombre de mujer figura en tapa blanda y en castellano, con la referencia 9791399221060. Kindle y audiolibro no aparecen para el libro de P edro José Rivero Fuente y Manuel Rivero Pérez.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marie Curie. Ciencia y vida (Biografías), de Eugenio Manuel Fernández Aguilar, comparte ciencia y vida de una mujer en el título. Aquí la protagonista nombrada es Aurora Sampedro, no Marie Curie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418965272"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cf3edc017a8c1c25",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

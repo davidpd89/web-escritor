@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica con romance y novela juvenil, en una lectura larga de 384 páginas. No encaja con quien evita el formato cómic infantil juvenil o quiere prosa sin viñetas.",
+      "texto": "Harmony Becker firma La casa Himawari como cómic infantil juvenil de 384 páginas. Es una novela gráfica extensa para público juvenil, no una entrega breve de serie.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 384 páginas de Planeta Cómic. Ese cartoné ligero facilita sostenerlo abierto y pasar páginas de cómic con una mano.",
+      "texto": "Planeta Cómic edita La casa Himawari en tapa blanda. Son 384 páginas en castellano, con publicación del 2023-04-05.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bloom nº 01 (Cómic infantil juvenil), de Kevin Panetta y Savanna Ganucheau, comparte la etiqueta de cómic infantil juvenil. La casa Himawari se distingue porque la firma Harmony Becker y suma 384 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413426129"
       ]
     }
   ],

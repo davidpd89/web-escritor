@@ -4,22 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Camila Sosa Villada firma narrativa contemporánea en 288 páginas para quien lee ficción actual. Quien busque novela histórica o relatos breves encontrará una novela de otro registro.",
+      "texto": "Camila Sosa Villada titula Tesis sobre una domesticación, donde tesis y domesticación son las dos palabras que fijan el planteamiento anunciado. Maxi-tusquets lo incluye en narrativa contemporánea y lo presenta como libro de bolsillo en castellano. Son 288 páginas, fechadas el 2026-05-27.",
       "evidencias": [
         "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Camila Sosa Villada firma 288 páginas de narrativa contemporánea en libro de bolsillo y tapa blanda, un tamaño manejable para llevar a diario en bolso o mochila. No figura Kindle entre los formatos disponibles, por lo que la lectura queda en papel y el ejemplar se puede prestar al terminarlo. Para leer en transporte sin cargar un volumen grande cumple; para leer en el móvil, no hay alternativa digital en esta ficha.",
+      "texto": "Libro de bolsillo de Maxi-tusquets, en castellano y con 288 páginas: así se presenta Tesis sobre una domesticación. Tapa blanda es el formato citado, con fecha del 2026-05-27. Kindle y audiolibro quedan fuera de lo citado.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "edicion",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pura pasión, de Annie Ernaux, reduce su reclamo a pasión calificada de pura. Tesis sobre una domesticación, de Camila Sosa Villada, formula en cambio una tesis y nombra una domesticación. Maxi-tusquets incluye esta última en narrativa contemporánea, con 288 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788411077194"
       ]
     }
   ],

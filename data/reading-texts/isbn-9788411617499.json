@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de romance en cómic que ya siguen My Androgynous Boyfriend y buscan su cierre. El título lo identifica como el n.º 05/05, así que no es el punto de entrada para quien aún no conoce la serie.",
+      "texto": "Tamekou cierra aquí una serie: el título lo identifica como nº 05/05. My Androgynous Boyfriend nº 05/05: 5 (Manga Josei) pide haber seguido los tomos anteriores de ese boyfriend andrógino.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, suficiente para leer sus 192 páginas y completar la colección en papel. Al ser el volumen 05/05, ese formato mantiene la uniformidad con los tomos anteriores en la estantería.",
+      "texto": "Planeta Cómic edita 192 páginas en tapa blanda. Es el único formato consignado para este quinto tomo.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Princess Jellyfish nº 01/09: 1 (Manga Josei) también se anuncia como Manga Josei, pero abre una serie de nueve frente al cierre 05/05 de Tamekou. Princess Jellyfish nº 05/09: 5 (Manga Josei) comparte el número cinco sin ser tomo final.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411408578",
+        "isbn-9788411613484"
       ]
     }
   ],

@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Testigo silencioso encaja con lectores interesados en el desarrollo personal que buscan una lectura extensa. Sus 590 páginas requieren una dedicación mayor que la habitual en los libros breves de autoayuda.",
+      "texto": "Testigo silencioso, de Alejandro Cuervo González, se presenta dentro de la autoayuda. Sus 590 páginas lo alejan de una guía breve y lo sitúan como una lectura extensa de desarrollo personal.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite distribuir la lectura de sus 590 páginas en distintas sesiones y realizar anotaciones sobre el papel. La edición Kindle reduce el peso que supone transportar un volumen de esta extensión y permite ajustar el tamaño de letra.",
+      "texto": "Testigo silencioso, de Alejandro Cuervo González, aparece en tapa blanda y Kindle dentro de autoayuda. El impreso alcanza 590 páginas en castellano, un volumen extenso para ese testigo silencioso. Kindle evita cargar físicamente las 590 páginas de Alejandro Cuervo González. Alejandro Cuervo Gonzalez fecha esa edición el 2026-10-16.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Felizmente felices: Estrategias para una vida con propósito (PREVENIR Y SANAR) anuncia estrategias para vivir con propósito. Testigo silencioso, de Alejandro Cuervo González, plantea en cambio una lectura de autoayuda de 590 páginas alrededor de ese testigo del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387667665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "72f6c9267902b2ee",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

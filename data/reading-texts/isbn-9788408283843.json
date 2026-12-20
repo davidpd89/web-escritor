@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de narrativa contemporánea dispuestos a una novela de 432 páginas de Paco Tomás. El título Coto privado de infancia (Novela) pone la infancia en el centro y la edición es de Booket. No es para quien busque una lectura breve o de género fantástico.",
+      "texto": "La infancia delimitada como coto privado da título a Coto privado de infancia (Novela), de Paco Tomás, para quien busca una novela centrada en ese territorio. Booket la publicó el 2024-02-07 en 432 páginas, una extensión larga para seguir ese mundo infantil.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
         "titulo",
-        "editorial"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Booket facilita llevar sus 432 páginas en el bolso o la mochila. Es práctica para leer por tramos fuera de casa y retomar la novela sin cargar una cubierta rígida. En casa, el formato de bolsillo ocupa poco en la estantería.",
+      "texto": "Booket presenta Coto privado de infancia (Novela) como libro de bolsillo, con tapa blanda y 432 páginas. La edición en castellano del 2024-02-07 no tiene versión en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Días salvajes (Novela), de David Jiménez, comparte la indicación de novela entre paréntesis, pero su título apunta a unos días calificados como salvajes. Cada día es un buen día (Novela), de Noriko Morishita, formula una afirmación cotidiana, mientras Coto privado de infancia (Novela) delimita un territorio ligado a la infancia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408313922",
+        "isbn-9788408304487"
       ]
     }
   ],

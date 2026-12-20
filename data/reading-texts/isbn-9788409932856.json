@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que prefieren dedicar varias sesiones a una misma historia. Sus 507 páginas y su pertenencia a una bilogía lo alejan de quienes buscan relatos románticos breves.",
+      "texto": "Extensa con 507 páginas, Donde fuimos nosotros (Bilogía Destino Eterno I) responde a quienes buscan una historia centrada en el romance y el arranque de una bilogía. M.i. Martin la publica en castellano con fecha 2026-11-23.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen físico de 507 páginas para quienes prefieren leer en papel o conservar la bilogía. La edición Kindle evita transportar ese volumen y permite ajustar el tamaño de letra durante la lectura.",
+      "texto": "Kindle y Tapa blanda conviven en Donde fuimos nosotros (Bilogía Destino Eterno I), respaldados por las 507 páginas de la edición en rústica de M.i. Martin. La opción digital evita esperar copia física mientras conserva el mismo texto en castellano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Elegidos procede de la misma firma de M.i. Martin, pero gira hacia la fantasía y las aventuras en lugar del romance. Tantas veces como respiro: Bilogía Algo como nosotros 1, de Alexandra Roma, sí comparte el formato de bilogía romántica.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409941902",
+        "isbn-9788408319870"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "64bee41276307349",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

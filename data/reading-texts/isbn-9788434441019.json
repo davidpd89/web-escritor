@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en genética, selección natural y evolución explicadas desde los genes. No encaja con quien busca una novela o una guía práctica, porque Richard Dawkins plantea una reflexión sobre el pasado de los seres vivos.",
+      "texto": "La genética y la evolución son el punto de partida para quienes quieren comprender qué conserva el cuerpo animal de sus antepasados. Richard Dawkins relaciona los genes con la selección natural y con la historia biológica de los seres vivos, incorporando también reflexiones sobre el tiempo y la memoria.",
       "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial",
         "categorias"
@@ -13,24 +14,42 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda cómo los genes conservan marcas de los entornos donde vivieron los antepasados de cada animal. El enfoque mezcla ejemplos de biología evolutiva con preguntas sobre tiempo y memoria.",
+      "texto": "Los genes, la selección natural y la evolución permiten a Richard Dawkins examinar la historia de los organismos a través de sus características biológicas. El recorrido combina ejemplos de animales, episodios de biología evolutiva y reflexiones filosóficas sobre la memoria que conserva la vida.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 400 páginas de Richard Dawkins quedan mejor para leer con calma, volver a ejemplos de evolución y dejarlo en la estantería o regalarlo. En Kindle, el texto sobre genes y selección natural se lleva en el móvil para aprovechar trayectos y ratos sueltos. La elección depende de si se prefiere consultar el ejemplar impreso o leerlo fuera de casa sin cargar peso.",
+      "texto": "Editorial Ariel presenta El libro genético de los muertos: Una ensoñación darwiniana, de Richard Dawkins, en tapa dura y con 400 páginas. También está disponible en Kindle, una alternativa electrónica a esta edición impresa.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Así nos hizo la evolución, de Carla Bautista, también examina las huellas de la evolución en el cuerpo humano. El libro de Richard Dawkins amplía el foco hacia los animales y sus antepasados, utilizando la genética y la selección natural para reconstruir su historia biológica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388075452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b371ae845f280cf7",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

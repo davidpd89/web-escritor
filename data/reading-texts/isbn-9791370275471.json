@@ -4,26 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un libro práctico sobre primeros auxilios, escrito por José Díaz Morán. No es la opción para quien quiere una novela o una lectura de ocio, porque el tema es formativo y directo.",
+      "texto": "José Díaz Morán firma Primeros auxilios, un manual de 174 páginas publicado por IC Editorial. Resulta adecuado para quien necesita un texto formativo breve sobre actuación inicial en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
-        "autores"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Primeros auxilios, de José Díaz Morán, se ofrece en tapa blanda en la edición de IC Editorial, así que la elección es el papel frente a no tenerlo en digital. Con 174 páginas, es un volumen breve para dejarlo en un cajón, llevarlo en la bolsa del trabajo o consultarlo sin abrir un manual grueso. Para quien quiera subrayar pasos o marcar páginas de consulta rápida, ese formato impreso resulta más práctico que depender de una pantalla.",
+      "texto": "IC Editorial comercializa Primeros auxilios en tapa blanda, con 174 páginas en castellano. La disponibilidad se limita a esta encuadernación impresa de 9791370275471.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf54c98dfc66a618",
-  "origen": "meta-web"
+  "fuente_hash": "5f8ae22a862eccb2",
+  "origen": "gemini-web"
 }

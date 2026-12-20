@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788428377362",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa el módulo MP1782 en la familia de Energía y Agua y necesita el manual de Javier Rodrigo Agulló. No encaja con quien busca novela o divulgación general, porque es un título de Manuales y formación de 148 páginas publicado por Ediciones Paraninfo.",
+      "texto": "Energía y Agua delimita el campo de aplicación de este manual de nivel básico de prevención de riesgos laborales. La obra de Javier Rodrigo Agulló se identifica con el módulo MP1782 y está centrada en la formación preventiva de esa familia profesional.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, con 148 páginas manejables para subrayar, llevar a clase y consultar en el puesto. MP1782. Nivel básico de Prevención de riesgos laborales - Energía y Agua en este formato se abre con facilidad y soporta el uso diario del curso.",
+      "texto": "Con 148 páginas, MP1782. Nivel básico de Prevención de riesgos laborales - Energía y Agua se publica en tapa blanda. Esta edición de Ediciones Paraninfo está escrita en castellano y lleva el ISBN 9788428377362.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "MP1782. Nivel básico de Prevención de riesgos laborales - Agraria comparte con este libro el módulo MP1782 y la formación preventiva de nivel básico. Ambos son de Javier Rodrigo Agulló, pero el primero se centra en Agraria y este volumen corresponde a Energía y Agua, dos ámbitos profesionales distintos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428377409",
+        "isbn-9788428377393",
+        "isbn-9788428377324",
+        "isbn-9788428377386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ceb174123faa784",
-  "origen": "meta-web"
+  "fuente_hash": "38f764d2655ead23",
+  "origen": "copilot-web"
 }

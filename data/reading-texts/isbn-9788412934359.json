@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jorge Ortega Blázquez dedica Los siglos áureos a un periodo amplio del pasado, desarrollado en 266 páginas para lectores adultos. Quien espere personajes de novela y una trama inventada encontrará un enfoque centrado en la época.",
+      "texto": "Jorge Ortega Blázquez dedica Los siglos áureos a ese periodo histórico nombrado en plural en el título. Bitland Producciones lo clasifica en historia, sin presentarlo como novela ni como biografía de una figura concreta. El interés está en el marco de los siglos áureos, no en un protagonista anunciado en la cubierta.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bitland Producciones ofrece Los siglos áureos en tapa blanda, con 266 páginas para consultar por capítulos y anotar fechas o nombres al margen. Al apoyarlo en una mesa de estudio, las cubiertas flexibles ocupan menos que una edición rígida. No hay Kindle para buscar en pantalla ni tapa dura para regalo entre los formatos disponibles.",
+      "texto": "Bitland Producciones, con editorial Manuscritos en la ficha de edición, ofrece Los siglos áureos, de Jorge Ortega Blázquez, en castellano y tapa blanda. El volumen de historia suma 266 páginas, lleva el ISBN 9788412934359 y está fechado el 2026-02-10. Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
-        "editorial",
+        "edicion",
         "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pagar con el cuerpo: castigos físicos, tortura y disciplina en el norte ibérico peninsular (siglos VIII-XII) (Historia), de Abel De Lorenzo Rodríguez, acota siglos y territorio en el título, mientras Los siglos áureos usa una denominación de época. Las calles de Riogordo: Cinco siglos de historia (Historia y memoria), de Enrique Godínez Luque, reduce el foco a Riogordo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388099168",
+        "isbn-9788433877642"
       ]
     }
   ],

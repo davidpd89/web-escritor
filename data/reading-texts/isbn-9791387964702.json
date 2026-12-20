@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noche y niebla: 401 encaja con lectores adultos interesados en la literatura dramática y su relación con la historia. Se ajusta menos a quienes buscan exclusivamente entretenimiento ligero o una lectura infantil.",
+      "texto": "Danilo Kis firma Noche y niebla: 401 con un registro híbrido que cruza memoria histórica y reflexión literaria. La edición fechada el 2026-10-07 atrae a lectores habituados a textos breves de peso documental. No responde a un esquema de entretenimiento ligero.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 240 páginas en un volumen físico adecuado para la lectura habitual. Permite marcar pasajes, incorporar anotaciones y consultar fragmentos durante una relectura.",
+      "texto": "Noche y niebla: 401 se ofrece únicamente en tapa blanda, con 240 páginas en castellano en el catálogo de Editorial Acantilado. La fecha de publicación asociada en la ficha es el 2026-10-07, sin constar edición en tapa dura ni en audio. Es la paginación más amplia de los cinco títulos revisados en este lote.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El sueño de una noche de verano, este libro no se plantea como pieza escénica clásica sino como prosa vinculada a la historia y el ensayo. Frente a Caridad: 63 (Libros robados), reduce el componente dramático directo en favor de la crónica reflexiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418782503",
+        "isbn-9788467080117"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cbc2a8c8b51f7d11",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

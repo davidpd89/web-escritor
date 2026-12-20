@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en las recetas y la memoria culinaria canaria. Su temática regional lo distingue de los recetarios centrados en un ingrediente concreto o de los libros sobre alimentación y bienestar.",
+      "texto": "Recetas de memoria canaria reúne preparaciones de cocina en 176 páginas bajo el sello de Ediciones Remotas. Quien busque un recetario vinculado al tiempo libre y publicado el 2026-10-01 encuentra aquí su referencia en castellano.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "editorial",
         "categorias",
-        "afines_catalogo"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El libro reúne una propuesta culinaria vinculada a la memoria canaria, según indica su título. Sus 176 páginas en castellano permiten utilizarlo como volumen de consulta sobre recetas de esa tradición, dentro del ámbito de la cocina y el tiempo libre.",
+      "texto": "Recetas de memoria canaria reúne preparaciones vinculadas a la cocina y al ocio en una edición en castellano de 176 páginas. Sirve como referencia impresa de Ediciones Remotas identificada con el ISBN 9788412925487.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "categorias",
         "idioma",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Remotas tiene tapa dura y 176 páginas. Su encuadernación rígida facilita conservar el volumen en una biblioteca de cocina y consultarlo repetidamente; también ofrece una presentación física apropiada para regalar.",
+      "texto": "Tapa dura es el único formato registrado para Recetas de memoria canaria, con 176 páginas y sello de Ediciones Remotas. La ficha indica la edición Tapa dura · Ediciones Remotas sin alternativas en Kindle o audiolibro.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bf9cb16a31d9938d",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

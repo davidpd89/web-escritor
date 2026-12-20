@@ -4,24 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en Mazinger z y en el legado cultural de los personajes mecánicos. Su enfoque ensayístico responde a un interés por el análisis de estas creaciones, distinto del de quien busca exclusivamente una aventura de ficción.",
+      "texto": "Álvaro Salas toma Mazinger z como objeto de estudio en El legado de los brutos mecánicos. Son 224 páginas clasificadas en ensayo y arte y diseño, publicadas por Plan B Publicaciones el 2026-09-03. El interés está en el legado de Mazinger z, no en una aventura nueva del personaje.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 224 páginas y ofrece una encuadernación rígida para conservar el volumen en una biblioteca personal. Es un formato que también responde al uso como regalo o ejemplar de consulta recurrente.",
+      "texto": "Plan B Publicaciones, S.l. presenta Mazinger z: El legado de los brutos mecánicos en tapa dura como única variante, fechada el 2026-09-03. La edición de Álvaro Salas suma 224 páginas en castellano, con ISBN 9791388074981. No figura Kindle junto a esa referencia.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conan el barbaro en el comic, el cine y la television, de Javier Jimenez Barco, recorre comic, cine y television a partir de Conan, mientras Álvaro Salas se concentra en Mazinger z. Comic strips made IN usa: 1894-1928, de Antoni Guiral, acota el periodo 1894-1928.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410390249",
+        "isbn-9791387995317"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a44f288bef1c4927",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

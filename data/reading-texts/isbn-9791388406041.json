@@ -4,32 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia del cine, las relaciones sentimentales de sus protagonistas y la influencia de la fama sobre la intimidad. Se aleja de la novela romántica y del estudio técnico de la cinematografía para centrarse en las experiencias personales de actores y actrices.",
+      "texto": "Los romances del cine de Miguel Cane interesan a quien busca retratos de parejas famosas de Hollywood más allá de la anécdota. El recorrido cubre casi un siglo de estrellas, desde Katharine Hepburn y Spencer Tracy hasta Brad Pitt y Angelina Jolie.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Miguel Cane examina la distancia entre el romance cinematográfico y las relaciones privadas de sus intérpretes. Contrasta el poder de los estudios durante la época de Katharine Hepburn y Spencer Tracy con la presión mediática que rodeó a Brad Pitt y Angelina Jolie. También aborda la autonomía de las actrices frente al tratamiento de la prensa sensacionalista.",
-      "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 184 páginas y permite alternar la lectura de las distintas historias sentimentales en un volumen de extensión reducida. Kindle facilita la consulta de nombres y episodios mediante el buscador del lector electrónico, además de permitir la lectura desde el móvil.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El choque entre el deseo del público y el poder de la industria centra este volumen de 184 páginas. Miguel Cane revisa la agencia de actrices como Emma Thompson, Nicole Kidman y Sharon Tate frente al trato de los tabloides.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Plataforma Editorial edita Besos robados: Así amaron quienes dieron vida a los romances más inolvidables del cine en Tapa blanda con 184 páginas y también en Kindle. La ficha de Miguel Cane se cataloga en español con el ISBN 9791388406041 y fecha de publicación 2026-11-04. Elegir Tapa blanda fija la extensión impresa de 184 páginas, mientras Kindle suma la alternativa digital en el mismo catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a No eres cool: Memorias. (NeoPerson Club), de Cameron Crowe, que reúne recuerdos en primera persona de un cineasta y periodista, Besos robados: Así amaron quienes dieron vida a los romances más inolvidables del cine repasa parejas ajenas al autor. Con Mis yos de ficción, de Kyle MacLachlan, comparte el vínculo con el rodaje, aunque aquí el foco recae en vínculos sentimentales de terceros.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410045545",
+        "isbn-9788419509697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "536ef870e62b5bba",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

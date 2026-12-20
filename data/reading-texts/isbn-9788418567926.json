@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee a Ramón María del Valle-Inclán y quiere acercarse a las Memorias del Marqués de Bradomín. Quien busque una novedad actual no encontrará aquí ese tipo de relato.",
+      "texto": "Ramón María del Valle-Inclán y el Marqués de Bradomín centran Sonata de otoño: Memorias del Marqués de Bradomín (Facsímiles). Quien busca las memorias de ese personaje en edición facsímil tiene aquí la de Alvarellos Editora.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, un formato cómodo para sus 268 páginas y para la lectura continuada. La edición pertenece a Facsímiles, un rasgo que la distingue de una edición corriente.",
+      "texto": "268 páginas en tapa blanda forman Sonata de otoño: Memorias del Marqués de Bradomín (Facsímiles). Alvarellos Editora consta como única editorial y la tapa blanda como único formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los cuernos de don Friolera: 063 (VdB Teatro SIGLO XX), de Ramón María del Valle-Inclán, comparte autor con Sonata de otoño: Memorias del Marqués de Bradomín (Facsímiles). Aquel título se anuncia en VdB Teatro SIGLO XX, frente a las memorias del Marqués de Bradomín.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387644956"
       ]
     }
   ],

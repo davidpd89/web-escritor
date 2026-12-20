@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791387774950",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que buscan material científico con una orientación formativa y de consulta. Su extensión de 576 páginas y su autoría colectiva lo sitúan fuera de la lectura de ficción o entretenimiento narrativo.",
+      "texto": "Profesionales y residentes vinculados a la oncología encuentran en Oncomecum 2026 una obra de consulta técnica de 576 páginas. El equipo formado por Albert Abad Esteve, Ana Albero Tamarit, María Rosario Alfonso San Segundo, Teresa Alonso Gordoa y demás coautores reúne criterios de referencia para la práctica clínica.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 576 páginas del manual en soporte físico. Por su extensión, resulta más apropiado para consultas en una mesa de trabajo que para llevarlo habitualmente durante desplazamientos.",
+      "texto": "Permanyer edita Oncomecum 2026 exclusivamente en tapa blanda con 576 páginas, sin alternativa en tapa dura, Kindle ni audiolibro. Su extensión de 576 páginas responde a un compendio denso pensado para consulta puntual en el entorno de trabajo.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Neuroprotección en pacientes con glaucoma, Oncomecum 2026 se aleja de la oftalmología para concentrarse en la oncología. Frente a Ciencia de datos y propuestas para la accesibilidad (Monografías Maior), prioriza el protocolo médico y la consulta clínica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370408084",
+        "isbn-9788410312500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ee636fc4e9d7b8c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9ae780caeafedfc2",
+  "origen": "gemini-web"
 }

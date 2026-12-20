@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estelle Talavera propone Primeras figuras con papel para público infantil, en 126 páginas. Quien busque un cuento para leer sin hacer figuras, o una novela juvenil, no encontrará aquí ese planteamiento.",
+      "texto": "Primeras figuras con papel, de Estelle Talavera, es actividad infantil y de ocio centrada en empezar a hacer figuras con papel. El adjetivo primeras marca el nivel de entrada frente a libros de origami más avanzados.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estelle Talavera publica Primeras figuras con papel en Susaeta Ediciones, en tapa blanda y con 126 páginas. Para un libro infantil de actividad, el ejemplar flexible se abre sobre una mesa y acompaña el trabajo manual sin la rigidez de un volumen de colección. No consta una versión en pantalla para seguirlo desde una tableta ni un audiolibro, algo coherente con una propuesta centrada en hacer figuras.",
+      "texto": "126 páginas en rústica componen la edición de Susaeta Ediciones del 12 de marzo de 2026, en castellano. No hay Kindle, algo relevante en un libro pensado para trabajar con las manos sobre el papel.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Origami para niños (Figuras con papel), de Mar Benegas, comparte el trabajo con papel y nombra expresamente a los niños. Origami de animales (Figuras con papel), de Mar Benegas, orienta en cambio las figuras hacia los animales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370342326",
+        "isbn-9791370342319"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72a837ec2390b604",
+  "fuente_hash": "d85dafd4e467c5bb",
   "origen": "meta-web"
 }

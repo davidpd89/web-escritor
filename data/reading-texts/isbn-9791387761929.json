@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee a Stephen King y quiere una mirada ensayística sobre el terror, con archivo y lectura atenta detrás. Quien busque una novela de terror o una guía de escritura al uso no encontrará ese tipo de libro.",
+      "texto": "Caroline Bicks relata en Monstruos en el archivo: Mi año de terror con Stephen King (Guías ilustradas) un año de terror con Stephen King. Quien sigue a Stephen King y busca ese archivo contado en primera persona tiene aquí 288 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas se leen con calma y se prestan a subrayar y volver atrás. En Kindle se lleva entero en el móvil y permite consultar pasajes mientras se lee otra obra de Stephen King.",
+      "texto": "Lunwerg Editores lo publica en castellano el 29 de abril de 2026, con elección entre tapa blanda y Kindle. No hay versión en tapa dura ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "John Berger: Modos de aprender sigue a John Berger, mientras Monstruos en el archivo: Mi año de terror con Stephen King (Guías ilustradas) sigue a Stephen King durante un año. La condesa sangrienta (Serie Illustrata / Bolsillo), de Alejandra Pizarnik, cambia el archivo de Caroline Bicks por la condesa del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432322167",
+        "isbn-9788496509726"
       ]
     }
   ],

@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blanca Nieve, de Flea Massacre, encaja con quien busque una novela contemporánea extensa para leer con calma. No encaja con quien prefiera relatos cortos o lecturas breves, porque tiene 410 páginas.",
+      "texto": "Blanca Nieve, de Flea Massacre, figura como narrativa contemporánea y tiene una extensión de 410 páginas. Es una referencia para lectores que buscan una obra de este género con una longitud considerable, sin que el título permita atribuirle una trama concreta ni relacionarla con un cuento tradicional.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en una edición de 410 páginas que se adapta a la lectura diaria en casa o en desplazamientos. Ese formato sostiene una novela larga sin el peso de una edición de mayor tamaño.",
+      "texto": "Lulu Press editó Blanca Nieve en tapa blanda, con 410 páginas en castellano. La edición de Flea Massacre lleva el ISBN 9781312469617 y está clasificada por la editorial como narrativa contemporánea.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blanca Nieve aparece relacionada en el catálogo con Escrito En La Nieve, de William Zapata Montoya. Ambos títulos contienen una referencia explícita a la nieve, aunque esa coincidencia no establece una ambientación o un argumento compartidos. Blanca Nieve está clasificada como narrativa contemporánea y cuenta con 410 páginas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781435737730"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1a82538861e57c8d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

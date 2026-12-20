@@ -4,30 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una introducción breve a la inteligencia artificial en castellano, desde el lado de la divulgación científica. No encaja con quien busca manual técnico extenso o ficción, porque son 108 páginas y la editorial lo incluye en ciencia.",
+      "texto": "Mitos y realidades de la inteligencia artificial (INFORMATICA), de John Atkinson Abutridy, está enfocado en distinguir las creencias sobre la inteligencia artificial de sus aspectos reales. Su planteamiento divulgativo interesa a quienes buscan comprender esta tecnología desde una perspectiva crítica. La obra pertenece al ámbito de la divulgación científica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, edición de Marcombo en castellano de 108 páginas. Mitos y realidades de la inteligencia artificial (INFORMATICA), de John Atkinson Abutridy, publicado el 2026-09-03, se lee en dos o tres ratos por su extensión corta. En papel permite marcar los capítulos y consultarlo como referencia rápida.",
+      "texto": "Mitos y realidades de la inteligencia artificial (INFORMATICA) cuenta con 108 páginas en tapa blanda. Marcombo publica esta edición en castellano, dentro de su línea de informática. El volumen reúne el contenido dedicado a los mitos y las realidades de la inteligencia artificial en formato impreso.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma",
-        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Palabras y algoritmos: Cómo la inteligencia artificial transformará la escritura (INFORMATICA), de Camilo Chacón Sartori, comparte con Mitos y realidades de la inteligencia artificial (INFORMATICA) el interés por comprender esta tecnología. La diferencia está en el alcance: John Atkinson Abutridy examina mitos y realidades, mientras que Camilo Chacón Sartori se centra en su influencia sobre la escritura.",
+      "evidencias": [
         "titulo",
         "autores",
-        "fecha_publicacion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426739551"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "93c2810619582cf2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

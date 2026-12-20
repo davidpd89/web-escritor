@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de cómic y novela gráfica interesados en Misterio y thriller con tensión psicológica. Confesión, de Nobuyuki Fukumoto, Kaiji Kawaguchi, se presenta con 312 páginas dentro de cómic. No encaja con quien busca novela infantil o relato ligero autoconclusivo en texto.",
+      "texto": "Confesión, de Nobuyuki Fukumoto y Kaiji Kawaguchi, pertenece al cómic y la novela gráfica con una orientación hacia el misterio y el thriller. Su clasificación temática la sitúa entre las lecturas de intriga para adultos desarrolladas mediante lenguaje gráfico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se edita en Tapa blanda, con 312 páginas, en Moztros Producciones SL. El blanda de este grosor se abre bien y resulta más manejable para la lectura continuada que una tapa dura voluminosa.",
+      "texto": "Confesión se presenta en tapa blanda, con una extensión de 312 páginas. Moztros Producciones publica esta edición en castellano, identificada con el ISBN 9791387953768, correspondiente a la obra de Nobuyuki Fukumoto y Kaiji Kawaguchi.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mientras siga vivo Núm. 01: 1 comparte con Confesión la vinculación con Nobuyuki Fukumoto y la narración gráfica. El primero se identifica mediante una numeración de entrega, mientras que Confesión aparece como una obra firmada conjuntamente por Nobuyuki Fukumoto y Kaiji Kawaguchi y clasificada dentro del misterio y el thriller.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370520137"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b64404560cc1455f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

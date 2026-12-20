@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo contigo (Médicos 2) (Sin límites) se dirige a lectores jóvenes interesados en las relaciones sentimentales dentro de la ficción contemporánea. Sus 408 páginas corresponden a una lectura de mayor extensión que la buscada por quienes prefieren historias románticas breves.",
+      "texto": "Esmeralda Romero firma Todo contigo (Médicos 2) (Sin límites), identificado por el título como el n.º 2 de Médicos. Alfaguara lo incluye en romance, narrativa contemporánea y novela juvenil.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alfaguara publica esta obra en tapa blanda, con 408 páginas en castellano. Es un formato físico de encuadernación flexible que permite distribuir una lectura extensa en varias sesiones, utilizar un marcapáginas y conservar el ejemplar junto a otros libros de la colección.",
+      "texto": "408 páginas en tapa blanda reúne Todo contigo (Médicos 2) (Sin límites) en Alfaguara. Tapa blanda es el único formato citado para esta edición en castellano.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "31 días para enamorarte: Cada día, una carta, de Sophie Jomain, plantea un enamoramiento ligado a cartas diarias según su título. Todo contigo (Médicos 2) (Sin límites) se identifica como el n.º 2 de Médicos, sin esa estructura de cartas en el título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9af26543101afc2a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

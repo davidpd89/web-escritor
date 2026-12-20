@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791388535499",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Autonomía del paciente y derechos en la atención sanitaria: Información, consentimiento y documentación clínica, de Antonio Jesús Martín Ruiz, Soufian Tourich Ouaali y Adrián Santana Álvarez, encaja con profesionales y estudiantes de la atención sanitaria. Trata información, consentimiento y documentación clínica, tres cuestiones de trabajo diario. Quien busque una novela o una lectura general sobre medicina encontrará otro tipo de libro.",
+      "texto": "Autonomía del paciente y derechos en la atención sanitaria: Información, consentimiento y documentación clínica, de Antonio Jesús Martín Ruiz, Soufian Tourich Ouaali y Adrián Santana Álvarez, está pensado para quien necesita un manual jurídico-sanitario centrado en consentimiento y documentación. Su planteamiento responde a dudas de práctica normativa en el ámbito asistencial, con fecha de 2026-10-23.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que la elección es ese formato. Con 40 páginas funciona como consulta rápida en el puesto de trabajo o en clase. La edición es de Palmito Books.",
+      "texto": "Palmito Books, S.l. edita este título en castellano con 40 páginas y encuadernación en Tapa blanda, el único formato registrado. Su extensión breve lo deja en un cuaderno o manual compacto, sin edición en tapa dura ni versión electrónica.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
+        "idioma",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La responsabilidad patrimonial de la Administración sanitaria (monografico), de María Jesús Gallardo Castillo, trata la responsabilidad patrimonial administrativa, mientras Autonomía del paciente y derechos en la atención sanitaria: Información, consentimiento y documentación clínica se centra en información, consentimiento y documentación clínica. Con Despido disciplinario. Paso a paso: Guía práctica para realizar correctamente un despido disciplinario con especial atención al trámite de audiencia previa, de Departamento de Documentación Iberley, coincide en el enfoque práctico sobre un trámite concreto, aunque en otro ámbito jurídico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370116231",
+        "isbn-9791370116330"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bcd0c30216acb06",
-  "origen": "meta-web"
+  "fuente_hash": "a0fdf1ee3ff3d56b",
+  "origen": "gemini-web"
 }

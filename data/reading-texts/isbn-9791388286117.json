@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791388286117",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a estudiantes universitarios y lectores que necesitan estudiar derecho administrativo. Su condición de manual universitario y sus 910 páginas responden a necesidades formativas distintas de las de quien busca una introducción breve al derecho.",
+      "texto": "El Derecho administrativo es la materia de estudio de Manual de Derecho administrativo 4ª ed. (Manuales universitarios). Francisco Velasco Caballero y Mercé Darnaculleta Gardella firman este manual universitario, orientado a la formación jurídica. El título identifica expresamente la cuarta edición de la obra.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar con el manual en papel, subrayar conceptos y añadir anotaciones durante el estudio. Por sus 910 páginas, resulta más apropiado para la consulta en un escritorio que para llevarlo habitualmente encima.",
+      "texto": "Las 910 páginas de Manual de Derecho administrativo 4ª ed. (Manuales universitarios) se presentan en tapa blanda. Marcial Pons Ediciones Jurídicas y Sociales publica esta edición en castellano de Francisco Velasco Caballero y Mercé Darnaculleta Gardella. El volumen lleva el ISBN 9791388286117.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lecciones de Derecho administrativo 13.ª ed. (Manuales Universitarios), de José Esteve Pardo, comparte con Manual de Derecho administrativo 4ª ed. (Manuales universitarios) la disciplina jurídica y la orientación universitaria. José Esteve Pardo presenta su obra como lecciones en la 13.ª edición; Francisco Velasco Caballero y Mercé Darnaculleta Gardella firman un manual identificado como cuarta edición. La diferencia expresada por los títulos está en la forma de presentación y la edición de cada obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387913601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6044b6818829e638",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c13e5a8a43ab58da",
+  "origen": "copilot-web"
 }

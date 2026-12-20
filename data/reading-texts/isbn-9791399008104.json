@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela de Torrey Peters de 420 páginas, para leer en varias sesiones. La edición de Levanta Fuego no se presenta como relato breve ni como literatura infantil. No encaja con quien prefiera fantasía, cuentos sueltos o terminar un libro en una tarde.",
+      "texto": "Torrey Peters firma Detransition, Baby, clasificada como narrativa contemporánea y editada por Levanta Fuego. Sus 420 páginas la sitúan entre las novelas extensas, no entre las lecturas breves. La edición en castellano es de 2025-02-21.",
       "evidencias": [
-        "categorias",
         "autores",
+        "titulo",
+        "categorias",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Detransition, Baby, de Torrey Peters, está en tapa blanda con Levanta Fuego. Sus 420 páginas se manejan mejor con cubierta flexible en casa y en transporte que con una edición rígida del mismo grosor. Para prestarlo o releerlo, conviene asumir menor protección en esquinas y lomo.",
+      "texto": "Levanta Fuego publica Detransition, Baby solo en Tapa blanda, con 420 páginas. Es una edición en castellano fechada el 2025-02-21, sin Kindle ni audiolibro consignados. Quien lo busque en digital no encuentra esa opción entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando una mujer se levanta/ When a Woman Rises, de Christine Eber, comparte el título bilingüe en parte, frente al título en inglés de Detransition, Baby. Fiesta: El sol también se levanta (Narrativa), de Ernest Hemingway, se distingue por autor y por la mención Narrativa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781947627864",
+        "isbn-9788426432544"
       ]
     }
   ],

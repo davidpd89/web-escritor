@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea atraídos por las piezas breves y el relato de personajes. No es la mejor elección para quien espere una novela extensa de trama continua o un tratado especializado.",
+      "texto": "Isolina, presentada como gallega, da título al relato que encabeza Una gallega llamada Isolina y otros relatos. Susan Alix Delgado reúne piezas breves en 120 páginas de relatos. No es una novela continua: el propio título anuncia Isolina y otros relatos.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción recogida es la tapa blanda, con 120 páginas publicadas por Álter Ego Ediciones. Su brevedad y encuadernación flexible encajan bien con lecturas fragmentadas entre jornadas.",
+      "texto": "120 páginas en tapa blanda publica Álter Ego Ediciones para Susan Alix Delgado. Una gallega llamada Isolina y otros relatos queda en papel y en castellano, sin Kindle ni audiolibro. Es un volumen breve de relatos en un único formato.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos, de Claudia Hernández, comparte la forma breve, pero su título no nombra protagonista ni procedencia. Una gallega llamada Isolina y otros relatos sí anuncia a Isolina y su condición de gallega antes de los demás relatos. Susan Alix Delgado suma así una figura concreta frente al título genérico de Claudia Hernández.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399267402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a80721f5e26c28c6",
-  "origen": "gemini-web"
+  "fuente_hash": "e1e58c8e058d02d0",
+  "origen": "meta-web"
 }

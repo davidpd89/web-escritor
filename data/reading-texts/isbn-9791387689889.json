@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terry y los piratas llega en pack firmado por Milton Caniff, dentro del cómic y la novela gráfica. Quien busque solo texto, sin viñetas, encontrará un formato distinto al que espera.",
+      "texto": "300 páginas de cómic y aventuras reúnen a Terry y los piratas bajo la firma de Milton Caniff. Plan B Publicaciones lo vende como pack en castellano, pensado para seguir la serie en un solo tomo recopilatorio.",
       "evidencias": [
+        "numero_paginas",
+        "categorias",
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Milton Caniff aparece en un pack de 300 páginas en tapa dura de Plan B Publicaciones, encuadernación adecuada para conservar viñetas, hojear en mesa y evitar que las cubiertas se doblen. El peso lo hace menos práctico para llevarlo a diario. No figura edición digital entre los formatos disponibles.",
+      "texto": "Cartoné, 300 páginas y ISBN 9791387689889 identifican el pack de Plan B Publicaciones del 2026-02-05. No existe una salida digital ni en rústica para esa recopilación de Milton Caniff.",
       "evidencias": [
-        "autores",
+        "formato_edicion",
         "numero_paginas",
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pack 2 - Terry y los piratas, de Milton Caniff, continúa la misma serie y autor, frente a este primer pack. Cazadores de leyendas, de Graham Baker y Jordi Bernet, cambia de protagonistas y de equipo creativo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388074875",
+        "isbn-9791388074110"
       ]
     }
   ],

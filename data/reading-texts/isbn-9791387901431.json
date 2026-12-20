@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras juveniles con elementos de ciencia ficción son el terreno de Estaremos juntos siempre. Un giro inesperado: Narrativa, de Disney y Keala Kendall. Sus 328 páginas plantean una lectura de ficción extensa, menos orientada a quienes buscan relatos breves o historias realistas sin componentes fantásticos.",
+      "texto": "Disney y Keala Kendall firman Estaremos juntos siempre. Un giro inesperado, marcado como Narrativa. Libros Disney lo incluye en ciencia ficción, fantasía, aventuras y novela juvenil, con 328 páginas. Es, por extensión y ubicación editorial, una novela juvenil larga.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estaremos juntos siempre. Un giro inesperado: Narrativa se presenta en tapa blanda, con 328 páginas en castellano. Es una edición física que permite leer sin dispositivos y consultar pasajes anteriores pasando las páginas; su extensión también permite distribuir la lectura en varias sesiones.",
+      "texto": "Libros Disney edita Estaremos juntos siempre. Un giro inesperado en tapa blanda con 328 páginas. Es el único formato citado para Disney y Keala Kendall. No hay Kindle ni audiolibro de esta Narrativa.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agente Stitch 4. Doble desafío: Narrativa, de Disney, comparte la marca Narrativa y la firma Disney. 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos, de Disney, es en cambio un recopilatorio de cuentos. Estaremos juntos siempre. Un giro inesperado añade a Keala Kendall y suma 328 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387901493",
+        "isbn-9791387901516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1fcc2d84c5519460",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

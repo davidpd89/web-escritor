@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788415309079",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes de formación profesional interesados en organizar actividades culturales, administrar recursos y conocer el funcionamiento de las instituciones culturales. Su orientación formativa se aleja de las necesidades de quien busca una novela ambientada en museos o una guía turística.",
+      "texto": "Animación y gestión cultural se enmarca en CFGS ANIMACIÓN SOCIOCULTURAL Y TURÍSTICA. Sus partes tratan políticas, agentes y economía de la cultura, gestión de recursos, patrimonio cultural, bibliotecas, mediatecas y museos.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 304 páginas destinadas al estudio de la animación sociocultural. El soporte impreso permite incorporar anotaciones durante las clases, señalar conceptos de gestión y recuperar apartados concretos sobre patrimonio o instituciones culturales.",
+      "texto": "Editorial Altamar publica Animación y gestión cultural (CFGS ANIMACIÓN SOCIOCULTURAL Y TURÍSTICA) en tapa blanda con 304 páginas. El manual recorre políticas culturales, gestión de recursos, patrimonio, bibliotecas, mediatecas y museos.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "editorial",
         "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contexto de la animación sociocultural (CFGS ANIMACIÓN SOCIOCULTURAL Y TURÍSTICA), de Figueras, comparte ciclo y animación sociocultural, desde la intervención sociocultural. Gestión de la producción en cocina (CFGS DIRECCIÓN DE COCINA) también es de CFGS, pero aplicado a producción culinaria y no a gestión cultural.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788415309093",
+        "isbn-9788417872335"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e561b672a4d2b783",
-  "origen": "chatgpt-web"
+  "fuente_hash": "81b46178177752d1",
+  "origen": "meta-web"
 }

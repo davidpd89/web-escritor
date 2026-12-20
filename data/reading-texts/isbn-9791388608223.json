@@ -1,26 +1,43 @@
 {
   "id": "isbn-9791388608223",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige al personal estatutario sanitario interesado en la igualdad de oportunidades dentro de su entorno profesional. Su enfoque institucional y laboral se aleja de las lecturas sobre igualdad centradas en las relaciones personales o familiares.",
+      "texto": "Personal estatutario sanitario es el colectivo al que apunta La igualdad de género en el ámbito sanitario para el personal estatutario. Luisa María González Muñoz y Guarda Mohamed Mizzian lo plantean como estudio integral sobre equidad efectiva, condiciones laborales y perspectiva de género.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne el estudio en 32 páginas, una extensión manejable para consultas breves. El soporte impreso permite subrayar conceptos y añadir anotaciones durante la lectura o el estudio individual.",
+      "texto": "32 páginas en tapa blanda forman el estudio de Luisa María González Muñoz y Guarda Mohamed Mizzian sobre equidad efectiva y condiciones laborales. Palmito Books lo publica en castellano con fecha 2026-11-13, centrado en el personal estatutario sanitario.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Prevención de riesgos laborales para el personal sanitario: Protección, bioseguridad y salud ocupacional en el entorno asistencial comparte el ámbito sanitario, pero trata riesgos y bioseguridad. Brecha digital en el acceso al sistema sanitario. Un problema de salud comunitaria., de Cintia Irene Nieva Rodríguez, desplaza el foco hacia el acceso digital y la salud comunitaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388608186",
+        "isbn-9791388294877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d434cd28c1c019c5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7c07ac6b387636ac",
+  "origen": "meta-web"
 }

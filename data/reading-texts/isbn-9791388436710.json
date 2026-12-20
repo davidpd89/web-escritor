@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa de las ventanas distintas: 0 (MEVÉS) está orientado al público infantil y puede interesar a familias que buscan lecturas breves relacionadas con este ámbito. Sus 36 páginas permiten plantear sesiones de lectura cortas o compartidas. Encaja menos con lectores que prefieren obras extensas o narraciones dirigidas específicamente a adultos.",
+      "texto": "La casa de las ventanas distintas: 0 (MEVÉS) corresponde a lectura infantil de extensión corta; el título lo identifica como el n.º 0. Manuel Losada firma esta entrega de 36 páginas asociada a MEVÉS.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La casa de las ventanas distintas: 0 (MEVÉS) se presenta en tapa dura, con 36 páginas y edición de Babidi-bú. Es una opción en papel para leer en casa, compartir la lectura o conservar el ejemplar en una biblioteca infantil. La encuadernación rígida ofrece mayor protección a las cubiertas durante la manipulación frecuente.",
+      "texto": "De 36 páginas en castellano y encuadernado en Tapa dura, La casa de las ventanas distintas: 0 (MEVÉS) no cuenta con edición en tapa blanda ni alternativa electrónica en el catálogo. Consta como Tapa dura · Babidi-bú, bajo el ISBN 9791388436710, con fecha de publicación del 2026-12-07. Quien lo busque en Infantil y juvenil tiene únicamente esta tirada física.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
         "edicion",
-        "categorias"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1b305b3b0a591c1d",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

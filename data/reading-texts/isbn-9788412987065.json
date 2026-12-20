@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de relatos breves de fantasía y aventuras en castellano, con lecturas cortas que se pueden retomar sin seguir un argumento largo. No encaja con quien busca una novela extensa de un solo hilo ni con quien prefiere textos de no ficción.",
+      "texto": "Historias phantasticas 3: 32 (Disovery), de Burgos, se identifica en el título como el n.º 3 y ocupa el 32 de Disovery. El Transbordador lo encuadra en aventuras, ensayo y fantasía, con 170 páginas en castellano. Su fecha, 2026-04-23, y esa mezcla lo sitúan para quien sigue Disovery y busca historias fantásticas breves.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 170 páginas resultan manejables para leer en casa o fuera y para prestar el volumen. Al ser el único formato disponible, la elección se reduce a ese ejemplar en papel de El Transbordador.",
+      "texto": "170 páginas en tapa blanda forman este volumen 32 de Disovery. El Transbordador no ofrece Kindle ni audiolibro para Historias phantasticas 3: 32 (Disovery).",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología de la literatura fantástica: 45 (Pocket), de Adolfo Bioy Casares, J.L. Borges y Silvia Ocampo, comparte lo fantástico en piezas reunidas. Aquí firma Burgos en solitario dentro de Disovery; allí son tres nombres en antología.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788435017947"
       ]
     }
   ],

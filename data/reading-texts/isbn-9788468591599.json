@@ -1,42 +1,44 @@
 {
   "id": "isbn-9788468591599",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos vinculados a la investigación universitaria multidisciplinaria. Quien busque divulgación general o ficción no encaja con un título firmado por Arturo Magaña Contreras y otros tres autores.",
+      "texto": "Arturo Magaña Contreras, Eloisa Mendoza Vázquez, José Adolfo Pérez De la Rosa y Román Jiménez Vera firman Investigación Universitaria Multidisciplinaria. Quien trabaja en ámbito universitario y multidisciplinario encuentra ese marco en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Investigación Universitaria Multidisciplinaria, de Arturo Magaña Contreras, Eloisa Mendoza Vázquez, José Adolfo Pérez De la Rosa y Román Jiménez Vera, viene en tapa blanda de Bubok Publishing, con 231 páginas para consultar en papel y anotar al margen. Es el formato para trabajo de mesa o aula. Kindle y audiolibro quedan fuera de los formatos disponibles.",
+      "texto": "Investigación Universitaria Multidisciplinaria, de Arturo Magaña Contreras, Eloisa Mendoza Vázquez, José Adolfo Pérez De la Rosa y Román Jiménez Vera, está en tapa blanda de Bubok Publishing. Son 231 páginas en castellano, con ISBN 9788468591599 y fecha 2025-10-16. No hay Kindle, audiolibro ni tapa dura para este título universitario multidisciplinario.",
       "evidencias": [
         "titulo",
         "autores",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Ciencia e Innovación Multidisciplinarias, firmado por Román Jiménez Vera, Arturo Magaña Contreras, Eloisa Mendoza Vázquez y José Adolfo Pérez De la Rosa. Comparten equipo y enfoque multidisciplinario, con distinto foco en el título.",
+      "texto": "Apuntes multidisciplinarios reúne a los mismos cuatro autores con un título de apuntes. Investigación Universitaria Multidisciplinaria pone en cambio la investigación universitaria como eje nombrado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788468598840"
+        "isbn-9788468598871"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a057c199d879e308",
+  "fuente_hash": "3a1edeb2f9411708",
   "origen": "meta-web"
 }

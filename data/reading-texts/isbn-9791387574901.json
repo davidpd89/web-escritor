@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dragonborn. El amanecer de los dragones encaja con lectores infantiles que disfrutan de criaturas fantásticas, poderes y aventuras con otros niños. La protagonista debe comprender su naturaleza mientras se prepara para un enfrentamiento entre dragones y humanos. El peligro de una guerra puede resultar intenso para quienes prefieren conflictos cotidianos.",
+      "texto": "Alex Evans echa llamas por la boca tras la muerte de su padre y viaja con Oliphos hasta la isla de Skralla. Allí entrena con otros niños dragones mientras Drak Midna quiere declarar la guerra a los humanos.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición en tapa dura de Dragonborn. El amanecer de los dragones incorpora detalles dorados y cantos tintados como elementos distintivos de su presentación. Duomo Ediciones publica este volumen de 368 páginas en castellano.",
+      "texto": "Detalles dorados y cantos tintados distinguen la edición de lujo de Duomo Ediciones de Dragonborn. El amanecer de los dragones, de Struan Murray. Es una presentación en tapa dura de 368 páginas, fechada el 2026-06-01.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "sinopsis_editorial",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dragonborn. El amanecer de los dragones puede leerse en tapa dura o en Kindle. La tapa dura reúne sus 368 páginas con detalles dorados y cantos tintados, características que también cuentan al regalarlo. Kindle permite llevar la historia en un lector electrónico o en un dispositivo compatible sin transportar el volumen físico.",
+      "texto": "368 páginas en tapa dura con detalles dorados y cantos tintados forman la opción impresa de Duomo Ediciones. También consta Kindle, mientras que el audiolibro no aparece entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Indomables 1. El despertar de la magia también parte de una muerte familiar y de protagonistas animales que buscan su lugar, con dos gatas en un mundo dividido. Dragonborn. El amanecer de los dragones cambia las gatas por Alex Evans, un dragón que entrena en Skralla.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388042027"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "74849b5beb2b8ea3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

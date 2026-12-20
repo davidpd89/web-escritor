@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una combinación de ficción histórica e intriga. Su pertenencia a ambos géneros la distingue de los libros dedicados al estudio documental del pasado y de las novelas históricas ajenas al misterio.",
+      "texto": "Maribel Molina Rey firma El gramaje de la lluvia (Novela), identificada como novela en el propio título. La lluvia y su gramaje dan la imagen central con la que se presenta la obra.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Almuzara reúne 272 páginas y permite conservar el ejemplar físico o prestarlo. La versión Kindle facilita llevar la novela en un dispositivo electrónico, ajustar el tamaño de letra y continuar la lectura durante los desplazamientos.",
+      "texto": "El gramaje de la lluvia (Novela) se ofrece en tapa blanda y en Kindle. Almuzara firma el impreso de Maribel Molina Rey, con 272 páginas en castellano. No consta audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "editorial",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El anillo de Boabdil nombra a Boabdil y un anillo como centro del título. El gramaje de la lluvia (Novela), de Maribel Molina Rey, se reconoce por la lluvia y por la indicación (Novela).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399180701"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "24f346d66153917e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

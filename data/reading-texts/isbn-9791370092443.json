@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anjana Khatwa pone las rocas y la Tierra en el centro de Los susurros de las rocas: Relatos de la Tierra. Quien disfrute de la divulgación científica y de leer por relatos tiene un recorrido de 400 páginas. No encaja con quien busque una introducción breve o una novela.",
+      "texto": "La Tierra y sus rocas son el centro de Los susurros de las rocas: Relatos de la Tierra, de Anjana Khatwa. La obra se sitúa en la divulgación científica y relaciona su asunto con la historia y la ciencia. Su planteamiento, anunciado como relatos de la Tierra, ofrece una aproximación narrativa a ese conocimiento.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "400 páginas en tapa blanda pesan más como objeto de consulta en casa, mientras Kindle permite llevar el mismo texto en el móvil. Ambas opciones constan como disponibles.",
+      "texto": "Los susurros de las rocas: Relatos de la Tierra puede adquirirse en tapa blanda o Kindle. La edición impresa de Alianza Editorial tiene 400 páginas en castellano y lleva el ISBN 9791370092443. Kindle constituye la alternativa digital al volumen de tapa blanda.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La tierra y la vida: Una conversación de cuatro mil millones de años (Ensayo), de Andrew Knoll, comparte con Los susurros de las rocas: Relatos de la Tierra el interés por la historia de la Tierra. La diferencia está en el enfoque anunciado: Andrew Knoll vincula la Tierra con la vida a lo largo de una extensa escala temporal, mientras que Anjana Khatwa organiza su propuesta alrededor de las rocas y los relatos terrestres.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399120646"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8baba70c9d59f2d9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,34 +1,37 @@
 {
   "id": "isbn-9798905938030",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con doctorandos que preparan la defensa y temen preguntas duras del tribunal. No encaja con lectores que busquen ensayo general o autoayuda sin un objetivo académico concreto.",
+      "texto": "Doctorandos que preparan la defensa de su tesis ante tribunales exigentes encuentran en Defendiendo Tu Disertación Doctoral: Una guía de supervivencia para la lectura hostil una guía de 398 páginas. John M. Cobin aborda la preparación frente a objeciones severas en el ámbito académico. La obra figura en Manuales y formación bajo el sello Alertness Books.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Alertness Books, en castellano y con 398 páginas, deja margen para anotar, marcar pasajes y repasar los argumentos antes de la defensa doctoral. La versión Kindle ofrece lo mismo sin cargar con el volumen, útil para releer un capítulo en el trayecto o repasar dudas en la sala de espera. Ninguna de las dos es audiolibro, así que la escucha queda fuera.",
+      "texto": "Tapa blanda y Kindle son las dos opciones disponibles para esta guía de 398 páginas de Alertness Books. El ejemplar físico lleva el ISBN 9798905938030 y fecha de publicación 2026-07-12. La versión Kindle ofrece el mismo contenido de John M. Cobin en formato electrónico sin edición en audiolibro.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Como Economía Austriaca: Una Introducción para el Lector Amante de la Libertad: Ocho Conceptos Que Cambian Tu Forma de Ver el Dinero, los Mercados y el Estado, lo firma John M. Cobin y expone ideas con voluntad didáctica. La diferencia está en el uso: aquí el lector prepara un examen concreto, allí se inicia en una corriente económica.",
+      "texto": "Comparado con Economía Austriaca: Una Introducción para el Lector Amante de la Libertad: Ocho Conceptos Que Cambian Tu Forma de Ver el Dinero, los Mercados y el Estado, de John M. Cobin, este título cambia la exposición teórica de mercados por estrategias para defender una disertación. Comparte con ese volumen la autoría de John M. Cobin y una extensión de 398 páginas en la presente guía, pero orienta la lectura a réplicas ante tribunales académicos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9798905936715"
@@ -37,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8946fe6d28c36233",
-  "origen": "meta-web"
+  "fuente_hash": "ab177218ab1c2e31",
+  "origen": "gemini-web"
 }

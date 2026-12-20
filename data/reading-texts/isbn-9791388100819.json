@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen la fantasía, las aventuras y la novela juvenil de Makoto Shinkai en formato manga. Suzume integral (Manga: Biblioteca Makoto Shinkai) reúne 576 páginas en un solo tomo. No encaja con quien busca ensayo o un libro sin viñetas.",
+      "texto": "Suzume integral (Manga: Biblioteca Makoto Shinkai) reúne una propuesta de fantasía y aventuras juveniles en formato manga. La denominación integral identifica esta edición de la obra de Makoto Shinkai, incluida en Biblioteca Makoto Shinkai. Su planteamiento corresponde a lectores interesados en la narrativa gráfica fantástica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 576 páginas en edición integral, por lo que resulta un tomo grueso para leer en casa y conservar como volumen único. Condensa en un solo libro lo que en otras ediciones iría separado.",
+      "texto": "Las 576 páginas de Suzume integral (Manga: Biblioteca Makoto Shinkai) se presentan en tapa blanda. Planeta Cómic publica esta edición en castellano, con el ISBN 9791388100819. El volumen pertenece a Biblioteca Makoto Shinkai y lleva la denominación integral.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ella y su gato (EDICIÓN LUJO), de Makoto Shinkai y Naruki Nagakawa, comparte con Suzume integral (Manga: Biblioteca Makoto Shinkai) la autoría de Makoto Shinkai y su vinculación con el manga. La diferencia está en el asunto anunciado: Ella y su gato sitúa la relación entre una persona y un gato en el centro del título, mientras que Suzume integral pertenece a una propuesta de fantasía y aventuras juveniles.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387574888"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "14c110c0c1f5fa5a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

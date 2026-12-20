@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sombra de la rosa (Best Seller | Ficción), de Ángela Banzas, se mueve entre narrativa contemporánea y novela histórica, con 432 páginas. Encaja con lectores adultos de ficción histórica; no encaja con quien busca un texto breve o infantil.",
+      "texto": "Ángela Banzas firma La sombra de la rosa (Best Seller | Ficción), novela de 432 páginas en Penguin Bolsillo. La editorial la vincula también a novela histórica y familia y crianza.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hay tapa blanda, Kindle y audiolibro para sus 432 páginas. La tapa blanda sirve para llevarlo, Kindle para leer en el móvil y el audiolibro para escuchar sin pantalla.",
+      "texto": "Cuatro formatos constan para La sombra de la rosa (Best Seller | Ficción): tapa dura, tapa blanda, Kindle y audiolibro. Penguin Bolsillo firma el libro de bolsillo de 432 páginas, con ISBN 9788466375238. La fecha de esa presentación es 2024-09-26.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El aliento de las llamas (SUMA) comparte autoría de Ángela Banzas y el terreno de la ficción histórica. La sombra de la rosa (Best Seller | Ficción) se diferencia por esta edición en libro de bolsillo de Penguin Bolsillo.",
+      "texto": "Ángela Banzas. Novelas: contiene: El silencio de las olas | La conjura de la niebla | La sombra de la rosa | El aliento de las llamas (Best Seller | Ficción), de Ángela Banzas, agrupa cuatro novelas en un solo volumen. La sombra de la rosa (Best Seller | Ficción) se ofrece aquí por separado.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "edicion"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788466391306",
         "isbn-9788491298021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d0be9a052c01857",
+  "fuente_hash": "5debcffad338d2c5",
   "origen": "meta-web"
 }

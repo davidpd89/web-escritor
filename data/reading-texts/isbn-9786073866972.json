@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan el relato en primera persona de Saskia Niño De Rivera Cover y su vida contada por ella misma. Quien prefiera ficción o un ensayo teórico encontrará otro tipo de libro en la editorial.",
+      "texto": "Saskia Niño De Rivera Cover ocupa el centro de Esta soy / This Is Me, con el título en castellano y en inglés. Biografías y memorias y ensayo son las dos etiquetas de Penguin Random House Grupo Editorial, útiles para decidir si se busca relato personal o reflexión. Son 240 páginas en castellano, fechadas el 21 de abril de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato cómodo para leer sus 240 páginas en casa o fuera de ella. La edición de Penguin Random House Grupo Editorial lo hace manejable para llevarlo en el bolso o la mochila.",
+      "texto": "Penguin Random House Grupo Editorial registra Esta soy / This Is Me con ISBN 9786073866972 y fecha del 21 de abril de 2026. Consta en tapa blanda y en castellano, con 240 páginas. Kindle y audiolibro quedan fuera de los formatos de Saskia Niño De Rivera Cover en esta referencia, sin alternativa digital ni sonora.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "isbn13",
+        "sinopsis_editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marie Curie, de Adela Muñoz Páez, se centra en Marie Curie, frente al Esta soy / This Is Me de Saskia Niño De Rivera Cover. Mujer triqui: Una vida construyendo la paz / Triqui Woman, de Betty Betty Pérez López, anuncia una vida en su subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073869164",
+        "isbn-9786073866774"
       ]
     }
   ],

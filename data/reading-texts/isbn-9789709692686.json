@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Héroe o víctima se dirige a lectores jóvenes interesados en la psicología y el desarrollo personal. Su planteamiento ensayístico responde a intereses distintos de los de quienes buscan una historia de ficción juvenil centrada en personajes y aventuras.",
+      "texto": "Concebido para lectores interesados en el desarrollo personal y la psicología aplicada a la propia postura vital. Juan Antonio González firma Héroe o víctima, editado por SER Editorial con 280 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición en castellano de 280 páginas para leer en sesiones sucesivas. El formato impreso permite marcar pasajes relacionados con la reflexión psicológica y recuperarlos posteriormente sin depender de un dispositivo electrónico.",
+      "texto": "SER Editorial publica esta obra en castellano bajo el ISBN 9789709692686 con 280 páginas y encuadernación en tapa blanda. La ficha fechada el 23 de noviembre de 2026 no contempla versión electrónica ni audiolibro. Para leerlo en el catálogo hay que optar directamente por el ejemplar impreso.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Ansiedad: 50 técnicas para su tratamiento, que ordena intervenciones frente a un cuadro concreto, Héroe o víctima plantea el dilema de identidad desde una perspectiva más amplia. Respecto a Diseñar la convivencia: Herramientas de psicología conductual para pisos compartidos: 1 (Sistemas domésticos), el contraste está en que este título no acota su foco a la dinámica de un piso compartido.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789709688979",
+        "isbn-9791388546006"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f0f83b21ccc891b2",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

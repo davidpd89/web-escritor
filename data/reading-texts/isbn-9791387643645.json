@@ -4,35 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror y misterio que prefieren alternar narraciones breves y conocer distintas voces literarias. Su estructura de recopilación responde a una forma de lectura diferente de la que busca quien prefiere seguir una única trama novelesca extensa.",
+      "texto": "Relatos de terror y misterio componen El guardián de Chamberí: Relatos de terror y misterio para quienes buscan narrativa breve de suspense. Ocho firmas —Christa Stahl, José Ramón Pardo Congel, Nacho Ruiz Hens, Nhora Cárdenas Puyo, Santiago Pérez Viso, Sergio Giraldo Pastrana, Pedro-Emilio Ardila y Primavera Gómez— reúnen 320 páginas en Eride Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra propone una lectura de ficción breve que reúne el terror y el misterio bajo una autoría colectiva. La presencia de distintos escritores permite acercarse a ambos géneros desde varias voces narrativas, en lugar de seguir exclusivamente la perspectiva literaria de un autor.",
+      "texto": "La antología se sitúa en el cruce de relatos, terror y misterio dentro del catálogo de Eride Ediciones. Publicada en castellano el 25 de febrero de 2026, reparte sus 320 páginas entre piezas breves de intriga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "idioma",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 320 páginas de narrativa breve en castellano. El formato físico permite llevar el volumen durante los desplazamientos y distribuir la lectura en sesiones dedicadas a relatos individuales.",
+      "texto": "Eride Ediciones reúne El guardián de Chamberí: Relatos de terror y misterio en una edición en tapa blanda de 320 páginas en castellano, fechada el 25 de febrero de 2026. El catálogo no contempla tapa dura, Kindle ni audiolibro para esta antología coral. La decisión queda limitada a esa edición impresa registrada.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
         "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los crímenes de la Rue Morgue y otros cuentos (Flash Relatos): Ediciones icónicas comparte la forma del cuento de misterio y terror, pero responde a una selección clásica frente a la antología coral de El guardián de Chamberí: Relatos de terror y misterio. Con Un dios en la tierra mantiene proximidad por la presencia de Santiago Pérez Viso, aunque cambia el marco de relatos reunidos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388290558",
+        "isbn-9788491057949"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e0891f013a48fb1b",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Orbe de Cristal (Los Cuervos Blancos) se dirige a lectores juveniles que disfrutan de la combinación de fantasía y romance. Encaja menos con quienes prefieren historias sentimentales realistas o aventuras fantásticas sin componente romántico.",
+      "texto": "Nerea Gail Montés sitúa El Orbe de Cristal (Los Cuervos Blancos) entre fantasía, novela juvenil y romance, según la editorial. El orbe de cristal y Los Cuervos Blancos identifican el volumen de 481 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 481 páginas de El Orbe de Cristal (Los Cuervos Blancos) en un volumen físico. Su encuadernación flexible resulta práctica para sostener el libro durante sesiones prolongadas o repartir la lectura entre varios días.",
+      "texto": "481 páginas hacen de El Orbe de Cristal (Los Cuervos Blancos), de Nerea Gail Montés, un impreso extenso en tapa blanda. Naia Guerrero Marín figura como editorial, con fecha 2026-11-17 e ISBN 9788409926770. El registro lo sitúa en castellano. Kindle y audiolibro no acompañan a esa única versión consignada.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Belle Morte 1 - Belle Morte: Fantasía, romance y vampiros (Wattpad), de Bella Higgin, anuncia vampiros, frente al orbe de cristal y Los Cuervos Blancos de Nerea Gail Montés. Aurora (La Academia, 2): Edición limitada a precio especial (Colección Especial), de Nerea Llanes, remite a La Academia.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408325635",
+        "isbn-9788419085603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0accb10b7bbc8297",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

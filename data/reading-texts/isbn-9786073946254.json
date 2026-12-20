@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela romántica con la que comenzar una colección, ya que el título lo identifica como el n.º 1. Sus 424 páginas se alejan de las preferencias de quienes buscan relatos sentimentales cortos o lecturas de una sola sesión.",
+      "texto": "Lexie Axelson abre con Mariposa (Reinas 1) / Mariposa (Queens Command 1) una serie identificada en el título con el n.º 1. Sus 424 páginas piden empezar por este volumen antes que por entregas posteriores.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un ejemplar de 424 páginas en castellano con encuadernación flexible. Es un formato pensado para la lectura física y permite conservar el volumen junto a otras entregas de la colección.",
+      "texto": "Mariposa llega con ISBN 9786073946254 y cubierta blanda como único soporte citado. El impreso alcanza 424 páginas, con fecha editorial del 26 de enero de 2027. Ni Kindle ni audiolibro figuran entre las alternativas de compra.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "isbn13",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mariposa: Reinas al mando 1 (Ficción) es la referencia más cercana, con la misma autora y el mismo arranque de serie. Rey de la Soberbia / King of Pride (Pecados 2), de Ana Huang, pertenece en cambio a otra secuencia, marcada con el n.º 2.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408320975",
+        "isbn-9786073948036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "22fcf690e106f99f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

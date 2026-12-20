@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obra Literaria / Literary Work (Commemorative Edition) encaja con lectores interesados en la narrativa contemporánea y los relatos de Álvaro Cepeda Samudio. Se ajusta menos a quienes buscan exclusivamente novelas de género o prefieren una lectura breve frente a un volumen de 392 páginas.",
+      "texto": "La obra literaria de Álvaro Cepeda Samudio es el contenido de Obra Literaria / Literary Work (Commemorative Edition). Se presenta como una edición conmemorativa vinculada a la narrativa contemporánea y los relatos. Su planteamiento reúne la producción literaria del autor bajo un título colectivo, en lugar de identificar una única historia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición conmemorativa se presenta en tapa blanda y reúne 392 páginas en castellano. Este formato permite alternar sesiones de lectura en casa con desplazamientos y facilita el manejo de un volumen de cierta extensión.",
+      "texto": "Obra Literaria / Literary Work (Commemorative Edition) se publica en tapa blanda, con 392 páginas. Alfaguara edita este volumen de Álvaro Cepeda Samudio en castellano, con fecha del 17 de noviembre de 2026. La encuadernación corresponde a la edición conmemorativa indicada en el título.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con El corazón de cuarzo: Leyendas, rimas y ensayo por su interés en distintas formas de expresión literaria. Mientras Bella Roz presenta una obra que combina leyendas, poesía y ensayo según su título, Álvaro Cepeda Samudio cuenta con una edición conmemorativa vinculada a la narrativa y los relatos.",
+      "texto": "El año en que perdí mi nombre y Obra Literaria / Literary Work (Commemorative Edition) pertenecen al ámbito de la narrativa, pero anuncian planteamientos diferentes. J.A. Iáñez Fernández sitúa la pérdida del nombre en el centro de su título, mientras Álvaro Cepeda Samudio aparece representado mediante una recopilación conmemorativa de obra literaria. La segunda ofrece un conjunto de textos frente al asunto individual anunciado por la primera.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -32,12 +34,12 @@
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788410904583"
+        "isbn-9788409923441"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9a09063145ce3758",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

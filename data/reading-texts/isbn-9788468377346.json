@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras en cómic y de seguir una serie por entregas. El título lo identifica como el n.º 2, así que quien prefiera empezar por el principio puede buscar el primer volumen antes que este.",
+      "texto": "Electra. El secreto del pájaro azul: 2 (Cómic), de Brian Freschi, pertenece al cómic infantil de aventuras. El título lo identifica como el n.º 2 y presenta el secreto del pájaro azul como motivo de la historia. Su combinación de aventura y narración gráfica determina el tipo de lectura.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para un cómic de 184 páginas que se puede llevar al colegio o de viaje. La edición de Edebé en tapa blanda facilita la lectura seguida de las viñetas sin añadir peso.",
+      "texto": "Las 184 páginas de Electra. El secreto del pájaro azul: 2 (Cómic) corresponden a una edición en tapa blanda. Edebé publica este volumen de Brian Freschi en castellano, con fecha 2026-04-15. La referencia ISBN 9788468377346 identifica esta edición impresa del cómic.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "edicion",
         "editorial",
-        "formato_edicion"
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cleopatra en el espacio 3 - El secreto de las tablas del tiempo (Ficción Kids), de Mike Maihack, comparte con Electra. El secreto del pájaro azul: 2 (Cómic) el planteamiento de una aventura infantil alrededor de un secreto. La diferencia está en el misterio anunciado: Mike Maihack introduce unas tablas del tiempo y Brian Freschi centra el título en un pájaro azul. Ambos títulos incorporan una numeración propia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427222847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "03a2b6dcb1bd25f8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

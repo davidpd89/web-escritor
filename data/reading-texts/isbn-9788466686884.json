@@ -4,34 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La abadía sin ojos se dirige a lectores adultos que disfrutan del terror ambientado en espacios aislados, los misterios religiosos y las amenazas de origen incierto. Se aleja de las novelas policíacas centradas exclusivamente en la investigación de delitos, pues el miedo nace también de fenómenos inexplicables.",
+      "texto": "Lorenzo, sacerdote exiliado tras un escándalo, llega a Saint Ophiel sobre un precipicio. La edad recomendada es Adultos y el monasterio se presenta como el más hermético de la región.",
       "evidencias": [
-        "titulo",
-        "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina el terror de ambientación religiosa con una intriga construida alrededor de secretos y comportamientos inquietantes. El aislamiento del monasterio y la crisis de fe del protagonista sitúan la incertidumbre y la desconfianza en el centro del conflicto.",
+      "texto": "Monjes hostiles, figuras con los ojos vendados y sonidos nocturnos convierten el retiro en amenaza. En Saint Ophiel, las preguntas resultan más peligrosas que los pecados.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura con sobrecubierta tiene 568 páginas y resulta adecuada para conservar el volumen en una biblioteca personal. La tapa blanda facilita su transporte, mientras que Kindle permite leer la novela en dispositivos compatibles sin cargar con el ejemplar físico.",
+      "texto": "Jordi Wild aparece en tapa dura, tapa blanda, Kindle y audiolibro, con 568 páginas en la edición de Ediciones B. La presentación en tapa dura lleva sobrecubierta.",
       "evidencias": [
-        "edicion",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A ciegas: 51 (Noches Negras) comparte el motivo de no ver como fuente de peligro. Aquí las figuras llevan los ojos vendados dentro de Saint Ophiel y Lorenzo investiga sus secretos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387690458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84cf76a9824ddfcd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e411581827cef76a",
+  "origen": "meta-web"
 }

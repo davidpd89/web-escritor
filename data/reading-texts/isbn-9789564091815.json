@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se me sale la oscuridad de Sofía Argüello Sabja encaja con quien busca poesía en castellano en formato breve y concentrado. Sus 94 páginas en tapa blanda piden lectura pausada; quien espere novela o trama con capítulos no lo encontrará aquí.",
+      "texto": "Se me sale la oscuridad, de Sofía Argüello Sabja, es poesía en 94 páginas con la oscuridad como imagen que se escapa del yo. Quien lea poemarios breves y de título confesional encuentra aquí esa medida corta, no una antología extensa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Se me sale la oscuridad mantiene sus 94 páginas a mano para subrayar y volver atrás sin depender de batería. En Kindle se lleva entero en el móvil y permite ajustar tamaño de letra para poemas cortos.",
+      "texto": "Se me sale la oscuridad, de Sofía Argüello Sabja, puede comprarse en tapa blanda de Aguja Literaria o en Kindle. El poemario en castellano tiene 94 páginas, está clasificado como poesía y lleva fecha del 2026-08-04. La elección real es impreso blando frente a edición digital, porque no hay audiolibro para estos poemas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las lindes del tiempo, de Ana María Romero Yebra, pone el acento poético en el tiempo. Se me sale la oscuridad lo pone en una oscuridad que sale del cuerpo, imagen más física que temporal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399039962"
       ]
     }
   ],

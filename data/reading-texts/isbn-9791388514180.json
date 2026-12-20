@@ -1,28 +1,47 @@
 {
   "id": "isbn-9791388514180",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes y profesionales sanitarios interesados en los procedimientos de exploración ecográfica del hombro. Su enfoque anatómico específico responde a necesidades de formación técnica, más que a las de lectores que buscan divulgación general sobre la salud.",
+      "texto": "Ecografía de hombro: Protocolo de exploración se integra en Manuales y formación bajo la firma de Playformación SL. Cuenta con 99 páginas publicadas por Playformación Editorial Docente el 26 de noviembre de 2026. El texto está en castellano.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 99 páginas en castellano dedicadas al protocolo de exploración ecográfica del hombro. El soporte impreso permite mantener el manual abierto durante el estudio, señalar procedimientos y añadir anotaciones para posteriores consultas.",
+      "texto": "Tapa blanda es el formato registrado para este ejemplar de 99 páginas. La edición corresponde a Playformación Editorial Docente en castellano. El registro figura con el ISBN 9791388514180 y fecha 26 de noviembre de 2026.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ecografía de rodilla: Protocolo de exploración, de Playformación SL y Ecografía de la pared abdominal: Protocolo de exploración (PROTOCOLOS DE ECOGRAFIA), de Playformación SL siguen la misma línea de protocolo de exploración. Cambia la región anatómica tratada frente al hombro de esta ficha. Todas comparten la autoría de Playformación SL.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388514197",
+        "isbn-9791388514166"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bea602ba94810632",
-  "origen": "chatgpt-web"
+  "fuente_hash": "437a9aae6fa13f91",
+  "origen": "gemini-web"
 }

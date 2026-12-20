@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788418985805",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en cómo la estabilidad transformó la cultura y los resultados de una empresa, como plantea La empresa que dejó de correr: Cómo la estabilidad transformó su cultura y sus resultados, de Rafael Lucero Palau. Quien busque un tratado fiscal o un manual técnico de gestión encontrará aquí un relato sobre cultura empresarial, no un texto normativo.",
+      "texto": "Rafael Lucero Palau vincula estabilidad, cultura y resultados en La empresa que dejó de correr: Cómo la estabilidad transformó su cultura y sus resultados. El asunto es una empresa concreta en su transformación, contado en 108 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La empresa que dejó de correr: Cómo la estabilidad transformó su cultura y sus resultados, de Rafael Lucero Palau, está en tapa blanda en la edición de El Club de la Niebla, sin otra opción de formato en esta ficha. Sus 108 páginas se leen en dos o tres sesiones y caben en un maletín, de modo que sirve para llevarlo a una reunión y volver después a los pasajes sobre cultura y resultados para anotarlos.",
+      "texto": "El Club de la Niebla lo deja en tapa blanda, sin otra opción citada. Las 108 páginas marcan una lectura breve para La empresa que dejó de correr: Cómo la estabilidad transformó su cultura y sus resultados.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conflictos que construyen: Cultura saludable para la vida y la empresa, de Mauricio Beltrán, Alberto Legido, pone el conflicto en primer plano, mientras Rafael Lucero Palau parte de la estabilidad. La cultura del don en la empresa: Cuatro historias (Desafíos), de Anouk Grevin, anuncia cuatro historias, una estructura que este título no declara.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418985843",
+        "isbn-9788497156875"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8ed1e80f21e01ad",
+  "fuente_hash": "a9dbc43690c55f1d",
   "origen": "meta-web"
 }

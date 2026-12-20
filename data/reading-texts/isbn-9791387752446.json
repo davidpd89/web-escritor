@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan fantasía y aventuras con un punto de terror. El título lo identifica como el n.º 2 de La biblioteca mágica de los Buks, así que quien prefiera empezar una serie por el principio o busque una historia autoconclusiva puede dejarlo para después.",
+      "texto": "La biblioteca mágica de los Buks sitúa este volumen en el puesto 2 de la serie, con Nina George y Jens J. Krammer en la autoría. Combina fantasía, aventuras y un punto de terror pensado para lectores infantiles.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, un formato que protege mejor un volumen de 368 páginas si va a pasar de mano en mano o a releerse. Para llevarlo a diario en una mochila, ese grosor y la cubierta rígida pesan más que una edición ligera.",
+      "texto": "Editorial Alma publica El medallón maldito: La biblioteca mágica de los Buks: 2 en tapa dura, el único formato disponible en el catálogo para esta entrega. El volumen alcanza las 368 páginas en castellano, una extensión media-alta dentro de la fantasía infantil con aventuras y terror. Su registro figura bajo el ISBN 9791387752446 y fecha de publicación editorial 2027-02-03, sin alternativa en rústica ni edición digital en la ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6d368f81f72d6687",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

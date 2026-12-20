@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien quiere trabajar la productividad desde la mejora y la serenidad, con referencias japonesas según el subtítulo. Productividad sin prisa: El arte japonés de la mejora y la serenidad (PSICOLOGIA Y SALUD), de Manuel Rodríguez Martín, no encaja con quien busca una novela o consejos de cocina.",
+      "texto": "Manuel Rodríguez Martín une productividad sin prisa, mejora y serenidad mediante el arte japonés anunciado en el subtítulo. Son 288 páginas en PSICOLOGIA Y SALUD, incluidas por la editorial en autoayuda, filosofía y psicología. La Esfera de los Libros lo publica en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de La Esfera de los Libros. Sus 288 páginas en papel permiten subrayar y volver a capítulos concretos; no hay opción Kindle para leerlo en el móvil.",
+      "texto": "La Esfera de los Libros edita Productividad sin prisa en tapa blanda y en Kindle. El impreso de Manuel Rodríguez Martín suma 288 páginas en PSICOLOGIA Y SALUD. No hay audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bienestar: Habitar el equilibrio comparte la búsqueda de equilibrio, sin el marco japonés de Manuel Rodríguez Martín. Como dejar de hacerse pajas mentales: y disfrutar de la vida (PSICOLOGIA Y SALUD) comparte colección y cambia el problema a los pensamientos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410943568",
+        "isbn-9788409915750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e84e60965b37350",
+  "fuente_hash": "70236d15c3f30fca",
   "origen": "meta-web"
 }

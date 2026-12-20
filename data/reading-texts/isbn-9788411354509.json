@@ -1,28 +1,48 @@
 {
   "id": "isbn-9788411354509",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Manejo de maquinaria agrícola-AGAU40 de Elsa Rubio Duce para iniciarse en el manejo de maquinaria agrícola con un texto breve y técnico. No encaja con quien quiere una lectura de ocio o una novela del campo, porque su tema es operativo, su tono es formativo y su público es de aprendizaje profesional.",
+      "texto": "AGAU40 se ocupa del manejo de maquinaria agrícola, sin ampliar a cultivo ni fertilización. Elsa Rubio Duce lo concentra en 98 páginas publicadas por Avanza Editorial. La fecha editorial es 2026-10-06.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, en edición de Avanza Editorial. Con 98 páginas, es un formato ligero para consulta en taller o aula y para anotaciones directas.",
+      "texto": "Manejo de maquinaria agrícola-AGAU40, de Elsa Rubio Duce, se limita a tapa blanda de Avanza Editorial. El impreso reúne 98 páginas en castellano y data de 2026-10-06, sin Kindle ni audiolibro. El ISBN 9788411354509 corresponde a esa edición breve sobre maquinaria agrícola.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cultivo bajo abrigo-AGAJ002PO y Manejo de maquinaria agrícola-AGAU40 comparten autora y entorno agrícola. El primero nombra el cultivo protegido; Supervisión agrícola mediante imágenes y drones-AGAU42 cambia a imágenes y drones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411354585",
+        "isbn-9791388586156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0945356c390cfa0e",
+  "fuente_hash": "4be4687706e4f65e",
   "origen": "meta-web"
 }

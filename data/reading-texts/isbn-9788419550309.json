@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que buscan una novela cerrada de 240 páginas de Elisabeth Sanxay Holding, publicada por Aristas Martínez. El título lo identifica como el n.º 17 de Centellas, dato a tener en cuenta si se colecciona la colección. No encaja con quien evite el suspense o busque no ficción.",
+      "texto": "Elisabeth Sanxay Holding firma El Diablo entre nosotros: 17 (Centellas), de misterio, con 240 páginas. El título lo identifica como el n.º 17 de Centellas, dato clave si se sigue esa colección.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "autores",
-        "editorial",
-        "titulo"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Diablo entre nosotros: 17 (Centellas) solo consta en tapa blanda en la edición de Aristas Martínez. Con 240 páginas, se lleva bien en transporte y se termina en pocas sesiones sin cargar un volumen grueso. Quien prefiera pantalla no tiene opción digital entre los formatos disponibles.",
+      "texto": "Aristas Martínez lo edita en tapa blanda con 240 páginas en castellano. Solo consta ese impreso entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los misterios de Hagar: 16 (centellas), de Fergus Hume, lleva el 16 de centellas, justo antes del 17 de El Diablo entre nosotros: 17 (Centellas). Cosechadora universal: 18 (centellas), de John Darnielle, lleva el 18, mientras Elisabeth Sanxay Holding ocupa el 17 con el diablo entre nosotros.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419550323",
+        "isbn-9788419550293"
       ]
     }
   ],

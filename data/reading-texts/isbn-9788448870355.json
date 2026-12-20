@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bluey. Libro juguete - Bluey y sus amigos. Pequeña biblioteca (edición en español) (Pequeñas manitas) encaja con público infantil que ya conoce a Bluey. No encaja con lectores que busquen un cuento largo para leer en solitario.",
+      "texto": "Bluey y sus amigos. Pequeña biblioteca se presenta como libro juguete dentro de Pequeñas manitas. Sus 48 páginas superan la extensión de un cuento único breve de Bluey.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa dura, en la edición de Beascoa de 48 páginas. Al tratarse de un libro juguete de la colección Pequeñas manitas, la cubierta rígida ayuda a que aguante abrirlo, cerrarlo y manipularlo muchas veces, frente a una presentación blanda más fácil de doblar.",
+      "texto": "Beascoa lo publica en tapa dura como único formato disponible. El volumen de Bluey y sus amigos. Pequeña biblioteca tiene 48 páginas.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Bluey. Libro juguete - Hora de dormir. Pequeña biblioteca (edición en español) (Pequeñas manitas) por colección y personaje. Se diferencia porque este se centra en Bluey y sus amigos.",
+      "texto": "Bluey. Libro juguete - Hora de dormir. Pequeña biblioteca (Pequeñas manitas) comparte línea y formato de pequeña biblioteca, con el dormir como asunto anunciado. Bluey. Libro juguete - ¿Dónde está Bluey?: Busca y encuentra (Pequeños curiosos) cambia la propuesta a buscar y encontrar.",
       "evidencias": [
         "afines_catalogo",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788448870812",
         "isbn-9788448872823",
-        "isbn-9788448874292",
-        "isbn-9788448867775"
+        "isbn-9788448867775",
+        "isbn-9788448870812",
+        "isbn-9788448867492",
+        "isbn-9788448870973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6cc9d470ac871c5",
+  "fuente_hash": "d451752a56132cff",
   "origen": "meta-web"
 }

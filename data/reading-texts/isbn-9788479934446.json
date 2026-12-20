@@ -4,29 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos: 12 (Siempreviva) encaja con lectores adultos interesados en los clásicos y los relatos de Emilia Pardo Bazán. Es una lectura orientada a quienes prefieren cuentos frente a novelas extensas; sus 178 páginas permiten abordar el volumen sin afrontar una obra de gran extensión.",
+      "texto": "Quienes desean acercarse a Emilia Pardo Bazán mediante una muestra breve con ilustraciones de Amparo Saera encuentran aquí una selección de sus más de seiscientos cuentos. La autora nació en A Coruña en 1851. El título lo identifica como el n.º 12 de la Colección SIEMPREVIVA.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reparte el contenido en cuatro bloques temáticos: violencia sobre la mujer, crítica social, amor e intriga policiaca. El tono combina dolor con ironía y humor, evitando resoluciones sencillas sobre pobreza, codicia o infidelidad.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Universidad Internacional de Andalucía edita en español este tomo de 178 páginas con ISBN 9788479934446 y fecha del 16 de diciembre de 2026. Lo distingue de otras ediciones la reelaboración de Cristina Sola junto a las láminas de Amparo Saera.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos: 12 (Siempreviva) está disponible en tapa blanda, con 178 páginas en castellano. Esta edición de Universidad Internacional de Andalucía reúne el volumen en un formato físico que permite consultar y releer los cuentos sin depender de un dispositivo electrónico.",
+      "texto": "Tapa blanda reúne las 178 páginas de esta edición de Universidad Internacional de Andalucía en español. Quien quiera consultar las ilustraciones de Amparo Saera en este sello dispone únicamente de ese soporte.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Insolación, de Emilia Pardo Bazán, centrado en la jornada de feria de Asís Taboada y Diego Pacheco, Cuentos: 12 (Siempreviva) reparte la lectura en piezas cortas de cuatro registros. Con La Tribuna (Clásicos), de Emilia Pardo Bazán, cambia el muestrario de relatos por una novela extensa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399337624",
+        "isbn-9791399094633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0855c579804bc4e0",
-  "origen": "copilot-web"
+  "fuente_hash": "ceaee7fae8c9731e",
+  "origen": "gemini-web"
 }

@@ -4,28 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la ciencia explicada de forma accesible que quieran acercarse a la historia de la luz. Quien prefiera narrativa de ficción, biografías extensas o un tratado especializado de laboratorio notará otro registro. Giulia Fabriani firma esta obra editada por Guadalmazán.",
+      "texto": "Historia de la luz (Divulgación Científica) explica cómo se origina, se propaga y se observa la radiación luminosa en el universo. Giulia Fabriani conecta preguntas sobre los colores y la visión humana con fenómenos astronómicos como los agujeros negros, los eclipses y la radiación cósmica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Giulia Fabriani recorre la evolución de la luz desde el Big Bang hasta su percepción por el ojo humano. Examina las ondas electromagnéticas, los rayos X, los púlsares y las observaciones infrarrojas del telescopio espacial James Webb. También explica los hallazgos de Arno Penzias, Robert Wilson y Jocelyn Bell para relacionar la investigación astronómica con el conocimiento de la radiación.",
       "evidencias": [
         "autores",
-        "categorias",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible únicamente en tapa blanda, con 240 páginas en castellano en el sello Guadalmazán. Es un volumen cómodo para leer de principio a fin o regalar a alguien aficionado a la ciencia. No ofrece opciones en tapa dura, Kindle ni audiolibro.",
+      "texto": "Historia de la luz (Divulgación Científica) tiene 240 páginas en tapa blanda. Guadalmazán publica el volumen en castellano, con las explicaciones de Giulia Fabriani sobre la radiación electromagnética y los descubrimientos que han permitido estudiar su comportamiento.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "editorial",
+        "idioma",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La luz en la oscuridad comparte con Historia de la luz (Divulgación Científica) el interés por los agujeros negros y la observación astronómica. Heino Falcke relata un hito concreto, la publicación de la primera imagen de un agujero negro el 10 de abril de 2019; Giulia Fabriani amplía el recorrido al origen de la luz, las radiaciones invisibles y los descubrimientos relacionados con el Big Bang.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388387715"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9587761549e6f1c3",
-  "origen": "gemini-web"
+  "fuente_hash": "b8b52ab52848b880",
+  "origen": "copilot-web"
 }

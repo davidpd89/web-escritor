@@ -1,0 +1,46 @@
+{
+  "id": "isbn-9788417346652",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encuentros con libros: 405 reúne la escritura ensayística de Stefan Zweig en torno a los libros. Quien lee sobre lectura y autores, en vez de seguir una trama, encuentra ese objeto declarado desde el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Encuentros con libros: 405 alcanza 272 páginas en la edición en castellano de Editorial Acantilado. La presentación de Stefan Zweig es en tapa blanda y está fechada el 2020-03-18. Su ISBN, 9788417346652, separa este volumen ensayístico de otros títulos del autor en la misma editorial.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "autores",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tres maestros: Balzac, Dickens, Dostoievski: 101 ordena su interés alrededor de tres escritores nombrados. Encuentros con libros: 405, en cambio, pone los libros mismos como punto de encuentro, y Montaigne: 160 reduce el foco a una sola figura.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788496834293",
+        "isbn-9788496136847"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "2c2f001fc59b203a",
+  "origen": "meta-web"
+}

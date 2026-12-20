@@ -1,33 +1,45 @@
 {
   "id": "isbn-9781960761682",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la religión y espiritualidad que buscan una lectura breve de C. Baxter Kruger. Quien busque novela, humor o un manual práctico no lo encontrará en este título.",
+      "texto": "C. Baxter Kruger firma Dios es Para Nosotros, un título breve de religión y espiritualidad publicado por Perichoresis Press. Sus 96 páginas lo dejan en una lectura concentrada sobre Dios, sin la extensión de un tratado.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Perichoresis Press en tapa blanda reúne 96 páginas en castellano de Dios es Para Nosotros, de C. Baxter Kruger. El volumen breve se guarda y se consulta con facilidad en papel. La misma edición está también en Kindle, de modo que el texto se lleva en el móvil sin el ejemplar físico.",
+      "texto": "Perichoresis Press ofrece Dios es Para Nosotros en tapa blanda y en Kindle. La edición impresa suma 96 páginas en castellano, mientras que Kindle es la alternativa digital de ese mismo texto.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alianza De Amor Con El Corazón De Jesús... comparte el terreno religioso, pero pone el acento en el Corazón de Jesús según su título. Dios es Para Nosotros, de C. Baxter Kruger, formula su tema desde Dios y un nosotros, en 96 páginas.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9781021295101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a01985d2ec784ca",
+  "fuente_hash": "7ef7f1083dfdbaef",
   "origen": "meta-web"
 }

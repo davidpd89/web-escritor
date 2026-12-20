@@ -1,35 +1,37 @@
 {
   "id": "isbn-9798235122857",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad y en el tema de los sueños. Sus 112 páginas no encajan con quien busque una novela de aventuras o un manual práctico.",
+      "texto": "Sueños y umbral son las palabras que Codigo Minerva pone al frente de El umbral de los sueños. Quien busca religión y espiritualidad en un volumen de 112 páginas tiene aquí esa propuesta.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Casa Saturno 2026, con 112 páginas en castellano. Es ligero para llevar y leer en papel en sesiones cortas, también para subrayar pasajes. No consta formato digital entre los disponibles, así que la lectura en el móvil no es una opción aquí.",
+      "texto": "El umbral de los sueños, de Codigo Minerva, consta en tapa blanda. Casa Saturno 2026 lo edita en castellano con 112 páginas de religión y espiritualidad. Sin otro formato citado, ese volumen breve es la única opción.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "edicion",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Codigo Minerva, de Codigo Minerva, comparte autoría, así que la comparación sirve para quien ya conoce esa firma. Difiere porque este volumen se titula El umbral de los sueños y se presenta en religión y espiritualidad. Con 112 páginas en tapa blanda, es una lectura breve frente a propuestas más extensas del mismo terreno.",
+      "texto": "Codigo Minerva, de Codigo Minerva, comparte autoría con El umbral de los sueños. Este título se diferencia por nombrar los sueños, mientras que el otro lleva el nombre Codigo Minerva como título.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores"
       ],
       "enlaces": [
         "isbn-9798237860641"
@@ -38,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4baeffb3674040d2",
+  "fuente_hash": "b81391a56d1ef4ee",
   "origen": "meta-web"
 }

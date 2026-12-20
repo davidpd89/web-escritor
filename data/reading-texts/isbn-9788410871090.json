@@ -1,31 +1,48 @@
 {
   "id": "isbn-9788410871090",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectura para estudiantes que necesitan un manual de ciencia en castellano. LIR. Microbiología (Lippincott Illustrated Reviews Series), de Cynthia Nau Cornelissen Ph.D. y Sanjay Ram MBBS, encaja con quien estudia microbiología y busca un texto de 474 páginas; no encaja con quien quiere divulgación ligera sin base previa.",
+      "texto": "Cynthia Nau Cornelissen Ph.D. y Sanjay Ram MBBS abordan la microbiología en LIR. Microbiología (Lippincott Illustrated Reviews Series) como material de estudio y consulta, con 474 páginas editadas por Lippincott Williams & Wilkins. Pertenece a la serie Lippincott Illustrated Reviews Series y la editorial lo sitúa en ciencia, mientras el catálogo lo clasifica en Manuales y formación. Su volumen de 474 páginas responde a quien necesita un manual denso en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
+        "editorial",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 474 páginas de Lippincott Williams & Wilkins sirven para estudio prolongado y consulta. En Kindle, el mismo contenido se lleva en el móvil y permite búsquedas rápidas.",
+      "texto": "LIR. Microbiología (Lippincott Illustrated Reviews Series) figura en Tapa blanda y Kindle, con 474 páginas en la edición impresa de Lippincott Williams & Wilkins. La encuadernación de tapa blanda corresponde al ISBN 9788410871090, mientras que Kindle ofrece la versión electrónica del mismo título. No constan ediciones en audiolibro.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "titulo"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con LIR. Bioquímica (Lippincott Illustrated Reviews Series) comparte pertenencia a la serie Lippincott Illustrated Reviews Series y enfoque formativo, a diferencia de Manual de fracturas, centrado en traumatología ósea. En comparación con Lippincott. Histología de bolsillo, el volumen de Cynthia Nau Cornelissen Ph.D. y Sanjay Ram MBBS no se presenta como compendio de bolsillo sino como obra de 474 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410870734",
+        "isbn-9788410871007",
+        "isbn-9788410871397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c08c5fa020d7d0c",
-  "origen": "meta-web"
+  "fuente_hash": "14a737c8801149c0",
+  "origen": "gemini-web"
 }

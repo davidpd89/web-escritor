@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que aceptan novelas de extensión media. El cielo está vacío (Narrativa), de Sara Jaramillo Klinkert, tiene 320 páginas y no encaja con quien busca género fantástico o misterio policial.",
+      "texto": "Sara Jaramillo Klinkert firma El cielo está vacío dentro de Narrativa, en Lumen. Quien sigue narrativa contemporánea en castellano tiene aquí una novela de 320 páginas con ese título como referencia.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El cielo está vacío (Narrativa), de Sara Jaramillo Klinkert, consta solo en tapa blanda en la edición de Lumen. Sus 320 páginas forman un volumen estándar de narrativa contemporánea, cómodo para leer en casa y llevable en un bolso amplio. Al no constar Kindle, quien lea habitualmente en pantalla tendrá que pasar al papel.",
+      "texto": "Sara Jaramillo Klinkert publica El cielo está vacío (Narrativa) con Lumen en tapa blanda. El volumen tiene 320 páginas en castellano y fecha de publicación 2025-09-04. No hay Kindle ni audiolibro entre los formatos disponibles de esta edición.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A media luz (Narrativa), de Joyce Carol Oates, comparte colección con El cielo está vacío, pero cambia de autora. Annie John (Narrativa), de Jamaica Kincaid, pone un nombre propio en el título frente a la imagen del cielo vacío de Sara Jaramillo Klinkert.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426433688",
+        "isbn-9788426422149"
       ]
     }
   ],

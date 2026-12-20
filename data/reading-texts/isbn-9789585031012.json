@@ -1,30 +1,42 @@
 {
   "id": "isbn-9789585031012",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Medición en fisioterapia cardiovascular pulmonar, de Esther Cecilia Wilches Luna, encaja con estudiantes y profesionales de fisioterapia que necesitan medir en el ámbito cardiovascular y pulmonar. Quien busque divulgación general sobre salud quedará fuera, porque el enfoque es técnico y aplicado.",
+      "texto": "Esther Cecilia Wilches Luna trata la medición en fisioterapia cardiovascular pulmonar, un tema profesional muy delimitado. El título nombra a la vez el área cardiovascular y la pulmonar, sin abarcar la fisioterapia en general.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Medición en fisioterapia cardiovascular pulmonar, de Esther Cecilia Wilches Luna, solo se ofrece en tapa blanda, en la edición de Ecoe Ediciones. Con 288 páginas, es un libro de estudio que se puede llevar a clase o a la práctica sin el peso de un tratado. La tapa blanda permite subrayar, marcar páginas y consultarlo con frecuencia durante el trabajo clínico.",
+      "texto": "288 páginas en tapa blanda componen Medición en fisioterapia cardiovascular pulmonar, de Esther Cecilia Wilches Luna. Ecoe Ediciones la publicó el 2021-09-01 en castellano, sin versión Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antropología médica: Prácticas, narrativas y resistencias, de José Manuel Hernández Garre y Baldomero de Maya Sánchez, se acerca a la salud desde prácticas y narrativas. Medición en fisioterapia cardiovascular pulmonar, en cambio, pone el acento en medir dentro de una especialidad concreta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413204055"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e240d7c5339f355d",
+  "fuente_hash": "0a19753c034cdb64",
   "origen": "meta-web"
 }

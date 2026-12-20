@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788409957927",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales y estudiantes de arboricultura interesados en los estándares europeos aplicables a la protección de árboles. Su carácter técnico lo diferencia de las guías de jardinería doméstica y de los libros de divulgación general sobre naturaleza.",
+      "texto": "Grupo de trabajo ECoST (European Consulting Standards in Treework) ECOST presenta el Estándar Europeo de Protección de Árboles (EAS 06:2025). Con 72 páginas, es un manual técnico de Estándares Europeos de Arboricultura para trabajo profesional con árboles.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 72 páginas en un volumen físico de extensión reducida. Su formato permite utilizarlo como material de consulta técnica, marcar apartados y tenerlo a mano durante actividades de formación relacionadas con la arboricultura.",
+      "texto": "Protección de árboles: Estándar Europeo de Protección de Árboles (EAS 06:2025) sale en Asociación Española de Arboricultura en tapa blanda de 72 páginas en castellano. El ISBN 9788409957927 y la fecha del 2026-11-30 identifican esta edición de Estándares Europeos de Arboricultura.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Contrato Menor de Suministro en el Sistema Sanitario Público es una monografía jurídica sanitaria, frente al estándar de protección de árboles de Protección de árboles. Guía andaluza para el manejo de la endometriosis también funciona como guía técnica, pero sobre endometriosis y ámbito andaluz, no arboricultura europea.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387932855",
+        "isbn-9791399293715"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47db919982264d55",
-  "origen": "chatgpt-web"
+  "fuente_hash": "16d94a272ae912be",
+  "origen": "meta-web"
 }

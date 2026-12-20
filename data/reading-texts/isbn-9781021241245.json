@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Cuzco Y Sus Ruinas, de Peru Ministerio de Fomento, encaja con quien quiera conocer Cuzco y sus ruinas desde un texto histórico. Con 330 páginas, no encaja con quien busque una guía de viaje actual con planos y servicios.",
+      "texto": "Peru Ministerio de Fomento firma El Cuzco Y Sus Ruinas, centrado en el Cuzco y en sus ruinas como objeto histórico. La editorial lo sitúa en historia y en castellano. Son 330 páginas dedicadas a ese lugar concreto, no a una historia general.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para un libro de 330 páginas de lectura y consulta. La edición de Legare Street Press en castellano permite avanzar por partes y volver sobre las descripciones.",
+      "texto": "330 páginas en castellano componen la salida en tapa blanda con ISBN 9781021241245. Legare Street Press la fechó el 2023-07-18. No hay otro formato disponible para El Cuzco Y Sus Ruinas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "isbn13",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antiguedades Celticas De La Isla De Menorca Desde Los Tiempos Mas Remotos Hasta El Siglo Iv De La Era Cristiana mira a la isla de Menorca y a sus antiguedades celticas. El Cuzco Y Sus Ruinas mira al Cuzco, así que cambia el territorio y el tipo de resto nombrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021286918"
       ]
     }
   ],

@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Misterio y thriller de Carlos Egia Ossorio en castellano y acepta una novela de 272 páginas en tapa blanda. No encaja con quien prefiere no leer misterio o busca un manual o ensayo breve.",
+      "texto": "Carlos Egia Ossorio firma No vengas con nosotros, clasificado por la editorial en misterio. Quien busca una novela de ese registro con un título formulado como advertencia en plural tiene aquí su propuesta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 272 páginas de Avant Editorial. Ese volumen intermedio sirve para lectura continua y para guardar en estantería, sin edición en tapa dura, Kindle o audiolibro recogida.",
+      "texto": "No vengas con nosotros, de Carlos Egia Ossorio, se ofrece en tapa blanda. Avant Editorial fija esa edición en castellano en 272 páginas, con fecha 2026-11-06. Al no constar Kindle, la lectura queda ligada a ese volumen impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baile de máscaras, de Enrique Roberto Urrutia, sugiere ocultación desde su título, un punto de contacto con el misterio. No vengas con nosotros se aparta en el tono de su título, una frase dirigida a alguien que podría sumarse a un grupo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388206290"
       ]
     }
   ],

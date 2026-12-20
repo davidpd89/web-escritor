@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio firmado por Miguel Azul Pinilla y editado por Dokusou Editorial en castellano. No encaja con quien quiere novela larga, porque consta de 250 páginas y la editorial lo sitúa en narrativa contemporánea.",
+      "texto": "La última jugada, escrita por Miguel Azul Pinilla, figura catalogada en misterio y thriller mientras la editorial la ubica en narrativa contemporánea. Su ficha no adelanta tramas ni personajes más allá de ese encuadre.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda dentro de los formatos disponibles. Con 250 páginas, es un volumen ligero para llevar y para regalo sin recurrir a tapa dura.",
+      "texto": "Para La última jugada no hay alternativa en Kindle ni en tapa dura: el catálogo solo registra Tapa blanda con 250 páginas. El ISBN 9791399229349 ampara esta edición en castellano de Dokusou Editorial, con fecha de publicación 2026-11-19.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "isbn13",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El expreso de Samara, La última jugada no vincula su título a un trayecto o escenario ferroviario concreto. A diferencia de La última nota: El éxito que devora, su denominación no anticipa un conflicto centrado en la industria musical.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399229332",
+        "isbn-9788410907157"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e44a0a525bd9f52a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

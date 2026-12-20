@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historietas de Acción, de Javier Alabau, Joel de la Rocha, Elena Domingo, encaja con quien busca cómic y novela gráfica de aventuras en entrega corta. No encaja con quien espera novela de texto largo, con 24 páginas en grapado.",
+      "texto": "Historietas de Acción reúne a Javier Alabau, Joel de la Rocha y Elena Domingo en cómic y novela gráfica de aventuras. Su extensión es de 24 páginas, un formato breve para quien busca historietas de acción en cómic.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,14 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Historietas de Acción, de Javier Alabau, Joel de la Rocha, Elena Domingo, está en Tapa blanda como grapado de Blue! Comics con 24 páginas. Ese formato conserva el dibujo a doble página y se guarda en cualquier funda o carpeta. Con 24 páginas se lee de una sentada y se presta sin peso.",
+      "texto": "Blue! Comics presenta Historietas de Acción grapado, recogido como tapa blanda, con 24 páginas en castellano. Javier Alabau, Joel de la Rocha y Elena Domingo firman este cómic de aventuras sin otro formato en la lista.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "titulo",
         "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dragon Ball Serie Roja nº 314 (Manga Shonen), de Akira Toriyama, comparte el cómic de acción, pero pertenece a Dragon Ball Serie Roja. School Bus Graveyard 1 (Random Cómics), de Red, cambia de serie y de colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788411401395",
+        "isbn-9788419441683"
       ]
     }
   ],

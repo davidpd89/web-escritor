@@ -1,29 +1,54 @@
 {
   "id": "isbn-9788408296195",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con viajeros adultos que preparan una ruta por Japón y quieren una guía de equipo, con Ray Bartlett entre sus autores. No encaja con quien busca narrativa de viaje o una guía infantil, porque Explora Japón 1 (Guías Explora Lonely Planet) se presenta como guía.",
+      "texto": "Quienes planifican un itinerario por Japón con el sello Explora Lonely Planet encuentran aquí un apoyo directo, firmado por Ray Bartlett, Craig Mclachlan, Simon Richmond y un equipo de diez autores. Las 250 páginas publicadas por Geoplaneta orientan a viajeros que buscan referencias prácticas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los desplazamientos y puntos de interés de Japón centran esta entrega de la línea Explora Lonely Planet, editada en castellano por Geoplaneta. El planteamiento se ciñe a la consulta de viaje, sin desvíos narrativos ni crónicas extensas.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Geoplaneta se hojea la guía de Japón, se marcan páginas y se consulta sin batería durante el viaje. En Kindle se lleva en el móvil y se ahorra el peso de las 250 páginas en la mochila, a cambio de depender de la pantalla para saltar entre secciones. Para planificar en casa, el papel permite comparar apartados con más rapidez visual.",
+      "texto": "Tapa blanda y Kindle son las dos opciones activas para Explora Japón 1 (Guías Explora Lonely Planet), ambas con 250 páginas en la edición de Geoplaneta. El formato impreso mantiene la encuadernación rústica de la ficha, mientras que Kindle ofrece la versión digital del mismo catálogo.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Japón 7 (Guías de País Lonely Planet), de Rebecca Milner, Ray Bartlett, Andrew Bender, Samantha Forge, Craig Mclachlan, Kass Morgan, Thomas O'Malley, Simon Richmond, Phillip Tang, Benedict Walker, Stephanie D'Arc Taylor comparte equipo de firmas y destino con Explora Japón 1 (Guías Explora Lonely Planet). El contraste reside en el encuadre de la colección: frente a una guía de país más amplia, esta entrega de 250 páginas se apoya en el formato Explora.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408214625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "450155ad32025f4c",
-  "origen": "meta-web"
+  "fuente_hash": "75e49e8ba5ccffd5",
+  "origen": "gemini-web"
 }

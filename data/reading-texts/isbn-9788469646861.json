@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La caja está destinada a niños a partir de 3 años que disfrutan de las aventuras mágicas y las actividades de coloreado. Combina lectura y expresión plástica, por lo que se aleja de las propuestas centradas exclusivamente en la lectura autónoma de novelas extensas.",
+      "texto": "Desde los 3 años, Lila, Dalia y Nube protagonizan una aventura que empieza cuando su madre les regala un libro para colorear juntas. Al pintar en él viajan a Kawailandia, entre color y criaturas adorables, en los libros 1 y 2 de Roser Macià.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La caja permite alternar la lectura de los libros 1 y 2 con una actividad de decoración textil. Los niños pueden utilizar los rotuladores incluidos para personalizar la bolsa de tela mientras conocen las aventuras de las protagonistas en Kawailandia.",
+      "texto": "Los títulos 1 y 2 se leen como inicio de la colección Hermanas Kawai, con el libro mágico que lleva a Kawailandia. La bolsa de tela se pinta y decora aparte con los rotuladores de colores incluidos en la caja.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda reúne 96 páginas dentro de una caja que también incorpora materiales para colorear. El formato físico permite combinar la lectura compartida con la decoración de la bolsa de tela mediante los rotuladores incluidos.",
+      "texto": "96 páginas en tapa blanda suma Editorial Bruño al reunir los dos primeros títulos en una caja. No es un volumen suelto: dentro van también la bolsa de tela para colorear y los rotuladores.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anna Kadabra. Estuche Aventuras legendarias 1 y 2 también agrupa dos entregas en un estuche. Esta caja de Hermanas Kawai añade bolsa de tela y rotuladores para colorear, además de Kawailandia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408295518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a57963814682a0df",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

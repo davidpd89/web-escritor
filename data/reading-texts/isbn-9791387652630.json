@@ -1,41 +1,55 @@
 {
   "id": "isbn-9791387652630",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "James Redfield trata la espiritualidad humana y el título lo identifica como La Profecía Celestina 2. Quien busque ficción sin componente espiritual o empiece la serie desde el principio debe tener en cuenta ese lugar en la secuencia.",
+      "texto": "James Redfield firma este título como segunda entrega de La Profecía Celestina, pensado para lectores interesados en espiritualidad humana desde una perspectiva de autoayuda. Con 312 páginas en Penguin Bolsillo, se dirige a quien sigue el recorrido iniciado en el primer volumen de la serie.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "312 páginas en libro de bolsillo en tapa blanda se llevan con facilidad. Es el formato disponible, sin Kindle para alternar la lectura en pantalla.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Religión y espiritualidad articulan el núcleo de este volumen, enmarcado en la etiqueta de autoayuda que la editorial asocia a la obra. El enfoque se apoya en la continuidad de La Profecía Celestina 2 dentro del catálogo de Penguin Bolsillo.",
       "evidencias": [
-        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Penguin Bolsillo publica esta edición en formato de bolsillo con encuadernación de tapa blanda y 312 páginas. La fecha de publicación registrada para este lanzamiento en castellano es 2026-02-12, bajo el ISBN 9791387652630.",
+      "evidencias": [
         "formatos_disponibles",
-        "edicion"
+        "edicion",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Undécima Revelación (La Profecía Celestina 3): El secreto de Shambhala (Best Seller | No Ficción) continúa la misma serie de James Redfield. La Duodécima Revelación (La Profecía Celestina 4): La hora de decidir (Best Seller | No Ficción) se sitúa un paso más adelante en esa secuencia.",
+      "texto": "James Redfield comparte continuidad de serie con La Undécima Revelación (La Profecía Celestina 3): El secreto de Shambhala (Best Seller | No Ficción), mientras que Las casualidades no existen: Espiritualidad para escépticos (Best Seller | No Ficción), de Borja Vilaseca, plantea un acercamiento distinto al fenómeno. Ambos títulos coinciden en el terreno de la no ficción y el interés por la espiritualidad, aunque el volumen de Borja Vilaseca parte del escepticismo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387652647",
-        "isbn-9791387652654"
+        "isbn-9788466362450"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85ad012b0afb7445",
-  "origen": "meta-web"
+  "fuente_hash": "07fd48e86fd8fbdb",
+  "origen": "gemini-web"
 }

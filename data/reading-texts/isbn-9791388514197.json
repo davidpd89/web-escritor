@@ -1,28 +1,46 @@
 {
   "id": "isbn-9791388514197",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes y profesionales sanitarios interesados en el procedimiento de exploración ecográfica de la rodilla. Su especialización anatómica y técnica responde a necesidades formativas distintas de las de un lector que busca información general sobre las lesiones de rodilla.",
+      "texto": "Ecografía de rodilla: Protocolo de exploración ofrece una guía técnica de formación firmada por Playformación SL. Su extensión es de 131 páginas en castellano con enfoque de protocolo clínico. Playformación Editorial Docente lo publicó el 30 de noviembre de 2026.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 131 páginas en castellano dedicadas al protocolo de exploración ecográfica de la rodilla. El formato impreso permite marcar apartados y añadir anotaciones durante el estudio o las consultas posteriores del procedimiento.",
+      "texto": "Tapa blanda aparece como único formato disponible en el catálogo para este manual. Playformación Editorial Docente reúne 131 páginas bajo el ISBN 9791388514197. Se publicó en castellano el 30 de noviembre de 2026.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ecografía de hombro: Protocolo de exploración, de Playformación SL comparte el enfoque de protocolo de exploración con esta obra. A diferencia de ese título, centrado en el hombro, aquí el protocolo se dirige a la rodilla. Ambos coinciden en la autoría de Playformación SL y en el sello Playformación Editorial Docente.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388514180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f47e9e84d9ce903c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9c5d9148898859e6",
+  "origen": "gemini-web"
 }

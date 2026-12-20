@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del cozy mystery con investigación ligera y ambientación cotidiana. No encaja con quien busca thriller gráfico o terror explícito, porque Una muerte de lo más dulce (Cozy Mystery): 6 se inscribe en misterio y consta de 368 páginas en tapa blanda.",
+      "texto": "El título Una muerte de lo más dulce (Cozy Mystery): 6 identifica la novela de Joanne Fluke con el n.º 6. Su denominación Cozy Mystery sitúa la lectura dentro del misterio de tono acogedor, con una muerte como elemento central anunciado desde el título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 368 páginas de Editorial Alma pesan poco y se abren con facilidad para lecturas largas. Es el formato listado, adecuado para quien lee en casa o lleva el libro en bolso.",
+      "texto": "Las 368 páginas de Una muerte de lo más dulce (Cozy Mystery): 6 se presentan en tapa blanda. Editorial Alma publica esta edición en castellano de la novela de Joanne Fluke, fechada el 14 de octubre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la caza del trono (Cozy Mystery): 3, de Rhys Bown, comparte con Una muerte de lo más dulce (Cozy Mystery): 6 la identificación explícita como Cozy Mystery. La diferencia visible está en el conflicto anunciado: el título de Rhys Bown remite a un trono, mientras el de Joanne Fluke plantea una muerte; además, los títulos los identifican con los números 3 y 6, respectivamente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410206281"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f079e28567b98d0e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

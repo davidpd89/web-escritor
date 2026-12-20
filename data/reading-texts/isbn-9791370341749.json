@@ -4,36 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para hogares con lectores que empiezan con Bienvenido a la granja, de Susaeta Ediciones, clasificado en infantil. No encaja con quien busca capítulos largos o trama con personajes adolescentes, porque es libro de cartón de 10 páginas.",
+      "texto": "Bienvenido a la granja presenta la granja a lectores infantiles en castellano, según la inclusión editorial de Susaeta Ediciones. Su publicación es del 13 de febrero de 2026. El título funciona como saludo de entrada a ese escenario, sin serie indicada en el nombre.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Es un libro de cartón de Susaeta Ediciones con 10 páginas titulado Bienvenido a la granja, incluido en infantil. Se usa señalando, nombrando y pasando páginas gruesas con ayuda, pensado para lectura en suelo, en trona o antes de dormir con acompañamiento adulto.",
+      "texto": "Diez páginas de cartón se pasan una a una en Bienvenido a la granja. Cada avance mantiene el recorrido por la granja anunciado en el título. La extensión breve permite completar el libro de cartón en una sola pasada de principio a fin.",
       "evidencias": [
-        "formato_edicion",
-        "editorial",
-        "numero_paginas",
         "titulo",
-        "categorias",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura como libro de cartón de Susaeta Ediciones, con 10 páginas y texto en castellano. Ese soporte rígido aguanta el uso repetido, se limpia con un paño y no se dobla con facilidad, lo que encaja con el manejo de manos pequeñas en casa o en escuela infantil.",
+      "texto": "9791370341749 identifica la edición en tapa dura de Bienvenido a la granja. Susaeta Ediciones la describe como libro de cartón de 10 páginas en castellano. No constan Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "isbn13",
+        "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bienvenido al bosque cambia la granja de Bienvenido a la granja por el bosque, manteniendo la fórmula de bienvenida de Susaeta Ediciones. Bienvenido al zoo traslada ese mismo planteamiento al zoo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370341732",
+        "isbn-9791370341725"
       ]
     }
   ],

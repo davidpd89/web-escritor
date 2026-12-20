@@ -1,40 +1,49 @@
 {
   "id": "isbn-9791388608049",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja o se forma en instalaciones electromecánicas y necesita organizar operaciones, diagnosis y planes preventivos. Quien busque una novela o una lectura divulgativa general quedará fuera, porque el libro de María Desamparados Hernáiz Pérez se centra en la gestión y el mantenimiento.",
+      "texto": "María Desamparados Hernáiz Pérez firma un manual centrado en instalaciones electromecánicas, no en fabricación mecánica general. Su título delimita el uso: operaciones, diagnosis y planes preventivos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para consultarlo junto a la instalación o llevarlo a clase. Sus 128 páginas lo hacen manejable para localizar una operación o un plan preventivo sin cargar con un volumen pesado.",
+      "modulo": "contenido_y_uso",
+      "texto": "Operaciones, diagnosis y planes preventivos son los tres frentes que organiza Gestión y mantenimiento de instalaciones electromecánicas. Operaciones, diagnosis y planes preventivos. En 128 páginas, el contenido queda acotado a gestionar y mantener ese tipo de instalaciones.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Palmito Books lo edita en tapa blanda con 128 páginas en castellano. Es el único formato registrado para Gestión y mantenimiento de instalaciones electromecánicas. Operaciones, diagnosis y planes preventivos.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y ámbito técnico con Casos prácticos resueltos mediante GRAFCET: Lógica y Seguridad en la Automatización Industrial, de María Desamparados Hernáiz Pérez, aunque ese título se centra en casos resueltos de automatización. Frente a Guia para la elaboración de la documentación técnica de un sistema automatizado, este libro pone el foco en gestionar y mantener instalaciones, no en redactar su documentación.",
+      "texto": "Casos prácticos resueltos mediante GRAFCET: Lógica y Seguridad en la Automatización Industrial, también de María Desamparados Hernáiz Pérez, trabaja con casos de automatización. Este manual, en cambio, se ordena por operaciones, diagnosis y planes preventivos de instalaciones electromecánicas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791388608025",
-        "isbn-9791388535031"
+        "isbn-9791388608025"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2488916f18ac0cf4",
+  "fuente_hash": "e291060e533bada6",
   "origen": "meta-web"
 }

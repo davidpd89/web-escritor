@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen la obra de Paramhansa Yogananda y buscan una lectura breve de desarrollo personal con fondo espiritual. No encaja con quien busque una novela o un tratado académico, porque el libro pertenece a autoayuda y religión y espiritualidad.",
+      "texto": "Paramhansa Yogananda firma Cómo crear el propio destino: 2 (La Sabiduría de Yogananda), dentro de La Sabiduría de Yogananda. El título lo identifica como el n.º 2 y sus 138 páginas tratan la creación del propio destino.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Crystal Clarity Publishers, con 138 páginas. Esa extensión corta lo hace fácil de llevar y de leer en pocas sesiones, también como regalo para alguien que empieza con Yogananda.",
+      "texto": "Crystal Clarity Publishers asigna el ISBN 9781565899032 a una tapa blanda de 138 páginas en castellano. La fecha registrada es el 2026-05-04. Kindle, audiolibro y tapa dura quedan fuera de los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "isbn13",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo ser sano y vital, de Paramhansa Yogananda, comparte autor y la fórmula Cómo con Cómo crear el propio destino: 2 (La Sabiduría de Yogananda). Aquel se orienta a la salud y la vitalidad; este, al destino y a la serie La Sabiduría de Yogananda.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412348866"
       ]
     }
   ],

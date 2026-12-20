@@ -1,31 +1,38 @@
 {
   "id": "isbn-9788410544789",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales sanitarios y estudiantes que necesitan consultar el estudio bioquímico y genético en la gestante de forma breve y directa. Sus 56 páginas lo orientan a una consulta puntual, no a quien busque un tratado amplio sobre embarazo o genética.",
+      "texto": "Estudio bioquímico y genético en la gestante concentra su materia en el análisis bioquímico y genético vinculado al embarazo. Lidia María Bernal Bolaños, Carmen García Rabaneda y Yenifer Gamarra Morales firman un manual de 56 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para llevar sus 56 páginas a clase, a la consulta o a la biblioteca. Esa extensión lo hace fácil de hojear y de localizar un dato concreto sin cargar con un volumen pesado.",
+      "texto": "Monsalvez2007 S.l. edita Estudio bioquímico y genético en la gestante en castellano con 56 páginas y encuadernación de tapa blanda. El catálogo no ofrece alternativa en tapa dura, edición digital ni audiolibro para el ISBN 9788410544789. La ficha de Monsalvez2007 recoge esta única presentación con fecha de publicación 2026-10-05.",
       "evidencias": [
+        "edicion",
+        "editorial",
+        "titulo",
+        "idioma",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y enfoque con Aplicación de las tecnologías genéticas avanzadas en el diagnóstico, pronóstico y tratamiento de la enfermedad de Huntington., de Yenifer Gamarra Morales, Lidia María Bernal Bolaños y Carmen García Rabaneda. Ambos abordan aplicaciones genéticas desde un planteamiento técnico, pero este libro se centra en la gestante y aquel en una enfermedad concreta.",
+      "texto": "Frente a Aplicación de las tecnologías genéticas avanzadas en el diagnóstico, pronóstico y tratamiento de la enfermedad de Huntington., de Yenifer Gamarra Morales, Lidia María Bernal Bolaños, Carmen García Rabaneda, mantiene el mismo equipo autoral pero acota el estudio a la gestación. La comparación se ciñe a esa referencia del catálogo porque es la única disponible en este apartado.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410544840"
@@ -34,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09cd73aad67a8509",
-  "origen": "meta-web"
+  "fuente_hash": "11248e4493cc8349",
+  "origen": "gemini-web"
 }

@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles interesados en los misterios, los mensajes secretos y la resolución de acertijos. Combina la búsqueda de unos padres desaparecidos con rompecabezas, por lo que encaja menos con quienes prefieren historias sin actividades intercaladas.",
+      "texto": "Pandora vuelve a Villaenigma acompañada por nuevos amigos mientras sigue la pista de sus padres desaparecidos. El título lo identifica como el n.º 2 y anuncia más de 100 enigmas, códigos y acertijos guiados por un cuervo mágico.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 216 páginas durante las consultas repetidas que requiere la resolución de acertijos. El formato físico permite alternar la lectura de la historia con la revisión de mensajes secretos y rompecabezas.",
+      "texto": "Destino Infantil & Juvenil publica 216 páginas en tapa dura. Esa encuadernación es la única recogida para La llamada del cuervo.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black - Escape Book: El castillo del Vizconde: ¡Un libro lleno de enigmas y acertijos para resolver! (Juan Gómez-Jurado y Bárbara Montes) comparte los enigmas por resolver. Villaenigma añade la búsqueda de Pandora y el cuervo mágico dentro de una ciudad.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410269064",
+        "isbn-9788419048172"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bf3e2c672bee5c09",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

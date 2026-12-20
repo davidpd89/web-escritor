@@ -1,33 +1,40 @@
 {
   "id": "isbn-9788426742124",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita Introduccion a la robotica inteligente con ros 2 y python (Electronica) de Ignacio Diaz Cano para iniciarse en robótica con ROS 2 y Python. No encaja con quien busca narrativa o ensayo generalista, porque es un manual incluido en ciencia.",
+      "texto": "Ignacio Diaz Cano presenta Introduccion a la robotica inteligente con ros 2 y python (Electronica). Ros 2 y python concretan las herramientas, y Electronica marca la colección o área.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica en tapa blanda, con 256 páginas, en edición Tapa blanda · Marcombo de Marcombo del 2026-08-01. Introduccion a la robotica inteligente con ros 2 y python (Electronica), de Ignacio Diaz Cano, figura en ciencia como manual y la tapa blanda permite tenerlo abierto junto al teclado. Para practicar con ROS 2 y Python resulta más manejable que un volumen rígido sobre la mesa de trabajo.",
+      "texto": "Marcombo lo publica en tapa blanda con 256 páginas. Introduccion a la robotica inteligente con ros 2 y python (Electronica) no consta en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "fecha_publicacion",
         "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Percepción visual aplicada a la robótica: 1 (ACCESO RÁPIDO) comparte la robótica, pero se centra en percepción visual. Introducción a Python, de Alejandro Molina Zarca, María Teresa Martínez Inglés, José Antonio López Pastor, Jordi Ortiz Murillo, coincide en Python y no anuncia ros 2 ni robótica inteligente.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494495250",
+        "isbn-9788426722973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae320ab299025840",
+  "fuente_hash": "652a3b9ef0f3585a",
   "origen": "meta-web"
 }

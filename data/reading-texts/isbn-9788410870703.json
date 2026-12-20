@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788410870703",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales sanitarios y estudiantes interesados en la aplicación clínica de la neurodinámica. Su orientación especializada encaja menos con lectores que buscan divulgación científica general o contenidos de bienestar doméstico.",
+      "texto": "Carlos López Cubas dedica Neurodinámica en la práctica clínica a aplicar la neurodinámica en ese ámbito, como anuncia el título. Son 336 páginas de manual en Lippincott Williams & Wilkins, en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las 336 páginas sobre neurodinámica en papel, subrayar conceptos y añadir anotaciones durante el estudio. La edición Kindle facilita llevar el manual en un dispositivo electrónico y consultarlo sin transportar el volumen físico.",
+      "texto": "Tapa blanda con 336 páginas y Kindle son los formatos de Neurodinámica en la práctica clínica de Carlos López Cubas. Lippincott Williams & Wilkins no lo ofrece en tapa dura ni audiolibro, así que la elección es entre el impreso en blanda y Kindle.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autoinmunidad: Mecanismos, Fisiopatología y Autoanticuerpos en la práctica clínica comparte la práctica clínica del título con Neurodinámica en la práctica clínica. Aquel se centra en autoinmunidad y Carlos López Cubas en neurodinámica, en 336 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410545007"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c214704448a9d084",
-  "origen": "chatgpt-web"
+  "fuente_hash": "95ff63961fdf8f6b",
+  "origen": "meta-web"
 }

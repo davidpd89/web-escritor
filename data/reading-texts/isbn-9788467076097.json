@@ -4,36 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo y filosofía que buscan un texto breve de Oscar Wilde. No encaja con quien espera cuentos o una novela, porque sus 160 páginas se sitúan en el ensayo.",
+      "texto": "El crítico como artista / La decadencia de la mentira corresponde a lectores adultos interesados en la reflexión sobre arte, crítica y verdad. Oscar Wilde reúne bajo este título dos textos identificados por separado, vinculados a cuestiones filosóficas y artísticas. La relación entre creación, crítica y mentira constituye el asunto anunciado por sus denominaciones.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 160 páginas resultan manejables para leer y subrayar en papel. En Kindle se lleva en el móvil y ocupa poco espacio si se alterna con otras lecturas.",
+      "texto": "El crítico como artista / La decadencia de la mentira ofrece tapa blanda y Kindle. La edición impresa de Austral Editorial tiene 160 páginas y se publicó en castellano en febrero de 2025, con ISBN 9788467076097. Kindle figura como alternativa digital del volumen de Oscar Wilde.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Cuentos completos, también de Oscar Wilde. Se diferencia en el planteamiento: este volumen se presenta como ensayo y filosofía, mientras que el otro título reúne cuentos.",
+      "texto": "El retrato de Dorian Gray comparte con El crítico como artista / La decadencia de la mentira su relación con el arte dentro de la obra de Oscar Wilde. El primero presenta un retrato como elemento central de una narración, mientras que el segundo reúne dos textos cuyos títulos relacionan la figura del crítico con el artista y plantean la decadencia de la mentira. La diferencia está en la ficción frente al ensayo.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408309543"
+        "isbn-9788467083903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5dc91034ec2e1e73",
-  "origen": "meta-web"
+  "fuente_hash": "dd5b21f4495ddd82",
+  "origen": "copilot-web"
 }

@@ -1,27 +1,40 @@
 {
   "id": "isbn-9798349396564",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien tenga interés por el dominó y por reflexiones breves a lo cubano, como anuncia el título, en solo 74 páginas de Un Tal Goyo Candelario. Se lee en poco tiempo y puede interesar a quien juegue o haya jugado partidas en familia. No encaja con quien busque una historia larga ni un tratado extenso sobre el juego.",
+      "texto": "Un Tal Goyo Candelario reúne reflexiones sobre el dominó a lo cubano en 74 páginas. Quien juega al dominó y busca comentarios breves sobre la partida encuentra ese enfoque en El Juego del Dominó: Reflexiones, A lo Cubano.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda es un librito físico de 74 páginas para tener a mano. En Kindle se lee en el móvil sin cargar con el ejemplar.",
+      "texto": "74 páginas tiene la tapa blanda de Un Tal Goyo Candelario. El Juego del Dominó: Reflexiones, A lo Cubano también está en Kindle, así que la elección es entre papel y digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo ganar al ajedrez. Siguiente nivel: La guía definitiva para jugadores intermedios (Juego), de Levy Rozman, se dirige a jugadores intermedios de ajedrez. El Juego del Dominó: Reflexiones, A lo Cubano cambia de tablero y se presenta como reflexiones, no como guía por niveles.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388182334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa79b4d2760045b9",
+  "fuente_hash": "2b5662e234417d49",
   "origen": "meta-web"
 }

@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788411024808",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita iniciarse en estadística y busca un texto breve de estudio; Estadística I, de Silvia Fajardo Sebastián, Jorge Crespo Álvarez, Mónica Lizbeth Bautista Rodríguez, tiene 156 páginas en tapa dura para trabajo en mesa. No encaja con quien quiere novela o lectura ligera, porque plantea contenido didáctico de ciencia.",
+      "texto": "Fundamentos de estadística estructuran este manual de Silvia Fajardo Sebastián, Jorge Crespo Álvarez y Mónica Lizbeth Bautista Rodríguez. Sus 156 páginas responden a una consulta formativa en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, las 156 páginas de Estadística I aguantan el uso continuado en clase y en mesa de estudio. Solo está disponible en ese formato, pensado para consulta y subrayado, no para lectura ligera en el móvil.",
+      "texto": "Tapa dura es la única edición registrada para Estadística I, con 156 páginas bajo el sello Fundación Universitaria Iberoamericana. La ficha no recoge variantes digitales ni de bolsillo para este título.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "titulo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Realidad extendida e inteligencia artificial, de Leticia Victoria Fraga Colman, Antonio Pantoja Vallejo, Juan Antonio Gil Pascual, Carmen Lilí Rodríguez Velasco, Silvia Pueyo Villa, el foco recae en métodos estadísticos base y no en tecnologías inmersivas. Frente a Búsqueda y Gestión de la información científica con herramientas TIC, de Leticia Victoria Fraga Colman, Silvia Pueyo Villa, Martín Elíseo Tamayo Ancona, prioriza el cálculo frente a la recuperación documental.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411024754",
+        "isbn-9788411024747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d690cb4a6216e6b",
-  "origen": "meta-web"
+  "fuente_hash": "4c20c1de19117b8b",
+  "origen": "gemini-web"
 }

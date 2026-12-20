@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia que quieran una lectura breve y cerrada de Sheila Fitzpatrick: El informante tiene 104 páginas y está en castellano. Es una opción manejable para quien prefiere un texto corto de historia frente a un volumen extenso de consulta. No encaja con quien busque una novela histórica, una trama de ficción o una obra larga para varias semanas.",
+      "texto": "Sheila Fitzpatrick firma El informante, un texto de historia de 104 páginas publicado por Siglo XXI de España Editores. Su brevedad lo diferencia de un tratado histórico extenso y lo deja como lectura adulta concentrada. El título pone el foco en la figura del informante.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, de Siglo XXI de España Editores, El informante es un ejemplar de 104 páginas fácil de llevar, prestar y anotar en los márgenes. En Kindle conviene si se lee en trayectos o en el móvil y no se quiere cargar otro libro. Para regalar o conservar en estantería, la tapa blanda deja un objeto físico; para acumular lecturas sin ocupar espacio, pesa más el Kindle.",
+      "texto": "104 páginas suma El informante en tapa blanda, con Kindle como alternativa digital. Siglo XXI de España Editores, S.a. firma la edición en castellano de Sheila Fitzpatrick. No consta audiolibro ni tapa dura entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "América victoriana: La invención de la clase Media en estados Unidos: 1 (Historia) anuncia un territorio y una clase social concretos, frente al título escueto El informante. Chile en el siglo XXI: ¿Nuevos recorridos artísticos, nuevos caminos históricos? combina arte e historia en torno a Chile.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788432322198",
+        "isbn-9789563172034"
       ]
     }
   ],

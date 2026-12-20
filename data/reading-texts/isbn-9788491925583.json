@@ -4,31 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo literario interesados en Galdós y en la presencia de la mujer en la novela. No encaja con quien busque una novela de Galdós para leer directamente, porque Andrés Zamora propone una lectura crítica.",
+      "texto": "Galdós leído desde el nombre de mujer es la propuesta de Andrés Zamora en Galdós: la novela tiene nombre de mujer (lecturas levemente perversas): 168. Iberoamericana Editorial Vervuert lo incluye en ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la novela asociada a un nombre de mujer en la obra de Galdós. El subtítulo lecturas levemente perversas marca un enfoque interpretativo, alejado de un manual general de historia literaria.",
+      "texto": "Galdós se relee desde los nombres de mujer de su novela, con lecturas que el subtítulo llama levemente perversas. Andrés Zamora firma el n.º 168 de esta serie de estudios. Iberoamericana Editorial Vervuert lo clasifica como ensayo en castellano.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 186 páginas se consultan y se subrayan con facilidad en papel. En Kindle resulta más cómodo para llevarlo junto a otros ensayos y buscar un pasaje concreto en pantalla.",
+      "texto": "186 páginas en tapa blanda y Kindle son las opciones de Galdós: la novela tiene nombre de mujer (lecturas levemente perversas): 168. La edición impresa es de Iberoamericana Editorial Vervuert, S.l.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carmen Martín Gaite (1925-2025) Un paradigma de mujer de letras (Serie Conmemorativa, XXI), de José Teruel Benavente, también pone a una mujer de letras en el centro, Carmen Martín Gaite, frente a Galdós. El primer teatro de Lope desde el tablado: nuevas lecturas: estudios ofrecidos a Milagros Torres: 47 (Clásicos Hispánicos), de Carlos Brito Díaz, Christophe Couderc y Claudine Marion-Andrès, cambia al teatro de Lope.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491925613",
+        "isbn-9788410911475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f49a0f5c2e6c8938",
+  "fuente_hash": "5cb791f5150ec610",
   "origen": "meta-web"
 }

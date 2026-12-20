@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la música y en los textos de carácter biográfico sobre figuras artísticas. La referencia a Nacho Vegas delimita su interés frente a quienes buscan una introducción general a la historia musical.",
+      "texto": "Carlos Prieto escribe sobre el desencanto de Nacho Vegas en la colección Cara B. Quien siga a Nacho Vegas encuentra aquí un ensayo de 204 páginas, no una biografía completa de su vida.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 204 páginas se presentan en una edición de tapa blanda en castellano. La cubierta flexible permite llevar el ejemplar durante los desplazamientos y conservarlo junto a otros libros sobre música.",
+      "texto": "Lengua de Trapo ofrece Cajas de música difíciles de parar: O el desencanto de Nacho Vegas (Cara B) en tapa blanda. El volumen tiene 204 páginas y no consta en Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "P FKN R: Bad Bunny y la música como un acto de resistencia también pone un músico en el centro, Bad Bunny, frente a Nacho Vegas. La diferencia está en el enfoque: resistencia en un caso y desencanto en el otro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448045890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dfb32244c4d45146",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

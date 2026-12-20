@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788429121438",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia arquitectura y necesita una introducción al entendimiento del entorno construido. No encaja con quien busque un recetario de obra o un manual de decoración de interiores. El título Cómo leer la arquitectura: Introducción al entendimiento del entorno construido (Estudios Universitarios de Arquitectura (EUA)) y la autoría de Paulette Singley lo sitúan en manual universitario.",
+      "texto": "Integrado en Estudios Universitarios de Arquitectura (EUA), Cómo leer la arquitectura: Introducción al entendimiento del entorno construido (Estudios Universitarios de Arquitectura (EUA)) introduce la lectura del entorno construido de la mano de Paulette Singley. Sirve como base formativa en arte y diseño con un planteamiento académico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, con 424 páginas según la edición de Editorial Reverté. Ese formato en tapa blanda permite subrayar, llevarlo a clase y consultarlo como libro de trabajo sin la rigidez de la tapa dura.",
+      "texto": "Editorial Reverté ofrece Cómo leer la arquitectura: Introducción al entendimiento del entorno construido (Estudios Universitarios de Arquitectura (EUA)) únicamente en tapa blanda dentro del catálogo. Su edición en castellano suma 424 páginas bajo el ISBN 9788429121438.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Construcción para no técnicos: de propietario a abogado o comercial: Todo lo que necesitas saber sobre ingeniería y arquitectura básica para no depender de terceros, de Leo V. de la Cruz, la obra de Paulette Singley se centra en entender el entorno construido más que en trámites de terceros. Con Diseño por durabilidad en Arquitectura y Edificación, de Silverio Hernández Moreno, difiere al priorizar una introducción general frente a la durabilidad constructiva.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388247361",
+        "isbn-9781967167739",
+        "isbn-9786071723543"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "edf5300dcde4f237",
-  "origen": "meta-web"
+  "fuente_hash": "b1214f0c795e8594",
+  "origen": "gemini-web"
 }

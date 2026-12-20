@@ -1,40 +1,43 @@
 {
   "id": "isbn-9788445018200",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en arte y diseño y en series y películas, con autoría de Jake Cunningham y Michael Leader. Quien busque una novela no encontrará aquí una historia de ficción.",
+      "texto": "Ghiblioteca (NE) (Series y Películas) reúne a Jake Cunningham y Michael Leader en un volumen de arte y diseño. La marca NE del título señala esta edición concreta dentro de Series y Películas.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor sus 208 páginas si se consulta a menudo o se regala. No consta edición en tapa blanda ni en Kindle.",
+      "texto": "Minotauro presenta Ghiblioteca (NE) (Series y Películas) con 208 páginas en castellano y publicación el 2025-03-05. La encuadernación disponible es tapa dura únicamente, sin tapa blanda, Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su comparación inmediata es Ghiblipedia (Series y Películas), de Jake Cunningham y Michael Leader, con el mismo enfoque en series y películas. También está Ghibliverse (Series y Películas), de los mismos autores, frente al título concreto de este volumen.",
+      "texto": "Guía de películas anime de Ghiblioteca (Series y Películas), de Jake Cunningham y Michael Leader, se presenta expresamente como guía de películas anime. Ghiblioteca (NE) (Series y Películas) no lleva esa palabra guía en el título y marca en cambio la edición NE.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788445022405",
-        "isbn-9788445018330"
+        "isbn-9788445013090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "adbb4d1311970a83",
+  "fuente_hash": "a0897e5114788914",
   "origen": "meta-web"
 }

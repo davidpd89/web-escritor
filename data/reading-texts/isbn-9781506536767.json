@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo y política y actualidad de Lic. Alberto Gomez, en un volumen de 246 páginas cuyo título lo identifica como Libro 1 de 3. Es lectura adulta de no ficción en castellano, edición de Palibrio. No encaja con quien busca ficción infantil, novela breve o un texto cerrado sin continuación anunciada en el título.",
+      "texto": "La Absurdocracia: Con: El viejo y el mal (...y no es el de Ernest Hemingway) Libro 1 de 3: Absurdoenamoramiento pertenece al ensayo con orientación hacia la política y la actualidad. Lic. Alberto Gomez utiliza la absurdocracia como concepto central y el título identifica esta obra como el libro 1 de 3 de Absurdoenamoramiento.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
         "titulo",
-        "sinopsis_editorial",
-        "editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Palibrio de 246 páginas se lee en papel, se subraya y se presta. En Kindle se lleva en el móvil o en un lector y evita cargar el volumen en trayectos. Para anotar a mano conviene el papel; para leer fuera de casa, el digital.",
+      "texto": "La Absurdocracia: Con: El viejo y el mal (...y no es el de Ernest Hemingway) Libro 1 de 3: Absurdoenamoramiento puede elegirse en tapa blanda o Kindle. La edición impresa de Palibrio tiene 246 páginas en castellano, mientras que Kindle ofrece la modalidad digital. Su fecha de publicación es 2021-08-13 y su ISBN, 9781506536767.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ensayos sencillos de un Venezolano en extinción. comparte con La Absurdocracia: Con: El viejo y el mal (...y no es el de Ernest Hemingway) Libro 1 de 3: Absurdoenamoramiento el formato ensayístico y una referencia a cuestiones sociales. Alberto Jesus Sandoval introduce una perspectiva venezolana desde el título, mientras que Lic. Alberto Gomez emplea el concepto de absurdocracia y una alusión a Ernest Hemingway.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780359772957"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "504bff92b327aef0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

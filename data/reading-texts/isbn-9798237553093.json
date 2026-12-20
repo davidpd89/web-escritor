@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia de Egipto que buscan acercarse al tema mediante un ensayo. Su planteamiento de no ficción y sus 190 páginas lo diferencian de las novelas históricas ambientadas en ese territorio y de las obras históricas de mayor extensión.",
+      "texto": "Quienes rastrean episodios menos visibles del pasado egipcio cuentan con La historia oculta de Egipto, obra de Marcos Aranda Salcedo. El catálogo la sitúa en historia y ensayo, con lanzamiento fechado el 22 de noviembre de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 190 páginas en castellano y permite consultar el ensayo en papel. Su extensión facilita alternar la lectura continuada con sesiones más breves, marcar pasajes de interés y volver a ellos durante posteriores consultas sobre historia de Egipto.",
+      "texto": "Con 190 páginas en español, la edición de La historia oculta de Egipto de Grupo Editorial Segura se publica en Tapa blanda con ISBN 9798237553093. El lanzamiento figura con fecha 2026-11-22 y carece de edición en tapa dura, Kindle o audiolibro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "sinopsis_editorial"
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En contraste con Atlas y Cronos: 1000 preguntas para mentes inquietas, de Abel Segura, estructurado como repertorio de preguntas, aquí el hilo conductor se concentra en Egipto. Frente a A la sombra de Quetzalcóatl / In the Shadow of Quetzalcoatl: Zelia Nuttall and the Search For Mexico's Ancient Civilizations, de Merilee Grindle, cambia el área geográfica hacia el antiguo Egipto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073865951",
+        "isbn-9791388013508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a9bae26339ccf638",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

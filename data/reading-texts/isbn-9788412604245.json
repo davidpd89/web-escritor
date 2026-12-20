@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con quien busca misterio, ciencia ficción y humor en una trilogía reunida en 728 páginas. no encaja con quien quiere una lectura breve o un solo volumen corto e independiente.",
+      "texto": "Trilogía ¡Iiiuminatus! reúne en un volumen la trilogía firmada por Robert Shea. Quien busca misterio, ciencia ficción y humor en un solo libro tiene aquí esa combinación registrada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "consta en tapa blanda, pese a reunir una trilogía en 728 páginas. la cubierta flexible reduce algo el peso frente a una edición rígida, pero sigue siendo un tomo grueso para leer en casa con apoyo. quien lo lleve a diario notará el volumen en la mochila y el desgaste en las esquinas.",
+      "texto": "Orciny Press reunió la trilogía de Robert Shea en un solo volumen en castellano, fechado el 2023-11-30. La tapa blanda (Bunko) alcanza 728 páginas, una extensión muy superior a la de una entrega suelta. No hay Kindle ni audiolibro entre los formatos registrados.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuna de Gato / Cat's Cradle, de Kurt Vonnegut, comparte espacio de catálogo con la trilogía de Robert Shea. Amado Gurú. Crónicas desde la tierra (Novela), de J. J. Benítez, se presenta como novela, frente al volumen que reúne una trilogía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370204693",
+        "isbn-9791387748906"
       ]
     }
   ],

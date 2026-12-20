@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de aventuras y humor con Perro Apestoso y Gatochato y viajes a través de una biblioteca. No encaja con quien busca una obra sin animales antropomorfos ni saltos al pasado remoto.",
+      "texto": "Gatochato acompaña a Perro Apestoso a la biblioteca para conocer a sus antepasados en Perro Apestoso en la prehistoria. Colas Gutman plantea un viaje al pasado remoto en 112 páginas infantiles con humor.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa dura, sus 112 páginas de Blackie Books aguantan el manejo repetido y el transporte entre casa y biblioteca. El formato rígido protege mejor el ejemplar de Perro Apestoso en la prehistoria cuando viaja a la prehistoria y al portal de la biblioteca con Gatochato.",
+      "texto": "112 páginas en tapa dura componen la edición de Blackie Books. Perro Apestoso en la prehistoria no aparece en tapa blanda ni Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
         "titulo",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Perro Apestoso en el Museo del Louvre, de Colas Gutman, comparte protagonista con Perro Apestoso en la prehistoria. La diferencia está en el destino: el Museo del Louvre frente a la prehistoria y el Gran Apestosaurio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387748463"
       ]
     }
   ],

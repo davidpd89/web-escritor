@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles curiosos por Tolstói en un libro de 120 páginas de Katia Guschina. No es una biografía extensa ni una novela: el título anuncia razones concretas y breves.",
+      "texto": "Katia Guschina enumera 100 razones por las que lloró Tolstói. Tolstói y sus llantos dan el motivo repetido que anuncia Katia Guschina.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, así que las 120 páginas de 100 razones por las que lloró Tolstói, de Katia Guschina, se usan como ejemplar breve para hojear, regalar y volver a pasajes sueltos sin que la cubierta se deteriore. No hay Kindle para leerlo en el móvil ni para llevarlo junto a otros títulos digitales. Su uso natural es la mesilla, la mesa o el préstamo a un lector juvenil curioso por Tolstói. Quien lo quiera para trayectos diarios deberá llevar el libro físico, aunque su extensión sea corta.",
+      "texto": "120 páginas suma 100 razones por las que lloró Tolstói en tapa dura. El Chico Amarillo es la editorial de esa presentación única citada. Katia Guschina firma el volumen de 120 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andersen: una vida de cuentos (Tiralíneas) también gira sobre una vida, la de Andersen. Katia Guschina cuenta razones por las que lloró Tolstói, mientras Fran Nuño firma Andersen: una vida de cuentos (Tiralíneas).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387702274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e7572dc83188c25",
+  "fuente_hash": "a8685c3e8118db12",
   "origen": "meta-web"
 }

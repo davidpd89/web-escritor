@@ -1,27 +1,38 @@
 {
   "id": "isbn-9788410121652",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales de la gestión empresarial y a lectores interesados en comprender cómo mejoran las organizaciones sus resultados. Encaja menos con quienes buscan instrucciones técnicas sobre fiscalidad o procedimientos administrativos, pues su interés reside en las diferencias de rendimiento entre compañías.",
+      "texto": "Quienes estudian estrategia y liderazgo corporativo encuentran en Jim Collins un análisis comparado de compañías que sostienen resultados superiores. El estudio contrasta trayectorias empresariales mediante datos, entrevistas y revisiones de rendimiento acumulado.",
       "evidencias": [
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 416 páginas y presenta una cubierta conmemorativa del 25 aniversario. La encuadernación favorece su conservación como volumen de consulta profesional, especialmente cuando se vuelve a los análisis empresariales durante distintas etapas de trabajo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Por qué unas empresas consolidan saltos de rendimiento y otras no constituye el eje de esta edición 25 aniversario. Reverté Management (rem) presenta un estudio de gestión apoyado en entrevistas y series históricas de rendimiento.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Reverté Management (rem) edita en castellano un volumen de 416 páginas en tapa dura, sin alternativa digital ni en audiolibro en el catálogo. Su cubierta conmemorativa responde al relanzamiento por el 25 aniversario.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16492ffa259abe51",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3227a34cb2687f6e",
+  "origen": "gemini-web"
 }

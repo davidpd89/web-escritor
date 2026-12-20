@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores interesados en la censura cultural, la destrucción de libros y sus implicaciones históricas y políticas. Su naturaleza ensayística lo distingue de las novelas que utilizan la persecución de la cultura como argumento de ficción.",
+      "texto": "Erich Kästner escribe Sobre la quema de libros en un volumen de 128 páginas de Navona Editorial. El asunto queda concentrado en esa quema de libros que nombra el título, sin desvíos temáticos.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen breve de 128 páginas que facilita la lectura y las anotaciones en papel. La edición Kindle permite consultar el ensayo desde dispositivos compatibles y ajustar el tamaño del texto según las preferencias de lectura.",
+      "texto": "Sobre la quema de libros, de Erich Kästner, lleva ISBN 9791388211041 y fecha 2026-10-13. Navona Editorial lo ofrece en tapa blanda de 128 páginas y en Kindle, sin audiolibro. El ensayo queda así en papel o en digital, en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Deseo de ser libres, de Sofia Gonzalez Gomez, comparte la preocupación por la libertad que sugiere la quema de libros. Erich Kästner pone el foco en los libros quemados, en 128 páginas publicadas por Navona Editorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370330743"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1106877bb428e684",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

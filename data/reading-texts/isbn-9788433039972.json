@@ -1,26 +1,41 @@
 {
   "id": "isbn-9788433039972",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos formados o en formación en psicología que quieran un enfoque transdiagnóstico de la TCC. No encaja con quien busca consejos generales de bienestar, porque utiliza el Método de la Terapia de Niveles y un lenguaje técnico.",
+      "texto": "Warren Mansell, Timothy A. Carey y Sara J. Tai presentan un enfoque transdiagnóstico de la TCC con el Método de la Terapia de Niveles. El volumen 302 de BIBLIOTECA DE PSICOLOGÍA apunta a práctica clínica, con 216 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 216 páginas. Es manejable para estudiar, anotar y consultar el método sin cargar con un manual de mayor extensión.",
+      "texto": "Desclée de Brouwer lo publica en tapa blanda, sin otro formato en la lista. Son 216 páginas para el número 302 de BIBLIOTECA DE PSICOLOGÍA.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Terapia cognitiva de la depresion (Biblioteca de psicologia): 297 se centra en la depresión, mientras este título plantea un enfoque transdiagnóstico de la TCC. EMDR Polivagal. Un enfoque neuroinformado para la sanación emocional: 283 (Biblioteca de Psicología) cambia el método hacia lo neuroinformado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433032768",
+        "isbn-9788433039873"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2b414c656045070",
+  "fuente_hash": "7a33e160f6cc8400",
   "origen": "meta-web"
 }

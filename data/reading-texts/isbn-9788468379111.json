@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan narrativa juvenil de 248 páginas, escrita por May R. Ayamonte. No encaja con quien busca lectura infantil breve o narrativa para adultos, porque la edición se incluye en novela juvenil.",
+      "texto": "May R. Ayamonte firma El maullido de la marisma. Premio EDEBÉ de Literatura JUVENIL 2026, narrativa juvenil de 248 páginas. La marisma y el maullido del título marcan su imaginario antes de abrirlo.",
       "evidencias": [
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Edebé. Sus 248 páginas en papel resultan manejables para llevar El maullido de la marisma. Premio EDEBÉ de Literatura JUVENIL 2026 en la mochila o para leer en casa.",
+      "texto": "Edebé ofrece El maullido de la marisma. Premio EDEBÉ de Literatura JUVENIL 2026 en tapa blanda, Kindle y audiolibro. La versión impresa suma 248 páginas; las demás trasladan la novela juvenil a pantalla y audio.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El latido de las mariposas, de May R. Ayamonte, permite continuar con la misma autora tras El maullido de la marisma. Premio EDEBÉ de Literatura JUVENIL 2026. Cambia la marisma por las mariposas y el maullido por un latido en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387810528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8537cbe090524086",
+  "fuente_hash": "f898470148a07d54",
   "origen": "meta-web"
 }

@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo y filosofía que buscan una lectura breve, de 210 páginas. Quien prefiera narrativa o una explicación divulgativa sin carga filosófica encontrará aquí otro tipo de propuesta.",
+      "texto": "Lobos y leviatanes, firmado por Santiago Pitarch, apunta a lectores interesados en reflexiones filosóficas de extensión media. Con 210 páginas publicadas por Maledictio el 2026-10-20, encaja con quien busca un volumen breve dentro de la tradición del ensayo.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lobos y leviatanes, de Santiago Pitarch, se ofrece solo en tapa blanda en la edición de Maledictio. Con 210 páginas, el ejemplar cabe en una mochila y se abre con flexibilidad para subrayar o anotar al margen. Para quien lee ensayo y filosofía en papel, es la vía física disponible, sin opción de pantalla en los formatos recogidos.",
+      "texto": "Lobos y leviatanes figura en el catálogo con una única opción, Tapa blanda, identificada por el ISBN 9791388156649. Maledictio publica esta edición en castellano con 210 páginas y fecha editorial del 2026-10-20, sin variantes de tapa dura, e-book o audiolibro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "formatos_disponibles",
+        "isbn13",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conversaciones filosóficas con ChatGPT: Aprende a pensar, de Chano Calvo, comparte el enfoque dialogado y reflexivo que rodea a Lobos y leviatanes en el catálogo. A diferencia de ese intercambio con inteligencia artificial, La constelación femenina de María Zambrano: 4 (Casandra), de Gomez-Blesa Y Santiago-Bolaños, se centra en una figura concreta del pensamiento.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409962433",
+        "isbn-9791387753931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3b508547ac969f16",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

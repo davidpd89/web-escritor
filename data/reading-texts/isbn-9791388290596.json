@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De árboles y metal encaja con lectores jóvenes interesados en la expresión poética y las lecturas de extensión reducida. Sus 66 páginas ofrecen una alternativa a la novela extensa para quienes prefieren acercarse a la literatura mediante la poesía.",
+      "texto": "De árboles y metal reúne poesía de William C. Rilley en 66 páginas. Los árboles y el metal del título marcan su imaginería de partida.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Platero CoolBooks presenta 66 páginas en tapa blanda y en castellano. Su reducida extensión favorece el transporte del ejemplar y permite volver sobre pasajes concretos sin manejar un volumen de gran tamaño.",
+      "texto": "Platero CoolBooks edita De árboles y metal en tapa blanda. Son 66 páginas en castellano.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La periferia del olvido, de Jesús Coria, pone el acento en el olvido, mientras De árboles y metal nombra árboles y metal. De puño, letra y corazón, de Ana Montes, orienta su título hacia la escritura y el corazón.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388290800",
+        "isbn-9791388290657"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "26b678fa6d5921b2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

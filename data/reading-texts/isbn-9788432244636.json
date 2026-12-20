@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio de Paul Auster interesados en una trilogía reunida en 384 páginas. Quien busque una novela única y breve encontrará aquí tres piezas bajo un mismo título.",
+      "texto": "Paul Auster reúne La trilogía de Nueva York (Singular Contemporánea) en un solo volumen de 384 páginas. Nueva York y la palabra trilogía definen la propuesta para quien busca esa obra agrupada.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La trilogía de Nueva York (Singular Contemporánea), de Paul Auster, solo consta en tapa dura de Austral Editorial. Con 384 páginas, la tapa dura protege un volumen que reúne una trilogía y se presta a relectura en casa. No consta Kindle ni tapa blanda entre los formatos.",
+      "texto": "Austral Editorial fecha el 2025-04-16 La trilogía de Nueva York (Singular Contemporánea), de Paul Auster. Es un volumen en castellano de 384 páginas, en tapa dura y con ISBN 9788432244636. No consta en tapa blanda, Kindle ni audiolibro dentro de Singular Contemporánea.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El perfume: El perfume (Singular Contemporánea), de Patrick Süskind, comparte la colección Singular Contemporánea. La trilogía de Nueva York agrupa una trilogía de Paul Auster, mientras que El perfume se presenta con un solo título repetido.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432249716"
       ]
     }
   ],

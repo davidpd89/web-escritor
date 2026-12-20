@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791388510908",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con juristas, investigadores y estudiantes de Derecho interesados en el derecho internacional y su relación con el ámbito digital. Queda lejos de quienes buscan ficción, divulgación general o manuales introductorios ajenos a la materia.",
+      "texto": "Derecho internacional y era digital se encuentran en Desafios poshumanistas del derecho internacional en la era digital. Yusmari Díaz Pérez y Carolina Jiménez Sánchez lo firman en 238 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Desafios poshumanistas del derecho internacional en la era digital es en tapa blanda, con 238 páginas publicadas por Atelier Libros. Este formato facilita llevar el volumen a consultas o seminarios y anotarlo con comodidad.",
+      "texto": "238 páginas en tapa blanda reúnen a Yusmari Díaz Pérez y Carolina Jiménez Sánchez en Atelier Libros. Desafios poshumanistas del derecho internacional en la era digital se publica en castellano y solo en papel. No hay Kindle ni audiolibro entre los formatos.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Justicia digital inclusiva comparte lo digital, puesto en la justicia y la inclusión. Desafios poshumanistas del derecho internacional en la era digital amplía el marco al derecho internacional poshumanista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388250743"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10a87b29616dff31",
-  "origen": "gemini-web"
+  "fuente_hash": "c8a3f2df8b65c111",
+  "origen": "meta-web"
 }

@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca El Paraíso de las Damas (VINTAGE) de Émile Zola en 416 páginas, incluida en clásicos y narrativa contemporánea. No encaja con quien evita novelas extensas de 416 páginas o prefiere relatos breves actuales.",
+      "texto": "El Paraíso de las Damas (VINTAGE) pertenece a la narrativa clásica de Émile Zola y se presenta dentro de la colección VINTAGE. Su clasificación como narrativa contemporánea y su extensión de 416 páginas la sitúan entre las novelas de desarrollo amplio destinadas a lectores adultos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 416 páginas resisten mejor el uso continuado y queda presentable para regalo. Es el único formato listado y coincide con la edición de Newton Compton Editores.",
+      "texto": "Las 416 páginas de El Paraíso de las Damas (VINTAGE) se presentan en tapa dura. Newton Compton Editores publica esta versión en castellano, con el ISBN 9791388015526 y fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madame Bovary (VINTAGE) comparte con El Paraíso de las Damas (VINTAGE) su pertenencia a la colección VINTAGE y su condición de narrativa clásica. Gustave Flaubert identifica su obra mediante el nombre de su protagonista, mientras que Émile Zola utiliza El Paraíso de las Damas como título. La comparación reúne dos novelas de autores distintos dentro de la misma línea editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788353"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "78bb65d3d18b1139",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

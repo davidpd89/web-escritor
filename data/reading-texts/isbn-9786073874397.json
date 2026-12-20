@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una primera toma de contacto con Epicuro en 136 páginas, dentro de Filosofía. La edición de Penguin Clásicos en tapa blanda permite una lectura breve y de consulta. No encaja si busca una novela o una guía práctica de autoayuda contemporánea.",
+      "texto": "Epicuro concentra aquí el núcleo de su reflexión sobre la vida buena y el placer mesurado. Conviene a quienes buscan una aproximación breve a la ética helenística sin atravesar extensos comentarios académicos. La edición bilingüe del título sugiere un interés doble por el texto y su formulación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 136 páginas. Ese formato resulta ligero para llevar y subrayar. No constan opciones en tapa dura, Kindle o audiolibro en los formatos disponibles.",
+      "texto": "Penguin Clásicos reúne el texto en tapa blanda con 136 páginas en castellano. Al no existir otras variantes listadas en el catálogo, la opción disponible es este ejemplar breve de colección. La fecha de publicación registrada es 2026-11-10.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jardín de la felicidad: Obras y fragmentos (Quintaesencia) gira en torno al mismo pensador, pero El Arte de la Felicidad / The Art of Happiness presenta un recorte más compacto de 136 páginas. Sobre la felicidad: Ediciones icónicas comparte la pregunta por el bienestar, aunque desde la tradición estoica de Lúcio Aneu Séneca.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788434440609",
+        "isbn-9788491057444"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9946a83d01956ec2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

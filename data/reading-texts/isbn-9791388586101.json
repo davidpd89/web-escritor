@@ -1,47 +1,45 @@
 {
   "id": "isbn-9791388586101",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien trabaja en gestión comercial y necesita prever ventas con herramientas concretas. Con 190 páginas en tapa blanda de Ediciones Playa Blanca, no es para quien busque novela o divulgación sin aplicación práctica.",
+      "texto": "COMT050PO identifica Previsión en la gestión comercial y herramientas, de Alexandre Hermida Mondelo. Ediciones Playa Blanca lo edita con 190 páginas. La previsión comercial y las herramientas separan este código de COMM085PO, centrado en comunidades virtuales.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Previsión en la gestión comercial y herramientas-COMT050PO, de Alexandre Hermida Mondelo, está en tapa blanda en la edición de Ediciones Playa Blanca. Sus 190 páginas, publicadas el 2026-10-15, dan cuerpo para tablas y ejemplos, útil para consulta en mesa de trabajo y para anotar previsiones.",
+      "texto": "190 páginas en tapa blanda tiene COMT050PO con Ediciones Playa Blanca, fechado el 2026-10-15. Previsión en la gestión comercial y herramientas-COMT050PO es el título completo de Alexandre Hermida Mondelo. No figuran Kindle ni audiolibro entre los formatos citados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial",
         "fecha_publicacion",
-        "edicion"
+        "autores",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Marketing y reputación on line: Comunidades virtuales-COMM085PO, de Alexandre Hermida Mondelo, este título se centra en previsión comercial y no en comunidades virtuales, aunque ambos son del mismo autor. Con Promociones comerciales en el punto de venta-COMM026PO, del mismo autor, comparten venta, pero uno mira a la previsión y el otro a la promoción en tienda.",
+      "texto": "Marketing y reputación on line: Comunidades virtuales-COMM085PO, también de Alexandre Hermida Mondelo, trata reputación y comunidades. COMT050PO se distingue por la previsión en la gestión comercial y sus herramientas.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788411352208",
-        "isbn-9791388586125"
+        "isbn-9788411352208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "665732b21a645623",
+  "fuente_hash": "d634e300582e36b0",
   "origen": "meta-web"
 }

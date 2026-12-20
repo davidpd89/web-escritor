@@ -1,31 +1,34 @@
 {
   "id": "isbn-9791388608438",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el estudio clínico de las intervenciones terapéuticas para la fibromialgia. Su enfoque de revisión crítica encaja menos con quienes buscan una introducción general a la enfermedad o una rutina de ejercicios para practicar de manera autónoma.",
+      "texto": "Fibromialgia, ejercicio supervisado en agua, entrenamiento de fuerza y estrategias cognitivo-conductuales son los tres frentes que revisan Paula Pérez García y Alicia Mata Gómez. Quien busque una revisión crítica clínica encontrará esa combinación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra el estudio en 64 páginas. El soporte físico permite subrayar, incorporar anotaciones y consultar los apartados relacionados con las distintas intervenciones terapéuticas examinadas.",
+      "texto": "64 páginas en tapa blanda componen la revisión crítica sobre fibromialgia de Paula Pérez García y Alicia Mata Gómez en Palmito Books. La edición en castellano lleva fecha del 27 de noviembre de 2026 y no consta en Kindle, tapa dura ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Efectividad del tratamiento del dolor lumbar mediante gimnasia abdominal hipopresiva comparte con esta obra la autoría y el interés por estudiar intervenciones terapéuticas basadas en el ejercicio físico. La diferencia reside en la afección examinada: el dolor lumbar frente a la fibromialgia.",
+      "texto": "Efectividad del tratamiento del dolor lumbar mediante gimnasia abdominal hipopresiva se limita a un tratamiento y al dolor lumbar. Esta revisión amplía el campo a la fibromialgia y a tres tipos de intervención.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388608506"
@@ -34,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "414843806d217304",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1432cf110e7189c6",
+  "origen": "meta-web"
 }

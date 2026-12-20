@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano de Miguel Fernández Rivero y prefiere lecturas breves que se completan en ratos cortos. No encaja con quien espera novela o ensayo extenso, porque El sombrero de bambú (sandogasa) consta de 140 páginas y la editorial lo incluye en poesía.",
+      "texto": "Miguel Fernández Rivero elige El sombrero de bambú (sandogasa) para un libro de poesía de 140 páginas. El término sandogasa entre paréntesis precisa el objeto nombrado en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El sombrero de bambú (sandogasa) ofrece 140 páginas fáciles de subrayar, transportar y prestar. Al ser el único formato recogido, resuelve a la vez lectura personal, regalo y uso en movilidad.",
+      "texto": "Exlibric edita El sombrero de bambú (sandogasa), de Miguel Fernández Rivero, en tapa blanda. Son 140 páginas en castellano, con publicación fechada el 2026-09-07. No hay Kindle ni audiolibro entre los formatos de esta ficha.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sembrando bambú, de Inmaculada Pérez García, comparte el bambú con El sombrero de bambú (sandogasa), aunque lo presenta como siembra y no como sombrero. Asuntos del cielo, de Miguel Hernández, cambia ese objeto terrestre por el cielo del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388445286",
+        "isbn-9788412680058"
       ]
     }
   ],

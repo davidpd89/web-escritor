@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee fantasía y aventuras en una novela de 236 páginas de Naseem Jamnia. Quien busque fantasía infantil o una saga muy extensa encontrará una propuesta más contenida.",
+      "texto": "La marca de Qilwa, de Naseem Jamnia, se incluye en aventuras, fantasía y narrativa contemporánea. Qilwa y la marca del título son los elementos propios que nombran esta novela de Crononauta. Sus 236 páginas delimitan la extensión de la edición fechada el 2025-09-16.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 236 páginas de Naseem Jamnia forman una novela de fantasía manejable para llevar, prestar y guardar con otros títulos del género. En Kindle, La marca de Qilwa se lee en el móvil o en el lector en trayectos y de noche, sin cargar el tomo de Crononauta. Quien coleccione fantasía en papel elegirá la edición física; quien lea fuera, la digital.",
+      "texto": "Crononauta publica La marca de Qilwa, de Naseem Jamnia, en tapa blanda de 236 páginas y en Kindle. El ISBN 9788412821178 corresponde al impreso fechado el 2025-09-16. Kindle es la vía digital frente a las 236 páginas en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "autores",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lamusa, de May López, comparte un título con nombre propio breve, como Qilwa. Mascota, de Akwaeke Emezi, se diferencia por un sustantivo común en portada frente a La marca de Qilwa.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412661774",
+        "isbn-9788412571745"
       ]
     }
   ],

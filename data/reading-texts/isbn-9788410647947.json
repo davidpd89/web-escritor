@@ -4,35 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores que buscan revisar tópicos habituales de la historia universal con un enfoque divulgativo; no encaja con quien prefiera narraciones de ficción o monografías académicas especializadas. Fernando Díaz Villanueva reúne 25 mitos en una edición de 288 páginas.",
+      "texto": "Fernando Díaz Villanueva revisa veinticinco mitos, desde los 300 espartanos en las Termópilas hasta si Napoleón era bajito. Vikingos y Edad Media completan las preguntas para quien contrasta tópicos históricos.",
       "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Revisa veinticinco creencias extendidas sobre el pasado, como los espartanos en las Termópilas, los vikingos, la Edad Media o Napoleón. El enfoque parte de la divulgación histórica para contrastar esos relatos con los hechos documentados.",
+      "texto": "Termópilas, vikingos saqueadores, oscuridad medieval y estatura de Napoleón se plantean como relatos mal contados. Cada caso desmonta el tópico y devuelve a sus protagonistas su dimensión según los hechos rescatados.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda se adapta a una lectura pausada de 288 páginas en papel; Kindle permite llevar el ejemplar en el móvil o en un e-reader, y Audiolibro sirve para escuchar el repaso de mitos en trayectos. Harpercollins edita el título en castellano.",
+      "texto": "288 páginas en tapa blanda publica Harpercollins para los 25 mitos de Fernando Díaz Villanueva. Kindle y Audiolibro constan además para La ContraHistoria del mundo en 25 mitos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El espíritu vikingo: Magia y cultura en la Escandinavia de finales de la Edad del Hierro: 127 se concentra en magia y cultura vikingas. La ContraHistoria del mundo en 25 mitos reparte la revisión entre vikingos, Termópilas, Edad Media y Napoleón.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419703699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cdf35887e5979325",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

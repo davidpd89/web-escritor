@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía y aventuras en cómic y novela gráfica, con 290 páginas de Maritza Vicenta. La extensión pide más sesiones que un álbum corto y se apoya en el componente gráfico. No encaja con quien espera solo texto narrativo o una guía práctica.",
+      "texto": "Marcus da título a esta entrega de Maritza Vicenta, situada entre la fantasía y la aventura en formato de cómic y novela gráfica. Sus 290 páginas piden continuidad de lectura, no una historia cerrada en pocas viñetas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite ver las páginas en papel y compartir el volumen. Kindle sirve para llevarlo en pantalla, aunque la lectura gráfica se aprecia de otro modo.",
+      "texto": "Editorial Letra Minúscula publica Las crónicas de Marcus: Tabores en tapa blanda, con 290 páginas, y también en Kindle. El impreso conserva esa paginación; la opción Kindle elimina el volumen físico de 290 páginas.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas de yerkh comparte con Las crónicas de Marcus: Tabores el arranque con «Crónicas» y un mundo propio nombrado en el título. Frente a Servamp 18, cuyo título lo identifica como el n.º 18, el libro de Maritza Vicenta no lleva numeración de entrega.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410126596",
+        "isbn-9791387885229"
       ]
     }
   ],

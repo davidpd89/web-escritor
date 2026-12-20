@@ -1,33 +1,42 @@
 {
   "id": "isbn-9781404118935",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un texto breve de religión y espiritualidad en castellano firmado por Max Lucado sobre el amor, perdón y relevancia del Jesús de la Biblia. No encaja si se espera una novela extensa o un estudio histórico, pues consta de 144 páginas en tapa blanda de Grupo.",
+      "texto": "Max Lucado pone el foco en el amor, el perdón y la relevancia del Jesús de la Biblia. Son 144 páginas en castellano, una extensión breve para ese planteamiento religioso.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "editorial",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Él nos entiende: El desconcertante amor, perdón y relevancia del Jesús de la Biblia solo figura en Tapa blanda, con 144 páginas en edición de Grupo. Ese tamaño corto facilita llevarlo en el bolso y terminarlo en pocas sentadas sin necesidad de otro soporte.",
+      "texto": "Grupo lo publica en tapa blanda, con 144 páginas y publicación del 2023-03-03. No consta Kindle ni audiolibro para Él nos entiende: El desconcertante amor, perdón y relevancia del Jesús de la Biblia.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comienza con la oración: 250 Oraciones de esperanza y fortaleza, también de Max Lucado, se organiza como conjunto de oraciones. Él nos entiende: El desconcertante amor, perdón y relevancia del Jesús de la Biblia, en cambio, gira en su título alrededor del Jesús de la Biblia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781400239924"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "058347412ba840bc",
+  "fuente_hash": "42590300700046f8",
   "origen": "meta-web"
 }

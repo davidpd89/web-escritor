@@ -1,39 +1,55 @@
 {
   "id": "isbn-9788498748222",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien dibuja en la calle y quiere herramientas y técnicas para el artista urbano. No encaja con quien busca aprender a dibujar personajes o manga desde cero, porque el tema es el sketching en la ciudad.",
+      "texto": "Toby Haseler dirige Sketching en la ciudad: Herramientas y técnicas para el artista urbano a quienes buscan una base práctica de dibujo en exterior. El volumen de Editorial el Drac reúne 128 páginas en castellano enfocadas en el oficio del cuaderno urbano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Herramientas y recursos técnicos para dibujar en la calle articulan Sketching en la ciudad: Herramientas y técnicas para el artista urbano en 128 páginas. Sirve como referencia de consulta para seleccionar materiales y resolver escenas urbanas sobre el terreno.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para llevarlo al dibujar fuera de casa. Sus 128 páginas permiten consultarlo sobre la marcha sin cargar con un volumen pesado.",
+      "texto": "Tapa blanda concentra las 128 páginas de Sketching en la ciudad: Herramientas y técnicas para el artista urbano en la edición de Editorial el Drac, S.l. No figuran ediciones en tapa dura, Kindle ni audiolibro para la obra de Toby Haseler.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Aprende a dibujar personajes en 50 modelos. Guías de dibujo paso a paso, de Niels Roman, este libro se centra en dibujar en la ciudad y no en construir personajes. Frente a Arte en 15 minutos. Dibujo y color: Aprende a dibujar, colorear y sombrear en seis pasos o menos, de Jessica Smith, trabaja el dibujo urbano con sus herramientas y técnicas, no ejercicios breves de color.",
+      "texto": "Arte en 15 minutos. Dibujo a tinta: Aprende a dibujar con tinta y plumilla en seis pasos o menos comparte el aprendizaje de dibujo, pero acota el método a tinta y plumilla en secuencias breves frente al enfoque urbano de Toby Haseler. Arte para niños y no tan niños: Una guía práctica para descubrir el mundo del color y técnicas para aplicarlo prioriza la exploración del color para un público más amplio.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410650664",
-        "isbn-9788425236242"
+        "isbn-9788498748161",
+        "isbn-9788425236266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20576a586e65b2de",
-  "origen": "meta-web"
+  "fuente_hash": "77ea02b338f80694",
+  "origen": "gemini-web"
 }

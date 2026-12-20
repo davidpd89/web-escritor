@@ -1,31 +1,51 @@
 {
   "id": "isbn-9791387747008",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la literatura de viajes y en la obra de Ignacio Aldecoa. Se aleja de las preferencias de quienes buscan exclusivamente ficción fantástica o romántica.",
+      "texto": "Ignacio Aldecoa firma Cuaderno de godo, un volumen de 176 páginas editado por Ediciones Remotas. Interesa a lectores de literatura de viajes en castellano que busquen una obra breve de esta firma. Su publicación editorial se registra el 10 de diciembre de 2026.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuaderno de godo se comercializa en tapa blanda, con 176 páginas en castellano bajo el sello Ediciones Remotas. Su extensión reducida y su cubierta flexible favorecen el transporte en una mochila o bolsa de viaje, especialmente para leer durante trayectos o vacaciones. Para quienes coleccionan literatura de viajes de Ignacio Aldecoa, esta edición permite incorporar la obra a su biblioteca personal sin recurrir a un volumen de gran extensión.",
+      "texto": "Ediciones Remotas comercializa Cuaderno de godo en una única opción en tapa blanda, identificada como Tapa blanda · Ediciones Remotas y catalogada en viajes. El volumen reúne 176 páginas en castellano bajo el ISBN 9791387747008, sin alternativa digital ni edición en tapa dura en el catálogo. Su registro de publicación editorial figura el 10 de diciembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del nacimiento al mar: Diario de un caminante por el Guadalquivir (Otras narrativas), de Fernando Morales Astola comparte el registro de recorrido en primera persona, mientras que Caminos de agua: Viajes literarios por los ríos: 83 (Periplos), de Fernando Peña Rambla, Eduardo Martínez de Pisón agrupa itinerarios fluviales. En cambio, Cuaderno de godo se apoya en la escritura de Ignacio Aldecoa sin detallar en sus evidencias una ruta geográfica concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419969354",
+        "isbn-9788410286658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04b98974507e88b7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "38d02166e2252a2e",
+  "origen": "gemini-web"
 }

@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela de 300 páginas de Katerina Poladjan. No encaja con quien espera un relato breve o una obra de género claramente fantástico o policial.",
+      "texto": "Katerina Poladjan aparece con Hic sunt leones: 50 (Narrativa), novela contemporánea de 300 páginas. El número 50 sitúa el volumen dentro de la colección Narrativa de Armaenia Editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda mantiene Hic sunt leones: 50 (Narrativa) en un volumen de 300 páginas manejable para leer a diario sin el peso de una novela muy extensa. Al no constar Kindle ni audiolibro, la elección queda entre comprarlo en papel o no comprarlo en esta edición. Para quien subraya o dobla esquinas en narrativa contemporánea, el ejemplar físico facilita retomar la lectura y localizar pasajes ya leídos.",
+      "texto": "300 páginas separan Hic sunt leones: 50 (Narrativa) de una novela breve, y Armaenia Editorial lo ofrece solo en tapa blanda. Katerina Poladjan consta con ISBN 9788418994654 y fecha 2025-08-13. La opción digital no aparece entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El lienzo blanco: 47 (Narrativa), de Antanas Skema, comparte colección con Hic sunt leones: 50 (Narrativa). La diferencia inmediata está en la autoría, Katerina Poladjan frente a Antanas Skema, y en su lugar dentro de Narrativa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418994500"
       ]
     }
   ],

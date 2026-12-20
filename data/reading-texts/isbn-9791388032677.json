@@ -4,32 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa en castellano que siguen la colección Las Tres Edades y buscan protagonista con lógica aplastante. No encaja con quien busque álbum ilustrado breve; son 232 páginas de Ediciones Siruela en tapa blanda.",
+      "texto": "Viruta Galindo y la lógica aplastante: 347 (Las Tres Edades) pertenece al tramo infantil y juvenil, con la mención a la colección Las Tres Edades en el propio título. Sara Bonet firma esta entrega fechada el 2026-10-21 en Ediciones Siruela. El número 347 del título apunta a una numeración propia de la obra dentro de su catálogo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "editorial",
-        "edicion",
-        "idioma"
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Ediciones Siruela, sus 232 páginas se abren bien para lectura por capítulos de Viruta Galindo y la lógica aplastante: 347 (Las Tres Edades). En Kindle se lleva entero en el móvil y permite retomar donde quedó sin cargar peso. Ambos formatos sirven para un texto en castellano de 232 páginas pensado para lectura continuada.",
+      "texto": "Ediciones Siruela publica Viruta Galindo y la lógica aplastante: 347 (Las Tres Edades) en castellano con 232 páginas en tapa blanda y también en Kindle. La edición impresa fija la paginación de 232 páginas, mientras que el archivo digital ofrece la misma obra en lectura electrónica.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "edicion",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Amanda Black - Escape Book: El castillo del Vizconde: ¡Un libro lleno de enigmas y acertijos para resolver!, de Juan Gómez-Jurado y Bárbara Montes, planteada como escape book de enigmas, Viruta Galindo y la lógica aplastante: 347 (Las Tres Edades) se presenta como volumen de Sara Bonet en Ediciones Siruela. También aparece próxima a 100 cuentos cortos, de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein y Michael Espinosa, que reúne piezas breves frente a una entrega unitaria de 232 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343132",
+        "isbn-9788410269064",
+        "isbn-9788419048172"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f3336a8a6f8a1d98",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

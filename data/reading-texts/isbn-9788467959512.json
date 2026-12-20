@@ -1,33 +1,40 @@
 {
   "id": "isbn-9788467959512",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Como dibujar chicas manga: 1 (Como dibujar manga), de Haru-Sakura-Twinbox Ichikawa, encaja con quien quiere aprender a dibujar chicas manga y practicar con ejemplos. No encaja con quien busque un manga con historia o una novela.",
+      "texto": "Haru-Sakura-Twinbox Ichikawa enseña a dibujar chicas manga en Como dibujar chicas manga: 1 (Como dibujar manga). Como dibujar manga da nombre a la serie indicada en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Norma Editorial, así que no hay que elegir entre tapa dura, Kindle o audiolibro para este título. Con 160 páginas, Como dibujar chicas manga: 1 (Como dibujar manga), de Haru-Sakura-Twinbox Ichikawa, se trabaja mejor con el libro abierto junto al cuaderno, en una mesa. La tapa blanda permite mantenerlo abierto y consultarlo mientras se dibuja, algo que un manual de cómic y novela gráfica y arte y diseño agradece.",
+      "texto": "160 páginas reúne Norma Editorial en tapa blanda para Como dibujar chicas manga: 1 (Como dibujar manga). Tapa blanda es el formato citado para este volumen.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Personajes femeninos atractivos: Tecnicas para dibujar manos expresivas: 1 (Como dibujar manga) comparte serie con Como dibujar chicas manga: 1 (Como dibujar manga). Hikaru Hayashi (Go office) se ocupa de manos expresivas, mientras Haru-Sakura-Twinbox Ichikawa se ocupa de chicas manga.",
+      "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467967395"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2fdb19fc8c51531",
+  "fuente_hash": "64bb6f13f4f07079",
   "origen": "meta-web"
 }

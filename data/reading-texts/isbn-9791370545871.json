@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gonzalo Martínez Boné Cabello de los Cobos plantea en La caída de las naciones: 1 (Ficción) una lectura de 368 páginas para aficionados a la ciencia ficción dispuestos a empezar una serie, ya que el título lo identifica como el n.º 1. Queda fuera del radar de quien busque una historia cerrada en un solo tomo o no le atraiga la especulación.",
+      "texto": "La caída de las naciones: 1 (Ficción), de Gonzalo Martínez Boné Cabello de los Cobos, pertenece a la ciencia ficción y anuncia desde su título un escenario de derrumbe político. El título lo identifica como el n.º 1, mientras que la editorial también relaciona la obra con la narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kindle y tapa blanda permiten adaptar La caída de las naciones: 1 (Ficción) a distintos hábitos de lectura, desde llevarlo en el móvil hasta conservarlo en papel de Letrame. Sus 368 páginas dan cuerpo a la edición impresa para estantería o regalo, sin opción de escucha en audiolibro.",
+      "texto": "Letrame S.l. publica La caída de las naciones: 1 (Ficción) en tapa blanda y Kindle. La edición impresa de Gonzalo Martínez Boné Cabello de los Cobos tiene 368 páginas en castellano; Kindle ofrece la alternativa digital de esta publicación.",
       "evidencias": [
+        "edicion",
         "titulo",
-        "editorial",
+        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sin dueños ni señores: Parte 1: Sin Control, de Regina Eznael, ofrece una comparación con La caída de las naciones: 1 (Ficción) por la referencia a estructuras de poder y su posible pérdida de control. La diferencia está en el conflicto anunciado: Regina Eznael introduce la ausencia de dueños y señores, mientras que Gonzalo Martínez Boné Cabello de los Cobos plantea la caída de las naciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409890910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1eef17143d0b26a8",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

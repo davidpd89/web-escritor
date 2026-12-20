@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia interesados en Roma en Iberia, en un volumen de 440 páginas de Rubén Montoya. Quien busque una síntesis breve o ficción histórica encontrará una obra extensa de no ficción.",
+      "texto": "Roma en Iberia es el territorio histórico de Hispania, de Rubén Montoya, publicado por Editorial Crítica en Tiempo de Historia. Quien busque una historia extensa de ese periodo tiene 440 páginas centradas en Hispania, no una síntesis breve de Roma en general.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hispania. Una historia de Roma en Iberia: Una historia de Roma en Iberia (Tiempo de Historia), de Rubén Montoya, solo consta en tapa dura de Editorial Crítica, con 440 páginas de historia. Es un formato para leer en mesa, consultar capítulos sobre Roma en Iberia y conservarlo en la biblioteca. Quien quiera leerlo en el móvil no tiene opción digital entre los formatos disponibles.",
+      "texto": "440 páginas en tapa dura forman la edición de Editorial Crítica de Hispania, de Rubén Montoya, dentro de Tiempo de Historia. Está en castellano, con fecha editorial 2026-09-16, y no se ofrece en Kindle ni en audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De Iberia a Hispania: Dinámicas de interacción cultural (siglos VIII-I a.C.) (Análisis y crítica), de Manel García Sánchez y Víctor Revilla Calvo, delimita su periodo en los siglos VIII-I a.C. Hispania. Una historia de Roma en Iberia, de Rubén Montoya, anuncia en cambio la historia de Roma en Iberia sin acotar siglos en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387789640"
       ]
     }
   ],

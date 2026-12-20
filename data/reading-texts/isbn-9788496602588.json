@@ -1,29 +1,48 @@
 {
   "id": "isbn-9788496602588",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quienes siguen el dibujo arquitectónico y el patrimonio local de José Luis Romany Aranda en castellano. Queda lejos de quien busca ficción narrativa, manuales paso a paso o lectura ligera de bolsillo.",
+      "texto": "Las casas del Marquesat de Dénia dibujadas por José Luis Romany Aranda centran estos cuadernos. Quien estudie esa arquitectura local o el dibujo de casas encuentra aquí el material reunido.",
+      "evidencias": [
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los cuadernos de Romany recogen las casas del Marquesat de Dénia dibujadas por José Luis Romany Aranda. El tema no es la vivienda en abstracto, sino esas casas concretas registradas en dibujo. Instituto Valenciano de la Edificación firma y edita el volumen, fechado el 2026-10-01.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa dura, una encuadernación pensada para consulta en mesa y conservación en estantería. Sus 268 páginas respaldan el uso como volumen de referencia físico, sin versión digital para móvil ni edición en audio.",
+      "texto": "Instituto Valenciano de la Edificación publica 268 páginas en tapa dura. Es el único formato disponible de Los cuadernos de Romany.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "150 casas imprescindibles (VIAJES) también pone las casas en el centro. Aquel abarca una selección amplia, mientras Los cuadernos de Romany se limita a las casas del Marquesat de Dénia dibujadas por José Luis Romany Aranda.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419043641"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "855ff9982e83ffd1",
-  "origen": "gemini-web"
+  "fuente_hash": "93060ffcdb916704",
+  "origen": "meta-web"
 }

@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo escribir una historia de amor encaja con lectores interesados en la ficción romántica contemporánea. Pese a la formulación de su título, pertenece a la narrativa de ficción y no al ámbito de los manuales de escritura creativa.",
+      "texto": "Cómo escribir una historia de amor, de Catherine Walsh, pertenece a la ficción romántica contemporánea. Es una novela de 336 páginas cuyo título vincula expresamente la escritura con las historias amorosas, dentro de la clasificación editorial de romance.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Suma de Letras ofrece 336 páginas para quienes prefieren leer en papel y conservar el ejemplar. La versión Kindle permite acceder al libro desde un lector electrónico o un móvil y ajustar el tamaño de letra. El audiolibro facilita continuar la historia durante desplazamientos o tareas que impiden leer en pantalla.",
+      "texto": "Las 336 páginas de Cómo escribir una historia de amor corresponden a la edición en tapa blanda de Suma de Letras. La novela de Catherine Walsh también figura en Kindle y audiolibro, por lo que ofrece lectura digital y escucha como alternativas a la edición impresa en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La librera que odiaba la Navidad comparte con Cómo escribir una historia de amor su pertenencia a la ficción romántica. Lauren Izquierdo sitúa en el título a una librera y su rechazo a la Navidad, mientras que Catherine Walsh relaciona expresamente el amor con el acto de escribir una historia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387845018"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9cd1bf491ac95694",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

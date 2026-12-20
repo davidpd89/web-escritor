@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciudad Lineal centra este recorrido histórico de David Miguel Sánchez Fernández en 416 páginas. Quien no tenga interés por ese lugar o busque ficción encontrará un libro muy localizado.",
+      "texto": "David Miguel Sánchez Fernández recorre la Ciudad Lineal en Un paseo por la Ciudad Lineal, un volumen de 416 páginas. Ediciones la Libreria lo incluye en historia. El paseo del título y ese barrio concreto fijan su enfoque.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un paseo por la Ciudad Lineal, de David Miguel Sánchez Fernández, suma 416 páginas en tapa blanda de Ediciones la Libreria, un tomo de historia para consultar en casa con calma. El papel facilita ir y volver entre capítulos, marcar páginas y tenerlo junto a otros libros locales. Sin Kindle, no se lleva en el móvil para contrastar datos mientras se camina por la Ciudad Lineal.",
+      "texto": "416 páginas en tapa blanda suma la edición de Ediciones la Libreria. No consta otro formato disponible.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coruña brutalista: Una década de arquitecturas radicales (1965-1975) también mira un territorio desde su arquitectura e historia. Un paseo por la Ciudad Lineal se plantea como paseo por ese barrio concreto, según su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412922950"
       ]
     }
   ],

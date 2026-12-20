@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que escuchan fábulas y cuentos de hadas para dormir. Quien busque lectura juvenil o una historia única y continuada no encontrará ese formato en sus 164 páginas.",
+      "texto": "Fábulas y cuentos de hadas para dormir componen el Vol.17 dirigido al público infantil, con valores e impulso de la lectura declarados en el título. El conjunto ocupa 164 páginas, una colección extensa para repartir entre varias sesiones nocturnas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, en castellano y con 164 páginas de fábulas y cuentos de hadas. En papel se puede dejar junto a la cama, abrir por un cuento concreto cada noche y cerrarlo sin depender de batería ni de conexión.",
+      "texto": "164 páginas en tapa blanda conforman la edición en castellano del Vol.17, publicada el 2024-03-20. No consta Kindle ni audiolibro entre sus formatos disponibles, así que la elección se limita a ese volumen impreso de fábulas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos para dormir de Hormitrópolis: Cuatro cuentos para las buenas noches sobre el miedo a la oscuridad, la curiosidad y decir la verdad. Libro infantil ilustrado en español con palabras en inglés coincide en los cuentos para dormir. Angel Manuel Montero Anaya limita su propuesta a cuatro cuentos con palabras en inglés; el Vol.17 reúne fábulas y cuentos de hadas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409954940"
       ]
     }
   ],

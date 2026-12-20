@@ -1,26 +1,49 @@
 {
   "id": "isbn-9791370116477",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atiende a quien aprende fiscalidad de planes de pensiones resolviendo casos prácticos en IRPF. Quien busque solo teoría general del impuesto encontrará un planteamiento aplicado a supuestos concretos.",
+      "texto": "IRPF aplicado a planes de pensiones marca el perfil de lectura, con casos reales y soluciones. Departamento de Documentación Iberley plantea supuestos prácticos, no un tratado general de jubilación.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Casos reales y soluciones organizan los supuestos prácticos sobre fiscalidad en IRPF de los planes de pensiones. Departamento de Documentación Iberley concentra el contenido en esa aplicación al IRPF, sin extenderlo a la pensión ordinaria de jubilación. Colex lo edita en 130 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en tapa blanda, con 130 páginas de casos prácticos sobre fiscalidad de planes de pensiones y su aplicación al IRPF. El papel acompaña el trabajo con supuestos: se anota el cálculo, se marca la solución y se compara con el caso siguiente. Para quien estudia resolviendo, esa superficie de trabajo importa más que llevarlo en el móvil.",
+      "texto": "130 páginas en tapa blanda forman la edición de Colex en castellano. Es una extensión breve para un libro de supuestos sobre planes de pensiones.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pensión contributiva de jubilación y planes de pensiones. Paso a paso: Análisis normativo y aplicación práctica de la pensión ordinaria de jubilación ... privados tras las últimas modificaciones también trata planes de pensiones. La diferencia es el enfoque: normativa de la pensión ordinaria frente a casos de fiscalidad en IRPF.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370650827"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0280c14732070ee1",
+  "fuente_hash": "ac1dca235d742d9d",
   "origen": "meta-web"
 }

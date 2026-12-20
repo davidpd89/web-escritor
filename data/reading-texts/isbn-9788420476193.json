@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción y misterio que aceptan una novela larga de 536 páginas escrita por Helen Macdonald y Sin Blaché. Quien busque una historia breve o centrada solo en romance encontrará aquí una extensión y una mezcla de géneros distintas.",
+      "texto": "Prophet (Literaturas), de Helen Macdonald y Sin Blaché, suma 536 páginas en Alfaguara. La coautoría y ese grosor lo colocan como novela adulta larga, dentro de la colección Literaturas que indica el título.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 536 páginas en castellano. Es el formato para leer en papel y guardar en estantería; no figura opción en Kindle ni en audiolibro entre los formatos disponibles.",
+      "texto": "Prophet (Literaturas), de Helen Macdonald y Sin Blaché, consta solo en tapa blanda de Alfaguara. Son 536 páginas en castellano, con ISBN 9788420476193 y fecha 2024-03-21, dentro de Literaturas. No hay Kindle ni audiolibro registrados para alternar con ese volumen extenso.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animal colonial (Hispánica), de Rodrigo Rey Rosa, lleva la colección Hispánica frente a Literaturas en Prophet (Literaturas). Animales difíciles: La Humanidad está en juego: 4 (Novela), de Rosa Montero, se numera como 4 y nombra a la Humanidad en el subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387846251",
+        "isbn-9788432249280"
       ]
     }
   ],

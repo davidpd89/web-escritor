@@ -1,31 +1,43 @@
 {
   "id": "isbn-9791388205620",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tirso Calero dedica Winner and Thompson: El cine artesanal de Michael Winner y J. Lee Thompson a lectores atraídos por el enfoque de arte y diseño. No encaja con quienes busquen novelas o historias sin vínculo con esa área.",
+      "texto": "El cine artesanal de Michael Winner y J. Lee Thompson constituye el asunto central de este libro de Tirso Calero. Su enfoque reúne a dos cineastas en una misma obra, por lo que permite abordar sus respectivas trayectorias cinematográficas desde un estudio conjunto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en Tapa blanda, sus 236 páginas permiten una lectura manejable tanto para consulta puntual como para regalar en edición impresa. El sello Sílex Ediciones lo editó en castellano con fecha 2026-09-09.",
+      "texto": "Las 236 páginas de Winner and Thompson: El cine artesanal de Michael Winner y J. Lee Thompson se presentan en tapa blanda. Sílex Ediciones publica esta edición en castellano, identificada con el ISBN 9791388205620 y firmada por Tirso Calero.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "idioma",
-        "fecha_publicacion"
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Denis Villeneuve: Dune y otras alquimias (Cine/Claqueta), de Juan Laborda Barceló, comparte con Winner and Thompson: El cine artesanal de Michael Winner y J. Lee Thompson el estudio de cineastas concretos. La diferencia está en el alcance: Tirso Calero reúne a Michael Winner y J. Lee Thompson bajo la idea del cine artesanal, mientras que Juan Laborda Barceló se concentra en Denis Villeneuve y destaca Dune en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388205873"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94d8cef4d0082369",
-  "origen": "gemini-web"
+  "fuente_hash": "1ea7f855f15c6c50",
+  "origen": "copilot-web"
 }

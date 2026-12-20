@@ -1,31 +1,49 @@
 {
   "id": "isbn-9791388476334",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a la música que buscan publicaciones dedicadas a los crooners o que reúnen la obra de Flor de Espino. El título lo identifica como el n.º IX, por lo que responde a un interés por esta colección antes que por la narrativa de ficción.",
+      "texto": "El título Obra musical flor de espino: Vol. IX + los crooners IX identifica esta publicación como el volumen IX de la obra musical de Flor de Espino. La referencia a los crooners y la numeración romana la vinculan con otras entregas de la misma serie, sin establecer que deban leerse en secuencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 95 páginas se presentan en una edición en tapa blanda y en castellano. El formato permite conservar el volumen junto a otras publicaciones musicales del mismo autor y manejarlo cómodamente durante consultas puntuales.",
+      "texto": "Esta entrega de Flor de Espino consta de 95 páginas y se presenta en tapa blanda. El Séptimo Cielo publica Obra musical flor de espino: Vol. IX + los crooners IX en castellano, con el ISBN 9791388476334 y fecha editorial 2026-10-01.",
       "evidencias": [
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "autores",
+        "editorial",
         "titulo",
-        "afines_catalogo"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical flor de espino: Vol. V + los crooners V comparte con Obra musical flor de espino: Vol. IX + los crooners IX la autoría de Flor de Espino y la referencia a los crooners. La diferencia identificable es su posición nominal dentro del conjunto: el primero lleva el número V y el segundo el IX, sin que esa numeración permita deducir cambios de contenido o estructura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388200922",
+        "isbn-9791388200939",
+        "isbn-9791388200946",
+        "isbn-9791388200953",
+        "isbn-9791388200960"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9975cb68f346247c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "117e515172cc71ae",
+  "origen": "copilot-web"
 }

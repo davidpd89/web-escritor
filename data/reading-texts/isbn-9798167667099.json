@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan poesía breve y lectura fragmentada con 666 días: Sin ella: 1, de Kristopher Rodas. No encaja con quien busca novela de trama larga, porque consta de 189 páginas y la editorial lo incluye en poesía.",
+      "texto": "666 días sin ella es el eje que Kristopher Rodas pone en el título, identificado además como el n.º 1. Independently Published lo clasifica entre juvenil y poesía, mientras la editorial lo incluye en novela juvenil, una doble ubicación útil para decidir entre poemario y relato juvenil. La obra suma 189 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, 666 días: Sin ella: 1 reúne 189 páginas ligeras para llevar en bolso y leer por poemas sueltos. Al ser el único formato disponible, es la opción directa para subrayar y releer sin pantalla.",
+      "texto": "Independently Published lo ofrece solo en tapa blanda, en castellano, con ISBN 9798167667099. La edición de 666 días: Sin ella: 1 tiene 189 páginas y fecha 2026-11-03. No figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El dolor de decir adiós, de Faty Salinas, nombra directamente la despedida, mientras 666 días: Sin ella: 1 mide la ausencia con una cifra de días. Palabras en Sinfonía: Casi Poesía y Relatos, de Bernardo Pérez de Buerres Ramírez, anuncia mezcla de poesía y relatos ya en el subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798279257607",
+        "isbn-9798397217422"
       ]
     }
   ],

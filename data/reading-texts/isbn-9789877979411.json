@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles interesados en los dinosaurios y en adquirir conocimientos científicos mediante lecturas breves. Sus 32 páginas encajan menos con quienes buscan un tratado extenso de paleontología o prefieren las historias de ficción protagonizadas por dinosaurios.",
+      "texto": "Editorial Guadal dedica Dinosaurios al extremo / Extreme Dinosaurs a los dinosaurios en clave extrema, según el título bilingüe. Son 32 páginas para público infantil, con divulgación científica como otra adscripción. Esa brevedad lo diferencia de un volumen infantil extenso sobre el mismo asunto.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite manejar con facilidad sus 32 páginas durante sesiones cortas de lectura. Su reducida extensión facilita llevar el libro en la mochila y compartir la lectura entre adultos y niños.",
+      "texto": "32 páginas en tapa blanda forman Dinosaurios al extremo / Extreme Dinosaurs. Editorial Guadal S.a. fecha esta edición en castellano el 2027-04-20. No se recogen tapa dura ni Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Excavación de dinosaurios (Smithsonian®: Informational Text) comparte dinosaurios como asunto infantil informativo. Curtis Slepian los aborda desde una excavación; Dinosaurios al extremo los presenta como extremos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781087644462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e44c126f3b12842",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

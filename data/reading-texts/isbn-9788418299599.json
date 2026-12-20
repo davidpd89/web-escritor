@@ -1,35 +1,47 @@
 {
   "id": "isbn-9788418299599",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la obra de Laura Lio y en el arte contemporáneo, que quieran un volumen breve de 124 páginas. No encaja con quien busque una biografía extensa o un manual de técnicas artísticas.",
+      "texto": "Nerea Ubieto presenta a Laura Lio bajo el rótulo Sobre/salto en una publicación de arte y diseño. Quien sigue los títulos artísticos de Madrid Destino Cultura Turismo y Negocio tiene aquí un volumen centrado en ese nombre.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en castellano de Madrid Destino Cultura Turismo y Negocio solo se ofrece en tapa blanda, con 124 páginas. Ese volumen breve y ligero se presta a leer de una sentada el texto de Nerea Ubieto sobre Laura Lio y a volver a las páginas que interesan durante una visita o una consulta. Para quien lo compre como catálogo de arte, ocupa poco en la estantería, se guarda junto a otros volúmenes de arte y diseño y se maneja mejor que un libro de gran formato.",
+      "texto": "Nerea Ubieto firma las 124 páginas en tapa blanda que Madrid Destino Cultura Turismo y Negocio publica en castellano. Los formatos disponibles excluyen tapa dura, Kindle y audiolibro. El ISBN de esta edición, fechada el 2026-11-05, es 9788418299599.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "idioma",
-        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Instante es semilla viva comparte editorial, Madrid Destino Cultura Turismo y Negocio, y terreno de arte y diseño. Se distingue porque María García Marqués titula desde una imagen, mientras Nerea Ubieto pone a Laura Lio en primer plano.",
+      "evidencias": [
+        "afines_catalogo",
+        "editorial",
+        "categorias",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418299568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "751f6129c02ea804",
+  "fuente_hash": "dd7d9f7f3fc526d2",
   "origen": "meta-web"
 }

@@ -4,39 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela de intriga con componentes de aventura. Se aparta de los intereses de quienes prefieren una historia centrada en las relaciones sentimentales o una lectura de carácter documental.",
+      "texto": "Espía de Dios (edición limitada · Black Friday) (Campaña | Black Friday) pertenece a la narrativa de misterio y aventuras de Juan Gómez-Jurado. Su planteamiento combina ambos ámbitos narrativos y se presenta como una novela de 400 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición de Juan Gómez-Jurado es su comercialización como tirada limitada para la campaña Black Friday de Penguin Bolsillo, con fecha de publicación 2026-10-01. Sus 400 páginas en castellano se presentan en tapa blanda y formato de bolsillo, frente a las dimensiones habituales de una edición en tapa dura. Para distinguirla de otras ediciones de la misma novela al comprarla, su identificador ISBN es 9791388147241.",
+      "texto": "Black Friday identifica la campaña comercial asociada a esta edición limitada de Espía de Dios (edición limitada · Black Friday) (Campaña | Black Friday). Penguin Bolsillo la publica con fecha 2026-10-01, en castellano y dentro de su línea de libros de bolsillo.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "fecha_publicacion",
-        "numero_paginas",
         "idioma",
-        "edicion",
-        "formatos_disponibles",
-        "isbn13"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda y formato de bolsillo favorece el transporte de sus 400 páginas. Es una edición pensada para la lectura física, tanto en casa como durante los desplazamientos habituales.",
+      "texto": "El ejemplar de Espía de Dios (edición limitada · Black Friday) (Campaña | Black Friday) identificado con el ISBN 9791388147241 tiene encuadernación de tapa blanda. Esta presentación física reúne 400 páginas y corresponde al formato de compra recogido para el libro de Juan Gómez-Jurado.",
       "evidencias": [
+        "titulo",
+        "isbn13",
+        "formato_edicion",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black 1 - Una herencia peligrosa y Espía de Dios (edición limitada · Black Friday) (Campaña | Black Friday) comparten la autoría de Juan Gómez-Jurado y referencias a situaciones de riesgo. Amanda Black 1 - Una herencia peligrosa sitúa una herencia peligrosa en el centro de su planteamiento, mientras Espía de Dios pertenece al ámbito del misterio y las aventuras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e09c51b4b4c2f9ca",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

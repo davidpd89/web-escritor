@@ -1,30 +1,31 @@
 {
   "id": "isbn-9791370407582",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un manual en castellano sobre tratamientos de datos en la empresa desde economía y empresa y derecho. No encaja si busca narrativa, porque Los errores humanos en los tratamientos de datos en la empresa y su prevención (Monografías Maior), de Javier Puyol Montero, Carlos Franco Blanco, es texto de formación.",
+      "texto": "Javier Puyol Montero y Carlos Franco Blanco centran Los errores humanos en los tratamientos de datos en la empresa y su prevención (Monografías Maior) en profesionales que gestionan cumplimiento y prevención. Sus 348 páginas abordan fallos operativos vinculados a datos corporativos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 348 páginas en la edición de Editorial Tirant Lo Blanch. Ese volumen admite consulta por capítulos y anotaciones al margen.",
+      "texto": "Tapa blanda · Editorial Tirant Lo Blanch reúne las 348 páginas de esta monografía, sin otras ediciones listadas. El registro corresponde a la publicación del 2026-10-01 en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autoría y tema con Los juristas y la tecnología: 5 (Colección Innovación y Legaltech), de Rosa Pérez Martell, Carlos Franco, Leocadio Marrero Trujillo, Javier Puyol Montero, Antonio Serrano Acitores, que también reúne a Javier Puyol Montero y Carlos Franco. Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte el área de economía y empresa, pero el título se centra en errores humanos en datos.",
+      "texto": "Con Los juristas y la tecnología: 5 (Colección Innovación y Legaltech) comparte coautores como Javier Puyol Montero y el cruce entre derecho y tecnología, pero allí el foco es más amplio que el error humano. Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), deja fuera la tributación periódica para centrarse en datos.",
       "evidencias": [
-        "titulo",
         "autores",
         "afines_catalogo"
       ],
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "707d72bc9a72faa2",
-  "origen": "meta-web"
+  "fuente_hash": "7cba2fb2c55549ee",
+  "origen": "gemini-web"
 }

@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un volumen breve para leer de manera pausada o retomar en distintas sesiones. Sus 80 páginas responden a un tipo de lectura diferente del que busca quien prefiere novelas con una trama sostenida.",
+      "texto": "Jacqueline Goldberg titula Melanoma (La Cruz del Sur) un poemario de 80 páginas. La palabra Melanoma y la colección La Cruz del Sur definen la presentación del libro antes de abrirlo.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta práctica para transportar un volumen de apenas 80 páginas. La edición física permite marcar pasajes, incorporar anotaciones personales y volver directamente a los textos seleccionados durante la lectura.",
+      "texto": "Melanoma (La Cruz del Sur), de Jacqueline Goldberg, salió el 2026-06-10 en Editorial Pre-Textos solo en tapa blanda. El poemario suma 80 páginas en castellano dentro de La Cruz del Sur. Sin Kindle ni audiolibro disponibles, Melanoma queda en esa edición impresa breve.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arqueologías: 1765 (La Cruz del Sur), de Ada Salas, comparte colección con Melanoma (La Cruz del Sur), aunque su título remite a arqueologías. Buenos días, medianoche (La Cruz del Sur), de Susana Benet, también lleva esa colección y cambia el motivo a un saludo y la medianoche.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418935619",
+        "isbn-9791388054242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "77505bbf03eb03dd",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

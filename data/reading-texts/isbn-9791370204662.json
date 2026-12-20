@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en los orígenes históricos de España y en la relación entre historia y poder político. Responde a una búsqueda de conocimiento histórico, distinta de la de quienes prefieren una novela ambientada en el pasado.",
+      "texto": "Aquí nació españa (Historia), de Manuel Garcia Parody, formula el origen de españa como pregunta histórica en el título. Quien busque Historia centrada en ese nacimiento, y no en Cuba o América como otros títulos afines, tiene aquí el foco. Son 224 páginas en Almuzara.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 224 páginas de la edición en tapa blanda permiten una lectura en papel con anotaciones y marcas de consulta. Kindle resulta funcional para quienes desean localizar términos históricos dentro del texto o continuar la lectura en distintos dispositivos compatibles.",
+      "texto": "224 páginas en tapa blanda reúne Almuzara para Aquí nació españa (Historia), de Manuel Garcia Parody. Kindle aparece como segunda opción entre los formatos disponibles, sin audiolibro. La fecha que consta es 2026-08-25 y el idioma consta como es.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al día siguiente de la conquista / The Day After the Conquest: Una Historia De Lo Que España Hizo En América/ a History of What Spain Did in the Americas comparte España como objeto histórico, orientado a América. Cuba no existe: Historia crítica de la Revolución (ENSAYO) se centra en Cuba y su Revolución, frente al origen que anuncia Aquí nació españa (Historia).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073863155",
+        "isbn-9791399182019"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "255aa9848a2527ab",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

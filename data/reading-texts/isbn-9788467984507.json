@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía en cómic y novela gráfica que conocen el universo de Fromsoftware Inc y el trazo de HARUICHI. No encaja con quien busca manual de juego o novela sin ilustración, porque Elden Ring distant tales between 01 es manga.",
+      "texto": "Elden Ring distant tales between 01 se sitúa en el ámbito de la fantasía gráfica vinculada a Elden Ring. HARUICHI y Fromsoftware Inc firman esta obra, cuyo título identifica la entrega con el número 01. Su planteamiento corresponde a lectores interesados en historias de fantasía desarrolladas mediante cómic.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,20 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Elden Ring distant tales between 01 se presenta en tapa blanda con 180 páginas en castellano de Norma Editorial y fecha 2026-10-02. Es un formato manejable para consultar ilustraciones y diálogos sin el peso de un artbook, y encaja junto a otros tomos de la misma editorial.",
+      "texto": "Las 180 páginas de Elden Ring distant tales between 01 se presentan en una edición de tapa blanda publicada por Norma Editorial. El volumen está editado en castellano y pertenece al ámbito del cómic de fantasía. La encuadernación indicada para esta entrega es la tapa blanda.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "idioma",
+        "edicion",
         "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "formato_edicion"
+        "idioma",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elden Ring 09. La senda del arbol aureo: 9, de Nikiichi Tobita y Elden Ring, es la comparación más directa para Elden Ring distant tales between 01 porque ambos títulos pertenecen al universo Elden Ring y presentan narrativa gráfica de fantasía. La diferencia está en la línea y numeración identificadas por sus títulos: HARUICHI y Fromsoftware Inc firman distant tales between 01, mientras que La senda del arbol aureo aparece identificada como el n.º 9.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467982497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1b418a115c8f852f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

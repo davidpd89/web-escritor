@@ -1,12 +1,20 @@
 {
   "id": "isbn-9791388130304",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El poder de la recomendacion en el marketing educativo: Cómo conseguir que las familias sean tus mejores embajadores (Acción Empresarial), de Miquel Rossy, encaja con quien dirige escuelas, colegios e institutos y necesita captar alumnado mediante recomendación de familias. No encaja con quien busque ficción o un manual general de marketing sin foco en fidelización, gestión de la insatisfacción e implicación del profesorado.",
+      "texto": "Direcciones de escuelas, colegios e institutos hallan en El poder de la recomendacion en el marketing educativo: Cómo conseguir que las familias sean tus mejores embajadores (Acción Empresarial) una guía centrada en captación y fidelización. Miquel Rossy enfoca el texto en equipos que coordinan profesorado, administración y comunicación con las familias.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Cuatro de cada cinco alumnos llegan a los centros por recomendación familiar, dato con el que Miquel Rossy estructura objetivos, indicadores y gestión de quejas. El enfoque es operativo y de gestión interna, orientado a medir resultados antes que a la teoría económica general.",
+      "evidencias": [
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -14,16 +22,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica en tapa blanda, con 164 páginas en la edición de LID Editorial. Ese formato permite subrayar y compartir con el equipo las claves sobre por qué una familia recomienda un centro y cómo convertir la satisfacción en estrategia planificada.",
+      "texto": "LID Editorial reúne 164 páginas en tapa blanda desde el 2026-11-03 para consultar el manual sobre el escritorio o en reuniones. Quienes trabajen con notas digitales cuentan también con edición Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Domina el arte de los negocios, de Brian Tracy coincide en el tono pragmático de gestión, pero aborda habilidades generales de liderazgo en lugar de la captación de familias en centros educativos. El punto clave: Cómo liderar con visión estratégica (Negocios), de Richard Rumelt prioriza la estrategia corporativa frente a los indicadores de retención escolar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466390514",
+        "isbn-9791387936570"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7511aaaafc3f6554",
-  "origen": "meta-web"
+  "fuente_hash": "c57e89078f557bd1",
+  "origen": "gemini-web"
 }

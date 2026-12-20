@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños y familias que buscan un libro infantil de 48 páginas centrado en la naturaleza y el entorno de los bosques. No responde a lectores que necesiten una novela larga o narrativa juvenil.",
+      "texto": "Yuval Zommer dedica Nuestros bosques: 2 (Nuestras maravillas) al público infantil. Quien busque un libro infantil sobre bosques dentro de esa serie tiene el tema y el número indicados en el título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nuestros bosques: 2 (Nuestras maravillas) solo está disponible en tapa dura, con 48 páginas publicadas por Editorial Eccomi. La encuadernación rígida resiste mejor el manejo frecuente de manos infantiles y resulta adecuada para regalar.",
+      "texto": "Nuestros bosques: 2 (Nuestras maravillas), de Yuval Zommer, se presenta en tapa dura con Editorial Eccomi. Tiene 48 páginas en castellano, fecha del 19 de octubre de 2026 y ningún otro formato entre los disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Flores: y otras maravillas botánicas (Naturpedia), de Cocai Design, comparte el interés botánico con Nuestros bosques: 2 (Nuestras maravillas). Una obra se centra en flores y la otra en bosques, según anuncian ambos títulos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388217319"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "208dea690953e0bf",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

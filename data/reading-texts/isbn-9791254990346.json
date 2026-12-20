@@ -1,35 +1,35 @@
 {
   "id": "isbn-9791254990346",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "IA generativa para Dummies, de Bonaventura Di Bello, encaja con quien quiere entender la IA generativa desde cero y con un enfoque práctico. Quien busque un libro de ficción o un texto académico no encontrará aquí ese planteamiento.",
+      "texto": "Bonaventura Di Bello presenta IA generativa para Dummies como manual de IA generativa. Dummies marca el nivel introductorio de Bonaventura Di Bello sobre IA generativa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "IA generativa para Dummies, de Bonaventura Di Bello, solo se ofrece en tapa blanda en la edición de Hoepli Ediciones. Con 240 páginas, se consulta mejor por secciones que de una sentada, con el ordenador cerca para probar ejemplos. La tapa blanda facilita tenerlo abierto sobre la mesa y volver a un apartado cuando surge una duda.",
+      "texto": "240 páginas reúne IA generativa para Dummies en tapa blanda de Hoepli Ediciones. Tapa blanda es la única presentación citada, sin Kindle ni audiolibro entre sus formatos. Bonaventura Di Bello firma ese manual, con ISBN 9791254990346. La fecha citada para esta edición es el 12 de abril de 2024.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ChatGPT para Dummies, de Bonaventura Di Bello, comparte autor y colección con IA generativa para Dummies. La diferencia está en el foco: uno aborda ChatGPT en concreto y el otro la IA generativa en general.",
+      "texto": "ChatGPT para Dummies reduce el foco a ChatGPT frente a IA generativa para Dummies. Bonaventura Di Bello firma ambos, con IA generativa como marco amplio en IA generativa para Dummies.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791254990124"
@@ -38,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1fd0a5cc9025e685",
+  "fuente_hash": "535c581a8144419e",
   "origen": "meta-web"
 }

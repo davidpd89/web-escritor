@@ -1,29 +1,43 @@
 {
   "id": "isbn-9798237772777",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes buscan un acercamiento al adiestramiento de perros centrado en la comunicación cotidiana; no es la opción adecuada para quien espere ficción, una enciclopedia veterinaria exhaustiva o un manual académico. El título y la edición publicada por Biblioteca de Pelos Editorial apuntan a un uso práctico de tiempo libre para personas adultas.",
+      "texto": "Comunicarse de manera efectiva con tu perro es el objetivo que declara el subtítulo de El entrenamiento canino no es magia, es arte. Arturo Cruz Lopez lo desarrolla en 112 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, una encuadernación ligera que facilita consultar el libro junto al perro o llevarlo en una mochila. Con 112 páginas, resulta manejable para una lectura directa sin necesidad de edición digital ni audio.",
+      "texto": "El entrenamiento canino no es magia, es arte: Aprende a comunicarte de manera efectiva con tu perro, de Arturo Cruz Lopez, sale en tapa blanda con Biblioteca de Pelos Editorial. Son 112 páginas en castellano, publicadas el 12 de diciembre de 2026. No hay otro formato disponible además de esa tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro que tu perro quiere que leas: Una guía para conocer, entender y respetar a tu compañero canino (Estilo de vida) comparte el perro como centro, con conocer y respetar como ejes. Aquí el acento cae en el entrenamiento y la comunicación efectiva.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425366154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63d313c22a0fc7f7",
-  "origen": "gemini-web"
+  "fuente_hash": "3ea3b6e541114e88",
+  "origen": "meta-web"
 }

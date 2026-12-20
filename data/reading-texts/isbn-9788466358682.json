@@ -4,20 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance que aceptan una novela de 432 páginas centrada en Lydia, como indica el título. No encaja con quien busque una historia breve o un romance juvenil de pocas páginas.",
+      "texto": "Dos vidas para Lydia (Best Seller | Ficción) sitúa a Josie Silver en romance y narrativa contemporánea. Penguin Bolsillo lo publicó el 2022-05-12 en castellano, con Lydia nombrada en el título. 432 páginas dan a esa doble vida una extensión de novela larga.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en libro de bolsillo hace más llevaderas sus 432 páginas para leer en trayectos. Es la opción cómoda si se va a mover mucho; para dejarlo en casa, también ocupa menos que un tomo rígido.",
+      "texto": "9788466358682 identifica el libro de bolsillo de Penguin Bolsillo para Dos vidas para Lydia, recogido como tapa blanda. Josie Silver suma 432 páginas en castellano en la colección Best Seller | Ficción. Kindle y audiolibro no figuran entre sus formatos.",
       "evidencias": [
+        "isbn13",
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A dos metros de ti (Best Seller | Ficción), de Rachael Lippincott, comparte colección Best Seller | Ficción con Dos vidas para Lydia. Josie Silver centra el título en Lydia y sus dos vidas, frente a la distancia de A dos metros de ti (Best Seller | Ficción).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387871673"
       ]
     }
   ],

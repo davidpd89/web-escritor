@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta su propuesta a familias que buscan un primer contacto visual, coherente con la indicación A PARTIR DE 0 AÑOS del título. Queda lejos de quienes buscan una historia extensa o un texto denso.",
+      "texto": "Los bebés de 0 a 3 años pueden explorar ¡Explora, bebé! Mira, mira, de Rebecca Weerasekera, mediante estímulos visuales y táctiles. Sus colores llamativos, el espejo y las piezas móviles permiten participar activamente en las primeras experiencias sensoriales y trabajar la atención.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Observar contrastes de colores, explorar diferentes texturas y mover mecanismos sencillos son las actividades de ¡Explora, bebé! Mira, mira. El espejo permite que el bebé contemple su propia imagen, mientras que las piezas manipulables ejercitan la coordinación de los dedos y la exploración táctil.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 14 páginas en tapa dura, esta edición en castellano de Editorial Bruño ofrece una estructura breve y firme para hojear junto a un adulto sin que el papel se doble al primer uso. El ISBN 9788469646632 está previsto para publicarse el 21 de enero de 2027, un dato útil si se compra como detalle de nacimiento o para inaugurar una estantería. No ofrece alternativas en tapa blanda, ebook ni audio en el catálogo.",
+      "texto": "Las 14 páginas de ¡Explora, bebé! Mira, mira están encuadernadas en tapa dura por Editorial Bruño. El libro de Rebecca Weerasekera se publica en castellano dentro de IMAGINARIOS (PRIMEROS DICCIONARIOS VISUALES) e incluye recursos sensoriales como texturas, mecanismos y un espejo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
+        "autores",
         "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se emparenta directamente con ¡Explora, bebé! Toca, toca (Castellano - A PARTIR DE 0 AÑOS - IMAGINARIOS (PRIMEROS DICCIONARIOS VISUALES) - Mis primeros...), de Rebecca Weerasekera, por compartir colección y franja de inicio. Difiere en el foco sensorial inmediato, centrado aquí en mirar antes que en tocar.",
+      "texto": "¡Explora, bebé! Toca, toca (Castellano - A PARTIR DE 0 AÑOS - IMAGINARIOS (PRIMEROS DICCIONARIOS VISUALES) - Mis primeros...) es el título afín más directo a ¡Explora, bebé! Mira, mira. Rebecca Weerasekera firma ambos imaginarios para la primera infancia; Toca, toca destaca el contacto físico en su título y Mira, mira remite a la observación, aunque ambos incorporan experiencias visuales y táctiles.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788469646625"
@@ -37,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26a1d1af7973270c",
-  "origen": "gemini-web"
+  "fuente_hash": "a79ee9285e647c64",
+  "origen": "copilot-web"
 }

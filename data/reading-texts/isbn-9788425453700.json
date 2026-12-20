@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788425453700",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Danièle Flaumenbaum centra Mujer deseada, mujer deseante: Las mujeres construyen su sexualidad (fuera de colección) en la sexualidad femenina, en 208 páginas para público adulto. Quien busque ficción o una lectura para niños debe orientarse a otro título.",
+      "texto": "Danièle Flaumenbaum escribe Mujer deseada, mujer deseante: Las mujeres construyen su sexualidad (fuera de colección). Quien busca psicología sobre cómo las mujeres construyen su sexualidad tiene aquí 208 páginas de Herder Editorial.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Herder Editorial lo presenta en tapa blanda, práctica para anotar 208 páginas y releer pasajes. Kindle y audiolibro no aparecen entre los formatos disponibles.",
+      "texto": "208 páginas en tapa blanda, fuera de colección, componen Mujer deseada, mujer deseante: Las mujeres construyen su sexualidad (fuera de colección), de Danièle Flaumenbaum, en Herder Editorial. Su fecha de publicación es 2026-02-09 y la edición es en castellano. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amar sin perdernos / Loving Without Losing Ourselves plantea amar sin perderse, también en su título en inglés. Mujer deseada, mujer deseante: Las mujeres construyen su sexualidad (fuera de colección) se diferencia por contraponer mujer deseada y mujer deseante.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073872584"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bac6fb929d70ea6a",
+  "fuente_hash": "715949acd605dfb5",
   "origen": "meta-web"
 }

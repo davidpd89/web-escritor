@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela breve en castellano de Carmen López, de 112 páginas, para una lectura concentrada en pocos ratos. No encaja con quien busque una novela larga o una trama desarrollada con mucho despliegue de personajes y escenarios.",
+      "texto": "Con 112 páginas de narrativa contemporánea, Cada mes de mayo: 222 (Narrativa) presenta una extensión breve dentro del catálogo. Carmen López firma esta entrega fechada el 2026-10-15, identificada con el número 222 en su título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "categorias",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, así que la elección es entre llevarlo como libro físico o no leerlo en otros soportes. Sus 112 páginas lo hacen manejable para llevar en el bolso y leer en trayectos cortos. También funciona como ejemplar para prestar o regalar sin pensar en dispositivos.",
+      "texto": "Editado como Tapa blanda · Loto Azul, Cada mes de mayo: 222 (Narrativa) cuenta con 112 páginas y una única modalidad en el catálogo. Editorial Loto Azul publica esta edición en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Las chicas del Norte, de Keyi Sheng, Cada mes de mayo: 222 (Narrativa) coincide en la etiqueta de narrativa contemporánea y reúne 112 páginas. Respecto a Cien cuyes (Premio Alfaguara de novela 2023) (Hispánica), de Gustavo Rodríguez, el título de Carmen López carece de esa mención en su cabecera y mantiene una extensión corta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399130812",
+        "isbn-9788420465630"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cc9948d86144fad3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

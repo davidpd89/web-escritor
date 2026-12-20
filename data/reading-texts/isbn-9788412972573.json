@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados también en las biografías y las memorias. Su extensión de 151 páginas responde a quienes prefieren obras relativamente breves frente a novelas de largo recorrido.",
+      "texto": "Juan Salazar Larraz firma Admirados Soñadores, incluido en biografías y memorias y en narrativa contemporánea. Esa doble adscripción marca una lectura entre relato contemporáneo y memoria, en 151 páginas.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 151 páginas, la edición en tapa blanda ofrece una extensión manejable para llevar el libro fuera de casa. También permite reservar espacio en los márgenes para anotaciones durante la lectura.",
+      "texto": "Juan Salazar Larraz queda en Letras de Almagre con 151 páginas en tapa blanda y en castellano. Admirados Soñadores, clasificado en narrativa contemporánea y también vinculado a biografías y memorias, no tiene edición en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colores de mis memorias (Las estaciones de los McKee), de Joaquín Renero, comparte el terreno de las memorias que también rodea a Admirados Soñadores. El libro de Juan Salazar Larraz se presenta además como narrativa contemporánea, sin serie indicada en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409940707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a849340af64dec1c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

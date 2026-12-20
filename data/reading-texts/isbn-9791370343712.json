@@ -4,32 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que empiezan a reconocer letras y disfrutan de los juegos cortos de Letras (80 juegos). No encaja con quien busca un cuento ilustrado, porque son 40 páginas en tapa blanda de Susaeta Ediciones centradas en actividades.",
+      "texto": "Letras (80 juegos) no presenta el abecedario en un álbum, sino que lo practica con 80 juegos en 40 páginas. Conviene a quien ya reconoce algunas letras y necesita ejercitarlas con actividades variadas. La cantidad de juegos marca la diferencia frente a un primer libro de letras para solo mirar y nombrar.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Letras (80 juegos) se usa como cuaderno de pasatiempos con 80 propuestas para completar, unir y rodear letras. Se trabaja con lápiz directamente sobre sus 40 páginas, avanzando de una en una y volviendo a las que más gustan.",
+      "texto": "Completar juegos por tandas es el modo de uso de Letras: 80 actividades repartidas en 40 páginas permiten hacer unas pocas y retomar después. Cada juego vuelve sobre las letras con una tarea distinta, así que el avance se mide en actividades terminadas. Al cerrar el cuaderno, quedan juegos pendientes para otra sesión sin repetir los ya hechos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Susaeta Ediciones, las 40 páginas pesan poco y se abren bien sobre la mesa. El acabado facilita escribir, borrar y transportarlo en la mochila del cole sin añadir volumen.",
+      "texto": "80 juegos en 40 páginas se publican en tapa blanda, la única opción de Susaeta Ediciones para Letras, con fecha del 2026-05-18. Es una edición en castellano pensada como cuaderno de actividades, no como libro de cartón. No figura en tapa dura ni en digital, así que el trabajo con las letras se hace sobre estas páginas flexibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Números (80 juegos) repite estructura y cantidad de juegos, pero trabaja números en vez de letras. Brillo en el bosque (Color y brillo en la oscuridad) cambia los juegos por colorear el bosque.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343705",
+        "isbn-9788410843264"
       ]
     }
   ],

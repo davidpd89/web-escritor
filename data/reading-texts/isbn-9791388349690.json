@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791388349690",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita manuales y formación sobre tecnificación agrícola y adopción tecnológica en Maneadero y San Quintín. No encaja con quien busca narrativa o un ensayo general sin enfoque técnico y con otro idioma distinto al español.",
+      "texto": "Los valles de Maneadero y San Quintín centran el enfoque de Tecnificación agrícola en regiones exportadoras: adopción tecnológica en los valles de Maneadero y San Quintín, obra de Óscar Mendez García y Lizzette Velasco Aulcy. Resulta útil para estudiantes o profesionales que revisan casos de adopción tecnológica en agricultura de exportación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda, con 142 páginas, en edición de Liberlibro.com A.c. Ese volumen breve en papel permite consultar en campo y marcar pasajes sobre adopción tecnológica en los valles de Maneadero y San Quintín.",
+      "texto": "Tapa blanda es la única edición recogida para Tecnificación agrícola en regiones exportadoras: adopción tecnológica en los valles de Maneadero y San Quintín. Liberlibro.com A.c. publica este volumen de 142 páginas en castellano con fecha 2026-11-09.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Planeación y desarrollo de centros de distribución: Enfoque integral, de Francisco Javier Torres Barajas y coautores se acerca al volumen de Óscar Mendez García y Lizzette Velasco Aulcy por su orientación operativa y logística. Frente a esa obra centrada en cadenas de suministro, aquí el foco recae en la adopción tecnológica de los valles de Maneadero y San Quintín.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388349522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c555f3fef00d0724",
-  "origen": "meta-web"
+  "fuente_hash": "61f5bc020846fbe9",
+  "origen": "gemini-web"
 }

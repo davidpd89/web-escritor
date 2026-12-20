@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788419779045",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en conectar la fe cristiana con el trabajo y la actividad cotidiana de una iglesia. FE Y TRABAJO: Cómo movilizar a tu iglesia para transformar la vida cotidiana, de Missy Wallace y Lauren Gill, se centra en la dimensión práctica y comunitaria de la religión. No responde a quien busca una novela religiosa o una lectura de ficción.",
+      "texto": "Missy Wallace y Lauren Gill plantean cómo movilizar a una iglesia para transformar la vida cotidiana desde la relación entre fe y trabajo. El planteamiento se dirige a comunidades eclesiales que quieren conectar ambos ámbitos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "FE Y TRABAJO: Cómo movilizar a tu iglesia para transformar la vida cotidiana está disponible en tapa blanda, en una edición de Clie. Sus 288 páginas reúnen en un volumen impreso el contenido dedicado a relacionar la fe, el trabajo y la actividad de la iglesia. Este formato permite consultar y retomar apartados durante una lectura individual o compartida.",
+      "texto": "Clie reúne las 288 páginas de Missy Wallace y Lauren Gill en tapa blanda. Esa es la única opción recogida entre los formatos disponibles para FE Y TRABAJO: Cómo movilizar a tu iglesia para transformar la vida cotidiana.",
       "evidencias": [
-        "titulo",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2050: Perspectivas para la Iglesia también mira hacia la iglesia, pero lo hace desde una perspectiva fechada en 2050. Missy Wallace y Lauren Gill se centran en movilizarla en relación con el trabajo y la vida cotidiana.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f63771e3e28646ca",
-  "origen": "copilot-web"
+  "fuente_hash": "5b911f0556081f3c",
+  "origen": "meta-web"
 }

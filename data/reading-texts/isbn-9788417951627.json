@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la escritura epistolar y en la reflexión sobre la poesía a partir del título Cartas a un joven poeta. No encaja con quien busca una novela o un poemario extenso, porque la edición de R.M. Rilke reúne 88 páginas.",
+      "texto": "Cartas a un joven poeta pone a R.M. Rilke a escribir a un poeta joven, en un intercambio epistolar clasificado como ensayo y también vinculado a biografías y memorias. Interesa a quien busca consejo sobre escribir poesía en cartas, no un poemario de R.M. Rilke.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 88 páginas forman un volumen breve para leer de una sentada o llevar encima. En Kindle, el mismo texto se puede llevar en el móvil o en un lector electrónico sin cargar con el ejemplar de Editorial Alfabeto.",
+      "texto": "88 páginas separan poco entre la rústica de Editorial Alfabeto y su Kindle, ambos en castellano desde el 2026-03-11. La extensión breve hace que la elección sea de soporte, no de contenido recortado.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas a un joven poeta (Serie Great Ideas), de Rainer Maria Rilke, es la misma obra en otra serie, útil para comparar ediciones. Cartas semitas (SIN COLECCION), de Sergio Dominguez-jaen, comparte la forma de cartas, pero su título no lo vincula a un joven poeta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430629190",
+        "isbn-9788412699357"
       ]
     }
   ],

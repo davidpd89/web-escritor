@@ -1,40 +1,43 @@
 {
   "id": "isbn-9791388535222",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro encaja con profesionales de la enseñanza y lectores interesados en la digitalización del ámbito educativo. Su atención específica a la educación secundaria lo distingue de los manuales de informática general y de los materiales curriculares destinados al alumnado.",
+      "texto": "Digitalización en educación secundaria delimita nivel y tema desde el título, sin abrirse a otros cursos. Aurelio Teruel Alamán y Víctor Borrego Fita firman el trabajo en Palmito Books. Sus 104 páginas lo hacen más extenso que otros volúmenes breves de los mismos autores.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 104 páginas en tapa blanda permiten llevar el volumen junto con otros materiales de formación sin ocupar demasiado espacio. El formato físico facilita la consulta de pasajes previamente señalados y la incorporación de notas manuscritas.",
+      "texto": "104 páginas en tapa blanda componen Digitalización en educación secundaria, de Palmito Books. La edición en castellano lleva fecha editorial 2026-11-03. Kindle queda fuera de los formatos disponibles para este título.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las metodologías innovadoras en educación comparte autoría con este libro, pero aborda los métodos educativos desde una perspectiva temática más amplia. Gobernanza educativa para la innovación: modelos de gestión tecnológica y diseño de procesos en centros de enseñanza secundaria desplaza el foco hacia la organización de los centros, mientras este volumen se centra en la digitalización de la enseñanza secundaria.",
+      "texto": "Las metodologías innovadoras en educación comparte a Víctor Borrego Fita y Aurelio Teruel Alamán. Digitalización en educación secundaria se diferencia por centrarse en digitalización y en secundaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388535253",
         "isbn-9791388535246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d584046d583d602",
-  "origen": "chatgpt-web"
+  "fuente_hash": "230c6e94937197f1",
+  "origen": "meta-web"
 }

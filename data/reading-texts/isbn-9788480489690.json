@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca teatro breve en castellano y con interés por ciencia ficción y economía; Solarpunk: 223 (Teatroautor), de Ruth Rubio Fernández, tiene 112 páginas en edición de Fundación Sgae. No encaja con quien espera novela extensa o cómic, porque es un texto dramático en tapa blanda.",
+      "texto": "Solarpunk: 223 (Teatroautor), de Ruth Rubio Fernández, se presenta como una obra teatral vinculada a la ciencia ficción. Su pertenencia a Teatroautor la sitúa entre los textos dramáticos, mientras que el término solarpunk identifica su orientación temática dentro de la ficción especulativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 112 páginas en la edición de Fundación Sgae. Ese soporte permite subrayar y guardar el libreto en mesa de trabajo, sin alternativa en Kindle o audiolibro para llevar entero en el móvil.",
+      "texto": "Fundación Sgae edita Solarpunk: 223 (Teatroautor) en tapa blanda, con 112 páginas en castellano. El volumen de Ruth Rubio Fernández pertenece a la colección Teatroautor y está identificado con el ISBN 9788480489690.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "LA SUSTITUTA: Fernando cree que la IA le ha quitado su trabajo. La IA piensa que no (Economía y Empresa), de Sixto Arias y Óscar F. Rodríguez, permite comparar Solarpunk: 223 (Teatroautor) con otra obra que incorpora elementos tecnológicos. LA SUSTITUTA plantea un conflicto laboral entre Fernando y la IA, mientras que Ruth Rubio Fernández sitúa su texto teatral bajo el concepto solarpunk.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370205171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ab15e58204b3080c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

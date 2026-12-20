@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde los 10 años que empiezan el instituto y siguen la serie Instituto Bigg, como indica La Reina del Selfie: 4 (Instituto Bigg). No encaja con quien busca un libro ilustrado para primeras lecturas, porque es una novela de 264 páginas con trama escolar continuada.",
+      "texto": "A partir de los 10 años, el título lo identifica como el n.º 4 de la serie Instituto Bigg, con una trama situada en el inicio del instituto. Lisa Williamson plantea una entrega seriada pensada para lectores que se asoman a esa etapa escolar y a sus dinámicas cotidianas.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda de Carambuco Ediciones con 264 páginas. Ese formato resiste el uso diario en mochila y deja margen para subrayar, con un grosor manejable para llevar al colegio.",
+      "texto": "Carambuco Ediciones edita este volumen de 264 páginas en tapa blanda, con fecha de 2026-10-21 en castellano. El catálogo no registra edición en Kindle ni audiolibro para esta referencia.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Atrapados en una partida de ajedrez 2 - Una aventura fantástica para niños a partir de 9 años - Ideal para los apasionados del ajedrez y los juegos., de Arthur Perrier, cambia el tablero lúdico por el entorno del instituto que marca La Reina del Selfie: 4 (Instituto Bigg) | Cuarto título de la serie Instituto Bigg, una novela ideal para lectores a partir de 10 años que empiezan el instituto.. Con Ana de las tejas verdes: Novela Gráfica, de Mariah Marsden, Brenna Thummler, la diferencia es formal: aquí manda la novela en prosa frente a la viñeta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798189389320",
+        "isbn-9788417708672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "457f0e78fb5bd851",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

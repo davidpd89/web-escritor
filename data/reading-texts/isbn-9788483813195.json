@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Algo que hicimos juntos (¿Es posible?), de Jorge Tamames, encaja con quien lee ensayo y sigue temas de política y actualidad. Sus 136 páginas permiten una lectura concentrada en pocos días. No encaja con quien busca ficción o un manual práctico.",
+      "texto": "Algo que hicimos juntos, de Jorge Tamames, pertenece a la colección ¿Es posible? y se presenta como un ensayo de 136 páginas. Su título plantea una acción colectiva como punto de interés y la clasificación editorial lo sitúa dentro del ensayo, con vinculación a la política y la actualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda. Ese formato hace más llevaderas sus 136 páginas para leer en casa o fuera de ella. También resulta cómodo para subrayar y volver a pasajes concretos.",
+      "texto": "Las 136 páginas de Algo que hicimos juntos se publican en tapa blanda bajo el sello Lengua de Trapo. La edición de Jorge Tamames está escrita en castellano, pertenece a la colección ¿Es posible? y tiene fecha de publicación del 20 de mayo de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hacer mundo (¿Es posible?), de Carlos Corrochano, comparte colección con Algo que hicimos juntos, de Jorge Tamames. Los títulos plantean dos enfoques distintos de la acción colectiva: Hacer mundo pone el acento en la construcción, mientras que Algo que hicimos juntos remite a una experiencia compartida ya realizada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788483813072"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "32afd08f0a92e931",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

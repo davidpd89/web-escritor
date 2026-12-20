@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791370116033",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien consulta la Ley de Enjuiciamiento Civil en un texto legal básico de 448 páginas de S.L. Editorial Colex, con concordancias, modificaciones resaltadas e índice analítico. Sirve para estudio o trabajo procesal civil cuando hace falta localizar artículos concretos. Sus 448 páginas no encajan con quien busca una síntesis breve del proceso civil o una explicación divulgativa.",
+      "texto": "Enjuiciamiento Civil es la ley recogida por Colex en 448 páginas con encuadernación en espiral. Incluye concordancias, modificaciones resaltadas e índice analítico para su consulta.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Ley de Enjuiciamiento Civil es el texto que S.L. Editorial Colex presenta en 448 páginas, fechado el 2025-01-01. Concordancias, modificaciones resaltadas e índice analítico acompañan a la ley procesal civil dentro de texto legal basico. Ese aparato permite seguir un precepto, sus conexiones y sus cambios sin acudir a otro volumen.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda con encuadernación con espiral, según el título, para mantenerlo abierto al consultar. Es una opción de papel para trabajar con las 448 páginas sobre la mesa.",
+      "texto": "448 páginas en tapa blanda con encuadernación en espiral forman Ley de Enjuiciamiento Civil en Colex, ISBN 9791370116033. Es uno de los volúmenes gruesos de texto legal basico, fechado el 2025-01-01 y en castellano. La espiral facilita mantener abiertas sus páginas durante la consulta procesal.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Código civil (ENCUADERNACIÓN CON ESPIRAL): Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico), de S.L. Editorial Colex. Ambos usan espiral, pero este recoge enjuiciamiento civil.",
+      "texto": "Código civil (ENCUADERNACIÓN CON ESPIRAL): Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico) comparte espiral, concordancias e índice analítico. Ley de Enjuiciamiento Civil se diferencia porque regula el proceso civil, no el Código civil.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
@@ -35,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abfdf18f77ad4c1c",
+  "fuente_hash": "69d87ead735d724b",
   "origen": "meta-web"
 }

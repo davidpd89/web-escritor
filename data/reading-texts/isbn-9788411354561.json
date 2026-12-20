@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788411354561",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gestión de la calidad del servicio en el sector de la hostelería-COMT0009, de María Luisa Peláez Recio, encaja con quien necesita gestionar calidad de servicio en hostelería. No encaja con quien busca narrativa o guía de viaje, porque el texto pertenece a economía y empresa y manuales y formación.",
+      "texto": "COMT0009 identifica el manual de María Luisa Peláez Recio sobre calidad del servicio en hostelería. El foco es la gestión de esa calidad, no la cocina ni la comercialización turística.",
       "evidencias": [
         "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "COMT0009 se encuaderna en tapa blanda por Avanza Editorial, en 164 páginas de María Luisa Peláez Recio sobre calidad del servicio en hostelería. No se registra otra presentación para este manual de Economía y empresa y Manuales y formación.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
         "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Gestión de la calidad del servicio en el sector de la hostelería-COMT0009 está en tapa blanda, con 164 páginas en edición de tapa blanda. Ese tamaño manejable sirve para formación en hostelería, con esquemas de calidad de servicio a la vista y hueco para anotaciones en clase.",
+      "modulo": "lecturas_afines",
+      "texto": "Atención e información a los viajeros del autobús o autocar-TMVI0015 comparte autora y formato formativo, pero trata viajeros de autobús o autocar. Gestión de la calidad del servicio en el sector de la hostelería-COMT0009 permanece en la hostelería y su calidad de servicio.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411354608"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "680a76248bfcaa80",
+  "fuente_hash": "fac241a149e771b8",
   "origen": "meta-web"
 }

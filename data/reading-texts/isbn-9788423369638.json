@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Casi adultos (Áncora & Delfín) encaja con lectores que prefieren los relatos contemporáneos a las novelas extensas. Sus 216 páginas ofrecen una alternativa a quienes buscan lecturas que puedan repartir en distintas sesiones, frente a quienes prefieren seguir una única trama prolongada.",
+      "texto": "Casi adultos (Áncora & Delfín), de Gabriela González, reúne relatos en 216 páginas publicados por Ediciones Destino en castellano. El casi adultos del título marca una etapa intermedia como eje de los relatos. Su fecha editorial es el 29 de abril de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 216 páginas y permite alternar la lectura con anotaciones sobre el papel. El formato Kindle facilita retomar los relatos desde un dispositivo electrónico y ajustar el tamaño de la letra.",
+      "texto": "216 páginas en tapa blanda de Ediciones Destino o Kindle presenta Casi adultos (Áncora & Delfín), de Gabriela González. El impreso pertenece a Áncora & Delfín y la edición en castellano está fechada el 29 de abril de 2026. No consta audiolibro para estos relatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología de cuentos taiwaneses contemporáneos (Ediciones Especiales) es una antología taiwanesa, frente a los relatos de Gabriela González. Cuerpos de estaciones (Colección Voluta), de Jeannie Gabriela Baños Salazar, anuncia estaciones en su título y otra colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387745622",
+        "isbn-9789929724792"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d09765a578283795",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

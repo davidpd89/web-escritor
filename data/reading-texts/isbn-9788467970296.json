@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que cocinan y quieren recetas vinculadas a Harry Potter / animales fantasticos: El libro de cocina oficial del mundo magico: 1. Quien busque la novela o un cómic encontrará un libro de cocina de 224 páginas.",
+      "texto": "Sarah Walker, Elena P. Craig y Jody Ravenson firman Harry Potter / animales fantasticos: El libro de cocina oficial del mundo magico: 1. Quien cocina desde ese mundo magico tiene un recetario oficial de 224 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Norma Editorial lo publica en tapa dura, con 224 páginas. La cubierta rígida aguanta mejor el uso en cocina, el apoyo abierto mientras se sigue una receta y las consultas repetidas del libro de cocina oficial. Para llevarlo fuera o leerlo en pantalla no hay tapa blanda ni Kindle en los formatos disponibles.",
+      "texto": "Norma Editorial publica Harry Potter / animales fantasticos: El libro de cocina oficial del mundo magico: 1 en tapa dura. El volumen suma 224 páginas y no consta en tapa blanda.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro oficial de cocina de final Fantasy XIV online, de Victoria Rosenthal, coincide en libro oficial de cocina vinculado a un universo de ficción. Harry Potter / animales fantasticos: El libro de cocina oficial del mundo magico: 1 se ancla en cambio en ese mundo magico nombrado en el título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410031012"
       ]
     }
   ],

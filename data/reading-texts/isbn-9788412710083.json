@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Francisco Ferrer Lerín reúne presencias faunísticas en relatos de 208 páginas, para quien lee narrativa breve adulta. No encaja con quien prefiera una novela continua con un solo arco.",
+      "texto": "Francisco Ferrer Lerín reúne Metazoa: Presencias faunísticas (NARRATIVA) para lectores de relatos y narrativa contemporánea. La palabra faunísticas anuncia la presencia animal como hilo visible del libro.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Francisco Ferrer Lerín reúne relatos en 208 páginas de Metazoa: Presencias faunísticas (NARRATIVA), editado por Jekyll & Jill en tapa blanda. Ese tamaño permite leer una pieza suelta en un trayecto, marcar favoritas y llevarlo sin cargar demasiado; no hay Kindle entre los formatos disponibles para consultarlo en el móvil junto a otros libros.",
+      "texto": "208 páginas en tapa blanda componen Metazoa: Presencias faunísticas (NARRATIVA), publicado por Jekyll & Jill. Francisco Ferrer Lerín aparece en castellano con fecha 2026-02-23 en esa sola presentación, sin alternativa recogida en Kindle o audiolibro.",
       "evidencias": [
-        "autores",
-        "categorias",
         "numero_paginas",
+        "edicion",
         "titulo",
         "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Porque se domina el oleaje, de Francisco Ferrer Lerín, comparte autor con Metazoa: Presencias faunísticas (NARRATIVA). La diferencia está en el título: presencias faunísticas frente al oleaje, y en la extensión de 208 páginas de Metazoa: Presencias faunísticas (NARRATIVA).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399217872"
       ]
     }
   ],

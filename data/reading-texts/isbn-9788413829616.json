@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788413829616",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien estudia inmunología veterinaria en 514 páginas de Ian R. Tizard BVMS PhD ACVM (Hons) DSc (Hons) encuentra aquí su manual. Quien busca inmunología humana o lectura general de animales no.",
+      "texto": "Ian R. Tizard BVMS PhD ACVM (Hons) DSc (Hons) firma Inmunología veterinaria, un manual de 514 páginas. El calificativo veterinaria sitúa el contenido en el ámbito animal, no en pacientes humanos. Elsevier lo incluye en ciencia y lo publica en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "514 páginas en tapa blanda pesan para estudio en mesa. Kindle lleva Inmunología veterinaria en el móvil y evita cargar el volumen de Elsevier.",
+      "texto": "514 páginas en castellano componen Inmunología veterinaria en tapa blanda de Elsevier. Kindle consta también como formato disponible, sin tapa dura ni audiolibro para este volumen. El ISBN es 9788413829616 y la fecha editorial, el 15 de febrero de 2026.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo esencial en hematología e inmunología, de Priya Sriskandarajah, comparte la inmunología en el título. Se separa porque añade hematología y no lleva el calificativo veterinaria de Ian R. Tizard BVMS PhD ACVM (Hons) DSc (Hons).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370030230",
+        "isbn-9791370030223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dbd47c2a5f22056c",
+  "fuente_hash": "780ba939fea0ccc2",
   "origen": "meta-web"
 }

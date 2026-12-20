@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Buda. La historia que cambiará tu vida / Buddha. A Story of Enlightenment, de Deepak Chopra, encaja con lectores adultos interesados en la novela histórica, la filosofía y la autoayuda. No encaja con quien busque un ensayo breve ni con quien quiera un manual práctico, porque se trata de un relato de 402 páginas sobre Buda.",
+      "texto": "Buda. La historia que cambiará tu vida / Buddha. A Story of Enlightenment, de Deepak Chopra, presenta una historia centrada en Buda y la iluminación espiritual. La obra combina su clasificación como novela histórica con referencias editoriales a la filosofía y la autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 402 páginas, y conviene a quien lea el relato en sesiones continuadas. Solo figura ese formato, sin tapa dura, Kindle ni audiolibro.",
+      "texto": "PRH Grupo Editorial publica Buda. La historia que cambiará tu vida / Buddha. A Story of Enlightenment en tapa blanda, con 402 páginas. La edición de Deepak Chopra está escrita en castellano y se identifica con el ISBN 9798890987198.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El decimotercer discípulo: Una aventura espiritual que podría cambiar el mundo (Best Seller | No Ficción) comparte con Buda. La historia que cambiará tu vida / Buddha. A Story of Enlightenment la autoría de Deepak Chopra y el interés por la espiritualidad. El primero anuncia una aventura articulada alrededor de un discípulo, mientras que el segundo identifica expresamente a Buda y la iluminación como centro del relato.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788490704493"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "41912c183c9e5ce9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

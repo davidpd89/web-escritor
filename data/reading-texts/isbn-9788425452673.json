@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en psicología y salud mental, en especial ante un título como Deshacerse del padre (Salud Mental). Quien busque ficción o una lectura breve, de menos de 384 páginas, encontrará otro planteamiento.",
+      "texto": "Deshacerse del padre (Salud Mental), de Ramón Echevarría Pérez, cruza psicología y ensayo en Herder Editorial. Sus 384 páginas indican un tratamiento extenso de la figura del padre, dentro de la colección Salud Mental.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y suma 384 páginas. Conviene para leer y subrayar en papel, aunque ocupa más que un libro de bolsillo corto.",
+      "texto": "Herder Editorial publica Deshacerse del padre (Salud Mental) en tapa blanda, con 384 páginas. Para el libro de Ramón Echevarría Pérez no hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La salud mental deshumanizada: Más fármacos y menos vínculos (Psicopatología y Psicoterapia de las Psicosis), de Julio José Segarra Valls, comparte el interés por la salud mental. Deshacerse del padre (Salud Mental) se concentra en la figura del padre, frente a los fármacos y vínculos de aquel título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425452116"
       ]
     }
   ],

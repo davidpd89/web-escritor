@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788408311485",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien prepara una escapada a Sevilla y quiere una guía corta y portátil, no a quien busca novela o historia extensa de la ciudad. Sevilla de cerca 5 (Guías De cerca Lonely Planet), de Margot Molina, es de viajes y condensa la información en 160 páginas.",
+      "texto": "Sevilla es el destino de esta guía de viaje de Margot Molina, integrada en Guías De cerca Lonely Planet. Su enfoque urbano se dirige a lectores adultos que buscan conocer la ciudad mediante una publicación dedicada específicamente a ella; el título identifica esta entrega con el número 5.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, de Geoplaneta, con 160 páginas pensadas para llevar en mochila y abrir sobre la marcha. Ese formato facilita doblar esquinas, marcar rutas y usarla en la calle sin depender de batería.",
+      "texto": "Las 160 páginas de Sevilla de cerca 5 (Guías De cerca Lonely Planet) se presentan en tapa blanda. Geoplaneta publica esta edición en castellano, identificada con el ISBN 9788408311485, dentro de la colección de guías urbanas de Lonely Planet.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atenas de cerca 5 (Guías De cerca Lonely Planet) comparte con Sevilla de cerca 5 (Guías De cerca Lonely Planet) la colección, el enfoque urbano y el número de entrega indicado en el título. Alexis Averbuck dedica su guía a Atenas, mientras Margot Molina centra la suya en Sevilla, por lo que la diferencia principal para el lector es el destino.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408269502"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84542081bfd174d2",
-  "origen": "meta-web"
+  "fuente_hash": "e42f7d6d90102347",
+  "origen": "copilot-web"
 }

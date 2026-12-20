@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que busca una lectura breve sobre Halloween (Tradiciones), de Anna Canyelles Roca. Sus 24 páginas lo dejan fuera para quien espera una historia larga o una explicación extensa.",
+      "texto": "Anna Canyelles Roca trata Halloween dentro de Tradiciones para público infantil, según la clasificación editorial en infantil. Con 24 páginas, la lectura se concentra en esa celebración y no en una narración extensa sobre ella.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Halloween (Tradiciones), de Anna Canyelles Roca, viene solo en tapa blanda, así que la elección es de uso: leer sus 24 páginas de una sentada en casa o llevarlo ligero a clase. Al ser tan breve, el papel no pesa en la mochila y permite hojearlo hacia delante y atrás sin depender de una pantalla. Quien lo quiera para leer en el móvil tendrá que conformarse con el ejemplar impreso de La Galera.",
+      "texto": "Halloween (Tradiciones) se presenta en tapa blanda de La Galera, con solo 24 páginas de Anna Canyelles Roca. Esa brevedad marca la presentación infantil de la celebración, y no figura una edición más extensa ni otra encuadernación.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ratoncito Pérez: 67 (Tradiciones), de Anna Canyelles, comparte serie con Halloween (Tradiciones), pero cambia la tradición tratada. Anna Kadabra. Guía secreta de Halloween mantiene Halloween como tema, aunque lo presenta como guía secreta vinculada a Anna Kadabra.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788424637941",
+        "isbn-9788408325727"
       ]
     }
   ],

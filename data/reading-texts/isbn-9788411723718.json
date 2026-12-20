@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788411723718",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren aprender a leer la baraja petit lenormand con el método alemán, paso a paso y desde la práctica. Con sus 718 páginas, pide tiempo y constancia, no una consulta rápida. No encaja con quien busca una baraja para jugar o una introducción breve a la cartomancia.",
+      "texto": "Aprender a interpretar la baraja petit lenormand mediante el método alemán es el objetivo de La biblia de la baraja. Petit lenormand: Guía para aprender a leer la baraja petit lenormand - el método alemán (CARTOMANCIA Y TAROT). Odete Lopes Mazza presenta una obra de aprendizaje centrada en un sistema concreto de cartomancia, dentro de la colección CARTOMANCIA Y TAROT.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para consultarlo junto a la baraja mientras se practica cada tirada. Sus 718 páginas lo convierten en un manual de consulta para tener a mano en casa, más que en un libro para llevar encima. Sirve como ejemplar de trabajo para subrayar y volver a las combinaciones.",
+      "texto": "Las 718 páginas de La biblia de la baraja. Petit lenormand se presentan en tapa blanda. Ediciones Obelisco publica esta guía de Odete Lopes Mazza en castellano, con fecha del 19 de octubre de 2026 y el ISBN 9788411723718.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas y coronas + cartas: Tu Baraja de Tarot Romantasy Y Tu Libro Guía (Cartomancia y tarot), de Regina De Spada, comparte con La biblia de la baraja. Petit lenormand el propósito de acompañar el aprendizaje de la cartomancia. La primera combina una baraja de tarot de temática romantasy con su libro guía; Odete Lopes Mazza concentra su propuesta en la lectura de la baraja petit lenormand mediante el método alemán.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411723893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b504a487f36583e7",
-  "origen": "meta-web"
+  "fuente_hash": "e7a1794b85843a57",
+  "origen": "copilot-web"
 }

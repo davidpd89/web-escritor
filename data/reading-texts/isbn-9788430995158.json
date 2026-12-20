@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788430995158",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien prepara oposiciones o estudia Derecho y necesita el texto normativo de la Constitución Española en formato manejable. No encaja con quien busca narrativa o ensayo divulgativo, porque es un texto legal de 160 páginas.",
+      "texto": "El texto normativo de la Constitución Española centra esta obra de Vicente J. Valera Gómez de la Peña, pensada para consulta jurídica y formación. Su presencia en Manuales y formación y Derecho apunta a quien necesita el articulado en un formato compacto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 160 páginas, que permite subrayar artículos y llevarlo a clase o al despacho. La edición de Tecnos en ese formato está pensada para consulta repetida.",
+      "texto": "Con 160 páginas en tapa blanda, la referencia Tapa blanda · Tecnos es la única opción disponible para este texto normativo en castellano. El sello Tecnos fijó su publicación el 2026-10-01 bajo el ISBN 9788430995158, sin variantes en tapa dura, Kindle ni audiolibro. Quien busque cotejar artículos de la Constitución Española cuenta así con un único soporte físico de referencia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Martina mini. Las 1040 preguntas \"clave\" de la Constitución Española: Constitución Española (Derecho - Práctica Jurídica), de Vicente J. Valera Gómez de la Peña, este volumen prioriza el texto normativo frente al formato de test. Frente a Constitución Española. Los esquemas de Martina (Derecho - Práctica Jurídica), de Vicente Valera, no reorganiza la materia en cuadros esquemáticos sino que parte de la norma.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788430995271",
+        "isbn-9788430994229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03f9f38cbfc7e182",
-  "origen": "meta-web"
+  "fuente_hash": "f2ddb86d18856cd5",
+  "origen": "gemini-web"
 }

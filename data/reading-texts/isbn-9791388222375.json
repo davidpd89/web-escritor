@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles que siguen aventuras en cómic, con un robo de un poncho en el circo de San Poncho como asunto central. El título lo identifica como el n.º 4, así que quien prefiera empezar una serie por el principio puede tenerlo en cuenta.",
+      "texto": "Pau Clua sitúa el robo del poncho en el circo de San Poncho, y el título lo identifica como el n.º 4 de Chorigato. Es cómic infantil de aventuras y humor para quien ya sigue a Chorigato o entra por este caso del circo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura protege sus 144 páginas en lecturas repetidas, algo útil en un cómic infantil que se hojea a menudo. También se mantiene mejor al guardarlo junto a otros volúmenes de la serie.",
+      "texto": "Montena encuaderna en tapa dura las 144 páginas de Chorigato 4 - Robo del poncho en el circo de San Poncho, de Pau Clua. El cómic infantil en castellano, con fecha editorial 2027-03-11, no tiene versión Kindle ni tapa blanda entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Chorigato 3 - Secuestro de Kaka en las Siete Gataratas y a Chorigato 2 - Persecución en San Poncho y algo más, ambos de Pau Clua, por serie, autoría y escenario de San Poncho. Se diferencia de ellos en el caso que anuncia el título: aquí es el robo del poncho en el circo de San Poncho.",
+      "texto": "Chorigato 3 - Secuestro de Kaka en las Siete Gataratas, de Pau Clua, comparte serie, San Poncho como referencia y formato de aventura infantil. Este volumen cambia el conflicto: un robo del poncho en el circo de San Poncho.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387724962",
         "isbn-9791387724993"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc0d597cb1ffd19f",
+  "fuente_hash": "6e071cc98df64c6b",
   "origen": "meta-web"
 }

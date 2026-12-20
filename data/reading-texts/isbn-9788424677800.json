@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan del cómic y de historias breves, en 64 páginas de Carla Gracia Mercadé. Quien busque una novela solo de texto o una lectura para adultos encontrará otro tipo de propuesta.",
+      "texto": "Capibara protagoniza una historia infantil presentada como cómic o novela gráfica en Capibara y un día patas arriba, de Carla Gracia Mercadé. El título anuncia una jornada alterada para su protagonista, dentro de una propuesta de narración gráfica destinada al público infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Capibara y un día patas arriba, de Carla Gracia Mercadé, viene en tapa dura en la edición de La Galera, con 64 páginas. La cubierta rígida aguanta mejor aperturas repetidas, el paso de mano en mano y la colocación en una estantería infantil. Su extensión breve facilita terminarlo en una sentada y releerlo sin que el ejemplar se doble con facilidad.",
+      "texto": "Capibara y un día patas arriba tiene 64 páginas y se publica en tapa dura. La Galera presenta esta edición de Carla Gracia Mercadé en castellano el 15 de septiembre de 2026, con el ISBN 9788424677800.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "4 cobayas mutantes. La bestia de las profundidades (4 guinea pigs. The beast of the deep - Spanish Edition), de Artur Laperla, comparte el público infantil y el tono de aventura animal. Se diferencia en la autoría y en el animal protagonista que anuncia cada título.",
+      "texto": "4 cobayas mutantes. La bestia de las profundidades (4 guinea pigs. The beast of the deep), de Artur Laperla, comparte con Capibara y un día patas arriba la presencia de animales como protagonistas de una narración gráfica infantil. Artur Laperla introduce cobayas mutantes y una bestia de las profundidades, mientras que Carla Gracia Mercadé centra su obra en Capibara y en una jornada que el título describe como patas arriba.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788418279614"
@@ -40,5 +43,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "f746de9904aa0cbc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

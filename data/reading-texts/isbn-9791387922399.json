@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en Charles Darwin y en la observación de la naturaleza durante un viaje. No encaja con quien busque una novela juvenil de ficción, porque Nevaban mariposas (Ilustrados) se presenta desde la divulgación y el viaje.",
+      "texto": "Charles Darwin aparece como autor de Nevaban mariposas (Ilustrados), un volumen ilustrado de 96 páginas. Su encuadre entre biografías, divulgación científica y viajes lo orienta a quien busca a Darwin fuera de un tratado extenso.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 96 páginas se prestan a la lectura ilustrada en papel de la edición de Nórdica Libros. En Kindle se lleva entero en el móvil para leerlo fuera de casa.",
+      "texto": "Ilustrados forma parte del título y acompaña a una edición impresa en tapa blanda de 96 páginas. Nórdica Libros también registra Kindle para el ISBN 9791387922399, con fecha del 2026-05-04. Entre papel ilustrado y pantalla, la diferencia práctica está en cómo se ven esas ilustraciones.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "titulo"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El origen de las especies: con introducción de un catedrático de la University College de Londres, de Charles Darwin, comparte autor con Nevaban mariposas (Ilustrados). La diferencia está en el planteamiento: aquel nombra el origen de las especies; este se presenta como volumen ilustrado de 96 páginas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788491054047"
       ]
     }
   ],

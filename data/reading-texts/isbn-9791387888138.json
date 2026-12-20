@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791387888138",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara el acceso al ROAC 2026 en auditoría y necesita practicar con ejercicios resueltos. Ejercicios y soluciones, curso de formación de acceso al ROAC 2026: Auditoría, del Instituto de Censores Jurados de Cuentas de España, tiene 640 páginas; no encaja con quien busca lectura general de economía o una novela.",
+      "texto": "Quien prepara el acceso al ROAC 2026 en Auditoría encuentra aquí el volumen de ejercicios de esa materia. Lo firma Instituto de Censores Jurados de Cuentas de España, la misma entidad que lo edita.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Ejercicios y soluciones, curso de formación de acceso al ROAC 2026: Auditoría reúne práctica resuelta, según indica su título. Su uso es trabajar casos de Auditoría dentro de ese curso de formación.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa dura. Sus 640 páginas aguantan el uso intensivo de curso y el subrayado repetido, y queda estable abierto sobre escritorio para resolver supuestos.",
+      "texto": "640 páginas en tapa dura forman el único formato de esta edición de Instituto de Censores Jurados de Cuentas de España. No consta versión en tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ejercicios y soluciones, curso de formación de acceso al ROAC 2026: Contabilidad comparte curso, año y planteamiento de ejercicios con soluciones. Cambia la materia, Contabilidad frente a Auditoría, por lo que sirve para la otra parte de la preparación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387888145"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e13def99a3640b5",
+  "fuente_hash": "32d7f669e87e3e06",
   "origen": "meta-web"
 }

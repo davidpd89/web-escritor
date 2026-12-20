@@ -4,27 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ángel, de Carmen Suero Rodríguez, encaja con quien busca una lectura breve de narrativa contemporánea en castellano. Quien prefiera novelas largas o tramas de otro género no encontrará aquí lo que busca.",
+      "texto": "Ángel, firmada por Carmen Suero Rodríguez, se inscribe en Narrativa contemporánea con 174 páginas en castellano y publicación fechada el 2026-11-14. Encaja con quienes buscan un título breve de su autoría dentro de ese registro, con el ISBN 9791388449253 como referencia de ficha.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Ángel ofrece sus 174 páginas en edición de Avant Editorial, manejable para llevar y anotar. Al ser una edición de 174 páginas, facilita la lectura en una sentada y el préstamo.",
+      "texto": "Avant Editorial edita Ángel en castellano con 174 páginas, fecha del 2026-11-14 y ISBN 9791388449253, limitando el catálogo a tapa blanda. La ficha no incluye edición en Kindle, de modo que la elección queda circunscrita a esa encuadernación.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El catálogo aproxima Ángel a Basta con vivir (Áncora & Delfín), de Carmen Amoraga, y Cada mes de mayo: 222 (Narrativa), de Carmen López. Frente a esas fichas, la edición de Avant Editorial delimita su extensión en 174 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788423352876",
+        "isbn-9791388263729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c35b02d843fe6a98",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788409932917",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o ejerce logopedia y quiere una visión histórica de orígenes, paradigmas y límites de la disciplina. No encaja con quien busca novela o biografía ligera, porque consta de 498 páginas y la editorial la sitúa en manuales y formación.",
+      "texto": "Historia Universal y Crítica de la Logopedia: Orígenes, paradigmas, aportaciones y límites de una disciplina en evolución examina la trayectoria histórica, los paradigmas y los límites de esta disciplina. Marcelo José Rodríguez-Cruz plantea un recorrido formativo de 498 páginas pensado para quienes estudian o trabajan en torno a la logopedia. Su extensión y subtítulo apuntan a una revisión sistemática más que a una introducción breve.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda de Lógospaideia Ediciones, con 498 páginas. Ese volumen pide lectura con subrayado y mesa, no bolsillo, y pesa más que un libro de narrativa breve.",
+      "texto": "Lógospaideia Ediciones distribuye este volumen exclusivamente en Tapa blanda con 498 páginas. La ficha registra la publicación el 2026-10-22 en castellano bajo la mención Tapa blanda · Lógospaideia Ediciones.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "formato_edicion"
+        "fecha_publicacion",
+        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diseño Universal para la Motricidad (DUM): Una mirada ética para diseñar experiencias motrices inclusivas: 2 (Actium: Movimiento y Desarrollo), de Coral Elizondo Carmona, Olga Rodriguez Ferrán, Ingrid Lafuente i Fons comparte el enfoque aplicado sobre el desarrollo, pero se centra en la motricidad inclusiva. Guía de atención farmacéutica en dolor Agudo, de Alicia González Rodríguez, Verónica Hernández García, Daniel Reyes Estévez, Irene Jaraiz Magariños aborda un protocolo clínico concreto, lejos del balance histórico de Historia Universal y Crítica de la Logopedia: Orígenes, paradigmas, aportaciones y límites de una disciplina en evolución.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388376139",
+        "isbn-9788410312524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2751795ab8638db",
-  "origen": "meta-web"
+  "fuente_hash": "2c33f6004855e858",
+  "origen": "gemini-web"
 }

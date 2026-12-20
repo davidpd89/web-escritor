@@ -4,30 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novelas policiales que disfrutan reconstruyendo acontecimientos históricos a partir de pistas materiales. El asesinato, las venganzas y la codicia determinan el conflicto, por lo que se aleja de las lecturas centradas en relaciones sentimentales o situaciones cotidianas.",
+      "texto": "Roma, inspector ajeno al expediente, decide seguir la pista del crimen contra una mujer siria hallada muerta en casa. Eduardo Orive Rodríguez enlaza esa pesquisa con tres piezas extraviadas durante siglos.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una investigación criminal contemporánea con una dimensión de misterio histórico. Los objetos que relacionan a Tamorlán con Enrique III introducen una búsqueda en la que comprender el pasado resulta relevante para esclarecer un asesinato del presente.",
+      "texto": "Regalos atribuidos a Tamorlán para Enrique III orientan la búsqueda tras el homicidio contemporáneo. Codicia y venganzas atraviesan un secreto guardado más de seis siglos en El color invisible.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra en 190 páginas una investigación policial con conexiones históricas. Su extensión facilita llevar el volumen fuera de casa, mientras que el soporte impreso permite regresar a los pasajes donde aparecen los objetos y las pistas relacionadas con el crimen.",
+      "texto": "190 páginas en tapa blanda componen El color invisible, la novela de Eduardo Orive Rodríguez en Exlibric. El ISBN 9791388445248 identifica esa edición en castellano. Está fechada el 2026-09-07 y es la única presentación listada.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un largo invierno, de Colm Tóibín, parte de una desaparición tras una discusión en el Pirineo catalán. El color invisible arranca con un asesinato y sigue al inspector Roma hacia objetos de Tamorlán y Enrique III.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426434456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "63e2c12ddda1ae53",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

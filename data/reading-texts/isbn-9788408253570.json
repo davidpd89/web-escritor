@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de aventuras que ya conocen a Tadeo Jones 3. La maldición de la momia: Cuento. La Tabla esmeralda y quieren la versión cuento. No encaja con quien busca novela larga, porque son 80 páginas en formato infantil.",
+      "texto": "Tadeo Jones 3. La maldición de la momia se presenta como cuento vinculado a La Tabla esmeralda. Planeta Junior lo ubica en infantil y aventuras, con la momia como elemento central del título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 80 páginas en la edición de Planeta Junior. Ese volumen de Tadeo Jones 3. La maldición de la momia: Cuento. La Tabla esmeralda se lee de una sentada y se guarda fácil.",
+      "texto": "Planeta Junior editó Tadeo Jones 3. La maldición de la momia: Cuento. La Tabla esmeralda el 2022-07-13 en castellano y tapa blanda. Mediaset España Comunicación firma 80 páginas de un cuento clasificado en aventuras, infantil y juvenil y arte y diseño, una extensión breve frente a una novela de la misma entrega.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tadeo Jones 3. Primeros lectores comparte personaje y entrega con este cuento, pero su título lo orienta a primeros lectores. Tadeo Jones 3. La novela: Narrativa. La tabla esmeralda traslada la misma historia a formato de novela, frente a las 80 páginas de este cuento.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408253594",
+        "isbn-9788408253587"
       ]
     }
   ],

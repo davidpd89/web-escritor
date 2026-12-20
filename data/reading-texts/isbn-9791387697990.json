@@ -4,27 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta a lectores interesados en textos filosóficos y en el legado póstumo de Edmund Husserl entre 1908 y 1921. No encaja con quien busca una introducción divulgativa sin aparato conceptual ni una novela.",
+      "texto": "Estudiosos de Edmund Husserl pueden seguir aquí textos escritos entre 1908 y 1921 y procedentes de su legado póstumo. Son doce textos con seis anexos, reunidos para observar la génesis y el desarrollo de un núcleo decisivo de su filosofía, no una introducción general a su obra.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Doce textos y seis anexos componen Idealismo trascendental: Textos del legado póstumo (1908-1921): 31 (Post-visión). El conjunto permite seguir el desarrollo de ese núcleo entre 1908 y 1921.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda entre los formatos disponibles para Idealismo trascendental: Textos del legado póstumo (1908-1921): 31 (Post-visión). Sus 200 páginas en Sb Editorial facilitan el subrayado y la consulta de escritorio, sin alternativa digital ni audiolibro en el catálogo.",
+      "texto": "200 páginas en tapa blanda tiene el número 31 de Post-visión publicado por Sb Editorial el 2026-12-10. El volumen en castellano reúne doce textos y seis anexos de Edmund Husserl, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano) estudia a Kant desde Alejandro Llano Cifuentes. Aquí la materia son doce textos y seis anexos póstumos de Edmund Husserl.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431340995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf7015cdb2ee97d6",
-  "origen": "gemini-web"
+  "fuente_hash": "07772c428356eaf8",
+  "origen": "meta-web"
 }

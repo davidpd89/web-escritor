@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es una lectura infantil breve, con El gallo Valentín y la bufanda de Delia como centro del título. Sus 36 páginas encajan con sesiones cortas y no con quien busca un relato largo por capítulos.",
+      "texto": "El gallo Valentín y la bufanda de Delia presenta a Valentín y a Delia en la colección Chanquetes. Es un libro infantil breve, de Enzo Cartisano Cantó, con un animal y una bufanda como ejes.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Babidi-bú conviene para leer El gallo Valentín y la bufanda de Delia: 0 (Chanquetes) con niños que pasan las páginas, lo abren en el suelo o lo llevan de una habitación a otra. Con 36 páginas, es un álbum breve para leer de una sentada y volver a él varias veces sin que la cubierta se doble con facilidad. También funciona mejor como regalo infantil que un formato digital, porque se entrega, se envuelve y se guarda en la estantería.",
+      "texto": "36 páginas en tapa dura tiene El gallo Valentín y la bufanda de Delia: 0 (Chanquetes), de Enzo Cartisano Cantó. Babidi-bú lo publicó en castellano el 9 de marzo de 2026 dentro de Chanquetes. Los formatos disponibles recogen solo esa tapa dura de 36 páginas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Dónde está mi lápiz amarillo? (ALBUMES ILUSTRADOS) comparte el formato breve infantil, aunque gira en torno a un lápiz amarillo. El abuelo jovencito: 0 (Suricatos 10.0) se diferencia porque su protagonista anunciado es un abuelo.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388310355",
+        "isbn-9788426149725"
       ]
     }
   ],

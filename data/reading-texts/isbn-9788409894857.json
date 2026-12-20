@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A lo largo de 204 páginas, el título de Roberto Lamuño encaja con seguidores de la ciencia ficción que buscan una extensión manejable; no resulta adecuado para quien busque no ficción o manuales prácticos.",
+      "texto": "DEVALIA: Ha sido un largo viaje, de Roberto Lamuño, se presenta como una narración de ciencia ficción cuyo título sitúa un viaje en el centro de la propuesta. La referencia a DEVALIA identifica la obra, mientras que el subtítulo introduce la idea de un recorrido prolongado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda de Baliza Editorial ofrece un ejemplar físico ligero de 204 páginas fácil de transportar; Kindle resulta práctica para leer en el móvil o en viaje. No dispone de edición en audiolibro.",
+      "texto": "DEVALIA: Ha sido un largo viaje tiene una edición de 204 páginas en tapa blanda, publicada por Baliza Editorial. También figura en Kindle; la extensión de 204 páginas corresponde a la edición impresa en castellano.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El largo viaje a un pequeño planeta iracundo: La Peregrina 1 (Runas), de Becky Chambers, comparte con DEVALIA: Ha sido un largo viaje la referencia a un recorrido prolongado dentro de una propuesta de ciencia ficción. La obra de Becky Chambers identifica además un planeta y una primera entrega de La Peregrina, mientras que Roberto Lamuño utiliza DEVALIA como referencia principal de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "62b6ac3121e26f6f",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

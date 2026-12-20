@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue ensayos sobre lenguaje, tecnología y estética musical y quiere notas sobre cómo cambia la ciudad. Su enfoque de arte y diseño, con 352 páginas, pide lectura pausada. No encaja con quien busca relatos infantiles o novela de trama.",
+      "texto": "Eduardo Berti reúne apuntes sobre lenguaje, tecnología y estética en La música cambia, la ciudad tiembla. Quien busque música cruzada con ciudad encuentra esos dos polos en el título. Son 352 páginas de ensayo sobre arte.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, en edición de Gourmet Musical Ediciones con 352 páginas y fecha 2026-10-19. Las 352 páginas en tapa blanda permiten subrayar y volver atrás en los apuntes sobre lenguaje y estética, y el volumen se apoya bien en mesa de trabajo.",
+      "texto": "Gourmet Musical Ediciones lo publica en tapa blanda con 352 páginas. La fecha editorial es 2026-10-19 y el idioma es es. No constan tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Por qué escuchamos a Iggy Pop también pregunta por la escucha musical desde un nombre concreto. La música cambia, la ciudad tiembla amplía el foco a lenguaje, tecnología, estética y ciudad.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786316636249"
       ]
     }
   ],

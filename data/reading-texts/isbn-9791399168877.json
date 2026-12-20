@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano de la mano de Sonia Fides. No encaja con quien espera cómic, manual o lectura infantil, porque la obra está incluida en narrativa contemporánea.",
+      "texto": "Saber leer en el desierto es una obra de Narrativa contemporánea escrita por Sonia Fides y editada por Villa de Indianos. El volumen reúne 286 páginas en castellano y se apoya en el contraste que sugiere su título. Encaja con quienes leen ficción actual de extensión media sin apoyarse en datos ajenos a la obra.",
       "evidencias": [
         "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición de Villa de Indianos con 286 páginas. Ese formato ligero se lleva bien en bolso y aguanta la lectura seguida sin abrirse en dos tomos.",
+      "texto": "Villa de Indianos publica esta novela en Tapa blanda con 286 páginas, como única opción. La edición figura fechada el 2026-10-22 en castellano bajo el sello Tapa blanda · Villa de Indianos.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "formato_edicion"
+        "fecha_publicacion",
+        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fantasmas del desierto, de Diego Álamos Mekis coincide en la imagen del desierto como territorio simbólico, aunque su título apunta a un registro más espectral que el de Saber leer en el desierto. Sin saber de ti: Novela contemporánea y drama social sobre las heridas emocionales, el perdón y la sanación transgeneracional, de Sonia García Calvo comparte el terreno de la narrativa actual, pero explicita el drama social y familiar desde el subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409939954",
+        "isbn-9789569693533"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "32466b9269de10b0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

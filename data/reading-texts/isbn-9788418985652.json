@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y thriller que aceptan una novela de 294 páginas firmada por Juan Llopis y Yolanda Valdehita. Quien busque poesía o relatos breves, pese a otras menciones editoriales, debe fijarse en ese género principal.",
+      "texto": "Juan Llopis y Yolanda Valdehita firman Mariposas de sangre, vinculado a relatos y poesía. Con 294 páginas, reúne una extensión considerable para quien busca textos breves o poemas en un mismo volumen.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir entre tapa blanda y Kindle según el uso: papel para leer en casa y Kindle para llevar Mariposas de sangre en el móvil o en un lector. La extensión, 294 páginas, se presta a ambas opciones.",
+      "texto": "El Club de la Niebla ofrece Mariposas de sangre en tapa blanda y en Kindle. La versión impresa tiene 294 páginas, mientras que la digital permite leer el mismo título de Juan Llopis y Yolanda Valdehita en pantalla.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sangre y poesía: El manuscrito de Frida, de Jose Manuel Serrano Ramon, comparte la presencia de la sangre y la poesía en su planteamiento. Mariposas de sangre, en cambio, está firmado por Juan Llopis y Yolanda Valdehita y se asocia también a relatos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798656717144"
       ]
     }
   ],

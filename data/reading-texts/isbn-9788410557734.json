@@ -4,28 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil atraído por los dinosaurios y con quien lee en casa en sesiones cortas, porque El parque de los dinosaurios, de Ellen Philpott, tiene 32 páginas. Esa extensión permite terminarlo de una vez y repetirlo otro día. Quien busque un libro largo para lectura autónoma o mucha información seguida lo encontrará breve.",
+      "texto": "El parque de los dinosaurios, de Ellen Philpott, es una obra infantil cuyo título sitúa a los dinosaurios en un parque. Su planteamiento temático corresponde a lectores infantiles interesados en estos animales, dentro de una publicación de 32 páginas de Ediciones SM.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 32 páginas de Ellen Philpott resisten mejor el uso repetido propio de un libro infantil sobre dinosaurios. La cubierta rígida ayuda a abrirlo sobre una mesa, pasarlo de mano en mano y guardarlo de pie sin que se doble. Para regalar, conserva mejor el aspecto tras varias lecturas.",
+      "texto": "Las 32 páginas de El parque de los dinosaurios se publican en tapa dura. Ediciones SM presenta esta obra infantil de Ellen Philpott en castellano, con fecha del 15 de octubre de 2026 y el ISBN 9788410557734. El volumen se identifica por su temática de dinosaurios y su encuadernación rígida.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
         "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Busca y encuentra los dinosaurios, de Susaeta Ediciones, comparte con El parque de los dinosaurios el interés infantil por estos animales. El primero plantea una actividad de búsqueda entre numerosos dinosaurios y se presenta como libro de cartón; Ellen Philpott sitúa a los dinosaurios en un parque, dentro de una obra infantil publicada en tapa dura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791370346270",
+        "isbn-9791370343149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4c9a6133a6645a4e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

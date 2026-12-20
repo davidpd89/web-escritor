@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juvenil y fantasía marcan el terreno de Élite plateada (Romantasy), de Dani Francis, pensada para quienes buscan romance con componente fantástico. Quien prefiera ciencia ficción pura o prosa breve en formato de bolsillo puede notarlo menos afín. Publicada en castellano el 2026-09-03 por Tubolsillo, reúne 608 páginas.",
+      "texto": "Élite plateada (Romantasy), de Dani Francis, pertenece a la fantasía juvenil con componente romántico. La obra combina fantasía y romance bajo la denominación Romantasy, con Élite plateada como título central. Su clasificación editorial la sitúa también dentro de la novela juvenil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 608 páginas en tapa dura, la edición de Tubolsillo resiste bien la biblioteca y el uso repetido. Si el objetivo es regalar un volumen físico con presencia en estantería, este formato cumple sin depender de batería.",
+      "texto": "Tubolsillo presenta Élite plateada (Romantasy) en tapa dura, con 608 páginas. Esta edición en castellano de Dani Francis lleva el ISBN 9791387739478. El volumen está publicado bajo el sello Tubolsillo y conserva la denominación Romantasy en su título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Paloma caída: Élite plateada 2, de Dani Francis, es la comparación más directa con Élite plateada (Romantasy), porque ambos títulos comparten la identificación Élite plateada. La diferencia está en la numeración: el título de Paloma caída: Élite plateada 2 lo identifica como el n.º 2, mientras que Élite plateada (Romantasy) aparece bajo el nombre principal y la denominación Romantasy.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388108143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e556b5b90ba6572f",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

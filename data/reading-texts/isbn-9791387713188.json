@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta habitación imposible de comer: 18 (CAJA ALTA), de Nicol Hochholczerová, encaja con quien busca narrativa contemporánea breve y en castellano. Sus 144 páginas lo hacen abordable para lectores que prefieren textos concentrados. No encaja con quien busca una novela larga o una lectura de género con trama extensa.",
+      "texto": "Nicol Hochholczerová publica Esta habitación imposible de comer: 18 (CAJA ALTA) como narrativa contemporánea. El título lo identifica como el n.º 18 y sitúa una habitación imposible de comer en el centro.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Caja Baja. Sus 144 páginas lo hacen ligero de llevar y cómodo para leer de una sentada. Funciona bien como ejemplar para subrayar y releer sin depender de un dispositivo.",
+      "texto": "Nicol Hochholczerová condensa Esta habitación imposible de comer: 18 (CAJA ALTA) en 144 páginas. Caja Baja lo fecha el 2026-09-02 y lo presenta en castellano. Su formato listado se limita a tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ahora el viento es más oscuro, de Osiris Madera, y Consumida, de Alison Bechdel, figuran junto a Esta habitación imposible de comer: 18 (CAJA ALTA). Sus títulos nombran el viento y el estar consumida, frente a la habitación que anuncia Nicol Hochholczerová.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781105061615",
+        "isbn-9788419940865"
       ]
     }
   ],

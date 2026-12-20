@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y aventuras que buscan una novela extensa de Evelyn Clarke. Sus 448 páginas piden más tiempo que una lectura breve, así que no encaja con quien prefiera historias cortas o narrativa contemporánea sin intriga.",
+      "texto": "Evelyn Clarke firma El final se escribe solo (THRILLER Y MISTERIO), con el final como reclamo del título. Son 448 páginas de misterio y thriller.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la opción para leer en papel y prestar o regalar el ejemplar de 448 páginas. En Kindle, esa misma extensión se lleva en el móvil o el lector electrónico sin cargar el volumen físico.",
+      "texto": "Stefano Books lo publica en tapa blanda y en Kindle. La edición impresa citada de El final se escribe solo tiene 448 páginas.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El maestro de los enigmas: la caja del dragón (THRILLER Y MISTERIO), de Danielle Trussoni, comparte la referencia THRILLER Y MISTERIO. El final se escribe solo, de Evelyn Clarke, pone el acento en el final y no en una caja del dragón.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387595586"
       ]
     }
   ],

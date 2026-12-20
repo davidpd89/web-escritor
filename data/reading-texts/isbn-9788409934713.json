@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo a su tiempo encaja con lectores que buscan narrativa de ciencia ficción en castellano y prefieren libros de extensión intermedia. Sus 239 páginas ofrecen una lectura más próxima a ese género que a los intereses de quienes buscan narrativa estrictamente realista o divulgación científica.",
+      "texto": "Narrativa de ciencia ficción firmada por Maruja Roselló Moscardó, Todo a su tiempo se dirige a quienes prefieren una extensión media de 239 páginas. El sello de María Roselló Moscardó sitúa la obra dentro de ese marco temático sin desvíos hacia otras etiquetas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 239 páginas en papel, conservar el ejemplar en una colección personal o regalarlo. La edición Kindle facilita llevar Todo a su tiempo en un lector electrónico o en el móvil, ajustar el tamaño de letra y retomar la lectura durante los desplazamientos.",
+      "texto": "Kindle acompaña a la edición impresa de Todo a su tiempo como alternativa digital frente a los 239 páginas en tapa blanda. La ficha de María Roselló Moscardó registra ambos caminos en castellano desde el 12 de diciembre de 2026.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Blackout Europa, de José María Palazón Molina, Todo a su tiempo comparte el marco de la ciencia ficción en castellano. Se separa de esa propuesta por tener autora única, Maruja Roselló Moscardó, y una extensión cerrada de 239 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409741489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "43aa2f4ae66cf4c9",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

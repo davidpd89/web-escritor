@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maurice Hamilton presenta a Fernando Alonso dentro de Leyendas de la F1 en 176 páginas. Quien siga el motor desde edades tempranas tiene un protagonista claro; quien no se interese por la F1 encontrará un tema muy específico.",
+      "texto": "Fernando Alonso protagoniza esta entrega de Leyendas de la F1, firmada por Maurice Hamilton. El libro pertenece al ámbito de las biografías y memorias y también figura entre las publicaciones infantiles y juveniles. Su enfoque se centra en una figura concreta de la F1, dentro de una colección que incluye títulos dedicados a Lewis Hamilton y Max Verstappen.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 176 páginas en tapa blanda, el libro se puede llevar a clase o de viaje sin demasiado peso. Para regalo a un aficionado joven, el nombre de Fernando Alonso se reconoce en la cubierta.",
+      "texto": "Las 176 páginas de Leyendas de la F1. Fernando Alonso se publican en tapa blanda bajo el sello Editorial Base. La edición está escrita en castellano y lleva el ISBN 9788410043817. Es el formato recogido para este volumen de Maurice Hamilton, publicado el 31 de marzo de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Leyendas de la F1. Lewis Hamilton y Leyendas de la F1. Max Verstappen son las comparaciones más directas para Leyendas de la F1. Fernando Alonso. Los tres títulos pertenecen a Leyendas de la F1 y están firmados por Maurice Hamilton. Cambia la figura deportiva que ocupa el centro de cada libro: Lewis Hamilton, Max Verstappen o Fernando Alonso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410043831",
+        "isbn-9788410043824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f9e514d8a3cd31be",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791388586156",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se inicia en el uso de imágenes y drones para supervisión agrícola y busca el módulo AGAU42. No encaja con quien espera una guía de pilotaje recreativo, porque Supervisión agrícola mediante imágenes y drones-AGAU42 es un manual en castellano de 112 páginas centrado en agricultura.",
+      "texto": "AGAU42 pone imágenes y drones al servicio de supervisar cultivos, según el título de Elsa Rubio Duce. Lo busca quien se forma en supervisión agrícola con esas dos herramientas y quiere un manual específico de 112 páginas. Ediciones Playa Blanca lo publicó el 2026-10-15.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Supervisión agrícola mediante imágenes y drones-AGAU42 está en tapa blanda con 112 páginas, cómodo para consultar en aula y llevar al terreno. Al figurar solo tapa blanda entre los formatos disponibles, no hay alternativa Kindle o audiolibro para este título.",
+      "texto": "Ediciones Playa Blanca publica Supervisión agrícola mediante imágenes y drones-AGAU42 en tapa blanda de 112 páginas. La edición en castellano, de Elsa Rubio Duce, tiene fecha 2026-10-15. AGAU42 no tiene Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Monitorización agrícola e IOT-AGAU45 es el afín más próximo por vigilar el ámbito agrícola con tecnología, también de Elsa Rubio Duce. AGAU42 se apoya en imágenes y drones para supervisar; AGAU45 nombra IOT y monitorización en su título. Ambos son cursos codificados, pero cambia la herramienta central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388586330"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "863c2a36a521ddff",
+  "fuente_hash": "cd7a5c393bba8a19",
   "origen": "meta-web"
 }

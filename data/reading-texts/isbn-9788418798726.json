@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que siguen Unicornia y disfrutan de la fantasía y las aventuras. No encaja con quien busca una lectura para adultos ni un libro independiente, porque el título lo identifica como el n.º 2.",
+      "texto": "Una fiesta del revés centra Unicornia 2 - Una fiesta del revés: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia). Ana Punset lo dirige al público infantil dentro de Universo Unicornia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,11 +13,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Montena. Con 128 páginas y purpurina en la cubierta, es un volumen ligero para llevar y leer en ratos sueltos.",
+      "texto": "128 páginas en tapa blanda forman el volumen 2 publicado por Montena el 2022-07-07. La purpurina en la cubierta y el ISBN 9788418798726 identifican esta presentación en castellano, única disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unicornia 11 - Un regalo nevado: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) comparte Universo Unicornia y purpurina. Cambia el motivo, un regalo nevado frente a una fiesta del revés.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419975683"
       ]
     }
   ],

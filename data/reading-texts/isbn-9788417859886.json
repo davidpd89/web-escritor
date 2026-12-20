@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia militar centrada en los marines y tarawa en 1943, como indica el título. No encaja con quien prefiera historia general o ficción bélica, porque Operación galvanic. Los marines asaltan tarawa, 1943. (De la guerra) figura en historia.",
+      "texto": "Tarawa y 1943 delimitan el asunto de Operación galvanic. Los marines asaltan tarawa, 1943. (De la guerra). Rafael Rodrigo Fernández concentra el relato histórico en ese asalto, dentro de De la guerra.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace ligero Operación galvanic. Los marines asaltan tarawa, 1943. (De la guerra), de Rafael Rodrigo Fernández, para leer sus 156 páginas y consultar datos concretos. Al ser breve, se transporta bien y no exige el espacio de un volumen histórico grueso.",
+      "texto": "HRM Ediciones reúne 156 páginas en tapa blanda para Operación galvanic. Los marines asaltan tarawa, 1943. (De la guerra). No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Breve historia de la alquimia: El arte que unió química, magia y espíritu, de Luis Enrique Íñigo Fernández, recorre un tema de larga duración. Operación galvanic. Los marines asaltan tarawa, 1943. (De la guerra) se ciñe a una operación fechada en 1943.",
+      "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388395031"
       ]
     }
   ],

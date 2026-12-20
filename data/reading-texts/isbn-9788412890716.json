@@ -1,30 +1,32 @@
 {
   "id": "isbn-9788412890716",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien diseña juegos o quiere aprender a hacerlo, con el manual de Jess Schell y sus prismas. Quien busque jugar sin estudiar diseño encontrará 662 páginas de trabajo técnico.",
+      "texto": "Jess Schell plantea El arte de diseñar juegos como un libro de prismas, con 662 páginas. Su extensión lo sitúa como obra de consulta amplia sobre diseño de juegos, no como introducción breve.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para El arte de diseñar juegos: Un libro de prismas, de Jess Schell, con 662 páginas. Es un tomo de consulta frecuente para tener en la mesa de trabajo, abrir por apartados y volver a los prismas mientras se diseña. Llevarlo a diario resulta menos práctico por su extensión, y no se ofrece edición digital para consultarlo en pantalla.",
+      "texto": "Sugaar Editorial edita El arte de diseñar juegos: Un libro de prismas, de Jess Schell, en tapa blanda. La presentación en castellano, del 2024-08-01, alcanza 662 páginas. Esa extensión completa queda en el único formato disponible, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a El gen lúdico: Un recorrido personal y profesional por el diseño de juegos serios por compartir el diseño de juegos. Se diferencia porque aquí el enfoque es un libro de prismas de Jess Schell, no un recorrido personal y profesional.",
+      "texto": "El gen lúdico: Un recorrido personal y profesional por el diseño de juegos serios comparte el diseño de juegos, pero se anuncia como recorrido personal y profesional. El arte de diseñar juegos se presenta, en cambio, como un libro de prismas de Jess Schell.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -37,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51f7409a670b1b72",
+  "fuente_hash": "3a4c1cd1b4618f74",
   "origen": "meta-web"
 }

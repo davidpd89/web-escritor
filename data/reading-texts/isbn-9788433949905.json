@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Odisea (Argumentos), de Stephen Fry, encaja con quien busca una narración de aventuras en castellano. Con 416 páginas, pide lectura continuada y no funciona como libro de relatos breves ni como lectura infantil.",
+      "texto": "Odisea (Argumentos) se vincula a la tradición de las aventuras y al ámbito histórico. Stephen Fry firma esta obra publicada dentro de Argumentos, cuyo título remite directamente a la odisea como materia narrativa y cultural.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer en casa o llevarlo en la mochila. Sus 416 páginas lo hacen un volumen manejable para una lectura continuada, sin opciones de Kindle ni audiolibro en los datos de esta edición.",
+      "texto": "Las 416 páginas de Odisea (Argumentos) corresponden a una edición en tapa blanda publicada por Editorial Anagrama. El volumen de Stephen Fry está escrito en castellano y pertenece a Argumentos, una presentación editorial vinculada al ensayo y la historia. Esta edición, fechada el 17 de junio de 2026, reúne la obra completa en un único volumen impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Odisea comparte con Odisea (Argumentos) la referencia directa a la odisea y su tradición de aventuras. Homer figura como autor de La Odisea, mientras Stephen Fry firma Odisea (Argumentos), presentada dentro de una colección editorial vinculada también al ensayo y la historia. La comparación permite distinguir la obra atribuida a Homer de la propuesta de Stephen Fry.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789361905452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "252c129c46e20dfc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

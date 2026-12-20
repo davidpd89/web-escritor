@@ -1,29 +1,44 @@
 {
   "id": "isbn-9781300387237",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en religión y espiritualidad, con Fátima y el papa como ejes anunciados en el título. No encaja con quien busque ficción o un tema ajeno a ese ámbito.",
+      "texto": "Fátima, el papa y américa: La Batalla Decisiva plantea su tema desde el título: Fátima, el papa y américa. Joao Machado lo desarrolla en 109 páginas, una extensión breve para quien busca ese asunto religioso concreto.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fátima, el papa y américa: La Batalla Decisiva, de Joao Machado, se ofrece solo en tapa blanda en la edición de Lulu.com. Sus 109 páginas forman un volumen breve y ligero, cómodo para subrayar, llevar en una bolsa y leer en pocas sesiones. Si se prefiere pantalla o escucha, este título no presenta esa alternativa entre sus formatos.",
+      "texto": "Joao Machado aparece en Lulu.com con Fátima, el papa y américa: La Batalla Decisiva, publicado el 2025-04-06. Son 109 páginas en castellano bajo el ISBN 9781300387237. La única presentación registrada es la tapa blanda, sin Kindle ni audiolibro asociados.",
       "evidencias": [
-        "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El caso sor Patrocinio: Una feroz batalla entre la luz y la oscuridad (No ficción), de Juan Valderrama, también anuncia una batalla en su subtítulo. Aquí el foco nombrado es Fátima y el papa, mientras que allí es sor Patrocinio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466684439"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1e8b36fc5650444",
+  "fuente_hash": "3dc04740a7e35637",
   "origen": "meta-web"
 }

@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un manual de salud en castellano centrado en hábitos, con 256 páginas firmadas por Dr. Abraham de la Rosa. No encaja con quien quiere novela o un texto breve de consulta rápida, porque la editorial lo incluye en salud, ciencia dentro de Nutrición y bienestar.",
+      "texto": "Dr. Abraham de la Rosa organiza su propuesta en diez mandamientos para vivir más y enfermarse menos. El planteamiento se inscribe en nutrición y bienestar a lo largo de 256 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda en Bienêtre Editorial, con 256 páginas. Ese soporte permite tenerlo a mano para consultar y anotar, sin depender de batería, y se transporta sin volumen excesivo.",
+      "texto": "Bienêtre Editorial publica Los Diez Mandamientos Para Vivir Más y Enfermarse Menos en tapa blanda. La edición en castellano tiene 256 páginas y no suma formato digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "formato_edicion",
+        "idioma",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Activa tus mitocondrias: El secreto para una vida más longeva, de Antonio Valenzuela, comparte la longevidad como meta y la vincula a las mitocondrias. Alto en mitos: Sobre medicina y alimentación se orienta a derribar creencias, frente a la estructura de diez mandamientos de Dr. Abraham de la Rosa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788413442747",
+        "isbn-9788425367564"
       ]
     }
   ],

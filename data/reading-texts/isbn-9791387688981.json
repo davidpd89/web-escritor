@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tesoro de los saberes olvidados: 160 (Biblioteca de Ensayo / Serie mayor), de Jacqueline de Romilly, encaja con lectores de ensayo que disfrutan de la reflexión sobre el saber. Sus 200 páginas permiten una lectura completa sin una extensión excesiva. Quien busque ficción o un manual práctico encontrará otra propuesta.",
+      "texto": "Jacqueline de Romilly reflexiona en El tesoro de los saberes olvidados: 160 (Biblioteca de Ensayo / Serie mayor) sobre saberes que el título califica de olvidados. Ediciones Siruela lo destina a lectores adultos de ensayo, en 200 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 200 páginas se llevan con facilidad y se prestan a la lectura por partes. Es la única opción entre los formatos disponibles para esta edición de Ediciones Siruela. Sirve para leer en casa y fuera de ella.",
+      "texto": "Ediciones Siruela mantiene El tesoro de los saberes olvidados: 160 (Biblioteca de Ensayo / Serie mayor) en tapa blanda. No hay Kindle ni audiolibro entre los formatos disponibles para sus 200 páginas.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El infinito en un junco: La invención de los libros en el mundo antiguo: 105 (Biblioteca de Ensayo / Serie mayor), de Irene Vallejo, comparte colección y mira al mundo antiguo, pero se centra en los libros. Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin, estrecha el asunto a la alquimia.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032585",
+        "isbn-9788417860790"
       ]
     }
   ],

@@ -4,33 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a investigadores y lectores interesados en la documentación municipal y la historia medieval de Vitoria. Su carácter documental lo distancia de las lecturas destinadas a quienes buscan una introducción general a la historia.",
+      "texto": "Vitoria en 1428 es el objeto de estas actas municipales editadas por José Antonio Munita Loinaz y otros autores. Interesa a quien trabaja fuentes concejiles dentro de Inéditos de Historia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El volumen aborda la historia municipal de Vitoria a través de las actas correspondientes a 1428. Su enfoque documental permite acercarse al funcionamiento del concejo medieval mediante registros de la propia institución.",
+      "texto": "Vitoria en 1428 se estudia a través de sus Libros de Cámara del Concejo y de las actas municipales de ese año. José Antonio Munita Loinaz, Agurtzane Paz Moro, Ismael García Gómez, José Rodríguez Fernández y Ana Galdós Monfort firman el número 15 de Inéditos de Historia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 490 páginas y está orientada a la consulta en papel. El formato físico permite colocar marcadores entre las actas y mantener localizados distintos pasajes durante el estudio.",
+      "texto": "490 páginas en tapa blanda publica Universidad del País Vasco, con ISBN 9788413195520 y fecha 2023-06-12. Esa presentación en castellano es la única registrada para las actas municipales de Vitoria de 1428.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "«Libros de Cámara del Concejo». Actas municipales de Vitoria (1479-1480): 16 (Inéditos de Historia) continúa la serie con años posteriores. Este volumen se diferencia por recoger 1428 y llevar el número 15.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788490827208",
+        "isbn-9788413197845"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "abc964085e992622",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

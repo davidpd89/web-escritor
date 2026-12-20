@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómics de ciencia ficción interesados en seguir colecciones numeradas y conocer los acontecimientos previos a un conflicto. Su planteamiento como preludio se ajusta menos a quienes buscan una historia completamente independiente.",
+      "texto": "El título lo identifica como el n.º 03 de Marvel premiere. Destino de x, pensado para lectores de La Patrulla-X que siguen la etapa de Gerry Duggan junto a Javier Pina, Pepe Larraz, Matteo Lolli y Kris Anka. Sirve de puente previo al evento Judgment Day dentro de Panini Marvel.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La expedición de las integrantes de La Patrulla-X avanza hacia Mundojuego, un destino cósmico de calor extremo. Compila X-Men 10-12, extras de FCBD 2022 Judgment Day y contenidos de X-Men: Hellfire Gala.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en formato bunko reúne 168 páginas en castellano. La combinación de una extensión moderada y una cubierta flexible facilita transportar el volumen y alternar su lectura con otras entregas de la colección.",
+      "texto": "Panini Marvel edita Marvel premiere. Destino de x 03: preludio al dia del juicio en un único volumen de 168 páginas en tapa blanda (Bunko). La edición está en castellano y sale a la venta el 2026-12-17.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "edicion",
+        "numero_paginas",
         "idioma",
-        "titulo"
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Godzilla destruye el universo marvel y Hombre maravilla: luces, camara, accion la participación de Gerry Duggan. Frente a las historias centradas en los personajes que identifican esos títulos, este volumen se presenta como el preludio de un acontecimiento dentro de una colección numerada.",
+      "texto": "Gerry Duggan firma también Godzilla destruye el universo marvel y Hombre maravilla: luces, camara, accion, aunque el primero enfrenta a Godzilla contra el universo Marvel y el segundo sigue la miniserie de cinco números de Wonder Man. Aquí el foco recae en el elenco femenino de La Patrulla-X y en el preludio hacia Judgment Day.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3015765a2aaa6909",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bf98218da24ba263",
+  "origen": "gemini-web"
 }

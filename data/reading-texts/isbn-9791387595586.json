@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de los enigmas narrativos y de las historias que combinan misterio y aventura. Su orientación hacia el thriller responde a gustos distintos de los de quienes buscan una narración intimista o centrada exclusivamente en las relaciones sentimentales.",
+      "texto": "El maestro de los enigmas: la caja del dragón (THRILLER Y MISTERIO), de Danielle Trussoni, combina enigmas y una caja del dragón en el título. Quien busque thriller y misterio, con ese objeto concreto como centro anunciado, lo distingue de un thriller de serie numerada. Tiene 352 páginas y se clasifica también en Aventuras.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 352 páginas y permite señalar pasajes relacionados con los enigmas de la narración. Kindle ofrece una alternativa para leer durante desplazamientos, ajustar la tipografía y recuperar fragmentos mediante el buscador del dispositivo.",
+      "texto": "352 páginas en tapa blanda componen la edición de Stefano Books de El maestro de los enigmas: la caja del dragón, de Danielle Trussoni. Kindle consta como alternativa entre los formatos disponibles, sin audiolibro. La fecha de publicación es 2026-08-25 y el idioma, es.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cazadores de leyendas 1 - El Dragón de Sierra Morena: Tú decides la aventura (Jóvenes lectores) comparte la presencia de un dragón en el título. Cueste Lo Que Cueste: Spanish Translation of Whatever It Takes: 13 (La Serie de Thrillers de Danny Pearson) se identifica como thriller de serie, frente a la caja del dragón de Danielle Trussoni.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419688187",
+        "isbn-9781917616973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "43e475c432e6e933",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

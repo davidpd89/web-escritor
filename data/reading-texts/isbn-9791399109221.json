@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diego Angelino reúne sus cuentos completos para adultos que leen relatos y narrativa latinoamericana. Quien prefiera una sola novela larga encontrará piezas separadas en 160 páginas.",
+      "texto": "Cuentos completos (CRONICA LATINOAMERICANA) reúne narrativa breve de Diego Angelino en un volumen identificado con CRONICA LATINOAMERICANA. Su presentación como cuentos completos interesa a lectores adultos que buscan una recopilación de relatos de un mismo autor, en lugar de una novela continua.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos completos (CRONICA LATINOAMERICANA), de Diego Angelino, reúne 160 páginas en Eterna Cadencia. La tapa blanda, único formato disponible, permite leer un cuento, cerrar el libro y retomarlo sin peso excesivo; para escuchar relatos o llevarlos en el móvil no figuran audiolibro ni Kindle.",
+      "texto": "Las 160 páginas de Cuentos completos (CRONICA LATINOAMERICANA) se presentan en tapa blanda. Eterna Cadencia publicó esta edición de Diego Angelino en castellano el 25 de febrero de 2026, con los cuentos reunidos en un único volumen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos completos, de Roald Dahl, comparte con Cuentos completos (CRONICA LATINOAMERICANA) la presentación de relatos reunidos bajo el nombre de un solo autor. La diferencia identificable está en la autoría y la colección: Diego Angelino publica dentro de CRONICA LATINOAMERICANA, mientras que el volumen de Roald Dahl se presenta simplemente como Cuentos completos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420425290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "164b0a187bdd594a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

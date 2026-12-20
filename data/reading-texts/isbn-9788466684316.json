@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los anatomistas (Ediciones B), de Lidia G. Merenciano, encaja con quien busca una novela histórica con misterio en tapa blanda. Sus 464 páginas piden una lectura con calma, así que no conviene a quien prefiera relatos breves o contemporáneos.",
+      "texto": "Los anatomistas (Ediciones B), de Lidia G. Merenciano, se sitúa entre novela histórica y misterio. Quien quiera ficción histórica con componente de misterio tiene aquí una novela extensa, de 464 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer sus 464 páginas en casa o fuera. Esa edición en castellano de Ediciones B se guarda bien en la estantería y se presta sin depender de un dispositivo.",
+      "texto": "464 páginas en tapa blanda forman Los anatomistas (Ediciones B), de Lidia G. Merenciano, en castellano. Con fecha editorial 2026-06-04, esta novela histórica de misterio se ofrece en ese único impreso de Ediciones B, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "autores",
         "idioma",
-        "editorial"
+        "fecha_publicacion",
+        "categorias",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memento mori: Arqueología de la muerte: ritos, mitos y memoria (Somos B), de Lidia G. Merenciano, comparte autora y cercanía con la muerte como materia. Los anatomistas (Ediciones B) se separa porque es novela histórica y misterio, no un recorrido por ritos y mitos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466686105"
       ]
     }
   ],

@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entropía (Poesía), de Berto García, reúne 152 páginas de poesía en Ediciones Trea. Encaja con quien lee poemarios por tandas y quiere una extensión intermedia; no encaja con quien busque prosa narrativa, una novela o un cuaderno muy breve de una sentada.",
+      "texto": "Berto García titula Entropía este volumen de poesía de 152 páginas. Ediciones Trea lo publica en castellano dentro de poesía. El concepto de entropía es el rasgo que lo identifica frente a otros títulos poéticos.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "editorial",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "152 páginas en tapa blanda de Ediciones Trea permiten leer Entropía (Poesía) por tandas, anotar al margen y volver a poemas sueltos. Al ser el único formato, el papel sirve para regalo y relectura; no hay lectura en pantalla entre los formatos disponibles.",
+      "texto": "Berto García publica Entropía en tapa blanda con Ediciones Trea. Son 152 páginas en castellano de poesía, con fecha editorial de 2026-01-05. No consta tapa dura, Kindle ni audiolibro para este volumen poético.",
       "evidencias": [
-        "numero_paginas",
+        "autores",
+        "titulo",
         "formatos_disponibles",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando dejó de llover, de Yago Gómez Duro, comparte el terreno de la poesía. Entropía (Poesía), de Berto García, se distingue por el concepto que le da título frente a la lluvia de aquel.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388007248"
       ]
     }
   ],

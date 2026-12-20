@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791388510250",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen el trabajo de Carlos Arce Jiménez y quieren profundizar en la infancia migrante como titular de derechos fundamentales, desde la protección hasta la criminalización que plantea su título. No encaja con quien busca una novela o una lectura ligera, porque el texto de Atelier tiene 186 páginas centradas en análisis jurídico.",
+      "texto": "Carlos Arce Jiménez examina la infancia migrante como titular de derechos fundamentales, entre la especial protección y la criminalización. Esa tensión jurídica define su lector: quien estudia derechos fundamentales aplicados a menores migrantes.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 186 páginas de la edición de Atelier se manejan con facilidad para subrayar y llevar a clase o al despacho. Es el único formato disponible, pensado para consulta y estudio.",
+      "texto": "La infancia migrante como titular de derechos fundamentales, de Carlos Arce Jiménez, se edita en tapa blanda (Shinsho) con Atelier. Son 186 páginas en castellano para el recorrido de la especial protección a la criminalización, y los formatos disponibles no añaden Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Protección de los derechos de la familia por los comités de Naciones Unidas, de José Justo Megías Quirós y Elisa Rodrigues de Araújo, comparte el terreno de la protección de derechos. Se separa en el sujeto y el marco: familia ante comités de Naciones Unidas frente a infancia migrante y criminalización.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388510335"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57b165113ecca349",
+  "fuente_hash": "8cafb60ff704e705",
   "origen": "meta-web"
 }

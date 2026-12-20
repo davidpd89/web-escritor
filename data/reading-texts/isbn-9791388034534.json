@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde nacen las pesadillas encaja con lectores juveniles interesados en el terror contado mediante narrativa gráfica. Su combinación de misterio y horror se aleja de las preferencias de quienes buscan cómics de temática cotidiana o historias sin elementos inquietantes.",
+      "texto": "El terror narrado mediante cómic y relatos es la propuesta de Donde nacen las pesadillas, de Adam Ellis. Su clasificación juvenil lo sitúa entre las lecturas para jóvenes interesados en historias de miedo y misterio desarrolladas con recursos gráficos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor las 256 páginas durante las consultas y relecturas, además de permitir apreciar las ilustraciones sobre papel. La edición Kindle facilita llevar el libro en un dispositivo electrónico, aunque una pantalla pequeña puede dificultar la lectura de las viñetas.",
+      "texto": "Donde nacen las pesadillas se ofrece en tapa dura y Kindle. La edición impresa de Hachette tiene 256 páginas en castellano y lleva el ISBN 9791388034534; Kindle constituye la alternativa electrónica de esta obra de Adam Ellis.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Creepshow: ¡¡¡Narraciones escalofriantes y perturbadoras!!! comparte con Donde nacen las pesadillas la combinación de terror y narraciones gráficas. La obra de Jeremy Adams, Rachel Pinnelas y Alex Paknadel se presenta como un conjunto de historias inquietantes, mientras Adam Ellis sitúa su propuesta de cómic y relatos bajo el motivo de las pesadillas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387953362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f17e88ef86c9108",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d7dc84f8dc03c418",
+  "origen": "copilot-web"
 }

@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El club de los jubilados rebeldes encaja con lectores de narrativa contemporánea interesados en personajes que atraviesan la etapa de la jubilación. Sus 368 páginas ofrecen una lectura de extensión media, menos ajustada a quienes buscan una historia muy breve.",
+      "texto": "Un club de jubilados descritos como rebeldes constituye el elemento central de El club de los jubilados rebeldes, de Clare Pooley. La obra pertenece a la narrativa contemporánea y utiliza la jubilación y la pertenencia a un grupo como referencias de su título. Su planteamiento editorial corresponde a ficción para lectores adultos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es una opción para quienes prefieren leer en papel y conservar el volumen de 368 páginas. La edición Kindle permite continuar la lectura fuera de casa sin transportar el ejemplar físico.",
+      "texto": "El club de los jubilados rebeldes puede elegirse en tapa blanda o Kindle. La edición impresa de Catedral tiene 368 páginas y está identificada mediante el ISBN 9788419722287. Ambos formatos corresponden a la obra en castellano de Clare Pooley.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "isbn13",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Basta con vivir (Áncora & Delfín), de Carmen Amoraga, comparte con El club de los jubilados rebeldes su pertenencia al ámbito de la narrativa contemporánea y una referencia temática a la vida cotidiana. Carmen Amoraga utiliza una expresión centrada en vivir, mientras que Clare Pooley identifica un grupo concreto de jubilados caracterizados como rebeldes. La comparación distingue una formulación general sobre la vida de otra centrada en un colectivo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423352876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3c053139f672364e",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

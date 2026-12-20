@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Las disertaciones de Noumi (Manga Boys Love) de Koala Omugi que buscan romance en cómic y novela gráfica en formato manga. No encaja si no lee boys love ni romance en manga.",
+      "texto": "Koala Omugi presenta Las disertaciones de Noumi (Manga Boys Love) para lectores de manga juvenil. El nombre Noumi y la etiqueta Boys Love concretan el tipo de romance dibujado que ofrece.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 274 páginas en edición de Planeta Cómic. Las 274 páginas en tapa blanda hacen que pese poco y se lea seguido sin rigidez.",
+      "texto": "Planeta Cómic edita Las disertaciones de Noumi (Manga Boys Love) únicamente en tapa blanda. El volumen tiene 274 páginas en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Café Liebe nº 12 (Manga Yuri), de Miman, comparte manga romántico pero con etiqueta Yuri frente al Boys Love de Koala Omugi. Donde florecen los cerezos (Manga Yuri), de Tokuwotsumo, también se sitúa en Yuri y cambia el escenario a los cerezos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387921880",
+        "isbn-9791387920340"
       ]
     }
   ],

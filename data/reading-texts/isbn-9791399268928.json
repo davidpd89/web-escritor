@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en conocer Caracas desde la perspectiva de la memoria y las experiencias vinculadas a la ciudad. Su planteamiento se aleja de las necesidades de quien busca principalmente información turística práctica para organizar una estancia.",
+      "texto": "Juan Carlos Méndez Guédez construye Caracas: Recuerdos de ciudad (CIUDADES Y HOMBRES) a partir de la memoria urbana ligada a Caracas. El texto se sostiene en recuerdos personales y en el recorrido por la ciudad a lo largo de 356 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite abordar sus 356 páginas en sesiones de lectura prolongadas. Es un formato que facilita transportar el ejemplar y marcar los pasajes relacionados con los recuerdos de la ciudad.",
+      "texto": "Trescientas cincuenta y seis páginas en tapa blanda definen la edición de Caracas: Recuerdos de ciudad (CIUDADES Y HOMBRES) bajo el sello Confluencias. El registro de ISBN 9791399268928 en castellano fija su salida el 2026-10-12 y no contempla tapa dura, edición digital ni audiolibro. Quien busque el texto de Juan Carlos Méndez Guédez en este catálogo solo dispone de esa encuadernación impresa.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
+        "titulo",
+        "editorial",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Cartas desde Estambul: 3 (Meridianos), que adopta la forma epistolar sobre un destino exterior, esta obra centra la mirada en la memoria de Caracas. Con Del nacimiento al mar: Diario de un caminante por el Guadalquivir (Otras narrativas) comparte el pulso de observación territorial, pero prescinde del formato de itinerario fluvial.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399142549",
+        "isbn-9788410286658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "35a3ff4a3757efce",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

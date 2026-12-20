@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien creció con el proyector de juguete y quiere recuperar aquellas tardes de cine en casa, y con quien colecciona juguetes o curiosidades de la infancia. No encaja con quien busque una novela ni un manual técnico, porque el libro recorre la historia, la publicidad y los personajes del juguete.",
+      "texto": "Los recuerdos de infancia ligados a Cinexin desde 1971 marcan el público natural de esta obra, pensada para quienes crecieron viendo proyecciones domésticas. Aser Queipo reúne la evolución del juguete, sus películas y las anécdotas de quienes proyectaban en las paredes de casa.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro recorre la trayectoria del proyector de juguete desde 1971, con sus modelos, sus filmes, su publicidad, sus figuras y sus anécdotas. El enfoque une esa crónica del objeto con la memoria de quienes jugaron con él en casa.",
+      "texto": "El recorrido se centra en la trayectoria del proyector doméstico de juguete y en las memorias colectivas asociadas a su uso. Repasa modelos, películas, publicidad, personajes como Chaplin o el Pato Donald y curiosidades anteriores al streaming.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que aguanta bien la consulta repetida y el regalo. Sus 280 páginas lo hacen manejable para hojearlo por secciones y volver a los proyectores, las películas o las curiosidades que más interesen.",
+      "texto": "Diabolo Ediciones publica Cinexin. ¡Luces, cámaras, acción! en tapa dura con 280 páginas en castellano. Es la única opción recogida en el catálogo, con fecha de publicación del 28 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Un, dos, tres, responda otra vez, de Miguel Herrero, que gira en torno a un concurso televisivo de los viernes por la noche, Cinexin. ¡Luces, cámaras, acción! traslada la nostalgia a un aparato de proyección doméstico. Comparte con Half-life. La nueva generación del shooter | Colección Videojuegos Legendarios | Libro XXXVIII el interés por la cultura popular, aunque el segundo se detiene en la narrativa interactiva del videojuego.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387995461",
+        "isbn-9788410574748"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "13a78b45418337e0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

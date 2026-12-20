@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fermín Requena y el complot del silencio responde al interés de quienes buscan biografías y memorias con dimensión histórica, firmadas por José Luis Sánchez-Garrido y Reyes. Quienes prefieran novelas de ficción o síntesis breves sin desarrollo biográfico se quedarán fuera de su alcance.",
+      "texto": "José Luis Sánchez-Garrido y Reyes pone a Fermín Requena y el complot del silencio en el centro de un libro clasificado en biografías y memorias. Sus 238 páginas y esa clasificación lo orientan a la recuperación de una figura, Fermín Requena.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda, reúne 238 páginas editadas por Exlibric en un formato manejable para lectura continuada o transporte diario. No contempla tapa dura, Kindle ni audiolibro.",
+      "texto": "Exlibric lo edita en tapa blanda con 238 páginas. Es la única presentación disponible de este título.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Deambulando por Antequera comparte la firma de José Luis Sánchez-Garrido y Reyes con Fermín Requena y el complot del silencio. Su título recorre Antequera, mientras este se concentra en Fermín Requena y en un complot del silencio. Este volumen se clasifica en biografías y memorias y en historia, con 238 páginas en Exlibric.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388445767"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "692cba9856b905f9",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

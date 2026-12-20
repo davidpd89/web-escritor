@@ -1,35 +1,39 @@
 {
   "id": "isbn-9788425235801",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien dibuja y busca una obra de consulta amplia, Gran enciclopedia de dibujo Kamo, de Kamo. No encaja con quien quiere un cuaderno de ejercicios breve o una historia ilustrada.",
+      "texto": "Kamo firma Gran enciclopedia de dibujo Kamo, volumen de 224 páginas publicado por Editorial GG el 2025-05-12. La editorial lo incluye en arte y diseño y tiempo libre, con planteamiento de enciclopedia y no de curso breve. Su extensión lo orienta a consultar dibujo con amplitud.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda en Editorial GG, un formato que aligera las 224 páginas de Gran enciclopedia de dibujo Kamo, de Kamo, para consultarlo sobre la mesa. Al ser una obra de referencia de arte y diseño y ocio y aficiones, se abrirá a menudo junto al material de dibujo y conviene cuidar esquinas y lomo. Para llevarlo a clase o a un taller, pesa menos que una enciclopedia rígida, aunque pide una funda o carpeta.",
+      "texto": "Editorial GG reúne las 224 páginas de Gran enciclopedia de dibujo Kamo en tapa blanda, en castellano, desde el 2025-05-12. Kamo no consta en Kindle ni audiolibro entre los formatos disponibles. La consulta de esta enciclopedia queda en ese volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Aprende a dibujar personajes en 50 modelos. Guías de dibujo paso a paso, de Niels Roman, por su orientación práctica. Aquí el planteamiento es de enciclopedia de dibujo y firma Kamo.",
+      "texto": "Aprende a dibujar personajes en 50 modelos. Guías de dibujo paso a paso, de Niels Roman, comparte la enseñanza del dibujo mediante modelos. Gran enciclopedia de dibujo Kamo se diferencia por su planteamiento de enciclopedia y sus 224 páginas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410650664"
@@ -38,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21200e3a328134b5",
+  "fuente_hash": "42ea0e9354cd1b43",
   "origen": "meta-web"
 }

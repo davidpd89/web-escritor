@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que buscan una novela de 288 páginas de Anyuli González Oliver. No encaja con quien busca un relato breve ni con quien evita el género, porque la edición se presenta dentro de la ciencia ficción.",
+      "texto": "Anyuli González Oliver sitúa Zona Restringida / Restricted Area dentro de la ciencia ficción en castellano con edición bilingüe en el título. La obra se presenta sin adscripción juvenil ni infantil explícita en la ficha.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Zona Restringida / Restricted Area, de Anyuli González Oliver, se ofrece en tapa blanda en la edición en castellano de Editorial Planeta, con publicación el 24 de agosto de 2027. Con 288 páginas, ese formato resulta práctico para leer esta novela de ciencia ficción en trayectos o fuera de casa sin cargar un tomo rígido; quien prefiera leer en pantalla o escuchar el texto tendrá que valorar si le compensa pasarse al papel.",
+      "texto": "Editorial Planeta edita Zona Restringida / Restricted Area en Tapa blanda con 288 páginas y fecha de publicación del 24 de agosto de 2027. No se consignan variantes digitales ni en audiolibro.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2.350, ¡El año del contacto! y Bosa, 3036: Cuentos de ciencia ficción comunitaria comparten el terreno especulativo con Zona Restringida / Restricted Area. Mientras Bosa, 3036: Cuentos de ciencia ficción comunitaria reúne relatos corales de varios autores, el título de Anyuli González Oliver figura como una sola obra de 288 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560809582",
+        "isbn-9786289757903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a13fb38a1d27fa67",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

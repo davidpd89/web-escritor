@@ -4,60 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El pequeño libro de mi bebé (Emma Giuliani) pertenece al catálogo infantil y se presenta como un libro de cartón de 16 páginas. Emma Giuliani firma una publicación centrada, desde su propio título, en el bebé. Su extensión breve y su presentación editorial permiten situarla entre los libros infantiles de pequeño formato.",
+      "texto": "Bebés de los primeros meses son los destinatarios de las formas sencillas y los relieves de Emma Giuliani. Una rima para susurrar acompaña el descubrimiento del tacto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Las 16 páginas de El pequeño libro de mi bebé (Emma Giuliani) permiten recorrer el volumen completo en una lectura breve. La edición de Editorial Kókinos utiliza páginas de cartón, una presentación propia de este título infantil. El contenido se organiza dentro de un único volumen firmado por Emma Giuliani.",
+      "texto": "Presentado en una cajita, se despliega en acordeón y se explora con los deditos sobre los relieves. Mientras tanto, la rima se susurra y las formas sencillas guían el descubrimiento del tacto. Es un objeto para abrir, tocar y compartir desde los primeros meses.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "editorial",
-        "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Kókinos presenta El pequeño libro de mi bebé (Emma Giuliani) como libro de cartón, dentro del formato de tapa dura. Esta edición en castellano tiene 16 páginas y está identificada por el ISBN 9791387686635. La publicación corresponde al 10 de marzo de 2027.",
+      "texto": "16 páginas en libro de cartón forman El pequeño libro de mi bebé (Emma Giuliani), editado por Editorial Kókinos. Tapa dura es el único formato disponible y el acordeón viene presentado en una cajita. La fecha editorial es 2027-03-10.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "editorial",
-        "edicion",
         "formatos_disponibles",
-        "idioma",
-        "numero_paginas",
-        "isbn13",
+        "sinopsis_editorial",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Libro sonoro (Hervé Tullet) y El pequeño libro de mi bebé (Emma Giuliani) pertenecen al ámbito de los libros infantiles, pero sus títulos señalan propuestas diferentes. El primero identifica expresamente el sonido como elemento central, mientras que el segundo se presenta como un libro de cartón de 16 páginas dedicado al bebé. Magimagen, de Lucie Albon, ofrece otra referencia del mismo catálogo infantil, con una identidad editorial distinta.",
+      "texto": "Buenas noches, mundo: Un libro para estimular los sentidos (Castellano - A PARTIR DE 0 AÑOS - IMAGINARIOS (PRIMEROS DICCIONARIOS VISUALES) - Mis primeros...), de Hannah Eliot, invita a mirar y tocar el mundo. Emma Giuliani apuesta por relieves, una rima y un acordeón guardado en cajita.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "edicion",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387686529",
-        "isbn-9791387686260"
+        "isbn-9788469646854"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43244138ffe9667c",
-  "origen": "copilot-web"
+  "fuente_hash": "95593a9903486257",
+  "origen": "meta-web"
 }

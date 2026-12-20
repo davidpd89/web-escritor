@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca relatos breves con elementos de fantasía y una lectura que se resuelve en poco tiempo. Los espíritus de Victoria Park, de Alba Beldad, con 104 páginas, entra en ese hueco de ficción corta. No encaja con quien quiere una novela extensa de mundo secundario desarrollado.",
+      "texto": "Los espíritus de Victoria Park se sitúa en la fantasía y los relatos, con un título que vincula presencias sobrenaturales a un lugar concreto. Alba Beldad firma esta publicación para lectores adultos interesados en narraciones de temática fantástica y escenarios identificados por su nombre.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 104 páginas se leen de tirón y el libro pesa poco en la mano. Es un formato que permite subrayar y volver atrás en Los espíritus de Victoria Park sin depender de batería.",
+      "texto": "Los espíritus de Victoria Park ocupa 104 páginas y se presenta en tapa blanda. S Cuadernos de Safo figura como editorial de esta publicación de Alba Beldad, fechada el 31 de octubre de 2026 y escrita en castellano.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos...Realidad o Fantasía comparte con Los espíritus de Victoria Park el interés por los relatos vinculados a lo fantástico. Rosa Fuentes plantea desde el título la relación entre realidad y fantasía, mientras que Alba Beldad sitúa los espíritus en Victoria Park, un lugar concreto que da identidad a su obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9780359180509"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d84fb9803768c32e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

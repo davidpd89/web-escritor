@@ -4,32 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novelas centradas en el duelo, las relaciones humanas y la reconstrucción personal. Aunque incorpora secretos familiares y una petición relacionada con un enterramiento, su conflicto emocional se aleja de las convenciones de un thriller policial.",
+      "texto": "Violette Toussaint, guarda de un cementerio en Borgoña, vertebra Cambiar el agua de las flores, novela de 464 páginas escrita por Valérie Perrin. Duomo Ediciones publica esta edición en castellano el 2026-06-01.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura intimista en la que las conversaciones cotidianas conviven con la revelación de relaciones personales desconocidas. El cementerio donde trabaja Violette Toussaint funciona como punto de encuentro entre las experiencias de pérdida y la posibilidad de recuperar la felicidad.",
+      "texto": "Narrativa contemporánea reúne en Cambiar el agua de las flores un relato coral alrededor de confidencias cotidianas y el encargo de un policía llegado de Marsella. La propia ficha incluye material para club de lectura.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una lectura en papel de 464 páginas que permite señalar fragmentos para comentarlos en un club de lectura. Kindle facilita llevar la novela completa en el móvil, mientras que el audiolibro permite seguir las historias de sus personajes durante desplazamientos o tareas cotidianas.",
+      "texto": "Duomo Ediciones edita Cambiar el agua de las flores en tapa blanda con 464 páginas, además de contar con Kindle y audiolibro. La referencia impresa figura como Tapa blanda · Duomo Ediciones.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La playa de las acacias, de Juan Ramón Lucas comparte el regreso a los orígenes como motor narrativo con Cambiar el agua de las flores. Atlas de Xochimilco, de Jazmina Barrera se distancia al articular su trama en torno a un espacio geográfico concreto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387810849",
+        "isbn-9788433952066"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a636a133dbd98a7e",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

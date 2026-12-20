@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la relación entre el individualismo y el deterioro del estado del bienestar. Su planteamiento ensayístico encaja con quienes buscan reflexionar sobre problemas colectivos, más que con quienes prefieren una historia de ficción o un manual de crecimiento personal.",
+      "texto": "El egoísmo como amenaza para el estado del bienestar es la tesis que anuncia David Fernández Moro en La sociedad Matrix. A quien lee ensayo político sobre el deterioro de lo público le interesa ese planteamiento, formulado desde el título.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 191 páginas, una extensión que permite abordar el ensayo en varias sesiones de lectura. El formato físico facilita subrayar argumentos, incorporar anotaciones al margen y recuperar pasajes concretos durante una discusión sobre el estado del bienestar.",
+      "texto": "La sociedad Matrix salió el 24 de noviembre de 2026 con Tierra de Nadie Editores en un tomo de 191 páginas en tapa blanda. Su ISBN 9791399314700 identifica esa edición en castellano, la única entre los formatos disponibles.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
         "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tecnofascismo: Entre la lógica del control y la política del miedo también examina una deriva política contemporánea, aunque desde el control y el miedo. David Fernández Moro, en cambio, sitúa el egoísmo y la destrucción del estado del bienestar en el centro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788449345326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5867794fd8a49862",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

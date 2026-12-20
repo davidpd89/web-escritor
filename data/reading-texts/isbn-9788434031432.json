@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788434031432",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes de Derecho, profesionales jurídicos y lectores interesados en la jurisprudencia constitucional italiana. Su objeto de estudio es especializado, por lo que responde a necesidades distintas de las de quien busca una introducción general al derecho.",
+      "texto": "Miguel Ángel Presno Linera, Roger Campione e Íñigo García de Castro estudian las sentencias básicas del Tribunal Constitucional italiano. Es un estudio de una jurisdicción de la libertad en Textos y Documentos (CEPC).",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 516 páginas en un volumen físico destinado a la lectura y la consulta. Facilita el subrayado de pasajes jurídicos y la incorporación de marcadores para localizar contenidos durante el estudio.",
+      "texto": "Agencia Estatal Boletín Oficial del Estado imprime 516 páginas en tapa blanda sobre el Tribunal Constitucional italiano. Miguel Ángel Presno Linera, Roger Campione e Íñigo García de Castro firman esta edición en castellano fechada el 1 de junio de 2026. Esa tapa blanda es el único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estudios sobre Parlamento y Constitución: Homenaje a Piedad García-Escudero: 6 (Derecho Constitucional Europeo) comparte el derecho constitucional como campo. Aquí el objeto es el Tribunal Constitucional italiano, no el Parlamento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788434031685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7620cc65676a7935",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1fea9f356e434004",
+  "origen": "meta-web"
 }

@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca en Infantil y juvenil una historia de animales centrada en el miedo y la valentía, Marcos el tigre miedoso que aprendio a ser valiente: 0 (El gato leon) de Gema Benito Isidro encaja por tema y extensión. No encaja con quien quiere novela larga o juvenil, porque consta de 36 páginas.",
+      "texto": "El miedo y el aprendizaje de la valentía son los temas de Marcos el tigre miedoso que aprendio a ser valiente: 0 (El gato leon), de Gema Benito Isidro. La historia infantil utiliza a un tigre llamado Marcos para presentar ese cambio emocional y pertenece a la colección El gato leon, cuyo título identifica el volumen con el número 0.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo está en Tapa dura, el formato de su edición de Editorial Rimpompante. Con 36 páginas, la tapa dura aguanta mejor el uso repetido y el regalo, y se abre plano para lectura compartida.",
+      "texto": "Las 36 páginas de Marcos el tigre miedoso que aprendio a ser valiente: 0 (El gato leon) se presentan en tapa dura. Editorial Rimpompante publica esta edición infantil de Gema Benito Isidro en castellano, con el ISBN 9791388150371.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "autores",
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mis miedos y yo: 0 (Triceratops) comparte con Marcos el tigre miedoso que aprendio a ser valiente: 0 (El gato leon) el tratamiento del miedo dentro de una lectura infantil. Lucía Romero plantea el tema desde la relación personal con los propios temores, mientras que Gema Benito Isidro lo presenta mediante Marcos, un tigre que aprende a ser valiente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388150357"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b046dfa88c4a5923",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

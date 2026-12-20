@@ -1,29 +1,43 @@
 {
   "id": "isbn-9789377525842",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Economía y empresa un análisis concreto sobre el trabajo no remunerado de las mujeres, como plantea Valorando El Trabajo No Remunerado De Las Mujeres En Odisha de Meenakshi Bose. No encaja con quien espera una guía operativa de empresa o un ensayo general sin foco territorial en Odisha.",
+      "texto": "Meenakshi Bose estudia en 174 páginas cómo se valora el trabajo no remunerado de las mujeres en Odisha. Es un ensayo acotado a ese territorio y a ese tipo de trabajo, editado por Ukiyoto Publishing en castellano. Su interés está en esa medición concreta, no en consejos generales de empresa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda con 174 páginas editado por Ukiyoto Publishing. Ese volumen breve se lee y anota con comodidad en papel; al constar solo Tapa blanda, no hay versión Kindle para llevarlo entero en el móvil ni audiolibro para escucha.",
+      "texto": "Ukiyoto Publishing lo publica en tapa blanda con 174 páginas. Es el único formato disponible para Valorando El Trabajo No Remunerado De Las Mujeres En Odisha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tu trabajo tiene valor. Tú decides cuánto: Cómo poner precio, venderte y crecer sin traicionar tu forma de ser también habla del valor del trabajo. El libro de Meenakshi Bose se centra en trabajo no remunerado de mujeres en Odisha, no en poner precio personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399276008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd575f343df360e8",
+  "fuente_hash": "c9ea5fc78f9e95db",
   "origen": "meta-web"
 }

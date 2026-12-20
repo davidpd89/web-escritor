@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elisabeth Anglarill firma Los malos muertos: 572 (Nuevos Tiempos / Policiaca), entre novela histórica y misterio. Quien evite lo policiaco debe tener presente esa marca del título y sus 368 páginas.",
+      "texto": "Elisabeth Anglarill publica Los malos muertos como número 572 de Nuevos Tiempos / Policiaca. Quien siga esa colección policiaca tiene aquí una novela de 368 páginas con los muertos del título como eje.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "368 páginas en tapa blanda de Ediciones Siruela contienen Los malos muertos: 572 (Nuevos Tiempos / Policiaca). El papel permite leer esta novela histórica y de misterio marcando pasajes y prestando el ejemplar. Es la presentación disponible para la obra de Elisabeth Anglarill.",
+      "texto": "368 páginas en tapa blanda de Ediciones Siruela es el único formato disponible. No consta Kindle ni audiolibro para Los malos muertos.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "titulo",
-        "categorias",
-        "autores"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pintor de los muertos, de Antonio Puente Mayor, comparte con Los malos muertos la presencia de los muertos en el título. La diferencia visible es el enfoque: un pintor frente a unos muertos calificados como malos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491897026"
       ]
     }
   ],

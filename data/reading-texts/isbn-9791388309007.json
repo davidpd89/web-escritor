@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la fantasía y del manga y quieren acercarse a la mitología vasca a través de cómic. No encaja con quien busca un ensayo sobre mitología o un álbum ilustrado para primeras lecturas. El título lo identifica como el n.º 1.",
+      "texto": "Mitología vasca adaptada con estética manga define la propuesta de David Castelo Barrios, y el título lo identifica como el n.º 1. Resulta apropiada para lectores jóvenes o aficionados al cómic que quieran acercarse a estas leyendas desde una narración secuencial.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 144 páginas. Ese formato deja ver bien las viñetas estilo manga y resiste el transporte en mochila. Para lectura en estantería y préstamo entre amigos resulta práctico.",
+      "texto": "Draco Somnium publica Sua. La era de Gaueko: Mitología vasca estilo manga: 1 en tapa blanda, con 144 páginas en español y registro ISBN 9791388309007. La edición figura con fecha editorial del 2026-10-05 bajo el sello Tapa blanda · Draco Somnium. No convive con edición digital ni de bolsillo en el catálogo, por lo que la elección se limita a ese volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Los gemelos héroes y el Reino del Temor/ The Hero Twins in the Realm of Fright (Tales of the Feathered Serpent #3), de David Bowles, el eje mitológico pasa de la tradición mesoamericana a la vasca. Difiere además de Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids), de Tui T. Sutherland por situar el inicio en Gaueko y el formato manga.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781947627758",
+        "isbn-9788427223516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a653288c6f6c97ef",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

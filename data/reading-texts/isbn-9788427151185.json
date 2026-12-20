@@ -1,41 +1,44 @@
 {
   "id": "isbn-9788427151185",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Richard Bennett y Joseph E. Oliver firman un texto sobre terapia de aceptación y compromiso de 296 páginas. Quien estudie psicología o trabaje con esa terapia encaja mejor que quien busque autoayuda general sin marco clínico.",
+      "texto": "Terapia de aceptación y compromiso (PSICOLOGIA), de Richard Bennett y Joseph E. Oliver, expone esa terapia concreta en 296 páginas. Se sitúa entre psicología y manuales y formación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Mensajero lo ofrece en tapa blanda como único formato disponible. Con 296 páginas, funciona para consulta y subrayado en sesiones de estudio, más que para lectura ligera de viaje.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Aceptar, sostener y cuidar. Manual de intervención con cuidadores informales desde la Terapia de Aceptación y Compromiso (Manuales humanidades y ciencias sociales), de María Natividad Elvira-Zorzo y Marta Abril Herrero, aplica ese enfoque a cuidadores informales. Terapia de aceptación y compromiso (PSICOLOGIA), de Richard Bennett y Joseph E. Oliver, presenta la terapia en términos más generales.",
+      "modulo": "que_formato_elegir",
+      "texto": "296 páginas en tapa blanda tiene Terapia de aceptación y compromiso (PSICOLOGIA), de Richard Bennett y Joseph E. Oliver. Ediciones Mensajero lo publica con fecha 2026-02-23. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aceptar, sostener y cuidar. Manual de intervención con cuidadores informales desde la Terapia de Aceptación y Compromiso (Manuales humanidades y ciencias sociales) comparte la misma terapia, pero aplicada a cuidadores informales. Terapia psicodinamica: 304 (Biblioteca de Psicología) cambia a la terapia psicodinámica.",
+      "evidencias": [
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788433040039",
         "isbn-9791370384241"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "727c0b2fe917d209",
+  "fuente_hash": "d6e49121f9e8ce41",
   "origen": "meta-web"
 }

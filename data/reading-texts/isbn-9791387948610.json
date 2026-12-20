@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Funciona para lectores iniciales que buscan una historia breve de aventuras en edición bilingüe español-inglés firmada por Núria Cussó. Quienes prefieran tramas largas o lectura exclusivamente en un idioma encontrarán una propuesta muy acotada con sus 24 páginas.",
+      "texto": "Núria Cussó orienta esta edición bilingüe español-inglés a primeros lectores de nivel 2 dentro de Bilingual Early Readers (Spanish-English). La propuesta gira en torno a un relato de aventuras en castellano e inglés con fecha prevista para el 21 de septiembre de 2027.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda es la única disponible y resulta práctica para guardar en una cartera infantil o leer en trayectos cortos. Con 24 páginas, se presta a sesiones rápidas sin exigir el volumen de un libro en tapa dura.",
+      "texto": "Editorial el Pirata edita El Tesoro del Pirata / The Pirate's Treasure (Bilingual Edition): Spanish-English Book for Early Readers, Level 2 / Libro Bilingüe Español-Inglés Para ... 6 (Bilingual Early Readers (Spanish-English) únicamente en Tapa blanda con 24 páginas. Esta tirada en castellano e inglés figura como Level 2 de la colección.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pequeño, Un Granito de Arena Travieso / Small, a Playful Grain of Sand (Bilingual Edition): Spanish-English Book for Early Readers, Level 1 / Libro ... 3 (Bilingual Early Readers (Spanish-English) y Trompa Larga / Long Trunk (Bilingual Edition): Spanish-English Book for Early Readers, Level 3 / Libro Bilingüe Español-Inglés Para Aprender a Leer, ... 9 (Bilingual Early Readers (Spanish-English) mantienen el mismo formato bilingüe de Núria Cussó. El contraste reside en el escalón de lectura: este título se sitúa en Level 2, entre el Level 1 y el Level 3.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387948641",
+        "isbn-9791387948580"
       ]
     }
   ],

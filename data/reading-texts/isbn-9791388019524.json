@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Natalia Moreno firma una narrativa contemporánea de 224 páginas titulada Madonna no nació en Wisconsin (Narrativa). Quien busque una biografía de Madonna o un libro infantil no debe guiarse solo por el nombre del título.",
+      "texto": "Wisconsin y Madonna dan título a la narrativa de Natalia Moreno en Galaxia Gutenberg. Quien busca narrativa contemporánea tiene una novela de 224 páginas con ese contraste en el título.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Madonna no nació en Wisconsin (Narrativa), de Natalia Moreno, se ofrece en tapa blanda con 224 páginas de Galaxia Gutenberg. Es un volumen intermedio de narrativa contemporánea para leer en casa o llevar en un bolso sin el peso de una edición rígida. No constan Kindle ni audiolibro, así que quedan fuera la lectura en móvil y la escucha.",
+      "texto": "Madonna no nació en Wisconsin (Narrativa), de Natalia Moreno, sale en Galaxia Gutenberg únicamente en tapa blanda. El volumen suma 224 páginas en castellano, con publicación el 2026-02-25, sin Kindle entre los formatos disponibles.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo la luna negra (Narrativa), de José Ovejero, comparte la colección Narrativa, pero cambia autora y título. Manual de pedigrí, de Natalia Caballero Mejía, comparte el nombre Natalia con Natalia Moreno, aunque su título apunta al pedigrí frente a Madonna y Wisconsin.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388019753",
+        "isbn-9791399058772"
       ]
     }
   ],

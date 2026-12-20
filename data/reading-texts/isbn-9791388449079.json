@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las seis letras que cambiaron mi vida se ajusta a lectores de ficción histórica que prefieren obras de extensión contenida. Sus 152 páginas encajan menos con quienes buscan una saga extensa o un libro de historia destinado a la consulta académica.",
+      "texto": "Maite Aragonés convierte unas seis letras en el giro que cambió una vida, según Las seis letras que cambiaron mi vida. Novela histórica es su clasificación principal y relatos aparece también en su presentación editorial. Quien busca una historia personal dentro de ese marco histórico tiene aquí ese planteamiento.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 152 páginas de la edición en tapa blanda permiten distribuir la lectura en sesiones breves y llevar el ejemplar durante los desplazamientos. Se trata de un volumen en castellano que también puede conservarse como parte de una colección personal de novela histórica.",
+      "texto": "Avant Editorial presenta Las seis letras que cambiaron mi vida en tapa blanda. La extensión registrada es de 152 páginas.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dion, el esclavo nombra a Dion y su condición en el título, mientras Las seis letras que cambiaron mi vida nombra unas letras y una vida. Arnaldo de Languedoc, en cambio, identifica a su figura por Arnaldo y Languedoc.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399224108",
+        "isbn-9791388449420"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "52f73be9e29b3c91",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

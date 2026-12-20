@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Posición Jaca encaja con quien busca novela histórica con componente de misterio y thriller en formato breve. Su enfoque en 190 páginas no resulta adecuado si se espera narrativa contemporánea extensa o relato juvenil ligero.",
+      "texto": "Posición Jaca, de Andrés Moreno González, se sitúa entre la novela histórica y el misterio. Esta combinación interesa a lectores que buscan una narración de ficción vinculada a un contexto histórico y a elementos de intriga. Editorial Cuadranta publica la obra en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda. Las 190 páginas de la edición de Editorial Cuadranta se llevan con comodidad y ocupan poco en la mochila.",
+      "texto": "Posición Jaca tiene 190 páginas en tapa blanda, en una edición de Editorial Cuadranta. El volumen está publicado en castellano y firmado por Andrés Moreno González. Su extensión corresponde a esta edición impresa de la novela.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conspiración en Londres, de Felipe Pigna, comparte con Posición Jaca, de Andrés Moreno González, su proximidad a la intriga narrativa. La diferencia está en el marco anunciado: Conspiración en Londres identifica una ciudad y una conspiración, mientras que Posición Jaca se presenta como una novela histórica con elementos de misterio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408329688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bab4b71e1450bcf1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

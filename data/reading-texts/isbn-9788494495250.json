@@ -1,27 +1,43 @@
 {
   "id": "isbn-9788494495250",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes desean iniciarse en la programación con Python mediante un manual de formación. Su carácter introductorio responde a necesidades distintas de las de un lector que busca documentación especializada sobre técnicas avanzadas de programación.",
+      "texto": "Python es la materia de Introducción a Python, firmado por Alejandro Molina Zarca, María Teresa Martínez Inglés, José Antonio López Pastor y Jordi Ortiz Murillo. El título lo plantea como introducción, dentro de Manuales y formación.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar las 238 páginas del manual junto al ordenador durante el estudio. El soporte impreso también facilita marcar pasajes, añadir anotaciones y recuperar contenidos durante sesiones posteriores de aprendizaje.",
+      "texto": "Introducción a Python, de Alejandro Molina Zarca, María Teresa Martínez Inglés, José Antonio López Pastor y Jordi Ortiz Murillo, suma 238 páginas en tapa blanda, con fecha 2026-12-10. El único formato disponible es el impreso en castellano, sin Kindle ni audiolibro recogidos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Introducción a los compuestos de coordinación y organometálicos (GRADO) también se presenta como introducción, pero a compuestos químicos frente a Python. Ciencia de datos y propuestas para la accesibilidad (Monografías Maior) trata ciencia de datos y accesibilidad, un asunto distinto del lenguaje que nombra Introducción a Python.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436249651",
+        "isbn-9791370408084"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71f1a9303c6454e2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "34a48079f50afa4d",
+  "origen": "meta-web"
 }

@@ -4,17 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan fantasía con un dragón en un libro de cartón breve. Sus 10 páginas lo sitúan lejos de quien espera una historia larga o un texto para leer de forma continuada.",
+      "texto": "Infantil y juvenil encuadra a El dragón comelotodo (Gira la rueda), un libro de cartón de 10 páginas escrito por Anna MILBOURNE. Ediciones Usborne lo publica en castellano el 2026-06-03.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se juega girando la rueda, como indica el título El dragón comelotodo (Gira la rueda). El formato de libro de cartón y sus 10 páginas hacen que la manipulación forme parte de cada paso de página.",
+      "texto": "Gira la rueda marca la mecánica interactiva de El dragón comelotodo (Gira la rueda), concebido como libro de cartón. Sus 10 páginas están pensadas para manipularse directamente en sesiones breves.",
       "evidencias": [
         "titulo",
         "edicion",
@@ -23,18 +25,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa dura, en edición de libro de cartón de Ediciones Usborne. Con 10 páginas, es un ejemplar pensado para manipularlo y girar la rueda, no para llevarlo como lectura digital.",
+      "texto": "Tapa dura es la única opción registrada para El dragón comelotodo (Gira la rueda). Ediciones Usborne lo edita como Libro de cartón · Ediciones Usborne con 10 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡Cómo brilla el hada! (Brillos y texturas), de Anna MILBOURNE comparte autora y apuesta sensorial con El dragón comelotodo (Gira la rueda). Ratón y rutina cambian en Ratoncito se va a dormir (Ratoncito y su día a día), de Anna MILBOURNE, centrado en el cierre del día.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781806070473",
+        "isbn-9781806072750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14ecdc5f3788eaae",
-  "origen": "meta-web"
+  "fuente_hash": "1446b4ae6948759d",
+  "origen": "gemini-web"
 }

@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un testimonio personal de Chichila Navia contado en 280 páginas, entre biografías y memorias y desarrollo personal, editado por Ediciones B. No encaja con quien espere un ensayo académico o una guía técnica, porque el libro se presenta como relato vital en primera persona.",
+      "texto": "Suficiente / Enough, de Chichila Navia, se sitúa entre el desarrollo personal y las biografías y memorias. Su clasificación combina el interés por la experiencia vital con cuestiones de autoayuda, por lo que se orienta a lectores adultos interesados en ambos enfoques.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 280 páginas de Suficiente / Enough aguantan el subrayado y el préstamo entre lectores de Chichila Navia. En Kindle se lleva entero en el móvil y deja avanzar por capítulos cortos. En Audiolibro permite escuchar la voz del relato sin sujetar el libro.",
+      "texto": "Suficiente / Enough se publica en tapa blanda, Kindle y audiolibro. La edición impresa de Ediciones B tiene 280 páginas en castellano; las otras opciones permiten elegir entre lectura digital y narración en audio de la obra de Chichila Navia.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida después del ruido (MR Crecimiento personal), de Raquel Bollo, comparte con Suficiente / Enough, de Chichila Navia, su vinculación con el desarrollo personal. El título de Raquel Bollo sitúa el foco en una etapa posterior al ruido, mientras que Suficiente / Enough plantea la idea de suficiencia y combina desarrollo personal con biografías y memorias.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b3c97776c4795080",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

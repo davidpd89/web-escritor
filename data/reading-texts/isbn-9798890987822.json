@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El romance es el género de Cambiar El Juego / Game Changer, de Rachel Reid, publicado por Montena. Sus 416 páginas lo sitúan entre las novelas de cierta extensión; quien busque principalmente ensayo, divulgación o una lectura documental encontrará aquí una propuesta de ficción romántica.",
+      "texto": "Rachel Reid firma Cambiar El Juego / Game Changer como romance de 416 páginas. Montena lo fecha el 2026-06-23, después de las salidas de abril de 2026 de Game Changers citadas en el catálogo. Quien sigue ese nombre tiene aquí el volumen en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cambiar El Juego / Game Changer cuenta con una edición en tapa blanda de 416 páginas. Montena la publica en castellano, de modo que quien prefiera leer en papel puede optar por este volumen físico, teniendo en cuenta su extensión para llevarlo en desplazamientos.",
+      "texto": "9798890987822 es el ISBN que Montena asigna a Cambiar El Juego / Game Changer, fechado el 2026-06-23. Consta en tapa blanda y en castellano, con 416 páginas. Kindle y audiolibro quedan fuera de los formatos de Rachel Reid en esta referencia, sin alternativa digital ni sonora registrada.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "isbn13",
         "editorial",
-        "idioma"
+        "titulo",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El precio a pagar (Game Changers 3): Tough guy (Lo más visto), de Rachel Reid, marca Game Changers 3 en el título. Más Que Rivales / Heated Rivalry (Game Changers) mantiene Game Changers sin número en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387972578",
+        "isbn-9798890987815"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1e0e06eb61809d62",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

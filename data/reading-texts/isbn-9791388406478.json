@@ -4,25 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo y psicología interesados en la intimidad humana en un mundo hiperconectado, tema que anuncia el subtítulo de Begoña Albalat. No encaja con quien busque ficción o un manual técnico sobre algoritmos.",
+      "texto": "El uso de la inteligencia artificial para gestionar rupturas, duelos y conversaciones personales es el punto de partida de El algoritmo no te quiere: Intimidad humana en un mundo hiperconectado, de Begoña Albalat. Su enfoque psicológico permite examinar cómo las respuestas automatizadas influyen en las relaciones afectivas y en la percepción de uno mismo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La sustitución de determinadas conversaciones humanas por intercambios con algoritmos centra el análisis de Begoña Albalat. A partir de experiencias personales y situaciones de consulta psicológica, la autora estudia los efectos de estas interacciones sobre la autoestima, la memoria y el consuelo, y distingue entre recibir validación automática y establecer una relación de acompañamiento.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El algoritmo no te quiere: Intimidad humana en un mundo hiperconectado se ofrece en tapa blanda, práctica para un volumen de 200 páginas que se lee en papel. No hay opción en Kindle entre los formatos disponibles para leerlo en el móvil.",
+      "texto": "Plataforma Editorial ofrece El algoritmo no te quiere en tapa blanda de 200 páginas y también en Kindle. La edición impresa está publicada en castellano y recoge el ensayo de Begoña Albalat sobre la influencia de la inteligencia artificial en la intimidad y las relaciones personales.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Duelo e inteligencia artificial (A los cuatro vientos): 123 comparte con El algoritmo no te quiere el interés por la relación entre tecnología y experiencias emocionales. José Carlos Bermejo Higuera delimita su tema al duelo y la inteligencia artificial; Begoña Albalat amplía el análisis a las rupturas, la autoestima, las conversaciones íntimas y la búsqueda de consuelo mediante algoritmos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788433039545"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "003c8e3351996ee6",
-  "origen": "meta-web"
+  "fuente_hash": "9ec29719dc9d38d3",
+  "origen": "copilot-web"
 }

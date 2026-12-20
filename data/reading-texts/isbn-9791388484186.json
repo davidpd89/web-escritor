@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic interesados en Teenage Mutant Ninja Turtles y en el equipo formado por Kevin Eastman, Peter Laird y Tom Waltz, entre otros. Sus 224 páginas piden más tiempo que un tomo breve. No encaja con quien busca una primera lectura infantil o una novela sin dibujos.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Teenage Mutant Ninja Turtles: El Último Ronin (Cartoné) se ofrece en tapa blanda, más ligera para transportar un volumen de 224 páginas. Conviene para leerlo en casa o llevarlo en una mochila. Es el único formato disponible.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La comparación más cercana es Cofre Especial El Último Ronin, que comparte a Kevin Eastman, Peter Laird y Tom Waltz y remite al mismo arco por el título. Teenage Mutant Ninja Turtles: El último ronin - Día de entrenamiento también comparte autores, pero su título apunta a un episodio de entrenamiento frente al volumen principal de 224 páginas.",
+      "texto": "Kevin Eastman y Peter Laird firman junto a Tom Waltz esta entrega de Teenage Mutant Ninja Turtles: El Último Ronin (Cartoné). Quien sigue Teenage Mutant Ninja Turtles en cómic tiene aquí un volumen de 224 páginas, no una grapa suelta.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "224 páginas reúne Teenage Mutant Ninja Turtles: El Último Ronin (Cartoné) en la edición de Moztros Producciones fechada el 2027-01-14. El formato disponible es tapa blanda, pese al (Cartoné) del título, y el volumen se presenta en castellano como cómic y novela gráfica. Kevin Eastman, Peter Laird, Tom Waltz, Esau Escorza, Isaac Escorza y Ben Bishop firman esta entrega completa en un solo tomo impreso.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Teenage Mutant Ninja Turtles: El último ronin - Día de entrenamiento, este volumen se presenta como El Último Ronin sin el añadido de entrenamiento. También se distingue de Cofre Especial El Último Ronin, cuyo título indica un cofre y suma autores como SL Gallant.",
+      "evidencias": [
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388484001",
         "isbn-9791388484025",
-        "isbn-9791388484384",
-        "isbn-9791388484001"
+        "isbn-9791388484384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "610b692d6aeb99ba",
+  "fuente_hash": "5b0069643788dffa",
   "origen": "meta-web"
 }

@@ -1,33 +1,42 @@
 {
   "id": "isbn-9786630230147",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Diana Milagros Rueda de Aranguren y busca Soberanía Intelectual: Forjando una democracia del conocimiento para América latina desde el sur en 244 páginas de ensayo. No encaja con quien espera manual técnico cerrado.",
+      "texto": "América latina desde el sur es el marco de Soberanía Intelectual, de Diana Milagros Rueda de Aranguren. El subtítulo propone forjar una democracia del conocimiento, materia de ensayo político.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Soberanía Intelectual: Forjando una democracia del conocimiento para América latina desde el sur, de Diana Milagros Rueda de Aranguren, solo figura en Tapa blanda de Editorial Academica Espanola con 244 páginas. Ese cuerpo intermedio permite leer por bloques, anotar al margen y transportarlo a diario sin depender de dispositivo electrónico.",
+      "texto": "Soberanía Intelectual, de Diana Milagros Rueda de Aranguren, se edita en tapa blanda. Editorial Academica Espanola reúne 244 páginas en castellano para este ensayo sobre una democracia del conocimiento para América latina. No consta otra encuadernación ni Kindle.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "formato_edicion",
-        "edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crisis de la democracia representativa: parlamentarismo y democracia abierta (Exedra) comparte la democracia como problema central. Soberanía Intelectual la vincula al conocimiento en América latina; el título afín la vincula al parlamentarismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425921582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e18ded63ba0bd54d",
+  "fuente_hash": "243cbebb5d88f0b9",
   "origen": "meta-web"
 }

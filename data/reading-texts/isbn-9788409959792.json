@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788409959792",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve para quienes buscan una lectura breve de religión y espiritualidad escrita por Martín Medico Upolo, con 62 páginas. No encaja con lectores que prefieren tratados extensos o relatos de ficción.",
+      "texto": "Martín Medico Upolo contrapone morir y vivir en Morir para vivir. Cómo muere lo viejo y resucita lo nuevo desarrolla ese contraste en el subtítulo. Religión y espiritualidad es su clasificación, en 62 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción para Morir para vivir. Cómo muere lo viejo y resucita lo nuevo es tapa blanda. Sus 62 páginas permiten leerlo de una sentada o guardarlo en un bolso para revisarlo.",
+      "texto": "62 páginas en tapa blanda componen Morir para vivir. Cómo muere lo viejo y resucita lo nuevo, de Martín Medico Upolo. La edición en castellano lleva fecha del 10 de diciembre de 2026. Religión y espiritualidad define su clasificación.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Euforia temporal: Vivir sabiendo que todo pasa comparte autor, Martín Medico Upolo, y el verbo vivir en el título. Morir para vivir. Cómo muere lo viejo y resucita lo nuevo se distingue por el contraste entre lo viejo y lo nuevo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409920396"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ef5c0459b44ba97",
-  "origen": "gemini-web"
+  "fuente_hash": "a7ae287a23bec907",
+  "origen": "meta-web"
 }

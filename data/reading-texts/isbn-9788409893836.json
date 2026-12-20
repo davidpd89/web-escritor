@@ -1,27 +1,43 @@
 {
   "id": "isbn-9788409893836",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al cicloturismo que buscan destinos nacionales para sus próximas escapadas. Su orientación hacia los viajes en bicicleta responde menos a los intereses de quienes buscan técnicas de competición o entrenamiento deportivo.",
+      "texto": "Cincuenta recorridos en bicicleta por España centran la propuesta de ConAlforjas. Quien planifica salidas ciclistas dentro del país encuentra aquí una recopilación amplia, no una guía de un único territorio.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 228 páginas en tapa blanda permiten consultar el libro durante la preparación de una escapada sin recurrir a una pantalla. La encuadernación resulta manejable para llevar el ejemplar en el equipaje de viaje.",
+      "texto": "228 páginas en tapa blanda y en castellano reúnen los 50 viajes en bicicleta por españa de ConAlforjas, publicados por Conalforjas el 1 de agosto de 2026. Es un volumen de viajes y ocio y aficiones pensado como recopilación de rutas ciclistas por España. No existe Kindle ni audiolibro, así que quien quiera consultar esos 50 viajes debe hacerlo en el impreso blando.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a España en moto: 13 676 km en rutas de un día + Camino de Santiago (Nómadas), de Pedro Pardo, este título cambia el motor por la bicicleta. Ambos reúnen rutas por España, pero el de Pedro Pardo se organiza en salidas de un día.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408324812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b058fe0515d0231",
-  "origen": "chatgpt-web"
+  "fuente_hash": "629049ecc77b5f3f",
+  "origen": "meta-web"
 }

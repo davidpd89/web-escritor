@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Leyendas del Jazz está dirigido a lectores adultos interesados en el jazz y sus figuras destacadas. Bill Milkowski firma una obra de 272 páginas incluida editorialmente en arte y diseño. Su temática musical lo distancia de los manuales de aprendizaje instrumental y de las novelas de ficción.",
+      "texto": "Bill Milkowski firma Leyendas del Jazz, un recorrido por figuras del jazz que anuncia su título en 272 páginas. Quien busca nombres propios del jazz reunidos en un solo volumen, y no una historia de otro género musical, encuentra aquí ese planteamiento. La edición en castellano es de Blume.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Leyendas del Jazz se ofrece en tapa dura, con 272 páginas en castellano. La encuadernación rígida resulta práctica para conservar el volumen en una biblioteca personal o entregarlo como regalo físico. Blume es la editorial responsable de esta edición.",
+      "texto": "272 páginas en tapa dura de Blume componen la edición en castellano de Leyendas del Jazz. No consta tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte Sonoro: Ser y sonido en el proceso creativo, de Jorge Gómez Aponte, trata el sonido como proceso creativo, frente a las leyendas del jazz de Bill Milkowski. Apocalipsis cine, de Peter Szendy, cambia la música por el cine.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789566439059",
+        "isbn-9781304798510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8fcc207bd05afb2c",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

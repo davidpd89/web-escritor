@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791388608254",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personal de centros sanitarios que necesita ordenar su trabajo diario en organización, funciones, coordinación y calidad en la atención sanitaria. No encaja con quien busque una lectura de divulgación general, porque el enfoque es de gestión y servicios por su personal.",
+      "texto": "Organización, funciones, coordinación y calidad en centros sanitarios centran este manual firmado por Laura Martínez Lozano, Ana Trinidad Villegas Serrano y Najat El Mansouri Yachou. Resulta útil para quienes estudian o repasan la gestión del personal sanitario en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 40 páginas se consultan con facilidad durante la jornada y se guardan sin ocupar apenas sitio. Es el único formato disponible, así que la elección es entre llevarlo encima o dejarlo en el centro como material de consulta.",
+      "texto": "Cuarenta páginas reúne la única edición disponible de Gestión y servicios en los centros sanitarios por su personal: Organización, funciones, coordinación y calidad en la atención sanitaria., editada en tapa blanda por Palmito Books. Su publicación figura el 13 de noviembre de 2026 con ISBN 9791388608254.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Atención enfermera al paciente con enfermedad de Parkinson: movilidad, seguridad y calidad de vida, de María de los Ángeles Martínez Graus coincide en el ámbito sanitario, pero allí el foco recae en el cuidado clínico de una patología concreta. En Autonomía del paciente y derechos en la atención sanitaria: Información, consentimiento y documentación clínica, de Antonio Jesús Martín Ruiz, Soufian Tourich Ouaali, Adrián Santana Álvarez pesa más el marco jurídico y documental.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388402180",
+        "isbn-9791388535499"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3be380601876454",
-  "origen": "meta-web"
+  "fuente_hash": "a2261c988c0a34f2",
+  "origen": "gemini-web"
 }

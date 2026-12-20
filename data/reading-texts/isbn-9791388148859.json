@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Boca abajo encaja con lectores interesados en la literatura de aventuras que prefieren obras de extensión moderada. Sus 212 páginas permiten abordar una lectura menos extensa que la de una novela larga, mientras que su género se aleja de los intereses de quienes buscan principalmente ensayo o poesía.",
+      "texto": "Salvador Moscardó Sánchez firma Boca abajo, clasificado en aventuras y con 212 páginas. El título breve no nombra protagonista ni lugar, así que la referencia para decidir es esa combinación de autor, género y extensión.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
         "numero_paginas"
@@ -13,16 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta práctica para llevar Boca abajo durante los desplazamientos habituales. Sus 212 páginas ofrecen una extensión manejable para alternar la lectura en casa con las sesiones fuera de ella.",
+      "texto": "Uno Editorial publica Boca abajo solo en tapa blanda. La edición en castellano tiene 212 páginas y no suma Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La piel fría (Hispánica), de Albert Sánchez Piñol, aparece entre las lecturas afines con colección Hispánica en el título. Boca abajo, de Salvador Moscardó Sánchez, se distingue por no llevar colección ni subtítulo y por sus 212 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788420412139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a43f98d0a07746c0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

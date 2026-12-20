@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca poesía en castellano en formato corto, con 64 páginas. No encaja con quien quiere narrativa o un poemario extenso de varios cientos de páginas.",
+      "texto": "Pájaros y La Cruz del Sur encabezan el poemario de Antonio Tápies Barba en solo 64 páginas. Editorial Pre-Textos lo sitúa en poesía, con una extensión breve para una lectura seguida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda en Editorial Pre-Textos, con 64 páginas. Ese tamaño cabe en bolsillo y se lee en trayecto corto sin necesidad de marcapáginas. La edición de 2026-10-28 en castellano mantiene el texto de Antonio Tápies Barba en un cuaderno ligero.",
+      "texto": "Antonio Tápies Barba publica Un derramarse de pájaros (La Cruz del Sur) en tapa blanda de Editorial Pre-Textos, con 64 páginas en castellano. No constan tapa dura, Kindle ni audiolibro para este libro de poesía.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
         "autores",
+        "titulo",
+        "edicion",
+        "editorial",
+        "numero_paginas",
         "idioma",
-        "formato_edicion"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Así procede el pájaro (El pájaro solitario) comparte el pájaro del título con Un derramarse de pájaros, pero lo presenta en singular y solitario. Juan Antonio Bernier firma aquel y Antonio Tápies Barba este, en la colección La Cruz del Sur.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388054037"
       ]
     }
   ],

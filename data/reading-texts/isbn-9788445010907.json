@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía de aventuras interesados en Reinos Olvidados. El título lo identifica como el n.º 02/06, por lo que responde menos a quienes buscan una obra independiente de cualquier serie.",
+      "texto": "El título identifica La Guerra de la Reina Araña nº 02/06 Insurrección: 2 (D&D Reinos Olvidados) como el n.º 2 de una serie de seis entregas. Thomas M. Reid firma esta obra de fantasía y aventuras vinculada a D&D Reinos Olvidados, con una insurrección como conflicto anunciado en el título.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 368 páginas en un volumen físico con cubiertas flexibles. La versión Kindle permite leer la obra en dispositivos compatibles y ajustar el tamaño de letra.",
+      "texto": "Insurrección puede adquirirse en tapa blanda o Kindle. La edición impresa de Minotauro reúne 368 páginas en castellano y corresponde al ISBN 9788445010907; Kindle es la alternativa digital de La Guerra de la Reina Araña nº 02/06 Insurrección: 2 (D&D Reinos Olvidados).",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de la Dragonlance nº 06/06 La Guerra de la Lanza: 6 comparte con La Guerra de la Reina Araña nº 02/06 Insurrección: 2 (D&D Reinos Olvidados) el tratamiento de conflictos bélicos dentro de la fantasía. La obra de Margaret Weis y Tracy Hickman se presenta como cuentos vinculados a la Guerra de la Lanza y a Dragonlance, mientras que Thomas M. Reid firma Insurrección dentro de la Guerra de la Reina Araña.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445011362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dcdbc4822d172d31",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

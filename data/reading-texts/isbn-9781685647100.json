@@ -1,34 +1,33 @@
 {
   "id": "isbn-9781685647100",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La constitución de 1999. Derecho constitucional venezolano. 5a Edición se dirige a lectores interesados en el estudio del derecho constitucional venezolano. Sus 1198 páginas y su clasificación jurídica la sitúan entre las obras extensas de consulta y formación especializada. No encaja con quien busca una introducción breve al derecho o una lectura de ficción.",
+      "texto": "Quien estudia la constitución de 1999 encuentra en Allan R Brewer-Carías una exposición de derecho constitucional venezolano. Su planteamiento corresponde a una quinta edición, dato que sitúa el texto como revisión de una obra anterior.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La constitución de 1999. Derecho constitucional venezolano. 5a Edición se ofrece en tapa blanda y reúne 1198 páginas. Es un volumen físico extenso, más apropiado para mantenerlo en un lugar de estudio que para transportarlo diariamente. La edición en castellano pertenece a Fundación Editorial Juridica Venezolana.",
+      "texto": "1198 páginas en tapa blanda forman esta quinta edición de Allan R Brewer-Carías sobre la constitución de 1999. Fundación Editorial Juridica Venezolana la publicó en castellano en 2022, con el derecho constitucional venezolano como materia declarada en el título.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La constitución de 1999. Derecho constitucional venezolano. 5a Edición puede compararse con Derecho constitucional comparado. Tomo XVII. Colección Tratado de Derecho Constitucional, también de Allan R Brewer-Carías. Ambas obras comparten autor y materia constitucional, pero la primera identifica expresamente el ordenamiento venezolano, mientras que la segunda anuncia un enfoque comparado. La elección depende del ámbito jurídico que se quiera estudiar.",
+      "texto": "Frente a Derecho constitucional comparado. Tomo XVII. Colección Tratado de Derecho Constitucional, este título se limita a Venezuela y a su constitución de 1999. Aquel amplía el foco al derecho constitucional comparado, mientras aquí el objeto queda fijado por el marco venezolano.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "248eb6916763ef3d",
-  "origen": "copilot-web"
+  "fuente_hash": "35abb7506c048ad1",
+  "origen": "meta-web"
 }

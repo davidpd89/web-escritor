@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores desde los 9 años que disfrutan de aventuras con humor en formato cómic. SUPERNINJA KURURO 4: La peligrosa ruta 51 (MAMUT 9+), de Marko Torres, tiene 48 páginas y combina Aventuras y Humor, por lo que no encaja con quien espere una novela sin ilustraciones.",
+      "texto": "MAMUT 9+ marca la edad en el propio título de Marko Torres, y el 4 indica su lugar en SUPERNINJA KURURO. A partir de los 9 años, quien sigue a Kururo encuentra aquí La peligrosa ruta 51.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en Tapa blanda, en edición de Bang Ediciones. Con 48 páginas, la tapa blanda ligera facilita llevarlo en mochila y leerlo por capítulos cortos.",
+      "texto": "SUPERNINJA KURURO 4: La peligrosa ruta 51 (MAMUT 9+) es un cómic de 48 páginas en tapa blanda publicado por Bang Ediciones el 23 de noviembre de 2026. Marko Torres firma esa edición, ISBN 9788413715544, sin tapa dura ni Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hámster Máster 3 - Fail en clase (Letra mayúscula) también es una entrega numerada de cómic infantil, con letra mayúscula. SUPERNINJA KURURO 4: La peligrosa ruta 51 (MAMUT 9+) se dirige a partir de los 9 años según su colección.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418949418"
       ]
     }
   ],

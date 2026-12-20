@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea y clásicos que buscan una novela de Harper Lee de 416 páginas. Es una elección para quien acepta una lectura extensa y quiere dedicarle varias sesiones. No encaja con quien busque un libro infantil, relatos breves o un volumen corto para terminar en un fin de semana.",
+      "texto": "Matar a un ruiseñor (Narrativa) pide tiempo de novela larga: 416 páginas de Harper Lee en la línea de clásicos de Lumen. La reedición de 2025 lo coloca junto a la narrativa contemporánea, no entre lecturas infantiles ni relatos sueltos.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 416 páginas. Es más flexible para llevar que una edición rígida de la misma extensión.",
+      "texto": "9788426433152 es el código del volumen en tapa blanda que Lumen publicó en 2025. Sus 416 páginas en castellano forman la única vía de compra registrada, sin versión Kindle ni audiolibro.",
       "evidencias": [
+        "isbn13",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ve y pon un centinela (Narrativa), de Harper Lee, comparte autoría con Matar a un ruiseñor (Narrativa). La diferencia práctica está en el tamaño: este título llega a 416 páginas frente a una lectura afín más corta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426433114"
       ]
     }
   ],

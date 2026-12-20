@@ -1,28 +1,50 @@
 {
   "id": "isbn-9788409927647",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere ordenar su imagen personal y corporativa desde la coherencia, en 120 páginas. No encaja con quien busca ficción o un manual técnico extenso, porque es un ensayo breve sobre comunicación y empresa.",
+      "texto": "César Augusto Arias Mujica plantea construir y comunicar la imagen personal y corporativa desde la coherencia. El subtítulo marca una visión humanista, útil para quien trabaja su imagen o la de una empresa.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Metaimagen: Una visión humanista para construir y comunicar la imagen personal y corporativa desde la coherencia une dos escalas, la persona y la corporación. César Augusto Arias Mujica pone la coherencia como criterio para construir esa imagen y también para comunicarla.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 120 páginas se subrayan y se llevan a reuniones; en Kindle, Metaimagen: Una visión humanista para construir y comunicar la imagen personal y corporativa desde la coherencia se consulta entera en el móvil. El primero sirve para préstamo y firma, el segundo para búsqueda rápida de conceptos.",
+      "texto": "120 páginas en tapa blanda y versión Kindle son las dos opciones de Metaimagen, de César Augusto Arias Mujica. La edición impresa figura a nombre de César Augusto Arias Mújica, en castellano y con fecha 2026-10-27.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Empoderar a las personas en las organizaciones mira hacia dentro de las organizaciones, mientras Metaimagen se centra en construir y comunicar imagen personal y corporativa. Coinciden en el terreno de empresa, con objetos distintos: personas frente a imagen.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788497991872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83134b7bd101781b",
+  "fuente_hash": "89b98551f5047aea",
   "origen": "meta-web"
 }

@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Norteña: Memorias del comienzo, de Julieta Venegas, cuenta el comienzo en 176 páginas de memorias. Encaja con quien siga su trayectoria y quiera su propia versión de los inicios, en una lectura breve y en primera persona. Quien busque ficción, una biografía escrita por otra persona o un repaso extenso de toda una carrera no encontrará aquí ese planteamiento.",
+      "texto": "Julieta Venegas escribe Norteña: Memorias del comienzo como memorias de un comienzo, en 176 páginas. Quien busca un relato personal breve, y no una biografía escrita por otra persona, encuentra aquí su propia voz en el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "176 páginas en tapa blanda se leen en pocos días y se prestan bien entre seguidores. Ese formato único es ligero para llevar de viaje.",
+      "texto": "176 páginas en tapa blanda componen la edición de Las afueras identificada como 9791399183405. Está en castellano y su publicación editorial es del 2026-05-04. Esa referencia no incluye Kindle ni una versión en tapa dura.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor), de Daisy Dunn, reconstruye la vida de Plinio desde fuera. Norteña: Memorias del comienzo, de Julieta Venegas, se presenta como memorias del comienzo escritas por su protagonista.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418708459"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a15becf9861c1962",
+  "fuente_hash": "943fbb9ff5c203f6",
   "origen": "meta-web"
 }

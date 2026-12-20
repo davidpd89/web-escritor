@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía contemporánea que siguen a José Manuel García Gil y buscan un libro breve para leer de una sentada. No encaja con quien espera narrativa o ensayo, porque Al irse la luz (POESIA) se presenta como poemario.",
+      "texto": "Al irse la luz (POESIA) reúne 104 páginas de poemas firmados por José Manuel García Gil. Resulta adecuado para lectores de poesía contemporánea en castellano que prefieren volúmenes contenidos.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 104 páginas que lo hacen ligero para llevar y anotar. Al ser el único formato disponible, resulta manejable para la relectura y para intercalar con otros libros.",
+      "texto": "Bartleby Editores,s.l edita este poemario de 104 páginas en castellano, fechado el 2026-11-30. Solo aparece Tapa blanda en los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Luz sobre la piedra, de Manuel García Verdecia, dialoga con el mismo campo semántico de luz y materia poética. Como contrapunto, Como si nunca nada: Antología (2026-1998) (POESIA), de Ada Salas, reúne un recorrido antológico amplio.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412885422",
+        "isbn-9781105950049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "993419005b28e0a1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

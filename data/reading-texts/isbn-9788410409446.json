@@ -1,33 +1,34 @@
 {
   "id": "isbn-9788410409446",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en contextos socioeducativos y necesita métodos y diseños de investigación. No encaja con quien busca narrativa o ensayo divulgativo general, por tratarse de un manual de 274 páginas con ocho autores.",
+      "texto": "Métodos y diseños de investigación en contextos socioeducativos reúne a Marta García-Lastra, José Luis García Llamas y otros seis autores. Quien diseña una investigación socioeducativa tiene aquí métodos y diseños como objeto expreso.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 274 páginas admiten subrayado, esquemas y uso continuado como libro de curso. Al figurar solo Tapa blanda, no hay versión en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "274 páginas en tapa blanda forman Métodos y diseños de investigación en contextos socioeducativos, obra colectiva de Marta García-Lastra, José Luis García Llamas, Daniel González González y otros cinco autores. Editorial Sanz y Torres lo publicó el 29 de enero de 2026 en castellano, solo en esa encuadernación entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Autismo: Fundamentos básicos: 8 (Desarrollos Diferentes), de José Quintanal Díaz y otros, que trata un ámbito específico de la educación especial, Métodos y diseños de investigación en contextos socioeducativos aborda herramientas metodológicas transversales. Ambos comparten autores como José Quintanal Díaz e Isabel Martínez Sánchez y enfoque formativo.",
+      "texto": "Autismo: Fundamentos básicos: 8 (Desarrollos Diferentes) comparte a José Quintanal Díaz e Isabel Martínez Sánchez entre sus autores. Aquel título se centra en el autismo, mientras Métodos y diseños de investigación en contextos socioeducativos trata de cómo investigar.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410409422"
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fad764545f7c65b1",
+  "fuente_hash": "87b03e45d0b005f5",
   "origen": "meta-web"
 }

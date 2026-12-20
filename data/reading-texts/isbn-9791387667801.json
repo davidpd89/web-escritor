@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387667801",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de los gatos y busca un libro corto de tiempo libre de Allan Percy para leer por ratos. No encaja con quien busque un ensayo doctrinal sobre religión, porque la editorial lo sitúa en tiempo libre.",
+      "texto": "Los gatos y su dimensión mágica constituyen el tema de La magia de los gatos (PRACTICA), de Allan Percy. La obra combina el interés por estos animales con una orientación hacia la espiritualidad y el tiempo libre, identificada también mediante la denominación PRACTICA incorporada al título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,30 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 152 páginas se llevan fácil en el bolso y se prestan para subrayar y releer. En Kindle, el mismo texto de Allan Percy se lee entero en el móvil sin cargar con el libro.",
+      "texto": "La magia de los gatos (PRACTICA) puede adquirirse en tapa blanda o Kindle. La edición impresa de Luciérnaga CAS tiene 152 páginas en castellano, mientras que Kindle ofrece el formato digital. La publicación está fechada el 17 de junio de 2026.",
       "evidencias": [
         "titulo",
-        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Nietzsche para estresados: 99 píldoras de filosofía radical contra las preocupaciones (Best Seller | No Ficción), de Allan Percy, este libro cambia la filosofía por los gatos como tema de tiempo libre. Frente a El libro de la toalla: Vacaciones mentales para inspirar tu vida (Imago Mundi), de Allan Percy, comparte autor y tono práctico, pero se centra en un animal concreto.",
+      "texto": "El libro de la toalla: Vacaciones mentales para inspirar tu vida (Imago Mundi), también de Allan Percy, comparte con La magia de los gatos (PRACTICA) su orientación hacia el tiempo libre y una dimensión personal. La diferencia está en el asunto central: La magia de los gatos (PRACTICA) relaciona a los gatos con la magia, mientras que El libro de la toalla: Vacaciones mentales para inspirar tu vida (Imago Mundi) plantea las vacaciones mentales como fuente de inspiración.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423365159",
-        "isbn-9788499083667"
+        "isbn-9788423365159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2d84809d43eb2ca",
-  "origen": "meta-web"
+  "fuente_hash": "689e4ed58b865547",
+  "origen": "copilot-web"
 }

@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee narrativa de Junichiro Tanizaki y busca una novela en castellano de 304 páginas. Quien prefiera relatos breves o lecturas actuales de otro ámbito puede no encontrar aquí lo que busca.",
+      "texto": "Junichiro Tanizaki firma El amor de un idiota (NE) (Maestros de la literatura japonesa) dentro de Maestros de la literatura japonesa. El amor de un idiota anuncia el vínculo que sostiene la novela.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer en casa o llevar en el bolso. Sus 304 páginas se manejan bien en una edición de Satori Ediciones pensada para la lectura continuada.",
+      "texto": "304 páginas en tapa blanda contienen El amor de un idiota (NE) (Maestros de la literatura japonesa), de Junichiro Tanizaki. Satori Ediciones lo publica en castellano el 2026-11-09 dentro de Maestros de la literatura japonesa. No figura tapa dura, Kindle ni audiolibro como alternativa.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónica de una cocina (Maestros de la literatura japonesa), de Junichiro Tanizaki, comparte autor y colección Maestros de la literatura japonesa. El amor de un idiota (NE) (Maestros de la literatura japonesa) se centra en un amor; Crónica de una cocina (Maestros de la literatura japonesa) se centra en una cocina.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410404267"
       ]
     }
   ],

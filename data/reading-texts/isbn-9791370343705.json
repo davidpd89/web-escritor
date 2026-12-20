@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que quiere practicar números mediante propuestas lúdicas publicadas por Susaeta Ediciones. No es para quien busca un cuento lineal, ya que organiza 80 juegos en 40 páginas.",
+      "texto": "Números (80 juegos) practica las cifras con 80 actividades en 40 páginas, no con un álbum para nombrar números. Resulta adecuado para quien ya los reconoce y quiere ejercitarlos juego a juego. La extensión del cuaderno permite avanzar poco a poco sin agotar la propuesta en una sola sesión.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se trabaja resolviendo actividades numéricas repartidas en 40 páginas en castellano. El propio título, Números (80 juegos), anticipa un repertorio de ejercicios breves para alternar.",
+      "texto": "Resolver actividades por tandas estructura el uso de Números: 80 juegos distribuidos en 40 páginas. Cada juego retoma las cifras con una tarea distinta y deja constancia de lo ya completado al pasar de página. Retomar el cuaderno otro día significa continuar donde se quedó, sin repetir los juegos terminados.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, acorde con una publicación de 40 páginas pensada para pasar hojas con facilidad. Resulta manejable para llevar en carpeta o viaje sin añadir peso de cartón.",
+      "texto": "40 páginas en tapa blanda forman Números (80 juegos), de Susaeta Ediciones, con fecha del 2026-05-18. La edición en castellano funciona como cuaderno de actividades y es la única disponible. No consta en tapa dura ni en digital, así que los 80 juegos se completan sobre estas páginas flexibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Letras (80 juegos) comparte los 80 juegos y el planteamiento de cuaderno, pero cambia los números por letras que se practican actividad a actividad. Brillo en el espacio (Color y brillo en la oscuridad) abandona los juegos y propone colorear galaxias, estrellas y planetas. La elección entre ambos afines depende de si se quiere seguir ejercitando con juegos o cambiar a colorear.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343712",
+        "isbn-9788410843271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bd6d9ea6360b526f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

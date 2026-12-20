@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa basada en hechos reales y biografías y memorias, en un libro de Hu Anyan de 288 páginas. No encaja con quien prefiera ficción inventada o una lectura mucho más breve.",
+      "texto": "Hu Anyan centra El repartidor de Pekín en un oficio y una ciudad concretos, dentro de Narrativa basada en hechos reales. Alfaguara lo incluye en biografías y memorias y ensayo, con 288 páginas. La lectura parte de hechos reales, no de una trama inventada anunciada como novela.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El repartidor de Pekín (Narrativa basada en hechos reales) solo está en tapa blanda, en la edición de Alfaguara en castellano. Las 288 páginas de Hu Anyan quedan en un volumen manejable para leer a diario, subrayar pasajes y retomar la lectura donde se dejó. Al terminar, el ejemplar en papel se puede prestar a quien busque biografías y memorias basadas en hechos reales.",
+      "texto": "Alfaguara edita El repartidor de Pekín únicamente en tapa blanda, en castellano. El volumen de Hu Anyan tiene 288 páginas y fecha del 17 de marzo de 2026. No figura Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La bola (Narrativa basada en hechos reales) comparte colección, pero su título no anuncia oficio ni ciudad. Vida de Leonardo: El chico de Vinci, el hombre universal, el errante (Narrativa basada en hechos reales) se centra en Leonardo frente al repartidor de Pekín.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410299542",
+        "isbn-9788420477503"
       ]
     }
   ],

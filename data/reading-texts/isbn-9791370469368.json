@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de cómic que siguen a un príncipe que nunca vio un bosque. Sus 62 páginas lo hacen breve y manejable para quien empieza a leer historias en viñetas. No encaja con quien busque una novela juvenil extensa o una lectura solo de texto.",
+      "texto": "El príncipe que nunca vio un bosque pertenece al cómic infantil y juvenil, con un príncipe y un bosque como referencias centrales. La obra de Cedenilla Carrasco, Miguel ÁngelYCedenilla Carrasco, Fernando plantea desde su título la relación entre un personaje principesco y un entorno natural desconocido para él. Su clasificación corresponde a la narrativa gráfica destinada al público infantil.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grupo Editorial Círculo Rojo lo edita en tapa blanda, con 62 páginas en castellano. Es un volumen corto y ligero para manos infantiles, para llevar en la mochila o leer antes de dormir. La cubierta flexible facilita hojearlo sin que resulte rígido.",
+      "texto": "El príncipe que nunca vio un bosque tiene 62 páginas en tapa blanda. Grupo Editorial Círculo Rojo publica esta edición en castellano, identificada con el ISBN 9791370469368. El volumen corresponde a la obra gráfica de Cedenilla Carrasco, Miguel ÁngelYCedenilla Carrasco, Fernando.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nadie regresa del bosque encantado (Cómic infantil juvenil), de Robin Robinson, comparte con El príncipe que nunca vio un bosque su formato de cómic infantil y la presencia de un bosque como elemento central. El primero anuncia un bosque encantado del que nadie regresa; el segundo presenta a un príncipe que nunca ha visto un bosque. La diferencia está entre una amenaza asociada al lugar y el desconocimiento del entorno por parte del personaje.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788411408554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6de5d08f55ad92ae",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

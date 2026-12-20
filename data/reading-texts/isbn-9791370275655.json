@@ -1,57 +1,45 @@
 {
   "id": "isbn-9791370275655",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "SEA_C_001_4B reúne servicios de control de plagas y organismos nocivos, y SEA_A_1697_04 es su pieza sobre residuos. Begoña Martínez Escudier la firma para IC Editorial en 88 páginas. Interesa a quien cursa esa formación y llega al bloque de residuos generados.",
+      "texto": "Begoña Martínez Escudier reúne en 88 páginas el manual SEA_A_1697_04. Identificación y gestión de los residuos generados. SEA_C_001_4B. Servicios de control de plagas/organismos nocivos. Encaja con alumnado o profesionales vinculados a servicios de control de plagas y gestión de residuos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Identificación y gestión de residuos generados articula SEA_A_1697_04, sin salir del marco de plagas y organismos nocivos. Begoña Martínez Escudier lo encuadra en SEA_C_001_4B. Son 88 páginas en castellano, fechadas el 2026-12-04.",
-      "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Residuos generados en control de plagas: SEA_A_1697_04 solo se vende en papel blando de 88 páginas. IC Editorial publica en castellano a Begoña Martínez Escudier, ISBN 9791370275655, con fecha 2026-12-04. No hay Kindle ni audiolibro para esta pieza SEA_C_001_4B.",
+      "texto": "IC Editorial ofrece este título en tapa blanda, con 88 páginas en castellano y fecha de publicación del 4 de diciembre de 2026. Todo el contenido del código SEA_A_1697_04 se presenta en ese único formato impreso.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "idioma",
-        "autores",
-        "isbn13",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "SEA_A_1697_03. Cumplimentación del certificado de servicio de biocidas. SEA_C_001_4B. Servicios de control de plagas/organismos nocivos comparte serie y autora, Begoña Martínez Escudier. Uno cumplimenta el certificado de servicio de biocidas; este identifica y gestiona residuos generados.",
+      "texto": "SEA_A_1697_03. Cumplimentación del certificado de servicio de biocidas. SEA_C_001_4B. Servicios de control de plagas/organismos nocivos, de Begoña Martínez Escudier pertenece al mismo itinerario SEA_C_001_4B, pero aborda la certificación de biocidas en vez de los residuos. SEA_A_1697_01. Preparación y mantenimiento de los equipos de aplicación. SEA_C_001_4B, de Begoña Martínez Escudier cubre la fase previa de equipos antes de la gestión residual.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370274825"
+        "isbn-9791370274825",
+        "isbn-9791370274290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd937549748a457f",
-  "origen": "meta-web"
+  "fuente_hash": "5937f1558274dd96",
+  "origen": "gemini-web"
 }

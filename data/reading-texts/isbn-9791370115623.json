@@ -1,41 +1,53 @@
 {
   "id": "isbn-9791370115623",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien consulta la Ley del Registro Civil y su Reglamento con concordancias e índices analíticos. No encaja con quien busca un manual explicativo, porque reúne el texto legal básico en 160 páginas.",
+      "texto": "Ley del Registro Civil y Reglamento, de S.L. Editorial Colex, reúne en 160 páginas la ley y su reglamento, fechados el 2025-01-01. Quien necesite consultar normativa del Registro Civil con concordancias e índices analíticos tiene aquí ambas piezas juntas en texto legal basico. No es un comentario doctrinal, sino el texto legal acompañado de ese aparato de localización.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Registro Civil da nombre a las dos piezas del volumen: la Ley del Registro Civil y su Reglamento, en 160 páginas de S.L. Editorial Colex. Concordancias, modificaciones resaltadas e índices analíticos acompañan a ambas normas dentro de texto legal basico. Esa organización sirve para localizar un precepto y ver sus modificaciones sin salir del mismo ejemplar.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Colex consta solo en tapa blanda, con 160 páginas en castellano para consultar la Ley del Registro Civil y Reglamento de forma frecuente en papel. Su tamaño permite llevarlo en una carpeta de trabajo, marcar concordancias y localizar preceptos con los índices analíticos. Entre los formatos disponibles no figura Kindle, por lo que no se lee en el móvil desde esta ficha.",
+      "texto": "Ley del Registro Civil y Reglamento, de S.L. Editorial Colex, salió el 2025-01-01 con ISBN 9791370115623. Son 160 páginas en tapa blanda y en castellano en texto legal basico, suficientes para reunir la ley y su reglamento sin llegar al grosor de los códigos administrativos de Colex. El título no indica espiral, así que quien lo consulte trabajará con una encuadernación blanda convencional.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "isbn13",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Código civil (ENCUADERNACIÓN CON ESPIRAL): Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico), de S.L. Editorial Colex. Comparten uso de consulta, pero este se limita al Registro Civil y su Reglamento.",
+      "texto": "Estatuto de los Trabajadores y Ley de la Jurisdicción Social: Contiene concordancias, modificaciones resaltadas e índices analíticos (texto legal basico) también reúne dos textos con índices analíticos. Ley del Registro Civil y Reglamento se diferencia por su materia registral frente a la laboral y social.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370116071"
+        "isbn-9791370115548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da41d0f533872cbf",
+  "fuente_hash": "9709b1008709acc3",
   "origen": "meta-web"
 }

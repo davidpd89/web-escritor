@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El árbol de los cuervos: Los cuentos del fénix II.: 2 se dirige a lectores de fantasía que también buscan aventuras y relatos. Su combinación de géneros se aleja de la narrativa realista y de los libros centrados exclusivamente en asuntos cotidianos.",
+      "texto": "El título lo identifica como el n.º 2 dentro de Los cuentos del fénix II., con 392 páginas firmadas por Andrea Manfredini Font. Encaja con lectores de relatos de fantasía y aventuras que prefieren piezas breves encadenadas a una novela lineal.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 392 páginas de El árbol de los cuervos: Los cuentos del fénix II.: 2 en un volumen físico. Este formato permite conservar la obra en papel y transportarla sin la rigidez de una encuadernación de tapa dura.",
+      "texto": "Tapa blanda define la única edición disponible de El árbol de los cuervos: Los cuentos del fénix II.: 2 en Somos Fénix Books S.l. El volumen reúne 392 páginas en castellano con fecha del 2026-11-26.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El árbol de los cuervos: Los cuentos del fénix II.: 2 comparte la estructura de ficción breve fantástica con Conan: Las Crónicas Nemedias III: El fénix en la espada y otros relatos, de Robert Ervin Howard. En comparación con Cuentos de la Dragonlance nº 06/06 La Guerra de la Lanza: 6, de Margaret Weis, Tracy Hickman, no se apoya en una franquicia compartida tan extensa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445011362",
+        "isbn-9788418878114"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b41e3f9b119ea0af",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

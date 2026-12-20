@@ -1,26 +1,42 @@
 {
   "id": "isbn-9788441552708",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en comprender cómo la inteligencia artificial y las grandes tendencias pueden influir en las inversiones. Su enfoque económico encaja menos con quienes buscan aprender programación o utilizar herramientas de inteligencia artificial.",
+      "texto": "Joseph H. Davis examina cómo la IA y otras megatendencias darán forma a las inversiones. Quien sigue economía y empresa con atención a la IA encuentra aquí ese cruce en 224 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 224 páginas en un ejemplar físico que permite subrayar y tomar anotaciones directamente sobre el papel. Kindle facilita la consulta durante los desplazamientos y permite utilizar las funciones de búsqueda y marcado del lector digital.",
+      "texto": "Anaya Multimedia publica 224 páginas en tapa blanda, además de Kindle. Futuro a la vista: Cómo la IA y otras megatendencias darán forma a las inversiones (TÍTULOS ESPECIALES) queda en esos dos formatos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A toda máquina: China y la gran carrera por el futuro, de Dan Wang, mira el futuro desde China. Joseph H. Davis lo mira desde la IA, otras megatendencias y su efecto en las inversiones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52813f736613a333",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e65c4775fe2280b0",
+  "origen": "meta-web"
 }

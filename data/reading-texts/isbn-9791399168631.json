@@ -1,27 +1,41 @@
 {
   "id": "isbn-9791399168631",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales y lectores interesados en desarrollar sus conocimientos sobre negociación. Su planteamiento combina metodología y experiencia acumulada durante 40 años, por lo que responde a un interés diferente del estudio de la economía desde una perspectiva exclusivamente teórica.",
+      "texto": "Josep Vicens Torradas resume una metodología apoyada en 40 años de experiencia en negociaciones. Negociar y triunfar se dirige por su propio subtítulo a quien quiere ese método, dentro de TEMATICOS.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 230 páginas en tapa blanda permiten alternar la lectura continuada con las consultas puntuales durante la jornada laboral. El soporte físico facilita añadir anotaciones y señalar los pasajes relacionados con los métodos de negociación.",
+      "texto": "Josep Vicens Torradas concentra su metodología de negociación en 230 páginas en tapa blanda de Libros de Cabecera, en la colección TEMATICOS. El subtítulo remite a 40 años de experiencia y la edición en castellano no suma Kindle ni audiolibro.",
       "evidencias": [
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Headhunting: saber buscar, saber elegir: Qué hay detrás de la búsqueda de talento (TEMATICOS), de Jordi Berenguer Vall-llobera, comparte colección y terreno profesional. Negociar y triunfar se centra en negociar, mientras Headhunting se centra en buscar y elegir talento.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399111446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b13ff51dbf84153",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6f85bd46661add1e",
+  "origen": "meta-web"
 }

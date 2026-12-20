@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788419043511",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Semra Haksever propone rituales, hechizos y pociones para el día a día en Magia para el día a día. Quien busque una novela juvenil o un tratado religioso académico encontrará un libro práctico de espiritualidad.",
+      "texto": "Los rituales, hechizos y pociones aplicados a la vida cotidiana constituyen el contenido anunciado de Magia para el día a día: Rituales, hechizos y pociones para una vida mejor (MISTICA). Semra Haksever presenta una propuesta práctica vinculada con la magia y la espiritualidad, integrada en la colección MISTICA.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,22 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Magia para el día a día: Rituales, hechizos y pociones para una vida mejor (MISTICA), de Semra Haksever, tiene 160 páginas en tapa dura de Cinco Tintas. La cubierta rígida lo hace apto para dejarlo a mano en casa, consultarlo a menudo y regalarlo con mejor presencia que una tapa blanda. Solo consta ese formato, sin Kindle para llevar rituales y pociones en el móvil.",
+      "texto": "Magia para el día a día: Rituales, hechizos y pociones para una vida mejor (MISTICA) se publica en tapa dura, con una extensión de 160 páginas. Cinco Tintas firma esta edición en castellano, publicada el 26 de enero de 2026 e identificada mediante el ISBN 9788419043511.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro de la brujería (Magia y misterio) (Enciclopedia visual) es también de Semra Haksever y comparte magia y misterio. Magia para el día a día se diferencia por su enfoque en rituales, hechizos y pociones cotidianos.",
+      "texto": "El libro de la brujería (Magia y misterio) (Enciclopedia visual) y Magia para el día a día: Rituales, hechizos y pociones para una vida mejor (MISTICA) comparten autora, Semra Haksever, y temática mágica. El primero se presenta como una enciclopedia visual sobre brujería, mientras que el segundo concentra su propuesta en rituales, hechizos y pociones destinados a la vida cotidiana.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9780241837832"
@@ -37,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e6c7dc5a397c057",
-  "origen": "meta-web"
+  "fuente_hash": "922e57344aec4e6c",
+  "origen": "copilot-web"
 }

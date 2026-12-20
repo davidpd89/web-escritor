@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la narrativa romántica contemporánea con referencias al mundo de las librerías. El título sitúa el amor y los secretos como elementos centrales, por lo que responde a una búsqueda de ficción sentimental antes que de literatura documental sobre libros.",
+      "texto": "Una librería junto a un lago constituye el escenario anunciado de Amor y secretos en la librería del lago (ROMÁNTICA), de Laura Bloom. El título reúne una relación amorosa y secretos, mientras que su pertenencia a la colección ROMÁNTICA identifica el romance como componente principal.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura resulta adecuada para quienes buscan un ejemplar físico destinado al regalo o a la biblioteca personal. Sus 352 páginas y la encuadernación rígida favorecen la conservación del volumen frente a la comodidad de transportarlo diariamente.",
+      "texto": "Amor y secretos en la librería del lago (ROMÁNTICA) se publica en tapa dura, con una extensión de 352 páginas. Newton Compton Editores firma esta edición en castellano, fechada el 15 de junio de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La pequeña biblioteca de los secretos (GRANDES EMOCIONES), de Jenny Colgan, comparte con Amor y secretos en la librería del lago (ROMÁNTICA) la combinación de un espacio relacionado con los libros y la presencia de secretos. La diferencia está en el énfasis anunciado: Laura Bloom incorpora expresamente el amor y sitúa la librería junto a un lago, mientras que Jenny Colgan destaca los secretos de una pequeña biblioteca.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388259494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "70aa736da007a7fa",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

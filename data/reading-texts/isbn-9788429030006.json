@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788429030006",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan derecho deportivo, en concreto corrupción o fraude deportivo, violencia, dopaje y lesiones deportivas. No encaja con quien quiera una crónica deportiva o una novela, porque Anjara Argibay Muñoz plantea el tema desde los delitos deportivos en 240 páginas.",
+      "texto": "Corrupción o fraude deportivo, violencia, dopaje y lesiones deportivas delimitan el campo que estudia Anjara Argibay Muñoz. Quien trabaja o estudia Derecho deportivo encuentra esos cuatro frentes reunidos en un mismo volumen.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en la edición de Editorial Reus, así que la decisión no es entre formatos sino si ese uso encaja con la consulta frecuente. Sus 240 páginas sobre corrupción o fraude deportivo, violencia, dopaje y lesiones deportivas se pueden abrir, marcar y revisar por apartados sin cargar un tomo rígido. Para un despacho o una mesa de estudio funciona como volumen de trabajo; para conservarlo con mucho uso, la cubierta blanda pedirá más cuidado.",
+      "texto": "240 páginas en tapa blanda forman el volumen de Editorial Reus S.a. sobre corrupción o fraude deportivo, violencia, dopaje y lesiones deportivas. Salió el 9 de marzo de 2026 en castellano, dentro de Derecho deportivo. Los formatos disponibles se limitan a esa tapa blanda.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aspectos legales de la ciberseguridad (Estudios) comparte el enfoque jurídico sobre un ámbito concreto, aunque allí el objeto es la ciberseguridad y aquí el deporte. El fraude en la adquisición de empresas. Análisis jurídico-penal de la negociación, due diligence y compraventa también trata el fraude, pero en compraventas de empresas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388510533",
+        "isbn-9788410856790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "184a69bc2f341577",
+  "fuente_hash": "e7bca2d0c8ef7d38",
   "origen": "meta-web"
 }

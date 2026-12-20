@@ -1,27 +1,41 @@
 {
   "id": "isbn-9786630522464",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El contenido se dirige a estudiantes de medicina y profesionales sanitarios interesados en las patologías pulmonares inflamatorias de origen extrahospitalario. Su delimitación a un contexto hospitalario concreto encaja menos con quienes buscan una introducción general a las enfermedades respiratorias.",
+      "texto": "Neumopatía inflamatoria aguda extrahospitalaria en el hospital de Sancti Espíritus es el caso que caracterizan Anied Hernández Reyes, Javier Armando Garcìa Dìaz y Tahiyaly Navarro. Su lector es sanitario y busca esa caracterización localizada.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 52 páginas en tapa blanda conforman un volumen de extensión reducida sobre una patología pulmonar específica. El formato impreso facilita su incorporación a materiales de estudio sanitario y permite señalar los apartados que requieran consultas posteriores.",
+      "texto": "52 páginas en tapa blanda de Editorial Academica Espanola tiene Caracterización de la neumopatía inflamatoria aguda extrahospitalaria: Nuemopatìa en el hospital de Sancti Espíritus. Lo firman Anied Hernández Reyes, Javier Armando Garcìa Dìaz y Tahiyaly Navarro. No hay otro formato disponible y la fecha es 2026-10-16.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aturdimiento miocárdico neurogénico: Revisión de la evidencia actual en Pediatría revisa evidencia en Pediatría. Caracterización de la neumopatía inflamatoria aguda extrahospitalaria: Nuemopatìa en el hospital de Sancti Espíritus caracteriza un cuadro en un hospital concreto.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786630527643"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "747b26442de9ed54",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c03fdd53347ca819",
+  "origen": "meta-web"
 }

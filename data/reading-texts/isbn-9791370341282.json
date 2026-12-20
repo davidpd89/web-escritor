@@ -1,29 +1,54 @@
 {
   "id": "isbn-9791370341282",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Psicologia se dirige a lectores adultos interesados en comprender el origen y la evolución de la psicología como disciplina científica. Su enfoque histórico y conceptual encaja menos con quienes buscan ejercicios de autoayuda o consejos prácticos para resolver problemas personales.",
+      "texto": "Quienes buscan un recorrido panorámico por las ramas y orígenes de la disciplina encuentran en Psicologia una introducción de Giussy Russo. El texto conecta la reflexión sobre las pasiones y el alma con la consolidación científica de la psicología.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido contrasta la indagación filosófica y literaria sobre la psyché con la investigación sistemática surgida tras la Edad Moderna. Presenta los distintos campos de estudio como vías abiertas de exploración.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Psicologia está editado en tapa dura y cuenta con 256 páginas. La cubierta rígida facilita la conservación de un volumen destinado a consultar cuestiones relacionadas con la historia de la disciplina y sus diferentes campos de investigación.",
+      "texto": "Susaeta Ediciones edita Psicologia en tapa dura, con 256 páginas en castellano y sin alternativa digital ni en audiolibro en el catálogo. La ficha la identifica como Tapa dura · Susaeta Ediciones, publicada el 2026-09-09 bajo el ISBN 9791370341282. Quien busque una edición de consulta breve sobre la disciplina tiene aquí una única opción física registrada.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Este dolor no es mío: Identifica y resuelve los traumas familiares heredados, Nueva edición ampliada y actualizada. (Psicoemoción), de Mark Wolynn, la obra de Giussy Russo se centra en el mapa histórico y disciplinar antes que en un protocolo terapéutico concreto. Frente a La mente bien ajardinada: Las ventajas de vivir al ritmo de las plantas (Best Seller | Ficción), de Sue Stuart-Smith, prescinde del eje en la jardinería.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411082778",
+        "isbn-9788466395731"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18a3966c97d9f59d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "28855ffc6753b4b0",
+  "origen": "gemini-web"
 }

@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la literatura latinoamericana y quieren seguir cómo aparecen las aves en ella. No encaja con quien busque una guía de identificación de aves, porque La república de los pájaros: Aves en la literatura latinoamericana (Coraquenque), de Niall Binns, es un ensayo literario.",
+      "texto": "Niall Binns estudia las aves en la literatura latinoamericana en La república de los pájaros: Aves en la literatura latinoamericana (Coraquenque). Es un ensayo para quien cruza literatura y mundo animal, publicado por Guillermo Escolar Editor.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para una lectura de 292 páginas con pausas y vueltas atrás. Su tamaño manejable lo hace apto para leer en casa o llevarlo en la bolsa sin depender del móvil.",
+      "texto": "292 páginas forman la edición en tapa blanda de Guillermo Escolar Editor, única disponible. No hay Kindle ni audiolibro para La república de los pájaros: Aves en la literatura latinoamericana (Coraquenque).",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El agua en la literatura griega (Análisis y crítica) también examina un elemento natural en la literatura, pero en el ámbito griego. Niall Binns se centra en las aves y en la literatura latinoamericana, un corpus distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387789688"
       ]
     }
   ],

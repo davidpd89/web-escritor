@@ -1,57 +1,53 @@
 {
   "id": "isbn-9788410645981",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan fantasía y prefieren tener una colección completa en un solo volumen. Los siete libros de C S Lewis ocupan 848 páginas en tapa dura. Por su extensión, encaja menos con quienes buscan lecturas breves o entregas independientes.",
+      "texto": "C. S. Lewis reúne los libros 1 al 7 en Las crónicas de Narnia (libros 1 al 7, edición de lujo con cantos tintados). Reúne fantasía y aventuras para público infantil en un solo volumen.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición reúne los libros 1 al 7 en tapa dura con cantos tintados. HarperCollins Ibérica publica el volumen en castellano, con 848 páginas y fecha editorial del 25 de marzo de 2026. El ISBN 9788410645981 permite distinguir esta presentación de otras recopilaciones de la obra.",
+      "texto": "HarperCollins Ibérica la presenta como edición de lujo con cantos tintados y fecha 2026-03-25. Reúne los libros 1 al 7 de Las crónicas de Narnia en 848 páginas, con ISBN 9788410645981.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "idioma",
-        "numero_paginas",
+        "titulo",
         "fecha_publicacion",
+        "numero_paginas",
         "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la opción para conservar los siete libros reunidos en un volumen físico con cantos tintados; Kindle permite leerlos en un dispositivo electrónico y el audiolibro, escucharlos. La edición física de HarperCollins Ibérica tiene 848 páginas. La elección depende de si se prefiere una recopilación para la estantería, la lectura digital o la escucha.",
+      "texto": "848 páginas corresponden a la tapa dura de HarperCollins Ibérica fechada el 2026-03-25. Junto a ella figuran Kindle y Audiolibro, de modo que la elección es entre el volumen impreso de los libros 1 al 7 y esas dos alternativas.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las Crónicas de Narnia, Edición de lujo, tapa dura con estuche: 7 libros en 1 es la comparación más directa porque también reúne la colección de C S Lewis en un volumen. Ambas ediciones comparten la encuadernación en tapa dura, pero ofrecen presentaciones distintas. La de HarperCollins Ibérica tiene 848 páginas y cantos tintados, mientras que la edición afín incorpora un estuche.",
+      "texto": "Las Crónicas de Narnia: El sobrino del mago (Libro 1) (JUVENIL) permite leer por separado el Libro 1 de C. S. Lewis. Este volumen cambia esa lectura parcial por la reunión de los libros 1 al 7 en una edición de lujo con cantos tintados.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781400258291"
+        "isbn-9788418774942"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ab109a61498aa41",
-  "origen": "copilot-web"
+  "fuente_hash": "b47d1915201c2baa",
+  "origen": "meta-web"
 }

@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic interesados en el misterio y en la obra de Chester Gould. Quien busque una novela de misterio sin viñetas o una lectura infantil encontrará aquí otro formato.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura del Pack 02 - Dick Tracy de Chester Gould protege un volumen de 300 páginas pensado para releer y conservar en la estantería. El formato se presta a la lectura pausada en casa, con las viñetas bien visibles. Los formatos disponibles no incluyen tapa blanda, Kindle ni audiolibro, así que no hay que comparar con otras ediciones de Plan B Publicaciones.",
+      "texto": "Chester Gould aparece como autor único de Pack 02 - Dick Tracy, identificado por el 02 y por el nombre Dick Tracy. Sus 300 páginas lo clasifican entre misterio y thriller y cómic y novela gráfica. Plan B Publicaciones lo fecha el 2026-09-03, como volumen recopilatorio en forma de pack.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Con 300 páginas, Pack 02 - Dick Tracy sale en tapa dura con Plan B Publicaciones, S.l., fechado el 2026-09-03. Es la única variante registrada para el ISBN 9791388441110. La elección se reduce a ese tomo duro en castellano de Chester Gould.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "fecha_publicacion",
+        "numero_paginas",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dick Tracy 1951-1952, de Chester Gould, acota el periodo 1951-1952 en el título, mientras Pack 02 - Dick Tracy se identifica como pack. Pack - agente secreto x-9, de Al Williamson, Archie Goodwin, también usa la fórmula pack, pero cambia Dick Tracy por agente secreto x-9.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388074653",
+        "isbn-9791388441257"
       ]
     }
   ],

@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791388078484",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a las necesidades de profesionales jurídicos y responsables de cumplimiento normativo que trabajan en la elaboración de políticas y programas. Su finalidad documental se distancia de las lecturas destinadas a conocer el derecho desde una perspectiva divulgativa.",
+      "texto": "Eloy Velasco Núñez reúne modelos, políticas y programas de Compliance y documentos para su confección. El planteamiento es documental y aplicado a elaborar esos textos, más que una exposición general sobre derecho.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 470 páginas en tapa blanda, el volumen tiene una extensión propia de una obra de consulta profesional. La edición física permite señalar documentos y recuperar apartados concretos durante la preparación de programas de cumplimiento normativo.",
+      "texto": "Modelos, políticas y programas de Compliance: Documentos para su confección, de Eloy Velasco Núñez, suma 470 páginas en tapa blanda con La LEY. Esa es la única vía de lectura entre los formatos disponibles, sin versión en Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía práctica de «compliance» empresarial con especial referencia a las pymes. Paso a paso: Claves y herramientas para integrar el «compliance» en el día a día se centra en pymes, con mapas de riesgos, políticas y controles. Modelos, políticas y programas de Compliance: Documentos para su confección pone el acento en los documentos para confeccionar políticas y programas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370651442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7da99a137682e21d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "104dbfa3fcee5ae8",
+  "origen": "meta-web"
 }

@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo interesados en religión y espiritualidad y en El Quijote desde la frontera y la resistencia morisca. No encaja con quien busca narrativa contemporánea o un libro infantil, ya que la editorial lo incluye en juvenil, religión y espiritualidad pero con enfoque ensayístico.",
+      "texto": "Fernando Mora Zahonero reúne en Ética de la frontera. Caballería espiritual y resistencia morisca en El Quijote un estudio sobre caballería espiritual y resistencia morisca. Sus 180 páginas se dirigen a lectores dispuestos a cruzar crítica literaria e historia religiosa. Quien espere una lectura ligera ajena al universo cervantino encontrará un terreno más denso.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ética de la frontera. Caballería espiritual y resistencia morisca en El Quijote, de Fernando Mora Zahonero, solo aparece en tapa blanda, con 180 páginas, en edición de Mandala Ediciones. Ese formato en papel permite subrayar referencias a El Quijote y llevarlo a clase sin depender de batería, con el texto en castellano.",
+      "texto": "Ciento ochenta páginas presenta la edición de Mandala Ediciones en tapa blanda, única presentación disponible en el catálogo. Publicada en castellano el 2026-11-09 bajo el ISBN 9791388385339, carece de edición electrónica o sonora asociada. Todo el estudio se concentra en ese ejemplar impreso.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formato_edicion",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con respecto a Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin, este ensayo ancla su examen en El Quijote y la resistencia morisca en vez de recorrer el esoterismo general. Frente a Asalto evangélico. Una religión al servicio del poder: 6 (A fondo), de Alejandro Pérez Polo, desplaza el foco hacia la caballería espiritual y la frontera.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032585",
+        "isbn-9788446059202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0731b20057a83be8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

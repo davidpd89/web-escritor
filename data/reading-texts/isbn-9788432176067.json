@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788432176067",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de religión y espiritualidad interesados en la contemplación, tema que anuncia el título. Sus 52 páginas no encajan con quien busque un tratado amplio o una novela.",
+      "texto": "Fernando Ocáriz Braña escribe una carta pastoral sobre la contemplación, fechada en el título como 16.X.2026. Pertenece a Libros sobre el Opus Dei. Son 52 páginas, formato breve de carta.",
       "evidencias": [
-        "categorias",
+        "autores",
         "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Carta pastoral 16.X.2026: Sobre la contemplación (Libros sobre el Opus Dei), de Fernando Ocáriz Braña, está en tapa blanda con Ediciones Rialp. Con 52 páginas, es un cuadernillo ligero para llevar a una reunión, leer de una vez y guardar entre otros textos breves. No figura formato digital, así que las anotaciones sobre la contemplación se harán en el propio ejemplar.",
+      "texto": "Ediciones Rialp publica 52 páginas en tapa blanda, con fecha editorial 2026-10-19. Carta pastoral 16.X.2026: Sobre la contemplación (Libros sobre el Opus Dei) no tiene tapa dura. Tampoco constan Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La moral cristiana es un camino (Libros del barquero) comparte el ámbito religioso y una orientación práctica. Carta pastoral 16.X.2026: Sobre la contemplación (Libros sobre el Opus Dei) se distingue por ser carta pastoral y tratar la contemplación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788432173080"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfcf02c0fe577411",
+  "fuente_hash": "81fe0a0300f75235",
   "origen": "meta-web"
 }

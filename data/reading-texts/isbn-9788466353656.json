@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías y memorias de Raúl Gómez (Maraton Man). No encaja con quien busque ficción, porque La vida mola (Best Seller | Ficción) se clasifica en biografías y memorias y suma 272 páginas.",
+      "texto": "Raúl Gómez (Maraton Man) firma La vida mola (Best Seller | Ficción), de 272 páginas. Penguin Bolsillo lo clasifica en biografías y memorias y en ocio y tiempo libre, pese a la etiqueta Ficción del título. La fecha de publicación es 2021-04-15.",
       "evidencias": [
-        "categorias",
         "autores",
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La vida mola (Best Seller | Ficción) se presenta como libro de bolsillo de Penguin Bolsillo con 272 páginas para llevar y leer por tramos. El papel permite subrayar, prestar o regalar el ejemplar de Raúl Gómez (Maraton Man) sin depender de una cuenta digital. Quien lo quiera en móvil no tiene esa opción entre los formatos ofrecidos.",
+      "texto": "272 páginas en libro de bolsillo publica Penguin Bolsillo desde el 2021-04-15. No figuran Kindle ni audiolibro para La vida mola (Best Seller | Ficción).",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
+        "numero_paginas",
         "edicion",
         "editorial",
-        "numero_paginas",
-        "autores"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo el aro: Aprender del éxito y del fracaso (Best Seller | No Ficción), de Pau Gasol, marca No Ficción donde Raúl Gómez (Maraton Man) lleva Ficción. Mi vida: instrucciones de uso (Best Seller | Ficción), de Marian Keyes, comparte esa segunda etiqueta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466369466",
+        "isbn-9788466343138"
       ]
     }
   ],

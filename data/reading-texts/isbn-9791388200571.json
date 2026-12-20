@@ -1,32 +1,36 @@
 {
   "id": "isbn-9791388200571",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie de Eme Moragues y busca el volumen dedicado a gioachino rossini dentro de arte y diseño. No encaja con quien quiere novela histórica o un estudio general de música sin vinculación a esta colección.",
+      "texto": "Vol. XIII + gioachino rossini atrae a quien busca el volumen de gioachino rossini en Obra musical eme moragues. Eme Moragues lo numera XIII, lo publica en castellano y lo fecha editorialmente el 2026-10-01.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta únicamente en Tapa blanda, con 65 páginas que facilitan la lectura en una sentada y el archivo en estantería. La edición de El Séptimo Cielo en tapa blanda mantiene el formato uniforme de la serie.",
+      "texto": "65 páginas tiene el Vol. XIII en tapa blanda de El Séptimo Cielo, con ISBN 9791388200571 y edición en castellano. gioachino rossini aparece solo en esa tapa blanda entre los formatos disponibles. Es una entrega breve de Eme Moragues, fechada el 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "isbn13",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Obra musical eme moragues: Vol. I + ludwig van Beethoven, de Eme Moragues, comparte autor y estructura de volumen más compositor. Difiere en el compositor tratado, aquí gioachino rossini en lugar de Beethoven.",
+      "texto": "Obra musical eme moragues: Vol. III + Johann Sebastian Bach comparte el esquema de volumen por compositor, con Johann Sebastian Bach en el título. Obra musical eme moragues: Vol. IV + Georg Friedrich Händel sigue a ese en numeración.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
@@ -40,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbb148cb6f5c36a1",
+  "fuente_hash": "54c0e392fc5cdd21",
   "origen": "meta-web"
 }

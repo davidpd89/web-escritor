@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee biografías y memorias vinculadas al arte y al diseño, y acepta una historia personal contada desde los trazos. Sus 208 páginas lo sitúan como lectura adulta breve, no como manual técnico. No encaja con quien busque ficción, ejercicios de dibujo o una biografía de una figura histórica lejana.",
+      "texto": "Susanna Cabos Ruiz une trazos e historia personal en Entre Trazos, quizá también sea tu historia. Uno Editorial lo incluye en biografías y memorias y también en arte y diseño. Sus 208 páginas desarrollan esa doble pertenencia entre memoria y trazo.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el único formato y favorece una lectura seguida de sus 208 páginas, con opción de subrayar y prestar el libro al terminar. Al tratarse de biografías y memorias vinculadas al arte y al diseño, el papel también ayuda a volver a pasajes concretos sin depender de pantalla. No sirve para quien quiera leer en móvil, porque no hay Kindle entre los formatos.",
+      "texto": "208 páginas en tapa blanda componen Entre Trazos, quizá también sea tu historia, de Uno Editorial. La edición es en castellano, con fecha editorial 2026-11-03. Kindle y tapa dura quedan fuera de los formatos registrados.",
       "evidencias": [
-        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ARTURO BALTAR: El caminante que deshoja paisajes centra su retrato en Arturo Baltar. Entre Trazos, quizá también sea tu historia se presenta desde la historia de Susanna Cabos Ruiz.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788494706295"
       ]
     }
   ],

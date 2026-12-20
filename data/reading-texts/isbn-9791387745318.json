@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes disfrutan de la poesía en castellano y buscan explorar la escritura mediante variaciones poéticas. Con 86 páginas, responde a un hábito de lectura pausada y resulta menos afín a quienes buscan una historia desarrollada mediante acontecimientos y personajes.",
+      "texto": "Carmen Verde Arocha firma Mares y halagos: Variaciones poéticas: 1301, un libro breve de poesía. Sus 86 páginas lo sitúan como una lectura poética corta, centrada en las variaciones que anuncia el subtítulo.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 86 páginas se presentan en tapa blanda, un formato práctico para transportar el poemario y leerlo en distintos momentos del día. El soporte impreso permite marcar pasajes y realizar anotaciones durante las relecturas.",
+      "texto": "86 páginas en tapa blanda de Visor Libros es la única presentación disponible. No consta Kindle ni audiolibro, por lo que Mares y halagos se lee en esta edición impresa en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida por delante: 1306, de Daniel Fernández, comparte cercanía numérica con el 1301 de Mares y halagos y también es un poemario breve. La diferencia visible está en el planteamiento del título: variaciones poéticas frente a la vida por delante.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387745363"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3401d3f908643d83",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

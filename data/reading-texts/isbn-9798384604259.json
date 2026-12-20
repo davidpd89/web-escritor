@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil familiarizado con Stitch que busca un libro interactivo breve de 18 páginas. No resulta adecuado para lectores que prefieren historias largas sin estímulos sonoros.",
+      "texto": "Stitch anda suelto en un libro infantil de escuchar y aprender de PI Kids. Sus 18 páginas lo sitúan entre los interactivos con botones de sonidos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza pulsando sus 10 botones de sonidos mientras se sigue la dinámica interactiva de escuchar y aprender protagonizada por Stitch. Publicado por PI Kids en castellano, el ejemplar en tapa dura reúne 18 páginas pensadas para recorridos breves y repetidos. Funciona mejor en lectura compartida o juego autónomo guiado por el audio que como libro para leer del tirón.",
+      "texto": "Escuchar y aprender con 10 botones de sonidos es el uso anunciado para Disney Stitch. La actividad acompaña las 18 páginas del libro interactivo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 18 páginas soportan mejor el uso continuado en casa o como regalo infantil. La presencia de botones hace que el ejemplar físico sea su razón de ser frente a la lectura en móvil.",
+      "texto": "18 páginas en tapa dura componen la edición de PI Kids en castellano. Disney Stitch: Stitch anda suelto! se recoge solo en ese formato.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Peppa Pig: Libro sonoro con volante - libro interactivo con 13 botones de sonidos - PI kids comparte interactividad y botones. Stitch propone escuchar y aprender con 10 botones; Peppa Pig suma volante y llega a 13 botones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798384604815"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4593aedb31ec069d",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

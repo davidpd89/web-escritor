@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere entender la relación entre alimentación e intestino, el asunto que plantea Dra. Emily Leeming en el título. No encaja con quien busca recetas paso a paso o una lectura breve, porque suma 432 páginas.",
+      "texto": "Dra. Emily Leeming explica en Un intestino genial cómo la ciencia del comer se relaciona con el intestino como segundo cerebro. Diana lo sitúa en Salud natural y la editorial lo incluye en autoayuda, cocina y salud, con 432 páginas. Es una lectura extensa de nutrición, no un recetario breve ni una guía de pocas páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda se consulta bien en casa y se pueden marcar páginas de un libro de 432 páginas. En Kindle resulta más cómodo para llevarlo entero y buscar términos concretos en pantalla.",
+      "texto": "432 páginas en tapa blanda o la versión Kindle son las opciones de Diana para Un intestino genial, publicado el 2025-05-07 en castellano. Dra. Emily Leeming desarrolla así un volumen largo de Salud natural en impreso o en digital. No consta audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dime qué comes y te diré qué bacterias tienes: El intestino, nuestro segundo cerebro (Best Seller | No Ficción), de Blanca García-Orea Haro, comparte intestino y segundo cerebro como eje. Un intestino genial, de Dra. Emily Leeming, se presenta dentro de Salud natural.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466391405"
       ]
     }
   ],

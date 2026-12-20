@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una guía completa sobre los Nueve Tipos de Personalidad con cuestionario de autoevaluación, descripción de cada tipo e instintos primarios, sociales y sexuales, en 400 páginas de Urano. No encaja con quien quiere una lectura breve o ficción, porque el volumen es extenso y la editorial lo sitúa en autoayuda, psicología, ensayo.",
+      "texto": "Don Richard Riso y Russ Hudson plantean La sabiduría del eneagrama: Guía completa para el desarrollo psicológico y espiritual de los Nueve Tipos de Personalidad (Vintage) para quienes trabajan el autoconocimiento mediante el eneagrama. Incluye cuestionario de autoevaluación, descripción de cada tipo, instintos primarios, sociales y sexuales y metas vitales.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 400 páginas de Urano sirven para consulta repetida del cuestionario, los instintos y las metas vitales. En Kindle, el mismo contenido se lleva entero en el móvil y permite búsquedas rápidas por tipo.",
+      "texto": "Entre Tapa blanda y Kindle, la edición impresa de La sabiduría del eneagrama: Guía completa para el desarrollo psicológico y espiritual de los Nueve Tipos de Personalidad (Vintage) pertenece a Urano. Suma 400 páginas en castellano con publicación prevista para el 19 de enero de 2027 e ISBN 9791387662691.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "sinopsis_editorial"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El monje urbano: Manual de meditación y vida simple (Sabiduría perenne), de Chema Muela: Este manual de meditación es también un tratado de vida simple, la propuesta de Don Richard Riso y Russ Hudson se estructura en torno a un sistema tipológico de nueve perfiles con prueba de autoevaluación. Frente a Del caos al sentido: Descubre la sabiduría de la Cábala, de Raúl Durán Sánchez: El libro que te presenta los fundamentos de la Cábala para afrontar la incertidumbre, centra su marco en el eneagrama y sus instintos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388038358",
+        "isbn-9788411214858"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "598b4017fcee080d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

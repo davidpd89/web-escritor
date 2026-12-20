@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788409967414",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos que quieren dejar prevista una herencia cripto y buscan un cuaderno breve, de 80 páginas, dentro del ámbito del derecho. No encaja con quien busque narrativa o una explicación general sin ese uso práctico de herencia.",
+      "texto": "Si falto yo se subtitula Cuaderno de herencia cripto y lo firma Saul Hidalgo Ibañez, con clasificación editorial en derecho. Sus 80 páginas y su forma de cuaderno lo plantean como instrumento para dejar ordenada esa herencia cripto.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda, adecuada para un cuaderno de 80 páginas que se guarda, se consulta y se completa a mano si hace falta. El papel facilita tenerlo junto a otros documentos de herencia cripto.",
+      "texto": "80 páginas en tapa blanda tiene Si falto yo: Cuaderno de herencia cripto, editado en castellano por Saul Hidalgo Ibañez. La fecha es el 11 de diciembre de 2026 y no hay versión en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una frase para caminar: Cuaderno de 52 semanas para Ser, de Consoli Quintana, comparte la forma de cuaderno con Si falto yo: Cuaderno de herencia cripto. Aquel se organiza en 52 semanas; el de Saul Hidalgo Ibañez tiene 80 páginas y se ocupa de la herencia cripto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788409950935",
+        "isbn-9788409951345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bbdbcff4595eef4",
+  "fuente_hash": "caff4de5c1334adf",
   "origen": "meta-web"
 }

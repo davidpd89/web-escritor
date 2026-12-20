@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "480 páginas de ensayos sobre arte de 2011-2025, de Enrique Juncosa, se leen por textos y admiten entrar por una fecha concreta. Quien siga el arte y el ensayo tiene aquí un arco de años amplio en un solo tomo. Quien busque una novela seguida o una lectura de una tarde encontrará otra clase de libro.",
+      "texto": "Ensayos sobre arte escritos entre 2011 y 2025 reúne Enrique Juncosa en La música sabía lo que yo siento. Son 480 páginas de textos sobre arte, no una biografía ni un manual práctico.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura o Kindle reparten las 480 páginas de Galaxia Gutenberg entre consulta en casa y lectura en pantalla. El papel rígido aguanta mejor un tomo grueso que se abre muchas veces; Kindle evita cargar ese peso. No hay audiolibro entre los formatos recogidos.",
+      "texto": "Galaxia Gutenberg reúne La música sabía lo que yo siento: Ensayos sobre arte 2011-2025, de Enrique Juncosa, en tapa dura con 480 páginas y también en Kindle. La edición, del 2026-06-03 e ISBN 9791387605810, recoge ensayos sobre arte de 2011-2025 en un volumen extenso. No hay audiolibro, así que la alternativa al impreso grueso es únicamente la lectura en Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El atrevimiento de mirar- Rústica (Ensayo), de Antonio Muñoz Molina, también se presenta como ensayo, aunque su título pone el acento en mirar. Música y electricidad. Conexiones y cortacircuitos en la era virtual del acelerador de partículas. (ENSAYO), de Enrique Helguera de la Villa, acota su tema a la electricidad y la era virtual.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417747732",
+        "isbn-9788416995981"
       ]
     }
   ],

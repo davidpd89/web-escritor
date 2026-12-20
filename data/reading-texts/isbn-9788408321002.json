@@ -1,28 +1,44 @@
 {
   "id": "isbn-9788408321002",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara una escapada a Cracovia y busca rutas a pie, mapas y mejores lugares de Anna Kaminski. No encaja con quien busca narrativa juvenil o cómic de superhéroes.",
+      "texto": "Cracovia centra Cracovia de cerca 3: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet), de Anna Kaminski. La guía anuncia rutas a pie y mapas en 160 páginas de viajes.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "titulo"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aparece solo en Tapa blanda, con 160 páginas según la edición de Geoplaneta. Ese formato cabe en mochila y permite consultar mapas y rutas a pie durante la visita.",
+      "texto": "160 páginas reúne la guía de Anna Kaminski sobre Cracovia en tapa blanda con Geoplaneta. Guías De cerca Lonely Planet es la colección que nombra el título completo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "autores",
+        "titulo",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Argentina y Uruguay 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte mapas y rutas con la guía de Cracovia, aunque cubre Argentina y Uruguay en Guías de País Lonely Planet. Asia central 2: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) también es guía de país, frente a la escapada a Cracovia de Anna Kaminski en Guías De cerca Lonely Planet.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408266532",
+        "isbn-9788408311829"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95607285a20e64c2",
+  "fuente_hash": "29a335911cc3cc12",
   "origen": "meta-web"
 }

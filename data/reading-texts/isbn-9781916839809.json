@@ -1,40 +1,43 @@
 {
   "id": "isbn-9781916839809",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ocio y aficiones que quieren estudios favoritos de un campeón mundial reunidos por Sergei Tkachenko. Quien busque relatos o una explicación general para principiantes absolutos parte de otro tipo de libro.",
-      "evidencias": [
-        "categorias",
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Un Alfil Salva El Día: Los Estudios Favoritos De Un Campeón Mundial se vende en tapa blanda y Kindle, con 206 páginas. El papel ayuda a volver sobre una posición; el Kindle evita cargar el tomo.",
+      "texto": "El alfil da título a esta selección de Sergei Tkachenko, Un Alfil Salva El Día: Los Estudios Favoritos De Un Campeón Mundial. Quien quiere estudios de campeón mundial ordenados por esa pieza, y no por aperturas, tiene 206 páginas con ese criterio.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Una Torre Salva El Día: Los Estudios Favoritos De Un Campeón Mundial, de Sergei Tkachenko, comparte estructura de título y subtítulo. La Dama Salva el Día: Los Estudios Favoritos De Un Campeón Mundial ofrece la variante con otra pieza y el mismo autor.",
+      "modulo": "que_formato_elegir",
+      "texto": "El 2025-08-15 es la fecha de Un Alfil Salva El Día: Los Estudios Favoritos De Un Campeón Mundial, de Sergei Tkachenko, en Elk And Ruby. Son 206 páginas en tapa blanda o la versión Kindle en castellano, sin tapa dura ni audiolibro.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una Torre Salva El Día: Los Estudios Favoritos De Un Campeón Mundial repite autor y estructura de estudios por pieza, sustituyendo el alfil por la torre. El Rey Salva El Día: Los Estudios Favoritos De Un Campeón Mundial lo hace con el rey.",
+      "evidencias": [
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781916839854",
+        "isbn-9781916839847",
         "isbn-9781916839816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4610a6df59c9727b",
+  "fuente_hash": "bf59fb1886d18d26",
   "origen": "meta-web"
 }

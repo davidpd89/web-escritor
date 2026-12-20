@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Fantasía y Aventuras en clave Juvenil; el título lo identifica como el n.º 1 de ALGO PASA EN MI MUNDO. No encaja con quien evita las series con continuidad o prefiere historias autoconclusivas sin saga.",
+      "texto": "Los Elegidos abre esta propuesta de fantasía y aventuras firmada por M.i. Martin; el título lo identifica como el n.º 1. Con 237 páginas en castellano, encaja con lectores juveniles atraídos por tramas de fantasía y aventuras.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 237 páginas se manejan bien para préstamo, subrayado y lectura seguida. En Kindle se lleva entero en el móvil y permite retomar la lectura en cualquier sitio sin cargar peso.",
+      "texto": "Tapa blanda y Kindle son las dos opciones registradas para esta obra de M.i. Martin en castellano. La edición impresa reúne 237 páginas, mientras que la opción digital ofrece la misma entrega en soporte electrónico.",
       "evidencias": [
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde fuimos nosotros (Bilogía Destino Eterno I) comparte autoría con esta entrega, pero pertenece a una bilogía. Adria y la esfera en el espejo (La trilogía de las esferas) plantea otra estructura seriada centrada en esferas y trilogía.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409932856",
+        "isbn-9781953540522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5c202eb9e5ef2b98",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

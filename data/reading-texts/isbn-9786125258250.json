@@ -4,32 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de personajes pícaros y conflictos familiares relacionados con el engaño. El enfrentamiento entre un hombre que se resiste a perder y su suegro responde a intereses distintos de los de quien busca una historia centrada en el romance.",
+      "texto": "El impredecible Rufino Vasconcelos: El hombre que ~no~ jamás aceptó perder presenta una narración centrada en un personaje pícaro y su enfrentamiento con un suegro que pretende desenmascararlo. Francisco Sáenz Ráez sitúa ese conflicto entre Lima y Celendín, con la resistencia de Rufino Vasconcelos a aceptar una derrota como rasgo central.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea una lectura de narrativa contemporánea con elementos propios de la picaresca. La tensión nace del contraste entre la conducta del protagonista y la determinación de su suegro por descubrir sus engaños, con Lima y Celendín como escenarios.",
+      "texto": "La confrontación personal y la picaresca sostienen el conflicto de El impredecible Rufino Vasconcelos: El hombre que ~no~ jamás aceptó perder. El protagonista desafía las circunstancias mientras su suegro intenta poner al descubierto su comportamiento, en una historia que transcurre entre Lima y Celendín.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece una lectura en papel de 116 páginas, con una extensión manejable para llevar fuera de casa. La versión Kindle permite leer desde un dispositivo compatible y ajustar el tamaño de la letra según las preferencias personales.",
+      "texto": "Las 116 páginas de El impredecible Rufino Vasconcelos: El hombre que ~no~ jamás aceptó perder corresponden a una edición en tapa blanda. Ediquid también ofrece el título en Kindle; el ejemplar impreso en castellano lleva el ISBN 9786125258250.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Beatus Iberus y El impredecible Rufino Vasconcelos: El hombre que ~no~ jamás aceptó perder presentan personajes cuyas decisiones personales impulsan la narración. Francisco Hermoso de Mendoza sigue a Rafael, un viudo que emprende un recorrido en bicicleta por el Ebro; Francisco Sáenz Ráez plantea un enfrentamiento entre un pícaro y su suegro, ambientado entre Lima y Celendín.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399308334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "432865c67da247f3",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

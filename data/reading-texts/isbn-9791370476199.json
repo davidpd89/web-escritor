@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791370476199",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta a lectores de Derecho centrados en los problemas jurídicos del sector agrario que firma Lourdes Moreno Liso. No encaja con quien busca relatos de ficción o introducciones generales ajenas a la materia.",
+      "texto": "Lourdes Moreno Liso aborda los desafíos jurídicos en el sector agrario, con ese sector como límite temático en 339 páginas. Quien trabaja o estudia cuestiones legales del campo, y no derecho general, encuentra aquí el ámbito acotado desde el título. Lo publica Editorial Dykinson en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en Tapa blanda, Desafíos jurídicos en el sector agrario suma 339 páginas bajo el sello de Editorial Dykinson. Es un formato manejable para llevar a despacho, biblioteca o aula.",
+      "texto": "339 páginas en tapa blanda de Editorial Dykinson forman la edición en castellano de Desafíos jurídicos en el sector agrario. Es el único formato disponible.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho y emergencia climática en Europa e Iberoamérica: Desafíos contemporáneos para la naturaleza, el medio ambiente y los derechos humanos, de Karen Añaños Bedriñana, Luis Andrés Roel Alva y Andrés González Serrano, amplía el desafío a Europa e Iberoamérica. Desafíos jurídicos en el sector agrario, de Lourdes Moreno Liso, lo concentra en el sector agrario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370477509"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b3ebded5333c9cb",
-  "origen": "gemini-web"
+  "fuente_hash": "de571a1e39469eeb",
+  "origen": "meta-web"
 }

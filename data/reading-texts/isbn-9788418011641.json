@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren revisar su voz interior y sus hábitos mentales con base psicológica; el autor aborda la depresión y la rumiación con honestidad y humor. No encaja con quien busque ficción o un libro infantil, porque el libro de Miguel de Lucas se centra en pensamientos y sesgos cognitivos.",
+      "texto": "La voz interior y los sesgos cognitivos centran Eres lo que piensas: (no lo que piensas que eres) (Crecimiento personal), obra de Miguel de Lucas. El autor, presentado como psicólogo, conferenciante e ilusionista que superó una depresión, aborda la diferencia entre pensar y rumiar con 250 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 250 páginas que se manejan bien para subrayar y volver a las herramientas de diálogo interior. Ese formato sirve para la lectura pausada en casa y para llevarlo en la mochila sin depender de una pantalla.",
+      "texto": "Tapa blanda es el único formato que figura para Eres lo que piensas: (no lo que piensas que eres) (Crecimiento personal) en este catálogo. Publicado por Editorial Diéresis, S.l. el 2026-11-23 en castellano, reúne 250 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Tu mejor momento: Por qué la mediana edad está llena de grandes oportunidades, de Margie Lachman, comparte el enfoque basado en la psicología, aunque Eres lo que piensas: (no lo que piensas que eres) (Crecimiento personal) se centra en la voz interior y los hábitos mentales. Frente a Duelo animal: Entre el dolor de la ausencia y el amor que permanece (Crecimiento personal), de David Gómez, cambia el eje: allí pesa la pérdida y el duelo, mientras aquí se trabaja cómo cuestionar lo que uno se dice.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789507885365",
+        "isbn-9788413445656"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8785a18b45f344e5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

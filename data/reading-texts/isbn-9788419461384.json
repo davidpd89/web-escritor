@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788419461384",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que necesitan una consulta breve y especializada sobre las terapias avanzadas en EII. Sus 8 páginas responden a una necesidad de síntesis técnica, distinta de la de quienes buscan un tratado médico extenso o una introducción general a la salud.",
+      "texto": "Terapias avanzadas en EII. Puntos clave, firmado por Francisca Murciano Gonzalo y Ester Navarro Correal, resume puntos clave en apenas 8 páginas. Responde a consultas técnicas sobre terapias avanzadas en EII más que a un desarrollo extenso.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 8 páginas en castellano, por lo que su extensión permite consultarla en una sola sesión. El formato impreso facilita subrayar los puntos clave y conservar el documento junto a otros materiales de formación especializada.",
+      "texto": "Ocho páginas en tapa blanda definen la única edición registrada de Terapias avanzadas en EII. Puntos clave, publicada por International Marketing & Communication. El sello consigna la edición en castellano con el ISBN 9788419461384.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Guía de recomendaciones prácticas en Enfermería. Disfagia, de María Isabel Ferrero López, Alejandro Lendínez Mesa, Amando Márquez Sixto, Idoia Sáez de Argandoña Quintana, ambos títulos tratan pautas clínicas, pero este se centra en terapias avanzadas en EII. Con Genética en Endocrinología Pediátrica. 3ª Edición: Puntos clave. 3 Curso, de Isabel Gonzalez Casado, Angel Campos Barros, Atilano Carcavilla Urqui, Ana Coral Barreda Bonis, comparte el formato de puntos clave aunque en endocrinología pediátrica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419461360",
+        "isbn-9788410473560"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7c91c6100bef670",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dbb62327cae45475",
+  "origen": "gemini-web"
 }

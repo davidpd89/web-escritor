@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anatol Lapifia Vol.3 ¡Nadie A La Vista!, de Anne Didier, Olivier Muller, encaja con lectores infantiles que siguen la serie y disfrutan del cómic con episodios breves. Sus 96 páginas permiten lecturas cortas y continuas. Quien busque una historia larga en prosa encontrará aquí otro formato.",
+      "texto": "¡Nadie A La Vista! da título a Anatol Lapifia Vol.3 ¡Nadie A La Vista!, cómic infantil de Anne Didier y Olivier Muller. El título lo identifica como Vol.3 dentro de Anatol Lapifia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 96 páginas pesan poco y se llevan bien en la mochila. Es la única opción disponible entre los formatos de este libro. El formato invita a leer un episodio cada vez.",
+      "texto": "Kómikids edita Anatol Lapifia Vol.3 ¡Nadie A La Vista! en tapa blanda, con 96 páginas. Anne Didier y Olivier Muller aparecen en castellano en la edición de 2022-03-02. El ISBN 9788412399721 identifica ese impreso, sin Kindle recogido.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatol Lapifia Vol.1 ¡Allá Vamos!, de Anne Didier y Olivier Muller, abre la serie frente a Anatol Lapifia Vol.3 ¡Nadie A La Vista!. Emilio y Margot 3 Un jaleo monstruoso comparte autores y número en el título, pero cambia Anatol Lapifia por Emilio y Margot y un jaleo monstruoso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419183262",
+        "isbn-9788412257168"
       ]
     }
   ],

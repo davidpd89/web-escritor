@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El barro dorado: Balada de manises, de José Andrés Muniain Hernández, combina su clasificación como novela histórica con una vinculación temática al arte. Sus 90 páginas se orientan a quienes buscan narrativa histórica de extensión breve y con referencias artísticas. No responde a la búsqueda de un manual técnico de arte ni de una novela histórica extensa.",
+      "texto": "El barro dorado: Balada de manises, de José Andrés Muniain Hernández, vincula la narrativa histórica con una referencia artística y territorial a Manises. Su título presenta el barro como elemento central y utiliza la denominación balada, mientras que la clasificación editorial relaciona la obra con la historia, la novela histórica y el arte.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con solo 90 páginas, El barro dorado: Balada de manises tiene una extensión breve dentro de la novela histórica. Editorial Cuadranta lo publica en tapa blanda, un formato físico que permite llevar el libro y leerlo en sesiones cortas. La edición reúne el texto en un único volumen de papel, adecuado para quien prefiera leer sin pantalla.",
+      "texto": "Editorial Cuadranta publica El barro dorado: Balada de manises en tapa blanda, con 90 páginas en castellano. El volumen está identificado con el ISBN 9791388202391 y tiene fecha de publicación editorial del 2026-06-29.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marilyn Monroe y las estrellas de Hollywood (Mujeres que nos inspiran 2) (Best Seller | Ficción) comparte con El barro dorado: Balada de manises la relación entre narrativa y manifestaciones artísticas. La obra de Nadja Beinert y Claudia Beinert se centra en Marilyn Monroe y el mundo de Hollywood, mientras que José Andrés Muniain Hernández vincula su título al barro y a Manises.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466370127"
       ]
     }
   ],

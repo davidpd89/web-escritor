@@ -4,33 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la expresión gráfica, las asociaciones simbólicas y la reflexión personal. Su planteamiento abierto se distancia de las obras que buscan contar una aventura mediante una sucesión convencional de acontecimientos.",
+      "texto": "Textos, trazos y conexiones improbables forman El tercer vértice, de Cristina Medrano Moreno. Sus 64 páginas plantean asociaciones sin dogmas, con islas y constelaciones como imágenes. Cuatro Hojas lo fecha el 2026-11-10.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El tercer vértice propone una lectura interpretativa basada en la relación entre palabras y dibujos. Las imágenes geométricas y las conexiones entre elementos sirven para explorar significados que cada lector puede relacionar con su propia experiencia.",
+      "texto": "Dos puntos trazan una línea; un tercero abre espacio y multiplica relaciones entre textos y trazos. Islas con archipiélagos y estrellas con constelaciones ilustran ese juego de asociaciones.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 64 páginas y ofrece una lectura breve en soporte físico. El papel permite detenerse en la relación entre los elementos gráficos y textuales, volver sobre ellos y explorar distintas interpretaciones.",
+      "texto": "El tercer vértice, de Cristina Medrano Moreno, solo consta en tapa blanda de Cuatro Hojas. Son 64 páginas en castellano para textos y trazos, fechadas el 2026-11-10, sin Kindle ni audiolibro. El ISBN 9791388516078 identifica ese impreso.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entrelazadas nº 02 es manga yuri centrado en alumnas de tercer curso de la Academia Hoshimiya. El tercer vértice no sigue una trama escolar: une textos y trazos mediante asociaciones. La diferencia es narrativa frente a juego visual y textual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388103544"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "89ad661567b0f1e7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

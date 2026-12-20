@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788167311818",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The Bhagvadgita Spanish Versión(Edition1) de Pablo Lira encaja con quien busca religión y espiritualidad en castellano y en formato corto. Quien espere narrativa de ficción o ensayo secular no encontrará aquí una novela, pues el libro se presenta con 94 páginas de texto espiritual.",
+      "texto": "The Bhagvadgita Spanish Versión(Edition1), de Pablo Lira, pertenece al ámbito de la religión y la espiritualidad. El título identifica una versión en español de Bhagvadgita, por lo que su contenido se relaciona con la lectura de esta obra religiosa. La denominación Edition1 distingue esta presentación editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The Bhagvadgita Spanish Versión(Edition1) está en Tapa blanda y, con 94 páginas, cabe en cualquier bolso y se lee por fragmentos. Ese formato permite subrayar versos y llevarlo a clases o a meditación sin pantalla de por medio.",
+      "texto": "The Bhagvadgita Spanish Versión(Edition1) tiene 94 páginas en tapa blanda. Bookwise India publica esta edición en castellano, identificada con el ISBN 9788167311818. El volumen de Pablo Lira lleva la denominación Edition1.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Awó de Orunmila: Dice Ifá. 2da Versión. Anotada y Ampliada con los Nombres de los Patakin, de Ernesto Valdés Jane, comparte con The Bhagvadgita Spanish Versión(Edition1) su vinculación con textos religiosos y espirituales. La primera anuncia una versión anotada y ampliada relacionada con Ifá y los Patakin; la segunda presenta una versión en español de Bhagvadgita firmada por Pablo Lira.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781257990184"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ab3a1f263ee1f72",
-  "origen": "meta-web"
+  "fuente_hash": "948836e885581f1c",
+  "origen": "copilot-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los reinos de la ruina 6 es para lectores de Yoruhashi que siguen cómic de fantasía en formato serie. El título lo identifica como el n.º 6, por lo que pide haber leído entregas previas para situar personajes.",
+      "texto": "Los reinos de la ruina 6, de Yoruhashi, pertenece al manga de fantasía juvenil. El título lo identifica como el n.º 6, por lo que su posición resulta relevante para quienes siguen Los reinos de la ruina. Su clasificación combina fantasía y narrativa gráfica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los reinos de la ruina 6 sale en Tapa blanda, con 174 páginas, de Editorial Hidra en castellano. El título lo identifica como el n.º 6, así que la tapa blanda ayuda a mantener los seis tomos iguales en altura y lomo. Con 174 páginas, se hojea y se consulta sin peso extra.",
+      "texto": "Los reinos de la ruina 6 reúne 174 páginas en tapa blanda. Editorial Hidra publica esta edición de Yoruhashi en castellano, con el ISBN 9788410163430. El volumen corresponde a la entrega que el título identifica con el número 6.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A returner's Magic should BE special 06: 6, de WOOKJAKGA y USONAN, comparte con Los reinos de la ruina 6 su vinculación con la fantasía y su presentación como entrega numerada. El primero introduce la magia como elemento explícito del título, mientras que la obra de Yoruhashi sitúa unos reinos en ruina como referencia central. La diferencia temática está entre la magia anunciada y el escenario de reinos arruinados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467981827"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b50dff74e5d50942",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

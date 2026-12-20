@@ -4,30 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras y el humor sitúan Lincoln, integral 1 (Novela Gráfica), de Olivier Jouvray, entre las lecturas de narrativa gráfica con orientación juvenil. Sus 160 páginas permiten abordar la obra en un volumen relativamente breve. No responde a quien busca una novela convencional escrita únicamente en prosa o un tratado de no ficción.",
+      "texto": "160 páginas en cartoné reúnen Lincoln, integral 1 (Novela Gráfica), de Olivier Jouvray. El título lo identifica como el n.º 1, y Nuevo Nueve Editores lo sitúa en cómic y novela gráfica en castellano.",
       "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato de Lincoln, integral 1 (Novela Gráfica), de Olivier Jouvray, publicado por Nuevo Nueve Editores. Sus 160 páginas reúnen la obra en un volumen físico que puede conservarse y regalarse. La encuadernación rígida aporta protección al libro durante su manipulación y almacenamiento.",
+      "texto": "160 páginas en cartoné forman Lincoln, integral 1 (Novela Gráfica), de Olivier Jouvray, publicado por Nuevo Nueve Editores el 2026-02-06. El ISBN 9788410287617 corresponde a ese tomo en castellano, sin rústica ni descarga digital.",
       "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
         "titulo",
         "autores",
         "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Don Quijote de la Mancha (cómic), de Miguel de Cervantes, también traslada un personaje conocido al cómic, pero parte de una obra clásica. Lucky luke de goscinny y morris. Integral 03: 3, de GOSCINNY y MORRIS, comparte el formato integral con otro protagonista.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408270881",
+        "isbn-9788467982596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a23196dea4c7ccae",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

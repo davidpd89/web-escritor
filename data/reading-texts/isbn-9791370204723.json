@@ -4,31 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las historias de infancia, las relaciones familiares y las costumbres de la posguerra española. Se aleja de las preferencias de quienes buscan aventuras infantiles o conflictos centrados en la acción.",
+      "texto": "Juan Luis Vargas tiene diez años, vive en Cádiz y recibe un diagnóstico de tuberculosis en la posguerra española. Antonio Gavala y López de Soria cuentan su marcha con la abuela hacia la campiña sevillana.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una narración de carácter costumbrista ambientada en la posguerra española. La enfermedad del protagonista y su estancia en una casa familiar de la campiña sevillana sirven de marco para retratar las tradiciones rurales, la convivencia entre generaciones y las formas de expresión de sus personajes.",
+      "texto": "La casona familiar reúne al tío Luis, Curra, don Romualdo, Miguel y Carapalo alrededor de Juan Luis Vargas. Sus modos de hablar y las tradiciones del Sur dan forma a ese exilio familiar.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 300 páginas en un volumen flexible para la lectura habitual. Su extensión permite distribuir la historia en varias sesiones y transportar el ejemplar durante los desplazamientos.",
+      "texto": "300 páginas en tapa blanda componen Un balcón a la plaza (Mascarón ficción), de Antonio Gavala y López de Soria. Mascarón de Proa lo fecha el 2026-11-03 en castellano, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Capullo de seda: 4 (Narrativa XXI) traslada su narración a San Rufián, pueblo de la campiña andaluza, como Un balcón a la plaza (Mascarón ficción) se mueve a la campiña sevillana. Aquí el desplazamiento lo provoca la tuberculosis de Juan Luis Vargas en la posguerra española.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388556012"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0d83aeecfb51be06",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

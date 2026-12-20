@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Els malnoms de Benimaclet encaja con quien busque historia en un volumen de Pau Giner Bayarri de 276 páginas, publicado en 2023. El título apunta a un asunto local y concreto, más de consulta y curiosidad histórica que de trama inventada. Quien prefiera ficción o poesía encontrará un planteamiento distinto.",
+      "texto": "Pau Giner Bayarri recoge Els malnoms de Benimaclet, con Benimaclet como lugar central y los malnoms como materia del título. Lulu Press lo publicó el 2023-11-21 dentro de historia. Sus 276 páginas dan extensión de monografía a ese repertorio local.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "autores",
-        "numero_paginas",
-        "fecha_publicacion"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en edición de Lulu Press, con 276 páginas. Ese formato facilita consultar, subrayar y llevar el volumen sin la rigidez de una tapa dura. Para leer en pantalla, la lista de formatos recoge solo el ejemplar físico.",
+      "texto": "Lulu Press edita Els malnoms de Benimaclet en tapa blanda. Son 276 páginas en castellano según la edición, sin alternativa digital listada.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas De Cicerón, de Marco Tulio Cicerón, pone el foco en cartas y en Cicerón, mientras Els malnoms de Benimaclet lo pone en Benimaclet. Ambos miran a materia histórica con objetos nombrados muy distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781021250780"
       ]
     }
   ],

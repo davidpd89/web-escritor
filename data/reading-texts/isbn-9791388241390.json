@@ -4,34 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Algo más de la infamia encaja con lectores interesados en la novela histórica de contenido social y en las consecuencias humanas del colonialismo. La pobreza, el desarraigo y las pérdidas personales ocupan un lugar central, por lo que su propuesta se aleja de la ficción histórica concebida principalmente como entretenimiento ligero.",
+      "texto": "La migración y las pérdidas de Tiló, mujer haitiana, guían a quien sigue relatos sobre el pasado colonial americano. Un incendio y otros personajes marcados por la injusticia cruzan su camino.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra aborda las consecuencias de la esclavitud colonial en América mediante una narración centrada en experiencias individuales. Su referencia histórica se remonta a 1517 y conecta ese pasado con la trayectoria de Tiló, una mujer haitiana afectada por el desplazamiento y la pobreza. La identidad cultural y la dignidad personal vertebran el conflicto.",
+      "texto": "Bartolomé de las Casas impulsa en 1517 la llegada de negros a las colonias antillanas y ese hecho repercute en generaciones posteriores. Identidad, lucha y dignidad se examinan a través de Tiló.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 408 páginas de una novela con recorrido histórico y contenido social. Kindle permite distribuir la lectura en sesiones de distinta duración, transportar el texto completo en un dispositivo electrónico y ajustar la presentación tipográfica.",
+      "texto": "408 páginas en tapa blanda de Universo de Letras conviven con una edición Kindle. Elegir entre ambas supone optar por el volumen impreso o por la versión digital de Algo más de la infamia.",
       "evidencias": [
         "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mesopotamia sigue a una mujer que desafió a su época en Oriente Medio, un paralelismo con la centralidad de Tiló. Algo más de la infamia se desplaza, en cambio, a las colonias antillanas y a la historia colonial de América.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411078320"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c4560e19e8ed8ecb",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

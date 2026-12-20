@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en la novela histórica y en historias largas. El último vuelo de las gaviotas, de David Rocha Pérez, tiene 444 páginas, así que no encaja con quien busca una lectura corta o contemporánea sin marco histórico.",
+      "texto": "David Rocha Pérez combina novela histórica y narrativa juvenil en 444 páginas. El último vuelo de las gaviotas anuncia un vuelo final como imagen del título. Esa extensión exige seguir una historia juvenil larga, no un relato breve.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, en edición bunko. Para 444 páginas, ese formato resulta más flexible para llevar que una cubierta rígida, aunque exige más cuidado al guardarlo en la mochila.",
+      "texto": "Editorial Runaris lo presenta en tapa blanda (Bunko), con 444 páginas en castellano. La fecha registrada es el 2025-09-02 y el ISBN, 9788409757794. No figuran tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En tu piel (Grandes Lectores), de Chiara Carminati, comparte el ámbito juvenil que sugiere Grandes Lectores. David Rocha Pérez se diferencia por unir ese público con novela histórica y gaviotas en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410860520"
       ]
     }
   ],

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y thriller; el título lo identifica como Muerte en Santa Rita 3. No encaja con quien quiera empezar una serie por el primer volumen o busque romance.",
+      "texto": "La soga de cristal (Muerte en Santa Rita 3) (Best Seller | Thriller) pertenece al misterio y el título lo identifica como el n.º 3 de Muerte en Santa Rita. Elia Barceló firma esta entrega, cuya referencia a Santa Rita permite reconocer la serie antes de elegir la lectura.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La soga de cristal (Muerte en Santa Rita 3) (Best Seller | Thriller) está en tapa blanda de bolsillo y Kindle, dos formas de afrontar sus 456 páginas. En papel de Roca Bolsillo se lleva mejor que un formato grande y se lee sin pantalla en transporte. En Kindle se evita el peso y se retoma en el móvil en cualquier trayecto.",
+      "texto": "Roca Bolsillo publica La soga de cristal (Muerte en Santa Rita 3) (Best Seller | Thriller) en una edición de bolsillo de 456 páginas, con encuadernación en tapa blanda. También figura en Kindle; el volumen impreso en castellano lleva el ISBN 9788410197190.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La muerte blanca (Trilogía del verdugo 3) (Best Seller | Ficción), de Toni Hill, comparte con La soga de cristal (Muerte en Santa Rita 3) (Best Seller | Thriller) su pertenencia a una serie de misterio. Ambos títulos incluyen el número 3, pero identifican series distintas: Trilogía del verdugo y Muerte en Santa Rita. El título señala esa posición sin establecer por sí solo el orden efectivo de lectura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466389921"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "30c356e1d22588f7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

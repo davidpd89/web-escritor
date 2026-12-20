@@ -1,27 +1,41 @@
 {
   "id": "isbn-9788410473553",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita una guía actualizada y ampliada sobre genética reproductiva para estudiar o consultar. No encaja con quien busca divulgación general, porque Genética reproductiva: Guía actualizada y ampliada es un manual firmado por cuatro autores.",
+      "texto": "Genética reproductiva se presenta como guía actualizada y ampliada, firmada por Xavier Vendrell Monton, Josep Pla Victori, Signe Altmae y Fernando Bronet Campos. Cuatro autores firman un texto de consulta sobre ese campo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para llevar las 176 páginas a clase o a la consulta. Quien prefiera una edición más rígida para la estantería no tiene aquí esa opción.",
+      "texto": "176 páginas en tapa blanda y en castellano publica Canal Estrategia Editorial S.l. de Genética reproductiva: Guía actualizada y ampliada. Firman Xavier Vendrell Monton, Josep Pla Victori, Signe Altmae y Fernando Bronet Campos. Tapa blanda figura como único formato disponible.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Genética en Endocrinología Pediátrica. 3ª Edición: Puntos clave. 3 Curso se limita a endocrinología pediátrica, mientras Genética reproductiva: Guía actualizada y ampliada se ocupa de reproducción. Guía del Residente de Análisis Clínicos/Bioquímica 4: Genética del cáncer, Microbiología y Citogenética, de Fernando Manuel Cabrera Hurtado, reúne cáncer, microbiología y citogenética.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410473560",
+        "isbn-9788410544833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bbf8cb5083cf991",
+  "fuente_hash": "4b1f449e02e94300",
   "origen": "meta-web"
 }

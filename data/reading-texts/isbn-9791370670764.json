@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Comunicar para conectar se dirige a lectores interesados en la comunicación desde una perspectiva de desarrollo personal o empresarial. Sus 124 páginas y su clasificación en economía y ensayo lo alejan de quienes buscan una novela de ficción o un tratado académico extenso.",
+      "texto": "Comunicar para conectar reúne a Begoña Pérez de Lema, Marianella Hernández, Guillermo Taboada, María Eugenia Renaldi, Sonia Pascual y Francisco Reyes. El encaje está en quien busca desarrollo personal y economía y empresa desde la comunicación.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Comunicar para conectar se ofrece en tapa blanda y tiene 124 páginas. Su extensión permite transportarlo y consultarlo como libro físico sin el volumen de una obra de referencia extensa. La edición está publicada en castellano por Grupo Editorial Círculo Rojo.",
+      "texto": "Comunicar para conectar suma 124 páginas en tapa blanda en Grupo Editorial Círculo Rojo. No hay tapa dura, Kindle ni audiolibro entre los formatos disponibles. La edición en castellano, con ISBN 9791370670764, está fechada el 2026-11-05.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hacia la Gerencia: Construyendo las Bases del Liderazgo comparte el terreno de empresa y mejora profesional. Se diferencia porque ese título se centra en gerencia y liderazgo, mientras Comunicar para conectar pone la comunicación en el centro.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409911714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f6d2419e52cfbe19",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

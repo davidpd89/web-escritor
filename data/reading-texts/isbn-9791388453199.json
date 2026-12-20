@@ -4,15 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las criaturas mitológicas, las creencias populares y el origen de las leyendas. Su planteamiento como estudio del folclore lo distingue de las novelas de fantasía protagonizadas por seres sobrenaturales.",
+      "texto": "Lectores de folclore británico tienen en Wirt Sikes un estudio centrado en Gales, sus duendes y sus leyendas. Biblioteca Mysteria acoge 478 páginas que mezclan mitología y casos reales. Ushuaia Ediciones lo publica en castellano el 2026-09-11.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El estudio de Wirt Sikes aborda la figura del duende dentro de las tradiciones populares de Gales. Combina el interés por las narraciones mitológicas con la recopilación de leyendas y casos presentados como reales.",
+      "texto": "Casos reales conviven con mitología, folclore y leyendas en Los duendes de Gales, sin limitarse a cuentos inventados. Wirt Sikes lo define como estudio temprano en la cuna de estos seres. Ese origen galés marca el enfoque frente a repertorios generales de hadas.",
       "evidencias": [
         "titulo",
         "autores"
@@ -20,16 +23,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 478 páginas y permite consultar distintos pasajes del estudio en papel. El formato Kindle facilita el transporte de una obra de esta extensión y permite ajustar el tamaño de letra durante la lectura.",
+      "texto": "478 páginas en tapa blanda o lectura en Kindle son las dos vías de Ushuaia Ediciones para Wirt Sikes. El impreso lleva ISBN 9791388453199 y pertenece a Biblioteca Mysteria. La fecha editorial recogida es 2026-09-11.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "autores",
+        "isbn13",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hadas: El mundo encantado de la Gente Menuda (Biblioteca Mysteria), de Gertrude M. Faulding, comparte colección y seres menudos como materia. Wirt Sikes delimita su estudio a los duendes de Gales y a sus leyendas y casos reales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410496545",
+        "isbn-9791388453250"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f33a9e72f019e48c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

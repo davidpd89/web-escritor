@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788425235474",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cose, zurce y borda de Aitor Saraiba encaja con quien busca ocio y tiempo libre centrado en costura en castellano. No es el libro para quien quiere novela contemporánea o biografía narrativa.",
+      "texto": "Coser, zurcir y bordar son las tres labores que anuncia Cose, zurce y borda, de Aitor Saraiba. Quien practica costura doméstica y busca un libro centrado en esas técnicas tiene el contenido delimitado desde la portada.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,21 +13,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 204 páginas aguantan el uso en mesa de trabajo y se abren mejor para seguir pasos. En Kindle, Cose, zurce y borda permite consultar las 204 páginas en el móvil mientras se cose.",
+      "texto": "204 páginas y dos soportes definen Cose, zurce y borda, de Aitor Saraiba, publicado por Editorial GG el 2024-12-02 con ISBN 9788425235474. Quien quiera seguir coser, zurcir y bordar en el volumen impreso tiene tapa dura; quien lo lea en pantalla tiene Kindle, y en ambos casos es la edición en castellano sin audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El catálogo incluye Zurcir el cielo: Técnicas de costura, filosofía y tradición japonesa en el arte textil, también de Aitor Saraiba. Comparten autor y tema de costura, aunque Cose, zurce y borda es otro título de ocio y aficiones del mismo autor.",
+      "texto": "Zurcir el cielo: Técnicas de costura, filosofía y tradición japonesa en el arte textil, de Aitor Saraiba, añade filosofía y tradición japonesa al zurcido. Cose, zurce y borda reparte en cambio su foco entre coser, zurcir y bordar.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788425236365"
@@ -36,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8f19f84e24d05a4",
+  "fuente_hash": "22c160a08ec8d0eb",
   "origen": "meta-web"
 }

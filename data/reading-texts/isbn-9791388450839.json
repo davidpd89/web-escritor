@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Isekai Samurai 05 responde a los gustos de quienes buscan aventuras fantásticas en formato de cómic. El título lo identifica como el n.º 05, de modo que encaja menos con lectores que prefieren obras autoconclusivas o desean comenzar una colección desde el principio.",
+      "texto": "El título lo identifica como el n.º 05; este cómic y novela gráfica de Keigo Saito mezcla fantasía y aventuras. Está pensado para quienes siguen la numeración de la serie a lo largo de sus entregas de 200 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Isekai Samurai 05 contiene 200 páginas en castellano. Su encuadernación flexible favorece la lectura en papel durante desplazamientos y facilita su almacenamiento junto a otros volúmenes.",
+      "texto": "Isekai Samurai 05 cuenta con una única presentación en Tapa blanda. El volumen reúne 200 páginas en castellano en esta edición.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte universo de manga de acción y fantasía con Orient. Samurai Quest, 8 (Shônen - Orient), de Shinobu Ohtaka, y OTR of The Flame 03, de Yuki Kawaguchi. Frente a esas dos colecciones, Isekai Samurai 05 mantiene la numeración en su entrega 05 firmada por Keigo Saito.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9782811696634",
+        "isbn-9791388450808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "276db10228f0ca7c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

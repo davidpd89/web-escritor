@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el ensayo y en el arte y diseño, y en pensar la relación entre tecnología y chamanismo que anuncia su título. No encaja con quien busque una novela, un manual práctico o una lectura de entretenimiento ligero.",
+      "texto": "Constelación Tecnochamánica, de Darío José Osorio Tillería, se sitúa en el ámbito del ensayo y el arte. Su título reúne referencias a la tecnología y al chamanismo, una combinación conceptual que puede interesar a lectores de pensamiento artístico y propuestas culturales que relacionan ámbitos distintos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 128 páginas forman un volumen breve, fácil de llevar y de releer por partes. Es la única presentación disponible para Constelación Tecnochamánica, pensada para la lectura pausada más que para la consulta rápida.",
+      "texto": "Ápeiron Ediciones publica Constelación Tecnochamánica en tapa blanda, con 128 páginas en castellano. Esta edición de Darío José Osorio Tillería está identificada con el ISBN 9791399242911 y tiene fecha de publicación editorial 2026-07-13.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cine-máquinas de guerra, de Sonia Rangel, comparte con Constelación Tecnochamánica una aproximación conceptual que relaciona el arte con ámbitos ajenos a su práctica tradicional. La diferencia está en las asociaciones propuestas por sus títulos: Sonia Rangel vincula el cine con las máquinas de guerra, mientras Darío José Osorio Tillería reúne tecnología y chamanismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789566426349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4fbbc76ba809c3d4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

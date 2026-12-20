@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras de romance juvenil que siguen sagas largas. Captive: Solo queda el rencor: 2 (Romántica), de Sarah Rivens, tiene 608 páginas y el título lo identifica como el n.º 2; no funciona como libro aislado si no conoces el anterior.",
+      "texto": "Captive: Solo queda el rencor: 2 (Romántica), de Sarah Rivens, pertenece al romance juvenil y su título introduce el rencor como elemento sentimental. El título lo identifica como el n.º 2 de Captive, un dato relevante para lectores que siguen las entregas de esta serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, en libro de bolsillo de Booket. Sus 608 páginas hacen que el bolsillo sea manejable para llevar y subrayar sin miedo.",
+      "texto": "Las 608 páginas de Captive: Solo queda el rencor: 2 (Romántica) se presentan en una edición de bolsillo en tapa blanda publicada por Booket. El volumen de Sarah Rivens está editado en castellano, lleva el ISBN 9788427055452 y tiene fecha de publicación editorial 2026-07-15.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "edicion",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Captive: Moriría por ti: 3 (Romántica), de Sarah Rivens, es la comparación más directa para Captive: Solo queda el rencor: 2 (Romántica), porque ambos títulos pertenecen a Captive y comparten autora. Los títulos los identifican respectivamente como el n.º 3 y el n.º 2, con una diferencia temática expresada en sus subtítulos: el sacrificio amoroso frente al rencor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427055445"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c66f63cc742b3b2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

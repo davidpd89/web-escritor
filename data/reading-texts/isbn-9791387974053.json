@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387974053",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien practica yoga y quiere convertir esa vocación en una carrera sostenible y con impacto, como plantea el título de Amy Ippoliti y Taro Smith. No encaja con quien busca una guía de posturas o una lectura de ficción, porque el enfoque es profesional.",
+      "texto": "Amy Ippoliti y Taro Smith tratan el yoga como salida profesional y como carrera sostenible. Su propuesta parte de transformar una vocación, no de enseñar posturas como fin principal.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,16 +12,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Editorial Sirio. Sus 324 páginas en ese formato se prestan a subrayar y a llevar el libro a clase o al estudio sin el peso de una tapa dura.",
+      "texto": "Amy Ippoliti y Taro Smith firman El yoga como camino profesional en Editorial Sirio, con el subtítulo sobre transformar la vocación en una carrera sostenible y con impacto. La edición en tapa blanda tiene 324 páginas en castellano, fecha del 6 de abril de 2026 e ISBN 9791387974053. No aparecen Kindle ni audiolibro, de modo que este manual profesional solo se ofrece en ese impreso de Editorial Sirio.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Headhunting: saber buscar, saber elegir: Qué hay detrás de la búsqueda de talento (TEMATICOS), de Jordi Berenguer Vall-llobera, mira la contratación desde quien selecciona. El yoga como camino profesional se sitúa en el lado contrario: construir una carrera propia a partir del yoga.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399111446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4078a26306b72fab",
+  "fuente_hash": "bdb6b2eb4559b164",
   "origen": "meta-web"
 }

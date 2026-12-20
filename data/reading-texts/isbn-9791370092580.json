@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un clásico de aventuras de Jack London ambientado en el mar, con tensión entre personajes y vida a bordo. No encaja con quien espera un relato corto o una historia urbana contemporánea.",
+      "texto": "El lobo de mar (13/20), de Jack London, pertenece a la narrativa clásica de aventuras y sitúa el mar en el centro de su identidad. Su título anuncia una ambientación marítima, mientras que la clasificación editorial lo vincula con los clásicos. La referencia 13/20 forma parte de la identificación de esta edición.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 440 páginas aguantan mejor la relectura y el regalo, y se sostienen bien en la estantería. En Kindle se lleva entero en el móvil y resulta más cómodo para leer fuera de casa.",
+      "texto": "Alianza Editorial publica El lobo de mar (13/20) en tapa dura, con 440 páginas, y ofrece también Kindle. La edición impresa en castellano lleva el ISBN 9791370092580. El volumen de Jack London incorpora la referencia 13/20 en su título editorial.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La llamada de la Selva: Ediciones Letra Grande, de Jack London, comparte con El lobo de mar (13/20) su vinculación con la narrativa de aventuras del mismo autor. La diferencia está en el entorno anunciado por los títulos: El lobo de mar (13/20) remite al ámbito marítimo, mientras que La llamada de la Selva: Ediciones Letra Grande sitúa la naturaleza terrestre en primer plano y destaca su edición en letra grande.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399001648"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0572aed7ea17004e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

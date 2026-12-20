@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788498297294",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Montañismo y trekking: Manual completo se orienta a quien quiere formarse en esas actividades con Joaquín Colorado Sierra. Quien busque relatos de montaña o una novela de aventuras no encontrará ese tipo de lectura.",
+      "texto": "El montañismo y el trekking son las disciplinas tratadas en Montañismo y trekking: Manual completo. Joaquín Colorado Sierra firma una publicación práctica para lectores adultos interesados en ambas actividades de montaña, reunidas en un mismo manual.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Desnivel presenta Montañismo y trekking: Manual completo en tapa blanda, con 328 páginas para consultar en casa antes de preparar una salida. Su cubierta flexible permite abrirlo sobre la mesa, señalar apartados y añadir notas junto a lo que se quiera repasar. Como manual de Joaquín Colorado Sierra, el papel resulta práctico para volver a una explicación concreta sin depender de batería.",
+      "texto": "Montañismo y trekking: Manual completo tiene 328 páginas y encuadernación de tapa blanda. Ediciones Desnivel publicó este manual de Joaquín Colorado Sierra el 18 de febrero de 2026, en una edición en castellano dedicada a las actividades de montaña.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Patones, guía de escaladas: Pontón de la Oliva / Los Alcores / Peñarrubia / Cañón de Uceda / Patones pueblo comparte con Montañismo y trekking: Manual completo el interés por las actividades de montaña. José Manuel Velázquez-Gaztelu Pérez delimita su guía a zonas concretas de escalada, mientras que Joaquín Colorado Sierra reúne montañismo y trekking en un manual de alcance temático más amplio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788498297287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f04052adce3b802a",
-  "origen": "meta-web"
+  "fuente_hash": "7b37622de647c369",
+  "origen": "copilot-web"
 }

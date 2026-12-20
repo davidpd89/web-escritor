@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El surrealismo da nombre a Cuaderno surrealismo, de Varios autores y publicado por Boncahier. Con 144 páginas, encaja en tiempo libre como cuaderno temático, no como relato con protagonista.",
+      "texto": "Cuaderno surrealismo está vinculado al surrealismo como corriente artística y pertenece a la oferta de ocio de Boncahier. La autoría figura como Varios autores y el título delimita su temática frente a otros cuadernos dedicados a diferentes movimientos y referencias del arte.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Boncahier ofrece Cuaderno surrealismo solo en tapa blanda. El volumen tiene 144 páginas en castellano, así que la elección queda fijada a esa única edición.",
+      "texto": "Boncahier presenta Cuaderno surrealismo en tapa blanda, con una extensión de 144 páginas en castellano. La edición, atribuida a Varios autores, se publicó el 2026-10-01. El volumen pertenece a la oferta editorial de ocio y aficiones dedicada al surrealismo.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuaderno inspiracion gaudi ofrece una comparación con Cuaderno surrealismo por su relación con referentes artísticos dentro del formato de cuaderno. El título Cuaderno inspiracion gaudi toma como referencia a gaudi, mientras que Cuaderno surrealismo se identifica con un movimiento artístico. Ambos figuran bajo la autoría de Varios autores en la oferta de Boncahier.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417350963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fb091c59314194c3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

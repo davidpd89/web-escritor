@@ -1,31 +1,45 @@
 {
   "id": "isbn-9788479917012",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de grado que preparan Derecho Constitucional Español (II): Participación política, organización constitucional y territorial del estado de José Antonio Alonso de Antonio y Ángel Luis Alonso de Antonio. No encaja con quien busca ensayo breve o divulgación, porque es un manual de 408 páginas encuadrado en manuales y formación y derecho.",
+      "texto": "La participación política y la organización constitucional y territorial del Estado son las materias de Derecho Constitucional Español (II): Participación política, organización constitucional y territorial del estado. José Antonio Alonso de Antonio y Ángel Luis Alonso de Antonio desarrollan una obra de formación jurídica centrada en esas instituciones; el título la identifica como el n.º II.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda en Editorial Universitas, con 408 páginas, un formato que permite subrayar, anotar y transportar a clase. Esa edición sostiene el estudio continuado sin exigir otro soporte.",
+      "texto": "Derecho Constitucional Español (II): Participación política, organización constitucional y territorial del estado cuenta con 408 páginas en tapa blanda. Editorial Universitas publica esta edición en castellano, fechada en diciembre de 2026, con un contenido delimitado por la participación política y la organización constitucional y territorial del Estado.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho Constitucional Español (III). Los derechos fundamentales en la constitución española de 1978. Contenido, garantías y suspensión (SIN COLECCION) comparte con Derecho Constitucional Español (II): Participación política, organización constitucional y territorial del estado el estudio del derecho constitucional y sus autores. La diferencia es temática: el primero trata los derechos fundamentales y sus garantías; el segundo, la participación política y la organización del Estado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788479914073",
+        "isbn-9788479916107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ddf189afc8a241a",
-  "origen": "meta-web"
+  "fuente_hash": "595402d149e792d6",
+  "origen": "copilot-web"
 }

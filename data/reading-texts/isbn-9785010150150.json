@@ -1,27 +1,46 @@
 {
   "id": "isbn-9785010150150",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Situación jurídica de los extranjeros en la URSS se dirige a lectores interesados en el derecho y la condición legal de las personas extranjeras en ese territorio. Su ámbito geográfico e institucional lo diferencia de una guía sobre los trámites migratorios actuales.",
+      "texto": "URSS y extranjeros definen el objeto de Situación jurídica de los extranjeros en la URSS. M. Boguslavski Márisheva aborda su situación jurídica desde el derecho.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 232 páginas en tapa blanda permiten disponer de un ejemplar físico para el estudio y la consulta jurídica. Esta presentación facilita su transporte y el uso de anotaciones o marcadores durante la lectura.",
+      "texto": "Editorial Progreso publica Situación jurídica de los extranjeros en la URSS, de M. Boguslavski Márisheva, en tapa blanda con 232 páginas. El ISBN 9785010150150 identifica esa edición en castellano, fechada el 1 de diciembre de 2026. Derecho es su campo principal y no se recoge Kindle, audiolibro ni tapa dura.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "isbn13",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Extranjeros y derecho de extranjería en tiempos de las Comunidades de Castilla comparte extranjeros y derecho con Situación jurídica de los extranjeros en la URSS. Amparo Rubio Martínez e István Szászdi León-Borja miran a las Comunidades de Castilla; M. Boguslavski Márisheva, a la URSS.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788400115357"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29b73abbede1aa6c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d6b413a438170f5d",
+  "origen": "meta-web"
 }

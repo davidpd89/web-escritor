@@ -1,32 +1,40 @@
 {
   "id": "isbn-9791370650308",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Reclamaciones por negligencias sanitarias. Paso a paso: Guía práctica para la defensa del paciente y la obtención de indemnizaciones derivadas de negligencias médicas encaja con quien necesita un manual de Derecho sobre defensa del paciente y reclamaciones. No encaja con quien busca narrativa o autoayuda, porque es una guía práctica de 252 páginas de Departamento de Documentación Iberley.",
+      "texto": "Pacientes afectados por una negligencia sanitaria buscan defender su reclamación y obtener indemnización. La guía práctica se centra en negligencias médicas y en la obtención de esa compensación. No es un texto clínico, sino de reclamación del paciente.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Reclamaciones por negligencias sanitarias. Paso a paso: Guía práctica para la defensa del paciente y la obtención de indemnizaciones derivadas de negligencias médicas solo está en Tapa blanda, edición de Colex en castellano. Con 252 páginas, es un volumen manejable para tener a mano en despacho y anotar pasos, plazos y modelos.",
+      "texto": "252 páginas en tapa blanda desarrollan la defensa del paciente y las indemnizaciones por negligencias médicas. Colex lo edita en castellano con fecha 2026-09-21. Firma Departamento de Documentación Iberley.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas"
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El procedimiento contencioso-administrativo en la práctica. Paso a paso: Análisis normativo y jurisprudencial sobre el procedimiento contencioso-administrativo regulado en la LJCA estudia el procedimiento en la LJCA. Este se concreta en negligencias sanitarias e indemnización al paciente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370651589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d542284f90707df7",
+  "fuente_hash": "76b7de78598cfd19",
   "origen": "meta-web"
 }

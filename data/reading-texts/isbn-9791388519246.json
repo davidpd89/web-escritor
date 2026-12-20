@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la narrativa contemporánea de extensión reducida. Sus 84 páginas permiten abordar una obra breve en castellano, frente a quienes buscan novelas largas que ocupen numerosas sesiones de lectura.",
+      "texto": "El hombre que hablaba con la ciudad (Una habitación propia), de Martín D. Torres, se presenta como una obra de misterio cuyo título sitúa la relación entre un hombre y la ciudad en el centro del planteamiento. La clasificación editorial también la vincula con la narrativa contemporánea. El volumen pertenece a Una habitación propia.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "idioma"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato en tapa blanda reúne las 84 páginas de esta obra narrativa en castellano. La combinación de cubierta flexible y extensión reducida facilita su transporte diario y permite leer el volumen completo sin dedicarle tantas sesiones como a una novela extensa.",
+      "texto": "El hombre que hablaba con la ciudad (Una habitación propia) tiene 84 páginas en tapa blanda. Talón de Aquiles publica esta edición en castellano. La extensión corresponde a un volumen breve de la colección Una habitación propia.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El otro lado (Una habitación propia), de Elsa M. González, comparte con El hombre que hablaba con la ciudad (Una habitación propia) su pertenencia a Una habitación propia. La diferencia está en el planteamiento anunciado: El hombre que hablaba con la ciudad sitúa una relación singular con el espacio urbano en el título, mientras que El otro lado introduce la idea de una realidad situada al otro lado de un límite. Ambos utilizan títulos que plantean una incógnita inicial.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388486944"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b8bdff4c0458ccac",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

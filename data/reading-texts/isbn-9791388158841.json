@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791388158841",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en conocer lugares relacionados con el ocio y las visitas culturales. Su extensión de 100 páginas responde a quienes buscan una lectura centrada en un lugar concreto, antes que una guía general de numerosos destinos.",
+      "texto": "Mónica García Martínez pone el foco en La quinta de los molinos, un lugar nombrado como centro del libro. La editorial lo incluye en tiempo libre y el catálogo lo sitúa en viajes y ocio. Son 100 páginas en castellano, una extensión contenida para acercarse a ese enclave.",
       "evidencias": [
+        "autores",
         "titulo",
+        "sinopsis_editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y las 100 páginas configuran una edición de extensión reducida. Puede transportarse durante una salida y consultarse sin necesidad de llevar un volumen de gran tamaño.",
+      "texto": "Ceiba World Music edita La quinta de los molinos en tapa blanda y en castellano. El libro de Mónica García Martínez suma 100 páginas. No existe versión en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El parque y el palacio del Capricho, de Mónica García Martínez, también pone un enclave en primer plano. La quinta de los molinos se distingue por el lugar que nombra, frente al parque y el palacio del otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388158780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "608d59b35605365f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "38d49c81400379df",
+  "origen": "meta-web"
 }

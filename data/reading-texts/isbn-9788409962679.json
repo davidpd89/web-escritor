@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un thriller ciberpunk extenso, porque Espejismos de Carbono (Los Diarios de Atlas: Una saga thriller ciberpunk trepidante), de Kian Noren, suma 496 páginas. Quien prefiera una lectura breve o alejada de la ciencia ficción y el misterio encontrará aquí una propuesta larga y de género marcado.",
+      "texto": "Kian Noren abre Los Diarios de Atlas con Espejismos de Carbono, presentado como saga thriller ciberpunk. Misterio y ciencia ficción sostienen una novela adulta de 496 páginas. El subtítulo ya avisa de continuidad dentro de una saga.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, un formato manejable para leer en casa o llevar en una bolsa. Con 496 páginas, conviene apoyarlo al leer durante ratos largos para no forzar el lomo.",
+      "texto": "496 páginas en tapa blanda componen Espejismos de Carbono, de Kian Noren. Voros Studios lo publica en castellano el 2026-12-17 como único formato disponible. No aparece tapa dura entre las opciones.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blackout Europa, de José María Palazón Molina, sitúa su amenaza en Europa desde el título, frente al ciberpunk de Los Diarios de Atlas. Disolución (Ciencia Ficción) comparte la ciencia ficción sin anunciar una saga en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409741489",
+        "isbn-9788445021941"
       ]
     }
   ],

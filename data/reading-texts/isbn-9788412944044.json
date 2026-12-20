@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Ladrillito (Panorama), de Hadrián Jamardo, en cómic y novela gráfica con fantasía. Su marca de novela juvenil lo sitúa entre lectores de esa franja que ya leen cómic, no entre quien busca solo texto largo.",
+      "texto": "Hadrián Jamardo firma Ladrillito (Panorama), situado entre Fantasía, Juvenil y Cómic y novela gráfica. Quien busque un cómic juvenil de fantasía de 96 páginas encuentra aquí esa combinación concreta, no una novela juvenil en prosa. Panorama, entre paréntesis en el título, sirve para localizarlo dentro de la oferta de Desfiladero Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda y consta de 96 páginas, formato manejable para llevar y leer del tirón. Esas 96 páginas en tapa blanda facilitan el transporte en mochila frente a ediciones más voluminosas.",
+      "texto": "Desfiladero Ediciones lo presenta en tapa blanda con 96 páginas. Ladrillito (Panorama) no figura en Kindle ni en audiolibro dentro de los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andanzas de una cabeza (BIBLIOTECA DIBUJADA), de Susana Benet Fayos, comparte el terreno gráfico, aunque su título se centra en una cabeza y no en Ladrillito. Angel Sanctuary núm. 02 de 10: 2, de Kaori Yuki, se diferencia por ser un número concreto de una serie de diez.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399249231",
+        "isbn-9791387885687"
       ]
     }
   ],

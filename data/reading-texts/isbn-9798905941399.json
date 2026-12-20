@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere seguir a Jason la Rana Robot de IA para aprender sobre osos polares, hielo marino, cadenas alimentarias y conservación con definiciones y preguntas. No encaja con quien busque una novela extensa sin explicación sobre inteligencia artificial, en un libro de 36 páginas pensado para público infantil.",
+      "texto": "Niños que siguen a Jason, una rana robot, mientras observa osos polares en clima frío. Aprenden qué comen, cómo se adaptan y para qué sirve el hielo marino, con preguntas y una actividad al final.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 36 páginas aguantan mejor la manipulación repetida y la lectura compartida; en tapa blanda pesa menos y entra en cualquier mochila. Ambos pertenecen a los formatos disponibles y mantienen los datos curiosos y las definiciones claras.",
+      "texto": "E-robotic Press ofrece El Viaje de Jason la Rana Robot de IA para Explorar el Mundo de los Osos Polares en tapa dura y tapa blanda. Ambas opciones corresponden a un libro de 36 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Viaje de Jason la Rana(TM) Robot de IA para Explorar el Mundo del Tyrannosaurus rex mantiene a Jason la Rana cambiando osos polares por Tyrannosaurus rex. Este volumen se queda en hábitats, cadenas alimentarias y conservación de osos polares.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798905941535"
       ]
     }
   ],

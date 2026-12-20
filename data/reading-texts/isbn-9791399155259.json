@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue Trilogía el templario y quiere relatos fantásticos del último templario. El soplo del zigurat: Los cuentos fantásticos del último templario: 2 (Trilogía el templario), de Luis Javier Larraya Ruiz, se presenta con 105 páginas en tapa dura. No encaja con quien evita la fantasía episódica y prefiere novela larga autoconclusiva.",
+      "texto": "El título lo identifica como el n.º 2 de la serie vinculada a cuentos fantásticos del último templario, pensada para quien ya conoce el planteamiento de Luis Javier Larraya Ruiz. Sus 105 páginas funcionan mejor para lectores dispuestos a entrar en un ciclo breve de relatos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura por El Sauce Editorial, con 105 páginas que resisten mejor el uso continuado de una saga. Al ser una entrega breve, el cartoné ayuda a conservarlo en estantería junto al volumen anterior. Es el único formato disponible para este título.",
+      "texto": "Cartoné de 105 páginas es el único formato recogido para El soplo del zigurat: Los cuentos fantásticos del último templario: 2 (Trilogía el templario) en El Sauce Editorial. La edición aparece en castellano sin alternativa en rústica ni digital.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jibik: Los cuentos fantásticos del último templario: 1 (Trilogía el templario), de Luis Javier Larraya Ruiz es el antecedente directo en el mismo universo narrativo y formato cuentístico. En cambio, Antología de la literatura fantástica: 45 (Pocket), de Adolfo Bioy Casares, J.L. Borges, Silvia Ocampo amplía el abanico a múltiples autores y registros dentro de lo fantástico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399155228",
+        "isbn-9788435017947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b0ee292ecfedfbfb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y lee El orfanato del lago (KING) de Daniel G. Miller en formato breve. No encaja con quien quiere ensayo o narrativa romántica, porque la editorial lo incluye en misterio y en Misterio y thriller.",
+      "texto": "Daniel G. Miller sitúa el misterio en un orfanato junto a un lago, dentro de KING. Quien busca misterio y thriller con un lugar cerrado como centro tiene aquí ese escenario concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, El orfanato del lago (KING) tiene 320 páginas que se llevan bien en mochila y se abren con comodidad para una lectura seguida. Es el único formato recogido, publicado por Newton Compton Editores en castellano el 2026-10-12.",
+      "texto": "320 páginas en tapa blanda suma El orfanato del lago (KING), de Daniel G. Miller. Newton Compton Editores lo publica en castellano dentro de KING, ubicado en misterio y thriller. Quien lo elija cuenta con ese volumen impreso de 320 páginas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La habitación de las voces (KING) comparte colección KING y un espacio interior como foco del misterio. El orfanato del lago (KING) cambia esa habitación por un orfanato, con Daniel G. Miller como autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388015441"
       ]
     }
   ],

@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791399082821",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Munch picasso se dirige a lectores interesados en el arte y en publicaciones de procedencia museística. Sus 232 páginas y su temática artística responden a un interés diferente del que motiva la lectura de novelas o relatos de ficción.",
+      "texto": "Paloma Alarcó, Trine Otte Bak Nielsen y Vinyet Panyella firman Munch picasso. El cruce de esos dos nombres en el título define un libro de arte y diseño para quien sigue a ambos artistas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura tiene 232 páginas y ofrece una encuadernación rígida para conservar el volumen en una biblioteca personal. Es un formato orientado a la consulta en casa, la conservación prolongada y el regalo de temática artística.",
+      "texto": "Munch picasso, de Paloma Alarcó, Trine Otte Bak Nielsen y Vinyet Panyella, se edita en tapa dura con Fundacion Museo Picasso Malaga y 232 páginas. Ese volumen de Arte y diseño en castellano no tiene tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las formas de la energía. Obras emblemáticas del Centre Pompidou también reúne obras emblemáticas vinculadas a una institución. Munch picasso se organiza en cambio alrededor de los dos nombres de su título y sale con Fundacion Museo Picasso Malaga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410290891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72c9b0e120a98674",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c716a0998585d341",
+  "origen": "meta-web"
 }

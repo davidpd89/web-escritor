@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano de Loreley J Acosta Silveira y lee recopilaciones de 260 páginas. No encaja con quien espera novela o relato largo, porque la editorial Palibrio la incluye en poesía.",
+      "texto": "Alma Libre es un libro de poesía de Loreley J Acosta Silveira. Su título introduce la libertad del alma como referencia temática y la edición de Palibrio alcanza las 260 páginas, una extensión considerable para un volumen poético.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Palibrio de Alma Libre, con 260 páginas en castellano, deja subrayar y prestar el ejemplar de Loreley J Acosta Silveira. En Kindle, el mismo texto de 2021 se lleva entero en el móvil y permite releer poemas sueltos sin cargar el libro.",
+      "texto": "Alma Libre cuenta con edición en tapa blanda y versión Kindle. El volumen impreso de Palibrio tiene 260 páginas en castellano; Kindle permite acceder al mismo título como libro electrónico. La edición está fechada el 2021-07-29 y se identifica con el ISBN 9781506538235.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Espíritus del Mundo: Poemas comparte con Alma Libre su carácter poético y una referencia espiritual en el título. Félix Cantú Ortiz sitúa los espíritus en relación con el mundo, mientras que Loreley J Acosta Silveira utiliza la libertad del alma como imagen central de su título.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781506537948"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "74dcfa0f8183e712",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

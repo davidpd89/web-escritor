@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "James Galvin y un título que remite a un pasado violento sitúan Aquí cazaron indios en narrativa contemporánea para adultos. No es una lectura infantil ni un ensayo histórico, pese a la referencia del título.",
+      "texto": "James Galvin es el autor de Aquí cazaron indios, novela contemporánea en castellano para público adulto. Gatopardo Ediciones la publica con 304 páginas, una extensión media dentro de la ficción actual.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "idioma",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "304 páginas se pueden leer en tapa blanda de Gatopardo Ediciones o en Kindle. El papel conviene para préstamo y relectura; Kindle reduce peso si se lee fuera de casa.",
+      "texto": "304 páginas tiene el ejemplar en tapa blanda de Gatopardo Ediciones. También consta Kindle, de modo que Aquí cazaron indios puede leerse en papel o en digital sin cambiar de edición de referencia.",
       "evidencias": [
         "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cometas en el cielo / The Kite Runner, de Khaled Hosseini, sirve como comparación de novela contemporánea de amplia circulación en catálogo. Aquí cazaron indios, de James Galvin, se separa por su título en pasado y por la referencia a los indios frente a las cometas de Khaled Hosseini.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073865692"
       ]
     }
   ],

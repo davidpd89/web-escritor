@@ -4,33 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las consecuencias del desarrollo de sistemas de inteligencia artificial capaces de superar las capacidades humanas. Su perspectiva se centra en los riesgos para la supervivencia de la humanidad, frente a quienes buscan aprender a utilizar herramientas digitales o conocer sus aplicaciones profesionales.",
+      "texto": "El ensayo de Eliezer Yudkowsky y Nate Soares está pensado para lectores interesados en los riesgos existenciales de la superinteligencia artificial. Sus 288 páginas en Ediciones Destino encajan con quien busca un argumento largo sobre el impacto de esa tecnología.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El asunto central es el peligro que podría representar la creación de una superinteligencia artificial para la supervivencia humana. Eliezer Yudkowsky y Nate Soares abordan esta cuestión desde el ensayo, con una tesis centrada en las consecuencias potenciales de ese desarrollo tecnológico.",
+      "texto": "Plantea por qué la superinteligencia artificial supondría una amenaza para la humanidad, articulando el debate desde el ensayo y la divulgación científica. La colección Imago Mundi de Ediciones Destino enmarca el volumen con atención a sus derivadas económicas.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 288 páginas y permite realizar anotaciones físicas o consultar distintos pasajes durante la lectura. Kindle facilita llevar el ensayo en un dispositivo electrónico, ajustar el tamaño de letra y localizar términos concretos mediante la búsqueda de texto.",
+      "texto": "Se ofrece en Tapa blanda —edición de 288 páginas con ISBN 9788423369348 fechada en 2026-03-04— y en Kindle. La diferencia práctica reside en optar por el volumen impreso de Ediciones Destino o por su edición digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Las crónicas de IAG: La carrera por la inteligencia artificial general (Crónica y Periodismo) en el tema de la inteligencia artificial, aunque adopta el tono de tesis sobre amenaza existencial en vez de crónica. Frente a Sin energía: Pequeña guía para el Gran Descenso (SIN COLECCION), que aborda el límite energético, aquí el foco recae en la superinteligencia artificial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388092787",
+        "isbn-9788417951320"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af7cc4023214171c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

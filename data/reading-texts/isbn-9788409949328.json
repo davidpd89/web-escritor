@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano de Dolors Coll Figueras y City See Study Centre Sl Centre Sl, con 76 páginas de poemas breves. No encaja si busca novela contemporánea larga o un manual técnico, porque City See Study Centre S.l. lo incluye en poesía.",
+      "texto": "Dolors Coll Figueras firma un libro breve de poemas y canciones para el alma, de 76 páginas. Quien busque poesía en un volumen corto encuentra aquí esa extensión, sin desarrollo narrativo extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Poemas -canciones para el alma sostiene las 76 páginas y queda bien como obsequio en la estantería. Ese formato listado aguanta mejor el uso repetido que una rústica fina.",
+      "texto": "City See Study Centre S.l. lo edita en tapa dura con 76 páginas. No constan tapa blanda, Kindle ni audiolibro para Poemas -canciones para el alma.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poemas y canciones para el alma., también de Dolors Coll Figueras, se presenta como una colección sobre la naturaleza, los sentimientos y los pequeños instantes de la vida. Este volumen, en cambio, reúne poemas y canciones en 76 páginas en tapa dura.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788409934522",
+        "isbn-9788420669830"
       ]
     }
   ],

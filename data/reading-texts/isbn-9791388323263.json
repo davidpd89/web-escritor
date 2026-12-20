@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que quieran seguir El luchador del palo largo, de Bernardo Ruiz López, como segunda y última parte de su historia. No encaja con quien busque una primera entrega independiente, porque el propio libro se presenta como cierre.",
+      "texto": "Concebida como una segunda y última parte dentro de la novela histórica, la obra de Bernardo Ruiz López encaja con lectores que buscan el desenlace de una trayectoria previa. Su extensión alcanza 356 páginas en un cierre narrativo sin alternativas de formato en este catálogo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato cómodo para una novela de 356 páginas que se lee en varias sesiones. Esa extensión permite llevarlo en una bolsa sin el volumen de una edición más pesada.",
+      "texto": "Punto Didot edita El luchador del palo largo en tapa blanda con 356 páginas en castellano. No dispone de variantes en tapa dura ni formato digital en este catálogo, quedando fijada en la edición del 2026-11-01.",
       "evidencias": [
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparada con Blanca de Davalillo, El luchador del palo largo ofrece una extensión de 356 páginas y se plantea como cierre de una segunda parte. Frente a Contra Cruzada: Una novela histórica y bélica sobre el conflicto en Medio Oriente y la radicalización yihadista, mantiene el marco de ficción histórica pero sin centrarse en el conflicto de Medio Oriente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388445316",
+        "isbn-9786072994287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "15d8dffce1c1e6ff",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

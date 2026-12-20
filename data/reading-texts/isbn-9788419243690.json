@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de 274 páginas de Jesús Castro Lago. Quien prefiera géneros marcados como fantasía o misterio no verá esa etiqueta en este título.",
+      "texto": "Jesús Castro Lago firma Reyes de Ítaca: 73 (Tierras de la Nieve Roja), narrativa contemporánea de 274 páginas. Quien sigue la colección Tierras de la Nieve Roja y busca su entrega 73, con Ítaca en el título, tiene aquí ese volumen.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Tres Hermanas hace manejables las 274 páginas de Jesús Castro Lago para leer en trayectos, en una pausa o fuera de casa sin cargar un volumen pesado. Es la opción para quien quiere subrayar, prestar el ejemplar o guardarlo después en la estantería. Su extensión media permite terminarlo en varias sesiones cortas sin perder el hilo.",
+      "texto": "Jesús Castro Lago aparece en Tres Hermanas con Reyes de Ítaca: 73 (Tierras de la Nieve Roja), narrativa contemporánea fechada el 2025-10-01. Son 274 páginas solo en tapa blanda en castellano; no consta Kindle, tapa dura ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "editorial",
+        "titulo",
+        "categorias",
+        "fecha_publicacion",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los ojos de la diosa: 72 (Tierras de la Nieve Roja), de Pilar Tena, es la entrega anterior en numeración dentro de la misma colección. La certeza de tu bondad: 70 (Tierras de la Nieve Roja), de Elsa Veiga, comparte colección pero cambia autor y título, sin Ítaca ni reyes.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419243607",
+        "isbn-9788419243676"
       ]
     }
   ],

@@ -1,35 +1,35 @@
 {
   "id": "isbn-9791388200793",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que coleccionan a Eme Moragues y quieren Obra musical eme moragues: Vol. XXXV + el jazz - II en arte y diseño. No encaja con quien busca una introducción general al jazz en un solo tomo, porque son 66 páginas de una entrega numerada.",
+      "texto": "Segunda parte del jazz, el Vol. XXXV continúa la secuencia temática de Eme Moragues tras la primera entrega. Está clasificado en Arte y diseño y lo publica El Séptimo Cielo con fecha 2026-10-01. Quien ordena la subserie debe colocarlo por el II final, no solo por el número XXXV.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Obra musical eme moragues: Vol. XXXV + el jazz - II está en tapa blanda, con 66 páginas que lo hacen ligero para consulta y para colocar junto a otros volúmenes. La edición en tapa blanda de El Séptimo Cielo conserva el mismo tamaño de colección.",
+      "texto": "66 páginas contiene la tapa blanda de El Séptimo Cielo para el jazz - II. No hay otro formato en la ficha de esta edición.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En relación con Obra musical eme moragues: Vol VIII + Franz Schubert, comparte autora y colección en arte y diseño pero se centra en el jazz en lugar de un compositor clásico. Frente a Obra musical eme moragues: Vol. I + ludwig van Beethoven, mantiene autor y formato y el título lo identifica como el n.º XXXV, por lo que pertenece a una fase más avanzada.",
+      "texto": "Obra musical eme moragues: Vol. II + Franz Joseph haydn ofrece el mismo esquema de volumen numerado de Eme Moragues. Difiere en el tema del título, Franz Joseph haydn frente a el jazz - II.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388200526",
@@ -42,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c66a58e1ed3b654d",
+  "fuente_hash": "aba4eab732925c60",
   "origen": "meta-web"
 }

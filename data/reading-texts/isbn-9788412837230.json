@@ -1,12 +1,11 @@
 {
   "id": "isbn-9788412837230",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de religión y espiritualidad que buscan un grimorio firmado por Damien Wayne Echols y Lorri Davis. No encaja con quien quiere una novela, porque RITUAL: Un grimorio imprescindible: 5 (Fnord) tiene 258 páginas de ese tipo de libro.",
+      "texto": "RITUAL se anuncia como un grimorio y ocupa el número 5 de Fnord. Lo firman Damien Wayne Echols y Lorri Davis en 258 páginas.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
         "numero_paginas"
@@ -14,23 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Orciny Press, en castellano y con 258 páginas de Damien Wayne Echols y Lorri Davis. Como grimorio, el papel permite abrirlo por una sección, marcar páginas y consultarlo durante la práctica sin pantalla de por medio. La cubierta flexible ayuda a transportarlo, aunque sus 258 páginas ya forman un tomo que pide bolso.",
+      "texto": "258 páginas en tapa blanda forman la presentación de Orciny Press para RITUAL: Un grimorio imprescindible: 5 (Fnord). Salió en castellano el 2024-08-07, firmado por Damien Wayne Echols y Lorri Davis. No aparecen Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "titulo",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a ÁNGELES Y ARCÁNGELES: Una guía para practicantes de magia: 4 (Fnord), de Damien Wayne Echols, por compartir autor y serie. Se diferencia porque aquí firman Damien Wayne Echols y Lorri Davis y el título centra el ritual.",
+      "texto": "ÁNGELES Y ARCÁNGELES: Una guía para practicantes de magia: 4 (Fnord) es el volumen anterior y se define como guía para practicantes. Este número 5 se define como grimorio y suma a Lorri Davis junto a Damien Wayne Echols.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788412837223"
@@ -39,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "608886e663055622",
+  "fuente_hash": "9af4726a5adc0255",
   "origen": "meta-web"
 }

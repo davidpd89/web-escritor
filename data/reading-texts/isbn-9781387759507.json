@@ -1,27 +1,42 @@
 {
   "id": "isbn-9781387759507",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que necesitan un manual sobre monitoreo acústico pasivo de aves. Sus 108 páginas apuntan a una consulta práctica y acotada; quien busque una guía general de aves o una lectura narrativa encontrará un planteamiento más técnico.",
+      "texto": "Monitoreo acustico pasivo de aves es la técnica concreta que enseña este manual de David Notario Rincon. Su utilidad está en ese procedimiento aplicado a las aves, no en una guía general de ornitología.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, fácil de transportar para consultarlo durante el trabajo de campo o en desplazamientos. Con 108 páginas, se maneja como un manual breve que se puede llevar junto al resto del equipo.",
+      "texto": "Tundra edita Manual de monitoreo acustico pasivo de aves en tapa blanda. Son 108 páginas en castellano.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual del Curso de Turismo Ornitológico también gira en torno a las aves, como Manual de monitoreo acustico pasivo de aves. Daniel Burón Fernández lo orienta al turismo ornitológico, mientras David Notario Rincon se centra en el monitoreo acustico pasivo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494266836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae86de56cbf86f3b",
+  "fuente_hash": "2a7635352153b506",
   "origen": "meta-web"
 }

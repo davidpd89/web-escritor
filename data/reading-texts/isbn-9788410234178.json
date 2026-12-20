@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Margarita Posada firma Las muertes chiquitas, un libro de 176 páginas situado en biografías y memorias. Quien busque ficción de género o una lectura ligera por el título debe atender a ese encuadre memorialístico.",
+      "texto": "Margarita Posada titula Las muertes chiquitas un libro de 176 páginas en La Navaja Suiza Editores. El plural del título orienta la lectura hacia muertes en diminutivo, no hacia una sola.",
       "evidencias": [
         "autores",
         "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las muertes chiquitas, de Margarita Posada, consta en tapa blanda con 176 páginas de La Navaja Suiza Editores. Su tamaño intermedio se sostiene bien en sesiones largas y se transporta sin el volumen de una tapa dura. Quien lea solo en pantalla o prefiera escuchar no tiene Kindle ni audiolibro entre las opciones.",
+      "texto": "Margarita Posada publica Las muertes chiquitas en La Navaja Suiza Editores únicamente en tapa blanda. El volumen consta de 176 páginas en castellano, con fecha 2026-02-25, y no ofrece Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los idiotas prefieren la montaña, de Aloma Rodríguez, contrasta su título de montaña con las muertes chiquitas de Margarita Posada. Jaime Gil de Biedma: Retrato de un poeta (Tiempo de Memoria) se centra en un poeta nombrado, frente a un título sin nombre propio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410234048",
+        "isbn-9788411077750"
       ]
     }
   ],

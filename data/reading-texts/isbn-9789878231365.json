@@ -1,30 +1,42 @@
 {
   "id": "isbn-9789878231365",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la actualidad política y la dimensión social del pontificado y quiere la lectura de Gustavo Fabián Sylvestre. No encaja con quien busque ficción o una guía práctica, porque El mundo que nos queda: El legado político y social del papa Francisco (HISTORIA URGENTE) tiene 192 páginas y trata ese legado.",
+      "texto": "El legado político y social del papa Francisco es el tema declarado de El mundo que nos queda: El legado político y social del papa Francisco (HISTORIA URGENTE), de Gustavo Fabián Sylvestre. Interesa a quien siga esa herencia pública, no una biografía íntima.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, el formato de Marea para esta edición de 192 páginas. Ese acabado ligero facilita subrayar y llevar El mundo que nos queda: El legado político y social del papa Francisco (HISTORIA URGENTE) en transporte o a clase. En tapa blanda ocupa poco en la estantería y se abre bien para consulta.",
+      "texto": "Marea publica El mundo que nos queda: El legado político y social del papa Francisco (HISTORIA URGENTE) en tapa blanda y en Kindle. La edición impresa tiene 192 páginas en castellano y firma de Gustavo Fabián Sylvestre. Ambas presentaciones llevan fecha editorial 2026-11-02.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Francisco con los movimientos populares del mundo.: 128 (A los cuatro vientos) también nombra a Francisco en su título. El mundo que nos queda: El legado político y social del papa Francisco (HISTORIA URGENTE) enfoca su legado político y social.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433039934"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "577f4d361ecbe9fb",
+  "fuente_hash": "f899cc6257f2a944",
   "origen": "meta-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410859289",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en derecho, defensa o empresa y quiere situar los desafíos jurídicos y estratégicos de 2026 y más allá. No encaja con quien busca un manual general de derecho administrativo ni con quien no sigue el cruce entre defensa y actividad empresarial.",
+      "texto": "Los desafíos jurídicos y estratégicos que relacionan defensa y empresa constituyen el asunto de Derecho, defensa y empresa: Desafíos jurídicos y estratégicos para 2026 y más allá (Los Diez Esenciales de Derecho Administrativo). Angel de Alvaro Montero y Rafael Moreno Iz sitúan el análisis en 2026 y años posteriores, dentro del ámbito del Derecho Administrativo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar y consultar fuera del despacho. Sus 170 páginas permiten una lectura en pocas sesiones y una consulta rápida de los desafíos que plantea.",
+      "texto": "Aranzadi ofrece un volumen de 170 páginas en tapa blanda, publicado en castellano el 28 de junio de 2026. Derecho, defensa y empresa: Desafíos jurídicos y estratégicos para 2026 y más allá (Los Diez Esenciales de Derecho Administrativo) pertenece a la colección Los Diez Esenciales de Derecho Administrativo y presenta esta extensión en su edición impresa.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Regulación del control económico y derecho de la competencia en las ligas profesionales (Los 10 esenciales de Derecho Administrativo n.º 7), de Francisco Fresno Llopis, comparte el estudio de problemas jurídicos relacionados con actividades económicas. La diferencia está en el sector: Francisco Fresno Llopis se ocupa de las ligas profesionales, mientras que Angel de Alvaro Montero y Rafael Moreno Iz relacionan defensa, empresa y desafíos estratégicos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410856394"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4c1952aa457aa26",
-  "origen": "meta-web"
+  "fuente_hash": "3ad9e1f81ecb6b41",
+  "origen": "copilot-web"
 }

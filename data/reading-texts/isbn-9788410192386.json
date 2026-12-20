@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia y en un volumen breve de 140 páginas firmado por Ione Zuloaga. El título bilingüe, Isiltasunaren aldarria = El clamor del silencio: 1 (Kontakizunak), puede alejar a quien busca una obra de ficción o un manual general.",
+      "texto": "Ione Zuloaga reúne en Isiltasunaren aldarria = El clamor del silencio: 1 (Kontakizunak) un trabajo histórico de 140 páginas pensado para lectores atraídos por la memoria documental. El título lo identifica como el n.º 1 dentro de Kontakizunak.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato ligero para leer y transportar sus 140 páginas sin el peso de una edición rígida. Para regalar o conservarlo en una estantería, conviene tener en cuenta que esa es la presentación disponible.",
+      "texto": "Sociedad de Ciencias Aranzadi ofrece Isiltasunaren aldarria = El clamor del silencio: 1 (Kontakizunak) en tapa blanda como única opción registrada. La edición reúne 140 páginas en castellano con ISBN 9788410192386.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amorebieta-Etxano 1936-1945, de Aitor Pescador Medrano se acerca a Isiltasunaren aldarria = El clamor del silencio: 1 (Kontakizunak) por su anclaje territorial, aunque acota un periodo concreto. Lekunberri: Historia de un pueblo y sus casas (Desde la Edad Media hasta el siglo XIX), de Inma Etxarri Sucunza, Belén Balenciaga Erro, Aitor Pescador Medrano abarca un arco cronológico largo que contrasta con el enfoque de Ione Zuloaga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417713584",
+        "isbn-9788417713577",
+        "isbn-9788410192492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5cd102d067b21de3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

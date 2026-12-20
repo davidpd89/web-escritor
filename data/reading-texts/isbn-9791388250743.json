@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791388250743",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con lectores que buscan un volumen jurídico de 318 páginas firmado por Ana I. González Fernández y Helena López Gómez. Queda lejos de quienes desean novelas, divulgación ligera o textos breves de consulta rápida.",
+      "texto": "Ana I. González Fernández y Helena López Gómez firman Justicia digital inclusiva, clasificado en derecho. El título une justicia, ámbito digital e inclusión como tres ejes. Atelier Libros lo publica con 318 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Justicia digital inclusiva está disponible en tapa blanda, publicada por Atelier Libros. Con 318 páginas, facilita llevar el ejemplar a clase, despacho o biblioteca sin el peso de una encuadernación rígida.",
+      "texto": "Atelier Libros edita en tapa blanda y en castellano Justicia digital inclusiva. Son 318 páginas de Ana I. González Fernández y Helena López Gómez, publicadas el 10 de diciembre de 2026. Derecho es su clasificación editorial.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafios poshumanistas del derecho internacional en la era digital comparte el cruce entre derecho y entorno digital. Justicia digital inclusiva se concreta en la inclusión como calificativo central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388510908"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17b866fba94e4fd3",
-  "origen": "gemini-web"
+  "fuente_hash": "89ff01459aa201e5",
+  "origen": "meta-web"
 }

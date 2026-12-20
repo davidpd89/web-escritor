@@ -4,33 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela gráfica que buscan historia sobre identidad y autoaceptación frente a un mundo violento y sexista, con trasfondo de teatro tradicional japonés. No encaja con quien quiere aventura ligera, porque parte de experiencia traumática, uso de opiáceos y desesperación.",
+      "texto": "Tiago Minamisawa cuenta la búsqueda de identidad de Kabuki, una mujer nacida en el cuerpo equivocado. Quien lee novela gráfica sobre autoaceptación encuentra la máscara y el encuentro con Alma como ejes.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone 152 páginas en tapa dura sobre Kabuki, una mujer que tras un episodio traumático oculta su rostro y deja atrás su nombre. Kabuki (Novela Gráfica) de Tiago Minamisawa sigue su paso por opiáceos y desesperación hasta el encuentro con Alma, figura benevolente que le enseña a nutrirse del mundo, con ambientación en el teatro tradicional japonés.",
+      "texto": "Kabuki (Novela Gráfica) sitúa su historia en el teatro tradicional japonés y parte de un caso real. Tras un trauma, Kabuki oculta su rostro con una máscara, cae en los opiáceos y conoce a Alma.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa dura de Nuevo Nueve Editores, S.l., con 152 páginas que aguantan bien la relectura visual y el regalo. Al ser tapa dura, protege mejor el dibujo y permite abrir el libro plano para apreciar la narrativa poética.",
+      "texto": "Nuevo Nueve Editores publica Kabuki (Novela Gráfica) en tapa dura de 152 páginas. Tiago Minamisawa firma esta edición en castellano, fechada el 2026-11-10, ambientada en el teatro tradicional japonés y centrada en Kabuki y Alma.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "formato_edicion"
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eslabón débil, de Jordi Giol, comparte el terreno de la novela gráfica contemporánea. Kabuki (Novela Gráfica) pone el conflicto en la identidad de Kabuki, su máscara y el apoyo de Alma.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419981165"
       ]
     }
   ],

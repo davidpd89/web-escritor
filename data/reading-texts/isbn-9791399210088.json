@@ -1,26 +1,48 @@
 {
   "id": "isbn-9791399210088",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el pensamiento budista, la meditación y sus conexiones con la psicología. Se distancia de quienes buscan fórmulas de autoayuda centradas exclusivamente en alcanzar el bienestar inmediato.",
+      "texto": "Tsondru Yeshe examina vacío de sentido, construcción del yo, miedo, muerte y deformación del amor desde la tradición budista Vajrayāna. Quien busca Dharma en diálogo con psicología, neurociencia y ciencias humanas encontrará ese planteamiento.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El modelo metabiopsicosocial une horizonte de sentido, causalidad kármica, contexto social, mente y cuerpo. El recorrido cita el Sūtra del Corazón y el Mahāmudrā, entre reflexión filosófica y práctica contemplativa.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un volumen de 482 páginas adecuado para conservar y consultar durante el estudio de sus conceptos. La edición Kindle permite transportar el contenido en un dispositivo móvil, ajustar el tamaño de letra y realizar búsquedas dentro del texto.",
+      "texto": "482 páginas impresas en tapa dura y versión Kindle ofrece Editorial Nous para Apuntes Sobre el Dharma: Fundamentos y práctica de un camino de liberación. Tsondru Yeshe consta así en papel y en digital, sin audiolibro consignado.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lojong: La práctica tibetana para transformar tu mente (Sabiduría perenne) se basa en meditaciones breves y aforismos para despertar la bodhichitta. Apuntes Sobre el Dharma: Fundamentos y práctica de un camino de liberación desarrolla en cambio un modelo metabiopsicosocial y dialoga con psicología y neurociencia.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411214841"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2412723ee0476564",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dd9f305c6777c88c",
+  "origen": "meta-web"
 }

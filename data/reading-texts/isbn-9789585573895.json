@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de narrativa literaria interesados en historias con una dimensión histórica y ambientación americana. Su condición de novela la diferencia de los libros destinados al estudio documental de la historia o a la consulta de acontecimientos históricos.",
+      "texto": "Soledad Acosta De Samper pone en el centro a una holandesa en América, como anuncia Una holandesa en América / A Dutch Woman in America. El contraste entre esa procedencia y América marca el punto de partida que declara el título bilingüe.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en castellano se presenta en tapa blanda y tiene 304 páginas. Su encuadernación flexible facilita llevar la novela durante desplazamientos y alternar sesiones de lectura prolongadas con otras más breves.",
+      "texto": "Una holandesa en América / A Dutch Woman in America se presenta en tapa blanda con 304 páginas. Soledad Acosta De Samper es la autora de esta edición fechada el 2027-05-04. Kindle y tapa dura no figuran entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "idioma",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cometas en el cielo / The Kite Runner comparte la presentación bilingüe del título, en castellano y en inglés. Khaled Hosseini titula con cometas y cielo; Soledad Acosta De Samper, con una holandesa en América.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073865692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "49a8de63b605c77c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

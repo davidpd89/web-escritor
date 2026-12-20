@@ -1,29 +1,42 @@
 {
   "id": "isbn-9781021295330",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una memoria de Manuel Rico Y Sinobas sobre las causas meteorológicas-físicas de las constantes sequías de Murcia y Almería. También interesa a quien quiera ver qué medios se señalaban para atenuar sus efectos. No encaja con quien busca una previsión del tiempo, datos climáticos actuales o soluciones de hoy para la sequía.",
+      "texto": "Sequías constantes de Murcia y Almería, sus causas meteorológicas-físicas y medios de atenuar sus efectos: ese es el objeto de Manuel Rico Y Sinobas. La memoria dedica 420 páginas a ese problema localizado.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press es en tapa blanda, con 420 páginas en castellano. Conviene leerla por partes y marcar dónde se tratan las causas y dónde los medios para atenuar los efectos. No consta en Kindle, así que la consulta queda ligada al volumen en papel.",
+      "texto": "420 páginas en tapa blanda recogen la Memoria Sobre Las Causas Meteorológicas-físicas Que Producen Las Constantes Sequías De Murcia Y Almería de Manuel Rico Y Sinobas. Legare Street Press la publica en castellano el 2023-07-18, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memoria De Las Minas De Las Provincias De Gualgayoc, Caxamarca Y Huamachuco: Sobre La Localidad Del Cerro Mineral De Hualgayoc... comparte la forma de memoria sobre un territorio concreto. Aquí el territorio es Murcia y Almería y el problema, las constantes sequías.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021256850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f8ab4f9ba3d3e6e",
+  "fuente_hash": "0a06c89ef11c7eff",
   "origen": "meta-web"
 }

@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para primeros lectores y familias que buscan una historia breve de 40 páginas vinculada a la salud, Tati y el mapa secreto de los pies está firmado por Natalia Beneito. Quien prefiera novelas largas o lecturas juveniles más extensas encontrará aquí un formato demasiado corto.",
+      "texto": "Natalia Beneito sitúa Tati y el mapa secreto de los pies en el tramo Infantil y juvenil, con 40 páginas editadas por Editorial Gusanillo. Su enfoque conecta con el ámbito de salud y reúne una extensión breve en castellano. La publicación data del 2026-10-09.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 40 páginas en castellano, publicadas por Editorial Gusanillo, salen únicamente en tapa blanda. Esa ligereza permite que los niños manejen el ejemplar por sí solos y facilita guardarlo en la mochila para leer en cualquier momento.",
+      "texto": "Para Tati y el mapa secreto de los pies solo aparece Tapa blanda, bajo el sello Editorial Gusanillo. La edición reúne 40 páginas en castellano con el ISBN 9791388283048. No hay constancia de Kindle ni audiolibro en los datos del ejemplar.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Cleopatra en el espacio 3 - El secreto de las tablas del tiempo (Ficción Kids), que se enmarca en una ambientación espacial numerada, Tati y el mapa secreto de los pies sitúa su enigma en los pies. Frente a Amanda Black - Escape Book: El secreto de la mansión Black: Un libro lleno de enigmas y acertijos (Juan Gómez-Jurado y Bárbara Montes), el título de Natalia Beneito no se presenta como escape book sino como entrega de 40 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419048172",
+        "isbn-9788427222847"
       ]
     }
   ],

@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788429030167",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de Derecho, profesionales jurídicos y lectores interesados en las políticas europeas contra el tráfico de drogas. Su perspectiva penal y de protección de la salud pública responde a un interés jurídico especializado, distinto del de quienes buscan información médica sobre las adicciones.",
+      "texto": "José Daniel Royo Pascual centra el análisis en la política de la Unión Europea contra el tráfico de drogas y su relación con la salud pública. El enfoque del Espacio de Libertad, Seguridad y Justicia lo sitúa en el Derecho penal europeo, no en una exposición general sobre drogas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 248 páginas de contenido jurídico en un volumen físico. Este formato permite incorporar anotaciones, señalar pasajes sobre política europea y recuperar argumentos durante el estudio de cuestiones relacionadas con el derecho penal.",
+      "texto": "248 páginas en tapa blanda componen la edición de Editorial Reus S.a. del estudio de José Daniel Royo Pascual sobre la Unión Europea y el tráfico de drogas. Está en castellano, con fecha de publicación editorial 2026-09-17, y no se ofrece en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "autores",
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curso de Derecho de la Unión Europea (Manuales Universitarios), de Daniel Sarmiento, comparte el marco jurídico europeo, pero su título anuncia un curso general. El libro de José Daniel Royo Pascual se concentra en cambio en salud pública y tráfico de drogas dentro de ese marco.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387913151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3faaf6ba144bd279",
-  "origen": "chatgpt-web"
+  "fuente_hash": "db23f1d74b01b670",
+  "origen": "meta-web"
 }

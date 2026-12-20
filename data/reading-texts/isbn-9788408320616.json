@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jon Hernández explica cómo impactará en tu vida y cómo sacarle partido, según anuncia el título, para quien sigue temas de economía y empresa y divulgación científica. Quien busque ficción o un manual técnico encontrará un planteamiento general y práctico.",
+      "texto": "Jon Hernández anuncia dos preguntas en el subtítulo: cómo impactará en tu vida y cómo sacarle partido. No Ficción es el paréntesis del título. Editorial Planeta lo incluye en ciencia, economía y ensayo, con 208 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "208 páginas en tapa blanda se leen bien en papel y se prestan con facilidad. Kindle permite consultar ideas en el móvil mientras se prueban herramientas.",
+      "texto": "208 páginas tiene la edición de Editorial Planeta en tapa blanda. Kindle consta además entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, comparte No Ficción entre paréntesis. Tim Harford anuncia números y reglas; Jon Hernández anuncia impacto en tu vida y sacarle partido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466368216"
       ]
     }
   ],

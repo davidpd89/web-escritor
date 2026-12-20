@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791388535901",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en el ámbito de la ciencia y necesita un texto corto y concreto sobre la interleuquina-25 en parasitosis intestinales. Interleuquina-25 en parasitosis intestinales., de María Gemma García Ferrer, no encaja con quien busque una lectura divulgativa general ni una novela.",
+      "texto": "Interleuquina-25 en parasitosis intestinales., de María Gemma García Ferrer, condensa en 48 páginas un contenido técnico catalogado en manuales y formación. Palmito Books edita este trabajo en castellano desde el 2026-11-06.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para consultar y llevar a clase o al trabajo. Con 48 páginas, se lee en una sesión y sirve como material de repaso; no hay en este caso otra edición entre la que elegir.",
+      "texto": "Cuarenta y ocho páginas integran la encuadernación en tapa blanda de Interleuquina-25 en parasitosis intestinales., publicada por Palmito Books. No figuran ediciones digitales ni de audio.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atención enfermera al paciente con enfermedad de Parkinson: movilidad, seguridad y calidad de vida, de María de los Ángeles Martínez Graus comparte el registro sanitario del catálogo, pero se centra en cuidados de enfermería. Clonación de células revertidas de epidermolisis bullosa distrófica recesiva para su uso en estrategias de terapia celular, de María del Rosario Oriol García apunta a investigación celular más que a parasitosis intestinales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388402968",
+        "isbn-9791388402180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a16677a82f994aa8",
-  "origen": "meta-web"
+  "fuente_hash": "7e44b2e0e0ea2c27",
+  "origen": "gemini-web"
 }

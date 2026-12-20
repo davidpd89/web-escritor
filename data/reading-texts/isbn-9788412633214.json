@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción abiertos a que la editorial lo sitúe también entre ensayo y relatos. Firmado por Sara García Rizzotto, suma 240 páginas, una extensión media para leer en varias sesiones. No encaja con quien busque solo narrativa realista o una novela muy larga de género.",
+      "texto": "Sara García Rizzotto titula su libro Solo nos llevamos los recuerdos y LiterUp Ediciones lo incluye en ciencia ficción. También figura en ensayo y relatos según la descripción editorial.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda en la edición de LiterUp Ediciones. Sus 240 páginas se llevan bien a diario y permiten marcar páginas en papel sin depender de pantalla. Si se busca leer en el móvil, esta ficha no ofrece esa alternativa.",
+      "texto": "Solo nos llevamos los recuerdos, de Sara García Rizzotto, suma 240 páginas en LiterUp Ediciones. Salió el 2023-02-20 en castellano y consta en tapa blanda, sin versión en Kindle ni audiolibro citada.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eidolónica, de Luis Carlos Barragán, comparte un título de una sola palabra frente a la frase sobre los recuerdos. 2.350, ¡El año del contacto!, de Carlos García Barbé, sitúa su gancho en el año 2.350 y el contacto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789560809582",
+        "isbn-9786289679991"
       ]
     }
   ],

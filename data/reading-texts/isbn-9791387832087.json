@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mabel Díaz firma Seré tu héroe de amor, de 358 páginas, dentro del romance. Quien busque una historia de amor de extensión media encaja; quien prefiera relatos cortos o thriller encontrará otro género.",
+      "texto": "Seré tu héroe de amor habla en primera persona y sitúa a Mabel Díaz en romance. Son 358 páginas publicadas por Mil Amores, sin numeración de serie en el título. Su fecha de publicación es 2026-02-23.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mil Amores ofrece tapa blanda y Kindle para las 358 páginas. El ejemplar en papel sirve para prestar o guardar en la estantería; Kindle lo deja a mano en el móvil para leer por capítulos.",
+      "texto": "Mil Amores ofrece Seré tu héroe de amor, de Mabel Díaz, en tapa blanda de 358 páginas y también en Kindle. La fecha de publicación es 2026-02-23. No consta audiolibro entre los formatos disponibles.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A doce pasos de ti (ROMANTICA), de Carmen Amil, comparte el acercamiento amoroso, pero medido en doce pasos. El lugar más seguro del mundo, de Beatriz P. Reyes, cambia el héroe por un lugar seguro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387832360",
+        "isbn-9791399124552"
       ]
     }
   ],

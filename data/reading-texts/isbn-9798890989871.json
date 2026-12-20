@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil interesado en ciencia ficción y en un protagonista robot, como anuncia No soy Robot / I Am Not a Robot, de Laetitia Thollot. Sus 168 páginas piden ya una lectura sostenida, más cercana a novela corta que a álbum. No encaja con quien busque un cuento breve para antes de dormir o una historia sin elementos de ciencia ficción.",
+      "texto": "Laetitia Thollot sitúa No soy Robot / I Am Not a Robot en el cruce entre la ciencia ficción y el público infantil. El sello Montena la edita en castellano desde 2026-10-20 con un planteamiento pensado para lectores jóvenes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Montena. Con 168 páginas es ligero para la mochila escolar o para un viaje, y se puede leer sin apoyar un tomo rígido. Si va a pasar por muchas manos, la cubierta flexible necesitará funda o cuidado extra.",
+      "texto": "No soy Robot / I Am Not a Robot de Laetitia Thollot se edita en Tapa blanda con 168 páginas en castellano bajo el sello Montena. El catálogo registra esta edición con ISBN 9798890989871 y fecha del 2026-10-20, sin variantes en tapa dura, Kindle o audiolibro. Quien busque el texto en el catálogo cuenta únicamente con la encuadernación flexible de Montena.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Arta Game 1 - ARTA en el apocalipsis máximo (Lo más visto), de Arta Game, No soy Robot / I Am Not a Robot plantea su ciencia ficción en 168 páginas sin el marco de serie numerada. Respecto a 4 cobayas mutantes. La bestia de las profundidades (4 guinea pigs. The beast of the deep), de Artur Laperla, conserva el tono fantástico para público joven con un enfoque distinto sobre la identidad.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418279614",
+        "isbn-9788419085726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "62bfc80f89f763ae",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

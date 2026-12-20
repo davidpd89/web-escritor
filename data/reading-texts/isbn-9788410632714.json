@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788410632714",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la interpretación de la Biblia y en la reflexión religiosa a partir de sus textos. Sus 336 páginas se ajustan a quienes desean dedicar tiempo al estudio de esta materia, más que a quienes buscan una lectura devocional breve o una narración de ficción.",
+      "texto": "José Tolentino Mendonça aborda la Biblia y su interpretación en La lectura infinita: La Biblia y su interpretación (El mundo de la Biblia). Editorial Verbo Divino lo sitúa en El mundo de la Biblia, para lector adulto interesado en lectura bíblica. Son 336 páginas en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Verbo Divino contiene 336 páginas y permite realizar anotaciones físicas durante el estudio de los textos bíblicos. La versión Kindle facilita la consulta desde dispositivos electrónicos, la búsqueda de términos y el ajuste del tamaño de letra durante la lectura.",
+      "texto": "Editorial Verbo Divino ofrece La lectura infinita: La Biblia y su interpretación (El mundo de la Biblia) en tapa blanda y Kindle. José Tolentino Mendonça suma 336 páginas en castellano en la edición impresa. Audiolibro queda fuera de los formatos del 22 de julio de 2026.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "titulo"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Verbo de Dios: Cristo y la Biblia (Estudios Bíblicos) comparte el interés por la Biblia desde Estudios Bíblicos. Aprende a manejar la Biblia: Para disfrutar y asombrarse con la lectura de la Sagrada Escritura (Nueva Evangelización) se plantea como manejo práctico de la Biblia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410632363",
+        "isbn-9788497156899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8e4e85889088157",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b1540060e3c0d9d4",
+  "origen": "meta-web"
 }

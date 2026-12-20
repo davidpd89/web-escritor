@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre los árboles: 12 (Los libros de Ceres), de Rosa Barasoain Asurmendi, encaja con quien busca relatos en castellano de 168 páginas dentro de narrativa contemporánea. No encaja con quien espera novela larga o manual técnico, porque su edición en tapa blanda se presenta como volumen 12 de Los libros de Ceres.",
+      "texto": "Rosa Barasoain Asurmendi sitúa Entre los árboles: 12 (Los libros de Ceres) como volumen 12 de Los libros de Ceres, dentro de relatos. Sus 168 páginas lo dejan como un libro de relatos de extensión media de La Fertilidad de la Tierra Ediciones. Quien lee relatos con los árboles como imagen central tiene aquí esa combinación de colección y extensión.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 168 páginas se llevan como libro ligero, aguantan el subrayado y sirven para préstamo y regalo. Al figurar solo ese soporte, Entre los árboles: 12 (Los libros de Ceres) se lee y guarda en ese formato.",
+      "texto": "168 páginas en tapa blanda edita La Fertilidad de la Tierra Ediciones para Entre los árboles: 12 (Los libros de Ceres), de Rosa Barasoain Asurmendi. Sale en castellano como volumen 12 de Los libros de Ceres, ubicado en relatos. La presentación disponible es ese volumen impreso de 168 páginas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
-        "formato_edicion"
+        "autores",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Relatos de mar y tierra (Contemporánea | Narrativa) también anuncia relatos ligados a un entorno, mar y tierra. Entre los árboles: 12 (Los libros de Ceres) concentra esa imagen en los árboles y en Los libros de Ceres.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788483465318"
       ]
     }
   ],

@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Sánchez Aguilar: Antología poética reúne 198 páginas de poesía en castellano editadas por Lulu.com, pensada para quien sigue la obra del autor y quiere tenerla en un volumen. Quien busque novela o ensayo extenso no encaja con esta antología.",
+      "texto": "198 páginas de antología poética reúnen a Javier Sánchez Aguilar como autor y como objeto del volumen. Lulu.com lo publicó en castellano en 2023, entre filosofía, poesía y ensayo según la clasificación editorial. Quien quiera una selección amplia de su poesía, y no un poemario unitario, tiene aquí ese formato.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda de 198 páginas, manejable para anotar y releer poemas sueltos. Al no estar en Kindle ni en audiolibro, no hay versión para llevar entero en el móvil o escuchar.",
+      "texto": "Javier Sánchez Aguilar: Antología poética llega en tapa blanda de Lulu.com, con 198 páginas en castellano. La edición es de 2023 y se limita a ese impreso, sin Kindle recogido. La antología se lee, por tanto, en el ejemplar físico.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Haber vivido: Antología poética: 135 (Otras Publicaciones), de Eloy Sánchez Rosillo, comparte el formato de antología poética de un solo autor. A todo lo que pase y se borre y se pierda: Antología poética ilustrada por Francisco Uceda (Fuera de colección), de Julia Uceda y Francisco Uceda, se diferencia porque añade ilustración de Francisco Uceda.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413354682",
+        "isbn-9788419132666"
       ]
     }
   ],

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos de ensayo interesados en propuestas sobre el futuro y el destino colectivo. Quien busque ficción o un tratado extenso encontrará un texto de solo 53 páginas.",
+      "texto": "Manifiesto EVA. El futuro se diseña: El modelo que puede cambiar nuestro destino. Estado de Vibración Alta, de Elena Alfaro, plantea una reflexión sobre el futuro y la posibilidad de transformarlo mediante un modelo. Su título desarrolla EVA como Estado de Vibración Alta y presenta el contenido como un manifiesto. La obra se sitúa entre el ensayo, la filosofía y las cuestiones de actualidad.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Manifiesto EVA. El futuro se diseña: El modelo que puede cambiar nuestro destino. Estado de Vibración Alta, de Elena Alfaro, consta en tapa blanda. Sus 53 páginas permiten leerlo de una sentada, subrayarlo y volver a pasajes concretos sin cargar un volumen grueso. No hay alternativa de Kindle entre los formatos disponibles para leerlo en el móvil.",
+      "texto": "Manifiesto EVA. El futuro se diseña: El modelo que puede cambiar nuestro destino. Estado de Vibración Alta tiene 53 páginas en tapa blanda. María Elena Alfaro García publica esta edición en castellano. Su extensión corresponde a un volumen breve presentado bajo la denominación de manifiesto.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra la conciencia social (Serie ENDEBATE), de Anónimo García, comparte con Manifiesto EVA. El futuro se diseña: El modelo que puede cambiar nuestro destino. Estado de Vibración Alta el planteamiento de una reflexión sobre cuestiones colectivas. La diferencia está en el asunto anunciado: Contra la conciencia social cuestiona la conciencia social, mientras que Manifiesto EVA presenta un modelo orientado al futuro y vinculado al Estado de Vibración Alta.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387904128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bbda13fad10f5b98",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

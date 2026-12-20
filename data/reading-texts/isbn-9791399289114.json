@@ -1,29 +1,48 @@
 {
   "id": "isbn-9791399289114",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sobre miil pasos se orienta hacia lectores interesados en publicaciones de arte y diseño. La obra de Juan Manuel Jiménez Vera responde a intereses artísticos antes que a la búsqueda de lecturas de entretenimiento narrativo o ficción de género.",
+      "texto": "Juan Manuel Jiménez Vera firma Sobre miil pasos en arte y diseño, publicado por Recolectores Urbanos. Son 168 páginas en castellano, una extensión contenida para una obra de esa materia. El título pone el acento en pasos, sin anunciar novela ni manual.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 168 páginas en castellano. Su extensión permite incorporarla a una biblioteca personal de publicaciones artísticas sin recurrir a un volumen especialmente extenso, además de facilitar su consulta fuera de casa.",
+      "texto": "Sobre miil pasos se encuaderna en tapa blanda con 168 páginas en Recolectores Urbanos. El ISBN 9791399289114 identifica la edición en castellano del 2026-12-28. Juan Manuel Jiménez Vera no tiene aquí una versión en tapa dura recogida.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "isbn13",
         "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprender a empezar comparte el terreno de arte y diseño del catálogo, con Berta Bardí-Milà, Anna Clivillé y Daniel García Escudero frente a un solo autor. Manuel corona, de Mónica García Martínez, también es título breve de autoría individual en ese entorno.",
+      "evidencias": [
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399289121",
+        "isbn-9791388158759"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e7990de3cad0325",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aa014a57a41dba74",
+  "origen": "meta-web"
 }

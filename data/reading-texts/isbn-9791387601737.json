@@ -4,21 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juega Conmigo, de Becka Mack, se sitúa en el romance y alcanza 600 páginas en la edición de Vera. Esa extensión pide varias sesiones y encaja con quien disfruta seguir una relación a lo largo de una novela larga. Quien prefiera una historia breve, cerrada en pocas tardes, o busque no ficción encontrará aquí un compromiso de tiempo mayor.",
+      "texto": "Juega Conmigo es el romance de Becka Mack publicado por Vera. La cifra que condiciona la lectura es su extensión: 600 páginas en castellano. No consta número de serie en el título.",
       "evidencias": [
         "titulo",
+        "categorias",
         "autores",
         "editorial",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "600 páginas pesan menos en Kindle para leer en movilidad. Tapa blanda deja el volumen físico para estantería, préstamo o regalo.",
+      "texto": "600 páginas impresas en tapa blanda o lectura en Kindle son las dos presentaciones de Vera. Juega Conmigo consta en castellano con fecha 2026-04-20. Becka Mack firma la referencia de ISBN 9791387601737.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cambiar el juego (Game Changers 1): Game Changer (Lo más visto), de Rachel Reid, comparte el juego en el título con Juega Conmigo. Dime que me quede (Romántica Contemporánea), de Donna Kenci, se presenta desde Romántica Contemporánea frente a la edición de Vera.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387972554",
+        "isbn-9788408318262"
       ]
     }
   ],

@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791370471354",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a juristas, profesionales y estudiantes centrados en Derecho laboral, economía social o inserción sociolaboral. Quienes busquen ficción, divulgación general o manuales de otros ámbitos no encontrarán aquí su terreno. La obra aborda el régimen jurídico de los centros especiales de empleo y las empresas de inserción a raíz de la reforma de la Ley Integral de Impulso de la Economía Social.",
+      "texto": "Ana Montiel Vargas examina los centros especiales de empleo y las empresas de inserción tras la reforma de la Ley Integral de Impulso de la Economía Social. Son 260 páginas de derecho sobre ese régimen jurídico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, una opción práctica para el estudio y el subrayado cotidiano. Sus 260 páginas editadas por Editorial Dykinson resultan manejables en escritorio o maletín, sin alternativa digital ni de audio en este catálogo.",
+      "texto": "Ana Montiel Vargas edita con Editorial Dykinson, en tapa blanda, un estudio de 260 páginas sobre centros especiales de empleo y empresas de inserción. Es el único formato disponible, en castellano y con publicación en 2026.",
       "evidencias": [
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Empleo doméstico. Trabajo invisible, derechos pendientes: Análisis laboral y de Seguridad Social desde la perspectiva de género hacia una propuesta de negociación colectiva trata el empleo doméstico. El régimen jurídico de los centros especiales de empleo y las empresas de inserción: A propósito de la reciente reforma de la Ley Integral de Impulso de la Economía Social trata centros especiales de empleo y empresas de inserción.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370477004"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a86d245b21e89469",
-  "origen": "gemini-web"
+  "fuente_hash": "5b5cc06673bd3d55",
+  "origen": "meta-web"
 }

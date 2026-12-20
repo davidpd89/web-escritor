@@ -1,28 +1,43 @@
 {
   "id": "isbn-9781021231963",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lecciones De Geometría Y Elementos De Geometría Descriptiva..., de Paul-Louis Cirodde, encaja con quien estudia geometría y necesita lecciones ordenadas con geometría descriptiva. Sus 524 páginas lo orientan al trabajo progresivo, ejercicio a ejercicio, más que a la lectura rápida. No encaja con quien busque una divulgación sin ejercicios ni trazados.",
+      "texto": "Paul-Louis Cirodde desarrolla geometría y elementos de geometría descriptiva en forma de lecciones, con una progresión propia de curso. Las 524 páginas en castellano de Legare Street Press indican que no es una introducción corta, sino un recorrido extenso por ambas materias. Quien busque solo geometría descriptiva debe contar con que viene unida a la geometría general.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato que resiste el uso continuado de un curso de 524 páginas. Permite tenerlo abierto sobre la mesa mientras se trazan figuras y se revisan las lecciones. Quien lo use para estudiar geometría lo consultará muchas veces.",
+      "texto": "524 páginas en tapa blanda componen Lecciones De Geometría Y Elementos De Geometría Descriptiva... de Paul-Louis Cirodde, en la edición en castellano de Legare Street Press de 2023-07-18. No aparece Kindle ni audiolibro, por lo que el curso completo queda en ese único volumen impreso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario De Medicina Veterinaria Práctica... comparte el carácter de obra técnica antigua, pero ordenada como diccionario veterinario. Lecciones De Geometría Y Elementos De Geometría Descriptiva... sigue en cambio una secuencia de lecciones de geometría.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021231017"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64a5bbf5f709d8f9",
+  "fuente_hash": "7321a2070932fbd1",
   "origen": "meta-web"
 }

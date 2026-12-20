@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía de Patricio Contreras Navarrete en un libro de 91 páginas, para sesiones cortas y relecturas por partes. La edición de Editorial Ultramarina C&d lo presenta solo como poesía. No encaja con quien busque narrativa larga, una trama seguida o información práctica paso a paso.",
+      "texto": "Cancionero: 28 pone un número, 28, junto a la palabra cancionero en el libro de Patricio Contreras Navarrete. Editorial Ultramarina C&d lo clasifica como poesía, con 91 páginas en castellano. La publicación recogida es el 2025-05-30.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "categorias",
         "numero_paginas",
-        "autores",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 91 páginas en Editorial Ultramarina C&d, sin edición para pantalla entre los formatos disponibles. Es ligero para llevar encima, abrir por un poema concreto y anotar al margen. Quien lea habitualmente en el móvil no tendrá esa opción con este título.",
+      "texto": "Editorial Ultramarina C&d edita Cancionero: 28 en tapa blanda de 91 páginas, con fecha 2025-05-30. Está en castellano. Los formatos disponibles se quedan en ese impreso, sin Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cancionero Boricua, de Osvaldo Torres Santiago, comparte la palabra cancionero y la califica como boricua frente al 28 de Cancionero: 28. Bazar de estados fallidos: 13 (México Ultramarino) cambia el cancionero por un bazar y el n.º 13.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399056761",
+        "isbn-9781105626098"
       ]
     }
   ],

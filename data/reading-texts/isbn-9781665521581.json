@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance que quieran una novela larga, porque El terco de santurce suma 444 páginas. La edición en tapa blanda de Authorhouse apunta a lectura seguida en casa más que a ratos breves. No encaja con quien prefiera relatos cortos o historias sin eje romántico.",
+      "texto": "Eralides E. Cabrera sitúa El terco de santurce en romance, con santurce en el título. Authorhouse lo publicó el 2021-04-29 en 444 páginas. Esa extensión marca una novela larga dentro de su clasificación.",
       "evidencias": [
-        "categorias",
+        "autores",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 444 páginas quedan en un ejemplar físico voluminoso para leer en casa. En Kindle, esa extensión se lleva en el móvil sin el peso del papel.",
+      "texto": "444 páginas tiene el tapa blanda de Authorhouse. Kindle acompaña a El terco de santurce, sin versión en audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dime que me quede (Romántica Contemporánea), de Donna Kenci, declara Romántica Contemporánea entre paréntesis. Conviértete en mi estrella: Un retelling del Fantasma de la Ópera (MAEVARed), de Victoria Grace Elliott, se anuncia como retelling del Fantasma de la Ópera.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387664985",
+        "isbn-9788408318262"
       ]
     }
   ],

@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano Lo personal es político: 16 (NARRATIVA), de Carol Hanisch, situado en Ensayo y Política y actualidad. No encaja con quien busca una novela larga o una crónica histórica extensa.",
+      "texto": "Lo personal es político, de Carol Hanisch, se incluye en ensayo e historia. Sabina Editorial S.l. lo publica en castellano, y el título lo identifica con el número 16 dentro de NARRATIVA.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en tapa blanda, 130 páginas, edición de Sabina Editorial S.l. de Lo personal es político: 16 (NARRATIVA), de Carol Hanisch. Ese volumen fino en castellano cabe en bolso, se subraya cómodo y se presta bien para lectura de ensayo entre trayectos.",
+      "texto": "130 páginas suma Lo personal es político: 16 (NARRATIVA), de Carol Hanisch, en tapa blanda, ISBN 9788412792584. Sabina Editorial S.l. lo fecha el 2026-11-09 en castellano. Se incluye en ensayo e historia, y la única presentación recogida es la impresa, sin Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
         "titulo",
         "autores",
-        "idioma",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aperturas al pensamiento político posfundacional (fuera de colección), de Laura Llevadot, comparte el ensayo político. Lo personal es político, de Carol Hanisch, formula su eje en la relación entre lo personal y lo político.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425454059"
       ]
     }
   ],

@@ -1,31 +1,40 @@
 {
   "id": "isbn-9786073881388",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta a lectores interesados en prácticas espirituales cotidianas, mientras que queda lejos de quienes buscan ficción narrativa o análisis histórico riguroso. Sus 200 páginas proponen una lectura breve vinculada a la obra de Tania Karam. Publicado por Penguin Random House Grupo Editorial, no encaja con quien prefiere tratados doctrinales extensos.",
+      "texto": "44 mensajes del mundo espiritual para tu día a día / 44 Messages from the Spirit World for Your Everyday Life, de Tania Karam, se organiza en 44 mensajes. Encaja con quien quiere piezas breves para el día a día, no un ensayo continuo sobre espiritualidad.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda, una opción ligera para consultar a diario en 200 páginas. Penguin Random House Grupo Editorial edita este volumen en castellano con fecha prevista para el 23 de marzo de 2027. No cuenta con edición Kindle ni audiolibro en el catálogo, por lo que no sirve para leer o escuchar en el móvil.",
+      "texto": "Penguin Random House Grupo Editorial lo saca en tapa blanda con 200 páginas. No consta versión en Kindle ni en audiolibro.",
       "evidencias": [
         "editorial",
-        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia espiritual / Spiritual Intelligence, de Axel Wahnish, nombra un concepto, mientras Tania Karam organiza su libro en 44 mensajes del mundo espiritual para el día a día. Cómo sufrir un poco menos. Sabiduría budista para enfrentar la vida / How to Suffer a Little Less, de Pedro Campos, se sitúa en la sabiduría budista.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073881517",
+        "isbn-9786073862035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc2178b4bfdeffe6",
-  "origen": "gemini-web"
+  "fuente_hash": "8a80aaff043ba0dd",
+  "origen": "meta-web"
 }

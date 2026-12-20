@@ -4,35 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores que buscan ficción centrada en las relaciones sentimentales. La presentación con cantos tintados también responde al interés por las ediciones decorativas, mientras que su género se aleja de quienes buscan una lectura sin componente romántico.",
+      "texto": "Incendio lleva el 3 en el título dentro de Ficción y se adscribe a Romance, con Danielle Baker como autora. Quien sigue esa secuencia y busca la edición con cantos tintados de Crossbooks encuentra un volumen de 416 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Crossbooks incorpora cantos tintados y una encuadernación en tapa blanda. Contiene 416 páginas en castellano y presenta un acabado decorativo en los bordes del papel.",
+      "texto": "Crossbooks fecha el 2026-07-22 esta salida con cantos tintados, identificada en el título como 3 (Ficción). Ese acabado y esa numeración separan la presentación de Incendio de una edición corriente en tapa blanda.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "fecha_publicacion",
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato en tapa blanda combina las 416 páginas de la obra con el acabado de cantos tintados. Su presentación física permite apreciar ese elemento decorativo tanto en la estantería como al regalar el ejemplar.",
+      "texto": "416 páginas en tapa blanda con cantos tintados, en castellano, es la presentación de Crossbooks fechada el 2026-07-22. No se recoge Kindle ni audiolibro para Incendio de Danielle Baker.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La luz de todos nuestros otoños: Edición con cantos tintados (Ficción), de Alejandra Beneyto, comparte cantos tintados y colección Ficción. Incendio se diferencia por ser de Danielle Baker y llevar el 3 en el título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408305538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8487d9a5778b2021",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

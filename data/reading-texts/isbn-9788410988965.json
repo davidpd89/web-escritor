@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que buscan una novela de Serie Negra firmada por Victor Methos. No encaja con quien evita historias vinculadas a un asesino ni con quien busca una lectura corta, porque tiene 400 páginas.",
+      "texto": "Victor Methos sitúa el misterio en La mujer del asesino (Serie Negra), título que ya anuncia el vínculo central con un asesino. Sus 400 páginas lo colocan entre las novelas de misterio extensas, no entre los relatos breves del género.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 400 páginas se leen en papel en una edición de RBA Libros pensada para llevar en la mochila. En Kindle pesa menos en los desplazamientos y permite seguir la novela en el móvil.",
+      "texto": "RBA Libros ofrece La mujer del asesino (Serie Negra) en tapa blanda y en Kindle. La versión impresa suma 400 páginas; la digital mantiene el mismo título de Victor Methos sin encuadernación.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alta tensión (Serie Negra), de Harlan Coben, comparte colección Serie Negra con La mujer del asesino (Serie Negra). La diferencia visible está en el punto de partida que anuncian los títulos: la mujer del asesino frente a una situación de alta tensión.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410989931"
       ]
     }
   ],

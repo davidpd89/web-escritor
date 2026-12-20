@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788498124385",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita formarse en Cuidados médicos en cardiopatías congénitas y formación para el voluntariado, de Fundación Tierra de hombres - España, con 180 páginas. No encaja con quien busca novela, ensayo general o lectura de ocio, porque el enfoque es técnico y aplicado al trabajo sanitario y de voluntariado.",
+      "texto": "La formación del voluntariado en el ámbito de las cardiopatías congénitas es el eje de Cuidados médicos en cardiopatías congénitas y formación para el voluntariado. Fundación Tierra de hombres - España reúne en este manual dos ámbitos relacionados: la atención médica de estas patologías y la preparación de quienes participan en labores de voluntariado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, en edición de Diputación a Coruña con 180 páginas en castellano. El formato permite subrayar, hacer anotaciones y llevarlo a sesiones de formación.",
+      "texto": "Cuidados médicos en cardiopatías congénitas y formación para el voluntariado tiene una edición de 180 páginas en tapa blanda, publicada por Diputación a Coruña. El volumen está escrito en castellano y reúne bajo un mismo título los cuidados médicos y la formación para el voluntariado.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estrategias y herramientas para el apoyo personalizado. SSC_B_1877. (Apoyos y cuidados a personas en situación de dependencia y/o con discapacidad para la promoción de su autonomía personal.) comparte con Cuidados médicos en cardiopatías congénitas y formación para el voluntariado el interés por la atención a personas. El primero se centra en apoyos personalizados y autonomía; el segundo delimita su campo a las cardiopatías congénitas y la formación del voluntariado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388464492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3cc7f62025967bf8",
-  "origen": "meta-web"
+  "fuente_hash": "082ce2e7458b9471",
+  "origen": "copilot-web"
 }

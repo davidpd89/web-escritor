@@ -1,30 +1,48 @@
 {
   "id": "isbn-9788408323952",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere preparar la Peregrinación de Shikoku con una guía de 258 páginas firmada por Craig Mclachlan, Jessica Korteman. No encaja con quien busca solo reflexión doctrinal sin datos de ruta, porque la obra está encuadrada en viajes y en religión y espiritualidad.",
+      "texto": "Los itinerarios de Peregrinación de Shikoku 1 (Guías Rutas legendarias Lonely Planet) encajan con quien busca una guía de ruta vinculada a religión y espiritualidad y viajes. Craig Mclachlan y Jessica Korteman firman este volumen de 258 páginas en castellano editado por Geoplaneta. Su publicación del 2026-09-23 la sitúa dentro de Guías Rutas legendarias Lonely Planet.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Peregrinación de Shikoku 1 (Guías Rutas legendarias Lonely Planet) de 258 páginas aguanta el uso en mochila y permite anotar etapas. En Kindle pesa menos y se consulta rápido en el móvil cuando el camino cambia.",
+      "texto": "Entre Tapa blanda y Kindle, la edición impresa de Geoplaneta fija el recorrido en 258 páginas con encuadernación blanda. Kindle ofrece la misma guía de Craig Mclachlan y Jessica Korteman en formato digital, sin alterar el número de páginas registrado en la ficha. La referencia principal corresponde a tapa blanda en castellano.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion",
+        "editorial",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Explora Japón 1 (Guías Explora Lonely Planet), de Ray Bartlett y Craig Mclachlan, comparte firma de Craig Mclachlan, pero el foco recae en Peregrinación de Shikoku 1 (Guías Rutas legendarias Lonely Planet). Frente a Japón 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), de Simon Richmond y Jessica Korteman, cambia el alcance de guía de país por una ruta delimitada.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408285885",
+        "isbn-9788408296195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fb076c0a04a4454",
-  "origen": "meta-web"
+  "fuente_hash": "a7e3fdb06364061e",
+  "origen": "gemini-web"
 }

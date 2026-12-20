@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic europeo interesados en naufragios históricos y relatos de misterio, con una primera parte de 136 páginas. No encaja con quien busque una novela sin imágenes, porque 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo) es un cómic de Xavier Dorison y Thimothee Montaigne.",
+      "texto": "Los náufragos del yakarta protagonizan la Primera parte: El boticario del diablo, de Xavier Dorison y Thimothee Montaigne. Norma Editorial lo presenta como Comic europeo de 136 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Norma Editorial protege bien las 136 páginas y se presta a la lectura atenta del dibujo y al regalo. Al ser un volumen en tapa dura, también se conserva mejor en la estantería entre otros cómics europeos.",
+      "texto": "136 páginas en tapa dura corresponden a la Primera parte: El boticario del diablo. Norma Editorial registra esta presentación en castellano con fecha 2026-04-17. Xavier Dorison y Thimothee Montaigne firman el tomo de ISBN 9788467981971.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja continúa directamente a El boticario del diablo con Xavier Dorison y Thimothee Montaigne. From Hell (nueva edición) (Biblioteca Alan Moore) cambia a Alan Moore y Eddie Campbell y a otra colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467985542",
+        "isbn-9788411611398"
       ]
     }
   ],

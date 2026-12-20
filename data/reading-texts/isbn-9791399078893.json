@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los íberos y en su escultura, como anuncia el título Damas, torres y leones. Los íberos a través de su escultura (Ilustrados), de Jesús Robles. Quien busque una novela o una lectura infantil encontrará otro tipo de libro, centrado en historia y arte.",
+      "texto": "Los íberos a través de su escultura es el subtítulo de Damas, torres y leones. Los íberos a través de su escultura (Ilustrados), de Jesús Robles. Quien busque historia y arte y diseño desde la escultura tiene aquí ese planteamiento ilustrado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Desperta Ferro Ediciones es en tapa blanda y tiene 176 páginas, un grosor cómodo para consultar las ilustraciones sobre una mesa y volver a ellas por partes. Al ser flexible y no muy extenso, se lleva bien en una bolsa para leer fuera de casa. Para regalar o conservar junto a otros libros de historia, conviene protegerlo más que un volumen de cubierta rígida.",
+      "texto": "176 páginas en castellano componen el volumen (Ilustrados) en tapa blanda de Desperta Ferro Ediciones, con ISBN 9791399078893. Damas, torres y leones. Los íberos a través de su escultura (Ilustrados) no consta en Kindle ni en tapa dura.",
       "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
         "titulo",
+        "formato_edicion",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La antigua Grecia en cincuenta monumentos (Ilustrados), de David Stuttard, comparte la marca Ilustrados y un enfoque por piezas o monumentos. Damas, torres y leones. Los íberos a través de su escultura (Ilustrados) se centra en los íberos y su escultura, no en la antigua Grecia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399153712"
       ]
     }
   ],

@@ -1,30 +1,47 @@
 {
   "id": "isbn-9791388176005",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sagrada eucaristía como sacramento de caridad es el asunto central de Divino amor hecho carne 3ª edición: La sagrada eucaristía como sacramento de caridad (Espiritualidad). El libro se orienta a adultos interesados en la doctrina y la espiritualidad cristianas, especialmente en la eucaristía. No responde a la búsqueda de una narración de ficción ni de una introducción general a todas las religiones.",
+      "texto": "La sagrada eucaristía como sacramento de caridad es el asunto que tratan Cardenal Raymond Leo Burke y Elena Telemann. Quien busca espiritualidad eucarística encuentra aquí una 3ª edición de 254 páginas. No es una guía práctica con niños, sino una reflexión sobre el sacramento.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 254 páginas se publican en tapa blanda, en una edición de Bibliotheca Homo Legens destinada a la lectura física. Divino amor hecho carne 3ª edición: La sagrada eucaristía como sacramento de caridad (Espiritualidad) permite conservar un ejemplar para consultar o releer sus contenidos religiosos; el título identifica expresamente esta publicación como tercera edición.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Divino amor hecho carne une amor, carne y eucaristía en su propio título. El subtítulo precisa el ángulo: la sagrada eucaristía como sacramento de caridad, dentro de Espiritualidad. Que sea 3ª edición indica un texto ya publicado antes en esta forma.",
       "evidencias": [
-        "titulo",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "254 páginas en tapa blanda publica Bibliotheca Homo Legens para esta 3ª edición de Divino amor hecho carne. No consta Kindle ni audiolibro. La compra corresponde a ese volumen impreso de Espiritualidad.",
+      "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía de adoración eucarística con niños 2ª edición: Para sacerdotes, catequistas y padres (CARLO ACUTIS) comparte el centro eucarístico. Aquí se trata la eucaristía como sacramento de caridad; allí, una guía con niños.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788417407544"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9d94244e349646e",
-  "origen": "copilot-web"
+  "fuente_hash": "9dc9f60bd3798f73",
+  "origen": "meta-web"
 }

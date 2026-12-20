@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia y arte interesados en piedras duras, gemas y vidrios. No encaja con quien busque una lectura breve o divulgativa general: son 421 páginas y firman Julián Aguirre, Mario Bandiera, Paolo Belluzzo y muchos otros autores.",
+      "texto": "Piedras duras, gemas y vidrios reúne a Julián Aguirre, Mario Bandiera y Paolo Belluzzo entre muchos autores. Su lector sigue la emulación y el lujo desde la época antigua a la moderna.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la emulación y el lujo a través de piedras duras, gemas y vidrios, con un recorrido desde la época antigua a la moderna. El enfoque es histórico y material, atento a los objetos y a lo que representan en cada periodo.",
+      "texto": "Piedras duras, gemas y vidrios se estudian desde la emulación y el lujo, con un recorrido que va de la época antigua a la moderna. Julián Aguirre, Mario Bandiera y Paolo Belluzzo figuran entre una larga lista de autores, señal de obra colectiva. Aparece como número 17 de Heri en Editorial Universidad de Cantabria.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato manejable para consultar sus 421 páginas en mesa o biblioteca. Al no figurar Kindle ni audiolibro entre los formatos disponibles, la lectura queda ligada al ejemplar impreso de Editorial Universidad de Cantabria.",
+      "texto": "Editorial Universidad de Cantabria lo ofrece en tapa blanda, único formato disponible, con 421 páginas. Esa extensión en castellano corresponde a la obra colectiva Piedras duras, gemas y vidrios.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escultura adrianea: nuevas aportaciones: Reunión hispano-italiana en recuerdo de Antonio Blanco Freijeiro: 11 (Cultura y Patrimonio) también es una obra colectiva de estudio, centrada en escultura adrianea. El patrimonio de las cofradías de Baeza durante la Edad Moderna (Arte y Humanidades) acota su tema a Baeza y a la Edad Moderna.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491597193",
+        "isbn-9788447231485"
       ]
     }
   ],

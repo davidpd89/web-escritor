@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que prefieren alternar historias breves dentro de un mismo volumen. Su estructura de recopilación responde a un hábito de lectura distinto del de quienes buscan una novela con una trama continuada.",
+      "texto": "Sergio Bizzio reúne relatos en ZONA DE FICCIONES, con una extensión de 384 páginas. La lectura avanza por piezas separadas de narrativa contemporánea, no por una única trama continuada.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 384 páginas de narrativa breve. La rigidez de las cubiertas favorece la conservación de una recopilación que puede leerse por partes y retomarse en distintas sesiones.",
+      "texto": "ZONA DE FICCIONES es la colección de Relatos reunidos, de Sergio Bizzio, en la edición en tapa dura de Interzona en castellano. El volumen suma 384 páginas de narrativa contemporánea y relatos, con publicación editorial el 7 de diciembre de 2026. No hay Kindle ni audiolibro, de modo que esos 384 páginas solo se leen en el tomo impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "UGDU y otros relatos, de Rey Andújar, también agrupa piezas breves bajo un título colectivo. La diferencia está en la firma y la colección: Sergio Bizzio aparece en ZONA DE FICCIONES con 384 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788466380850",
+        "isbn-9781300569435"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b62a68fb6e49d135",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

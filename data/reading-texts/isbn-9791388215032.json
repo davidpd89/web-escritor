@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fidel Castro Ruz reúne en Trinchera de ideas: Selección de discursos originales (GEBARA) una selección de discursos originales en 508 páginas, editada por Txalaparta. Se sitúa entre historia y política, no en ficción narrativa. Quien busque una lectura breve o una novela encontrará aquí textos políticos extensos para consultar por partes.",
+      "texto": "Fidel Castro Ruz es el autor de esta selección de discursos originales titulada Trinchera de ideas. Quien busca sus discursos reunidos encuentra un volumen de 508 páginas en GEBARA.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "508 páginas en tapa blanda de Txalaparta, en castellano y con publicación editorial el 2026-04-01, reúnen Trinchera de ideas: Selección de discursos originales (GEBARA) en el único formato disponible. Sin Kindle para buscar en pantalla ni audiolibro para escuchar los discursos, la consulta se hace en papel, por partes y con marcas. Llevarlo fuera de casa implica cargar el volumen completo de 508 páginas de historia y política.",
+      "texto": "Fidel Castro Ruz reúne su selección de discursos originales en 508 páginas en tapa blanda. Txalaparta publica Trinchera de ideas dentro de GEBARA y en castellano. No hay versión en Kindle ni en audiolibro.",
       "evidencias": [
+        "autores",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Declaraciones de La Habana, de Fidel Castro, comparte autor y forma declarativa, con La Habana en el título. Fidel Castro y la Revolución, de Alberto Prieto, trata a Fidel Castro desde otro autor, frente a los discursos originales de Fidel Castro Ruz.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781925019582",
+        "isbn-9781925317282"
       ]
     }
   ],

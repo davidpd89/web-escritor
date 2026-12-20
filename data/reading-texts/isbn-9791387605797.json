@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La arbonauta: Una vida explorando el octavo continente (Ensayo), de Meg Lowman, combina el relato de una trayectoria vital con la divulgación científica. Sus 480 páginas se orientan a quienes buscan conocer experiencias personales relacionadas con la exploración y la ciencia. Se aleja de la ficción y de los manuales que enseñan procedimientos técnicos paso a paso.",
+      "texto": "Meg Lowman cuenta una vida explorando el octavo continente en La arbonauta: Una vida explorando el octavo continente (Ensayo). Quien busca memorias ligadas a ciencia encuentra ese recorrido personal en 480 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 480 páginas de La arbonauta: Una vida explorando el octavo continente (Ensayo) pueden adquirirse en tapa blanda o Kindle. La edición impresa de Galaxia Gutenberg permite conservar el libro en papel, mientras que Kindle facilita llevarlo en un dispositivo electrónico. La diferencia práctica está en el soporte elegido para una lectura de extensión considerable.",
+      "texto": "Galaxia Gutenberg ofrece tapa blanda y Kindle para las 480 páginas de Meg Lowman. La elección queda entre el ejemplar impreso en tapa blanda y la lectura en Kindle.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En busca del Árbol Madre: Descubre la sabiduría del bosque (Portátiles) comparte el interés por los árboles y el bosque con La arbonauta: Una vida explorando el octavo continente (Ensayo). La diferencia está en el eje: Meg Lowman pone su vida explorando en el centro, frente a la sabiduría del bosque que anuncia Suzanne Simard.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788449345654"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "88c580a24b403d8d",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

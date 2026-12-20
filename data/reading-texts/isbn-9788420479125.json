@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica dispuestos a una lectura larga de José Carlos Llop. Sus 552 páginas lo alejan de quien busque una novela breve para terminar en pocos días.",
+      "texto": "José Carlos Llop titula Cuarteto de la memoria (Hispánica) una novela histórica publicada por Alfaguara el 2025-06-05. Son 552 páginas en castellano, con la memoria nombrada ya en el título. La colección Hispánica sitúa la obra junto a la narrativa de Alfaguara.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuarteto de la memoria (Hispánica), de José Carlos Llop, solo consta en tapa blanda de Alfaguara. Esa encuadernación aligera un libro de 552 páginas y facilita sostenerlo durante sesiones largas, pero el grosor sigue notándose al llevarlo a diario. Encaja mejor para leer en casa o en un bolso amplio que para transportarlo en un bolsillo o mochila pequeña.",
+      "texto": "Alfaguara registra una sola presentación para Cuarteto de la memoria (Hispánica): tapa blanda. El tomo, fechado el 2025-06-05 y en castellano, suma 552 páginas. No consta Kindle ni tapa dura.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Demasiado lejos (Hispánica), de Eduardo Sacheri, comparte colección Hispánica con Cuarteto de la memoria (Hispánica). Cambia la autoría, José Carlos Llop frente a Eduardo Sacheri, y el eje que anuncia cada título.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420439792"
       ]
     }
   ],

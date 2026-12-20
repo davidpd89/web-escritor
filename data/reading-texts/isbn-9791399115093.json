@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia de la orden de Malta durante un periodo de 150 años es el asunto central de 150 años de historia de la orden de Malta, de Carmen de Aréchaga. Sus 336 páginas se orientan a lectores adultos interesados en historia institucional, no a quienes buscan una novela de aventuras o una narración fantástica.",
+      "texto": "150 años de historia de la orden de Malta, de Carmen de Aréchaga, acota institución y periodo en el título y suma 336 páginas en Tercios Viejos. Quien busque historia general sin una orden concreta encuentra aquí un objeto histórico delimitado: la orden de Malta durante 150 años.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 336 páginas, 150 años de historia de la orden de Malta se publica en tapa blanda. La edición de Tercios Viejos está en castellano y permite consultar físicamente un volumen dedicado a la historia de la orden de Malta, con la posibilidad de regresar a distintos pasajes durante la lectura.",
+      "texto": "336 páginas en tapa blanda reúnen 150 años de historia de la orden de Malta, de Carmen de Aréchaga, en Tercios Viejos desde el 2026-09-07. La edición en castellano se ofrece solo en esa tapa blanda, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El camino español.Edición corregida que incluye el himno del camino español: La larga marcha europea de los Tercios también es historia militar europea, pero sobre los Tercios y su marcha. El siglo XIV en la península ibérica: Caballeros, damas y hombre de armas tomo I: 1300-1340 acota su periodo a 1300-1340, frente a los 150 años de la orden de Malta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399137712",
+        "isbn-9791399115024"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "435fd88c6a11ac3a",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

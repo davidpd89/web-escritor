@@ -1,31 +1,48 @@
 {
   "id": "isbn-9788498297263",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escalar y progresar después de los 40, de Juan Martín Miranda, se centra en la práctica de la escalada a partir de esa etapa de la vida. Por su tema y su clasificación dentro del tiempo libre, se orienta a adultos interesados en esta actividad física, no a lectores que busquen ficción de aventuras o una introducción general a todos los deportes.",
+      "texto": "Juan Martín Miranda dirige Escalar y progresar después de los 40 a quien escala y ya pasó esa edad citada en el título. Tiempo libre y ocio y aficiones lo sitúan fuera de la narrativa, en un terreno práctico de escalada. Sus 256 páginas en castellano dan espacio a progresar, no solo a una introducción breve.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 256 páginas en tapa blanda, Escalar y progresar después de los 40 se ofrece como un libro físico de extensión media. La edición en castellano de Ediciones Desnivel permite llevarlo en una mochila, consultar sus páginas fuera de casa y conservarlo como parte de una biblioteca dedicada a la escalada.",
+      "texto": "Ediciones Desnivel, S. L firma la tapa blanda de Escalar y progresar después de los 40, fechada el 2026-01-30. El libro suma 256 páginas en castellano y es el único formato disponible, sin Kindle en la lista. La referencia para Juan Martín Miranda queda así en ese impreso blando.",
+      "evidencias": [
+        "edicion",
+        "titulo",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alpinismo de secano: La esencia de la escalada natural, de Eduard Sallent Vilanova, comparte la escalada con Escalar y progresar después de los 40. Ciencia de la escalada y otras mentiras: De la teoría a la realidad, de Gonzalo Riobó Brosse, pone la ciencia en primer plano, frente al umbral de edad del título de Juan Martín Miranda.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498297461",
+        "isbn-9788498297270"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e6ccbe0cec526fb",
-  "origen": "copilot-web"
+  "fuente_hash": "749649053f841197",
+  "origen": "meta-web"
 }

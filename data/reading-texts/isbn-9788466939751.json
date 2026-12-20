@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788466939751",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Natalia Jiménez Arroyo desarrolla la teoría comunicacional de la validez en 354 páginas de derecho. Quien estudie o trabaje en temas jurídicos encaja; quien busque divulgación general o narrativa encontrará un texto especializado.",
+      "texto": "La teoría comunicacional de la validez: 2 (Estudios Jurídicos), de Natalia Jiménez Arroyo, es un estudio jurídico sobre validez y comunicación. El título lo identifica como el n.º 2, con 354 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Complutense lo edita en tapa blanda como único formato disponible. Las 354 páginas se consultan mejor sobre una mesa, con espacio para notas, que en lectura rápida de trayecto.",
+      "texto": "354 páginas en tapa blanda tiene La teoría comunicacional de la validez: 2 (Estudios Jurídicos), de Natalia Jiménez Arroyo. Ediciones Complutense lo publica con fecha 2026-02-23, dentro de derecho. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La armonización del Derecho privado europeo, en especial del Derecho de familia (Monografías Jurídicas) comparte el terreno jurídico, pero se centra en Derecho privado europeo y de familia. Tratado de Derecho administrativo: Volumen II. Estructuras. Formas (Administración Pública y Derecho) se desplaza al Derecho administrativo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387913373",
+        "isbn-9791387913359"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c376d4779579b03",
+  "fuente_hash": "c4e1989d43c9da79",
   "origen": "meta-web"
 }

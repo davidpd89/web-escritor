@@ -1,36 +1,44 @@
 {
   "id": "isbn-9786073870405",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro en castellano sobre salud y tiempo libre vinculado al cuidado del planeta, con texto de 224 páginas. No encaja con quien busca novela o ensayo académico.",
+      "texto": "Charlotte Brum titula su propuesta Y Así Yo Cuido El Planeta / This Is How I Care for Our Planet, con el cuidado del planeta como eje declarado. Aguilar la incluye en salud y tiempo libre, un encuadre práctico para quien busca ese tema.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda entre los formatos disponibles, con 224 páginas en la edición de Aguilar en castellano. Y Así Yo Cuido El Planeta / This Is How I Care for Our Planet, de Charlotte Brum, figura en salud y tiempo libre, por lo que la tapa blanda sirve para tener a mano rutinas y notas de cuidado sin depender de batería.",
+      "texto": "224 páginas componen la edición de Aguilar en tapa blanda de Y Así Yo Cuido El Planeta / This Is How I Care for Our Planet. Charlotte Brum aparece en castellano y sin alternativa en Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "edicion",
+        "formatos_disponibles",
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "7 errores en la relación con tu perro: Conciencia, vínculo y salud en la convivencia con los animales, de Antonio Lara Mayor, comparte el interés por el cuidado, aunque lo traslada del planeta a la convivencia con animales. Agenda para entrenar: Go to the gym, de Diana Soto, se diferencia porque anuncia una agenda de entrenamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419619822",
+        "isbn-9786526625262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e27bcadd55c81d3",
+  "fuente_hash": "6654e4186a7e367d",
   "origen": "meta-web"
 }

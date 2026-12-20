@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aguas turbulentas encaja con lectores adultos de novela negra que prefieren investigaciones policiales, pistas inquietantes y secretos familiares. La desaparición de una estudiante y los indicios relacionados con un juego por Internet lo alejan del misterio ligero o de los relatos de acción sin investigación.",
+      "texto": "John Rebus investiga en Edimburgo la desaparición de una estudiante cuyo padre, banquero acaudalado e influyente, presiona a la policía para encontrarla. Rankin Ian marca el caso con una muñeca hallada en un ataúd en miniatura y con la participación de la joven en un juego siniestro por Internet. Aguas turbulentas desarrolla esa maraña de secretos y mentiras en 576 páginas.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Aguas turbulentas propone una investigación criminal ambientada en Edimburgo, con el inspector John Rebus siguiendo la desaparición de una estudiante. Rankin Ian combina la presión de una familia influyente con pistas macabras y actividad en Internet, de modo que el misterio avanza mediante conexiones entre hechos aparentemente separados.",
+      "texto": "John Rebus sigue en Edimburgo dos indicios: una muñeca guardada en un pequeño ataúd y la participación de la desaparecida en un juego turbio en Internet. Secretos y engaños van cerrando el cerco sobre la investigación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aguas turbulentas ofrece tres opciones de lectura: tapa blanda, Kindle y audiolibro. La edición física de RBA Libros tiene 576 páginas; Kindle permite leerla en formato digital y el audiolibro sustituye la lectura visual por la escucha, útil durante desplazamientos o actividades cotidianas.",
+      "texto": "RBA Libros publica las 576 páginas en tapa blanda, con Kindle y audiolibro como alternativas citadas. Rankin Ian sigue en las tres presentaciones a John Rebus por Edimburgo tras la estudiante desaparecida. La fecha editorial es 2026-10-28.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La grieta del silencio (edición limitada) (Campaña | Ahora por menos) parte de Daniel Miller, niño de siete años desaparecido. Aguas turbulentas sigue a John Rebus ante una estudiante desaparecida en Edimburgo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466388795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "381c0181c3a1ad3e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

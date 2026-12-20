@@ -4,26 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuada para público infantil que busque fantasía breve con aire de relato; el título lo identifica como el n.º 0 de WOOOBOOKS. Quienes prefieran tramas extensas o ficción para adultos quedarán fuera de su registro.",
+      "texto": "Lunetta Bloom y una palabra que escapó bailando dan título al cuento de Andria Phesia en WOOOBOOKS. Babidi-bú lo clasifica en fantasía e infantil, con ese escape bailando como motivo central.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lunetta Bloom y la palabra que escapó bailando: 0 (WOOOBOOKS) solo está disponible en tapa dura, con 40 páginas editadas por Babidi-bú. Funciona bien como ejemplar de regalo o de consulta directa, sin edición electrónica ni audiolibro.",
+      "texto": "WOOOBOOKS presenta a Lunetta Bloom en 40 páginas con encuadernación en tapa dura. Babidi-bú lo edita en castellano con ISBN 9791388537011 y fecha editorial de 14 de diciembre de 2026.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d460750332628096",
-  "origen": "gemini-web"
+  "fuente_hash": "ab8de1f34e2c39d0",
+  "origen": "meta-web"
 }

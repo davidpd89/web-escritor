@@ -1,29 +1,40 @@
 {
   "id": "isbn-9788468598949",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a estudiantes adultos y lectores interesados en el estudio matemático de las superficies compactas. Su atención a la manipulación y clasificación de estas superficies lo aleja de las lecturas recreativas y de la divulgación científica de carácter general.",
+      "texto": "Superficies compactas, su manipulación y su clasificación ocupan a José Luis Rodríguez Blancas y José F. Gálvez Rodríguez. El título anuncia Manipulación y clasificación de superficies compactas. Segunda edición.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 138 páginas, esta segunda edición en tapa blanda tiene una extensión contenida para llevarla al lugar de estudio. El papel permite realizar anotaciones matemáticas, marcar conceptos y recuperar pasajes concretos durante las sesiones de trabajo.",
+      "texto": "José Luis Rodríguez Blancas y José F. Gálvez Rodríguez firman 138 páginas en tapa blanda editadas por Bubok Publishing. Manipulación y clasificación de superficies compactas. Segunda edición solo consta así.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciencia e Innovación Multidisciplinarias, de Román Jiménez Vera, Arturo Magaña Contreras, Eloisa Mendoza Vázquez y José Adolfo Pérez De la Rosa, se anuncia como multidisciplinaria. Manipulación y clasificación de superficies compactas. Segunda edición se ciñe a superficies compactas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788468598840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f052d2d9c3c175b9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4cdbb4cbc831959c",
+  "origen": "meta-web"
 }

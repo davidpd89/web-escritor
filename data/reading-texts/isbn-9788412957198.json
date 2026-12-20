@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo vinculado a Barcelona, en 232 páginas y con firma de Adrià Pujol Cruells. No encaja con quien busque una guía práctica de la ciudad o una novela de intriga.",
+      "texto": "Barcelona da título a Picadura de Barcelona (NARRATIVA (NOVELA)), de Adrià Pujol Cruells. La clasificación como ensayo convive con esa mención a novela en el propio título, en 232 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 232 páginas impresas. Esa edición sirve para leerlo en papel y volver a los pasajes marcados.",
+      "texto": "9788412957198 es el código del ejemplar en tapa blanda de Almadia Aljosan S.r.l.u. para Picadura de Barcelona (NARRATIVA (NOVELA)). Adrià Pujol Cruells suma 232 páginas en castellano y la oferta no incluye Kindle ni audiolibro.",
       "evidencias": [
+        "isbn13",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El don tenebroso: Un ensayo romántico: 52 (Otros títulos), de Lorenzo Luengo, se presenta como ensayo romántico. Picadura de Barcelona (NARRATIVA (NOVELA)), de Adrià Pujol Cruells, ata su propuesta a Barcelona.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419877765"
       ]
     }
   ],

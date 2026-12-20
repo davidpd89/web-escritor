@@ -1,29 +1,39 @@
 {
   "id": "isbn-9788434031692",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuadra con quien estudia el enjuiciamiento laboral y quiere los Principios informadores del enjuiciamiento laboral: 44 (Derecho del Trabajo y Seguridad Social) de Francisco Vigo Serralvo. No cuadra con quien busca manuales generales de derecho civil o penal, porque se centra en Derecho del Trabajo y Seguridad Social.",
+      "texto": "Francisco Vigo Serralvo se centra en los principios informadores del enjuiciamiento laboral. El 44 y la referencia a Derecho del Trabajo y Seguridad Social lo ubican en una serie jurídica especializada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 294 páginas permiten lectura lineal y transporte en mochila para clase o juzgado. Es el formato disponible de Agencia Estatal Boletín Oficial del Estado, práctico para anotar y consultar en el día a día.",
+      "texto": "Agencia Estatal Boletín Oficial del Estado lo edita en tapa blanda con 294 páginas. Los formatos disponibles se limitan a esa edición impresa en castellano.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con La modalidad procesal de tutela de derechos fundamentales y libertades públicas en el orden social: 40 (Derecho del Trabajo y Seguridad Social), este título aborda principios del enjuiciamiento laboral en general. Aquel otro, de Inmaculada Hernández Morales, se acota a la tutela de derechos fundamentales y libertades públicas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434031159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c19e682fea02c76f",
+  "fuente_hash": "d8c949577b66bd1c",
   "origen": "meta-web"
 }

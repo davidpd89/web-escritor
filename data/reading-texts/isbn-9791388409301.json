@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien lee narrativa contemporánea y busca La Comunidad: Los polvos y las sombras, de Daniel Formoso Vérez. Por tono y sello, no encaja con quien espera ensayo práctico o lectura infantil; pide lector que tolere claroscuros de convivencia.",
+      "texto": "La Comunidad: Los polvos y las sombras, de Daniel Formoso Vérez, pertenece a la narrativa contemporánea. El título reúne la referencia a una comunidad con dos motivos, los polvos y las sombras, que identifican esta ficción. J.m. Bosch Editor publica la obra en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda, con 206 páginas en edición de J.m. Bosch Editor. Ese volumen se sostiene bien para lectura seguida en casa y deja margen para anotaciones sin ser un libro de gran formato.",
+      "texto": "La Comunidad: Los polvos y las sombras tiene 206 páginas en tapa blanda. La edición de J.m. Bosch Editor está publicada en castellano y firmada por Daniel Formoso Vérez. Su referencia bibliográfica es el ISBN 9791388409301.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De las sombras me encargo yo: 3007 (Territorios), de Anna Mallamo, comparte con La Comunidad: Los polvos y las sombras la presencia de las sombras como motivo anunciado. La diferencia está en la perspectiva del título: Anna Mallamo utiliza una declaración en primera persona, mientras que Daniel Formoso Vérez introduce una comunidad y relaciona las sombras con los polvos. Ambas obras ofrecen puntos de partida distintos dentro de la ficción narrativa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387967314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "073afd6e76933cdf",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

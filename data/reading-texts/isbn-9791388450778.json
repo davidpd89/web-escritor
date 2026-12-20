@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien sigue Los diarios de la boticaria: Maomao resolviendo los misterios imperiales 01 y quiere el inicio centrado en misterios con Maomao. Con 400 páginas en tapa blanda, pide lector acostumbrado a cómic y novela gráfica de investigación imperial; no encaja si buscas novela solo en texto.",
+      "texto": "Maomao resolviendo los misterios imperiales define el punto de partida de Hyuganatsu. El título lo identifica como el 01, así que marca el arranque de Los diarios de la boticaria: Maomao resolviendo los misterios imperiales 01.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, edición de Editorial Ivrea en castellano. Las 400 páginas se sostienen mejor en papel para pasar páginas y conservar viñetas; no hay Kindle ni audiolibro en las opciones listadas.",
+      "texto": "Hyuganatsu ocupa 400 páginas en la edición en castellano de Editorial Ivrea, fechada el 22 de octubre de 2026. Los diarios de la boticaria: Maomao resolviendo los misterios imperiales 01 se presenta en tapa blanda. Ese grosor corresponde al tomo identificado con el 01 y a los misterios imperiales de Maomao.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los diarios de la boticaria 13 | Edición española continúa la numeración que aquí empieza en 01. Los diarios de la boticaria núm. 01 Edición Aniversario: 1 comparte ese primer número, pero se distingue por llevar Edición Aniversario en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387885298",
+        "isbn-9791370520052"
       ]
     }
   ],

@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788428373319",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Augusto Javier de Santis trata los sistemas de vuelo automático dentro de Aeronáutica, para estudiantes o profesionales del sector. Fuera de ese ámbito técnico, el contenido queda lejos de la lectura general o de empresa.",
+      "texto": "Augusto Javier de Santis dedica Sistemas de vuelo automático (Aeronáutica) a los sistemas de vuelo automático. Quien estudia aeronáutica y necesita ese tema concreto tiene un manual de 170 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Augusto Javier de Santis desarrolla Sistemas de vuelo automático (Aeronáutica) en 170 páginas de Ediciones Paraninfo. La tapa blanda es la opción de compra y funciona sobre la mesa para estudiar apartados y anotar al margen; para repasar en tablet no hay alternativa digital entre los formatos disponibles.",
+      "texto": "Ediciones Paraninfo ofrece Sistemas de vuelo automático (Aeronáutica) en tapa blanda. La edición en castellano suma 170 páginas y no figura en Kindle ni en audiolibro.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Factores humanos 3.ª edición 2026 (Aeronáutica) comparte la colección Aeronáutica con Sistemas de vuelo automático (Aeronáutica). Uno se centra en los factores humanos y el otro en los sistemas de vuelo automático.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428367462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf2bce3538853cd4",
+  "fuente_hash": "4d25c10607389224",
   "origen": "meta-web"
 }

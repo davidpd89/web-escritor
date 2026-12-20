@@ -1,27 +1,51 @@
 {
   "id": "isbn-9788409949113",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales con responsabilidades de liderazgo que buscan gestionar la presión sin trasladarla indiscriminadamente a sus equipos. Encaja menos con quienes necesitan formación técnica sobre contabilidad, finanzas o procedimientos administrativos.",
+      "texto": "Dirigir personas bajo presión centra el planteamiento de Ricard Casas, trasladado desde el deporte de élite a la empresa. Quien gestiona equipos y revisa su forma de exigir encontrará cinco estrategias sobre separar el Yo Persona del Yo Profesional.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Yo Persona frente a Yo Profesional es la distinción que ordena las cinco estrategias de Ricard Casas. A partir de ahí aparecen la presión al decidir, el cuidado del equipo en momentos complicados y una exigencia entendida como mejor, no como mayor.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 68 páginas, la edición en tapa blanda ofrece un volumen breve que puede utilizarse para preparar reuniones o revisar cuestiones de liderazgo. Kindle permite conservar anotaciones digitales y consultar el contenido desde dispositivos móviles.",
+      "texto": "68 páginas componen la versión en tapa blanda de Ricard Casas Gurt, y existe también en Kindle. El impreso reúne las cinco estrategias en ese volumen breve; Kindle ofrece el mismo título de Ricard Casas en formato digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Profesionales que dejan huella: El arte de crecer profesionalmente sin perder tu esencia comparte la preocupación por no perderse a uno mismo al crecer en el trabajo. Aquí el eje es dirigir equipos desde la experiencia en el banquillo; allí, según su título, el crecimiento profesional propio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409915781"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "965cba113591665b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c53cbc61ac5cade9",
+  "origen": "meta-web"
 }

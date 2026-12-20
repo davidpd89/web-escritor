@@ -1,28 +1,46 @@
 {
   "id": "isbn-9791370273972",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara el certificado HOT_C_002_3B y necesita el módulo de servicio de alimentos y bebidas en barra de Elsa Rubio Duce. No encaja con quien busca ficción, porque el libro se encuadra en economía y manuales de formación.",
+      "texto": "HOT_A_3038_05 se centra en asistir o realizar el servicio de alimentos y bebidas en barra. Elsa Rubio Duce lo desarrolla en 116 páginas bajo HOT_C_002_3B. IC Editorial lo publica el 2026-09-21.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda y en Kindle, con 116 páginas de IC Editorial. La tapa blanda aguanta el uso en aula; el Kindle deja consultar las 116 páginas del servicio en barra desde el móvil durante la práctica.",
+      "texto": "116 páginas en castellano tiene la tapa blanda de IC Editorial para HOT_A_3038_05, también en Kindle. La fecha editorial es 2026-09-21. El ISBN 9791370273972 corresponde al impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "SSC_A_3104_02. Realización de operaciones de limpieza de mobiliario y de objetos comparte autora y estructura codificada. HOT_A_3038_05 se separa porque trata servicio en barra, no limpieza de mobiliario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370273897"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e63032a6c84b492",
+  "fuente_hash": "07a8e5709ae32f13",
   "origen": "meta-web"
 }

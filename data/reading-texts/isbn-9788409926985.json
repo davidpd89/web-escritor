@@ -1,29 +1,55 @@
 {
   "id": "isbn-9788409926985",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere entender cómo invertir con criterio y construir su cartera a largo plazo dentro de economía, con una lectura directa de 183 páginas en tapa blanda. No encaja con quien busca manuales de fiscalidad española o de transformación digital de empresa.",
+      "texto": "Juan Gutiérrez propone abandonar la búsqueda de la inversión perfecta y aplicar criterio al construir la cartera. El objetivo declarado es hacer crecer el dinero a largo plazo. Son 183 páginas de Inversión Independiente en castellano.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Invertir con criterio es el primer eje de Juan Gutiérrez; construir la cartera, el segundo. Hacer crecer el dinero a largo plazo cierra el planteamiento del título. Inversión Independiente lo incluye en economía.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 183 páginas de Deja de buscar la inversión perfecta: Cómo invertir con criterio, construir tu cartera y hacer crecer tu dinero a largo plazo permiten subrayar y prestar el ejemplar. En Kindle se lleva entero en el móvil para consultar la cartera fuera de casa.",
+      "texto": "183 páginas en tapa blanda o en Kindle contienen la propuesta de cartera a largo plazo de Juan Gutiérrez. Inversión Independiente publica Deja de buscar la inversión perfecta: Cómo invertir con criterio, construir tu cartera y hacer crecer tu dinero a largo plazo en castellano. La fecha editorial es 2026-11-12.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Invertir te renta: Guía para gente que no mueve su dinero (y sabe que debería) (IMPULSA) se dirige a quien no mueve su dinero. Deja de buscar la inversión perfecta: Cómo invertir con criterio, construir tu cartera y hacer crecer tu dinero a largo plazo pone el acento en construir la cartera.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411005326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da55288fc1e87e0e",
+  "fuente_hash": "eb1cc985ed4ad465",
   "origen": "meta-web"
 }

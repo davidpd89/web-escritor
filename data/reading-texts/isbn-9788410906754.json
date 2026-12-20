@@ -4,46 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca humor y ensayo en castellano firmado por Julio Benito Sánchez, con lectura breve. La tos del culo consta de 188 páginas según Editorial Letra Minúscula y se encuadra en ensayo; no encaja con quien busque novela, relatos de terror o economía y empresa.",
+      "texto": "La tos del culo, de Julio Benito Sánchez, se sitúa entre el humor y el ensayo. Su título utiliza una expresión corporal de tono cómico, mientras que la clasificación editorial lo vincula con la escritura ensayística. Interesa a lectores que buscan textos donde el humor convive con una orientación reflexiva.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 188 páginas de Editorial Letra Minúscula de La tos del culo sirven para lectura en papel y para conservar el ejemplar en la estantería. En Kindle, el mismo contenido de 188 páginas en castellano se lleva en el móvil y permite ajustar el tamaño de letra y llevar anotaciones.",
+      "texto": "La tos del culo se ofrece en tapa blanda y Kindle. La edición impresa de Editorial Letra Minúscula contiene 188 páginas y está publicada en castellano. Kindle constituye la alternativa digital, mientras que el ejemplar en papel lleva el ISBN 9788410906754.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "formatos_disponibles"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte tono con Allegro ma non troppo (Divulgación), de Carlo M. Cipolla, y con Breve diario, comentado, de un imbécil, de Carlos Marchena González, que también usan el humor desde el ensayo. La tos del culo se distingue por firmar su propuesta Julio Benito Sánchez y por presentarse como volumen único de humor y ensayo.",
+      "texto": "Las bolas de Cavendish, de Fernando Vallejo, comparte con La tos del culo el empleo de una referencia corporal en el título. La diferencia está en su formulación: el primero incorpora el nombre Cavendish, mientras que el segundo utiliza una expresión explícitamente escatológica. La tos del culo aparece vinculado tanto al humor como al ensayo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408007067",
-        "isbn-9788484329077",
-        "isbn-9788408323761",
-        "isbn-9791388391279"
+        "isbn-9788420430645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "95612726a147d670",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

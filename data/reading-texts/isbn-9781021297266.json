@@ -4,24 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela breve de Benjamin Constant en castellano y le interesa una anécdota hallada entre los papeles de un desconocido. Con 152 páginas, se lee en pocos días y deja seguir una sola historia sin repartir la atención entre muchas tramas. No encaja con quien prefiera una novela extensa con muchos personajes y varias líneas argumentales.",
+      "texto": "Unos papeles de un desconocido sostienen Adolfo: Anécdota Hallada Entre Los Papeles De Un Desconocido..., de Benjamin Constant. Quien lee narrativa presentada como anécdota hallada encuentra aquí ese marco desde el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Legare Street Press, en castellano y publicada el 2023-07-18. Con 152 páginas, la novela de Benjamin Constant se lee en pocos ratos y cabe en el bolso sin ocupar sitio. El ejemplar físico sirve para leer en casa y para llevarla en un viaje corto sin necesidad de cargador.",
+      "texto": "152 páginas ocupa Adolfo: Anécdota Hallada Entre Los Papeles De Un Desconocido... en tapa blanda. Legare Street Press lo publica en castellano sin otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
         "numero_paginas",
-        "autores"
+        "titulo",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alborada: Novela Original se anuncia como novela original, sin papeles ni desconocido. Adolfo: Anécdota Hallada Entre Los Papeles De Un Desconocido... se presenta en cambio como anécdota hallada entre papeles.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021259585"
       ]
     }
   ],

@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el desarrollo personal y en la espiritualidad, que buscan una lectura reflexiva en primera persona. No encaja con quien busca ficción narrativa o un ensayo académico, porque su planteamiento es de autoayuda.",
+      "texto": "Yo soy universo, de Francis González, se mueve entre Desarrollo personal y Religión y espiritualidad. Grupo Editorial Círculo Rojo lo publica en castellano con 234 páginas, en tapa blanda y Kindle. Habla a quien busca autoayuda con un componente espiritual, formulado desde esa identificación con el universo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 234 páginas resultan cómodas para leer con calma y subrayar. En Kindle se lleva entero en el móvil, una opción práctica para retomar la lectura en cualquier momento.",
+      "texto": "Grupo Editorial Círculo Rojo da a elegir entre tapa blanda y Kindle para Yo soy universo, de Francis González. El impreso suma 234 páginas y no hay audiolibro entre los formatos disponibles. Ambas vías llevan fecha editorial de 2026-10-08.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo sufrir un poco menos. Sabiduría budista para enfrentar la vida / How to Suffer a Little Less, de Pedro Campos, se apoya en la sabiduría budista. Yo soy universo plantea en cambio una identidad con el universo, y Anatomía del corazón: Compasión budista para transformar tu vida / A Fearless Heart: How the Courage to Be Compassionate Can Transform Our Lives, de Thupten Jinpa, se centra en la compasión budista.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073864572",
+        "isbn-9786073862035"
       ]
     }
   ],

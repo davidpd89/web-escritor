@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de Laetitia Colombani de 208 páginas. No es la opción para quien quiera una obra larga o un libro de no ficción, porque esta edición es breve y se presenta como narrativa.",
+      "texto": "Con 208 páginas en libro de bolsillo, esta novela de Laetitia Colombani encaja con lectores adultos de narrativa contemporánea y novela histórica. Su extensión moderada permite una lectura ágil dentro del catálogo de Penguin Bolsillo.",
       "evidencias": [
+        "numero_paginas",
+        "edicion",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Es la edición especial limitada Verano, dentro de la campaña Ahora por menos, en libro de bolsillo de Penguin Bolsillo. Se publicó el 4 de junio de 2026 en castellano y tiene 208 páginas.",
+      "texto": "Esta edición especial limitada Verano de La trenza (edición especial limitada Verano) (Campaña | Ahora por menos) forma parte de la campaña Ahora por menos de Penguin Bolsillo. Cuenta con 208 páginas en castellano y fecha de publicación 2026-06-04.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, como libro de bolsillo de 208 páginas, es fácil de llevar y de regalar sin ocupar mucho. En Kindle se lee en el móvil o en un lector electrónico, una ventaja si se prefiere no cargar el ejemplar físico.",
+      "texto": "Disponible en tapa blanda, Kindle y audiolibro, la obra de Laetitia Colombani presenta una extensión de 208 páginas en castellano. El lector puede elegir entre la edición física de Penguin Bolsillo, la lectura digital en Kindle o la escucha en audiolibro.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9486da0c78411550",
-  "origen": "meta-web"
+  "fuente_hash": "4a7a3e13c7f27c61",
+  "origen": "gemini-web"
 }

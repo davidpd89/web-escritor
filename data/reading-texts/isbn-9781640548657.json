@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con alumnado de Grade 1 que usa Eureka Math en castellano y necesita el cuaderno de los Modules 2-3. Sus 282 páginas se trabajan poco a poco, con acompañamiento en clase o en casa. Quien busque un libro de lectura libre encontrará otro tipo de obra.",
+      "texto": "Grade 1, Learn Workbook #2 y Modules 2-3 son las tres claves de Spanish - Eureka Math Grade 1 Learn Workbook #2 (Modules 2-3). Great Minds lo edita en castellano para trabajar ese tramo, posterior a Modules 1 y anterior a Modules 4-5. Sus 282 páginas muestran que no es un cuadernillo breve de repaso.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 282 páginas y para trabajar en él cada día. La edición de Great Minds en castellano está pensada para el uso escolar. Al ser el único formato, la elección es esa edición en papel.",
+      "texto": "282 páginas componen el ejemplar en tapa blanda de Great Minds. Para este Learn Workbook #2 de Grade 1 no consta Kindle ni audiolibro entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Spanish - Eureka Math Grade 1 Learn Workbook #3 (Modules 4-5) continúa el mismo Grade 1 con los módulos siguientes. Spanish - Eureka Math Grade 2 Learn Workbook #1 (Modules 1-3) pasa ya al curso posterior.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781640548664",
+        "isbn-9781640548763"
       ]
     }
   ],

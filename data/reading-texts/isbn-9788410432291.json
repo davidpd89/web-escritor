@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Feliciano De Silva firma Cuarta parte de Florisel de Niquea (Libro segundo): 45, un clásico de 400 páginas. Interesa a quien sigue libros de caballerías y ediciones de Los Libros de Rocinante; quien busque lenguaje actual encontrará una lectura de otra época.",
+      "texto": "Feliciano De Silva firma Cuarta parte de Florisel de Niquea (Libro segundo): 45, una pieza clásica de aventuras y fantasía. El título lo identifica como el n.º 45, dato clave para situarlo dentro de su conjunto.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "400 páginas piden una tapa blanda que se pueda abrir con comodidad durante sesiones largas. Los Libros de Rocinante ofrece Cuarta parte de Florisel de Niquea (Libro segundo): 45 solo en ese formato en papel.",
+      "texto": "Los Libros de Rocinante edita Cuarta parte de Florisel de Niquea (Libro segundo): 45 en tapa blanda. Son 400 páginas y no consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Florando de Inglaterra (Partes I-II): 46 sigue en numeración a Cuarta parte de Florisel de Niquea (Libro segundo): 45. Ambos comparten el marco clásico de aventuras, pero cambian el protagonista nombrado en el título, Florisel de Niquea frente a Florando de Inglaterra.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410432277"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b834f4084b1f2a7a",
+  "fuente_hash": "244dbb4279d27210",
   "origen": "meta-web"
 }

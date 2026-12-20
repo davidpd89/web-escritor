@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Sobresaturación, de Dagmara Ole, en narrativa contemporánea y novela juvenil. No encaja con quien quiere un ensayo académico o un libro infantil de primeras lecturas.",
+      "texto": "Sobresaturación, de Dagmara Ole, pertenece a la narrativa contemporánea y aparece también vinculada a la novela juvenil. Su título introduce la idea de exceso o acumulación como referencia temática, dentro de una narración de 258 páginas publicada por Libros Indie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sobresaturación, de Dagmara Ole, está en Tapa blanda, con 258 páginas, en castellano, en edición de Libros Indie. Es un volumen intermedio que permite lectura continuada sin añadir mucho peso. Publicación editorial: 2026-10-18.",
+      "texto": "Sobresaturación se publica en tapa blanda, con 258 páginas en castellano. Libros Indie edita esta obra de Dagmara Ole, identificada con el ISBN 9791388227479 y fechada el 18 de octubre de 2026.",
       "evidencias": [
         "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
         "editorial",
+        "autores",
+        "isbn13",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Beatles. Una novela: Hubo un tiempo en que el presente tuvo la mejor banda sonora de la historia., de Lars Saabye Christensen, comparte con Sobresaturación su presentación como obra narrativa. La primera vincula expresamente su planteamiento con la música y una época evocada desde el presente; Dagmara Ole utiliza Sobresaturación como título de una obra clasificada dentro de la narrativa contemporánea.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419509468"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d79de98200238275",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

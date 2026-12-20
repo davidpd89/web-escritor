@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela gráfica interesados en los misterios sobrenaturales, los secretos familiares y las amenazas ocultas. Se aleja de las historias realistas y cotidianas al introducir una fuerza desconocida que condiciona el destino de sus protagonistas.",
+      "texto": "Bruna, huérfana del orfanato Pitágoras, y Gustav, músico prodigio que ha perdido a su padre Grigori, sostienen esta novela gráfica sobrenatural. Una melodía extraña vincula sus destinos y los secretos de Grigori.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina narrativa gráfica de misterio con elementos de fantasía sobrenatural. La música funciona como vínculo entre los protagonistas y como punto de partida para investigar acontecimientos del pasado, dentro de una historia marcada por la pérdida familiar y los conflictos personales.",
+      "texto": "Un teatro embrujado da marco a Teatro fantasma: Novela gráfica sobrenatural ambientada en un teatro embrujado. (Cómic), de Thiago Souto. El conflicto de Bruna en el orfanato Pitágoras se cruza con la ambición de Gustav y una fuerza terrible.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 384 páginas de narrativa gráfica en un único volumen. El formato físico permite recorrer las secuencias visuales a su tamaño de impresión y volver a escenas anteriores para revisar las conexiones del misterio.",
+      "texto": "Thiago Souto firma esta novela gráfica de Dibbuks en castellano, tapa blanda y 384 páginas. Ese volumen impreso reúne la historia de Bruna, Gustav y el teatro embrujado en un solo tomo.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pájaro y la serpiente (Las Tres Noches 3), de Borja González, se identifica en su título como tercera entrega de Las Tres Noches. Teatro fantasma, en cambio, presenta a Bruna y Gustav sin número de serie en el título y con el teatro embrujado como escenario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419437150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eae72b8c792b8190",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

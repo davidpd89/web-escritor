@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía en castellano que quieren conocer a María Ruiz en un volumen con entidad, no en una selección mínima: Letras tiene 132 páginas. La edición de Talón de Aquiles se sitúa en poesía, así que quien busque narrativa, una trama continuada o personajes que avancen capítulo a capítulo no encontrará ese tipo de lectura.",
+      "texto": "María Ruiz titula Letras su libro de poesía en Talón de Aquiles. Quien lee poemarios breves y sigue a autoras contemporáneas en castellano encuentra aquí una colección de 132 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Talón de Aquiles, así que la elección es entre leerlo en papel o no leerlo en otro formato. Con 132 páginas resulta ligero para llevar, subrayar y volver a poemas concretos, aunque para regalar o conservar en estantería ofrece menos rigidez que una tapa dura.",
+      "texto": "Letras, de María Ruiz, se edita en Talón de Aquiles en tapa blanda con 132 páginas. Es el único formato disponible para este libro de Poesía, sin Kindle entre las opciones. Los poemas de María Ruiz se leen, por tanto, en ese volumen impreso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tiempo que nos une, de María Ruiz, comparte autora con Letras y permite contrastar su poesía con otro libro suyo. Meandros, de Aída Sánchez-Gadeo, ofrece en cambio otra voz poética distinta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399202182",
+        "isbn-9791387807474"
       ]
     }
   ],

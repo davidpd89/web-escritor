@@ -1,28 +1,47 @@
 {
   "id": "isbn-9788409956500",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en economía y empresa, así como en cuestiones de poder y política. No es la opción más directa para quien busca ficción, relatos o guías prácticas de uso diario.",
+      "texto": "Economía y política articulan el análisis de Valentí Puigmartí en La impunidad del poder: Del acero al silicio. Con 316 páginas publicadas por Narracreaciones el 14 de diciembre de 2026, conviene a quienes siguen la evolución del poder económico.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 316 páginas publicadas por Narracreaciones. Resulta práctica para subrayar y consultar con calma un volumen de extensión media sin el peso de una encuadernación rígida.",
+      "texto": "Tapa blanda · Narracreaciones marca la edición en castellano de La impunidad del poder: Del acero al silicio, obra de Valentí Puigmartí. Agrupa 316 páginas publicadas el 14 de diciembre de 2026, identificadas con el ISBN 9788409956500. Al no contar con variantes Kindle ni audiolibro, la compra se limita a esa tirada impresa.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
+        "idioma",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A toda máquina: China y la gran carrera por el futuro, de Dan Wang, examina transformación industrial y competencia tecnológica. La impunidad del poder: Del acero al silicio desplaza el eje hacia la continuidad del poder entre el acero y el silicio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7fd8109a829c247",
+  "fuente_hash": "3e0675a7f81ca326",
   "origen": "gemini-web"
 }

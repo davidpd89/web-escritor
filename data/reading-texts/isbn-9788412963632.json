@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las biografías femeninas y en la relación entre una trayectoria individual y su contexto histórico. Su atención a Isabel Daza Cordero responde a un interés biográfico concreto, distinto del que motiva la lectura de una novela de ficción.",
+      "texto": "LA PICULINA: Isabel Daza Cordero. Una mujer adelantada a su tiempo., escrita por José Espinosa Daza, se dirige a lectores de Biografías y memorias interesados en la figura de Isabel Daza Cordero. Con 132 páginas, ofrece un retrato biográfico breve y delimitado. Ediciones Tranvía publica esta edición en castellano.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 132 páginas en un volumen de extensión reducida. Su formato físico permite conservar el ejemplar, señalar pasajes biográficos y realizar anotaciones durante la lectura.",
+      "texto": "Tapa blanda es el único formato disponible para LA PICULINA: Isabel Daza Cordero. Una mujer adelantada a su tiempo., editada por Ediciones Tranvía. Cuenta con 132 páginas en castellano y fecha de publicación del 10 de diciembre de 2026. No figura edición en Kindle ni en audiolibro.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Andrea. Memorias con nombre de mujer, de Maria Rosa Pérez Pérez, coincide en el acercamiento biográfico centrado en una figura femenina. En contraste con Carmen Martín Gaite (1925-2025) Un paradigma de mujer de letras (Serie Conmemorativa, XXI), de José Teruel Benavente, el libro de José Espinosa Daza tiene una extensión menor, de 132 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388580529",
+        "isbn-9788410911475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e5705b9b9858dab8",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

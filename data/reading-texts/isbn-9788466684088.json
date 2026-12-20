@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788466684088",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue cada año a Ludovica Squirru Dari y quiere consultar qué prevé el zodíaco chino para 2027. No encaja con quien busque una novela o un manual de astrología general, porque el libro se centra en las predicciones del año de la cabra de fuego.",
+      "texto": "El zodíaco chino de 2027, regido por la cabra de fuego, orienta a quienes siguen las predicciones anuales de Ludovica Squirru Dari. Plantea preguntas sobre amor, amistad, familia, trabajo y decisiones de gobierno para limpiar energías tras el caballo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -12,16 +12,40 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para consultar sus 448 páginas a lo largo del año. Permite marcar páginas y volver a los signos cuando se necesite, sin depender de una pantalla.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La astrología china aplicada al año de la cabra de fuego se aborda desde el vínculo con el signo anterior, el caballo. Se examinan cercanías, distancias y el carácter gentil y armónico del signo para orientar elecciones cotidianas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda de Ediciones B reúne 448 páginas en castellano con fecha de publicación 2026-11-12. Es la única edición recogida para Horóscopo chino 2027 (No ficción), sin alternativa en tapa dura, Kindle o audiolibro.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Horóscopo Chino 2027 / Chinese Horoscope 2027, esta edición se centra en el texto en castellano de Ediciones B con 448 páginas. Con El manual del horóscopo chino comparte el marco del zodíaco oriental, aunque aquí manda la lectura anual de 2027.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410164567",
+        "isbn-9798890989468"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c52a479a4216af38",
-  "origen": "meta-web"
+  "fuente_hash": "d45a86115b1c326f",
+  "origen": "gemini-web"
 }

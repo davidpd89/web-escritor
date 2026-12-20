@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alicia Mariño Espuelas publica poesía en Los Versos de Cordelia para quien lee poemarios por entregas breves. No encaja con quien busque una novela con trama continua, porque sus 152 páginas pertenecen a la poesía.",
+      "texto": "Alicia Mariño Espuelas publica Como la vida: 110 (Los Versos de Cordelia), volumen de 152 páginas de Reino de Cordelia. La editorial lo incluye en novela juvenil y poesía, una doble etiqueta que puede despistar. El n.º 110 y Los Versos de Cordelia aclaran su lugar poético en la colección.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "152 páginas en tapa blanda de Reino de Cordelia permiten abrir el poemario por cualquier punto y llevarlo encima. Sin Kindle disponible, la lectura queda en papel.",
+      "texto": "Reino de Cordelia edita Como la vida: 110 (Los Versos de Cordelia) en tapa blanda de 152 páginas, en castellano. La fecha editorial es el 3 de marzo de 2026. Alicia Mariño Espuelas no aparece en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como si hubiera muerto una niña: 111 (Los Versos de Cordelia) sigue en numeración a Como la vida: 110 (Los Versos de Cordelia). Ambos comparten colección, con títulos que miran a la vida y a la muerte de una niña.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387599485"
       ]
     }
   ],

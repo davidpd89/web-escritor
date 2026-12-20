@@ -1,10 +1,10 @@
 {
   "id": "isbn-9789689739890",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Economía y empresa que quieren un texto de Federico Quinzaños sobre narrativa aplicada. No encaja con quien busca ficción, porque la editorial lo incluye en economía.",
+      "texto": "Una tecnología narrativa es el subtítulo con el que Federico Quinzaños presenta La superestructura. Quien busque economía y empresa desde el relato encuentra ese enfoque en el propio título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,19 +13,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La superestructura: Una tecnología narrativa, de Federico Quinzaños, está en Tapa dura y Kindle, con 224 páginas en la edición de WAS Editorial. La Tapa dura resiste mejor el uso continuado, el préstamo y la estantería. En Kindle, esas 224 páginas se llevan en el móvil para consultar y subrayar sin cargar peso.",
+      "texto": "WAS Editorial ofrece tapa dura de 224 páginas y también Kindle. La elección queda entre ese volumen impreso y la lectura digital del mismo texto.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viaje de Elías: Los cuatro miedos que gobiernan una empresa, contados como una historia (Gestión por Creencias) usa una historia para hablar de empresa. La superestructura: Una tecnología narrativa plantea la narración como tecnología, sin anunciar un protagonista como Elías.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409924042"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31362efb87eb76e4",
+  "fuente_hash": "ee8137334815e696",
   "origen": "meta-web"
 }

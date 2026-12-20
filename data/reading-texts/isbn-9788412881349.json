@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de terror dentro de la narrativa contemporánea, según su clasificación editorial. Quien evite el género o busque una lectura infantil no encontrará aquí su terreno.",
+      "texto": "Cámara oscura: 29 (Disovery), de Alfredo Álamo, se sitúa en terror y narrativa contemporánea según la editorial. El Transbordador lo publicó el 2025-05-08 con 214 páginas, extensión de novela breve o conjunto concentrado. El número 29 de Disovery lo coloca dentro de una colección numerada.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, la edición de El Transbordador mantiene ligeras las 214 páginas de Cámara oscura: 29 (Disovery), de Alfredo Álamo. Es práctica para leer terror en sesiones seguidas en casa o llevar el libro fuera sin cargar un volumen rígido. Si se va a prestar o a meter a diario en la mochila, la cubierta flexible pide algo más de cuidado en bordes y lomo.",
+      "texto": "214 páginas en tapa blanda forman Cámara oscura: 29 (Disovery), editado por El Transbordador en castellano el 2025-05-08. Alfredo Álamo no aparece en Kindle ni audiolibro entre los formatos disponibles. La lectura de terror queda ligada a esa edición impresa numerada.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carcoma, de Layla Martínez, comparte el terreno del terror contemporáneo en castellano. Cámara oscura: 29 (Disovery), de Alfredo Álamo, se diferencia por su lugar numerado dentro de Disovery.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494704376"
       ]
     }
   ],

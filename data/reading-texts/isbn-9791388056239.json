@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que se reconocen en crecer jugando en casa mientras el padre, Jacky, está ausente. No encaja con quien busque partidas y pantallas como aventura principal, porque el centro son los hermanos, su timidez y los conflictos familiares.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Jacky: 378 alterna recuerdos de Anthony Passeron con episodios sobre quienes crearon las máquinas y los juegos de su niñez. Space Invaders, Zelda, Atari y Nintendo marcan etapas de esa infancia mientras el entorno pierde brillo.",
+      "texto": "La infancia marcada por el abandono paterno y la llegada de las consolas domésticas define el centro de Jacky: 378, de Anthony Passeron. Está contado en primera persona entrelazando memoria familiar e historia de los videojuegos, desde Space Invaders y Zelda hasta Atari y Nintendo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,16 +12,27 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 184 páginas, un formato manejable para leerlo de forma continuada o llevarlo fuera de casa. Esa extensión breve también facilita prestarlo o regalarlo sin que resulte un volumen pesado.",
+      "modulo": "encaje_documentado",
+      "texto": "Combina crónica íntima y genealogía tecnológica en un segundo libro que funciona como retrato de su padre, Jacky. El conflicto doméstico convive con el pulso de las máquinas que marcaron a una generación.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Ciento ochenta y cuatro páginas en tapa blanda reúnen la edición en castellano de Jacky: 378 bajo el sello Libros del Asteroide. No hay constancia de versiones en tapa dura, Kindle ni audiolibro dentro del catálogo. Su extensión breve y encuadernación rústica definen la única vía de lectura registrada para esta obra.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "50f6644d2f8648e8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

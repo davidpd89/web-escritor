@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pienso, luego me agobio heavy: Cómo bajar tu ruido mental en 24h, de Julio Liarte, encaja con lectores adultos de desarrollo personal preocupados por el ruido mental. No es un tratado clínico ni una novela: son 288 páginas con un plazo anunciado en el título.",
+      "texto": "Quienes buscan reducir el ruido mental en un horizonte de 24h encuentran en Pienso, luego me agobio heavy: Cómo bajar tu ruido mental en 24h un planteamiento directo de Julio Liarte. El volumen se sitúa en el desarrollo personal orientado a la regulación cotidiana.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite subrayar y volver a pasajes concretos en papel. El Kindle facilita leer las 288 páginas en pantalla y llevarlo sin volumen físico.",
+      "texto": "Editorial Espasa ofrece este título en tapa blanda con 288 páginas y también en edición Kindle. La publicación fechada el 2026-09-02 mantiene el mismo texto en castellano en ambas variantes.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Trae, que ya lo hago yo, idiota: Cómo ser un buen líder, trabajar en equipo y crear un ambiente laboral exitoso (Empresa y Talento), de Julio Liarte, comparte firma pero pasa del alivio del agobio diario al mando de equipos. Frente a Agotada / Drained: Reduce Your Mental Load to Do Less and Be More, de Leah Ruppanner, se asemeja en la carga mental y se distancia por su edición en castellano.",
+      "evidencias": [
+        "autores",
+        "idioma",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467082029",
+        "isbn-9786073874502"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ec854dc372e4b39c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

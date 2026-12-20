@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obras Históricas De Don Fernando De Alva Ixtlilxochitl, Volumes 1-2..., de Fernando de Alva Ixtlilxóchitl, encaja con quien quiere las obras históricas del autor en dos volúmenes reunidos. El título lo identifica como Volumes 1-2, así que conviene saber que recoge más de un volumen. Sus 962 páginas exigen una lectura de fondo, no una consulta rápida.",
+      "texto": "Volumes 1-2 reúne Obras Históricas De Don Fernando De Alva Ixtlilxochitl, Volumes 1-2... de Fernando de Alva Ixtlilxóchitl. Quien busca sus obras históricas juntas encuentra aquí esa agrupación en dos volúmenes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en tapa blanda, aunque sus 962 páginas pesan y se manejan mejor en lectura de mesa que en trayectos largos. En papel se puede consultar cada volumen y volver a pasajes concretos. Para un trabajo de consulta prolongado, la edición física ayuda a orientarse en un conjunto tan amplio.",
+      "texto": "962 páginas reúnen Obras Históricas De Don Fernando De Alva Ixtlilxochitl, Volumes 1-2... en un solo volumen en tapa blanda. Legare Street Press lo publicó el 2023-07-18, con Fernando de Alva Ixtlilxóchitl como autor.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obras Históricas De Don Fernando De Alva Ixtlilxochitl, Volumes 1-2 es el título afín más cercano por autor y por reunir también Volumes 1-2. Otros afines, como Cronicon Mayoricense: Noticias Y Relaciones Históricas De Mallorca Desde 1229 Á 1800 ......, desplazan el foco a Mallorca.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021173911",
+        "isbn-9781021181862"
       ]
     }
   ],

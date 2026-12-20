@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gran gaea-tima 09 encaja con aficionados al cómic que disfrutan de la ciencia ficción y el misterio. El título lo identifica como el n.º 09, un dato relevante para quienes buscan comenzar una colección desde el principio en lugar de continuar una lectura ya iniciada.",
+      "texto": "KENT firma El gran gaea-tima 09 para quien viene siguiendo la serie hasta el 09. Panini Comics lo cruza con ciencia ficción y cómic y novela gráfica. Lo publicó el 17 de diciembre de 2026 con 160 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "categorias",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de tipo Bunko contiene 160 páginas en castellano. Este formato compacto favorece la lectura durante los desplazamientos y permite almacenar el volumen junto a otras entregas sin dedicar demasiado espacio de la estantería.",
+      "texto": "El gran gaea-tima 09 consta en tapa blanda (Bunko) con Panini Comics. Son 160 páginas en castellano.",
       "evidencias": [
+        "titulo",
         "edicion",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblioteca marvel 144. Los 4 fantasticos 20 lleva Biblioteca marvel y dos números en el título; El gran gaea-tima 09 lleva un solo 09. Ambos son tomos numerados, con colección y protagonista distintos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370582135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6007490cb852eaa",
-  "origen": "chatgpt-web"
+  "fuente_hash": "02a117d8f7e86251",
+  "origen": "meta-web"
 }

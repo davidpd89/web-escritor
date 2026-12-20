@@ -4,23 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kelly Rimmer sitúa su novela en hechos reales de la Segunda Guerra Mundial, con 464 páginas. Va a quien lee novela histórica extensa; no a quien busca una lectura breve o ambientación contemporánea.",
+      "texto": "Kelly Rimmer sitúa La esposa alemana en hechos reales de la Segunda Guerra Mundial, según su subtítulo. Es novela histórica para quien busca ficción anclada en ese periodo concreto.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "NdeNovela edita las 464 páginas de Kelly Rimmer únicamente en tapa dura. Para una novela histórica de esa extensión, la cubierta rígida favorece conservarla y prestarla sin que se doble, además de presentarla como regalo; a cambio, resulta menos práctica que una edición ligera para viajar.",
+      "texto": "NdeNovela lo publica en tapa dura con 464 páginas. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "editorial",
         "numero_paginas",
-        "autores",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de señoritas para ganar la guerra también pone la guerra en el título, como La esposa alemana. La diferencia declarada aquí es la inspiración en hechos reales de la Segunda Guerra Mundial y el foco en una esposa alemana.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408320579"
       ]
     }
   ],

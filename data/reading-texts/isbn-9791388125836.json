@@ -1,31 +1,43 @@
 {
   "id": "isbn-9791388125836",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado al ámbito de la psicología y la formación, Neurociencia y psicoterapia: 1 reúne en 154 páginas el trabajo de Fernando Mansilla Izquierdo en Editorial ECU; el título lo identifica como el n.º 1. No resulta adecuado para lectores que busquen ficción o narrativa de entretenimiento.",
+      "texto": "Neurociencia y psicoterapia se cruzan en el trabajo de Fernando Mansilla Izquierdo, identificado en el título con el número 1. Con 154 páginas, plantea una entrada concentrada a esa relación entre cerebro y práctica terapéutica.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas",
         "autores",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial ECU ofrece Neurociencia y psicoterapia: 1 únicamente en tapa blanda, lo que facilita tomar notas al margen y transportar sus 154 páginas entre sesiones o clases. No existe alternativa digital ni en tapa dura en esta edición.",
+      "texto": "Fernando Mansilla Izquierdo aparece en Editorial ECU con 154 páginas en tapa blanda para el cruce entre neurociencia y psicoterapia marcado con el número 1. Es una presentación breve para esa materia, clasificada en Psicología y Manuales y formación, sin otra encuadernación registrada.",
       "evidencias": [
+        "autores",
         "editorial",
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el cuerpo habla: Un abordaje integrador del trastorno conversivo (Psicología Psiquiatría Psicoterapia) se centra en un trastorno concreto, mientras Neurociencia y psicoterapia: 1 nombra el cruce general entre dos campos. La confianza en psicoterapia: 282 (Biblioteca de Psicología) desplaza el foco hacia la confianza en el proceso terapéutico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788449338663",
+        "isbn-9788433032775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72d8aec69ec79802",
-  "origen": "gemini-web"
+  "fuente_hash": "9fe2a39e1f664691",
+  "origen": "meta-web"
 }

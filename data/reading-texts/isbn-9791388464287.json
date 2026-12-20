@@ -1,40 +1,43 @@
 {
   "id": "isbn-9791388464287",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de formación agrícola y adultos interesados en las instalaciones e infraestructuras de este sector. Su especialización temática lo diferencia de las lecturas sobre jardinería recreativa o divulgación general de la naturaleza.",
+      "texto": "Infraestructuras e instalaciones agrícolas, con código AGA_B_0408, es el tema de Miguel Ángel Maya Álvarez en este manual. Se dirige al aprendizaje de esos elementos de la explotación agrícola.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 230 páginas y permite trabajar directamente sobre el papel durante el estudio. El formato físico facilita incorporar anotaciones, marcar apartados y consultar el volumen junto con otros materiales formativos.",
+      "texto": "Infraestructuras e instalaciones agrícolas. AGA_B_0408. tiene 230 páginas en tapa blanda con Tutor Formación. Su fecha es 2026-09-19 y los formatos disponibles recogen solo el impreso de Miguel Ángel Maya Álvarez.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y temática agrícola con AGA_A_3051_03. Instalación de pequeñas infraestructuras de protección de cultivos. AGA_C_001_3B, de Miguel Ángel Maya Álvarez. Ambos abordan las instalaciones agrícolas, aunque el segundo se centra específicamente en las destinadas a proteger los cultivos.",
+      "texto": "Fundamentos agronómicos. AGA_B_0404. ofrece la base agronómica general del mismo autor. AGA_A_3051_03. Instalación de pequeñas infraestructuras de protección de cultivos. AGA_C_001_3B se acerca por las infraestructuras, aunque las reduce a pequeñas instalaciones de protección.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388464300",
         "isbn-9791370273637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4fd2439300e7847",
-  "origen": "chatgpt-web"
+  "fuente_hash": "75b89f046f46a7d1",
+  "origen": "meta-web"
 }

@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue Historia y Divulgación científica y quiere un relato de campo sobre el tigre siberiano contado por Jonathan C. Slaght. No encaja con quien busca ficción, porque Tigres entre dos imperios: Una aventura para salvar al tigre siberiano: 175 (El Ojo del Tiempo) se presenta como ensayo.",
+      "texto": "Salvar al tigre siberiano centra Tigres entre dos imperios: Una aventura para salvar al tigre siberiano: 175 (El Ojo del Tiempo), de Jonathan C. Slaght. Quien busque historia y divulgación científica en torno a ese animal y a dos imperios encuentra aquí ese marco concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 480 páginas en la edición de Ediciones Siruela. Ese volumen se maneja bien para lectura continuada en casa y para subrayar, sin alternativa en otros formatos para este isbn.",
+      "texto": "480 páginas en tapa blanda forman el volumen de Ediciones Siruela dentro de El Ojo del Tiempo. No hay Kindle ni audiolibro entre los formatos de Tigres entre dos imperios: Una aventura para salvar al tigre siberiano: 175 (El Ojo del Tiempo).",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dinosaurios en la cena: Cómo un grupo de personajes excéntricos puso el mundo patas arriba con el hallazgo de unos fósiles (DIVULGACIÓN) también parte de animales y de un hallazgo, pero mira a fósiles. Jonathan C. Slaght, en cambio, pone el foco en salvar al tigre siberiano entre dos imperios.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411005173"
       ]
     }
   ],

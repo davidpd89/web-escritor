@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orquidea azul, la: 1 (LC Ediciones - Lectura Masiva), de Carmen Sanz Prieto, encaja con quien disfruta del romance en narrativa contemporánea. El título lo identifica como el n.º 1, así que conviene empezar la serie por aquí.",
+      "texto": "Orquidea azul, la: 1 (LC Ediciones - Lectura Masiva) pertenece al romance de Carmen Sanz Prieto, con una vinculación adicional a la narrativa contemporánea y la historia. El título lo identifica como el n.º 1 de LC Ediciones - Lectura Masiva, aunque esa numeración corresponde a la referencia editorial y no establece por sí misma una continuación argumental.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Orquidea azul, la: 1 (LC Ediciones - Lectura Masiva), de Carmen Sanz Prieto, solo se ofrece en tapa blanda, en la edición de Editorial Amarante. Con 244 páginas, es una lectura continua que se puede terminar en pocos días sin interrumpir la trama. El formato ligero facilita llevarlo en el bolso y leer en ratos sueltos.",
+      "texto": "Orquidea azul, la: 1 (LC Ediciones - Lectura Masiva) tiene 244 páginas en tapa blanda. Editorial Amarante publicó esta edición en castellano el 2021-09-01, con ISBN 9788412421019. El volumen incorpora en su título la referencia a LC Ediciones - Lectura Masiva.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor en la tormenta (Colección Titania NOVELA) comparte con Orquidea azul, la: 1 (LC Ediciones - Lectura Masiva) su orientación hacia el romance. Los títulos utilizan imágenes naturales diferentes: Paz Fanlo relaciona el amor con una tormenta, mientras que Carmen Sanz Prieto toma una orquídea azul como referencia y sitúa su obra en LC Ediciones - Lectura Masiva.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "41669c94fffa31f1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

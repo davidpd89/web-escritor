@@ -1,40 +1,48 @@
 {
   "id": "isbn-9788409918768",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la economía y la formación empresarial. El título plantea una aproximación a los fundamentos de la materia, por lo que queda fuera de las preferencias de quienes buscan narrativa de ficción o entretenimiento literario.",
+      "texto": "Orientado a la formación económica en castellano, Beyond the Channels: Los cimientos reúne 275 páginas firmadas por José Javier Nicolás Tejedor. La obra apareció el 2026-10-27 como base de la serie Beyond the Channels.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar sus 275 páginas en papel, marcar pasajes y tomar anotaciones durante la lectura. La edición Kindle facilita llevar el contenido en un dispositivo electrónico y consultarlo durante los desplazamientos.",
+      "texto": "Entre tapa blanda y Kindle, este volumen de Jose Javier Nicolás Tejedor ofrece 275 páginas en castellano en su edición impresa. Kindle queda como opción digital paralela a la publicación fechada el 2026-10-27.",
       "evidencias": [
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y denominación temática con Beyond the Channels: La activación y Beyond the Channels: Los canales. Los tres títulos de José Javier Nicolás Tejedor distinguen sus respectivos enfoques mediante referencias a los fundamentos, la activación y los canales.",
+      "texto": "Respecto a Beyond the Channels: La activación, de José Javier Nicolás Tejedor: Beyond the Channels: La activación, de José Javier Nicolás Tejedor., comparte el mismo autor pero reduce la extensión a 275 páginas. El último jefe: Guía de Alta Dirección para la era de Inteligencia Artificial, de Javier Mendoza: El último jefe: Guía de Alta Dirección para la era de Inteligencia Artificial, de Javier Mendoza. plantea en cambio una guía de alta dirección centrada en la inteligencia artificial.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788409933587",
-        "isbn-9788409933570"
+        "isbn-9788409933570",
+        "isbn-9798901961926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "496c7c2aabdc00c2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1374c08a34dbb8af",
+  "origen": "gemini-web"
 }

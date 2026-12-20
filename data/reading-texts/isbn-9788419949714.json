@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee cómic y novela gráfica en castellano de autores españoles y sigue ciencia ficción en formato breve; el título lo identifica como el n.º 2 y consta de 56 páginas. No encaja con quien busca novela escrita sin viñetas o un manual extenso, porque la edición es en tapa blanda de Tengu Ediciones centrada en cómic.",
+      "texto": "Reset 2 (Comics autores españoles) pertenece al cómic de ciencia ficción y reúne el trabajo de Javier Bergantiño, David Enebral y Dani Retamero. El título lo identifica como el n.º 2, por lo que interesa a lectores que estén siguiendo Reset y busquen esta entrega concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Reset 2 (Comics autores españoles) está en Tapa blanda, con 56 páginas, lo que favorece la lectura visual completa y el guardado en estantería. Al no figurar otros formatos, no hay opción Kindle ni audiolibro para este título concreto.",
+      "texto": "Las 56 páginas de Reset 2 (Comics autores españoles) se presentan en tapa blanda. Tengu Ediciones publica este cómic en castellano, con fecha editorial del 28 de septiembre de 2026 y el ISBN 9788419949714 como identificador de la edición.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Astro-ratón y Bombillita 08: El planeta robot (MAMUT 6+) comparte con Reset 2 (Comics autores españoles) el formato de cómic y una orientación hacia la ciencia ficción. El título afín sitúa su propuesta en un planeta robot y pertenece a MAMUT 6+, mientras que Reset 2 aparece dentro de Comics autores españoles y reúne a Javier Bergantiño, David Enebral y Dani Retamero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413714905"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f0a15dbec7f068b5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

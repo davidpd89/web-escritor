@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano y una extensión contenida, de 232 páginas. La separación (Narrativas hispánicas), de Martín Kohan, no es una opción para quien pide romance, misterio o un libro infantil, porque su encuadre editorial es otro.",
+      "texto": "Martín Kohan titula La separación su novela en Narrativas hispánicas, publicada por Editorial Anagrama. Son 232 páginas de narrativa contemporánea en castellano centradas en esa separación anunciada. La fecha editorial es el 18 de marzo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La tapa blanda de Editorial Anagrama sirve para leer en papel y prestar el ejemplar; el Kindle permite llevar las 232 páginas en el móvil o en un lector y retomarlo fuera de casa.",
+      "texto": "Editorial Anagrama ofrece La separación en tapa blanda y en Kindle. El impreso de Martín Kohan tiene 232 páginas en Narrativas hispánicas. No figura audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dónde puedo dejarlo (Narrativas hispánicas) comparte colección y plantea una pregunta doméstica en el título. El exclaustrado (Narrativas hispánicas) mantiene la colección y centra el título en una figura.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433949332",
+        "isbn-9788433924247"
       ]
     }
   ],

@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La maldición del dragón, de Elise Kova, suma 448 páginas de fantasía y aventuras con el dragón ya en el título. Pide un lector dispuesto a una novela larga de género, no a una lectura de una tarde. Quien evite criaturas fantásticas o prefiera historias realistas breves no encajará con esa combinación.",
+      "texto": "Elise Kova pone un dragón y una maldición en el centro de La maldición del dragón, fantasía juvenil con romance. La extensión llega a 448 páginas, propias de una novela larga de ese cruce entre fantasía y romance.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "448 páginas en tapa blanda de Umbriel se llevan mejor en la mochila que un tomo rígido de igual extensión. La cubierta flexible, eso sí, se marca más si el libro viaja a diario o se presta. Es el único formato disponible, sin alternativa en pantalla para aligerar la carga.",
+      "texto": "La maldición del dragón, de Elise Kova, se publicó el 2026-06-09 en Umbriel únicamente en tapa blanda. Las 448 páginas en castellano forman un volumen largo de fantasía y romance juvenil. Sin Kindle ni audiolibro disponibles, el dragón del título solo aparece en esta edición impresa.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un duelo con el lord de los vampiros comparte autora, Elise Kova, y pone una criatura fantástica en el centro del título. Aquí el reclamo es el dragón y la extensión llega a 448 páginas de fantasía y aventuras. Quien ya leyó a Kova con vampiros encontrará autoría conocida y un ser distinto al frente.",
+      "texto": "Un duelo con el lord de los vampiros, de Elise Kova, comparte autora y criatura fantástica, pero cambia el dragón por un lord de los vampiros. Ciudad fracturada, de Kate Golden, desplaza el foco del título a una ciudad, no a una maldición.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388001451"
+        "isbn-9791388001451",
+        "isbn-9791387749217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65f5ebdc23bc6670",
+  "fuente_hash": "75c793514c26917b",
   "origen": "meta-web"
 }

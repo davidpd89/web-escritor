@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que buscan una antología de Rafael Cadenas Cárdenas en una sola edición. Sus 384 páginas piden lectura pausada y relectura de poemas sueltos. Quien prefiera narrativa con argumento continuo encontrará aquí otro tipo de lectura.",
+      "texto": "Este vivir en vilo: Antología poética (Letras Hispánicas) reúne poesía de Rafael Cadenas Cárdenas en formato de antología. La selección pertenece a Letras Hispánicas, colección identificada expresamente en el título. Su estructura antológica permite acercarse a una selección de poemas del autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Este vivir en vilo: Antología poética (Letras Hispánicas) se maneja como libro de consulta y de mesilla, con sus 384 páginas en papel. En Kindle resulta más cómodo para llevar la antología y buscar un poema en el móvil o en el lector. Para regalar o subrayar, el papel da más presencia.",
+      "texto": "Ediciones Cátedra ofrece Este vivir en vilo: Antología poética (Letras Hispánicas) en tapa blanda y Kindle. El volumen impreso consta de 384 páginas en castellano y corresponde al ISBN 9788437650050. La opción Kindle permite acceder a la antología en formato digital.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hacer y deshacer: Antología 1971-2025 (Letras Hispánicas), de Pureza Canelo, comparte con Este vivir en vilo: Antología poética (Letras Hispánicas) el formato antológico y la colección Letras Hispánicas. La diferencia es que Hacer y deshacer delimita expresamente su selección al periodo 1971-2025, mientras que la antología de Rafael Cadenas Cárdenas se identifica por su título poético.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437649993"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dd58e6217348492a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

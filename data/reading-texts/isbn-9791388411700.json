@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano firmada por Raúl Fraga Isasa. La casa amarilla de las contraventanas azules, con 288 páginas en tapa blanda, pide una lectura seguida; no encaja con quien evita la novela actual sin un gancho de género definido.",
+      "texto": "La casa amarilla de las contraventanas azules, de Raúl Fraga Isasa, pertenece a la narrativa contemporánea. El título identifica una vivienda mediante el contraste entre el amarillo de la casa y el azul de sus contraventanas. Editorial Adarve publica esta obra dentro de su catálogo de ficción contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, lo que condiciona la elección. Sus 288 páginas se llevan bien en ese formato para subrayar y transportar, sin alternativa en dura, Kindle o audio en los formatos disponibles.",
+      "texto": "Las 288 páginas de La casa amarilla de las contraventanas azules se presentan en tapa blanda. Editorial Adarve publica esta novela de Raúl Fraga Isasa en castellano, con fecha editorial de 2026-10-01. El ejemplar está identificado con el ISBN 9791388411700.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La tierra firme: 3 (enrrarecida) comparte con La casa amarilla de las contraventanas azules el uso de un espacio físico como referencia principal del título. Luis Fraga Lo Curto identifica la tierra firme y su pertenencia a enrrarecida, mientras que Raúl Fraga Isasa concreta una vivienda mediante sus colores. La segunda obra está clasificada como narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399166361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "230761e7742f2e72",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

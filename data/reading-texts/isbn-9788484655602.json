@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aporía: La curiosidad mató al gato de Schrödinger: 18 (Biblioteca Estudios), de Roman Abadias, encaja con quien disfruta de la divulgación científica y de la ciencia en castellano. Sus 228 páginas permiten una lectura pausada, con tiempo para cada tema. Quien busque ficción o un manual de ejercicios encontrará aquí otro tipo de libro.",
+      "texto": "Roman Abadias vuelve al gato de Schrödinger en Aporía, número 18 de Biblioteca Estudios. La clasificación en divulgación científica orienta sobre su registro frente a un tratado técnico. Sus 228 páginas y la edición de Mira Editores completan la referencia para quien sigue la colección.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, la edición de Mira Editores. Con 228 páginas resulta manejable para leer en casa y llevar en el bolso. También sirve como ejemplar para quien colecciona la serie Biblioteca Estudios.",
+      "texto": "Mira Editores lo publica en tapa blanda con 228 páginas, en castellano y con fecha 2021-04-12. El ISBN 9788484655602 corresponde a Aporía: La curiosidad mató al gato de Schrödinger: 18 (Biblioteca Estudios). No constan tapa dura, Kindle ni audiolibro en los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La curiosidad mató al gato de Schrödinger: Origen: 17 (Biblioteca Estudios), de Roman Abadias, precede a Aporía en la misma colección. Este volumen lleva el 18 y añade Aporía al título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484655596"
       ]
     }
   ],

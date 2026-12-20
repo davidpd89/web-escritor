@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "384 páginas entre terror y fantasía, con La muerte vive en mí como título de Kelly Andrew, dejan claro el terreno antes de empezar. Quien lea esos géneros y acepte una novela de extensión media tiene aquí esa combinación. Quien evite el terror o busque una historia realista y breve encontrará justo lo contrario.",
+      "texto": "Kelly Andrew plantea en La muerte vive en mí una historia juvenil de fantasía con romance y terror. Sus 384 páginas dan espacio a ese cruce de géneros sin tratarse de una novela corta.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "384 páginas en tapa blanda de Umbriel se manejan mejor que un tomo rígido para leer en la cama o llevar en una mochila. Es el único formato recogido, sin Kindle para leer en el móvil ni audiolibro para escucharlo. Quien lo quiera para conservar en estantería tendrá esa cubierta flexible como presentación.",
+      "texto": "Umbriel presenta La muerte vive en mí, de Kelly Andrew, en castellano y en tapa blanda, desde el 2026-06-02. La edición alcanza 384 páginas, una extensión amplia para una historia que la editorial incluye en aventuras y fantasía y que también figura en terror, romance y juvenil. No consta Kindle ni audiolibro entre los formatos disponibles, por lo que solo aparece esta versión impresa. El ISBN 9791387749118 identifica esa tapa blanda de Kelly Andrew publicada por Umbriel.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "categorias",
         "formatos_disponibles",
-        "editorial"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre las sombras comparte con La muerte vive en mí un imaginario oscuro anunciado en ambos títulos. La diferencia está en la imagen central, la muerte en Kelly Andrew frente a las sombras del otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387749132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a801f693dbdda22",
+  "fuente_hash": "baa5a3dea11dffea",
   "origen": "meta-web"
 }

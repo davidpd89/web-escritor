@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que prefieren relatos de fantasía frente a una sola novela continua. La eposa de cera (Y otros relatos), de Angela Slatter, suma 414 páginas, así que tampoco es una lectura de una sola sentada para la mayoría.",
+      "texto": "Angela Slatter agrupa La eposa de cera con otros relatos en un conjunto de 414 páginas. El título deja claro que no se trata de una novela única, sino de varias piezas. Dilatando Mentes Editorial lo publica en castellano.",
       "evidencias": [
-        "categorias",
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, en la edición de Dilatando Mentes Editorial. Sus 414 páginas en ese formato permiten leer los relatos por partes y transportar el volumen con menos peso que una tapa dura.",
+      "texto": "414 páginas en tapa blanda forman el volumen de Angela Slatter editado por Dilatando Mentes Editorial. La eposa de cera (Y otros relatos) sale en castellano con fecha 2026-04-01. No consta Kindle, audiolibro ni tapa dura.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El diablo que murmura en mi oído: Relatos mordaces para lectores malvados, de Lorenzo Arganzuela, también se presenta como relatos, con el diablo como figura del título. Naturalezas muertas con minerales: 8 (Ucronía), de Lola Robles, se identifica como entrega 8 de Ucronía, frente al conjunto firmado por Angela Slatter.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412923728",
+        "isbn-9791399004656"
       ]
     }
   ],

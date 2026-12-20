@@ -1,28 +1,56 @@
 {
   "id": "isbn-9786073129138",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con quien necesita técnicas para hablar en público y busca una guía práctica de 224 páginas. no encaja con quien busca una novela o un texto de ficción, porque el planteamiento es formativo.",
+      "texto": "Hablar en público constituye el eje de este manual de 224 páginas escrito por Carlos Brassel. Resulta útil para quienes buscan pautas prácticas de intervención oral en una edición de bolsillo de Debolsillo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Técnicas para intervenir ante audiencia reúnen el contenido de Las mejores técnicas para hablar en público / The Best Techniques for Public Spe aking. El catálogo vincula la obra con manuales y formación y economía y empresa, publicada el 2023-10-24.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "consta solo en tapa blanda, con 224 páginas de técnicas para hablar en público. ese grosor permite llevarlo a una presentación, repasarlo en el trayecto y marcar pasajes sin cargar un tomo pesado. si se busca escucharlo o leerlo en pantalla, esta ficha no ofrece esa alternativa.",
+      "texto": "Tapa blanda de 224 páginas es la única edición registrada para Las mejores técnicas para hablar en público / The Best Techniques for Public Spe aking, con ISBN 9786073129138. El sello Debolsillo publica este ejemplar en castellano con fecha 2023-10-24, sin alternativas en tapa dura, Kindle ni audiolibro en el catálogo. Quien necesite subrayar pautas de oratoria de Carlos Brassel cuenta aquí con una referencia impresa de extensión contenida.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Media Training. Guía para Hablar Frente A Una Cámara De Vídeo (SIN COLECCION), de Marcelo Moncayo Badilla: Media Training. se acerca por su orientación hacia la exposición oral ante terceros. Frente a esa guía enfocada en cámara de vídeo, Las mejores técnicas para hablar en público / The Best Techniques for Public Spe aking plantea la oratoria en términos generales bajo el sello Debolsillo.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412038163"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf3a5b69278c798b",
-  "origen": "meta-web"
+  "fuente_hash": "4bc896e52aecc68d",
+  "origen": "gemini-web"
 }

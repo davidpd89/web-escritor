@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nima Yushij reúne aquí una antología poética de 132 páginas para quien lee poesía en traducción al castellano. Quien busque novela, ensayo histórico extenso o lectura infantil queda al margen de esta propuesta.",
+      "texto": "La poesía de Nima Yushij se presenta en forma de antología en ¡Oíd humanos!: Antología: 47. El título anuncia una selección de textos poéticos y utiliza una apelación directa a los seres humanos. Su identificación con el número 47 permite distinguir este volumen dentro de su serie editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pesa poco en tapa blanda y sus 132 páginas se prestan a lectura pausada, con idas y vueltas. Para anotar al margen funciona mejor en papel que en pantalla, y cabe en un bolso sin esfuerzo.",
+      "texto": "¡Oíd humanos!: Antología: 47 reúne 132 páginas en tapa blanda. Ediciones del Oriente y del Mediterráneo publica esta edición en castellano de la antología de Nima Yushij. El volumen está identificado con el ISBN 9791399040470.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología de la poesía taiwanesa contemporánea (Ediciones Especiales), de Luisa Shu-Ying Chang y Luisa Cheng-Fan Chen, comparte con ¡Oíd humanos!: Antología: 47 la presentación de poesía mediante una antología. La diferencia está en el alcance anunciado: el libro de Nima Yushij reúne poesía de un autor concreto, mientras que el otro título delimita su selección por la poesía taiwanesa contemporánea. Ambos permiten acceder a textos poéticos mediante una selección editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387745615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f453442a8786e21c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

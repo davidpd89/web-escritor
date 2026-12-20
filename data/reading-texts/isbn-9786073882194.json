@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El fantasma de Kennedy / Kennedy's Ghost encaja con lectores interesados en la literatura biográfica y la historia. Pese a la presencia de la palabra fantasma en el título, su orientación temática no corresponde a la ficción de terror sobrenatural.",
+      "texto": "Kennedy da nombre a El fantasma de Kennedy / Kennedy's Ghost, de Silvia Tirado Bazán, entre biografías, memorias e historia. Solo tiene 112 páginas, una aproximación breve frente a biografías extensas. Esa brevedad lo hace manejable para una primera lectura sobre la figura nombrada.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 112 páginas en castellano. Su extensión permite abordar la lectura en pocas sesiones y facilita el transporte del ejemplar durante los desplazamientos.",
+      "texto": "Penguin Random House Grupo Editorial lo ofrece en tapa blanda y en Kindle. El ISBN 9786073882194 identifica el impreso en castellano, con fecha editorial del 23 de marzo de 2027. No hay audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El dentista de Auschwitz / The Dentist of Auschwitz: a Memoir, de Benjamin Jacobs, también une persona y memoria en el título. La guerra del tequila / Tequila Wars: José Cuervo and the Bloody Struggle for the Spirit of Mexico, de Ted Genoways, cambia la biografía por José Cuervo y el tequila.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073872515",
+        "isbn-9786073877022"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8eba24e0e6214f72",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9891e2eab2b80b4d",
+  "origen": "meta-web"
 }

@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de las aventuras fantásticas narradas mediante viñetas. Quienes prefieran novelas de fantasía escritas íntegramente en prosa encontrarán una experiencia de lectura diferente.",
+      "texto": "Kaeru Mizuho abre Magical girl dandelion 01 como cómic juvenil de fantasía y aventuras. El 01 marca el primer tomo, así que no exige tomos anteriores de esta serie para empezar por su inicio numerado.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de formato Bunko reúne 160 páginas en un volumen manejable. Su encuadernación facilita el transporte y su extensión permite repartir la lectura en sesiones breves.",
+      "texto": "Bunko es la presentación en tapa blanda de Panini Comics para este tomo 01, con 160 páginas. Publicado en diciembre de 2026 en castellano, su ISBN 9791370584078 es la única opción disponible.",
       "evidencias": [
         "edicion",
+        "editorial",
+        "titulo",
         "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agentes de las cuatro estaciones. La danza de la primavera 05 llega al tomo 05, mientras Magical girl dandelion 01 empieza en el 01. Bleach bestseller 35 también es un tomo avanzado y numerado, frente al arranque de Kaeru Mizuho.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370582272",
+        "isbn-9791370582326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "14b0e6d3e5e82044",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

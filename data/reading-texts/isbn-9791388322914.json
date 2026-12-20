@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles atraídos por la fantasía y los toques de terror suave; resulta menos adecuada para quien busque una novela adulta o una historia realista sin elementos sobrenaturales. El título lo identifica como el n.º 8 de la serie de Raquel Díaz Reguera.",
+      "texto": "Julia llega al título identificado como el n.º 8, con una profecía del Dragón azul como centro del conflicto. La mezcla de fantasía y terror de Montena lo sitúa en lectura infantil y juvenil de serie.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la única opción disponible para Julia y Los Mortimort 8 - La profecía del Dragón azul. Sus 144 páginas en edición de Montena resisten mejor el uso repetido y la estantería compartida.",
+      "texto": "Montena publica esta entrega en tapa dura, con 144 páginas. No consta otra opción entre los formatos disponibles para La profecía del Dragón azul.",
       "evidencias": [
-        "titulo",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Julia y Los Mortimort - Especial Halloween comparte protagonistas y desplaza el caso a Halloween. Frente a ese especial, esta entrega numerada como 8 se ordena dentro de la serie principal por la profecía del Dragón azul.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388222351",
+        "isbn-9791388222115"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0028e21740a09838",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

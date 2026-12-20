@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Poesía que buscan un volumen breve en castellano dentro de la colección AB IPSO FERRO. No encaja con quien espera novela, relato largo o ensayo con desarrollo argumental extenso.",
+      "texto": "AB IPSO FERRO acoge como número 9 Más allá de la bruma: 9 (AB IPSO FERRO), libro de poesía de Álvaro Mata Guillé publicado por Ars Poetica. Quien siga esa serie lo sitúa por el 9 del título, y quien busque poesía en volumen breve tiene aquí 94 páginas.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible solo en Tapa blanda. Sus 94 páginas en tapa blanda se leen de una sentada y se guardan fácil en el bolso, sin opción Kindle para llevarlo en el móvil ni audiolibro.",
+      "texto": "94 páginas reúne Ars Poetica en tapa blanda para Más allá de la bruma: 9 (AB IPSO FERRO). Ese formato impreso es el único de los disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antologia Poetica-Machado reúne poesía de Antonio Machado en forma de antología, frente al volumen unitario de Álvaro Mata Guillé. Más allá de la bruma: 9 (AB IPSO FERRO) además se inserta como n.º 9 en AB IPSO FERRO.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788476401552"
       ]
     }
   ],

@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "aimar vive la aventura anunciada en mendizorrotza, lugar que el título escribe en minúscula. Son 48 páginas de Fans Legacy B V, firmadas por Varios autores. La extensión breve concentra la historia en ese escenario.",
+      "texto": "La aventura de aimar en mendizorrotza pertenece a la narrativa infantil y presenta una aventura vinculada a un escenario deportivo concreto. El título sitúa a aimar en mendizorrotza, por lo que su propuesta se relaciona con las historias protagonizadas por niños en entornos futbolísticos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "9789493538290 es la referencia numérica de la presentación en tapa dura, publicada en castellano el 2026-11-25. No se recoge tapa blanda ni otra encuadernación para esta aventura. La elección, por tanto, se reduce a esa edición de cubierta rígida.",
+      "texto": "Fans Legacy B V publica La aventura de aimar en mendizorrotza en tapa dura, con 48 páginas en castellano. Esta edición, atribuida a Varios autores, lleva fecha de publicación 2026-11-25. La encuadernación corresponde al volumen infantil ambientado en mendizorrotza.",
       "evidencias": [
-        "isbn13",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La aventura de hugo en el camp de mestalla comparte con La aventura de aimar en mendizorrotza una estructura narrativa anunciada como aventura individual en un recinto deportivo. La diferencia está en sus protagonistas y escenarios: hugo aparece vinculado al camp de mestalla y aimar a mendizorrotza. Ambos títulos están atribuidos a Varios autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789493538191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "96fcbae772db5b81",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

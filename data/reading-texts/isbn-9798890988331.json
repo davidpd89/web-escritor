@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Rachel Reid y busca romance dentro de la serie Game Changers; queda fuera quien no quiere historias románticas. Un Mismo Objetivo / Common Goal (Game Changers) se incluye en romance y conecta con el universo de hockey que aparece en los afines del catálogo.",
+      "texto": "Un Mismo Objetivo / Common Goal (Game Changers), de Rachel Reid, presenta Common Goal como título en inglés. Pertenece al romance de Game Changers y suma 384 páginas. Quien lea la serie puede identificarlo por ese emparejamiento de títulos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 384 páginas que se llevan fácil en bolso y aguantan el uso diario. Ese formato de Montena funciona para lectura seguida y para préstamo.",
+      "texto": "384 páginas en tapa blanda forman Un Mismo Objetivo / Common Goal (Game Changers) en Montena. Está en castellano y esa encuadernación es la única de los formatos disponibles. No constan tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Modelo a Seguir / Role Model (Game Changers) y Un Mismo Objetivo / Common Goal (Game Changers) comparten a Rachel Reid y la presentación bilingüe. Cada uno se distingue por su título en castellano y en inglés.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798890988348"
       ]
     }
   ],

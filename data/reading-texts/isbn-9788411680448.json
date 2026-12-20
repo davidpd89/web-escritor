@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788411680448",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa Psicología y necesita ordenar una investigación paso a paso, como indica Metodología de la psicología: Una investigación, paso a paso: 116 (Documentos de Trabajo). No encaja con quien busca intervención clínica o relatos de casos, porque el foco es metodológico.",
+      "texto": "Hilda Gambara D'Errico e Ignacio Montero García-Celay presentan en Metodología de la psicología: Una investigación, paso a paso: 116 (Documentos de Trabajo) un recorrido procedimental para estudiar la disciplina. El título lo sitúa dentro de la serie Documentos de Trabajo y lo vincula con la práctica investigadora.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 86 páginas de UAM Ediciones, un volumen corto que se subraya, anota y lleva en carpeta a clase o a prácticas. Esa extensión de Metodología de la psicología: Una investigación, paso a paso: 116 (Documentos de Trabajo) lo hace manejable para consulta en mesa y para repasar el procedimiento sin cargar con un manual grande.",
+      "texto": "Con 86 páginas, la encuadernación de UAM Ediciones reúne Metodología de la psicología: Una investigación, paso a paso: 116 (Documentos de Trabajo) en un volumen breve. Su publicación data del 2026-10-02 en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Casos clínicos desde las terapias contextuales (Psicología), de Luis Valero Aguayo, Antonio Ruiz García, Davinia María Resurrección Mena, este volumen se centra en el método paso a paso más que en expedientes clínicos. Con Coaching desde el Self: Método estructurado de trabajo con partes internas, desarrollo de autoliderazgo y acompañamiento en procesos de cambio., de Beatriz García Saez, comparte el enfoque estructurado aunque no el marco de trabajo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436849967",
+        "isbn-9788409924059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a541b58cbda366bc",
-  "origen": "meta-web"
+  "fuente_hash": "2935e2f9e68bf6e3",
+  "origen": "gemini-web"
 }

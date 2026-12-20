@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía y prosa poética en castellano de Carlos Fernando Fondón Zaballa. No encaja con quien busca novela o ensayo extenso, porque consta de 186 páginas y la editorial la incluye en poesía.",
+      "texto": "Poesía y prosa poética conviven en Palabras al viento: Un canto a la vida (Poesía y prosa poética), de Carlos Fernando Fondón Zaballa. El subtítulo Un canto a la vida marca el asunto declarado del libro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda las 186 páginas se hojean y regalan con facilidad. En Kindle se lleva entera en el móvil para leer poemas sueltos, dentro de los formatos disponibles Tapa blanda, Kindle.",
+      "texto": "Dos presentaciones ofrece Durii Editorial para Carlos Fernando Fondón Zaballa: tapa blanda y Kindle. La impresa suma 186 páginas, salió en diciembre de 2026 y lleva el ISBN 9788410075870.",
       "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Más allá de las palabras comparte las palabras como materia del título, pero las supera con más allá frente a al viento de Palabras al viento: Un canto a la vida (Poesía y prosa poética). Adivinanza se reduce a un solo sustantivo, mientras Carlos Fernando Fondón Zaballa añade Un canto a la vida y Poesía y prosa poética.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388301629",
+        "isbn-9788409964246"
       ]
     }
   ],

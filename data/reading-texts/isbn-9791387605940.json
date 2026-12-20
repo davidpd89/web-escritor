@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los textos robados a la felicidad: 22 historias para vivir sin miedo (Ensayo), de Alejandro Gándara, se sitúa entre el ensayo y la filosofía. Sus 336 páginas reúnen una propuesta de no ficción para lectores adultos interesados en reflexiones sobre la felicidad y el miedo. No corresponde a quien busca una novela de aventuras o un manual técnico.",
+      "texto": "Alejandro Gándara reúne 22 historias orientadas a vivir sin miedo, en un volumen de ensayo y filosofía. Quien busca piezas breves para pensar la felicidad, en lugar de un tratado continuo, encuentra aquí esa estructura fragmentada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Los textos robados a la felicidad: 22 historias para vivir sin miedo (Ensayo) permite conservar sus 336 páginas en un volumen de cubierta rígida publicado por Galaxia Gutenberg. Kindle ofrece una alternativa digital para leerlo en el móvil o en un dispositivo compatible. La elección depende de si se prefiere el ejemplar físico o la portabilidad electrónica.",
+      "texto": "Galaxia Gutenberg publica 336 páginas en tapa dura, y los formatos disponibles añade Kindle. La elección queda entre esa edición impresa de Galaxia Gutenberg y la lectura digital del mismo título.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El futuro de la democracia (Ensayo), de Daniel Innerarity, este libro se organiza en 22 historias sobre la felicidad y el miedo. El título afín pone el foco en la democracia, mientras Alejandro Gándara parte de relatos concretos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388019494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1ff0df9220eccbc6",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

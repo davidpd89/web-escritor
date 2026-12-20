@@ -1,29 +1,41 @@
 {
   "id": "isbn-9789508939562",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patentes relacionadas con compuestos químicos: Criterios de patentabilidad en Latinoamérica, Europa y Estados Unidos, de Diego Federico Martin, encaja con quien estudia derecho y necesita criterios de patentabilidad en tres ámbitos. Quien busca ficción o divulgación general puede no encontrar aquí esa lectura.",
+      "texto": "Diego Federico Martin examina patentes de compuestos químicos y criterios de patentabilidad en Latinoamérica, Europa y Estados Unidos. Es un texto de derecho de 122 páginas con ese triple ámbito geográfico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Patentes relacionadas con compuestos químicos: Criterios de patentabilidad en Latinoamérica, Europa y Estados Unidos, de Diego Federico Martin, se ofrece en tapa blanda y en Kindle. La tapa blanda, con 122 páginas, se consulta en el despacho y se lleva a clase sin peso. En Kindle, el mismo texto se lleva entero en el móvil para consultarlo fuera de casa.",
+      "texto": "Universidad Austral Ediciones publica Patentes relacionadas con compuestos químicos en tapa blanda y en Kindle. El impreso suma 122 páginas; la opción Kindle acompaña a esa edición.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Empresario y competencia (Manuales de Derecho), de Manuel Ángel López Sánchez, se orienta a empresa y competencia según su título. Patentes relacionadas con compuestos químicos se acota en cambio a patentabilidad química en Latinoamérica, Europa y Estados Unidos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788431341671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f62175ad9bed8d9",
+  "fuente_hash": "5a570e04614f3de5",
   "origen": "meta-web"
 }

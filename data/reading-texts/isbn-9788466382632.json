@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere probar la ciencia ficción de Julio Rojas en formato breve: Un mundo imposible tiene 128 páginas y no exige seguir una saga extensa. También puede servir a lectores adultos que alternan libros cortos entre novelas largas. No encaja con quien busca una novela extensa para varias semanas, un ensayo o una lectura infantil.",
+      "texto": "Julio Rojas firma Un mundo imposible (Best Seller | Ficción), clasificado en ciencia ficción y relatos. Sus 128 páginas marcan una lectura breve frente a volúmenes extensos de la misma colección.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, en libro de bolsillo de Penguin Bolsillo, Un mundo imposible, de Julio Rojas, es un volumen corto de 128 páginas que cabe en un bolso pequeño y se puede regalar o guardar sin ocupar apenas estantería. En Kindle se lee en el móvil sin llevar un ejemplar más, acorde con una lectura breve de ciencia ficción para trayectos o esperas. Si se quiere conservar el objeto y prestarlo, el papel tiene ventaja; si se busca empezar a leer de inmediato fuera de casa, el Kindle resulta más práctico.",
+      "texto": "Penguin Bolsillo edita Un mundo imposible (Best Seller | Ficción) como libro de bolsillo de 128 páginas. Kindle figura además entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La patrulla del tiempo (Best Seller | Ficción), de Poul Anderson, comparte colección con Un mundo imposible (Best Seller | Ficción). Julio Rojas propone un mundo imposible en 128 páginas; Poul Anderson pone una patrulla del tiempo en el título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410381018"
       ]
     }
   ],

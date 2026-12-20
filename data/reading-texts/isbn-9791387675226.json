@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en conocer Nápoles a través de la literatura de viajes. Su concentración en una sola ciudad y sus 96 páginas encajan menos con quienes buscan una obra extensa sobre múltiples destinos.",
+      "texto": "Crónica urbana centrada en Nápoles (CIUDADES), adecuada para quien busca una mirada literaria sobre una ciudad concreta más que un repertorio de rutas. Hippolyte Taine firma este volumen publicado en castellano el 2026-09-21.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 96 páginas en tapa blanda, constituye un volumen breve que resulta cómodo de transportar durante un desplazamiento. Su extensión permite leerlo en pocas sesiones o reservarlo para momentos de lectura durante el viaje.",
+      "texto": "Noventa y seis páginas en tapa blanda reúnen la edición Tapa blanda · Casimiro Libros de Nápoles (CIUDADES), sin alternativa digital ni audiolibro en el catálogo. Firmada por Hippolyte Taine en castellano, la obra tiene fecha de publicación 2026-09-21 bajo el ISBN 9791387675226. Con esa extensión breve y una única encuadernación, la ficha de Casimiro Libros concentra la decisión en el ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Nápoles, Pompeya y la Costa Amalfitana 3 (Guías de País Lonely Planet), de Cristian Bonetto, Brendan Sainsbury, el texto de Hippolyte Taine se concentra en una única urbe sin abrir el mapa a enclaves vecinos. Frente a Caracas: Recuerdos de ciudad (CIUDADES Y HOMBRES), de Juan Carlos Méndez Guédez, mantiene el retrato de ciudad como eje, con otro observador y otra geografía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399268928",
+        "isbn-9788408201458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a1ede657f075b77d",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

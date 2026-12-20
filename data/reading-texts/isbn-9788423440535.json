@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788423440535",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El oro como instrumento económico frente al sistema es el asunto central de Compra oro: Más que un metal: la vacuna contra el sistema, de Gustavo Martínez. Sus 240 páginas se orientan a lectores adultos interesados en economía y cuestiones monetarias, no a quienes buscan una novela ni a quienes necesitan un manual técnico sobre fiscalidad.",
+      "texto": "El oro como alternativa frente al sistema económico es el planteamiento de Compra oro: Más que un metal: la vacuna contra el sistema, de Gustavo Martínez. La obra pertenece al ámbito de la economía y utiliza el metal como eje de una reflexión sobre el sistema, desarrollada en 240 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Compra oro: Más que un metal: la vacuna contra el sistema se publica en tapa blanda y Kindle. La edición de Deusto reúne 240 páginas en un volumen físico que permite consultar y marcar pasajes; Kindle ofrece el mismo título en formato digital para leerlo en un dispositivo y llevarlo sin ocupar espacio en la mochila.",
+      "texto": "Compra oro se publica en tapa blanda y Kindle. Deusto edita el volumen impreso de Gustavo Martínez con 240 páginas en castellano, mientras que Kindle ofrece una versión digital del libro sobre el oro y su relación con el sistema económico.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Compra oro: Más que un metal: la vacuna contra el sistema puede ponerse junto a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) por su relación con asuntos económicos. La diferencia es temática: Gustavo Martínez centra su libro en el oro y su relación con el sistema, mientras que la obra de Varios autores se ocupa del sistema fiscal español.",
+      "texto": "Los trucos de los ricos 4: 21 trucos para escapar del sistema, recuperar tu libertad y proteger tu patrimonio comparte con Compra oro la preocupación por la relación entre patrimonio y sistema económico. Juan Haro presenta 21 trucos orientados a proteger el patrimonio y recuperar libertad, mientras que Gustavo Martínez concentra su planteamiento en el oro como respuesta al sistema.",
       "evidencias": [
         "titulo",
         "autores",
@@ -32,12 +35,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869"
+        "isbn-9788423440054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0fa5b9817a61735",
+  "fuente_hash": "891ef40d98efa8ef",
   "origen": "copilot-web"
 }

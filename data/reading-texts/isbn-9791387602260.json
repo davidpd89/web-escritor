@@ -4,19 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción en 284 páginas de Ben Arthur. No es para quien prefiere realismo contemporáneo o una lectura infantil.",
+      "texto": "Léeme.txt pone a Ben Arthur en la ciencia ficción que señala Caligrama, con un título que remite a un archivo .txt. Quien busque ese ámbito en castellano encuentra 284 páginas, una extensión media frente a relatos breves. La fecha editorial es 2025-04-02.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "autores"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 284 páginas se leen en papel, se prestan y se dejan en la estantería con presencia física. En Kindle conviene a quien lee en el móvil, viaja ligero o ajusta el tamaño de letra en pantalla. No consta audiolibro, así que escuchar mientras se camina o se conduce queda fuera.",
+      "texto": "Ben Arthur tiene Léeme.txt en tapa blanda y en Kindle, con ISBN 9791387602260 para la edición de Caligrama. El impreso en castellano suma 284 páginas y lleva fecha 2025-04-02, dentro de Ciencia ficción. El Kindle es la segunda vía disponible frente al papel. No figura audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mimi, de Vincent WarTen, es el referente cercano para comparar Léeme.txt dentro de la ciencia ficción. El título de Ben Arthur alude a un archivo .txt, mientras que Mimi se presenta con un nombre propio breve.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388482304"
       ]
     }
   ],

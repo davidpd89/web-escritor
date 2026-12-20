@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía contemporánea de autoría de Natalia Carbajosa Palmero. No encaja con quien espere novela o ensayo narrativo, porque Antimateria: 30 (Aura) es un libro de 206 páginas clasificado en poesía.",
+      "texto": "Natalia Carbajosa Palmero publica Antimateria dentro de Aura. 206 páginas dan una extensión amplia a un libro clasificado en poesía.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 206 páginas, la tapa blanda permite llevarlo entero y marcar poemas con facilidad. No hay edición en tapa dura ni audiolibro en esta referencia.",
+      "texto": "Eolas Ediciones publica Antimateria: 30 (Aura) en Tapa blanda. 206 páginas forman la única edición recogida en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la deriva (Eria) se sitúa junto a Antimateria: 30 (Aura) como título breve de resonancia poética. Natalia Carbajosa Palmero firma Antimateria y Bartolomé Ferrando firma A la deriva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387753757"
       ]
     }
   ],

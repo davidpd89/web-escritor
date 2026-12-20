@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Lou Andreas-Salomé en formato breve de ensayo sobre erotismo. No encaja con quien busque manual práctico o ficción romántica, porque El erotismo: 215 (Centellas) se encuadra en ensayo y filosofía.",
+      "texto": "Lou Andreas-Salomé firma un ensayo breve que encaja con lectores interesados en la reflexión filosófica sobre el deseo y la vida interior. El erotismo: 215 (Centellas) se mueve en un registro conceptual más que narrativo. Sus 156 páginas permiten recorrer el argumento de una sentada sin perder el hilo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 156 páginas de Olañeta Ediciones se guardan y subrayan con facilidad. Al ser el único formato disponible, es la opción para la lectura pausada y el transporte diario.",
+      "texto": "Tapa blanda es el único formato de esta edición de Olañeta Ediciones, fechada el 2026-11-11. Reúne 156 páginas en castellano dentro de la numeración 215 (Centellas). No figura edición Kindle ni audiolibro en el catálogo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Psicosexualidad: 213 (Centellas), de Lou Andreas-Salomé es el paralelo más directo por autoría y colección, con un acercamiento complementario a la dimensión afectiva y pulsional. Con De la brevedad de la vida: 233 (Los pequeños libros de la sabiduria), de Séneca comparte la vocación de pieza breve de pensamiento, pero cambia la tradición histórica y el tono moralizante.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399285048",
+        "isbn-9791399285062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c85250dfeb94fb2b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

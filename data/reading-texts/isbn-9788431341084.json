@@ -4,15 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la Historia y en la implosión de las monarquías e independencia de los nuevos estado-nación iberoamericanos. Resulta menos adecuada para quien busca divulgación ligera o ficción narrativa, ya que el título remite a un estudio especializado.",
+      "texto": "Monarquías española y portuguesa e iberoamericanos estado-nación ocupan a Manuel Andreu Gálvez y Tomás Pérez Vejo. Astrolabio Historia acoge el estudio. Quien lee historia política de ese tránsito encuentra ambos casos en un mismo volumen.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la implosión de las monarquías española y portuguesa y el nacimiento de los nuevos estado-nación iberoamericanos. El planteamiento se inscribe en la colección Astrolabio Historia, firmada por Manuel Andreu Gálvez y Tomás Pérez Vejo.",
+      "texto": "Implosión de las monarquías española y portuguesa: ese derrumbe abre el proceso que estudian Manuel Andreu Gálvez y Tomás Pérez Vejo. El nacimiento de los nuevos estado-nación iberoamericanos es su otra cara. Astrolabio Historia enmarca el análisis.",
       "evidencias": [
         "titulo",
         "autores"
@@ -20,17 +20,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible en tapa blanda reúne 362 páginas en castellano bajo el sello Ediciones Universidad de Navarra, S.a. Es un formato práctico para el estudio, la consulta o el transporte diario en mochila.",
+      "texto": "362 páginas en tapa blanda forman el volumen de Manuel Andreu Gálvez y Tomás Pérez Vejo en Ediciones Universidad de Navarra, S.a. Está fechado el 2026-03-11, en castellano. Kindle y audiolibro no constan entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ley para la reforma política (Astrolabio Historia), de Adrián Magaldi Fernández, comparte colección histórica. Manuel Andreu Gálvez y Tomás Pérez Vejo se ocupan de las monarquías española y portuguesa y de los nuevos estado-nación iberoamericanos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788431340407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9ceb53c39b490046",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

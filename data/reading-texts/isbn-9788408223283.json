@@ -1,27 +1,50 @@
 {
   "id": "isbn-9788408223283",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a viajeros adultos que preparan un recorrido por las islas griegas con rutas detalladas, mapas y consejos de expertos. No es una lectura narrativa para quien no tenga previsto viajar o consultar itinerarios.",
+      "texto": "Vesna Maric, Andrea Schulte-Peevers, Ryan Ver Berkmoes, Alexis Averbuck y Helen Iatrou firman la guía dedicada a las Islas griegas. Quien prepara la estancia isla a isla encuentra en Geoplaneta un volumen centrado solo en ese territorio.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas detalladas y mejores experiencias articulan el contenido, junto a mapas y consejos de expertos. Pertenece a Guías de Región Lonely Planet, centrada en una zona concreta y no en todo un país.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, en la edición de Geoplaneta. Sus 520 páginas concentran mucha información, por lo que funciona mejor para planificar antes y consultar durante el viaje con calma.",
+      "texto": "520 páginas en tapa blanda, en castellano, componen Islas griegas 5 dentro de Guías de Región Lonely Planet. Geoplaneta fechó esta edición el 2025-06-25, con rutas detalladas, mapas y consejos de expertos como contenido anunciado. No constan tapa dura, Kindle ni audiolibro entre los formatos disponibles, así que la compra se limita a este volumen impreso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "idioma",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Grecia 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte autoras y autores como Alexis Averbuck, Ryan Ver Berkmoes y Helen Iatrou. Aquel suma a Kate Armstrong y Sarah Souli, mientras Islas griegas 5 se queda con el equipo de cinco nombres de su portada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408301752"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eeea839720c4a3ea",
+  "fuente_hash": "4b28baff9f2e34f9",
   "origen": "meta-web"
 }

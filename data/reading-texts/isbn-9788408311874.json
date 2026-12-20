@@ -1,43 +1,47 @@
 {
   "id": "isbn-9788408311874",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara un recorrido por Marruecos y quiere una guía en castellano para consultar antes y durante el recorrido. Sus 258 páginas permiten llevarla como referencia sobre el destino. No encaja con quien busque una novela sobre Marruecos o un relato de viajes.",
+      "texto": "Explora Marruecos 1 sirve a quien prepara un recorrido por Marruecos dentro de Guías Explora Lonely Planet. Jade Bremner, Narina Exelby y Sarah Gilbert figuran entre sus autoras y autores.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Marruecos es el territorio completo de esta guía Explora de Geoplaneta. Su planteamiento se anuncia como exploración del país, no como ruta de una sola ciudad.",
+      "evidencias": [
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 258 páginas se consultan con facilidad y se llevan en la maleta o en la mochila. En Kindle se lleva entero en el móvil y pesa menos durante el viaje. La tapa blanda conviene para hojear y marcar páginas; el Kindle, para viajar con poco equipaje.",
+      "texto": "258 páginas suma la edición en tapa blanda de Geoplaneta. Kindle aparece como alternativa digital para la misma guía.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "California 4 (Guías de País Lonely Planet), de Brett Atkinson, Andrew Bender, Alison Bing, Cristian Bonetto, Celeste Brash, Jade Bremner, Nate Cavalieri, Michael Grosberg, Ashley Harrell, Josephine Quintero, Helena Smith, John A. Vlahides, Benedict Walker, Sara Benson, Clifton Wilkinson, Andrea Schulte-Peevers, comparte colección y enfoque de guía con Explora Marruecos 1 (Guías Explora Lonely Planet). Ambas reúnen a varios autores y pertenecen a guías Lonely Planet. Se diferencian en el destino: California frente a Marruecos.",
+      "texto": "Marruecos 10: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) trata el mismo país con rutas detalladas y mapas. Explora Egipto 1 (Guías Explora Lonely Planet) mantiene la línea Explora, pero cambia Marruecos por Egipto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408181798"
+        "isbn-9788408311836",
+        "isbn-9788408311850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5e05d13fa677a06",
+  "fuente_hash": "523bba38c45e088b",
   "origen": "meta-web"
 }

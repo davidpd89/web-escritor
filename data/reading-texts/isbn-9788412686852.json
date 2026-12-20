@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cenizas de tu imagen, las (SIN COLECCION) encaja con lectores adultos interesados en obras de misterio de extensión media. Sabas Martin firma un libro de 245 páginas publicado por Mercurio Editorial. Su orientación hacia el misterio lo distancia de quienes buscan principalmente romance, humor o narrativa centrada en asuntos cotidianos sin intriga.",
+      "texto": "Cenizas de tu imagen, las (SIN COLECCION), de Sabas Martin, pertenece a la narrativa de misterio. La obra se presenta bajo un título relacionado con las cenizas y la imagen de alguien, dentro de una clasificación editorial centrada en el misterio. Mercurio Editorial publica esta referencia en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cenizas de tu imagen, las (SIN COLECCION) se ofrece en tapa blanda, con 245 páginas en castellano. Mercurio Editorial publica esta edición física, que permite leer y consultar el contenido sin dispositivos electrónicos. Por su extensión, ocupa un término medio entre una narración breve y una novela considerablemente más larga.",
+      "texto": "Mercurio Editorial publica Cenizas de tu imagen, las (SIN COLECCION) en tapa blanda, con 245 páginas en castellano. Esta edición de Sabas Martin lleva el ISBN 9788412686852 y tiene fecha de publicación 2023-05-23. La referencia corresponde al formato impreso de tapa blanda.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "0047. Lo que el río se lleva, de Juan Carlos Martín, ofrece una comparación con Cenizas de tu imagen, las (SIN COLECCION) por el uso de imágenes relacionadas con lo que desaparece o permanece. La diferencia está en los elementos elegidos: el título de Juan Carlos Martín introduce un río, mientras que Sabas Martin utiliza las cenizas y la imagen como referencias centrales de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410909106"
       ]
     }
   ],

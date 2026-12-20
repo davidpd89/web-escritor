@@ -1,30 +1,33 @@
 {
   "id": "isbn-9791370275105",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El contenido se dirige a estudiantes y profesionales interesados en la ética empresarial, la comunicación corporativa y las relaciones entre los integrantes de una organización. Su orientación formativa se diferencia de los libros de economía centrados en inversiones o finanzas personales.",
+      "texto": "Empresa como comunidad de personas es el eje de esta unidad de José Luis Sánchez Jiménez, con código ADG_A_0648_01. Incluye ética, stakeholders, mapa de implicados y gestión de conflictos entre grupos de interés. También trata globalización, valores empresariales y comunicación interna y externa.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 120 páginas de la edición en tapa blanda permiten utilizar el manual tanto en sesiones de estudio como en consultas profesionales. El soporte impreso facilita el subrayado de conceptos y la incorporación de anotaciones durante el aprendizaje.",
+      "texto": "120 páginas en tapa blanda publica IC Editorial para Empresa como comunidad de personas. La edición en castellano corresponde al código ADG_C_004_5B. Esa tapa blanda es la única presentación registrada.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "titulo",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ADG_A_0648_02. Aplicación de la responsabilidad social corporativa en gestión de recursos humanos. ADG_C_004_5B comparte autor y ámbito empresarial con este manual. José Luis Sánchez Jiménez aborda aquí la ética y las relaciones dentro de las organizaciones, mientras que el otro título se centra en la responsabilidad social aplicada a los recursos humanos.",
+      "texto": "ADG_A_0648_02. Aplicación de la responsabilidad social corporativa en gestión de recursos humanos. ADG_C_004_5B continúa el código ADG_C_004_5B hacia la RSC. ADG_A_0648_01. Empresa como comunidad de personas. ADG_C_004_5B se detiene antes en ética y comunidad de implicados.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -34,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e68fd3078940b59",
-  "origen": "chatgpt-web"
+  "fuente_hash": "23fba1dbcb10fc7d",
+  "origen": "meta-web"
 }

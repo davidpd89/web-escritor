@@ -4,25 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuada para lectores atraídos por el teatro contemporáneo y la creación escénica de Marta Torres y Alexander Merelo. Quien busque una novela extensa o un manual práctico de gran metraje puede echar en falta otro formato narrativo.",
+      "texto": "Interesa a quienes leen o montan dramaturgia contemporánea con conflicto social urbano. Calle Esperanza (VdB Teatro S.XXI) gira en torno a María, una vecina de noventa años que resiste el desahucio de su piso tras la compra del edificio. El texto combina resistencia vecinal, ironía y confrontación directa con los agentes del desalojo.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como pieza teatral breve centrada en la especulación inmobiliaria y la respuesta colectiva. Marta Torres y Alexander Merelo construyen una escena contenida en la que un plan de contingencia altera el guion previsto por el gestor procesal y los antidisturbios.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece únicamente en tapa blanda, con 96 páginas en castellano. Su brevedad favorece una lectura seguida o el repaso de escenas en papel, sin disponer de edición digital ni de audio.",
+      "texto": "De Calle Esperanza (VdB Teatro S.XXI) figura la edición en tapa blanda publicada por Uvedebe. Tiene 96 páginas en castellano y no cuenta con otras encuadernaciones ni formatos digitales listados.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Pero no se lo digas: 148 (VdB Teatro contemporáneo) el sello y el formato de pieza dramática actual, pero Calle Esperanza (VdB Teatro S.XXI) desplaza el conflicto de la intimidad de pareja al choque por la vivienda. Frente a Trilogía de los olores: Un olor viejo, conocido / Pelea entre olores / Olores: 33 (ÓmnibusTeatro), condensa la historia en un único episodio de desahucio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388581106",
+        "isbn-9791387624699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af12411d7ee3399f",
+  "fuente_hash": "c14d8a0c36370167",
   "origen": "gemini-web"
 }

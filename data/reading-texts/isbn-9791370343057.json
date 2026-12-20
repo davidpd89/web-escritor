@@ -4,35 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con el público infantil que busca un libro corto de cartón, y no con lectores adultos ni con quienes esperan una narrativa extensa. Sus 12 páginas publicadas en castellano por Susaeta Ediciones marcan una extensión reducida.",
+      "texto": "El pequeño narval (Acaríciame y verás...) pone a un narval pequeño como protagonista en 12 páginas de cartón. La colección añade el tacto al reconocimiento de ese animal marino concreto. Resulta específico frente a un libro general del mar: aquí el centro es el narval y la caricia en la página.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "autores",
         "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El título El pequeño narval (Acaríciame y verás...) sugiere una interacción táctil vinculada a la caricia y la observación. Su construcción como libro de cartón de 12 páginas acompaña ese uso repetido.",
+      "texto": "Acariciar las páginas mientras se sigue al pequeño narval es el gesto que anuncia Acaríciame y verás.... Las 12 páginas alternan mirar al narval y tocar la superficie que lo acompaña. En la repetición, se puede pedir que se acaricie la página donde aparece el narval antes de nombrarlo.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura como libro de cartón, una opción pensada para resistir el uso físico y el regalo breve. Sus 12 páginas no cuentan con variantes en tapa blanda, Kindle ni audiolibro.",
+      "texto": "12 páginas de cartón en tapa dura forman El pequeño narval (Acaríciame y verás...), de Susaeta Ediciones, con fecha del 2026-04-14. La edición en castellano es la única disponible y conserva el tacto como parte del libro. Sin tapa blanda ni digital, la caricia sobre las páginas del narval define el formato.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi amiga, la sirena (Acaríciame y verás...) comparte colección táctil, con una sirena frente al narval. ¡Cuidado con el dinosaurio! (Acaríciame y verás...) cambia el animal marino por un dinosaurio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343033",
+        "isbn-9791370343040"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a81569abdf32d7f2",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

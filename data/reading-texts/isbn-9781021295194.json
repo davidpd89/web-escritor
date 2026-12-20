@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en España en 1808 y en la figura del Cura Merino. No encaja con quien busque un ensayo breve, porque la obra de Eduardo Zamora Y Caballero alcanza 810 páginas.",
+      "texto": "1808 y El Cura Merino dan título y marco a la novela de Eduardo Zamora Y Caballero, clasificada como Novela histórica. Quien quiere seguir a ese personaje en ese año concreto, en lugar de una historia general del periodo, se enfrenta a un volumen de 810 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 810 páginas piden una lectura larga y un ejemplar que aguante muchas sesiones, más que un libro para una escapada corta.",
+      "texto": "810 páginas en tapa blanda trae El Cura Merino: (españa En 1808)..., de Eduardo Zamora Y Caballero, editado por Legare Street Press el 2023-07-18. En castellano y como único formato disponible, es un volumen muy grueso para una sola novela.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con El Anticuario, de Walter Scott, este título nombra a un protagonista, El Cura Merino, y fecha su marco en 1808. Aquel se anuncia solo como El Anticuario, sin personaje histórico ni año en el título, así que la elección pasa por ese anclaje en 1808.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021176004"
       ]
     }
   ],

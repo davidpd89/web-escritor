@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de Almudena Grandes que prefieren relatos y una edición de bolsillo extensa, de 464 páginas. No encaja con quien busque una sola novela larga o una lectura de pocas páginas.",
+      "texto": "Escalera interior, de Almudena Grandes, forma parte de Biblioteca Almudena Grandes y se clasifica en relatos. Tiene 464 páginas en libro de bolsillo de Maxi-tusquets, una extensión considerable para un volumen de relatos.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda, en libro de bolsillo de Maxi-tusquets y en castellano. Con 464 páginas de relatos de Almudena Grandes, pesa menos para llevarlo a diario y leer a ratos que una edición grande. A cambio, las esquinas y el lomo piden más cuidado si se mete y se saca de la mochila.",
+      "texto": "Maxi-tusquets publica Escalera interior en castellano como libro de bolsillo de 464 páginas. Entre los formatos disponibles figura solo la tapa blanda, sin Kindle ni audiolibro para este volumen de Biblioteca Almudena Grandes.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
         "editorial",
-        "idioma",
+        "edicion",
         "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los aires difíciles (Biblioteca Almudena Grandes), de Almudena Grandes, comparte colección con Escalera interior. Este título se clasifica en relatos; aquel, en el catálogo, aparece como otro volumen de Biblioteca Almudena Grandes.",
+      "evidencias": [
+        "titulo",
         "categorias",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411077804"
       ]
     }
   ],

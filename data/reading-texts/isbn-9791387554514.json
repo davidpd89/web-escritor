@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en las expediciones geográficas, la naturaleza y las relaciones personales condicionadas por su época. Se distancia de las aventuras centradas exclusivamente en la acción, pues concede espacio a la observación científica y a la experiencia matrimonial.",
+      "texto": "Fuerte Vancouver en 1885 abre la novela de Eowyn Ivey, con Sophie Swanson y el coronel Allen Forrester recién casados. Quien busque Alaska septentrional, expedición fluvial y vida doméstica decimonónica encontrará ambos planos.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela histórica de estructura documental que incorpora elementos sobrenaturales a una expedición iniciada en 1885. La narración alterna correspondencia, anotaciones científicas y registros de exploración para mostrar las experiencias de un matrimonio separado por sus circunstancias.",
+      "texto": "Sophie fotografía nidos mientras Allen remonta el río Wolverine; cartas y cuadernos alternan ambas experiencias. Oro, hambre, chamanes y criaturas del bosque irrumpen en el tramo glaciar de Alaska.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 520 páginas y permite consultar físicamente los distintos documentos que componen la narración. Kindle ofrece una alternativa para leer durante desplazamientos y ajustar el tamaño de letra sin cargar con el volumen.",
+      "texto": "520 páginas en tapa blanda de Hoja de Lata, fechadas el 2026-11-02, forman el número 122 de Sensibles a las Letras con cartas, diarios y cuadernos de Sophie Swanson y Allen Forrester. Kindle consta también para la novela de Eowyn Ivey ambientada en Fuerte Vancouver en 1885. No aparecen tapa dura ni audiolibro entre los formatos registrados.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La isla de la mujer dormida (edición limitada) (Campaña | Ahora por menos) sitúa mar, amor y aventuras en el Egeo durante la Guerra Civil española. Eowyn Ivey traslada la aventura a Alaska en 1885, entre Sophie Swanson y Allen Forrester.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466390408"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a4d04c78d2c3c46f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

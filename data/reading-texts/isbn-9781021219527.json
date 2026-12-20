@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y en una visión universal del pasado. Sus 322 páginas pueden no encajar con quien busca novela histórica, lectura juvenil o una síntesis muy breve.",
+      "texto": "Discurso Sobre La Historia Universal, de Jacques-Bénigne Bossuet, trata la historia desde una perspectiva universal. Su planteamiento, anunciado como discurso, lo sitúa entre las obras destinadas a examinar la historia como conjunto, en lugar de limitarse en el título a un país o acontecimiento.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para Discurso Sobre La Historia Universal, de Jacques-Bénigne Bossuet, en la edición de Legare Street Press en castellano. Sus 322 páginas en papel permiten subrayar argumentos, poner pestañas y regresar a pasajes concretos durante una lectura de estudio. No es el formato más ligero para trayectos, pero sí el adecuado si se quiere anotar en los márgenes.",
+      "texto": "Las 322 páginas de Discurso Sobre La Historia Universal forman parte de una edición en tapa blanda de Legare Street Press. El volumen de Jacques-Bénigne Bossuet está publicado en castellano y tiene el ISBN 9781021219527.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Discurso Sobre La Historia Universal tiene una relación directa con Discurso Sobre La Historia Universal (continuación Del De Bossuet), 1: Desde Carlomagno Hasta Nuestros Días, de Josep Maria Quadrado. El segundo título se presenta expresamente como continuación del discurso de Bossuet y delimita su recorrido desde Carlomagno. La obra de Jacques-Bénigne Bossuet constituye el texto al que remite esa continuación.",
+      "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021293275",
+        "isbn-9781021214126"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2241f97658a1359e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con público infantil y joven atraído por el hockey hielo, las entrevistas y el deporte en formación. No es la opción indicada para quien busca ficción narrativa tradicional o un manual técnico exhaustivo.",
+      "texto": "Guille de Haro Gçomez recoge testimonios de deportistas, técnicos españoles y rusos, colegiados internacionales y un ojeador de la NHL. A esas conversaciones suma lo vivido en entrenamientos, campamentos y con la selección de hockey hielo.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El mundo del hockey se ofrece en Tapa blanda con 128 páginas, un volumen ligero para mochilas y consultas rápidas. Al contar con un solo formato en el catálogo, no cubre lectura en e-reader ni escucha en audio.",
+      "texto": "Jot Down Kids publica 128 páginas en tapa blanda. No aparecen Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "World Football Records 2027 (No ficción ilustrados) también trata deporte, pero se anuncia como guía de récords de fútbol. El mundo del hockey reúne entrevistas y experiencias de Guille en el hockey hielo español.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387924102"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7082a5a5ff9512b7",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida fue hace mucho, de Marita Lopera, encaja con quien busca narrativa contemporánea breve en la edición de La Navaja Suiza Editores, de 152 páginas. Esa extensión permite terminarla en pocas sesiones y no exige el compromiso de una novela larga. No encaja igual con quien quiera thriller, fantasía o una historia extensa con muchos frentes abiertos.",
+      "texto": "Marita Lopera titula La vida fue hace mucho su narrativa contemporánea en La Navaja Suiza Editores, publicada el 2024-05-08. Esa mirada hacia un pasado lejano marca el tono que anuncia el título, centrado en una vida ya distante. Quien busca ficción actual en castellano con ese eje temporal tiene ahí su referencia concreta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle, así que la elección depende de si se quiere papel para prestar o lectura en el móvil y en un lector electrónico. Con 152 páginas, la edición en tapa blanda de La Navaja Suiza Editores resulta ligera para llevar. En Kindle se evita cargar el volumen y se puede empezar sin esperar el ejemplar físico.",
+      "texto": "152 páginas tiene el ejemplar en tapa blanda de La Navaja Suiza Editores. Kindle es la segunda opción para La vida fue hace mucho.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El año en que hablamos con el mar, de Andrés Montero, también ordena el relato desde un tiempo recordado. Marita Lopera lo formula como una vida situada hace mucho, sin mar en el título. Cuántas noches son esta noche, de Juan Domingo Aguilar, juega en cambio con noches que se cuentan y se confunden.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410234086",
+        "isbn-9788410234185"
       ]
     }
   ],

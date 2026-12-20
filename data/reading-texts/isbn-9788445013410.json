@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que ya conocen la Tierra Media y quieren leer los relatos que rodean ese mundo, con Tolkien como autor. No encaja con quien busque una novela única y cerrada, porque este volumen recoge relatos y ocupa 536 páginas.",
+      "texto": "El título lo identifica como el quinto volumen de la historia de la Tierra Media, con El camino perdido y otros relatos como contenido anunciado. Quien sigue esa serie debe ubicarlo en ese punto antes de leerlo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 536 páginas se prestan a leer un relato cada vez, volver atrás para consultar un pasaje y dejar el volumen en la estantería junto a los demás de la serie. En Kindle, ese mismo texto se lleva entero en el móvil y permite buscar un nombre o un lugar sin pasar páginas. Si se va a releer por fragmentos, la tapa blanda resulta más cómoda para marcar el punto, mientras que el Kindle gana cuando se viaja con poco equipaje.",
+      "texto": "Tapa blanda y Kindle son las dos presentaciones recogidas para las 536 páginas de Minotauro. La primera corresponde al volumen impreso en castellano y la segunda, a la lectura digital.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos inconclusos Ilustrada por A.Lee, J.Howe,T.Nasmith (revisada) (Biblioteca J. R. R. Tolkien) también reúne relatos, pero anuncia ilustración y revisión. Cartas de Papá Noel (edición de lujo) (Biblioteca J. R. R. Tolkien) se aparta de la Tierra Media citada en el título y pasa a las cartas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788445008911",
+        "isbn-9788445013625"
       ]
     }
   ],

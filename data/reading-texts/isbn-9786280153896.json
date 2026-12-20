@@ -1,28 +1,46 @@
 {
   "id": "isbn-9786280153896",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores adultos interesados en arte y diseño que aceptan un volumen de 244 páginas centrado en Rosalinda de rattenberg. Quien busque una novela de género o un libro infantil no encontrará ese planteamiento aquí.",
+      "texto": "Rosalinda de rattenberg repite el mismo nombre en título y subtítulo en la obra de Sra. Nidia Pilar Koch-Cortes. Se cataloga en arte y diseño, con 244 páginas en castellano. Literaturadianazea-editorial lo publicó el 2024-11-19.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta únicamente en tapa blanda, con 244 páginas, publicado por Literaturadianazea-editorial. Para consultarlo en papel sobre una mesa o llevarlo a una sesión de lectura fuera de casa, la cubierta flexible reduce peso frente a una tapa dura de grosor similar. No aparece edición digital, así que la consulta en móvil o lector electrónico no está entre las opciones.",
+      "texto": "244 páginas en tapa blanda reúne Rosalinda de rattenberg: Rosalinda de rattenberg en Literaturadianazea-editorial. La edición en castellano tiene fecha 2024-11-19. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adela Medrano. Una vida brillando en el cine industrial y la academia comparte el nombre propio de mujer en el título. Rosalinda de rattenberg no añade subtítulo explicativo sobre cine ni academia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466939782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b2676db85d8b50f",
+  "fuente_hash": "48a91fd39d5b369b",
   "origen": "meta-web"
 }

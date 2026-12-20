@@ -1,27 +1,47 @@
 {
   "id": "isbn-9791370631604",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la salud de la boca y en entenderla más allá de los dientes. No encaja con quien busque una novela ni un manual clínico, porque el libro se presenta como divulgación sobre salud.",
+      "texto": "César Rivera sitúa La boca no termina en los dientes: 01 (Salud y Bienestar) en Nutrición y bienestar, y el título lo identifica como el n.º 01. El volumen de 162 páginas se orienta a quienes buscan una aproximación inicial a la salud bucodental.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 162 páginas. Ese formato se maneja con comodidad para una lectura seguida y para consultarlo de vez en cuando sin ocupar mucho espacio.",
+      "texto": "La boca no termina en los dientes: 01 (Salud y Bienestar) se limita a Tapa blanda en el catálogo de Letrame, bajo la mención Tapa blanda · Letrame S.l. Cuenta con 162 páginas en castellano, ISBN 9791370631604 y publicación editorial fechada el 2026-10-08. Al no constar edición digital ni en tapa dura, la compra se circunscribe a ese ejemplar en rústica.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adiós a la inflamación que te envejece: Gana vitalidad, reduce grasa y recupera juventud (Salud y Bienestar), de Dra. Pilar Esteban, coincide en el marco de bienestar general, mientras que César Rivera centra el arranque en la cavidad oral. Alto en mitos: Sobre medicina y alimentación. Derriba las creencias que te impiden tener una vida saludable (Bienestar, salud y vida sana), de Dr. Nico Soto, pone el acento en desmentir ideas previas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408324249",
+        "isbn-9788425367564"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "824f99e3d51e5c62",
-  "origen": "meta-web"
+  "fuente_hash": "6047c86ff1879d34",
+  "origen": "gemini-web"
 }

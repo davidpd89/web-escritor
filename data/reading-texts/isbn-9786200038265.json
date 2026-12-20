@@ -1,28 +1,45 @@
 {
   "id": "isbn-9786200038265",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia el sistema renal y el sistema urinario y necesita un manual de 180 páginas de Ramón Garcia-Herrera. No encaja con quien busca empresa o fiscalidad, porque el tema anunciado es renal y urinario.",
+      "texto": "Ramón Garcia-Herrera dedica Sistema Renal: Sistema Urinario a ese aparato concreto en 180 páginas. Quien estudia el sistema urinario tiene aquí un manual monográfico, no un tratado general de anatomía.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 180 páginas se consultan en papel, se subrayan y se llevan a clase o al estudio. No consta Kindle, así que la consulta en el móvil no está entre los formatos disponibles.",
+      "texto": "Ramón Garcia-Herrera concentra Sistema Renal: Sistema Urinario en 180 páginas en castellano. Editorial Académica Española fechó esa salida el 27 de mayo de 2025 y la encuadernó en tapa blanda. El ISBN 9786200038265 no ampara versión digital ni sonora.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas de la migraña en españa: Del diagnóstico a la acción se ocupa de la migraña y de su diagnóstico. Sistema Renal: Sistema Urinario cambia de órgano y de problema: el riñón y las vías urinarias de Ramón Garcia-Herrera.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412493924"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "108d41015570e80f",
+  "fuente_hash": "946c3b4b47b49b55",
   "origen": "meta-web"
 }

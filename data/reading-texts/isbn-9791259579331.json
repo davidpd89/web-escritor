@@ -1,29 +1,29 @@
 {
   "id": "isbn-9791259579331",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de libro juego criminal donde hay que encontrar el culpable entre miles de sospechosos en nivel experto. No encaja con quien busca una novela negra lineal, porque aquí el formato es de juego con 224 páginas de Magazzini Salani.",
+      "texto": "Martin D. Lambert plantea un reto de deducción de nivel experto para localizar al culpable entre miles de sospechosos. Resulta adecuado para quienes buscan un pasatiempo de observación más exigente que un crucigrama convencional.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 224 páginas se prestan a pasar páginas, anotar sospechosos y compartir en mesa. Al estar solo en Tapa blanda entre los formatos disponibles, es el soporte pensado para el juego.",
+      "texto": "Magazzini Salani publica El asesino no es Mateo (NIVEL EXPERTO). El libro juego criminal del momento. Encuentra el culpable entre miles de sospechosos (FICCIÓN) en tapa blanda con 224 páginas. Solo consta esta encuadernación en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fe8c08d8cfdb68a",
-  "origen": "meta-web"
+  "fuente_hash": "968316c2f5a44484",
+  "origen": "gemini-web"
 }

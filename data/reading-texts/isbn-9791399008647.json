@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Problemas con la autoridad se dirige a lectores de narrativa de terror que disfrutan del formato de relato y de su proximidad a la fantasía. Su planteamiento se aparta de las preferencias de quienes buscan una novela realista o una narración extensa centrada en una única trama.",
+      "texto": "Problemas con la autoridad, de Nadia Bulkin, se orienta a lectores adultos de relatos de terror. El título introduce el conflicto con la autoridad como asunto reconocible, mientras que la clasificación editorial añade elementos de fantasía. La combinación sitúa la obra entre la narrativa breve de terror y lo fantástico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 256 páginas de narrativa breve. La estructura en relatos permite alternar su lectura con otros libros, interrumpirla entre historias y regresar a textos concretos sin necesidad de releer el volumen entero.",
+      "texto": "Problemas con la autoridad cuenta con 256 páginas en tapa blanda. La biblioteca de Carfax publica esta edición de Nadia Bulkin en castellano, con fecha editorial de mayo de 2026. El volumen corresponde al ISBN 9791399008647 y reúne la obra en esa encuadernación.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La atadura de muerte y otros cuentos, de Katharine Tynan, comparte con Problemas con la autoridad el interés por la narrativa breve vinculada a asuntos inquietantes. La diferencia está en el motivo anunciado: Katharine Tynan presenta expresamente cuentos relacionados con la muerte, mientras que Nadia Bulkin sitúa el conflicto con la autoridad en primer plano y combina terror con elementos fantásticos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399008616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "594a371eff5fbb10",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

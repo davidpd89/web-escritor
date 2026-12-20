@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stan Lee: Una vida entre viñetas encaja con lectores interesados en las biografías de figuras vinculadas al mundo del cómic. Su planteamiento biográfico se aleja de lo que busca quien prefiere leer historietas de ficción o aprender técnicas de dibujo.",
+      "texto": "La trayectoria de Stan Lee en el mundo del cómic es el centro de Stan Lee: Una vida entre viñetas, de José Joaquín Rodríguez. Su enfoque biográfico se dirige a lectores adultos interesados en conocer la vida de una figura vinculada a la creación de historietas y al ámbito artístico de las viñetas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Stan Lee: Una vida entre viñetas resulta adecuada para conservar el volumen en una biblioteca dedicada al cómic. Sus 256 páginas permiten repartir la lectura en varias sesiones, mientras que la encuadernación favorece su conservación.",
+      "texto": "Las 256 páginas de Stan Lee: Una vida entre viñetas se presentan en tapa dura. Plan B Publicaciones publica esta edición en castellano, identificada con el ISBN 9791388441080, correspondiente a la obra biográfica de José Joaquín Rodríguez.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pack - grandes maestros del cómic comparte con Stan Lee: Una vida entre viñetas el interés por las trayectorias de figuras destacadas del cómic. La obra vinculada a Hugo Pratt y Milo Manara reúne referencias a dos creadores, mientras que José Joaquín Rodríguez concentra su libro en la vida de Stan Lee.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388441301"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2ed1356b00a16db2",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo lo que sé del amor me lo has enseñado tú, de Bea Ramírez, encaja con quien busca Romance en formato largo. Con sus 396 páginas pide lector con tiempo para una historia centrada en lo afectivo; no encaja con quien evita el romance como eje.",
+      "texto": "Todo lo que sé del amor me lo has enseñado tú plantea el amor como aprendizaje en una novela de romance de Bea Ramírez. Editorial Letra Minúscula la publica con 396 páginas, extensión amplia para seguir esa relación sin cambiar de volumen.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "autores",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 396 páginas de Todo lo que sé del amor me lo has enseñado tú se llevan como libro único de 2026-11-16. En Kindle ocupa un solo archivo y se lee entero en el móvil, sin añadir volumen.",
+      "texto": "Editorial Letra Minúscula ofrece tapa blanda y Kindle para las 396 páginas de Bea Ramírez. La elección queda entre el ejemplar impreso y la lectura digital de la misma obra.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "fecha_publicacion"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No siempre llueve en París, de Isabel Plantinet, comparte el terreno sentimental y sitúa París en su título. Casi Perdidos (Serie Estaciones), de Virginia Kim, se anuncia como parte de una serie, rasgo que no consta en Todo lo que sé del amor me lo has enseñado tú.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410908185",
+        "isbn-9788409927340"
       ]
     }
   ],

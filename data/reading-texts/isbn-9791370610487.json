@@ -1,33 +1,43 @@
 {
   "id": "isbn-9791370610487",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga cómo se interviene un buque y se practica su registro dentro de la causa penal con garantías constitucionales; no encaja con quien busca divulgación general o relato marítimo. Con 184 páginas en tapa blanda de Aranzadi, se orienta a consulta profesional y a estudio continuado.",
+      "texto": "Javier Blanco Vargas se ocupa de cuándo se puede abordar y registrar un buque dentro de un procedimiento penal. Lo contrasta con el Derecho del Mar, las normas españolas y las garantías constitucionales.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, edición de Aranzadi en castellano, con 184 páginas. Por su extensión contenida resulta manejable para consulta rápida en despacho y para llevar en cartera de trabajo, con margen para notas sobre Derecho del Mar y garantías. Al no tener edición Kindle, no ofrece versión para móvil ni búsqueda electrónica.",
+      "texto": "184 páginas componen el estudio de Javier Blanco Vargas sobre abordaje y registro de buques. Aranzadi lo publica en castellano únicamente en tapa blanda, sin otra versión disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
+        "autores",
         "titulo",
-        "formato_edicion",
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las Ultrafalsificaciones: retos probatorios (Monografía) trata la autenticidad de la prueba audiovisual. El abordaje y registro de buques en el proceso penal (Monografía) se sitúa en el Derecho del Mar y en garantías constitucionales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370610326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4ed70d1224030b5",
+  "fuente_hash": "68ef5fcc0ded0d3c",
   "origen": "meta-web"
 }

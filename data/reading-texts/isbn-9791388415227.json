@@ -4,30 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las relaciones humanas, los conflictos cotidianos y la comprensión de realidades ajenas. Se aleja de las preferencias de quienes buscan aventuras extraordinarias o una trama centrada exclusivamente en la acción.",
+      "texto": "Cuatro historias de personas corrientes, entrelazadas por la lluvia, forman la propuesta de Miguel Domínguez Palomares. Quien busca escenarios cotidianos conectados por un mismo elemento tiene aquí esa estructura.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura coral construida alrededor de cuatro historias conectadas mediante la lluvia. Las experiencias de sus personajes permiten observar situaciones ordinarias desde perspectivas diferentes, con la empatía como elemento común.",
+      "texto": "Miguel Domínguez Palomares cruza cuatro escenarios bajo una misma lluvia en Un viernes cualquiera. Cada historia acerca a personas corrientes y pide mirar su realidad desde la empatía, en 112 páginas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 112 páginas en un volumen de extensión reducida. Su encuadernación favorece la conservación del ejemplar y resulta adecuada para quienes desean incorporarlo a su biblioteca personal o regalarlo.",
+      "texto": "112 páginas en tapa dura forman la edición de Serendipia Editorial de Un viernes cualquiera. Es una edición en castellano de Miguel Domínguez Palomares, fechada el 2026-11-12.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contigo bajo la lluvia, 5 (Seinen - Contigo bajo la lluvia) comparte la lluvia en el título, pero es el volumen 5 de una serie. Un viernes cualquiera, en cambio, entrelaza cuatro historias de personas corrientes en un solo libro de 112 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791043304194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "306428d0b595e6e0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

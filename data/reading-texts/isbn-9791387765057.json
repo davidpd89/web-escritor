@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La trayectoria de Rosa Castellot sitúa este libro entre las lecturas biográficas relacionadas con el arte y el dibujo. Carmen Felvar firma una obra de 120 páginas que encaja con el interés por las vidas vinculadas a la creación artística, pero no con quien busca una novela de ficción o un manual práctico de dibujo.",
+      "texto": "Carmen Felvar escribe Rosa Castellot. Una vida dibujando la sombra y la luz (Arte e Historia). El subtítulo Una vida dibujando la sombra y la luz marca una biografía ligada al dibujo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 120 páginas se presentan en tapa blanda, en una edición de Ediciones Emilianenses. Es un volumen físico de extensión breve que permite consultar y retomar la lectura sin afrontar un libro largo. El formato resulta práctico para transportarlo y conservarlo en una biblioteca dedicada al arte o las biografías.",
+      "texto": "Rosa Castellot. Una vida dibujando la sombra y la luz (Arte e Historia), de Carmen Felvar, aparece en Ediciones Emilianenses en tapa blanda y en castellano. Son 120 páginas para esta obra de Biografías y memorias y Arte y diseño, una extensión breve para una vida dibujando la sombra y la luz. La fecha editorial es 2026-03-05.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vida y mundos creativos. Mariano Fortuny y Madrazo: 3 (Papeles para la historia) también une una vida y mundos creativos. Rosa Castellot. Una vida dibujando la sombra y la luz (Arte e Historia) se separa por la persona biografiada y por la colección Arte e Historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387753849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a1eed9c85a918fbe",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

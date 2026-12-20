@@ -1,32 +1,42 @@
 {
   "id": "isbn-9791370119102",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita en castellano una guía de bolsillo sobre trabajadores inmigrantes en España firmada por Ricardo López Mosteiro, con orientación práctica para empresas y personas trabajadoras. No encaja con quien busque ficción o divulgación general, porque es un manual de 202 páginas incluido por la editorial en derecho.",
+      "texto": "Empresas y personas trabajadoras son los dos destinatarios nombrados en Trabajadores inmigrantes en España: guía práctica para empresas y personas trabajadoras (biblioteca juridica de bolsillo). Ricardo López Mosteiro lo plantea como guía práctica, no como tratado general de Derecho.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Trabajadores inmigrantes en España: guía práctica para empresas y personas trabajadoras (biblioteca juridica de bolsillo) presenta 202 páginas en edición de Colex pensada para consulta rápida. Al estar disponible solo en tapa blanda, ese formato concentra la lectura, el subrayado y el transporte en formato bolsillo.",
+      "texto": "Colex lo edita en tapa blanda dentro de biblioteca juridica de bolsillo, con 202 páginas. Esa es la única presentación recogida para el título de Ricardo López Mosteiro.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acoso en el trabajo: Guía práctica para trabajadores, mandos y empresas: reconocerlo, prevenirlo y actuar. Laboral, sexual, por razón de sexo y LGTBI. Con 50 casos y sentencias, test y protocolos también se dirige a empresas y trabajadores, pero centra el problema en el acoso. La guía de Ricardo López Mosteiro, en cambio, se limita a trabajadores inmigrantes en España.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399320732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ce39a902b643b0c",
+  "fuente_hash": "4e963ace678d752c",
   "origen": "meta-web"
 }

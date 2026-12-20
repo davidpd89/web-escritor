@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El poemario de Gerardo Martín Rodríguez encaja con lectores interesados en la relación entre creación poética y patrimonio azucarero. Su planteamiento temático resulta menos afín a quienes buscan una novela o una exposición histórica convencional sobre la industria del azúcar.",
+      "texto": "«La sangre dulce» y otros poemas reúne la poesía premiada de Gerardo Martín Rodríguez sobre patrimonio azucarero. El I premio de poesía sobre patrimonio azucarero «Memoria de la caña» enmarca el conjunto. Quien busca poemas vinculados a la caña y a ese patrimonio encuentra ahí el tema declarado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 112 páginas de poesía en castellano. Su extensión permite alternar la lectura de poemas individuales con sesiones más prolongadas, además de facilitar el transporte del volumen y la anotación de versos.",
+      "texto": "112 páginas en tapa blanda publica Puerta Granada en castellano. «La sangre dulce» y otros poemas, de Gerardo Martín Rodríguez, se ofrece en ese poemario impreso. Es el único formato registrado para el libro premiado en Memoria de la caña.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En tus pies llevas la sal, de Nino Pérez Calero, usa la sal como imagen titular frente al azúcar de «La sangre dulce». Al silencio de la noche: Y otros poemas se anuncia como poemas sueltos, sin premio sobre patrimonio azucarero.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399305340",
+        "isbn-9781300719113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "48e6e0be12435c24",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

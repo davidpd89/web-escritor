@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía breve en castellano y busca voces actuales en 101 páginas. No encaja con quien busca novela o ensayo extenso, porque Agonía Desmedida de Masako Satake Torena es poesía editada por La Portela Editorial.",
+      "texto": "Agonía Desmedida reúne poesía de Masako Satake Torena en 101 páginas, una extensión de poemario y no de novela. Quien lea poesía en castellano y busque un libro breve para leer por piezas sueltas tiene aquí ese formato de lectura. La editorial lo incluye expresamente en poesía.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 101 páginas funcionan como libro de mesilla y de regalo y aguantan bien la relectura. En Kindle se lleva entero en el móvil y permite buscar versos, con los formatos disponibles en Tapa blanda y Kindle.",
+      "texto": "101 páginas en tapa blanda forman la edición de La Portela Editorial. También existe Kindle para Agonía Desmedida.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "BODEGÓN de Versos, de Ana´D Mejía-Dangond, pone un bodegón al frente de sus versos. Agonía Desmedida, de Masako Satake Torena, pone en cambio la agonía como palabra central y la califica de desmedida. Ambos se anuncian desde una imagen breve, pero una es pictórica y la otra nombra un estado extremo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781387071920"
       ]
     }
   ],

@@ -4,34 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la historia medieval vasca y los enfrentamientos entre bandos. Su delimitación geográfica y temporal responde menos a quienes buscan una introducción general a la Edad Media o una recreación novelada del periodo.",
+      "texto": "La Lucha de Bandos en el País Vasco medieval resulta adecuada para lectores de historia medieval interesados en conflictos locales y dinámicas de poder. Quienes prefieran divulgación generalista de largo aliento o ficción histórica encontrarán un estudio conciso de 104 páginas.",
       "evidencias": [
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El tema central es la conflictividad entre bandos en el territorio vasco durante la Edad Media. La obra adopta el formato de ensayo histórico colectivo y cuenta con la participación de varios autores.",
+      "texto": "El volumen examina los enfrentamientos banderizos en el País Vasco medieval desde una perspectiva histórica y ensayística. Siete autores firman esta aproximación editada en castellano por la Universidad del País Vasco.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 104 páginas, una extensión que facilita su transporte y la consulta durante sesiones breves de estudio. El soporte impreso permite incorporar anotaciones personales junto al texto.",
+      "texto": "Tapa blanda · Universidad del País Vasco identifica la edición disponible, fechada el 2026-10-20 con 104 páginas. El registro corresponde al ISBN 9788413198286 en castellano y no incorpora alternativas en tapa dura ni soporte electrónico.",
       "evidencias": [
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "isbn13",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Lucha de Bandos en el País Vasco medieval comparte foco en los linajes con En tiempo de ruidos e bandos. Nuevos textos para el estudio de los linajes vizca: 8 (Inéditos de Historia), de José Antonio Munita Loinaz. Frente a El «Fuero de Ayala»: Edición crítica y estudio del texto foral de 1373, el «Aumento» de 1469 y la «Proscripción» de 1487 (Estudios históricos La Olmeda), de M.ª Consuelo Villacorta Macho, ofrece una síntesis de 104 páginas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788498609516",
+        "isbn-9788419823069"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "de1500d617bba8ac",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

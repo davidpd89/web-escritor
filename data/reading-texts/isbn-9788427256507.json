@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que empiezan a aprender a contar y disfrutan con las criaturas fantásticas y sus travesuras. Su planteamiento combina el entretenimiento con la iniciación numérica, por lo que encaja menos con quienes buscan ejercicios matemáticos avanzados.",
+      "texto": "Contando criaturas y sus travesuras: Aprende a contar monstruosamente bien, de Dee Leone, se presenta en Serres como álbum para contar. Sus 24 páginas y las criaturas del título marcan una lectura infantil breve, centrada en números y travesuras. No es una historia larga por capítulos, sino ese ejercicio de conteo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura aporta resistencia a un libro infantil de 24 páginas pensado para acercarse al aprendizaje de los números. La encuadernación rígida favorece su conservación durante las lecturas compartidas y las consultas repetidas.",
+      "texto": "Molino lo publica en tapa dura dentro de Serres. Sus 24 páginas corresponden a ese álbum impreso, único formato recogido.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vera Vamp 1 - Amigas con colmillos (Peques), de Mónica Cencerrado, presenta a Vera Vamp entre amigas con colmillos. Contando criaturas y sus travesuras, de Dee Leone, cambia ese grupo de personajes por criaturas para contar. La diferencia está entre seguir a Vera Vamp y practicar el conteo monstruoso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427255920"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2874c4de99483012",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788426741646",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en comprender las altas capacidades desde una perspectiva psicológica, incluidas familias y personas interesadas en la educación. Su temática específica encaja menos con quienes buscan una introducción general a la psicología o actividades recreativas de entrenamiento mental.",
+      "texto": "Las Altas Capacidades (SENTILIBROS), de Esther Secanilla, está orientado a lectores adultos interesados en comprender las altas capacidades desde la psicología. El tema se centra en esta característica cognitiva y el libro forma parte de SENTILIBROS, colección que también incluye obras sobre experiencias psicológicas como el duelo infantil.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta 184 páginas en castellano, una extensión que permite distribuir la lectura en sesiones de estudio. El ejemplar físico facilita señalar conceptos relacionados con las altas capacidades, incorporar anotaciones personales y recuperar pasajes durante consultas posteriores.",
+      "texto": "Marcombo publica Las Altas Capacidades (SENTILIBROS) en tapa blanda, con 184 páginas en castellano. Esta edición de Esther Secanilla, fechada el 22 de octubre de 2026, presenta el contenido en un volumen de la colección SENTILIBROS.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nadie me lo había dicho: Altas capacidades: crecer, vivir y envejecer sin sufrir., de Sr Alberto Cano Ángel, comparte con Las Altas Capacidades (SENTILIBROS) el estudio de las altas capacidades. El primero identifica expresamente las etapas de crecimiento, vida adulta y envejecimiento; Esther Secanilla presenta el tema desde una denominación general, dentro de SENTILIBROS.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409954629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d10840af882d1c8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "89ce0a2887a73c46",
+  "origen": "copilot-web"
 }

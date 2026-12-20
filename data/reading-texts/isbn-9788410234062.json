@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca relatos de William. H. Gass reunidos en un volumen de 360 páginas. No es una novela única, porque el título anuncia una sonata y otros relatos.",
+      "texto": "William. H. Gass reúne en Sonata cartesiana y otros relatos varias piezas en un volumen de 360 páginas. Quien busca una sola novela continua encontrará aquí una estructura de relatos.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, edición de La Navaja Suiza Editores. Con 360 páginas de relatos, la cubierta flexible facilita abrirlo por una pieza, marcarla y llevarlo fuera de casa sin un tomo rígido. No consta Kindle, así que quien lea relatos en el móvil no tiene esa alternativa aquí.",
+      "texto": "La Navaja Suiza Editores publica los 360 páginas en tapa blanda. Sonata cartesiana y otros relatos no figura en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos del vacío, de Andrés Riquelme Peña, comparte la forma breve con Sonata cartesiana y otros relatos. El último de la estirpe (Andanzas), de Fleur Jaeggy, ofrece otro contraste de autoría frente a William. H. Gass.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116789",
+        "isbn-9788411078085"
       ]
     }
   ],

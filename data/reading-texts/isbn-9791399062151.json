@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca biografías y memorias y relatos de viajes en primera persona de Francisco José Borrego Bajo. Con 118 páginas, Alcancé a vivir siglos: 11 (Las musarañas) no es una guía turística ni un ensayo académico, sino un testimonio breve en tapa blanda.",
+      "texto": "Francisco José Borrego Bajo firma Alcancé a vivir siglos: 11 (Las musarañas). Quien busque biografías y memorias, también vinculadas al ensayo por la editorial, tiene esa combinación señalada.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible únicamente en tapa blanda, con 118 páginas en edición de Ediciones de Aquí publicada el 2026-10-19 en castellano. Ese formato de Alcancé a vivir siglos: 11 (Las musarañas) de Francisco José Borrego Bajo cabe en la mochila y permite subrayar y prestar. Al no figurar Kindle ni audiolibro entre los formatos disponibles, la lectura es solo en papel.",
+      "texto": "Alcancé a vivir siglos: 11 (Las musarañas), de Francisco José Borrego Bajo, consta en tapa blanda con Ediciones de Aquí. Son 118 páginas en castellano, con fecha editorial del 19 de octubre de 2026, sin otro formato disponible.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memorias de un viajero peruano: 304 (Viajes), de Pedro Paz Soldán, explicita viaje y origen peruano en el título. Alcancé a vivir siglos: 11 (Las musarañas) pone el acento en los siglos vividos, sin nombrar un destino.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788498164626"
       ]
     }
   ],

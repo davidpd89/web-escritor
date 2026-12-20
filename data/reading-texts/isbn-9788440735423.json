@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Isla de Coral (Relatos de aventuras marítimas) se orienta a lectores jóvenes interesados en la ficción de temática marinera. Su extensión de 256 páginas encaja con quienes buscan una lectura de aventuras de recorrido amplio, frente a quienes prefieren historias breves o conflictos exclusivamente cotidianos.",
+      "texto": "Robert Michael Ballantyne presenta relatos de aventuras marítimas en La Isla de Coral (Relatos de aventuras marítimas). Su clasificación juvenil orienta la lectura hacia ese público.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura contiene 256 páginas en castellano y ofrece una cubierta resistente para conservar el ejemplar tras sucesivas lecturas. Es una encuadernación adecuada para regalar o incorporar a una biblioteca juvenil, especialmente cuando se prioriza la protección del libro frente a la ligereza.",
+      "texto": "256 páginas y encuadernación rígida definen el ejemplar de Robert Michael Ballantyne publicado por Club Internacional del Libro, Marketing Directo. No consta una alternativa en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conan: Las Crónicas Nemedias I: Nacerá una bruja y otros relatos también agrupa relatos, de Robert Ervin Howard. La Isla de Coral (Relatos de aventuras marítimas) se distingue por el ámbito marítimo que anuncia su subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418878022"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "228493a0686cbbbd",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

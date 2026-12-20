@@ -4,21 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que se acercan a un libro breve de 32 páginas titulado Sentir lo invisible, de Alizia Sermol e Irune Vallejo. Quien busque una historia larga por capítulos o un libro de actividades encontrará una propuesta mucho más corta.",
+      "texto": "Alizia Sermol e Irune Vallejo firman Sentir lo invisible, una lectura breve de 32 páginas publicada por Excellence Editorial. Su título pone el acento en percibir aquello que no se ve.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en Tapa dura, adecuada para manejar repetidamente un libro infantil de 32 páginas. La cubierta rígida también facilita guardarlo en una estantería y regalarlo sin que se doble con facilidad.",
+      "texto": "32 páginas en tapa dura y en castellano forman Sentir lo invisible, de Alizia Sermol e Irune Vallejo, con ISBN 9791399280234. Excellence Editorial fija su fecha editorial en 2027-01-01 y no recoge tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "isbn13",
+        "editorial",
+        "fecha_publicacion"
       ]
     }
   ],

@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El espionaje en el Madrid de los años cuarenta, junto con una búsqueda amorosa, define el público de La librería del callejón: Un pintor en busca de su amada, un viejo librero republicano y una trama de espionaje en el Madrid de los años cuarenta (NOVELA HISTÓRICA). Sus 732 páginas encajan con lectores adultos de ficción histórica extensa, pero no con quienes prefieren novelas breves o historias desligadas de un contexto político.",
+      "texto": "El Madrid de los años cuarenta es el escenario de esta novela histórica de Manuel Hurtado Marjalizo, que combina espionaje, búsqueda amorosa y memoria política. La historia reúne a un pintor que busca a su amada y a un viejo librero republicano, con una trama que entrelaza conflictos personales y políticos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 732 páginas de La librería del callejón: Un pintor en busca de su amada, un viejo librero republicano y una trama de espionaje en el Madrid de los años cuarenta (NOVELA HISTÓRICA) se presentan en tapa blanda. La extensión hace de esta edición de La Esfera de los Libros una lectura larga en papel, más apropiada para sesiones en casa que para llevar un volumen ligero en desplazamientos.",
+      "texto": "Las 732 páginas de La librería del callejón se presentan en una edición de tapa blanda publicada por La Esfera de los Libros. El volumen está escrito en castellano, lleva el ISBN 9788410943551 y tiene como fecha de publicación editorial el 2026-07-08.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pintor de los muertos, de Antonio Puente Mayor, comparte con La librería del callejón la presencia de un pintor en el planteamiento. La diferencia está en que Manuel Hurtado Marjalizo sitúa su historia en el Madrid de los años cuarenta e incorpora a un librero republicano y una trama de espionaje.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491897026"
       ]
     }
   ],

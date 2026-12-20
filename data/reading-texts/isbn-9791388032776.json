@@ -4,32 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en las aventuras fantásticas, los personajes inconformistas y las historias contadas mediante ilustraciones. Se aparta de la fantasía centrada en sistemas de magia, pues su conflicto nace de una protesta familiar y de la voluntad de vivir con independencia.",
+      "texto": "El Barón Rampante: 5, de Sara Colaone, adapta a novela gráfica una historia de Italo Calvino protagonizada por Cosimo Piovasco di Rondò, un muchacho de doce años. Su decisión de permanecer en los árboles desencadena aventuras con bandidos, piratas y personajes históricos. La combinación de ilustraciones, fantasía y rebeldía juvenil determina el tipo de lectura.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una adaptación a novela gráfica que combina aventuras fantásticas con una reflexión sobre la libertad individual. La decisión de Cosimo Piovasco di Rondò de vivir entre los árboles sirve para explorar las convenciones familiares y las transformaciones sociales de la Ilustración.",
+      "texto": "La negativa de Cosimo Piovasco di Rondò a regresar al suelo organiza las aventuras de El Barón Rampante: 5. Sara Colaone traslada a imágenes el relato de Italo Calvino, situado en Liguria durante la Ilustración. Desde los árboles del bosque de Ombrosa, el protagonista conoce a Gian dei Brughi, se relaciona con Viola y participa en acontecimientos vinculados a Napoleón.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 144 páginas de esta adaptación ilustrada durante su conservación y relectura. La edición Kindle permite llevar la novela gráfica en un dispositivo electrónico, aunque el tamaño de la pantalla condiciona la visualización de los dibujos y sus detalles.",
+      "texto": "El Barón Rampante: 5 cuenta con tapa dura y Kindle. Ediciones Siruela publica la adaptación ilustrada de Sara Colaone en castellano, con 144 páginas e ISBN 9791388032776. La tapa dura corresponde a la edición impresa de esta novela gráfica y Kindle ofrece su alternativa digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De campesino cuarentón a espadachín legendario, 3 (Shônen - Beryl), de Kazuki Satô, y El Barón Rampante: 5, de Sara Colaone, presentan protagonistas identificados por una condición personal que determina sus aventuras. El primero sitúa esa transformación en el paso de campesino a espadachín; el segundo sigue a Cosimo Piovasco di Rondò, un joven noble que decide vivir sobre los árboles de Ombrosa. El título de cada obra incorpora una numeración propia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791043306846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "585fda13c698ccc3",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

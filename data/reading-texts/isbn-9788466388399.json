@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sus 184 páginas encajan con lectores que buscan una novela de misterio de extensión contenida o desean continuar leyendo a Georges Simenon. Resulta menos apropiada para quienes prefieren narraciones extensas de otros géneros o buscan una lectura ajena al misterio.",
+      "texto": "Georges Simenon presenta a Maigret en Maigret se divierte (Las novelas de Maigret) (Best Seller | Ficción). La serie Las novelas de Maigret es la referencia para quien sigue a ese personaje.",
       "evidencias": [
-        "numero_paginas",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda tiene 184 páginas, una extensión manejable para llevar el libro en una bolsa pequeña. Su presentación favorece la lectura durante desplazamientos y permite guardarlo sin ocupar demasiado espacio.",
+      "texto": "Misterio y narrativa contemporánea enmarcan a Maigret en Penguin Bolsillo, en libro de bolsillo de 184 páginas. Georges Simenon también está en Kindle para este título, identificado con ISBN 9788466388399 y fecha 2026-06-11. El audiolibro, en cambio, no figura entre los formatos disponibles.",
       "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "editorial",
         "edicion",
+        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Maigret y el ladrón perezoso (Las novelas de Maigret) (Best Seller | Ficción) y Maigret y el vagabundo (Las novelas de Maigret) (Best Seller | Ficción) pertenecen a la misma colección de Georges Simenon. Comparten autor y personaje central, aunque sus títulos apuntan a situaciones y figuras diferentes dentro del mismo universo narrativo.",
+      "texto": "Maigret y el vagabundo (Las novelas de Maigret) (Best Seller | Ficción), de Georges Simenon, comparte serie y personaje con Maigret se divierte (Las novelas de Maigret) (Best Seller | Ficción). Cambia el foco del título: el vagabundo frente a la diversión de Maigret.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466388429",
         "isbn-9788466388443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5728b3a47db3fa83",
-  "origen": "chatgpt-web"
+  "fuente_hash": "65d2b1da93115a94",
+  "origen": "meta-web"
 }

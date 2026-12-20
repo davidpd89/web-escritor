@@ -4,26 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de Aventuras e Infantil y juvenil que leen cuentos breves de 36 páginas. Tamara Barinaga presenta a Diego Calambre, así que no encaja con quien busca una novela juvenil larga o un libro de cocina para adultos, pese a la referencia a la comida en el título.",
+      "texto": "Tamara Barinaga convierte la falta de hambre de Diego Calambre en el asunto del título, dentro de El equilibrio de Morfeo. Babidi-bú lo incluye en infantil y lo deja en 36 páginas. Su lector es un niño ante un cuento breve sobre Diego Calambre y la comida que no pide.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa dura, práctica para un cuento infantil de 36 páginas que se manipula y se relee. Al ser el único formato de los formatos disponibles, queda como ejemplar en papel para casa o regalo.",
+      "texto": "Babidi-bú edita Diego Calambre nunca tiene hambre: 0 (El equilibrio de Morfeo) en tapa dura, con 36 páginas en castellano. Entre los formatos disponibles no hay tapa blanda ni Kindle. Queda, por tanto, ese álbum en tapa dura identificado por El equilibrio de Morfeo.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b66bf9040a75e6b2",
+  "fuente_hash": "d30f2830f0407880",
   "origen": "meta-web"
 }

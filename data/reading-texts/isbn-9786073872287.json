@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a lectores interesados en novelas que combinan historia, relaciones sentimentales y cuestiones familiares. Sus 504 páginas responden a la búsqueda de una lectura extensa, más que a la de un relato breve o una obra dedicada exclusivamente a explicar acontecimientos históricos.",
+      "texto": "Secretos de sangre / Blood Secrets, de Viviana Rivero, combina la novela histórica con el romance. Su título introduce los secretos vinculados a la sangre como elemento narrativo y utiliza una denominación bilingüe. La descripción editorial también relaciona la obra con las cuestiones familiares.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una novela de 504 páginas escrita en castellano. Su extensión favorece una lectura distribuida en varias jornadas, con la posibilidad de utilizar marcadores para retomar los pasajes históricos, sentimentales o familiares que interesen al lector. La cubierta flexible facilita su transporte, aunque el volumen requiere más espacio que una novela breve.",
+      "texto": "Secretos de sangre / Blood Secrets reúne 504 páginas en tapa blanda. Penguin Random House Grupo Editorial publica esta edición en castellano. El volumen de Viviana Rivero corresponde al ISBN 9786073872287.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las siete hermanas (Las Siete Hermanas 1) (edición especial con cantos pintados): La historia de Maia (Campaña | Edición con cantos tintados), de Lucinda Riley, comparte con Secretos de sangre / Blood Secrets el interés por las historias vinculadas a la familia. La diferencia está en su presentación: Las siete hermanas identifica a Maia y una serie numerada, mientras que Secretos de sangre introduce los secretos de sangre como referencia principal y combina romance con novela histórica.",
+      "evidencias": [
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466381178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dbfb0d646ab73d99",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

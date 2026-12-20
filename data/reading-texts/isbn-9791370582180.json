@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de cómic que disfrutan de las aventuras combinadas con el humor. Esa mezcla de géneros encaja menos con quienes buscan una narración exclusivamente dramática o prefieren la novela escrita en prosa.",
+      "texto": "Masacre, al servicio de Krakoa, centra el interés de quien sigue a Deadpool dentro del Universo Marvel. Alyssa Wong firma un volumen que reúne Deadpool 1-10 y material de New Mutants 30.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Deadpool 1-10 estructura la lectura principal, acompañada por material de New Mutants 30. El conflicto gira en torno a Masacre y su intento de acreditarse como mercenario importante.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 304 páginas de cómic en castellano. La encuadernación rígida favorece la conservación de un volumen de esta extensión, especialmente cuando se destina a una colección personal, a relecturas o a un regalo.",
+      "texto": "Panini Marvel publica Masacre: al servicio de krakoa (marvel now! deluxe) en tapa dura. Son 304 páginas que recogen Deadpool 1-10 y material de New Mutants 30.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Marvel premiere. destino de x 03: preludio al dia del juicio la participación de Javier Pina en su autoría. Ambos volúmenes ofrecen propuestas gráficas con distintos equipos creativos, mientras que Masacre: al servicio de krakoa (marvel now! deluxe) combina expresamente aventuras y humor.",
+      "texto": "Marvel premiere. Destino de x 03: preludio al dia del juicio comparte el entorno mutante y reúne X-Men 10-12. Frente a ese preludio coral, Masacre: al servicio de krakoa (marvel now! deluxe) se concentra en Deadpool 1-10.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83c49d99f87cf5d5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a8d0f59be9cbecfa",
+  "origen": "meta-web"
 }

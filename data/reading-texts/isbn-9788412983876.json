@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Almería legendaria: 2 (Colección Hércules), de Diego Fernández López, se sitúa en el ámbito de la historia y cuenta con 126 páginas. Encaja con lectores interesados en publicaciones históricas vinculadas a Almería; no responde a la búsqueda de una novela de ficción contemporánea o de una obra histórica especialmente extensa.",
+      "texto": "Las leyendas vinculadas a Almería son el asunto de Almería legendaria: 2 (Colección Hércules), de Diego Fernández López. La obra pertenece al ámbito de la historia y centra su atención en un territorio concreto. El título la identifica como el n.º 2 de Colección Hércules.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 126 páginas, Almería legendaria: 2 (Colección Hércules) tiene una extensión breve y se publica en tapa blanda. La edición de La Playa de los Libros permite manejar y consultar el volumen en papel, una opción práctica para una lectura histórica que también puede conservarse como referencia física.",
+      "texto": "Almería legendaria: 2 (Colección Hércules) se publica en tapa blanda, con 126 páginas en castellano. La Playa de los Libros firma esta edición, fechada el 2026-01-30. El volumen corresponde al ISBN 9788412983876 y se presenta con encuadernación de tapa blanda.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "editorial",
-        "edicion",
-        "categorias"
+        "fecha_publicacion",
+        "isbn13",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baria III. Los inicios de la Edad del Hierro en el Sureste de Iberia: La excavación arqueológica de Cortijo Riquelme-La Huertecica en la cuenca baja ... Gallardos, Almería): 344 (Fuera de colección) comparte con Almería legendaria: 2 (Colección Hércules) su vinculación territorial con Almería. La diferencia está en el enfoque: el primero anuncia una investigación arqueológica sobre la Edad del Hierro, mientras que Diego Fernández López se centra en la dimensión legendaria de Almería.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413514147"
       ]
     }
   ],

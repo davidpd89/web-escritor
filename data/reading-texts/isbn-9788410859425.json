@@ -1,32 +1,45 @@
 {
   "id": "isbn-9788410859425",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja el derecho y quiere una monografía sobre la Unión Europea. No encaja con quien busca una introducción divulgativa a la Unión Europea ni con quien no necesita el tratamiento jurídico de la materia.",
+      "texto": "Unión Europea (Monografías), de Luis Martin Rebollo, se centra en el estudio jurídico de la Unión Europea. Su planteamiento corresponde a una monografía especializada, dirigida a quienes estudian o trabajan con el Derecho de la Unión Europea, con una extensión de 400 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Aranzadi en castellano, un formato que facilita llevar la monografía de Luis Martin Rebollo y consultarla durante el estudio. Sus 400 páginas dan para un tratamiento extenso de la Unión Europea, con margen para anotar y subrayar sin el peso de la tapa dura. Quien la quiera como volumen de consulta permanente en la estantería puede echar en falta una encuadernación más rígida.",
+      "texto": "Aranzadi publica Unión Europea (Monografías) en tapa blanda, con 400 páginas en castellano. Esta edición de Luis Martin Rebollo tiene fecha de publicación del 28 de junio de 2026 y corresponde al volumen impreso de la colección Monografías.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
-        "idioma",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El poder transformador del Derecho de la Unión Europea y su impacto en el Derecho Procesal Nacional (Estudios), de Juan Jorge Piernas López, comparte con Unión Europea (Monografías) el estudio jurídico de la Unión Europea. La diferencia está en el alcance: Juan Jorge Piernas López examina específicamente la jurisdicción, la mediación, el proceso civil y el arbitraje en el ordenamiento español, mientras que Luis Martin Rebollo presenta una monografía dedicada a la Unión Europea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410858640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f46a2b1c4db5d11",
-  "origen": "meta-web"
+  "fuente_hash": "b5d64692b4a14f72",
+  "origen": "copilot-web"
 }

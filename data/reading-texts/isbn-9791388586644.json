@@ -1,32 +1,38 @@
 {
   "id": "isbn-9791388586644",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales que imparten orientación y formación a personas migrantes, código SSCG0003, de Ana Galán Sánchez. No encaja con quien busca ficción migratoria o un manual de jardinería general sin enfoque social.",
+      "texto": "El temario de Orientación y formación a personas migrantes-SSCG0003 atiende a quienes estudian o trabajan materias vinculadas a la acogida y la formación social. Ana Galán Sánchez firma este volumen editado por Ediciones Playa Blanca con fecha 2026-10-15.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 162 páginas, manejable para preparar sesiones y anotar. Al ser una edición de Ediciones Playa Blanca en tapa blanda, se presta al uso en aula y al transporte.",
+      "texto": "Orientación y formación a personas migrantes-SSCG0003 reúne 162 páginas en una única edición en Tapa blanda dentro del catálogo de Ediciones Playa Blanca. Su publicación editorial figura fechada el 2026-10-15 en idioma español, sin alternativa digital ni en tapa dura. El ejemplar queda identificado con la mención Tapa blanda · Ediciones Playa Blanca y el ISBN 9791388586644.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "edicion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Operaciones generales de jardinería-AGAJ004PO, de Ana Galán Sánchez, comparte autora, Ana Galán Sánchez, pero pertenece a otro sector formativo, el agrario. Este título, Orientación y formación a personas migrantes-SSCG0003, se distingue por centrarse en orientación social y formativa.",
+      "texto": "Frente a Operaciones generales de jardinería-AGAJ004PO, de Ana Galán Sánchez: Operaciones generales de jardinería-AGAJ004PO, de Ana Galán Sánchez., conserva a la misma autora y editorial pero cambia el ámbito de aplicación hacia la atención social. En este catálogo, el contraste se lee en el propio código SSCG0003 frente a AGAJ004PO.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388586040"
@@ -35,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f387aec3bce6d387",
-  "origen": "meta-web"
+  "fuente_hash": "37fad6d23a05b005",
+  "origen": "gemini-web"
 }

@@ -4,19 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Siempre estaré aquí, de Isela Arredondo, encaja con niños pequeños y con los adultos que les leen en voz alta. No encaja con quien busque una novela juvenil o un libro de actividades.",
+      "texto": "30 páginas infantiles componen Siempre estaré aquí, de Isela Arredondo, publicado por The Artist Within Foundation en 2023. La frase del título, en primera persona, pone la permanencia y la compañía en el centro. Es un libro breve en castellano, de lectura compartida por su extensión.",
       "evidencias": [
+        "numero_paginas",
+        "categorias",
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 30 páginas se leen en una sentada y se prestan a la relectura antes de dormir. En Kindle se lleva en el móvil para leerlo fuera de casa sin cargar con el ejemplar.",
+      "texto": "Siempre estaré aquí se ofrece en tapa blanda y en Kindle, con 30 páginas en la edición impresa de The Artist Within Foundation. Ambas opciones corresponden al mismo título infantil de Isela Arredondo en castellano. La elección es entre el ejemplar físico breve y la versión Kindle.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alberto, el pirata tuerto, de Noelia Serón García, también es un título infantil centrado en un personaje, frente a la promesa de Siempre estaré aquí. Coquí, Coquí Donde Estas?, de La Escritora, se diferencia porque pregunta dónde está Coquí en lugar de afirmar una presencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387951559",
+        "isbn-9798295561504"
       ]
     }
   ],

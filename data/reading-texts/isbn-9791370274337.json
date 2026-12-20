@@ -1,38 +1,44 @@
 {
   "id": "isbn-9791370274337",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con formadores y alumnado de prevención de riesgos en el sector de madera, mueble y corcho que necesitan un manual específico del oficio. No encaja con quien busca ficción o un ensayo general sobre derecho, porque su contenido se limita a ese ámbito laboral.",
+      "texto": "1782. Prevención de riesgos laborales. Madera, mueble y corcho se centra en la prevención laboral dentro de las actividades relacionadas con esos materiales y productos. Vicente García Segura y Roberto Pérez Huguet firman este manual de formación, que también se clasifica dentro del ámbito jurídico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle, con 158 páginas. La tapa blanda sirve para consulta en taller y aula; Kindle permite llevar las 158 páginas en el móvil y buscar términos durante la formación.",
+      "texto": "Las 158 páginas de 1782. Prevención de riesgos laborales. Madera, mueble y corcho corresponden a la edición impresa en tapa blanda. IC Editorial también ofrece el título en Kindle; el ejemplar físico en castellano lleva el ISBN 9791370274337.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y autores con 1782. Prevención de riesgos laborales. Administración y gestión, que trata administración y gestión mientras este volumen trata madera, mueble y corcho. La diferencia entre ambos está en el sector profesional al que se aplica la normativa",
+      "texto": "1782. Prevención de riesgos laborales. Fabricación mecánica comparte con 1782. Prevención de riesgos laborales. Madera, mueble y corcho el enfoque de formación preventiva y la autoría de Vicente García Segura y Roberto Pérez Huguet. La diferencia está en la especialidad profesional: fabricación mecánica en el primero y actividades vinculadas a madera, mueble y corcho en el segundo.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370272142"
+        "isbn-9791370274702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71c5b67b9cdb2a53",
-  "origen": "meta-web"
+  "fuente_hash": "237b5f1a339b7a35",
+  "origen": "copilot-web"
 }

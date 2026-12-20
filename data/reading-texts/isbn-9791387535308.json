@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "144 páginas hacen de Thalassa: 5 (Arkhiv: archivos), de Alexandru Macedonski, una lectura breve de narrativa contemporánea. Quien busque una novela extensa para varias semanas tendrá aquí un volumen mucho más corto.",
+      "texto": "Alexandru Macedonski aparece con Thalassa: 5 (Arkhiv: archivos) en La Tortuga Búlgara, dentro de narrativa contemporánea. Quien sigue Arkhiv: archivos puede situarlo por ese 5, en una edición en castellano de 144 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Su brevedad, 144 páginas, hace que la tapa blanda baste para llevarlo encima sin apenas peso. Tampoco consta Kindle, por lo que no hay opción de lectura en pantalla entre los formatos.",
+      "texto": "La Tortuga Búlgara edita Thalassa: 5 (Arkhiv: archivos), de Alexandru Macedonski, en tapa blanda con 144 páginas en castellano. No consta Kindle ni audiolibro para este número 5, con fecha 2026-01-21.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Danza de la muerte: 6 (arkhiv: archivos), de Jānis Jaunsudrabiņš, es el 6 de la misma línea Arkhiv, justo tras el 5 de Thalassa. Cambian autor y título, Macedonski y Thalassa frente a Jaunsudrabiņš y la danza de la muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387535421"
       ]
     }
   ],

@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La malquerida: Drama en tres actos y en prosa, de Jacinto Benavente, encaja con quien lee teatro y prefiere dramas estructurados en actos. Sus 64 páginas no encajan con quien busque una novela larga o una obra en verso.",
+      "texto": "Jacinto Benavente presenta La malquerida: Drama en tres actos y en prosa, teatro escrito en prosa y dividido en tres actos. Sus 64 páginas lo convierten en una pieza adulta breve, para leer el drama completo sin un volumen de obras reunidas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 64 páginas se leen en una sesión y se prestan a la lectura en voz alta. En Kindle, el mismo drama en tres actos y en prosa se lleva entero en el móvil para releer escenas concretas.",
+      "texto": "La malquerida: Drama en tres actos y en prosa, de Jacinto Benavente, está en tapa blanda con 64 páginas y también en Kindle. Legare Street Press publicó la edición impresa el 2023-07-18 en castellano, así que la elección es entre ese drama breve en papel o en digital.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tierra baja, drama en tres actos y en prosa; comparte estructura de tres actos en prosa. Judith: Tragedia En Cinco Actos, de Friedrich Hebbel, Jacinto Grau, se extiende a cinco actos y se anuncia como tragedia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021233684",
+        "isbn-9781021299772"
       ]
     }
   ],

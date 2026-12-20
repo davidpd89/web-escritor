@@ -1,33 +1,47 @@
 {
   "id": "isbn-9788410929203",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en guiones y en el ámbito artístico, en un volumen de 200 páginas de Ana Coretas. Quien busque una novela al uso no encontrará aquí ese formato narrativo.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Siete guiones jamás rodados, de Ana Coretas, se ofrece en tapa blanda en la edición de Bod - Books On Demand. Sus 200 páginas permiten leer un guion, cerrar el libro y retomarlo otro día sin perder el hilo de un volumen único y manejable. Para quien quiera papel en castellano y transportarlo entre casa y trabajo, ese es el formato disponible.",
+      "texto": "Siete guiones jamás rodados, de Ana Coretas, reúne textos de guion en un volumen de 200 páginas publicado el 2026-09-15 en castellano. Encaja con lectores interesados en guiones inéditos en pantalla dentro del catálogo de Bod - Books On Demand.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Bod - Books On Demand publica Siete guiones jamás rodados en tapa blanda con 200 páginas en castellano. Tapa blanda es la única edición disponible bajo el ISBN 9788410929203.",
+      "evidencias": [
+        "titulo",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bestiario Yokai: Aprende a dibujar seres terroríficos y encantadores de la mitología japonesa. (DIBUJAR Y PINTAR), de Lance Red, propone aprendizaje gráfico y dibujo de criaturas, a diferencia de los guiones de Ana Coretas. Beethoven: el manga: 0, de Jun Matsuura, articula narrativa en viñetas en torno a un compositor, sin el formato de guion de Siete guiones jamás rodados.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416763443",
+        "isbn-9789464991710"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37aa20fc013020c1",
-  "origen": "meta-web"
+  "fuente_hash": "1697fe337cdb7551",
+  "origen": "gemini-web"
 }

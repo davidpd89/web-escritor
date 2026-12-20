@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Años después se dirige a lectores de narrativa contemporánea interesados también en la novela histórica. Sus 362 páginas encajan menos con quienes buscan relatos breves o publicaciones de carácter exclusivamente documental sobre el pasado.",
+      "texto": "Años después, de Antonia María Peralto, se presenta como una novela histórica cuyo título introduce una distancia temporal. La referencia a un momento posterior constituye su principal rasgo identificable y la vincula con una narración situada en relación con el pasado. Editorial Niebla publica esta obra en castellano.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 362 páginas de Años después en un ejemplar impreso en castellano. Es un formato que permite distribuir la lectura de la novela entre varias jornadas, transportarla y retomarla sin depender de un lector electrónico.",
+      "texto": "Editorial Niebla edita Años después en tapa blanda, con 362 páginas. La edición en castellano de Antonia María Peralto lleva el ISBN 9791399183238. El volumen corresponde a la obra publicada el 2026-06-01.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tiempo que nos une, de María Ruiz, comparte con Años después, de Antonia María Peralto, una referencia temporal como elemento central del título. La diferencia está en el matiz: El tiempo que nos une presenta el tiempo como vínculo, mientras que Años después destaca la distancia entre momentos. Ambas obras permiten identificar una relación con el paso del tiempo desde sus respectivos títulos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399202182"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "925af33f27a1d8bf",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

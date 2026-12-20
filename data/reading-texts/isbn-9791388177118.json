@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que siguen a BTS y quieren conocer su universo en un volumen de arte y diseño. No encaja con quien busque una biografía extensa o un análisis académico, porque tiene 160 páginas y un enfoque de guía.",
+      "texto": "BTS da título a El Universo de BTS, de Saumya Malik, dirigido a público juvenil. Son 160 páginas en torno a BTS, en una edición de Reverté Management (rem).",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 160 páginas se prestan a hojearlo, consultarlo y regalarlo como libro ilustrado. En Kindle se lleva entero en el móvil y ocupa menos espacio en casa.",
+      "texto": "Tapa dura y Kindle son los dos formatos de El Universo de BTS. La edición impresa de Reverté Management (rem) tiene 160 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mundo de Studio Ghibli (Series y Películas), de Carlton Books Limited, también construye un universo en torno a una obra, pero de Studio Ghibli. Diccionario Sabina: 37, de Pablo L.T. Noval, adopta forma de diccionario y cambia de figura central.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387745646",
+        "isbn-9788445015810"
       ]
     }
   ],

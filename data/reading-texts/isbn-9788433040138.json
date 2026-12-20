@@ -1,27 +1,41 @@
 {
   "id": "isbn-9788433040138",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de psicología, investigadores y terapeutas interesados en incorporar conceptos psicoanalíticos a su formación o práctica clínica. Por su enfoque especializado, queda fuera de las lecturas de autoayuda centradas en resolver dificultades personales cotidianas.",
+      "texto": "Estudiantes, investigadores y terapeutas interesados en Otto Kernberg encuentran una revisión de organización límite de la personalidad, narcisismo patológico y Psicoterapia focalizada en la transferencia. Frank E. Yeomans, Diana Diamond y Eve Caligor conectan teoría, evaluación y resultados terapéuticos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 192 páginas dedicadas a las aportaciones teóricas y clínicas de Otto Kernberg. Su extensión permite utilizar el ejemplar impreso como material de estudio, subrayar conceptos y recuperar pasajes durante la formación profesional.",
+      "texto": "Biblioteca de Psicología acoge este volumen en tapa blanda de Desclée de Brouwer, con 192 páginas. No hay Kindle ni audiolibro para Otto Kernberg. Una introducción contemporánea a su obra y legado: 307 (Biblioteca de Psicología).",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Introducción clínica al psicoanálisis lacaniano: Teoría y técnica (Biblioteca de Psicoanálisis), de Bruce Fink, también introduce una tradición psicoanalítica con teoría y técnica. Otto Kernberg. Una introducción contemporánea a su obra y legado: 307 (Biblioteca de Psicología) se centra en Kernberg, las relaciones objetales y la patología grave de la personalidad.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425453953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fe11e0b5d0171a2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d96c3908ae92aeeb",
+  "origen": "meta-web"
 }

@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Simon Roy firma Habitat, entre ciencia ficción y cómic y novela gráfica. Sus 112 páginas convienen a quien busca lectura dibujada breve; no a quien pide una novela larga solo en texto.",
+      "texto": "Habitat, de Simon Roy, es para quien lee ciencia ficción en viñetas y busca un volumen cerrado de 112 páginas. Grafito Editorial lo clasifica también junto a ensayo y relatos, una mezcla que lo aleja de la novela gráfica seriada por entregas. Salió en castellano el 16 de abril de 2026.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Habitat, de Simon Roy, suma 112 páginas en Tapa blanda con Grafito Editorial. Es un volumen breve y transportable, cómodo para una sesión corta o para llevarlo junto a otros libros. En papel, revisar una página dibujada anterior resulta inmediato y no exige ampliar la imagen en pantalla.",
+      "texto": "¿Papel flexible o nada? Habitat solo consta en tapa blanda de Grafito Editorial, con 112 páginas en castellano. No hay tapa dura, Kindle ni audiolibro entre los formatos disponibles para esta edición del 16 de abril de 2026.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Primer Cuchillo: 10 reúne a Simon Roy con Daniel Bensen, Artyom Trakhanov y Jason Wordie, un equipo más amplio que el de Habitat. Habitat lleva solo la firma de Simon Roy y se presenta como volumen único de 112 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788417507053"
       ]
     }
   ],

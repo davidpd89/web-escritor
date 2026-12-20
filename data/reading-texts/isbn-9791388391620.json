@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hermanas encaja con lectores interesados en la narrativa psicológica, el duelo y las consecuencias emocionales de las pérdidas familiares. Se aleja de las preferencias de quienes buscan historias ligeras o conflictos centrados en la acción exterior.",
+      "texto": "Ana, Yustina, la madre herida y la mujer del abrigo amarillo son proyecciones de una misma narradora en Hermanas. Anna Dee sitúa esa disociación en una institución mental.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra de Anna Dee pertenece a la narrativa contemporánea de carácter psicológico. La identidad, los recuerdos de infancia y la creación literaria articulan una historia centrada en los mecanismos con los que una persona afronta el sufrimiento.",
+      "texto": "Pérdida de una hermana en la infancia, traición del propio cuerpo y vacío de los brazos se procesan mediante literatura e invención. La revelación psicológica reorganiza a Ana y Yustina como identidades disociadas.",
       "evidencias": [
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hermanas se presenta en tapa blanda y tiene 62 páginas, una extensión que permite concentrar la lectura en pocas sesiones. El formato facilita su transporte y ocupa poco espacio en una biblioteca personal.",
+      "texto": "62 páginas en tapa blanda componen Hermanas, de Anna Dee, en Editorial Cuadranta. La edición en castellano está fechada el 2026-11-03 y no figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que hay (Best Seller | Ficción) es una memoria sobre duelo, deseo y amor entre madres e hijas. Hermanas comparte duelo y vínculo femenino, pero lo cuenta desde identidades disociadas dentro de una institución mental.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466379830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "417b398a64d29404",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

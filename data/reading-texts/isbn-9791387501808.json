@@ -4,9 +4,11 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pastel de invierno encaja con lectores infantiles muy pequeños y con lectura compartida en casa. Sus 22 páginas y el libro de cartón lo alejan de quien busca un cuento largo para leer en solitario.",
+      "texto": "Pastel e invierno dan título al libro infantil de Ledidia Costas, Pastel de invierno, en solo 22 páginas. Triqueta Verde lo presenta como libro de cartón, un soporte pensado para primeras lecturas. Quien busque un cuento largo para leer por capítulos tiene aquí el extremo contrario en extensión.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "edicion",
         "numero_paginas",
         "categorias"
@@ -14,14 +16,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pastel de invierno, de Ledidia Costas, consta en tapa dura y la edición se describe como libro de cartón de Triqueta Verde. Ese acabado está pensado para manos pequeñas, hojeo repetido y lectura compartida sin tratar cada página con el cuidado de un álbum fino. Con 22 páginas, se recorre entero en una sentada breve y se puede releer varias veces seguidas.",
+      "texto": "22 páginas en libro de cartón, registrado como tapa dura, es la presentación de Triqueta Verde para Pastel de invierno, de Ledidia Costas. La edición en castellano tiene publicación editorial 2026-10-22. No hay tapa blanda ni Kindle entre los formatos disponibles.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coche rojo, coche verde (Primeras Travesías) pone dos coches diferenciados por el color en el título. Pastel de invierno, de Ledidia Costas, centra la escena en un pastel y en el invierno, con 22 páginas en libro de cartón. Ambos son títulos infantiles breves, pero uno mira a vehículos y el otro a una estación y un alimento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786075840628"
       ]
     }
   ],

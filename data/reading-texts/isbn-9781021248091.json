@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia centrada en Potosí y firmada por Julio Lucas Jaimes. Son 578 páginas, una lectura larga; quien prefiera una guía breve o ficción no encontrará ese planteamiento.",
+      "texto": "Potosí constituye el centro de La Villa Imperial De Potosí..., de Julio Lucas Jaimes. La obra pertenece al género histórico y toma como referencia una villa imperial concreta, por lo que su ámbito de interés es la historia vinculada a ese lugar.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Legare Street Press, en castellano, para las 578 páginas de La Villa Imperial De Potosí... de Julio Lucas Jaimes. Con ese volumen conviene leer apoyado en una mesa y avanzar por partes, marcando los tramos que se quieran consultar después. Llevarlo encima a diario resulta incómodo por el grosor, así que encaja mejor como ejemplar fijo de casa o biblioteca.",
+      "texto": "La Villa Imperial De Potosí... tiene 578 páginas en la edición de tapa blanda publicada por Legare Street Press. El volumen está en castellano, lleva el ISBN 9781021248091 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "idioma",
-        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antiguedades Celticas De La Isla De Menorca Desde Los Tiempos Mas Remotos Hasta El Siglo Iv De La Era Cristiana, de Joan Ramis I Ramis, comparte con La Villa Imperial De Potosí... el interés histórico por un territorio concreto. El primero delimita su estudio a las antigüedades celtas de Menorca hasta el siglo Iv; Julio Lucas Jaimes centra su obra en la villa imperial de Potosí, sin presentar ese mismo marco temático.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021286918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d2fa7d787fc98c62",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

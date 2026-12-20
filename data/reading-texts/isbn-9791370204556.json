@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia de las comunidades judías y el patrimonio de sus barrios. Su enfoque histórico y artístico encaja menos con quienes buscan una narración de ficción o un estudio general del judaísmo.",
+      "texto": "La historia de la comunidad judía y su barrio en Cordoue es el tema de Histoire Des Juifs Et Du Quartier Juif de Cordoue. Virginia Luque Gallegos centra la obra en ese patrimonio histórico y urbano, con un enfoque que relaciona la historia local con el arte y el diseño.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Almuzara tiene 112 páginas, una extensión que permite abordar la historia de la comunidad judía y su barrio en pocas sesiones de lectura. Su formato físico facilita llevar el ejemplar durante una visita al entorno histórico que estudia la obra. También permite señalar pasajes y añadir anotaciones para preparar un recorrido cultural o ampliar conocimientos sobre el patrimonio urbano.",
+      "texto": "Almuzara publica Histoire Des Juifs Et Du Quartier Juif de Cordoue en tapa blanda, con 112 páginas. La edición de Virginia Luque Gallegos figura en castellano, aunque conserva el título en francés, y está identificada con el ISBN 9791370204556.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
         "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "History of the Jews and the Jewish Quarter of Cordoba, de Virginia Luque Gallegos, comparte con Histoire Des Juifs Et Du Quartier Juif de Cordoue el objeto de estudio: la historia de los judíos y del barrio judío de Córdoba. La diferencia visible está en la lengua del título, inglés en la primera obra y francés en la segunda, mientras que ambas conservan la misma autora y referencia geográfica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370204549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9e2fc4f56463e88c",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

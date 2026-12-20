@@ -4,39 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ratoncito se va a dormir (Ratoncito y su día a día) encaja con lectores infantiles que empiezan con libros muy breves de rutinas diarias. Anna MILBOURNE lo presenta en 10 páginas y en libro de cartón, así que no encaja con quien busca un cuento largo para leer de forma autónoma.",
+      "texto": "Diez páginas en cartón sitúan Ratoncito se va a dormir (Ratoncito y su día a día) en la franja inicial de lectura compartida, dentro de la serie indicada en su título. Anna MILBOURNE plantea una escena cotidiana breve pensada para acompañar la rutina nocturna de los más pequeños.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial",
+        "edicion",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Ratoncito se va a dormir (Ratoncito y su día a día) se usa como lectura compartida breve antes de dormir, siguiendo la rutina que anuncia el título. Anna MILBOURNE firma un libro de cartón de 10 páginas, pensado para pasar las hojas con manos pequeñas y repetir la secuencia cada noche.",
+      "texto": "Cartón rígido y formato breve de 10 páginas permiten manipular Ratoncito se va a dormir (Ratoncito y su día a día) como lectura corta en voz alta. Ediciones Usborne lo publica en castellano con una extensión reducida que facilita repasar la hora de acostarse.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial",
-        "edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el formato disponible para Ratoncito se va a dormir (Ratoncito y su día a día), en edición de libro de cartón de Ediciones Usborne. Tapa dura y cartón aguantan mejor la manipulación repetida de un lector infantil que un papel fino.",
+      "texto": "Tapa dura en libro de cartón es la única edición recogida para Ratoncito se va a dormir (Ratoncito y su día a día), con 10 páginas en castellano. Ediciones Usborne fija así un soporte de cartón en lugar de combinar rústica o edición digital.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
+        "editorial",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a El dragón comelotodo (Gira la rueda), de Anna MILBOURNE comparte autoría, pero este título se centra en la rutina de ir a dormir y no en un mecanismo de rueda. En comparación con Los abrazos de la abuela (¡Me encantan los abrazos!), de Anna MILBOURNE, cambia el foco de los gestos afectivos hacia el cierre del día.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781806070374",
+        "isbn-9781836068334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "17c256341249ddb6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

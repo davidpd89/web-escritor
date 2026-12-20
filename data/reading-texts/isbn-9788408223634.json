@@ -1,28 +1,54 @@
 {
   "id": "isbn-9788408223634",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien planea conducir por Italia y quiere itinerarios pensados para coche y cámper. No encaja con quien busca una novela sobre Italia o una historia general, porque el libro está incluido en viajes y ocio y tiempo libre.",
+      "texto": "Italia en coche y cámper marca el uso de esta guía de Geoplaneta, firmada por Duncan Garwood junto a otros doce autores. Quien prepara rutas por carretera encuentra un volumen centrado en ese desplazamiento, no una guía general de ciudades.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Italia recorrida en coche y cámper organiza las 248 páginas de Duncan Garwood, Brett Atkinson y otros once autores. Geoplaneta lo publicó el 2024-02-14 como Las mejores rutas en coche y cámper por Italia 1, dentro de Viajes y Ocio y tiempo libre. El centro no es una ciudad concreta, sino el desplazamiento por carretera.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las mejores rutas en coche y cámper por Italia 1 solo se ofrece en tapa blanda. Con 248 páginas, cabe en la guantera y aguanta el uso con marcas y notas en ruta, sin depender de batería; al no existir en Kindle ni audiolibro, la consulta se hace sobre el papel de Geoplaneta.",
+      "texto": "248 páginas en tapa blanda componen el ejemplar de Geoplaneta fechado el 2024-02-14. No figuran Kindle ni audiolibro entre los formatos disponibles para Las mejores rutas en coche y cámper por Italia 1.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las mejores rutas en coche y cámper por California 1 comparte el planteamiento de rutas en coche y cámper, pero cambia Italia por California. En ruta por España y Portugal 2 (Guías En ruta Lonely Planet) mantiene el viaje por carretera y se desplaza a España y Portugal.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408282792",
+        "isbn-9788408248491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f3c7bfe75e62a0d",
+  "fuente_hash": "e5e25baab697cc55",
   "origen": "meta-web"
 }

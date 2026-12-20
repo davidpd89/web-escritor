@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue a Ismael Cala y busca un libro de autoconocimiento dentro de desarrollo personal y economía. No encaja con quien espera una guía técnica de empresa, porque el enfoque que indica la editorial es de autoayuda.",
+      "texto": "La abundancia entendida desde el autoconocimiento constituye el principal interés para los lectores de Ismael Cala. El planteamiento reúne cuestiones de desarrollo personal y economía bajo la estructura de un manifiesto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición listada es en tapa blanda, con 320 páginas, manejable para subrayar y llevar. En Kindle se lee completo en el móvil sin cargar el volumen; el audiolibro permite escucharlo cuando no se puede leer.",
+      "texto": "Diana ofrece el texto de Ismael Cala en tres formatos: tapa blanda, Kindle y audiolibro. La versión impresa tiene 320 páginas, mientras que el audiolibro permite acceder al contenido mediante la escucha.",
       "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que piensen los demás está de más: Una guía para vivir bajo tus propios términos (Autoconocimiento) comparte con Ismael Cala el interés por el desarrollo individual. Michael Gervais centra su propuesta en la autonomía respecto a las opiniones ajenas, mientras que Ismael Cala toma la abundancia como eje.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411192804"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e8210d772f3546e2",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

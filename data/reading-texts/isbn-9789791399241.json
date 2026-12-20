@@ -4,29 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Testamento vital se dirige a lectores adultos interesados en las biografías, las memorias y el arte. La obra de Fina Miralles tiene 96 páginas y se sitúa en el ámbito de la escritura vinculada a la trayectoria personal y artística. Por su clasificación temática, se aleja de las novelas de ficción y de los manuales prácticos de técnicas artísticas.",
+      "texto": "Fina Miralles articula un volumen breve entre memorias y arte y diseño, con 96 páginas. Interesa a quien lee testimonios personales ligados a la práctica artística más que una biografía cronológica exhaustiva.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Testamento vital está disponible en tapa blanda, con 96 páginas en castellano. La edición de Las afueras ofrece un volumen físico de extensión breve, manejable para leer y transportar. Es una opción para quien prefiere conservar el libro en papel y consultar sus páginas sin utilizar un dispositivo electrónico.",
+      "texto": "Las afueras ofrece Testamento vital en tapa blanda, el único formato recogido en el catálogo para la obra de Fina Miralles. Con 96 páginas en castellano, su brevedad encaja con una lectura puntual vinculada a biografías y memorias y arte y diseño. El ejemplar queda identificado por el ISBN 9789791399241 y fecha de publicación editorial 2027-02-01.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "autores",
         "editorial",
-        "edicion"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuadernos de Música - Elza Soares, de Elza Soares, comparte la dimensión de escritura vinculada a una trayectoria creadora, pero pasa de las artes visuales a la música. Con ARTURO BALTAR: El caminante que deshoja paisajes, de Marifé Santiago Bolaños, coincide en el ámbito artístico, aunque Testamento vital adopta una extensión más contenida de 96 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789560968586",
+        "isbn-9788494706295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "01d5c442903e7d6f",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

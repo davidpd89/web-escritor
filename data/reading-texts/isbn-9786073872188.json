@@ -1,29 +1,39 @@
 {
   "id": "isbn-9786073872188",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien empieza su vida adulta y busca organizar sus finanzas con el enfoque de Pequeño cerdo capitalista de Sofía Macías. No encaja con quien busca un manual técnico de fiscalidad o un libro infantil, porque Finanzas para la vida adulta / Finances for Adult Life (Pequeño cerdo capitalista) se encuadra en Economía y empresa.",
+      "texto": "Sofía Macías aborda Finanzas para la vida adulta / Finances for Adult Life (Pequeño cerdo capitalista) desde Pequeño cerdo capitalista. El título acota el tema a las finanzas de la vida adulta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 288 páginas en la edición de Penguin Random House Grupo Editorial. Ese formato facilita subrayar y llevar el libro en la mochila, y aguanta bien la consulta frecuente.",
+      "texto": "288 páginas en tapa blanda forman el volumen de Penguin Random House Grupo Editorial. Finanzas para la vida adulta / Finances for Adult Life (Pequeño cerdo capitalista) no suma Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hábito del dinero / The Money Habit: The Worry-Free Way to Financial Independence también trata el dinero, con acento en el hábito y la independencia financiera. Finanzas para la vida adulta / Finances for Adult Life (Pequeño cerdo capitalista) se presenta, en cambio, desde Pequeño cerdo capitalista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073875394"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e978469f37d0b32",
+  "fuente_hash": "d193ab6315ecdba4",
   "origen": "meta-web"
 }

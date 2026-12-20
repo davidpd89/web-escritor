@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que lee álbum ilustrado, como indica Lo Que Nos hace únicos (ALBUM ILUSTRADO) de Belén Llorente y Ayesha L. Rubio. No encaja con quien busque una novela larga, porque suma 32 páginas.",
+      "texto": "Belén Llorente y Ayesha L. Rubio firman Lo Que Nos hace únicos (ALBUM ILUSTRADO). Norma Editorial lo incluye en infantil, con el álbum ilustrado como forma declarada.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 32 páginas resisten mejor el uso repetido propio de un álbum infantil. Quien lo regale tendrá un ejemplar rígido y breve para leer en voz alta.",
+      "texto": "32 páginas en tapa dura forman el álbum de Norma Editorial fechado el 2021-04-08. No figura tapa blanda ni Kindle para Lo Que Nos hace únicos (ALBUM ILUSTRADO).",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aggie y el fantasma: Un álbum ilustrado sobre la convivencia y aprender a compartir (Àlbums Locomotora), de Matthew Forsythe, nombra convivencia y compartir. El asombro: Un álbum ilustrado sobre el mindfulness, la gratitud y el valor de los pequeños detalles (Àlbums Locomotora), de Tom Percival, pone el foco en gratitud y pequeños detalles.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387883249",
+        "isbn-9791387883102"
       ]
     }
   ],

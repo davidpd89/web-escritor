@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791370384005",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las instituciones democráticas, el ejercicio del poder y la actualidad política de El Salvador. Su orientación jurídica e histórica responde a intereses distintos de quienes buscan ficción política o una biografía presidencial.",
+      "texto": "El Salvador en tiempos de Bukele es el caso que examinan Mélany Barragán, Salvador Martí i Puig y el resto de autores en Crónica Historia. Democracia en suspenso plantea esa situación como problema central.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 386 páginas en castellano. El formato impreso permite marcar pasajes sobre cuestiones jurídicas y políticas, incorporar anotaciones y recuperar fragmentos durante consultas posteriores.",
+      "texto": "Crónica Historia edita Democracia en suspenso: El Salvador en tiempos de Bukele en tapa blanda de Tirant Humanidades: 386 páginas en castellano, ISBN 9791370384005. Firman Mélany Barragán, Salvador Martí i Puig, Paolo Cossarini y cinco autores más. Solo existe ese impreso, con fecha 2026-10-06.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "isbn13",
+        "autores",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Insurgentes: Las luchas guerrilleras contemporáneas en América Latina: 35 comparte a Alberto Martín Álvarez y el foco latinoamericano. Su objeto son las luchas guerrilleras, no El Salvador en tiempos de Bukele. Gobernanza y Gestión Pública en Panamá: Reformas y Desafíos institucionales desplaza el caso a Panamá.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388205262",
+        "isbn-9789962285021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91809886052db82e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "51dc231a56338646",
+  "origen": "meta-web"
 }

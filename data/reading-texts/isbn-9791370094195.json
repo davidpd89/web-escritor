@@ -4,44 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Joe Abercrombie en La voz de las espadas (Runas) y quiere fantasía con aventuras en formato largo de 684 páginas. No encaja con quien evita las novelas extensas y prefiere relatos breves.",
+      "texto": "Glokta, Jezal dan Luthar y Logen Nuevededos encabezan el arranque de La Primera Ley de Joe Abercrombie. Quien empiece la trilogía debut entra por el inquisidor torturador, el capitán jugador de cartas y el bárbaro del Norte.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cárceles de los enemigos de la Unión, Certamen de esgrima y espíritus que advierten a Logen Nuevededos entrelazan tres historias. La guerra que se fragua en el Norte une esos recorridos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura con 684 páginas y en Kindle en la edición de Alianza Editorial de La voz de las espadas (Runas). La tapa dura de 684 páginas de Joe Abercrombie aguanta bien la relectura y el préstamo y queda sólida para regalo; en Kindle se lleva entero en el móvil y permite buscar nombres y continuar sin cargar peso.",
+      "texto": "684 páginas en tapa dura de Alianza Editorial, colección Runas, presentan a Glokta, Jezal dan Luthar y Logen Nuevededos. Kindle es la alternativa digital de La voz de las espadas (Runas). La fecha editorial en castellano es 2027-02-04.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Antes de que los cuelguen (Runas), del mismo Joe Abercrombie, comparte mundo y autoría, pero La voz de las espadas (Runas) abre la serie y tiene 684 páginas en tapa dura. Frente a Tierras Rojas (Runas), mantiene la fantasía de Abercrombie, aunque uno pertenece al ciclo de Runas y el otro explora otro escenario dentro de su obra.",
+      "texto": "Antes de que los cuelguen (Runas), de Joe Abercrombie, comparte la presentación de La Primera Ley. La voz de las espadas (Runas) se diferencia por presentar a Glokta, Jezal dan Luthar y Logen Nuevededos antes de la guerra.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370094218",
-        "isbn-9791370092634"
+        "isbn-9791370094218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57a313bfa7965b3a",
+  "fuente_hash": "01e769c05839ba6a",
   "origen": "meta-web"
 }

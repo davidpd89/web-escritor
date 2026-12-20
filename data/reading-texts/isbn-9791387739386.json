@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caída libre (Novela romántica), de Ali Hazelwood, encaja con quien busca una novela romántica extensa en castellano. Quien prefiera lecturas breves o fuera del romance encontrará aquí 624 páginas de ese género.",
+      "texto": "624 páginas y el subtítulo Novela romántica definen Caída libre (Novela romántica), de Ali Hazelwood, en Tubolsillo. Es una lectura extensa dentro del romance de la autora, muy por encima de un relato breve.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, y sus 624 páginas piden un formato resistente para leer en casa y releer. Al ser una edición voluminosa, la tapa dura ayuda a que el lomo y las páginas aguanten el uso.",
+      "texto": "Tubolsillo publica Caída libre (Novela romántica) en tapa dura, con 624 páginas. Ese es el único formato registrado para la edición en castellano del 2026-05-04.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jaque mate al amor (Novela romántica) comparte con Caída libre (Novela romántica) a Ali Hazelwood y la etiqueta Novela romántica en el título. Una remite al jaque mate y la otra a una caída libre, así que el motivo central que anuncia cada título es distinto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387739225"
       ]
     }
   ],

@@ -1,28 +1,34 @@
 {
   "id": "isbn-9781471068218",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un libro de artista compilado con dibujos a grafito 0.5B sobre papel. No encaja con quien busque un texto narrativo, porque el título anuncia dibujos y suma 670 páginas.",
+      "texto": "Grafito 0.5B sobre papel es el material compilado por Osvaldo Cibils en este libro de artista. La línea fina del título y sus 670 páginas indican una recopilación extensa de dibujos, clasificada en arte y diseño.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y reúne 670 páginas de dibujos a grafito 0.5B sobre papel, según anuncia el título de Osvaldo Cibils. Es un volumen para mirar en casa, apoyado y con tiempo, más que para transportar o hojear de pie. Como regalo, su grosor y la cubierta flexible piden envolverlo y guardarlo con cuidado.",
+      "texto": "670 páginas en tapa blanda reúne Lulu.com en Dibujos línea fina, de Osvaldo Cibils. El subtítulo lo define como libro de artista compilado de dibujos grafito 0.5B sobre papel, publicado en castellano el 1 de septiembre de 2022. Su extensión lo convierte en una recopilación voluminosa de arte y diseño.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Pensó durante 6s Sí 2026: (libro de artista IA libro de texto), de Osvaldo Cibils, por compartir autor y condición de libro de artista. Se diferencia porque aquí mandan los dibujos a grafito 0.5B sobre papel y allí se anuncia un libro de texto.",
+      "texto": "Pensó durante 6s Sí 2026: (libro de artista IA libro de texto) también es libro de artista de Osvaldo Cibils, pero incorpora IA. Este se define por dibujos de grafito 0.5B sobre papel.",
       "evidencias": [
         "titulo",
         "autores",
@@ -35,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c79575381b69264a",
+  "fuente_hash": "0c5ef7f88af0162f",
   "origen": "meta-web"
 }

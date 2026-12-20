@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en historias sobre madres y en el título RebelaTEA. Madres de Corazón azul, de Julián Emperador. Quien busque un manual o un ensayo sobre el tema encontrará aquí una obra de narrativa, no un texto de consulta.",
+      "texto": "Julián Emperador pone a las madres en el título de RebelaTEA. Madres de Corazón azul. Es narrativa contemporánea de 283 páginas, con ese corazón azul como señal central.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, un formato cómodo para la lectura continuada en casa o fuera. Sus 283 páginas dan espacio a una narración amplia sin convertirlo en un volumen pesado.",
+      "texto": "Milmadres publica RebelaTEA. Madres de Corazón azul en tapa blanda. La edición citada tiene 283 páginas y no añade Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amarga, de Julia Gebhard, reduce su título a una sola palabra, frente al RebelaTEA. Madres de Corazón azul que nombra a las madres. El corazón de Yamato (Narrativa), de Aki Shimazaki, también usa corazón, pero lo une a Yamato y no a un grupo de madres.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399063899",
+        "isbn-9788426406262"
       ]
     }
   ],

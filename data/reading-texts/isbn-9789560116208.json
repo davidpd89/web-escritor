@@ -1,10 +1,10 @@
 {
   "id": "isbn-9789560116208",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Liderazgo y transformación en la comunicación estratégica, marketing y negocios encaja con lectores adultos interesados en economía y en la comunicación estratégica y el marketing. No encaja con quien busque una novela ni con quien prefiera un libro teórico sin aplicación a negocios.",
+      "texto": "El liderazgo y la transformación de la comunicación estratégica, el marketing y los negocios constituyen las materias de Liderazgo y transformación en la comunicación estratégica, marketing y negocios, de María José Labrador, Antonia Rodríguez y Jorge Betzhold. Su enfoque corresponde a la formación profesional vinculada con la gestión empresarial y la comunicación.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,29 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 150 páginas permiten una lectura de trabajo con marcas y consulta de los temas de liderazgo. Al ser el único formato disponible, la edición de RIL Editores en castellano es la opción para ese uso.",
+      "texto": "Liderazgo y transformación en la comunicación estratégica, marketing y negocios tiene 150 páginas en la edición de tapa blanda de RIL Editores. El volumen está publicado en castellano, lleva el ISBN 9789560116208 y tiene fecha editorial de enero de 2024.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (ADGD352PO) Transformación digital de la empresa, Liderazgo y transformación en la comunicación estratégica, marketing y negocios comparte la transformación como tema y el enfoque empresarial. El primero se centra en la transformación digital; el segundo une liderazgo, comunicación estratégica, marketing y negocios.",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte con Liderazgo y transformación en la comunicación estratégica, marketing y negocios el interés por la transformación de la gestión empresarial. El primero se centra en talento, habilidades y digitalización; María José Labrador, Antonia Rodríguez y Jorge Betzhold amplían el enfoque al liderazgo, la comunicación estratégica y el marketing.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791388334429"
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13ae86d4989b624d",
-  "origen": "meta-web"
+  "fuente_hash": "14c61426c703558f",
+  "origen": "copilot-web"
 }

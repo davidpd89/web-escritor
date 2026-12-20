@@ -4,35 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes desean ampliar sus conocimientos culinarios mediante el estudio de la fermentación. Por su extensión de 528 páginas y su especialización temática, encaja menos con quienes buscan un recetario general para resolver las comidas cotidianas.",
+      "texto": "Fermentos (Técnicas culinarias), firmado por Basque Culinary Center, figura catalogado en cocina y juvenil dentro de Planeta Gastro. Quien busque una referencia centrada en procesos de fermentación en español encuentra aquí el dato base de su ficha.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El volumen aborda la fermentación desde la perspectiva de las técnicas culinarias. Basque Culinary Center firma esta obra de 528 páginas, centrada en un ámbito específico de la cocina que puede consultarse para ampliar conocimientos sobre los fermentos.",
+      "texto": "Las técnicas culinarias aplicadas a la fermentación articulan este volumen de 528 páginas en castellano. Sirve como obra de consulta vinculada a la cocina y a la publicación fechada el 2026-01-08.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una presentación resistente para conservar y consultar sus 528 páginas en casa. La edición Kindle facilita llevar el contenido completo en un dispositivo electrónico sin ocupar espacio físico en la cocina.",
+      "texto": "Planeta Gastro publica Fermentos (Técnicas culinarias) en tapa dura de 528 páginas y también en Kindle. La edición impresa se identifica como Tapa dura · Planeta Gastro, mientras que la alternativa digital ofrece lectura electrónica sin cambio de título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comprender el vino. Edición especial con cantos tintados comparte el foco gastronómico de Fermentos (Técnicas culinarias), aunque se centra en vinos españoles y en una edición especial con cantos tintados. Frente a 10. El libro del 10º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs), el volumen de Basque Culinary Center acota su materia a la fermentación en 528 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408327158",
+        "isbn-9788408327356"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "37e0437a004731fd",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

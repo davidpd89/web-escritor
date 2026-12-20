@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un planeta llamado garage, de Ubaldo Fambuena, encaja con quien busca un libro en castellano de 144 páginas sobre el mundo del garage contado desde el diseño. No encaja con quien espera un libro infantil de actividades o una guía práctica paso a paso.",
+      "texto": "Arquitectura y memoria ligada al garaje centran el libro de Ubaldo Fambuena en Osadía Ediciones. Con 144 páginas y cruce entre historia y diseño, encaja con quien busca estudios breves sobre espacios cotidianos.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un planeta llamado garage está disponible en Tapa blanda. Con 144 páginas en la edición de Osadía Ediciones, es un formato ligero para lectura en mesa y para conservar en estantería.",
+      "texto": "Tapa blanda es la única presentación de Un planeta llamado garage, firmada por Ubaldo Fambuena y editada por Osadía Ediciones. El ejemplar reúne 144 páginas en castellano bajo el ISBN 9791399258950, con registro editorial de 2026-10-30. Al no figurar edición digital ni en tapa dura en el catálogo, la consulta de sus láminas o notas depende de este volumen impreso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA), de Marísa García Vergara, David Mesa Cedillo, Antonio Pizza, comparte el interés por la cultura arquitectónica, pero reduce el foco a un único espacio de uso. Frente a Codex Vestigio: El tatuaje: memoria, identidad y poder a través de la historia, de Daniel Aranda, traslada la lectura de la marca corporal a la cultura material del garaje.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387634728",
+        "isbn-9788409902088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b721b5ccdb08e97a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y humor que buscan una obra breve de 144 páginas, como ¿Pero qué es esto?, de Alex Gamsu Jenkins. No encaja con quien espera una novela solo en texto.",
+      "texto": "Alex Gamsu Jenkins firma ¿Pero qué es esto? en Apa Apa Cómics. 144 páginas reúnen cómic y novela gráfica con relatos y fantasía según la clasificación editorial recogida.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Pero qué es esto?, de Alex Gamsu Jenkins, viene en tapa dura, un formato que protege un cómic de 144 páginas pensado para hojearse y releerse. La cubierta rígida aguanta mejor el uso en la mochila y ayuda a mantener el ejemplar en buen estado si se presta. Es la única opción disponible, sin lectura en pantalla.",
+      "texto": "APA APA Comics publica ¿Pero qué es esto? en Tapa dura. 144 páginas forman la única edición recogida en castellano.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andanzas de una cabeza (BIBLIOTECA DIBUJADA) se compara con ¿Pero qué es esto? desde el dibujo anunciado en BIBLIOTECA DIBUJADA. Alex Gamsu Jenkins pregunta qué es esto y Susana Benet Fayos titula unas andanzas de una cabeza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399249231"
       ]
     }
   ],

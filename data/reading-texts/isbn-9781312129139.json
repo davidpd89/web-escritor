@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de aventuras, fantasía y relatos que buscan una lectura breve como Cronotopía Desatada de Kenji Siratori. Quien prefiera novelas largas o historias sin elementos fantásticos encontrará otra lectura más adecuada.",
+      "texto": "Kenji Siratori firma Cronotopía Desatada, incluida por la editorial en aventuras, fantasía y relatos. Con 138 páginas, es una obra breve donde el título pone el tiempo, la cronotopía, como señal principal para quien busca fantasía corta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, con 138 páginas que se leen en pocas sesiones y se llevan con facilidad en el bolso. La versión de Lulu.com, con aventuras, fantasía y relatos de Kenji Siratori, resulta cómoda para probar al autor sin comprometerse a una novela larga. Quien busque leer en el móvil o escuchar el libro no encontrará aquí esa opción.",
+      "texto": "Lulu.com edita Cronotopía Desatada en tapa blanda con 138 páginas, en castellano desde el 2023-10-03. Es el único formato disponible para el libro de Kenji Siratori, sin alternativa digital en la ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "categorias",
-        "autores"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos...Realidad o Fantasía, de Rosa Fuentes, comparte la mezcla de cuento y fantasía. Cronotopía Desatada se aparta de Rastros de la Ciudad: Y otros cuentos, de Ariel Lier, al poner la cronotopía, y no la ciudad, en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780359180509",
+        "isbn-9789807967075"
       ]
     }
   ],

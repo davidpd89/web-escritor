@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan misterio y novela histórica en una obra extensa de 586 páginas. El título lo identifica como el n.º II, así que quien prefiera una lectura breve y autoconclusiva tendrá aquí un compromiso mayor.",
+      "texto": "El título lo identifica como el n.º II dentro de Saga 144, con El primer vigilante como episodio. J P Romero y Juan José Povedano Romero firman una novela juvenil de misterio e historia de 586 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se tiene el volumen completo de 586 páginas en papel, útil para leer en casa y para regalar. En Kindle, esa misma extensión se lleva en el móvil o en el lector electrónico sin cargar con el libro físico.",
+      "texto": "586 páginas en tapa blanda y alternativa Kindle tiene Saga 144 II: El primer vigilante, de J P Romero y Juan José Povedano Romero. El título lo identifica como el n.º II de la saga juvenil. El digital reproduce ese volumen extenso sin el grosor del impreso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre Libros y Sombras: Novo Codex Editions comparte un aire de intriga y sombras en el título. Saga 144 II: El primer vigilante se presenta como segunda entrega juvenil de 586 páginas; aquel título no anuncia número de saga ni vigilante.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798988971146"
       ]
     }
   ],

@@ -1,29 +1,48 @@
 {
   "id": "isbn-9791388476143",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a quienes siguen la obra musical de Flor de Espino o tienen interés por el country. Su título incorpora una numeración específica para este género musical, útil para distinguirlo de otras publicaciones de la misma colección. No responde a la búsqueda de una historia de ficción.",
+      "texto": "El country es la referencia musical de Obra musical flor de espino: Vol. XXIII + el country VIII, de Flor de Espino. El título identifica la obra como el n.º XXIII del conjunto general y señala VIII para su apartado dedicado al country, dos numeraciones que permiten distinguir esta publicación de otras entregas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen se presenta en tapa blanda, con 103 páginas en castellano. Su formato físico permite incorporarlo a una colección musical ordenada por volúmenes y consultar sus páginas sin necesidad de dispositivos electrónicos.",
+      "texto": "Las 103 páginas de Obra musical flor de espino: Vol. XXIII + el country VIII corresponden a una edición en tapa blanda. El Séptimo Cielo publica este volumen en castellano, con ISBN 9791388476143 y fecha editorial 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
-        "titulo"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical flor de espino: Vol. XXII + el country VII comparte con Obra musical flor de espino: Vol. XXIII + el country VIII la referencia al country y la autoría de Flor de Espino. Sus títulos muestran una diferencia doble: el primero lleva XXII y country VII, mientras que el segundo identifica XXIII y country VIII.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388476105",
+        "isbn-9791388476082",
+        "isbn-9791388476419",
+        "isbn-9791388476129",
+        "isbn-9791388476136"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64d61618c9c9558b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1324b9256dfff6d2",
+  "origen": "copilot-web"
 }

@@ -1,33 +1,43 @@
 {
   "id": "isbn-9788429333077",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en religión y espiritualidad que quieran seguir el recorrido de Evangelii gaudium a Magnifica humanitas. Quien busque ficción o un devocional breve no encontrará aquí ese tipo de lectura.",
+      "texto": "Julio Luis Martínez Martínez SJ firma un ensayo para lectores adultos interesados en la moral social católica. El recorrido anunciado va de Evangelii gaudium a Magnifica humanitas, dentro de PRESENCIA TEOLOGICA.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en una edición de Editorial SAL Terrae con 352 páginas. Esa extensión permite una lectura pausada y la consulta de los textos citados a lo largo del libro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Fronteras de la moral social pone el foco en los límites y alcances de esa moral entre dos referencias: Evangelii gaudium y Magnifica humanitas. El enfoque es teológico, como indica la colección PRESENCIA TEOLOGICA.",
       "evidencias": [
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "352 páginas en tapa blanda componen el volumen de Editorial SAL Terrae dentro de PRESENCIA TEOLOGICA. Julio Luis Martínez Martínez SJ recorre el arco de Evangelii gaudium a Magnifica humanitas en esa única presentación impresa. La fecha editorial es 2026-06-26 y el idioma registrado es castellano.",
+      "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "edicion"
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y tema con Al servicio de la dignidad humana: Claves de lectura de 'Magnifica humanitas': 508 (El Pozo de Siquén), de Julio Luis Martínez Martínez SJ, que también aborda Magnifica humanitas. Frente a ese título más centrado en claves de lectura, Fronteras de la moral social. De Evangelii gaudium a Magnifica humanitas (PRESENCIA TEOLOGICA) plantea un recorrido entre dos documentos.",
+      "texto": "Al servicio de la dignidad humana: Claves de lectura de 'Magnifica humanitas': 508 (El Pozo de Siquén), también de Julio Luis Martínez Martínez SJ, se centra en claves de lectura de Magnifica humanitas. Fronteras de la moral social amplía el arco hasta Evangelii gaudium y se ubica en PRESENCIA TEOLOGICA.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788429333343"
@@ -36,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7893aea21a6fc0a5",
+  "fuente_hash": "1951ab545cca7db0",
   "origen": "meta-web"
 }

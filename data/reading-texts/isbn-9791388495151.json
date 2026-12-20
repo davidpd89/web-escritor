@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien sigue manga de fantasía y aventuras en formato cómic encontrará en RE cervin, vol. 9 de Kousuke Hamada una entrega de 192 páginas; el título lo identifica como el n.º 9. No encaja con quien no lee cómic y novela gráfica o quiere una historia autoconclusiva sin serie.",
+      "texto": "El título lo identifica como el n.º 9 de la serie de Kousuke Hamada, pensada para quienes siguen la continuidad de RE cervin, vol. 9. Quien ya conoce la entrega anterior entra directamente en este volumen de Milky Way Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda con 192 páginas entre los formatos disponibles de RE cervin, vol. 9, un tamaño habitual para manga que facilita la lectura seguida y guardar la colección. No hay edición en Kindle o audiolibro según la ficha, por lo que la elección es la edición en papel de Milky Way Ediciones.",
+      "texto": "Milky Way Ediciones edita RE cervin, vol. 9 en tapa blanda con 192 páginas en castellano. El registro de publicación corresponde al 2026-10-29, sin otras variantes listadas para este volumen.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "RE cervin, vol. 8 comparte autor, editorial y extensión de 192 páginas con este tomo de Kousuke Hamada. Albus cambia el mundo vol. 3, en cambio, traslada la lectura a otra serie firmada por Akihisa Maki y Miki Yatsubo.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055744",
+        "isbn-9791388055898"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0240c5ac2218d524",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

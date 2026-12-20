@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica de aventuras y ciencia ficción que sigan a Michael Fiffe. El título lo identifica como el n.º 2, así que quien empiece de cero puede echar en falta el volumen anterior.",
+      "texto": "Michael Fiffe entrega en Copra: Libro 2 una segunda entrega de cómic y novela gráfica con peso de aventuras y ciencia ficción. El volumen alcanza las 432 páginas en castellano, una extensión notable frente a grapas breves.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que la decisión es cómo cuidar un cómic de 432 páginas de Michael Fiffe. La cubierta flexible aligera un tomo que el título identifica como el n.º 2, pero el lomo sufre si se abre del todo o se guarda tumbado bajo otros libros. En vertical y sin forzar la apertura se conserva mejor para releerlo.",
+      "texto": "Moztros Producciones edita Copra: Libro 2 en Tapa blanda · Moztros Producciones SL, único formato disponible en el catálogo. Reúne 432 páginas bajo el ISBN 9791387953867, con fecha de publicación 2026-10-15.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "autores",
-        "titulo",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Teenage Mutant Ninja Turtles vol. 3, de Gene Luen Yang, Freddie E. Williams II, este tomo no se apoya en una cabecera franquiciada tan conocida. Comparte terreno de viñetas con Teenage Mutant Ninja Turtles: Battle Nexus, de Tom Waltz, Paul Allor, Sophie Campbell, Caleb Goellner, Erik Burnham, Isaac Escorza, Esau Escorza, Ben Bishop, Vitor Cafaggi, Omar Francia, Sarah Myer, pero concentra sus 432 páginas en una sola entrega numerada de Michael Fiffe.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388484049",
+        "isbn-9791388484384",
+        "isbn-9791388484162"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fb62d46e52160ecc",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

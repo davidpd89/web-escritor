@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El acantilado de cristal de Alberto Muriel Pina encaja con lectores de misterio y thriller que siguen la línea de Platero CoolBooks. Quien no busque novela con intriga sostenida a lo largo de 298 páginas encontrará otras opciones más ajustadas.",
+      "texto": "Con 298 páginas, El acantilado de cristal de Alberto Muriel Pina se sitúa en el terreno del misterio y el thriller. Llegó a librerías en castellano el 2026-10-02 a través de Platero CoolBooks.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, El acantilado de cristal reúne 298 páginas fáciles de llevar, anotar y prestar. Al ser el único entre los formatos disponibles, toda la edición de Platero CoolBooks queda en ese soporte de tapa blanda.",
+      "texto": "Platero CoolBooks publica El acantilado de cristal en tapa blanda y reúne 298 páginas. Esta edición impresa concentra la disponibilidad registrada del libro.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El robo del galileo acompaña a El acantilado de cristal en el catálogo como referencia de misterio, mientras que El puzle de cristal: 2 comparte el eco de cristal en el título. Frente a una entrega numerada como El puzle de cristal: 2, este volumen de Platero CoolBooks se presenta sin numeración de serie en su cabecera.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388290817",
+        "isbn-9788408205692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a51948f33a9cd7dc",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en las biografías gráficas, la historia literaria y la independencia femenina. Encaja menos con quienes buscan una obra de ficción o prefieren conocer la trayectoria de una escritora únicamente a través de sus publicaciones.",
+      "texto": "París, 3 de agosto de 1954: Sidonie Gabrielle Colette agoniza con 81 años y recibe funeral de Estado. Séverine Vidal recorre después sus oficios de escritora, periodista, crítica y artista de music-hall.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la autonomía personal y profesional de Colette frente a las convenciones de su tiempo. Su actividad periodística, literaria y artística permite examinar las distintas facetas de su trayectoria, junto con el reconocimiento institucional que recibió al final de su vida.",
+      "texto": "Funeral de Estado, negativa de la Iglesia católica y presidencia de la Academia Goncourt marcan hitos de Colette. También se recorre su ruptura con normas sociales y morales de la época.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 240 páginas de narrativa gráfica. El soporte impreso permite apreciar la composición de las páginas y volver a consultar las distintas etapas de la biografía sin depender de un dispositivo electrónico.",
+      "texto": "Colette, de Séverine Vidal, suma 240 páginas en tapa blanda de Garbuix Books, en castellano y con fecha editorial 2026-10-28. Esa única presentación recorre desde su muerte en París el 3 de agosto de 1954 hasta sus años de escritora, periodista y presidenta de la Academia Goncourt.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La verdadera historia del Far west. Calamity Jane: 1 sitúa a Martha Jane Canary en Deadwood en julio de 1876. Colette se concentra en París, la Academia Goncourt y la vida de Sidonie Gabrielle Colette hasta 1954.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467986419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e5b5d77151d0b98",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieran leer a Geoffrey Chaucer en la edición en castellano de Austral Editorial, con sus 528 páginas de relatos. No encaja con quien busque una novela contemporánea breve, porque se trata de una obra clásica en forma de cuentos.",
+      "texto": "Cuentos de Canterbury (Clásica), de Geoffrey Chaucer, reúne cuentos en 528 páginas dentro de la colección Clásica. La editorial lo incluye en clásicos, historia y narrativa contemporánea, como recopilación extensa de relatos.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 528 páginas se prestan a leer un cuento cada vez y volver al volumen con calma. En Kindle, ese mismo volumen se lleva entero en el móvil sin cargar con su peso.",
+      "texto": "Austral Editorial lo ofrece en tapa blanda con 528 páginas. También consta en Kindle, sin audiolibro.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de Ana María Matute reúne cuentos de una autora, como Cuentos de Canterbury (Clásica) reúne los de Geoffrey Chaucer. La diferencia está en la colección Clásica de este último.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423370047"
       ]
     }
   ],

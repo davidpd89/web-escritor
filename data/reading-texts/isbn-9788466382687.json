@@ -4,39 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie de Carmen Mola protagonizada por la inspectora Elena Blanco y busca misterio y thriller en formato largo. No encaja con quien evita la novela negra contemporánea ni con quien busca lecturas breves, pues son 464 páginas.",
+      "texto": "El título identifica esta novela de Carmen Mola como el n.º 4 de la serie Inspectora Elena Blanco. Sus 464 páginas en libro de bolsillo se dirigen a lectores adultos de misterio y thriller que siguen las entregas de la saga.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se presenta como Las madres (Inspectora Elena Blanco 4) en versión de bolsillo para el verano dentro de Ahora por menos. Son 464 páginas en castellano bajo el sello de Penguin Bolsillo, con salida editorial el 4 de junio de 2026.",
+      "texto": "Penguin Bolsillo publica esta entrega como edición especial limitada Verano dentro de la campaña Ahora por menos. Sale en castellano en libro de bolsillo, con 464 páginas y fecha de publicación editorial del 4 de junio de 2026.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "editorial",
+        "titulo",
+        "idioma",
+        "edicion",
         "numero_paginas",
-        "fecha_publicacion",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda el libro de bolsillo de 464 páginas resulta transportable y resiste la lectura fuera de casa propia del verano. En Kindle la misma edición de Penguin Bolsillo se lleva entera en el móvil y facilita la lectura nocturna.",
+      "texto": "Tapa blanda, Kindle y audiolibro son las tres opciones para leer las 464 páginas de Las madres (Inspectora Elena Blanco 4) (edición especial limitada Verano) (Campaña | Ahora por menos). Al tratarse de un volumen extenso de misterio, el audiolibro y el Kindle ofrecen alternativas al formato físico en libro de bolsillo de Penguin Bolsillo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
+        "titulo",
+        "edicion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora con Los Huérfanos (Novela Negra) / The Orphans (Noir), de Carmen Mola, aunque Las madres (Inspectora Elena Blanco 4) (edición especial limitada Verano) (Campaña | Ahora por menos) pertenece a la serie Inspectora Elena Blanco. Frente a El canto de los grillos (Serie Luciérnagas 2) (edición especial limitada Verano) (Campaña | Ahora por menos), de Paul Pen, que es la segunda entrega de su propia serie, aquí se avanza hasta la cuarta novela protagonizada por la inspectora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073948067",
+        "isbn-9788466391412"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "188d5bd1cd8cb636",
-  "origen": "meta-web"
+  "fuente_hash": "2421fc7649f4a69e",
+  "origen": "gemini-web"
 }

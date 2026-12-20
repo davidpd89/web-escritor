@@ -1,27 +1,50 @@
 {
   "id": "isbn-9798182861359",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las tradiciones religiosas de Ifá y en relatos que transmiten enseñanzas espirituales mediante conflictos entre personajes. Su planteamiento narrativo responde menos a quienes buscan instrucciones rituales detalladas o un manual sistemático de adivinación.",
+      "texto": "Babalawo Ifadahunsi Obafemi cuenta en Ilé If una prueba entre Olùmràn y Babaláwos con dos calabazas tapadas. Quien quiera una historia breve sobre Ifá y el remedio antes del séptimo día tiene ese relato.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ver lo escondido y nombrar lo que viene no basta en la prueba de la plaza: importa decir el significado y qué hacer. La frase Ifá làgbà resume esa diferencia entre ver más lejos y traer el remedio.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 50 páginas, una extensión que permite completar la historia en una sesión de lectura. El formato físico también facilita volver a los episodios que desarrollan la enseñanza religiosa central del relato.",
+      "texto": "50 páginas bastan para la prueba de las dos calabazas en Ilé If que cuenta Babalawo Ifadahunsi Obafemi. Ifá es supremo sale en tapa blanda de Nubala Publishing, en castellano y con fecha 2026-10-27.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La prueba del cielo (Autoayuda y superación) vuelve en tapa dura al debate entre ciencia y fe, mientras Ifá es supremo cuenta una prueba con calabazas en Ilé If. Una obra discute creencias; la otra las pone en escena con Olùmràn y Babaláwos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408331223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c71bc72b5781b4c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4cd71e104536dfd1",
+  "origen": "meta-web"
 }

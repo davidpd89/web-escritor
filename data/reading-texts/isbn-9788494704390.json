@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en humor y relatos. No encaja con quien busca una novela larga de un solo arco, porque Fatal, gracias, de Oti Corona Bonet, se incluye en relatos y tiene 240 páginas.",
+      "texto": "Oti Corona Bonet combina humor y relatos con poder y política en Fatal, gracias. Esa mezcla lo separa de una novela continua: son piezas breves en 240 páginas. Amor de Madre Editoras lo publicó el 2024-02-15 en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fatal, gracias, de Oti Corona Bonet, está en tapa blanda en Amor de Madre Editoras, con 240 páginas. En papel se puede abrir por un relato, dejarlo y retomarlo otro día; también se presta con facilidad frente a una lectura en pantalla, que no figura entre los formatos disponibles.",
+      "texto": "240 páginas tiene el volumen en tapa blanda de Amor de Madre Editoras. Fatal, gracias, de Oti Corona Bonet, salió el 2024-02-15 en castellano. No aparecen Kindle, audiolibro ni tapa dura entre las opciones.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nuestra pandilla (Contemporánea | Narrativa), de Philip Roth, aporta el contraste de una narrativa contemporánea firmada por otro autor. Fatal, gracias, de Oti Corona Bonet, se sitúa en relatos con humor y poder y política.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788499082165"
       ]
     }
   ],

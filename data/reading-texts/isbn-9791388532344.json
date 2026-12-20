@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un poemario breve sobre el vínculo con la tierra como Canto a mi tierra. No encaja con quien busca novela o ensayo extenso, porque son 130 páginas de poesía de Juan Pérez García.",
+      "texto": "Juan Pérez García firma Canto a mi tierra, un poemario de Editorial Autografía. Sus 130 páginas reúnen poesía en castellano en torno al canto y la tierra. Es una extensión amplia para leerlo por partes.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Canto a mi tierra se presenta en Tapa blanda, con 130 páginas que caben en bolso y se leen por poemas sueltos. Ese formato de Editorial Autografía funciona para lectura intermitente y para regalo ligero.",
+      "texto": "Editorial Autografía presenta Canto a mi tierra en encuadernación blanda con 130 páginas. No consta Kindle ni encuadernación dura. La edición en castellano de Juan Pérez García lleva fecha 2026-11-11.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Afectos en tierra herida, de José Escolano Gil, comparte la tierra como imagen central del título. Canto a mi tierra, de Juan Pérez García, la convierte en canto y suma 130 páginas de poesía. En Afectos en tierra herida el acento recae en los afectos y la herida.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387806521"
       ]
     }
   ],

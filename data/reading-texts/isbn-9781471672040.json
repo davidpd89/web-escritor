@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía breve en castellano y disfrutan de proyectos colectivos como Proyecto Versicos. No encaja con quien espera una novela larga, porque Al norte de los versos consta de 82 páginas y se mueve en verso.",
+      "texto": "Proyecto Versicos firma Al norte de los versos como poesía vinculada a público infantil y juvenil. El título sitúa los versos como centro, para niños que leen poesía en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, un formato ligero para 82 páginas que se lleva en la mochila y se abre bien en lectura en voz alta. Esa edición de Lulu Press funciona para tenerlo a mano y prestar.",
+      "texto": "82 páginas en tapa blanda edita Lulu Press, sin otra presentación recogida. El poemario de Proyecto Versicos queda así en un único volumen impreso breve.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rimas y animales, de Cynthia Aquino, une rima y animales en el propio título. Al norte de los versos, de Proyecto Versicos, anuncia versos sin concretar animales, y Sabor De Los Versos, de Pilimar Aguilar, juega con el sabor como imagen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781735371931",
+        "isbn-9791399217810"
       ]
     }
   ],

@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes buscan acercarse a la escultura a través de trayectorias vitales, menos indicada para lectores de ficción o de manuales técnicos. Escultoras: Veinte de 10, de Milagros Borrego Chaves, reúne 266 páginas en torno a vidas vinculadas al arte. Quien prefiera novelas con trama cerrada o estudios puramente teóricos puede encontrar otro enfoque.",
+      "texto": "Escultoras: Veinte de 10, de Milagros Borrego Chaves, reúne semblanzas centradas en la escultura a lo largo de 266 páginas. Vision Libros la edita en castellano con fecha de publicación 2026-11-16.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Escultoras: Veinte de 10 resulta manejable para consultar sus 266 páginas en sesiones seguidas o en desplazamientos. La edición de Vision Libros funciona bien como ejemplar de consulta o detalle para quien siga el trabajo de Milagros Borrego Chaves.",
+      "texto": "Vision Libros edita Escultoras: Veinte de 10 en la presentación Tapa blanda · Vision Libros, con 266 páginas en castellano. El ejemplar de Milagros Borrego Chaves lleva ISBN 9791388065606 y fecha de publicación 2026-11-16. En formatos disponibles no figuran alternativas en tapa dura, lectura digital ni audio.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "titulo",
+        "edicion",
         "numero_paginas",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antoni Gaudí, vida y obra (Biografía), de Armand Puig: Antoni Gaudí, vida y obra (Biografía), de Armand Puig comparte el enfoque biográfico sobre un creador, pero se centra en un solo nombre. Con American Friends: Una antología de filias artísticas panamericanas: 1, de Alberto Casal González: American Friends: Una antología de filias artísticas panamericanas: 1, de Alberto Casal González difiere en el marco panamericano y en su estructura de antología.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399247213",
+        "isbn-9791387833732"
       ]
     }
   ],

@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan poemas y baladas en un volumen amplio de 410 páginas. Quien prefiera una antología breve encontrará aquí una extensión mayor para leer por partes.",
+      "texto": "Poemas y baladas sobre una chica peligrosa anuncia el subtítulo de ELLA; el eco de tu ausencia, de Alfonso de la Concepción Merino. Su extensión, 410 páginas, lo aleja del poemario breve y lo acerca a quien quiere una lectura poética larga.",
       "evidencias": [
-        "categorias",
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ELLA; el eco de tu ausencia: Poemas y baladas sobre una chica peligrosa, de Alfonso de la Concepción Merino, está en tapa blanda con 410 páginas. El papel facilita marcar poemas, poner separadores y abrir por una balada concreta sin recorrer todo el volumen. Por grosor se consulta mejor en casa que en trayectos con bolso pequeño.",
+      "texto": "Grupo Editorial Círculo Rojo lo publica en tapa blanda con 410 páginas. No constan Kindle ni audiolibro entre los formatos disponibles de ELLA; el eco de tu ausencia: Poemas y baladas sobre una chica peligrosa.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El alma de la alfalfa: Historias y poemas mezcla historias y poemas, mientras ELLA; el eco de tu ausencia se presenta solo como poemas y baladas. Caminar sobre la tierra y otros intentos, de Blanca Ojeda, ofrece otra voz poética frente a la de Alfonso de la Concepción Merino.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399092509",
+        "isbn-9791388049590"
       ]
     }
   ],

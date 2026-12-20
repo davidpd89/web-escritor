@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El pintor nocturno 01. pack figura+postal está orientado a lectores adultos de cómic y novela gráfica interesados en obras vinculadas al romance. También se dirige a quienes buscan una edición acompañada de objetos coleccionables; no responde a quien prefiere una novela romántica escrita únicamente en prosa.",
+      "texto": "BYEONDUCK abre El pintor nocturno con un pack que incluye figura y postal, dato clave para quien colecciona la serie desde el inicio. El título lo identifica como el n.º 01 y Panini Comics lo clasifica en cómic y novela gráfica.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "edicion"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda (Bunko) de Panini Comics reúne 264 páginas y se presenta como un pack con figura y postal. El formato físico permite conservar juntos el volumen y los complementos anunciados en el título, tanto para lectura como para colección.",
+      "texto": "Pack figura+postal define esta compra de El pintor nocturno 01, además de sus 264 páginas en tapa blanda bunko de Panini Comics. BYEONDUCK abre así la serie con objeto coleccionable incluido, no con un tomo digital alternativo.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "edicion",
         "editorial",
-        "numero_paginas",
-        "titulo",
+        "autores",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor en la palma de su mano 02 sigue al actor Fujinaga ante unas audiciones teatrales, mientras El pintor nocturno 01. Pack figura+postal arranca otra serie con objeto coleccionable. Mermaid prince 01 también abre numeración, pero sin pack de figura y postal en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370581152",
+        "isbn-9791370584061"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "983ba4eef069b47e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1529861e3c51bb6b",
+  "origen": "meta-web"
 }

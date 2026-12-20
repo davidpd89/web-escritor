@@ -4,20 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos que buscan una guía relacionada con el hospital. Quien espere una novela o unas memorias encontrará un planteamiento práctico, como indica el título.",
+      "texto": "Guía para sobrevivir al hospital, de Bernardo Rivera Pérez, plantea el hospital como problema práctico desde el título. Son 210 páginas en castellano que la editorial incluye en salud, dentro de guías y referencia. Su publicación editorial es 2026-08-13.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial",
         "categorias",
-        "titulo"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Guía para sobrevivir al hospital, de Bernardo Rivera Pérez, consta en tapa blanda. Con 210 páginas, el papel permite marcar apartados, doblar una esquina o volver a una consulta concreta sin depender de una pantalla. No hay alternativa de Kindle entre los formatos disponibles para llevarla en el móvil.",
+      "texto": "Editorial Letra Minúscula publica Guía para sobrevivir al hospital, de Bernardo Rivera Pérez, en tapa blanda con 210 páginas en castellano. La publicación editorial es 2026-08-13 y se clasifica en guías y referencia. No figura Kindle entre los formatos disponibles para esta guía de salud.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los problemas de los ojos y de la vista, de Hesperian Health Guides, comparte el terreno de salud práctica. Guía para sobrevivir al hospital, de Bernardo Rivera Pérez, se diferencia al organizarse en torno al hospital y no a un problema concreto de vista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781942919582"
       ]
     }
   ],

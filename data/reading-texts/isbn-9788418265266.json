@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788418265266",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a lectores de poesía y estudios literarios vinculados a Jaén y a la tradición de San Juan de la Cruz; no es la mejor elección para quien busca prosa narrativa rápida. El trabajo de Dámaso Chicharro llega de la mano del Instituto de Estudios Giennenses.",
+      "texto": "Jaén, sus tierras y sus poetas son el marco de este ensayo de Dámaso Chicharro sobre San Juan de la Cruz. Quien busca esa relación entre San Juan de la Cruz y Jaén tiene aquí el estudio acotado a ese territorio.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda acompaña bien sus 248 páginas para una lectura pausada en casa o en trayectos. Por su extensión y tema local, funciona como volumen de consulta literaria más que como lectura al paso.",
+      "texto": "Instituto de Estudios Giennenses publica San Juan de la Cruz en las tierras y en los poetas de Jaén en tapa blanda. El ensayo suma 248 páginas en castellano.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fulgor de brasa: La poesía y poética de Antonio Carvajal (MIRTO ACADEMIA) también estudia a un poeta concreto, como San Juan de la Cruz en las tierras y en los poetas de Jaén. Antonio Chicharro Chamorro se centra en Antonio Carvajal, mientras Dámaso Chicharro cruza a San Juan de la Cruz con Jaén.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494441967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ab6d838174957fd",
-  "origen": "gemini-web"
+  "fuente_hash": "38c47725d95fa0e4",
+  "origen": "meta-web"
 }

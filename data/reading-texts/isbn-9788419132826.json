@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la narrativa contemporánea de Diego Vaya y en una novela de 248 páginas. No encaja con quien busque un libro infantil o una lectura de género con una trama de misterio.",
+      "texto": "Diego Vaya obtuvo el XLV Premio de Novela Felipe Trigo con Al final de las voces, dato que distingue esta novela de otras de Fuera de colección. Fundación José Manuel Lara la publica en castellano. Las voces del título marcan su imagen central.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 248 páginas se llevan con facilidad y se guardan sin ocupar mucho sitio. En Kindle se lleva entero en el móvil para leer fuera de casa sin cargar el ejemplar físico.",
+      "texto": "Fundación José Manuel Lara publica Al final de las voces, de Diego Vaya, con ISBN 9788419132826 y 248 páginas en tapa blanda. Fuera de colección y el XLV Premio de Novela Felipe Trigo identifican esta edición en castellano, fechada en 2026-04-15. Kindle es la segunda opción; audiolibro no aparece.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "isbn13",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El librero de Macondo: XXIX Premio de Novela Ciudad de Badajoz (Fuera de colección) comparte colección y premio de novela con Al final de las voces. Roser Amills remite a Macondo y a un librero; Diego Vaya pone las voces en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419132857"
       ]
     }
   ],

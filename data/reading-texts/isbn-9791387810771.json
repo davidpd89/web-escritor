@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La consteladora se dirige a lectores que buscan una obra de misterio de extensión intermedia, con 320 páginas. Su orientación hacia la intriga responde a preferencias distintas de las de quienes buscan una lectura centrada exclusivamente en el romance o el humor.",
+      "texto": "Sònia Guillén firma La consteladora, un título de misterio centrado en esa figura nombrada en portada. Quien busca una novela de misterio identificada por su protagonista titular encuentra aquí ese punto de partida.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Contraluz reúne 320 páginas y ofrece una encuadernación rígida para conservar el ejemplar o regalarlo. Kindle permite continuar la lectura durante los desplazamientos, ajustar el tamaño de letra y prescindir del peso del volumen físico.",
+      "texto": "Contraluz ofrece La consteladora en tapa dura de 320 páginas y también en Kindle. La elección es entre ese impreso en tapa dura y la versión Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El enigma del retrato pone un retrato como enigma, mientras que La consteladora nombra a una figura como centro del título. Rosas muertas, de Malenka Ramos, se distingue por las rosas muertas frente a esa consteladora de Sònia Guillén.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409953790",
+        "isbn-9791387810672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "553ce571c36982a5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

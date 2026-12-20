@@ -1,27 +1,42 @@
 {
   "id": "isbn-9781021240460",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia botánica y busca organografía, fisiología, metodología y geografía de las plantas. No encaja con quien busca una guía breve para identificar plantas en una salida.",
+      "texto": "Organografía, fisiología, metodología y geografía de las plantas estructuran el curso de botánica de Miguel Colmeiro. También anuncia cuadro de las familias con propiedades y usos, y geografía botánica.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Legare Street Press, con 574 páginas. Es un curso de botánica para trabajar sobre la mesa: consultar el cuadro de las familias, las propiedades y usos, y la geografía botánica. No consta en Kindle, así que la búsqueda en pantalla no sustituye a este tomo en papel.",
+      "texto": "574 páginas en tapa blanda contienen el Curso De Botánica Ó Elementos De Organografía, Fisiología, Metodología Y Geografía De Las Plantas... de Miguel Colmeiro. La edición en castellano de Legare Street Press, de 2023-07-18, es la única disponible para ese curso con cuadro de las familias y geografía botánica.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ensayo Sobre Las Variedades De La Vid Común Que Vegetan En Andalucía Con Un Índice Etimológico Y Tres Listas De Plantas En Que Se Caracterizan Varias Especies Nuevas... comparte el estudio de plantas. El curso de Miguel Colmeiro abarca organografía, fisiología, metodología y geografía de las plantas, frente a las variedades de la vid común en Andalucía.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021221483"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3373e209e010a913",
+  "fuente_hash": "e9f33a4c600f4979",
   "origen": "meta-web"
 }

@@ -1,30 +1,44 @@
 {
   "id": "isbn-9789505187003",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en comprender las relaciones familiares desde una perspectiva psicológica. Su vinculación con el psicoanálisis encaja con intereses académicos o profesionales, más que con la búsqueda de entretenimiento narrativo o actividades infantiles.",
+      "texto": "Redes familiares 2a ED (Psicologia y psicoanalisis), escrita por Carolyn L. Attneave y Ross V. Speck, se presenta como segunda edición de trabajo técnico. Amorrortu la publica en castellano con 160 páginas desde el 2026-11-16.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Amorrortu publica esta edición en tapa blanda, con 160 páginas en castellano. El formato permite manejar el volumen durante sesiones de estudio, realizar anotaciones sobre el papel y transportarlo entre distintos espacios de trabajo.",
+      "texto": "Amorrortu comercializa Redes familiares 2a ED (Psicologia y psicoanalisis) en tapa blanda, con 160 páginas. En formatos disponibles no aparece ninguna edición digital ni de audio.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
-        "idioma",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lenguaje en el psicoanalisis, el 2a ED (Psicologia y psicoanalisis), de André Green: Lenguaje en el psicoanalisis, el 2a ED (Psicologia y psicoanalisis), de Andre Green comparte el formato de segunda edición en psicoanálisis, aunque se centra en el lenguaje. Frente a Del Pensamiento Clínico Al Paradigma Contemporáneo: Conversaciones (PSICOLOGIA Y PSICOANALISIS), de André Green: Del Pensamiento Clínico Al Paradigma Contemporáneo: Conversaciones (PSICOLOGIA Y PSICOANALISIS), de Andre Green, cambia el planteamiento de redes familiares por el diálogo clínico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789505182589",
+        "isbn-9789505182855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da26dfba8e519f26",
-  "origen": "chatgpt-web"
+  "fuente_hash": "13875862977136af",
+  "origen": "gemini-web"
 }

@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de las lecturas sobre historia y actividades de ocio. Su orientación hacia el tiempo libre responde a intereses distintos de los de quienes buscan una novela de ficción o un manual de formación profesional.",
+      "texto": "Jordi Domínguez firma No es solo un juego para Panenka, editorial vinculada en el título a una lectura que va más allá del juego. La obra se presenta sin número de páginas en los datos de edición y con ese planteamiento como reclamo principal.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Panenka permite conservar el ejemplar físico, prestarlo o regalarlo. La versión Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra en dispositivos compatibles, sin necesidad de transportar el libro impreso.",
+      "texto": "Panenka publica No es solo un juego en tapa blanda y también en Kindle. La elección se limita a esas dos opciones disponibles.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Balón de Estado: Geopolítica, propaganda y diplomacia deportiva en la historia de los Mundiales, de Paula Lopez, delimita su tema en los Mundiales y la diplomacia deportiva. No es solo un juego, de Jordi Domínguez, anuncia un planteamiento más abierto desde su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370674731"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1bd9bd4163994d76",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

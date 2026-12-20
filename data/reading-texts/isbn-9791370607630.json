@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inocencias destruidas, inocencias restauradas se ajusta a lectores que buscan una obra extensa de ciencia ficción. Sus 440 páginas requieren una dedicación mayor que una narración breve, por lo que encaja menos con quienes disponen de poco tiempo o prefieren historias estrictamente realistas.",
+      "texto": "Jj Santos firma Inocencias destruidas, inocencias restauradas como obra de ciencia ficción. El título ordena el recorrido en dos movimientos, destrucción y restauración de inocencias. Con 440 páginas, es una novela extensa de Grupo Editorial Círculo Rojo.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física reúne 440 páginas en castellano con encuadernación en tapa blanda. Este formato permite abordar una lectura extensa sin el peso adicional habitual de las cubiertas rígidas y facilita el uso de marcapáginas para distribuirla en varias jornadas.",
+      "texto": "Grupo Editorial Círculo Rojo ofrece Inocencias destruidas, inocencias restauradas, de Jj Santos, solo en tapa blanda. Son 440 páginas en castellano para esta obra de ciencia ficción, con fecha editorial 2026-11-04. Kindle y audiolibro quedan fuera de los formatos disponibles, así que la compra es ese volumen impreso en blanda.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles"
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Paria, de Fernando Manuel Muñoz Barrera, sirve como contraste por su título centrado en una figura excluida. Inocencias destruidas, inocencias restauradas pone el acento en un proceso de pérdida y restauración.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370673642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ebdb9d19e2a26991",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

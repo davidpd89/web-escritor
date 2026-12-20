@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en filosofía y en la incertidumbre, en 140 páginas de Joan Gener y Jesús Devesa. Quien busque ficción narrativa encontrará un ensayo en Fractalidad e incertidumbre.",
+      "texto": "La relación entre fractalidad e incertidumbre constituye el objeto de reflexión de Fractalidad e incertidumbre, de Joan Gener y Jesús Devesa. Su planteamiento se sitúa entre el ensayo, la filosofía y la ciencia, por lo que interesa a lectores adultos que buscan examinar ambos conceptos desde una perspectiva teórica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se leen sus 140 páginas en papel y se subraya con facilidad; en Kindle se lleva en el móvil o en el lector electrónico. La elección depende de si se prefiere papel o pantalla.",
+      "texto": "Fractalidad e incertidumbre se ofrece en tapa blanda y Kindle. La edición impresa de Cognitive Technologies tiene 140 páginas en castellano y lleva el ISBN 9798182924788; Kindle constituye la alternativa digital del trabajo de Joan Gener y Jesús Devesa.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caos y Orden, de Antonio Escohotado, comparte con Fractalidad e incertidumbre el interés conceptual por fenómenos que pueden estudiarse desde la filosofía. El primero contrapone caos y orden desde su propio título, mientras que Joan Gener y Jesús Devesa sitúan la reflexión en la fractalidad y la incertidumbre, dentro de un ensayo vinculado también a la ciencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781730958878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f928d8695264c403",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

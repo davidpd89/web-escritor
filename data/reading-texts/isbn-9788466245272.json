@@ -1,34 +1,35 @@
 {
   "id": "isbn-9788466245272",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan historias de mascotas y redes sociales, como sugiere Mi Perro Influencer: 1 (Mi Mascota Influencer). No encaja con quien busca un manual de cuidado canino, porque se presenta como lectura de ocio de María Mañeru Cámara.",
+      "texto": "María Mañeru Cámara abre Mi Mascota Influencer con Mi Perro Influencer: 1 (Mi Mascota Influencer). El título lo identifica como el n.º 1 y centra el interés en un perro influencer, en 128 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Libsa, con fecha 2025-10-31, y no consta Kindle para continuarlo en el móvil. Sus 128 páginas de ocio sobre un perro influencer, de María Mañeru Cámara, dan para varias sesiones y la cubierta flexible se lleva mejor en la mochila que una tapa dura. El título lo identifica como el n.º 1, así que en papel también sirve para colocarlo junto a la entrega del gato si se sigue la colección.",
+      "texto": "Mi Mascota Influencer arranca con este volumen en tapa blanda de Libsa, identificado por 9788466245272. María Mañeru Cámara lo deja en 128 páginas en castellano y no añade Kindle ni audiolibro a Mi Perro Influencer: 1 (Mi Mascota Influencer).",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
+        "isbn13",
+        "autores",
         "numero_paginas",
-        "categorias",
-        "titulo",
-        "autores"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su pareja más clara es Mi Gato Influencer: 2 (Mi Mascota Influencer), de María Mañeru Cámara, con la misma idea de mascota influencer. Se diferencia en el animal protagonista: aquí un perro y allí un gato.",
+      "texto": "Mi Gato Influencer: 2 (Mi Mascota Influencer), de María Mañeru Cámara, continúa la misma serie cambiando el perro por el gato. Mi Perro Influencer: 1 (Mi Mascota Influencer) ocupa el primer puesto de Mi Mascota Influencer.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e86c97f823a4e1f",
+  "fuente_hash": "0725cd37f1f98703",
   "origen": "meta-web"
 }

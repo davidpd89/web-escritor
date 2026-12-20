@@ -1,43 +1,44 @@
 {
   "id": "isbn-9788419555496",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen arte y diseño en volúmenes cortos de 88 páginas. Quien espere una novela debe contar con un libro titulado Waleska Belisario: 5 (Iberoamérica Gráfica. Maestros).",
+      "texto": "Waleska Belisario: 5 (Iberoamérica Gráfica. Maestros) identifica su lugar con el 5 dentro de Iberoamérica Gráfica. Maestros. Sonia Díaz, Felipe Taborda y Gabriel Martínez firman este volumen de Arte y diseño de 88 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Waleska Belisario: 5 (Iberoamérica Gráfica. Maestros), de Sonia Díaz, Felipe Taborda y Gabriel Martínez, consta en tapa blanda de Experimenta, con 88 páginas. Su poco grosor lo hace cómodo para consultar, transportar y reunir varios volúmenes de arte y diseño sin cargar demasiado la estantería. Para regalo conviene entregarlo con cuidado en las esquinas, ya que la cubierta es blanda.",
+      "texto": "Waleska Belisario: 5 (Iberoamérica Gráfica. Maestros) consta en Experimenta únicamente en Tapa blanda. El volumen de Sonia Díaz, Felipe Taborda y Gabriel Martínez tiene 88 páginas en castellano y fecha 2025-12-19.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Vicente Larrea, de Sonia Díaz, Felipe Taborda, Gabriel Martínez, por compartir autoría. Waleska Belisario: 5 (Iberoamérica Gráfica. Maestros) se distingue por el nombre y el número que lleva el título.",
+      "texto": "Gustavo Pedroza: 6 (Iberoamérica Gráfica. Maestros) comparte colección y autores con este volumen. Waleska Belisario: 5 (Iberoamérica Gráfica. Maestros) se distingue por el nombre Waleska Belisario y por llevar el 5.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419555434"
+        "isbn-9788419555632"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "461549ff65e6590a",
+  "fuente_hash": "6f7512e7f8010595",
   "origen": "meta-web"
 }

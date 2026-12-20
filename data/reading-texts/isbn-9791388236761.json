@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Narrativa contemporánea con resonancias espirituales y familiares, escrita por Marilynne Robinson para lectores adultos que buscan prosa reposada. Quien espere acción rápida o divulgación técnica se quedará fuera de su propuesta.",
+      "texto": "Gilead- rústica (Narrativa), de Marilynne Robinson, se sitúa en la narrativa contemporánea relacionada con cuestiones familiares y religiosas. Su clasificación editorial incorpora familia y crianza, además de religión y espiritualidad, lo que identifica los ámbitos de lectura asociados a esta obra.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Galaxia Gutenberg edita Gilead- rústica (Narrativa) en tapa blanda con 272 páginas, una extensión intermedia cómoda para viajes y sesiones continuadas. La encuadernación en rústica prioriza la ligereza frente a un estuche de colección.",
+      "texto": "Gilead- rústica (Narrativa) se presenta en tapa blanda, con una extensión de 272 páginas. Galaxia Gutenberg publica esta edición de Marilynne Robinson en castellano, identificada mediante el ISBN 9791388236761.",
       "evidencias": [
         "titulo",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lectura del Génesis (Ensayo) comparte con Gilead- rústica (Narrativa) el interés por cuestiones religiosas y espirituales dentro de la obra de Marilynne Robinson. La diferencia principal está en la forma literaria: Lectura del Génesis se identifica como ensayo sobre un texto religioso, mientras que Gilead- rústica pertenece a la narrativa contemporánea y también se relaciona con el ámbito familiar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387605780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7c254df3f719a3bb",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

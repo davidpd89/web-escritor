@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y familias que buscan una lectura breve de 36 páginas en castellano. No responde a lo que pide quien busca novelas largas, análisis histórico o tratados especializados.",
+      "texto": "Ramón Rodríguez Vázquez firma Una aventura plumosa, un título de 36 páginas encuadrado en el tramo infantil y juvenil de la colección. Su extensión reducida permite leerlo de una vez o compartirlo en voz alta con lectores iniciales. Publicado por Zies SC en castellano desde el 2026-11-20, encaja cuando se busca un volumen breve frente a obras de mayor metraje.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
         "categorias",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Encuadernada en Tapa blanda por Zies SC, Una aventura plumosa reúne 36 páginas en castellano. No constan ediciones alternativas en tapa dura ni digitales en este catálogo.",
+      "evidencias": [
+        "formato_edicion",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Una aventura plumosa está disponible en Tapa blanda con 36 páginas, pensada para sesiones cortas y lectura compartida. Es un formato físico sencillo de manipular, sin variantes digitales ni de audio en este catálogo.",
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A lomo de cuento por Argentina: el Coquena, de Antonio Orlando Rodríguez, no ancla el relato en un territorio ni en una figura folclórica concreta. Respecto a Antoine y su aventura en el tiempo: Libro 1, de David Rubio de Mingo, prescinde de la estructura seriada de viajes temporales.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781543394030",
+        "isbn-9788409806065",
+        "isbn-9791399267556"
       ]
     }
   ],

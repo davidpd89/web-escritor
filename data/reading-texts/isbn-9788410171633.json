@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en 200 páginas, con firma de Constantino Molina. No encaja con quien busque no ficción o literatura infantil, porque se presenta como narrativa para adultos en el catálogo.",
-      "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Niño parabólico: 215 (Largo recorrido), de Constantino Molina, consta solo en tapa blanda, en la edición de Editorial Periférica de 200 páginas. Son 200 páginas de narrativa contemporánea en un volumen flexible, cómodo para leer en transporte o en la cama y para regalar sin encuadernación rígida. No consta Kindle, de modo que la lectura en móvil queda fuera.",
+      "texto": "Niño parabólico: 215 (Largo recorrido) interesa a quien sigue Largo recorrido y busca el número 215 de Constantino Molina. Editorial Periférica lo clasifica en narrativa contemporánea y lo deja en 200 páginas, una medida contenida para una novela.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "9788410171633 identifica el tomo en tapa blanda de Editorial Periférica fechado en 2025. Niño parabólico: 215 (Largo recorrido) ocupa 200 páginas en castellano y no suma Kindle ni audiolibro.",
+      "evidencias": [
+        "isbn13",
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corazón de siete leguas: 213 (Largo recorrido), de Katharina Winkler, comparte colección con Niño parabólico: 215 (Largo recorrido). La numeración los separa por dos puestos y cambia la autoría de Constantino Molina a Katharina Winkler.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410171657"
       ]
     }
   ],

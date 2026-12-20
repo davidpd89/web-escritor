@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ReBelaciones: 6 (Antologías), de Edith Del Campo y Madame Eloise, suma 270 páginas en piezas reunidas bajo un mismo volumen. Encaja con lectores adolescentes que prefieren leer por partes y cambiar de historia sin esperar al final de una novela; no encaja con quien busca un único protagonista seguido de principio a fin.",
+      "texto": "ReBelaciones: 6 (Antologías), de Edith Del Campo y Madame Eloise, se clasifica como juvenil, fantasía y relatos. El título lo identifica como el n.º 6, dato clave si se sigue la antología en orden.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ReBelaciones: 6 (Antologías), de Edith Del Campo y Madame Eloise, se ofrece en tapa blanda en Con Pluma y Píxel. Sus 270 páginas quedan en un volumen flexible, cómodo para leer una pieza, cerrar el libro y retomarlo otro día sin cargar una encuadernación rígida. Ese manejo conviene a quien alterna lecturas breves en transporte, en clase o antes de dormir.",
+      "texto": "270 páginas en tapa blanda reúnen ReBelaciones: 6 (Antologías), de Edith Del Campo y Madame Eloise, en Con Pluma y Píxel. La ficha de formatos disponibles incluye únicamente esa edición impresa, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos...Realidad o Fantasía, de Rosa Fuentes, comparte el terreno del cuento fantástico con ReBelaciones: 6 (Antologías). Cuentos de la Dragonlance nº 06/06 La Guerra de la Lanza: 6, de Margaret Weis y Tracy Hickman, se ancla en cambio a Dragonlance.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445011362",
+        "isbn-9780359180509"
       ]
     }
   ],

@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791370610586",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la regulación tributaria, el fraude fiscal y los derechos del contribuyente ante la automatización. Su perspectiva jurídica resulta menos acorde con quienes buscan aprender a utilizar herramientas informáticas.",
+      "texto": "Carlos Pedrosa Lopez examina qué límites jurídicos tiene la inteligencia artificial dentro de la Administración tributaria española. Datos, fraude y derechos del contribuyente son los tres frentes que ordenan su análisis.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 200 páginas destinado al estudio de cuestiones tributarias. Su extensión permite combinar una lectura completa con consultas posteriores y anotaciones sobre los aspectos jurídicos tratados.",
+      "texto": "Carlos Pedrosa Lopez suma 200 páginas en tapa blanda dentro de Aranzadi. Su análisis tributario en castellano lleva ISBN 9791370610586 y fecha 2026-12-28. No consta una segunda encuadernación para este título.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La información y asistencia al obligado tributario mediante herramientas de inteligencia artificial (Monografía) coincide en tributación e inteligencia artificial, pero se concentra en informar y asistir al obligado. Introducción al sistema tributario español (Manuales) presenta el sistema tributario español sin ese foco tecnológico.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610777",
+        "isbn-9788410857599"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a66b77a4d4b01937",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2bd2331ac59efa18",
+  "origen": "meta-web"
 }

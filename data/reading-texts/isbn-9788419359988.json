@@ -1,26 +1,51 @@
 {
   "id": "isbn-9788419359988",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el poder y la política y se interesa por Donald Trump, Dmitry Rybolovlev y el Kremlin. Quien busque ficción o historia alejada de la actualidad encontrará aquí un enfoque distinto.",
+      "texto": "Quienes siguen las conexiones entre poder económico y geopolítica en torno a Donald Trump, Dmitry Rybolovlev y el Kremlin tienen en El juego multiple del siglo: Donald Trump y Dmitry Rybolovlev en la correa del Kremlin: 32 (SYNERGIAS) un análisis centrado en esos vínculos. Yuri Felshtinsky plantea una lectura de política internacional y relaciones de influencia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen sitúa el cruce de intereses entre figuras políticas y financieras en el marco de la colección SYNERGIAS. Su enfoque combina geopolítica y dinámicas de poder sin detenerse en un único episodio aislado.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es tapa blanda, práctica para llevar y consultar fuera de casa. Sus 244 páginas hacen que el ejemplar físico resulte manejable para leer por capítulos.",
+      "texto": "Editorial Eas edita este título en tapa blanda con 244 páginas en castellano. El catálogo registra únicamente esa encuadernación, con fecha de publicación del 10 de septiembre de 2026.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Tiempo de monstruos: Trump y la crisis de la hegemonía estadounidense: 1 (Singular), de Alberto Toscano, el libro de Yuri Felshtinsky articula el caso alrededor del nexo concreto con Dmitry Rybolovlev y el Kremlin. Frente a Centroamérica: Rendir cuentas para que la gente cuente, de Luis Guillermo Solís, se desplaza de la agenda regional hacia la disputa de potencias.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432322150",
+        "isbn-9786072647015"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c10c275823dfe4b7",
-  "origen": "meta-web"
+  "fuente_hash": "92ed3967b802d764",
+  "origen": "gemini-web"
 }

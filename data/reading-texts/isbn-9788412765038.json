@@ -4,18 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de narrativa contemporánea que prefieren una extensión contenida. Sus 192 páginas no encajan con quien busca un volumen muy breve ni con quien pide literatura infantil.",
+      "texto": "Legado, de Agustín Márquez Díaz, es narrativa contemporánea de 192 páginas en La Navaja Suiza Editores. Sin subtítulo, la decisión se apoya en el título de una palabra, la autoría y una extensión de novela corta.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, adecuada para leer en casa o llevar en el bolso sin el peso de un tomo rígido. Las 192 páginas forman un ejemplar impreso de tamaño habitual para subrayar o prestar.",
+      "texto": "Legado, de Agustín Márquez Díaz, está únicamente en tapa blanda de La Navaja Suiza Editores. La novela de narrativa contemporánea suma 192 páginas en castellano, con ISBN 9788412765038 y fecha 2024-04-01. Sin Kindle ni audiolibro, la elección se limita a ese impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cobertizo, de Pablo Gutiérrez, nombra un espacio concreto, mientras Legado, de Agustín Márquez Díaz, deja su tema en una palabra abstracta. El año en que hablamos con el mar, de Andrés Montero, añade un marco temporal y el mar, dos datos que el título Legado no da.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410234185",
+        "isbn-9788410234123"
       ]
     }
   ],

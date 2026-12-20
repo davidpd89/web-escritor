@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de narrativa contemporánea que busquen una novela de 224 páginas de María Cicuéndez Luna. Quien prefiera género histórico, terror o romance anunciado como tal encontrará otra propuesta.",
+      "texto": "La heredera de la amatista, de María Cicuéndez Luna, pertenece a la narrativa contemporánea para adultos. Su título introduce una figura heredera y una amatista como referencias centrales, elementos que delimitan su presentación temática dentro de la ficción contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La heredera de la amatista, de María Cicuéndez Luna, consta en tapa blanda de Ediciones JC, con 224 páginas en un formato ligero para leer en casa o llevar en una bolsa. Esa extensión permite avanzar por capítulos en sesiones cortas y prestar el ejemplar sin cargar un volumen grueso o rígido.",
+      "texto": "Las 224 páginas de La heredera de la amatista están encuadernadas en tapa blanda. Ediciones JC publicó esta versión en castellano el 2024-01-15, con María Cicuéndez Luna como autora.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De asfalto y de tomillo: 1 (Narradores de nuestro tiempo), de María Ángeles Chavarría, comparte con La heredera de la amatista su vinculación con la narrativa contemporánea. La obra de María Ángeles Chavarría presenta un cambio vital relacionado con un certamen literario y Ernesto Allué; el título de María Cicuéndez Luna introduce una herencia asociada a una amatista.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387719944"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a8d642334e28939b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

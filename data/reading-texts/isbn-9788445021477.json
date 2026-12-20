@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio Runa propone 464 páginas entre misterio y ciencia ficción para quien quiere una lectura larga de género. Quien prefiera relatos breves o una historia sin ese componente especulativo puede dejarlo para otro momento.",
+      "texto": "Antonio Runa firma SuprAdalid, 464 páginas entre misterio y thriller y ciencia ficción en Minotauro. Es una novela larga, de las que exigen compromiso de lectura frente a títulos de extensión media. El título concentra la propuesta en esa palabra, SuprAdalid, sin subtítulo explicativo.",
       "evidencias": [
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 464 páginas se presentan en tapa blanda, manejable pese a la extensión para leer en casa o de viaje. No hay otra opción recogida para SuprAdalid.",
+      "texto": "Minotauro publica SuprAdalid, de Antonio Runa, en tapa blanda con 464 páginas. La edición del 2026-06-03 no tiene Kindle ni audiolibro. Quien lo elija lo leerá en ese único volumen impreso de 464 páginas.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Foso de los Olvidados, de Antonio Runa, comparte autor con SuprAdalid. La materia de las sombras, de Antonio Runa, también es suya, así que la comparación pasa por tres títulos del mismo autor con planteamientos anunciados de forma distinta en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445019573",
+        "isbn-9788445016800"
       ]
     }
   ],

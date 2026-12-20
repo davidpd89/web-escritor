@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan humor en 150 páginas, en la línea de Bebé olímpico, de Alfonso Corral Bermejo. Quien prefiera una biografía deportiva al uso o un texto infantil encontrará otro enfoque.",
+      "texto": "Bebé olímpico, de Alfonso Corral Bermejo, junta en el título infancia y competición deportiva. Quien busca humor breve alrededor de esa imagen tiene un volumen de 150 páginas, no una biografía deportiva al uso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bebé olímpico, de Alfonso Corral Bermejo, se ofrece en tapa blanda en la edición de Rubric en castellano. Sus 150 páginas forman un volumen manejable para llevar en el bolso, leer en trayectos cortos y regalar sin cargar con un tomo grande. Quien prefiera leer en pantalla o conservarlo en tapa dura tendrá que valorar que esa es la única opción recogida.",
+      "texto": "Alfonso Corral Bermejo firma Bebé olímpico en un impreso en castellano de Rubric, en tapa blanda y con 150 páginas, fechado editorialmente el 2026-10-19. Es el único formato disponible: no hay Kindle ni audiolibro, así que quien lo quiera tendrá que hacerse con ese volumen breve en papel.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "editorial",
         "numero_paginas",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas marianas: Relatos de una soltera (casi) siempre en crisis / The Mariana Chronicles: Tales of a Single Woman in (Nearly) Perpetual Crisis: ... of a Single Woman in Nearly Perpetual Crisis comparte el humor en relatos breves. Bebé olímpico se concentra en la figura del bebé; Mariana H, en una soltera en crisis.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073862387"
       ]
     }
   ],

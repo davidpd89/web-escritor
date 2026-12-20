@@ -4,37 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un cuento infantil breve de Eric Carle para leer en voz alta. No encaja con quien espera una novela o un libro de actividades, porque la obra se encuadra en Infantil y juvenil y tiene formato de álbum.",
+      "texto": "Lectores infantiles y familias que buscan un álbum ilustrado clásico tienen en Eric Carle una propuesta de cuento breve. La ficha lo sitúa en infantil y juvenil, con presencia también en familia y crianza y relatos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es la edición especial por el 40º aniversario de Beascoa en tapa dura. Consta de 34 páginas y mantiene el título Papá, por favor consígueme la luna (edición especial por el 40º aniversario) (Eric Carle): Edición especial 40 aniversario. Se publicó el 2026-09-17.",
+      "texto": "Beascoa presenta esta tirada como edición especial 40 aniversario de Papá, por favor consígueme la luna (edición especial por el 40º aniversario) (Eric Carle). Mantiene el formato de álbum corto de 34 páginas fechado el 2026-09-17.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
         "fecha_publicacion",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, con 34 páginas de cartón que resisten el uso repetido con niños pequeños. Ese soporte favorece la lectura compartida y el regalo, frente a una lectura en móvil.",
+      "texto": "Beascoa concentra las 34 páginas de Papá, por favor consígueme la luna (edición especial por el 40º aniversario) (Eric Carle): Edición especial 40 aniversario (Cuentos infantiles) en tapa dura como única modalidad del catálogo. Registrada con el ISBN 9788448873448 y fecha 2026-09-17 en castellano, carece de variantes en tapa blanda o Kindle dentro de esta ficha. Es la opción directa si se quiere la edición conmemorativa de Eric Carle en encuadernación rígida.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a El cuento de Perico el Conejo (edición especial por el 120º aniversario) (Cuentos infantiles) comparte la condición de clásico infantil conmemorado en edición aniversario. Difiere de Bluey. Recopilatorio de cuentos - Más cuentos de 5 minutos: 6 cuentos en 1 solo libro (Cuentos infantiles) por centrarse en una única historia breve en vez de una antología de piezas cortas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448861872",
+        "isbn-9788448872069"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f8764d60a146f09",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

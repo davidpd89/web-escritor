@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca autoayuda en castellano dentro de desarrollo personal, a partir de una propuesta de Mónica Guzmán Chacón. No encaja si quiere narrativa o manual técnico, porque La gotita Renacer se incluye en autoayuda.",
+      "texto": "Mónica Guzmán Chacón firma La gotita Renacer, una obra de 272 páginas orientada a quienes buscan lecturas breves de reflexión y cambio vital. Su encuadre editorial la sitúa en Desarrollo personal y Ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda en la edición de Lula Editorial y consta de 272 páginas. Ese formato permite subrayar y volver a páginas concretas sin depender de pantalla.",
+      "texto": "Tapa blanda · Lula Editorial reúne las 272 páginas de La gotita Renacer en castellano bajo el ISBN 9791399303919, sin edición en tapa dura, Kindle ni audiolibro. El registro corresponde a la publicación del 2026-10-01 a cargo de Lula Editorial, con encuadernación flexible para la lectura de sus apartados.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a La gotita, la esencia: Los cambios de la vida, de Mónica Guzmán Chacón, mantiene continuidad de autoría y enfoque en procesos vitales. Frente a El arte de ver lo que te rodea: 131 formas de expandir tu creatividad (Guías del presente), de Rob Walker, prescinde del formato de catálogo numerado de ejercicios.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399303933",
+        "isbn-9788412827798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "de449837ab1f82a6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

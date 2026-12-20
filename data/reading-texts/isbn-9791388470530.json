@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue casos de actualidad y quiere la lectura de Luis Miguel Ipiña en 216 páginas dentro de Ensayo y Política y actualidad. No encaja con quien busca novela o manual práctico, porque Lo negro del caso Wallace se presenta como tapa blanda de Editorial Autografía en clave de no ficción.",
+      "texto": "El caso Wallace constituye el asunto central de Lo negro del caso Wallace, de Luis Miguel Ipiña. La obra se sitúa entre el ensayo y la actualidad política, por lo que se orienta a lectores adultos interesados en el examen de un caso concreto desde una perspectiva de no ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Lo negro del caso Wallace reúne 216 páginas de Editorial Autografía que se sostienen bien en lectura seguida y en anotación al margen. Al constar solo Tapa blanda, la elección se centra en ese soporte único, cómodo para transporte y préstamo.",
+      "texto": "Lo negro del caso Wallace tiene 216 páginas en tapa blanda. Editorial Autografía publica esta edición en castellano, con fecha del 23 de septiembre de 2026 y el ISBN 9791388470530.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aduana: La historia real del policía que vendió el Estado al narcotráfico (No Ficción), de Brais Cedeira, comparte con Lo negro del caso Wallace el interés por asuntos concretos vinculados a la actualidad y tratados desde la no ficción. Aduana anuncia una investigación sobre corrupción policial y narcotráfico; Luis Miguel Ipiña centra su obra en el caso Wallace, desde el ámbito del ensayo político.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408319054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2febc8702b0874f8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

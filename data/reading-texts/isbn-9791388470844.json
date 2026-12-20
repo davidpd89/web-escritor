@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libélula encaja con lectores que buscan acercarse a la psicología mediante el ensayo. Su orientación temática responde a intereses diferentes de los de quienes prefieren una historia de ficción centrada en personajes y acontecimientos.",
+      "texto": "Libélula, de G. Espinosa, se sitúa en psicología y ensayo según su presentación editorial. Con 238 páginas, plantea una lectura extensa dentro de ese ámbito, no un cuaderno breve de ejercicios.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de 238 páginas en tapa blanda facilita una lectura repartida en varias sesiones. El soporte físico permite subrayar ideas y conservar anotaciones junto a los pasajes que susciten interés.",
+      "texto": "Libélula sale en castellano con Editorial Autografía, en tapa blanda y 238 páginas, fechado el 2026-11-09. Al no constar Kindle ni audiolibro, quien lo busque en digital no tiene alternativa dentro de esta edición.",
       "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abrazar la tormenta: Mi viaje a través de la ansiedad y las herramientas que me ayudaron a recuperar mi vida nombra la ansiedad y unas herramientas concretas en su título. Libélula, en cambio, se presenta con un título de una sola palabra y adscrito a psicología y ensayo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410908789",
+        "isbn-9789709688979"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0b92d7944c949c69",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,36 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Victoria Bayón herramientas de desarrollo personal y psicología para trabajar el cerebro en pasos. No encaja con quien quiera novela o manual técnico universitario.",
+      "texto": "Victoria Bayón escribe Lidera tu mente para adultos interesados en la autoayuda y la psicología que quieran trabajar con un método estructurado en cinco pasos. Publicado en la colección Autoayuda y superación de Zenith, el libro busca ofrecer pautas claras para transformar el cerebro en 248 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Incluye los cinco pasos clave para transformar el cerebro que anuncia el propio subtítulo de Lidera tu mente. Está organizado como libro de autoayuda y superación de 248 páginas, editado por Zenith en tapa blanda y en castellano.",
+      "texto": "El volumen organiza su propuesta alrededor de cinco pasos clave orientados a transformar el funcionamiento cerebral, combinando divulgación psicológica, autoayuda y ensayo. Consta de 248 páginas en castellano publicadas por Zenith el 6 de mayo de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "editorial",
+        "numero_paginas",
         "idioma",
-        "formato_edicion"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 248 páginas. Ese formato de Zenith facilita subrayar y retomar los ejercicios, sin versiones en tapa dura, Kindle o audiolibro en los formatos disponibles.",
+      "texto": "Zenith ofrece Lidera tu mente en tapa blanda de 248 páginas y en Kindle, sin edición en tapa dura ni versión en audiolibro. Ambos formatos dan acceso a los cinco pasos clave de Victoria Bayón publicados bajo el ISBN 9788408319429.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la misma colección Autoayuda y superación, Aprende a soltar: Descubre cómo el control te sabotea y transforma tus patrones para vivir con más libertad (Autoayuda y superación), de Kati Morton, se centra en el control emocional, mientras Victoria Bayón estructura Lidera tu mente en cinco pasos para transformar el cerebro. Un enfoque distinto sobre la mente aparece en Descubre tu mente cuántica: La psicología que transforma la realidad desde la consciencia (Crecimiento personal), de Emma Ribas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408324201",
+        "isbn-9788425369032"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e88862b15943817b",
-  "origen": "meta-web"
+  "fuente_hash": "eb09406bcb01de9a",
+  "origen": "gemini-web"
 }

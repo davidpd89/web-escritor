@@ -1,41 +1,45 @@
 {
   "id": "isbn-9788412421569",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "TOKYO: Fragmentos (SIN COLECCION), de Leopold Federmair, encaja con quien lee libros incluidos en viajes y busca lecturas por fragmentos. Quien espera una guía práctica con rutas y recomendaciones no encontrará ese enfoque en sus 296 páginas.",
+      "texto": "Leopold Federmair escribe TOKYO: Fragmentos (SIN COLECCION) desde la ciudad nombrada en el título. La palabra Fragmentos indica una aproximación por piezas a TOKYO, dentro de la literatura de viajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que la decisión es sencilla. Sus 296 páginas se llevan con facilidad en la mochila y se manejan bien para leer por fragmentos.",
+      "texto": "TOKYO: Fragmentos (SIN COLECCION), de Leopold Federmair, suma 296 páginas en tapa blanda de Editorial Contraseña. Publicado el 2023-10-04 en castellano, este libro de viajes se ofrece solo en esa edición impresa.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA), de Arantxa Neyra, TOKYO: Fragmentos (SIN COLECCION), de Leopold Federmair, no propone un listado de planes, sino fragmentos de viaje. Ambos comparten el tema de viajar, pero uno organiza la lectura por propuestas y el otro por fragmentos.",
+      "texto": "33 islas: Un periplo mediterráneo. De Ústica a San Pietro., de Lucio Bellomo, comparte el desplazamiento como eje, pero recorre islas mediterráneas. TOKYO: Fragmentos se concentra en una sola ciudad, frente a 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA), de Arantxa Neyra, centrado en Madrid.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388015946"
+        "isbn-9791388015946",
+        "isbn-9791387873103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4798a3356090763d",
+  "fuente_hash": "9d9eb1b3f5227620",
   "origen": "meta-web"
 }

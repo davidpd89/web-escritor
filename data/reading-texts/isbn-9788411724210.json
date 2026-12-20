@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien sienta curiosidad por mitos, reliquias y objetos simbólicos en castellano tiene en Artefactos mágicos: El catálogo secreto (MAGIA Y OCULTISMO) una entrada visual firmada por Emanuela Brumana y Marco Guadalupi. Conviene descartarlo si se busca una novela lineal o un tratado académico exhaustivo.",
+      "texto": "Excalibur, el Santo Grial, la piedra filosofal y el martillo de Thor recorren Artefactos mágicos: El catálogo secreto, de Emanuela Brumana y Marco Guadalupi. Textos breves e ilustraciones presentan origen, poderes, leyendas y posible paradero de cada objeto.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible únicamente en Tapa dura, este volumen de 64 páginas de Ediciones Obelisco S.l. protege mejor las ilustraciones y el libreto oculto de hechizos ante consultas repetidas. Es la opción más indicada para biblioteca infantil o regalo de estantería, sin edición electrónica ni audio.",
+      "texto": "Ediciones Obelisco S.l. lo publica en tapa dura, con 64 páginas e ilustraciones. Incluye además un hidden booklet of spells según la descripción en inglés, y no figuran Kindle ni audiolibro.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mitos y leyendas (Mundo 3D): Héroes, dioses y monstruos como nunca antes los habías visto (Enciclopedia visual juvenil), de DK, comparte el recorrido visual por héroes y criaturas. Artefactos mágicos se diferencia porque ordena los mitos por objetos como Excalibur o el martillo de Thor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9780241839355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d6d0635d4e1764c5",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

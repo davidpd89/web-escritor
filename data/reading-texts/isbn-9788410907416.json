@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Cruz Alberto González en cuestiones de filosofía y quiere acercarse a la idea de filosofía náhuatl que plantea Sabios o phylosophos, la invención de la filosofía náhuatl. No encaja con quien busca novela o relato largo, porque es un ensayo breve de 84 páginas.",
+      "texto": "Filosofía náhuatl e invención de esa tradición centran Sabios o phylosophos, de Cruz Alberto González. Con 84 páginas entre ensayo y filosofía, plantea el asunto en formato breve y concentrado en los sabios del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda. Con 84 páginas, se lee en una tarde y se lleva sin peso en mochila o bolso; el formato de Editorial Letra Minúscula facilita subrayar y anotar.",
+      "texto": "84 páginas en tapa blanda tiene Sabios o phylosophos, la invención de la filosofía náhuatl, de Cruz Alberto González. Editorial Letra Minúscula lo publica en castellano como único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Averroes y los grandes sabios de Cordoba (Montaigne), de Alberto Monterroso, comparte el interés por los sabios. Difiere en el foco: Cordoba y Averroes frente a la filosofía náhuatl de Cruz Alberto González.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387811389"
       ]
     }
   ],

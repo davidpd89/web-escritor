@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector infantil que busca cuentos breves para dormir y despertar. No encaja con quien quiere novela larga o no ficción; Pajaritos Invisibles: Cuentos para dormir y… despertar (Cuentos y ficción) es de Campanilla Azul y está incluido en relatos, infantil.",
+      "texto": "Campanilla Azul reúne cuentos para dormir y despertar en Pajaritos Invisibles: Cuentos para dormir y… despertar (Cuentos y ficción). Es narrativa infantil en relatos, no un álbum de pocas páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,10 +13,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa dura. Con 124 páginas resiste el uso diario y el préstamo entre hermanos, y se sostiene abierto en la mesilla.",
+      "texto": "Editorial San Pablo publica Pajaritos Invisibles: Cuentos para dormir y… despertar (Cuentos y ficción) en tapa dura de 124 páginas. Ese volumen de Campanilla Azul es el único formato disponible. No figura tapa blanda ni Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mis primeros cuentos para dormir (Cuentos para todos), de Erika Torre, comparte los cuentos para dormir. Pajaritos Invisibles: Cuentos para dormir y… despertar (Cuentos y ficción) añade el despertar, y Mis primeros cuentos de animales: Cuéntame un cuento (Cuentos y ficción) se centra en animales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428574488",
+        "isbn-9791399119718"
       ]
     }
   ],

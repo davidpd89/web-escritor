@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Prehistoria De Los Indoeuropeos..., de Rudolf Von Jhering, encaja con quien se interesa por la prehistoria de los indoeuropeos desde una obra histórica. Con 582 páginas, pide lectura detenida y no encaja con quien busque una síntesis breve.",
+      "texto": "Rudolf Von Jhering centra Prehistoria De Los Indoeuropeos... en los indoeuropeos antes de la historia. La editorial lo sitúa en historia y lo ofrece en castellano. Sus 582 páginas indican un tratamiento extenso de ese único asunto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para un volumen de 582 páginas de lectura y consulta. La edición de Legare Street Press en castellano permite avanzar por capítulos y volver atrás.",
+      "texto": "El ISBN 9781021245977 corresponde a un tomo en tapa blanda de 582 páginas en castellano. Salió en Legare Street Press el 2023-07-18. No hay una segunda encuadernación entre los formatos disponibles.",
       "evidencias": [
+        "isbn13",
         "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial",
         "editorial",
-        "idioma"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte Universal De La Guerra trata la guerra como arte universal, según su título. Prehistoria De Los Indoeuropeos... se concentra en cambio en los indoeuropeos antes de la historia, un objeto mucho más acotado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021170354"
       ]
     }
   ],

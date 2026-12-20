@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clásico moderno se dirige a quienes buscan narrativa romántica y desean continuar leyendo a Emily Henry. Por su género, queda fuera de las preferencias de lectores que quieren una historia alejada del romance.",
+      "texto": "Clásico moderno sitúa a Emily Henry en una novela de romance de 432 páginas. Conviene a quien busca una historia amorosa extensa, no un relato breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Titania presenta 432 páginas en tapa blanda y en castellano. El formato físico permite distribuir la lectura en varias sesiones y señalar pasajes para volver a ellos posteriormente.",
+      "texto": "Titania ofrece Clásico moderno únicamente en tapa blanda. Esa edición suma 432 páginas, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Book Lovers: Amor entre libros (Novela) comparte autora, Emily Henry, y el centro romántico. A siete años de ti, de Ashley Poston, cambia de autora y plantea la relación desde el paso del tiempo indicado en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408318095",
+        "isbn-9788410391154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "86e602eb7dfdb5ae",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

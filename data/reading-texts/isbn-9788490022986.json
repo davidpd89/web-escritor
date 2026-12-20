@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788490022986",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "W. a. Mozart: obra completa I encaja con lectores interesados en profundizar en la figura y la producción artística del compositor. Sus 570 páginas y su concentración en un único referente cultural lo alejan de las introducciones breves y de las panorámicas generales sobre distintas figuras artísticas.",
+      "texto": "Obra completa I de W. a. Mozart: obra completa I orienta la lectura hacia el repertorio de Fernando Perez Carceles en Arte y diseño. El título lo identifica como el n.º I de este recorrido.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "W. a. Mozart: obra completa I se presenta en tapa blanda, con 570 páginas en castellano. Por su extensión, es un volumen más apropiado para la lectura reposada y la consulta en casa que para llevarlo a diario en desplazamientos cortos.",
+      "texto": "Con 570 páginas, W. a. Mozart: obra completa I se presenta en la ficha de Tapa blanda · Hiperion, Ediciones sin alternativa digital ni audiolibro. El sello Hiperión y la referencia ISBN 9788490022986 identifican este ejemplar en castellano, con fecha de publicación 2026-11-05. Quien busque una edición de gran volumen de Fernando Perez Carceles en Arte y diseño solo cuenta aquí con esa encuadernación.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Die not hat ein ende!: Los Beatles, Hamburgo y el Star-Club, de Fernando Silva Salas comparte con W. a. Mozart: obra completa I el interés por la música, pero acota un episodio y un escenario concretos. El arte modernista y la arquitectura de Julio Galán Carvajal (1875–1939) (Estudios históricos La Olmeda), de José Fernando González Romero se desplaza hacia la arquitectura y un periodo histórico acotado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387694654",
+        "isbn-9791387790950"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55f7cbef08c940f0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a8c074ea13c47d83",
+  "origen": "gemini-web"
 }

@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia del Rey Transparente (edición especial 20.º aniversario) (Hispánica) se orienta a lectores adultos de fantasía y aventuras. Por su clasificación, se diferencia de quienes buscan exclusivamente narrativa contemporánea sin elementos fantásticos.",
+      "texto": "Rosa Montero firma Historia del Rey Transparente, situada por Alfaguara entre aventuras, fantasía y narrativa contemporánea. Quien busca una novela larga de la autora, de 560 páginas y con ese cruce de géneros, tiene aquí una lectura extensa y no un título breve. Hispánica es la colección de esta edición en castellano publicada el 2025-04-10.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial del 20.º aniversario de Historia del Rey Transparente (edición especial 20.º aniversario) (Hispánica) fue publicada por Alfaguara el 10 de abril de 2025. Contiene 560 páginas en castellano, encuadernadas en tapa blanda dentro de la colección Hispánica.",
+      "texto": "Edición especial 20.º aniversario distingue esta publicación de Alfaguara dentro de Hispánica. Ese aniversario es el rasgo que la separa de ediciones anteriores de Historia del Rey Transparente.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta edición especial de 560 páginas. Permite conservar en papel el volumen conmemorativo del aniversario y leer la obra completa sin depender de una pantalla.",
+      "texto": "560 páginas en tapa blanda forman la edición especial 20.º aniversario publicada por Alfaguara. Hispánica es la colección y la fecha editorial, 2025-04-10. No constan tapa dura, Kindle ni audiolibro para esta presentación.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amado amo (Hispánica), también de Rosa Montero, comparte colección con Historia del Rey Transparente. La diferencia visible está en la edición especial 20.º aniversario de esta última.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387975548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "584ea54a83232bdc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

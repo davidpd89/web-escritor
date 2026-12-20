@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee divulgación científica y economía y empresa y quiere usar los números para interpretar lo que sucede, como plantea Tim Harford en 10 reglas para comprender el mundo. Sus 336 páginas piden una lectura seguida de no ficción, no una consulta rápida de datos sueltos. No encaja con quien busque ficción, un manual técnico de una sola materia o respuestas sin razonamiento numérico.",
+      "texto": "Tim Harford dirige este trabajo a lectores interesados en cómo los datos y la estadística ayudan a interpretar fenómenos cotidianos. Con 336 páginas en castellano, responde a quienes buscan argumentos numéricos accesibles más allá de la crónica puntual.",
       "evidencias": [
-        "categorias",
         "autores",
-        "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Tim Harford organiza el libro en 10 reglas para comprender el mundo y parte de una idea clara: cómo los números pueden explicar y mejorar lo que sucede. El enfoque cruza economía y empresa con divulgación científica, así que una misma regla sirve para mirar cifras cotidianas y decisiones públicas. En 336 páginas, el recorrido es de explicación general, no de cálculo especializado paso a paso.",
+      "texto": "10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción) examina el papel de las cifras en la toma de decisiones y la lectura de hechos. Su enfoque cruza economía y divulgación científica bajo el sello Penguin Bolsillo desde el 2023-01-19.",
       "evidencias": [
-        "autores",
         "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en libro de bolsillo de Penguin Bolsillo, fácil de llevar para leer por partes. Sus 336 páginas se leen en papel, sin otro formato entre los disponibles.",
+      "texto": "Libro de bolsillo · Penguin Bolsillo reúne las 336 páginas de la edición en tapa blanda identificada con el ISBN 9788466368216. No figuran alternativas en tapa dura, audiolibro ni formato digital.",
       "evidencias": [
-        "formatos_disponibles",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los innovadores: Los genios que inventaron el futuro (Best Seller | Ficción), de Walter Isaacson recorre trayectorias tecnológicas, mientras que El hombre y su mundo, de Batzuk reúne ciencia y tecnología. Este libro prioriza el método cuantitativo para evaluar sucesos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466359917"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ded9e32d862cfd51",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

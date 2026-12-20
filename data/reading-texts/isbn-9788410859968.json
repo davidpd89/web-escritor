@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788410859968",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien imparte o estudia derecho y quiere una monografía en castellano sobre interpretación jurídica y uso de IA en la formación. No encaja con quien busque un tutorial técnico de programación de IA o una introducción general al derecho sin componente formativo. Interpretación e IA en la formación jurídica (Monografías), de Romina Santillán Santa Cruz, consta de 390 páginas en edición de Aranzadi.",
+      "texto": "Formación jurídica e IA definen el asunto que aborda Romina Santillán Santa Cruz. Quien trabaja la interpretación jurídica encontrará un volumen clasificado por la editorial en ciencia y derecho.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 390 páginas que permiten desarrollar contenidos de formación jurídica con espacio para ejemplos. El formato de Aranzadi facilita el subrayado en clase y la lectura prolongada.",
+      "texto": "Interpretación e IA en la formación jurídica (Monografías) suma 390 páginas en la edición de Aranzadi. Está en castellano y solo en tapa blanda; no figuran Kindle ni audiolibro para el trabajo de Romina Santillán Santa Cruz.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Familia y sucesiones en la jurisprudencia: tendencias actuales (Monografía) es también de Romina Santillán Santa Cruz, aunque estudia legítimas y jurisprudencia comparada. Interpretación e IA en la formación jurídica (Monografías) desplaza el interés hacia la enseñanza y la interpretación.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370610425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0e49b7db4c5bab3",
+  "fuente_hash": "1b0ab675ab53e695",
   "origen": "meta-web"
 }

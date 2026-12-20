@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de desarrollo personal y espiritualidad interesados en las relaciones, como sugiere el título. No encaja con quien busque un ensayo académico o una obra de ficción, y suma 192 páginas.",
+      "texto": "Relaciones cósmicas, de Pilar García Gil, reúne planteamientos entre Desarrollo personal y Religión y espiritualidad en 192 páginas. La obra conecta el vínculo relacional con una perspectiva espiritual amplia. Su extensión breve permite recorrer el tema sin el peso de un tratado extenso.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hay tapa blanda y Kindle, en una obra de 192 páginas de Pilar García Gil editada por Kepler. En papel resulta fácil subrayar, doblar esquinas y volver a pasajes marcados. En Kindle se lleva en el móvil sin cargar el ejemplar y conviene si se lee en trayectos o antes de dormir.",
+      "texto": "Kepler ofrece Relaciones cósmicas en Tapa blanda y Kindle, con 192 páginas registradas para la edición impresa. La edición Tapa blanda · Kepler corresponde al volumen en castellano, mientras que Kindle aporta la variante electrónica del mismo catálogo. Elegir entre ambas depende de si se prefiere el ejemplar físico o el archivo digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "idioma",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Donde muere el miedo, de Ana Amelia De La Lastra San Román, Relaciones cósmicas coincide en el terreno interior, pero se orienta hacia la dimensión cósmica del vínculo más que al trabajo puntual sobre el miedo. A diferencia de La energía del alma: Los ejercicios de energización de Yogananda para despertar tu voluntad, recargar tu cuerpo y conectar con el Ser (Autoconocimiento), de Stephen Sturgess, centrada en rutinas de energización, aquí el eje recae en las relaciones.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419656223",
+        "isbn-9788411192934"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "282132dbd933f821",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

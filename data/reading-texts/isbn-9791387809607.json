@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles que disfrutan de las historias humorísticas sobre personajes adultos y situaciones familiares. Su combinación de humor, aventuras y terror se aleja de las lecturas infantiles centradas exclusivamente en situaciones tranquilas y cotidianas.",
+      "texto": "David Walliams reúne relatos sobre Los peores padres del mundo en 312 páginas. El humor manda en el planteamiento, con padres como protagonistas del título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición de 312 páginas con una cubierta rígida que protege el volumen durante las relecturas y el uso compartido. La versión Kindle permite llevar el libro en un dispositivo electrónico sin añadir peso a la mochila.",
+      "texto": "Montena ofrece Los peores padres del mundo en tapa dura y en Kindle. El volumen impreso de David Walliams suma 312 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gran zootel, de Pedro Mañas, Susanna Isern, Begoña Oro, Diego Arboleda, reparte la autoría entre varios nombres, frente a la firma única de David Walliams. Historias loquísimas y absolutamente verídicas para ir a dormir (ELFOS), de Michael Rosen, se anuncia para ir a dormir; Los peores padres del mundo se centra en los padres.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387501679",
+        "isbn-9791387881986"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "33e8cd939fbeff16",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

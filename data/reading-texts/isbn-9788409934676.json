@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788409934676",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la relación entre economía, poder y organización política. Sus 372 páginas plantean una lectura de cierta extensión para quienes desean reflexionar sobre el funcionamiento de los sistemas, más que para quienes buscan entretenimiento narrativo.",
+      "texto": "Carlos Fernández articula un ensayo de economía y política centrado en sistemas institucionales que no dependen de figuras individuales. Publicado el 2026-10-19 por Carlos Fernández Rodríguez, abarca 372 páginas en castellano.",
       "evidencias": [
-        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "fecha_publicacion",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 372 páginas y permite señalar argumentos o consultar pasajes anteriores durante el estudio. Kindle reduce el volumen físico que supone transportar una obra de esta extensión y permite realizar búsquedas dentro del texto.",
+      "texto": "El primer paso: Un sistema que no necesita héroes convive en tapa blanda y Kindle. La edición impresa de Carlos Fernández Rodríguez reúne 372 páginas en castellano, mientras que Kindle ofrece la alternativa electrónica del mismo título.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de ERGOCRACIA: La evolución natural de la democracia, de JC Pascual, que propone un modelo nominal de democracia, este volumen se centra en el diseño de sistemas sin héroes. Frente a A toda máquina: China y la gran carrera por el futuro, de Dan Wang, evita el enfoque geográfico centrado en China para discutir el mecanismo general.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409934171",
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd5ac4d2d6781598",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f4d0dbd75ddd86b1",
+  "origen": "gemini-web"
 }

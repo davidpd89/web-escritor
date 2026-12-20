@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Misterio y thriller en 240 páginas definen La hora del matasanos, de Leandro Castro. Quien evite la tensión propia del género o busque ensayo quedará mejor servido con otra lectura.",
+      "texto": "Leandro Castro firma La hora del matasanos, clasificada como Misterio y thriller e incluida por la editorial en narrativa contemporánea. El matasanos del título marca el eje nominal de la historia. Son 240 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La hora del matasanos, de Leandro Castro, ocupa 240 páginas de misterio y thriller y está en tapa blanda y Kindle. En papel, la edición de Ibera permite avanzar por capítulos en casa o de viaje y prestar el ejemplar al acabar la intriga. En Kindle acompaña en el móvil para leer en esperas breves sin cargar un volumen más en la mochila.",
+      "texto": "La hora del matasanos consta en tapa blanda y Kindle, publicada por Ibera. El impreso suma 240 páginas, con ISBN 9789893807187. La fecha editorial consignada es el 3 de febrero de 2026.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calma total, de Charles Williams, contrasta en su título con la tensión temporal de La hora del matasanos. La obra de Leandro Castro se clasifica expresamente como misterio y thriller.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399109115"
       ]
     }
   ],

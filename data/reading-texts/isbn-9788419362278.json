@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memorias en primera voz de Joséphine Baker y Marcel Sauvage que encajan con lectores interesados en relatos vitales y en artes escénicas. Quien busque ficción narrativa o un manual técnico quedará fuera de su enfoque.",
+      "texto": "Y seguí bailando. Memorias presenta una narración autobiográfica vinculada a Joséphine Baker. La obra, firmada por Joséphine Baker y Marcel Sauvage, pertenece al ámbito de las memorias y mantiene una relación temática con el arte. Su planteamiento corresponde a una lectura sobre una trayectoria personal, no a una biografía novelada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda con 280 páginas publicadas por Plankton Press SL el 2026-07-09. Es una edición manejable para lectura seguida en casa o en desplazamientos, sin alternativa digital ni audiolibro en este catálogo.",
+      "texto": "Y seguí bailando. Memorias tiene 280 páginas en tapa blanda. Plankton Press SL publica esta edición en castellano, identificada con el ISBN 9788419362278. El volumen reúne las memorias firmadas por Joséphine Baker y Marcel Sauvage en una edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cassen bromeando con mi padre (Ensayo y biografias), de Sonia Sendra Crespo, comparte con Y seguí bailando. Memorias su relación con los relatos biográficos y las figuras vinculadas al espectáculo. La diferencia está en la perspectiva anunciada: Cassen bromeando con mi padre presenta una referencia familiar, mientras que Y seguí bailando. Memorias se identifica como un relato de memorias firmado por Joséphine Baker y Marcel Sauvage.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412421057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ec29b43804f1ca5",
-  "origen": "gemini-web"
+  "fuente_hash": "7db7526bdc5cc8d0",
+  "origen": "copilot-web"
 }

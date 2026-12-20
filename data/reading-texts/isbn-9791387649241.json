@@ -1,26 +1,44 @@
 {
   "id": "isbn-9791387649241",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen el debate sobre vivienda e intervencionismo político. No encaja con quien busca una guía práctica para comprar o alquilar, porque el subtítulo plantea cómo se rompió el mercado de la vivenda.",
+      "texto": "El intervencionismo político en el mercado de la vivienda es el asunto central de Un país sin casas: Cómo el intervencionismo político rompió el mercado de la vivenda. Diego Sánchez de la Cruz, Santiago Calvo López, Fernando Pinto Hernández, Daniel Fernández Méndez y Rasheed Griffith plantean una relación entre las decisiones políticas y el funcionamiento económico de ese mercado. La obra combina economía, derecho y política.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 144 páginas forman un volumen breve y resistente para regalar o conservar. En Kindle se lee entero en el móvil y resulta más cómodo para consultar pasajes fuera de casa.",
+      "texto": "Jarana Editores publica Un país sin casas: Cómo el intervencionismo político rompió el mercado de la vivenda en tapa dura, con 144 páginas, y también ofrece Kindle. La edición impresa en castellano lleva el ISBN 9791387649241. Ambas opciones corresponden al volumen dedicado al mercado de la vivienda.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Generación inquilina: Un nuevo paradigma de vivienda para acabar con la desigualdad (Ensayo), de Javier Gil, comparte con Un país sin casas: Cómo el intervencionismo político rompió el mercado de la vivenda el interés por los problemas del mercado residencial. La diferencia está en la perspectiva: Javier Gil plantea un nuevo paradigma de vivienda vinculado a la desigualdad, mientras que los autores de Un país sin casas: Cómo el intervencionismo político rompió el mercado de la vivenda centran su planteamiento en el intervencionismo político.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399105988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00b2e186963e30f8",
-  "origen": "meta-web"
+  "fuente_hash": "b94dfc9608b803c8",
+  "origen": "copilot-web"
 }

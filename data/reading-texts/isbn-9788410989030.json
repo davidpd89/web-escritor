@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mark Galeotti aborda en La ley del crimen: Los Vorí v zakone: La mafia rusa más temible (Ensayo y Biografía) un tema de historia y ensayo en 432 páginas. Quien busque ficción criminal breve o lectura ligera no encaja con este enfoque.",
+      "texto": "Mark Galeotti estudia a los Vorí v zakone, presentados en el subtítulo como la mafia rusa más temible. Son 432 páginas en Ensayo y Biografía, incluidas por RBA Libros en biografías y memorias y ensayo. La ley del crimen anuncia el código que organiza el tema.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "432 páginas en Tapa blanda hacen de La ley del crimen: Los Vorí v zakone: La mafia rusa más temible (Ensayo y Biografía) un ejemplar para leer con calma en papel. No consta Kindle, así que no figura la opción de llevarlo en el móvil.",
+      "texto": "RBA Libros edita La ley del crimen en tapa blanda y en Kindle. El impreso de Mark Galeotti alcanza 432 páginas en castellano, en Ensayo y Biografía. No hay audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cártel de Sinaloa / The Sinaloa Cartel también se centra en una organización criminal, pero situada en Sinaloa frente a los Vorí v zakone. ETA: La memoria de los detalles cambia el foco a ETA y a la memoria. La bola (Narrativa basada en hechos reales) no aparece entre estos afines y queda fuera de la comparación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798890986672",
+        "isbn-9788477685456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43775bb26f411e1a",
+  "fuente_hash": "d925e70bbfa09360",
   "origen": "meta-web"
 }

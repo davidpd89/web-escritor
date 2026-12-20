@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuaderno de Madrid: [diario de una poeta]: 14 (PIEZAS DE NARRATIVA) encaja con quien busca un diario de una poeta en castellano y una lectura breve. Con 186 páginas se lee en pocas sesiones, así que no encaja con quien busque una biografía extensa.",
+      "texto": "Cuaderno de Madrid: [diario de una poeta]: 14 (PIEZAS DE NARRATIVA), de Ángela Álvarez Sáez, se presenta como un diario vinculado a la experiencia de una poeta. Madrid figura como referencia geográfica central y el título lo identifica como el n.º 14 de PIEZAS DE NARRATIVA. Su planteamiento corresponde a lectores interesados en diarios personales relacionados con la escritura poética.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Piezas Azules Asociación Cultural, publicada el 2026-07-31 en castellano. Con 186 páginas se lleva bien en una bolsa y se lee en pocas sesiones, como un cuaderno de diario. Quien busque el diario de Ángela Álvarez Sáez en este catálogo lo encuentra en ese formato.",
+      "texto": "Cuaderno de Madrid: [diario de una poeta]: 14 (PIEZAS DE NARRATIVA) reúne 186 páginas en tapa blanda. Piezas Azules Asociación Cultural publica esta edición de Ángela Álvarez Sáez en castellano, con el ISBN 9791399164350. El volumen pertenece a PIEZAS DE NARRATIVA.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas",
         "autores",
-        "titulo"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario alfabético (Narrativa), de Sheila Heti, comparte con Cuaderno de Madrid: [diario de una poeta]: 14 (PIEZAS DE NARRATIVA) su presentación como diario literario. El primero anuncia una organización alfabética; el segundo relaciona la escritura personal con Madrid y la experiencia de una poeta. La diferencia está entre una estructura definida por el alfabeto y un diario identificado por su lugar y su autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788426424709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1ea9f7f7b086d0ce",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía interesados en hadas presentadas como observadas y documentadas por Iris Compiet. Sus 186 páginas lo alejan del álbum infantil breve y también de la novela fantástica extensa con una trama única.",
+      "texto": "Hadas del mundo escondido: Observadas y documentadas por Iris Compiet. (NeoPerson Club), de Iris Compiet, presenta las hadas desde una perspectiva de observación y documentación dentro de la fantasía. Su planteamiento interesa a lectores adultos que buscan una aproximación a criaturas fantásticas organizada alrededor de su descripción, en lugar de una aventura identificada por entregas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa dura, un formato que protege mejor un libro de 186 páginas pensado para hojear y conservar. Al no haber Kindle en los formatos disponibles, la lectura queda ligada al ejemplar en papel.",
+      "texto": "Hadas del mundo escondido: Observadas y documentadas por Iris Compiet. (NeoPerson Club) cuenta con 186 páginas en tapa dura. Neo Person publica esta edición de Iris Compiet en castellano, con fecha del 31 de marzo de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Paty Centella y el círculo de las hadas (Astor Jr), de Antonio Sánchez-Escalonilla, comparte con Hadas del mundo escondido: Observadas y documentadas por Iris Compiet. (NeoPerson Club) la presencia de las hadas como elemento fantástico. Antonio Sánchez-Escalonilla presenta un personaje y un círculo de hadas, mientras Iris Compiet propone una aproximación basada en observar y documentar esas criaturas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413685786"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "90caaaf4a12fe516",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

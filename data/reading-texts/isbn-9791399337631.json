@@ -4,42 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quiero vivir mi vida, de Carmen de Burgos, encaja con lectores de clásicos y de narrativa contemporánea que siguen a la autora. No encaja con quien busque ensayo actual o no ficción, porque es una obra de ficción de 296 páginas incluida en clásicos.",
+      "texto": "El choque de Isabel con las expectativas matrimoniales durante su luna de miel conecta con lectores atraídos por el drama social y familiar. Quien busque tramas de intriga o escenarios fantásticos no encontrará ese registro en la novela.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La desigualdad de libertades entre cónyuges vertebra una narrativa centrada en la autonomía personal y el coste social de decidir. Carmen de Burgos construye el conflicto desde la intimidad cotidiana.",
+      "evidencias": [
+        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, en edición de Editorial Balduque S.l. en tapa blanda. Sus 296 páginas lo hacen manejable para llevar y para anotar al margen.",
+      "texto": "Quiero vivir mi vida figura en el catálogo solo en tapa blanda, editada por Editorial Balduque con 296 páginas en castellano y fecha de publicación 2027-01-07. La referencia de edición consta como Tapa blanda · Editorial Balduque S.l. y se identifica con el ISBN 9791399337631. No hay alternativa digital registrada en el catálogo, por lo que la decisión gira en torno a esa tirada impresa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "edicion",
+        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con La malcasada, de Carmen de Burgos comparte autora y un tema de mujeres que reclaman autonomía dentro del matrimonio. Con La rampa: Mujeres en busca de independencia, de Carmen de Burgos coincide en autora y en tono de ficción centrada en protagonistas femeninas, cambiando la trama y el entorno.",
+      "texto": "Con La malcasada, de Carmen de Burgos comparte la denuncia de la opresión conyugal y la voz de la autora, pero sitúa el arranque en el desengaño de la luna de miel. En contraste con La rampa: Mujeres en busca de independencia, de Carmen de Burgos, focaliza la fricción en el matrimonio más que en el sustento laboral.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399337655",
-        "isbn-9791399165517",
-        "isbn-9791399337686"
+        "isbn-9791399337686",
+        "isbn-9791399165517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db582ba81cbc9749",
-  "origen": "meta-web"
+  "fuente_hash": "a2137ebfa07bc7f8",
+  "origen": "gemini-web"
 }

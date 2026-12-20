@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Teatro escogido de José Moreno Arenas y quiere teatro reunido en 416 páginas. No encaja con quien espera novela o poesía, porque consta de 416 páginas y se encuadra en Teatro y Arte y diseño.",
+      "texto": "José Moreno Arenas reúne una selección dramática en Teatro escogido, publicada en castellano con 416 páginas. La edición corre a cargo de Alhulia S.l Artes Graficas, con fecha 2026-10-01. Adecuada para quienes leen dramaturgia reunida en un solo tomo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "idioma",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Teatro escogido suma 416 páginas que aguantan la lectura por piezas y el uso en ensayo. Solo figura Tapa blanda, así que la edición de Alhulia S.l Artes Graficas se lee en papel.",
+      "texto": "Se edita en Tapa blanda por Alhulia S.l Artes Graficas, reuniendo 416 páginas en castellano. Su identificador es el ISBN 9791399276732 y no figuran ediciones en tapa dura ni audiolibro. Es la única opción recogida.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte formato antológico con Antología de teatro / Theater Anthology, de Hugo Hiriart, frente a la lectura de piezas escénicas concretas como Ahorcados, de Miguel Ávila Cabezas. Mientras Antología de teatro / Theater Anthology reúne textos bajo una selección coral, Teatro escogido concentra la muestra en la obra de José Moreno Arenas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399276725",
+        "isbn-9786073881289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3c6ea51fe4492155",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

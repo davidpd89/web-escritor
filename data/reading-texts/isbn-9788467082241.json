@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jack Anderson recupera a Moriarty en una novela de misterio de 480 páginas, y el título lo identifica como el n.º 1. Quien no quiera empezar una serie o busque lectura breve tendrá aquí un compromiso mayor.",
+      "texto": "Jack Anderson pone a Moriarty en el título de El regreso de Moriarty: 1. El título lo identifica como el n.º 1, con 480 páginas de misterio.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "480 páginas se transportan mejor en Kindle para leer el misterio en trayectos. La tapa blanda mantiene el papel con un volumen flexible, pensado para mesilla más que para bolsillo.",
+      "texto": "Espasa publica El regreso de Moriarty: 1 en tapa blanda y Kindle, sin audiolibro. La versión impresa tiene 480 páginas.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Malditos, de Arturo del Burgo, se compara como otra novela de misterio del catálogo. Jack Anderson se diferencia al centrar el título en el regreso de Moriarty.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081428"
       ]
     }
   ],

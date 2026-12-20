@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021256850",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una memoria de Modesto Vega sobre las minas de las provincias de Gualgayoc, Caxamarca y Huamachuco. El interés está en la localidad del cerro mineral de Hualgayoc, no en una visión general de la minería. No encaja con quien busca información minera actual de esas provincias ni datos para invertir o trabajar hoy.",
+      "texto": "Gualgayoc, Caxamarca y Huamachuco delimitan la memoria minera de Modesto Vega. El cerro mineral de Hualgayoc concentra la localidad estudiada, así que encaja con quien busca minas de esas provincias y no un tratado minero general.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,19 +12,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press es en tapa blanda, con 202 páginas en castellano. Esa extensión permite leer seguida la memoria de Modesto Vega y volver después a la localidad del cerro mineral de Hualgayoc sin manejar un tomo grueso. No consta en Kindle para consultarla en el móvil ni en audiolibro para escucharla.",
+      "texto": "202 páginas en tapa blanda contiene la Memoria De Las Minas De Las Provincias De Gualgayoc, Caxamarca Y Huamachuco de Modesto Vega. Es edición de Legare Street Press en castellano, fechada el 2023-07-18, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
         "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Memoria Sobre Las Causas Meteorológicas-físicas Que Producen Las Constantes Sequías De Murcia Y Almería Señalando Los Medios De Atenuar Sus Efectos... comparte la forma de memoria, pero trata sequías en Murcia y Almería. Compendio De Geologia amplía el marco geológico frente a las minas concretas de Gualgayoc, Caxamarca y Huamachuco.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021295330",
+        "isbn-9781021229861"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3ef65f50be26aa2",
+  "fuente_hash": "db6e6f64a635e16d",
   "origen": "meta-web"
 }

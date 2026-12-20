@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El túnel del terror: 1 (No ficción), de Eloy Rivero Lora, se presenta como una obra de no ficción de 180 páginas. Por su identificación editorial, encaja con quien busca una lectura ajena a la novela; quien prefiera una historia de terror ficticia debe tener en cuenta esa distinción.",
+      "texto": "Eloy Rivero Lora titula su libro El túnel del terror: 1 (No ficción), con 180 páginas. Quien busca misterio y thriller en torno a un túnel del terror tiene ese escenario ya en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 180 páginas de El túnel del terror: 1 (No ficción) se publican en tapa blanda, bajo el sello Letrame. Es una edición física en castellano que permite consultar y releer el contenido sin depender de un dispositivo electrónico.",
+      "texto": "180 páginas en tapa blanda componen El túnel del terror: 1 (No ficción), de Eloy Rivero Lora, publicado por Letrame el 29 de enero de 2026. La edición en castellano se limita a esa encuadernación, sin tapa dura, Kindle ni audiolibro entre los formatos disponibles para este título de misterio y thriller.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El acecho (Ficción), de Natasha Preston, comparte un título breve de amenaza. El túnel del terror: 1 (No ficción) se distingue por marcar No ficción y por el túnel como espacio central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408321347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b55e326f8df79c19",
-  "origen": "copilot-web"
+  "fuente_hash": "9809ad0b046c266b",
+  "origen": "meta-web"
 }

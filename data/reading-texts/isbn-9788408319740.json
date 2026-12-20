@@ -4,41 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La novela de Louise Candlish encaja con lectores adultos que buscan combinar el misterio y el suspense con la narrativa contemporánea. Sus 576 páginas se ajustan a quienes prefieren dedicar varias sesiones de lectura a una misma historia. Por extensión y género, resulta menos adecuada para quienes buscan un relato breve de intriga o una lectura específicamente juvenil.",
+      "texto": "Adictos al misterio contemporáneo tienen en Nuestra casa una novela extensa de 576 páginas firmada por Louise Candlish. Su pertenencia a la narrativa contemporánea de intriga y su extensión la convierten en una lectura de largo recorrido para público adulto.",
       "evidencias": [
+        "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada a precio especial pertenece a la Colección Especial de Booket y se publicó el 6 de mayo de 2026. Presenta la novela en castellano, con 576 páginas y encuadernación en tapa blanda de bolsillo. Para distinguirla de otras ediciones de la misma obra al comprarla, su identificador específico es el ISBN 9788408319740.",
+      "texto": "Booket lanza Nuestra casa como edición limitada a precio especial dentro de Colección Especial, en formato de libro de bolsillo y en castellano. La tirada reúne 576 páginas e ISBN 9788408319740.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial",
+        "idioma",
         "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo combina una presentación compacta con las 576 páginas de la novela, lo que facilita llevarla en una mochila o un bolso durante los desplazamientos. Aunque el formato favorece la portabilidad, su extensión supone manejar un volumen considerable de papel. La encuadernación flexible resulta funcional para la lectura cotidiana, mientras que quienes quieran conservar el ejemplar en buen estado deberán prestar atención al desgaste del lomo y las cubiertas.",
+      "texto": "Para las 576 páginas de Nuestra casa existen tres alternativas: tapa dura, tapa blanda en libro de bolsillo de Booket y Kindle. Quienes prefieran la edición limitada a precio especial de Colección Especial tienen que acudir a la versión en tapa blanda, ya que no consta versión en audiolibro.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "formato_edicion",
-        "numero_paginas"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte sello de Colección Especial y género de intriga con No le dejes entrar: Edición limitada a precio especial (Colección Especial), de Lisa Jewell, también dentro del misterio actual en castellano. Quien busque una trama policial española puede contrastarla con La niebla y la doncella: Serie Bevilacqua y Chamorro. Edición limitada a precio especial (Colección Especial), de Lorenzo Silva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423369997",
+        "isbn-9788408325611"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f81e6961fb23422a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6b9d249122f9d6ec",
+  "origen": "gemini-web"
 }

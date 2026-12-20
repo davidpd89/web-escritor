@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Así Es Como Lo Verás Mañana. Una Guía Para La Vida. / This Is How You'll See It Tomorrow. a Guide for Life.: Una Guía Para La Vida encaja con lectores de desarrollo personal y psicología y no encaja con quien espere ficción",
+      "texto": "Así Es Como Lo Verás Mañana. Una Guía Para La Vida. / This Is How You'll See It Tomorrow. a Guide for Life.: Una Guía Para La Vida se presenta como guía para la vida. Elizabeth Clapés la firma en 184 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, edición de Montena con 184 páginas. Ese formato de bolsillo permite leer capítulos cortos, tomar notas al margen y llevarlo en el bolso como guía de consulta.",
+      "texto": "Montena edita el libro de Elizabeth Clapés en tapa blanda. Tiene 184 páginas en castellano.",
       "evidencias": [
+        "editorial",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuídate para crecer: 100 herramientas psicológicas para desarrollar la autoestima que mereces (GROU) ordena su propuesta en 100 herramientas centradas en la autoestima. Abrazar la tormenta: Mi viaje a través de la ansiedad y las herramientas que me ayudaron a recuperar mi vida parte, en cambio, de la ansiedad.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410050044",
+        "isbn-9788410908789"
       ]
     }
   ],

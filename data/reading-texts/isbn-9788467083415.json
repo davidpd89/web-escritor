@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia interesados en el saqueo de Roma y su efecto en Europa, en 320 páginas de Montserrat Rico Góngora. Quien busque ficción histórica encontrará un libro de historia.",
+      "texto": "El saqueo de Roma de 1527 y sus consecuencias para Europa constituyen el asunto de 1527. El saqueo de Roma: El acontecimiento que cambió la historia de Europa, de Montserrat Rico Góngora. La obra se centra en un episodio histórico concreto y en su importancia para comprender los cambios europeos asociados a aquel acontecimiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "1527. El saqueo de Roma: El acontecimiento que cambió la historia de Europa, de Montserrat Rico Góngora, en tapa blanda de Editorial Espasa, permite subrayar fechas y nombres en sus 320 páginas de historia. El Kindle facilita localizar un pasaje en el móvil y leer a ratos sin cargar el libro. Para estudio con notas al margen, el papel da más juego.",
+      "texto": "El saqueo de Roma puede leerse en tapa blanda o Kindle. La edición impresa de Editorial Espasa tiene 320 páginas en castellano y está identificada con el ISBN 9788467083415; Kindle ofrece la alternativa digital para el estudio histórico de Montserrat Rico Góngora.",
       "evidencias": [
         "titulo",
-        "autores",
+        "formatos_disponibles",
         "editorial",
-        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aquellos que van a morir: Los gladiadores y el mundo romano, de Harry Sidebottom, comparte con 1527. El saqueo de Roma: El acontecimiento que cambió la historia de Europa el interés por Roma y su historia. Harry Sidebottom se centra en los gladiadores y el mundo romano, mientras que Montserrat Rico Góngora examina el saqueo de la ciudad en 1527 y su trascendencia europea.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467083217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7a1dd08306cdaf1b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

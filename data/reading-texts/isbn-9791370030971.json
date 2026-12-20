@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791370030971",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un manual de formación en castellano sobre otorrinolaringología con Manual de otorrinolaringologia: Cirugia de cabeza y cuello, de David Goldenberg, Bradley J. Goldstein MD PhD FACS. Con 792 páginas, no encaja con quien busca novela o divulgación ligera.",
+      "texto": "Cirugía de cabeza y cuello centra Manual de otorrinolaringologia: Cirugia de cabeza y cuello, firmado por David Goldenberg y Bradley J. Goldstein MD PhD FACS. Es una obra de 792 páginas editada por Elsevier en castellano con fecha del 2026-10-15.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 792 páginas de Manual de otorrinolaringologia: Cirugia de cabeza y cuello sirven para consulta en mesa y marcado de capítulos. En Kindle, el mismo volumen de Elsevier se transporta sin peso y permite búsquedas rápidas dentro del texto.",
+      "texto": "Entre Tapa blanda y Kindle, la primera fija la encuadernación de Elsevier para sus 792 páginas. Kindle ofrece la alternativa digital del mismo Manual de otorrinolaringologia: Cirugia de cabeza y cuello sin añadir edición impresa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Netter. Anatomía de cabeza y cuello para odontólogos comparte el foco anatómico con Manual de otorrinolaringologia: Cirugia de cabeza y cuello, aunque orientado a odontología. Manual práctico de inteligencia artificial en entornos sanitarios trata aplicaciones tecnológicas frente al enfoque quirúrgico de David Goldenberg y Bradley J. Goldstein MD PhD FACS.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370030056",
+        "isbn-9788413829548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bd42997ab15e7ca",
-  "origen": "meta-web"
+  "fuente_hash": "9f5e5a330a43fcd9",
+  "origen": "gemini-web"
 }

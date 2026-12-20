@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil interesado en los colores y a familias que buscan libros breves para compartir la lectura. Sus 36 páginas se ajustan a sesiones cortas, frente a las necesidades de quienes prefieren historias infantiles de mayor extensión.",
+      "texto": "Lumo y los colores, de Francisco Puebla Campos, forma parte de LA MIRADA DE DANIEL. Babidi-bú lo publica en castellano como libro infantil, con los colores en el centro del título.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 36 páginas en castellano. La cubierta rígida protege el libro durante el manejo frecuente, tanto en las sesiones de lectura compartida con un adulto como cuando el niño lo consulta por su cuenta.",
+      "texto": "36 páginas tiene Lumo y los colores (LA MIRADA DE DANIEL) en tapa dura, ISBN 9791388436758. Babidi-bú lo publica en castellano con fecha 2026-11-09, sin otra presentación recogida.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corazón de melón: 0 (La mirada de Daniel), de Laura Madrigal Cánovas, comparte colección con Lumo y los colores. El título de Francisco Puebla Campos se distingue por centrarse en Lumo y los colores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388436246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "452543175adb56cb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "02234d2bf98dff75",
+  "origen": "meta-web"
 }

@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos breves en castellano y lecturas de 74 páginas; Alambique, de Borja Iglesias Rodríguez, aparece incluido en novela juvenil según su edición de Platero CoolBooks. No encaja si buscas novela larga con capítulos extensos.",
+      "texto": "Alambique, de Borja Iglesias Rodríguez, se presenta como una obra de relatos vinculada editorialmente a la narrativa juvenil. Su clasificación apunta a lectores interesados en la ficción breve. Platero CoolBooks publica este título en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en tapa blanda, con 74 páginas de Platero CoolBooks que se terminan en una sentada. Ese formato de Alambique facilita llevarlo en la mochila y subrayar los relatos.",
+      "texto": "Alambique tiene 74 páginas en tapa blanda, en una edición de Platero CoolBooks. El volumen está publicado en castellano y firmado por Borja Iglesias Rodríguez. Su extensión corresponde a esta edición impresa de la obra.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formato_edicion",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "autores"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bee41998f24fe31b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

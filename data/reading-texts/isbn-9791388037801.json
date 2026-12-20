@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Félix Machuca reúne 360 páginas entre Novela histórica y Misterio y thriller. Resulta adecuada para quien disfruta del suspense ambientado en el pasado y menos indicada para quien busca ensayo o tramas breves.",
+      "texto": "Sevilla aparece en el título de Padre nuestro que no estás en Sevilla, de Félix Machuca, novela histórica con misterio y aventuras. Son 360 páginas para quien busca esa combinación.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Padre nuestro que no estás en Sevilla reúne 360 páginas bajo el sello Samarcanda, con publicación el 21 de abril de 2026 en castellano. La tapa blanda conviene para conservar en estantería o entregar como obsequio, mientras que Kindle facilita alternar capítulos en móvil o tableta durante viajes largos. Quien busque escucha no dispone de audiolibro.",
+      "texto": "Samarcanda registra Padre nuestro que no estás en Sevilla con ISBN 9791388037801 y fecha del 21 de abril de 2026. Hay tapa blanda y Kindle; Editorial Samarcanda da 360 páginas al impreso en castellano. Félix Machuca no aparece en audiolibro entre los formatos.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El enigma del retrato, de Club de Lectura Berta de la Dehesa, plantea un enigma ligado a un retrato. Padre nuestro que no estás en Sevilla sitúa su misterio histórico en Sevilla desde el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409953790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ec2f9d854bd79d91",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y romance, en la línea del romantasy. Tiene 528 páginas, así que pide tiempo para una lectura larga; quien prefiera novelas breves o sin componente romántico encontrará aquí otra propuesta.",
+      "texto": "Juvenil con fantasía y romance, Piel de cuervo (edición especial con cantos pintados): Con Cantos Tintados reúne 528 páginas firmadas por Nía Blanco. Encaja con quienes buscan historias de aventuras dentro de ese arco narrativo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de Montena, publicada el 2025-05-08, se distingue por los cantos pintados, indicados también como cantos tintados en el título. Es la versión en tapa dura y en castellano de la obra de Nía Blanco, con 528 páginas. Ese acabado en los cantos es el rasgo que la separa de una edición corriente en papel.",
+      "texto": "Montena publica esta tirada el 2025-05-08 en castellano bajo el sello Tapa dura · Montena. El propio título destaca los cantos pintados y la identificación Con Cantos Tintados frente a otras presentaciones.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
         "edicion",
-        "autores",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 528 páginas se prestan a conservar la edición especial con cantos pintados y a regalarla. En Kindle, la misma extensión se lleva en el móvil o en un lector electrónico sin cargar con el volumen en papel.",
+      "texto": "Kindle y Tapa dura conviven en el catálogo para Piel de cuervo (edición especial con cantos pintados): Con Cantos Tintados, de Nía Blanco, mientras que la edición física documentada corresponde a Tapa dura · Montena con 528 páginas. Publicada en castellano el 2025-05-08 bajo el ISBN 9788410396111, la opción impresa conserva la presentación especial con cantos pintados frente al formato digital.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Sangre de cuervo (Serie Infinita), de la misma autora, Nía Blanco, y con un título que también remite al cuervo. Frente a ese volumen, Piel de cuervo (edición especial con cantos pintados): Con Cantos Tintados se presenta como edición especial en tapa dura.",
+      "texto": "Nía Blanco firma también Sangre de cuervo (Serie Infinita), de Nía Blanco (@mikigaiblog), un vínculo directo de autoría dentro del catálogo. Frente a Los reyes de las sombras, de Grace Draven, esta edición mantiene el foco en el sello Montena y en el ISBN 9788410396111.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "edicion"
+        "autores",
+        "editorial",
+        "isbn13"
       ],
       "enlaces": [
         "isbn-9791387972639"
@@ -47,6 +53,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "774c6b59820f2c9d",
-  "origen": "meta-web"
+  "fuente_hash": "9ef351b0fff61776",
+  "origen": "gemini-web"
 }

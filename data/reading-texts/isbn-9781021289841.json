@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Figaro encaja con lectores adultos interesados en obras vinculadas al ensayo y al ámbito artístico y cultural. El libro de D Mariano Jose de Larra tiene 398 páginas, por lo que se ajusta mejor a quien busca una lectura extensa de este campo que a quien quiere una narración breve de aventuras.",
+      "texto": "Figaro, de D Mariano Jose de Larra, pertenece al ámbito del ensayo y el arte y diseño. Sus 398 páginas sitúan esta publicación entre los volúmenes extensos del autor, con una orientación hacia la lectura de textos vinculados a esas materias.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,13 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figaro se ofrece en tapa blanda, con 398 páginas en castellano. La edición de Legare Street Press permite leerlo en papel y utilizar marcadores para localizar fragmentos durante posteriores consultas; por su extensión, conviene tener en cuenta que no es un volumen breve.",
+      "texto": "Figaro se presenta en un volumen de tapa blanda publicado por Legare Street Press. Esta edición en castellano tiene 398 páginas, fecha editorial del 18 de julio de 2023 e ISBN 9781021289841.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
         "idioma",
-        "editorial"
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aproximaciones a una definición de lo bizarro en el arte, de Valeria Arévalos, comparte con Figaro su relación con el ámbito artístico, pero delimita su asunto a la definición de lo bizarro. Ars-verba, de José María Vargas Vila, ofrece otra referencia del catálogo vinculada por su título a las palabras y el arte, mientras que Figaro se identifica directamente con la obra de D Mariano Jose de Larra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781021255334",
+        "isbn-9781105965012"
       ]
     }
   ],

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9786200020796",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que necesitan información técnica sobre producción y calidad de lana ovina. No encaja con quien busque divulgación general o ficción, porque es un manual de 64 páginas.",
+      "texto": "Fabiola Méndez Llorente y Jairo Iván Aguilera Soto firman un texto técnico sobre producción y calidad de la lana ovina. Su lugar es la formación especializada, no la divulgación general sobre ganadería.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Editorial Académica Española facilita consultarlo como material de trabajo y llevarlo a una explotación, un aula o una oficina. Sus 64 páginas lo hacen breve para revisar apartados concretos sobre producción y calidad sin cargar un manual grande. Es un formato de uso práctico, más de consulta que de conservación en vitrina.",
+      "texto": "64 páginas bastan para Lana Ovina: Producción y Calidad, de Fabiola Méndez Llorente y Jairo Iván Aguilera Soto, en Editorial Académica Española. La edición en castellano es en tapa blanda y no consta en otro formato, acorde con su carácter de manual breve y especializado.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calidad química de infusiones y bebidas de consumo cotidiano: Composición, contaminantes, propiedades funcionales y métodos de análisis, de Maria Carolina Talio, también estudia calidad y composición, pero de infusiones y bebidas. Lana Ovina: Producción y Calidad traslada ese análisis a la lana de oveja.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786630345650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82362ff4b34c38dd",
+  "fuente_hash": "a44e006f0a5b17f9",
   "origen": "meta-web"
 }

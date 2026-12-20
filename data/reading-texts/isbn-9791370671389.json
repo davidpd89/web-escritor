@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía de Will y prefiere libros breves para leer despacio, poema a poema. Sus 50 páginas se prestan a la relectura y a la lectura en voz alta. Quien busque una novela o un texto largo con trama seguida no lo encontrará aquí.",
+      "texto": "Los poemas breves de Plétora de Cicatrices encajan con quienes buscan poesía concisa firmada por Will. Con 50 páginas, el volumen ofrece una lectura directa sin desarrollos extensos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de 50 páginas, ligera para llevar en el bolso o la mochila. Ese formato sirve para leer un poema suelto en cualquier momento y volver a él después. Al ser un libro corto, la tapa blanda resulta suficiente para su uso habitual.",
+      "texto": "Una única edición en tapa blanda reúne las 50 páginas de Plétora de Cicatrices. Publicada por Grupo Editorial Círculo Rojo el 2026-10-20, figura bajo el sello Grupo Editorial Círculo Rojo SL.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Un Bardo a la deriva, de Francisco Cuns, Plétora de Cicatrices comparte el registro poético en castellano, aunque aquí la firma corresponde a Will. También se aproxima a ELLA; el eco de tu ausencia: Poemas y baladas sobre una chica peligrosa, de Alfonso de la Concepción Merino, por su enfoque lírico, con un recorrido de 50 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370607579",
+        "isbn-9791370604578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e128f275a2dee1e4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

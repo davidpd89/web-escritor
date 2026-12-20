@@ -1,31 +1,47 @@
 {
   "id": "isbn-9786073866613",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el poder y la política en México y en el trabajo de lvaro Delgado Gmez y Alejandro Pez Varela. No encaja con quien busque ficción o un relato ligero de entretenimiento.",
+      "texto": "La disputa por México / The Dispute for Mexico, de lvaro Delgado Gmez y Alejandro Pez Varela, se centra en el poder y la política mexicanos. La obra pertenece al ámbito de la política y actualidad, con una clasificación editorial que también incorpora historia y biografías. Su título plantea México como escenario de una disputa política.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Grijalbo Mondadori, en castellano, tiene 248 páginas, una extensión manejable para seguir el análisis de lvaro Delgado Gmez y Alejandro Pez Varela sin que el libro resulte demasiado voluminoso. Sirve tanto para la lectura seguida como para volver a un capítulo concreto. Al ser la única opción disponible en este catálogo, no hay que decidir entre tapa dura, Kindle o audiolibro.",
+      "texto": "Grijalbo Mondadori publica La disputa por México / The Dispute for Mexico en tapa blanda, con 248 páginas en castellano. La edición lleva el ISBN 9786073866613 y tiene fecha de publicación 2026-04-21. El volumen corresponde a una encuadernación de tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
         "titulo",
-        "autores"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Narcocracia: El Grande revela cómo los cárteles conquistaron México / Narcocracy: El Grande Reveals How the Cartels Conquered Mexico, de Anabel Hernández, comparte con La disputa por México / The Dispute for Mexico el interés por las disputas de poder en México. La diferencia está en el asunto anunciado: Anabel Hernández se centra en los cárteles y su conquista del poder, mientras que lvaro Delgado Gmez y Alejandro Pez Varela presentan una disputa política por México de alcance más general.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798890989710"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5157e5f2807a5588",
-  "origen": "meta-web"
+  "fuente_hash": "562ecaee60de93fa",
+  "origen": "copilot-web"
 }

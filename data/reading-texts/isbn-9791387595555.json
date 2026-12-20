@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica en 384 páginas de Isabelle Schuler, con una casa, la casa Barbary, como referencia del título. No encaja con quien prefiera narrativa ambientada en el presente o una novela mucho más corta.",
+      "texto": "Isabelle Schuler firma La casa Barbary (HISTÓRICA) para Stefano Books, dentro de novela histórica y narrativa contemporánea. La casa Barbary da nombre propio al centro del título. Su fecha editorial es 2026-08-25.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle, así que se puede elegir entre las 384 páginas en papel o llevar la novela en el móvil. La tapa blanda encaja mejor si se quiere prestar o regalar el ejemplar físico.",
+      "texto": "Stefano Books publica La casa Barbary (HISTÓRICA) en tapa blanda y en Kindle. La versión impresa de Isabelle Schuler suma 384 páginas.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "autores",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En tiempos de guerra: Una historia multigeneracional éxito de ventas a nivel mundial (HISTÓRICA), de Patrick Ryan, comparte colección HISTÓRICA con La casa Barbary (HISTÓRICA). Patrick Ryan anuncia una historia multigeneracional en tiempos de guerra; Isabelle Schuler centra el título en la casa Barbary.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387595630"
       ]
     }
   ],

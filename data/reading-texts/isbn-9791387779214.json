@@ -4,21 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic y novela gráfica que buscan romance y fantasía en un manhua de Ma Wei. Quien prefiera narrativa solo en prosa o un relato realista sin fantasía quedará fuera de ese planteamiento.",
+      "texto": "El lobo y el cachorro (Manhua), de Ma Wei, es cómic y novela gráfica juvenil de 168 páginas con fantasía y romance en su clasificación editorial. Planeta Cómic lo publicó el 2025-07-16 en castellano, con el lobo y el cachorro como pareja del título.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El lobo y el cachorro (Manhua) se ofrece en tapa blanda, con 168 páginas de Planeta Cómic. Es un tomo manejable para leer en trayectos y guardar junto a otros cómics del mismo formato.",
+      "texto": "Planeta Cómic edita El lobo y el cachorro (Manhua), de Ma Wei, en tapa blanda desde 2025-07-16. Son 168 páginas en castellano y no figura otra presentación entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cherry Blossoms After Winter nº 01: 1 (Manhwa), de Bamwoo, comparte lectura gráfica seriada, con manhwa frente al manhua de Ma Wei. Bloom nº 01 (Cómic infantil juvenil), de Kevin Panetta y Savanna Ganucheau, se presenta como cómic infantil juvenil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788413426129",
+        "isbn-9788411619585"
       ]
     }
   ],

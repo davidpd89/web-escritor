@@ -4,24 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores jóvenes interesados en la narrativa contemporánea y en novelas de extensión contenida. Sus 156 páginas encajan menos con quienes buscan una lectura extensa que los acompañe durante numerosas sesiones.",
+      "texto": "El rector no tiene quien le escriba, de Francisco Piniella, encaja con lectores de narrativa contemporánea y novela juvenil que busquen una extensión breve de 156 páginas. El título toma el eco sintáctico de un clásico sin figurar como continuación declarada.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 156 páginas y encuadernación en tapa blanda, el libro ofrece un formato manejable para llevar en la mochila. Su extensión permite distribuir la lectura en pocas sesiones sin transportar un volumen grueso.",
+      "texto": "Platero CoolBooks lanza El rector no tiene quien le escriba en la variante Tapa blanda · Platero CoolBooks, con ISBN 9791388290251 y fecha 2026-10-01. Agrupa 156 páginas en castellano para Narrativa contemporánea, sin constar edición en tapa dura, Kindle ni audiolibro. Sirve como referencia directa cuando se necesita comprobar el ISBN exacto de esta tirada.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "formato_edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con El buscon (Serie roja(+14)), de Francisco de Quevedo, comparte el guiño a la tradición literaria en español, aunque aquí la extensión es de 156 páginas. Frente a Aunque caminen por el valle de la muerte, de Álvaro Colomer, se mantiene en un registro breve de narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420470269",
+        "isbn-9788439732150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9ffdc1744654a796",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

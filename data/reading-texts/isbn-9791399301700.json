@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Renacer se dirige a lectores que prefieren la expresión poética a la narración de una historia en prosa. Sus 156 páginas permiten alternar sesiones de lectura con relecturas de fragmentos concretos, en lugar de seguir necesariamente una trama narrativa continua.",
+      "texto": "Mercedes Tuñón firma Renacer para Ágora Siglo XXI, clasificado en Poesía. El volumen suma 156 páginas, una extensión considerable para seguir una voz poética en un solo libro. Su fecha editorial, 2026-11-19, lo sitúa entre las novedades de esa editorial.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ágora Siglo XXI publica Renacer en tapa blanda, con 156 páginas en castellano. El soporte impreso permite marcar composiciones, realizar anotaciones personales y conservar referencias físicas para volver a determinados pasajes durante la relectura.",
+      "texto": "Ágora Siglo XXI ofrece Renacer solo en tapa blanda, con 156 páginas en castellano. Esa es la única opción recogida entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "66 noches con Luna: 1 (Poesía), de Mercedes Morón Alonso, comparte con Renacer la adscripción poética indicada en su título. La diferencia visible está en la autoría, Mercedes Tuñón frente a Mercedes Morón Alonso, y en que Renacer no lleva numeración de serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494901331"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0ca09ec288b8b1ee",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

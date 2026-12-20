@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en ensayo y filosofía, y en la obra de Emil Cioran. Quien busque una novela, un manual práctico o una lectura ligera encontrará aquí un texto reflexivo y exigente.",
+      "texto": "Emil Cioran titula En las cimas de la desesperación un volumen de Contemporánea publicado por Austral Editorial. La desesperación del título marca el tono declarado. La edición es en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 224 páginas en la edición de Austral Editorial. Ese formato conviene a quien quiere una edición manejable para leer y releer pasajes con calma.",
+      "texto": "224 páginas en tapa blanda componen En las cimas de la desesperación, fechado en 2026-04-15. Austral Editorial no suma Kindle para Emil Cioran en este título. Audiolibro tampoco aparece.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "fecha_publicacion",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tiempos líquidos: Vivir en una época de incertidumbre (Contemporánea) comparte colección Contemporánea con En las cimas de la desesperación. Zygmunt Bauman habla de incertidumbre; Emil Cioran habla de desesperación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411078047"
       ]
     }
   ],

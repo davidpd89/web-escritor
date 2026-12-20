@@ -1,30 +1,47 @@
 {
   "id": "isbn-9788417855581",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Damián Sánchez escribe desde la religión y espiritualidad sobre que Dios tenía a alguien preparado, según el subtítulo, en solo 94 páginas. Quien no comparta ese marco de fe o busque una novela romántica sin referencia a Dios no encajará con ¡Es él! ¡Es ella!: Y Dios tenía a alguien preparado para mí...: 23 (Nazaret).",
+      "texto": "Damián Sánchez plantea el encuentro de pareja con la frase Y Dios tenía a alguien preparado para mí... Quien lee sobre amor desde la fe encuentra aquí ese planteamiento en Nazaret.",
       "evidencias": [
         "autores",
-        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Y Dios tenía a alguien preparado para mí... convierte el reconocimiento de la pareja en asunto de fe. Damián Sánchez lo formula con dos exclamaciones, ¡Es él! ¡Es ella!, y lo ubica como 23 en Nazaret. El tema es el encuentro, antes que la vida matrimonial.",
+      "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "94 páginas en tapa blanda de Didacbook se leen en poco tiempo y se prestan con facilidad por su tamaño breve. Es el formato disponible para regalar ¡Es él! ¡Es ella!: Y Dios tenía a alguien preparado para mí...: 23 (Nazaret) en papel.",
+      "texto": "94 páginas en tapa blanda publica Didacbook, y ¡Es él! ¡Es ella! también está en Kindle. No consta audiolibro. Con esa extensión, tanto el impreso como la versión digital corresponden a una lectura breve y seguida.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casados y Felices: Guía de psicología y espiritualidad para las relaciones de pareja también trata pareja y espiritualidad. Aquí el momento es reconocer a esa persona; allí, la vida de casados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781565485587"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfe84e92eb3f0033",
+  "fuente_hash": "23e7a2c76d963c4a",
   "origen": "meta-web"
 }

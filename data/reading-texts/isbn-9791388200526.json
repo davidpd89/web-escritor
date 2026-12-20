@@ -1,47 +1,47 @@
 {
   "id": "isbn-9791388200526",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Eme Moragues y busca Obra musical eme moragues: Vol VIII + Franz Schubert dentro de arte y diseño. No encaja con quien quiere una biografía extensa de Schubert, porque son 63 páginas de una colección organizada por compositores.",
+      "texto": "Franz Schubert protagoniza el Vol VIII de Eme Moragues, dentro de Arte y diseño. Quien ordena Obra musical eme moragues por nombre y número lo sitúa entre las primeras entregas, en la edición de El Séptimo Cielo del 2026-10-01. El VIII sin punto tras Vol. forma parte del título tal como figura.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Obra musical eme moragues: Vol VIII + Franz Schubert se presenta en tapa blanda con 63 páginas, formato breve que facilita la lectura y el archivo en serie. La edición de El Séptimo Cielo en castellano mantiene la continuidad con los otros volúmenes.",
+      "texto": "63 páginas alcanza el ejemplar en tapa blanda de El Séptimo Cielo. Su registro en castellano no incluye tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Obra musical eme moragues: Vol. I + ludwig van Beethoven, comparte autora, formato y colección y cambia el compositor protagonista a Franz Schubert. Con Obra musical eme moragues: Vol. II + Franz Joseph haydn coincide en ser un volumen breve de arte y diseño y difiere en el repertorio abordado.",
+      "texto": "Obra musical eme moragues: Vol. XVII + Franz liszt -1ª parte- y Obra musical eme moragues: Vol. XVIII + Franz liszt -2ª parte- forman un díptico posterior. Este Vol VIII, en cambio, se centra en Franz Schubert en una sola entrega.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388200458",
         "isbn-9791388200465",
-        "isbn-9791388200472",
-        "isbn-9791388200489",
-        "isbn-9791388200533"
+        "isbn-9791388200618",
+        "isbn-9791388200625",
+        "isbn-9791388200458",
+        "isbn-9791388200472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29ae4017c4edb96b",
+  "fuente_hash": "885bf14906da8393",
   "origen": "meta-web"
 }

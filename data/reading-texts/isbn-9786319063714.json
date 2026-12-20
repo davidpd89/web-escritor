@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren La historia sin fin (Avalancha), de Eva María Medina, en un volumen corto de 142 páginas. Es para quien quiere terminar una novela en pocos días y no busca una saga larga. No encaja con quien prefiere ensayo, poesía o una narración extensa de más de trescientas páginas.",
+      "texto": "Eva María Medina presenta La historia sin fin (Avalancha) dentro de la colección Avalancha. Sus 142 páginas se relacionan con familia y crianza según la clasificación editorial recogida.",
       "evidencias": [
-        "categorias",
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Odelia editora tiene 142 páginas y se lleva encima sin apenas peso para leer en transporte o en una sala de espera. En Kindle se lee en el móvil y resulta aún más práctico si se alterna con otros libros en viajes cortos. El papel encaja mejor para prestar o regalar; Kindle, para no cargar ningún ejemplar.",
+      "texto": "142 páginas tiene en papel La historia sin fin (Avalancha), de Eva María Medina, publicada por Odelia editora el 2025-02-02. La elección es entre esa tapa blanda en castellano y la versión en Kindle. El ISBN 9786319063714 corresponde a la presentación impresa recogida en la ficha.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ama de casa (Narrativa) pone en primer plano una figura doméstica desde su título. La historia sin fin (Avalancha) anuncia en cambio una historia y se identifica con Avalancha entre paréntesis.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426424785"
       ]
     }
   ],

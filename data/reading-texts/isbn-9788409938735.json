@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano el relato en primera persona de Vicente Orts sobre vivir veinticinco años en silla de ruedas, con el enfoque de Morí ese día: El precio de sobrevivir veinticinco años en una silla de ruedas. No encaja con quien espera una guía clínica o un ensayo académico, porque la editorial lo incluye en biografías y memorias.",
+      "texto": "Veinticinco años en una silla de ruedas marcan Morí ese día: El precio de sobrevivir veinticinco años en una silla de ruedas. Vicente Orts lo cuenta en 202 páginas de biografías y memorias.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 202 páginas se manejan como libro de lectura seguida y para anotar; es la edición de Autopublicación en castellano. En Kindle permite llevar el texto completo en el móvil y ajustar el tamaño de letra para lectura prolongada.",
+      "texto": "Autopublicación ofrece 202 páginas en tapa blanda y también Kindle. Morí ese día: El precio de sobrevivir veinticinco años en una silla de ruedas mantiene esa extensión en el impreso en castellano.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casa de fieras: Diarios, septiembre de 2020 - diciembre de 2021: 6 se presenta como diarios fechados. Morí ese día: El precio de sobrevivir veinticinco años en una silla de ruedas se organiza en cambio alrededor de sobrevivir veinticinco años en silla de ruedas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412936056"
       ]
     }
   ],

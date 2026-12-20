@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi primer Carnaval de los animales (Libros con sonido) está dirigido al público infantil y relaciona los animales con la música. Su extensión de 12 páginas y su presentación sonora lo diferencian de los cuentos largos y de los libros infantiles centrados exclusivamente en la lectura de texto.",
+      "texto": "Mi primer Carnaval de los animales se dirige a niños que se acercan por primera vez a esa música con animales. Séverine Cordier lo firma dentro de Libros con sonido, con 12 páginas en tapa dura. La palabra primer marca el nivel: reconocimiento y escucha, no explicación musical.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Mi primer Carnaval de los animales (Libros con sonido) combina la exploración de un libro infantil con una propuesta musical. Sus 12 páginas permiten recorrerlo en sesiones breves y volver a sus contenidos sonoros, alternando la observación de las páginas con la escucha.",
+      "texto": "Escuchar y mirar a la vez es el uso que anuncia Libros con sonido en Mi primer Carnaval de los animales. Las 12 páginas se recorren siguiendo a los animales mientras suena la música. Un adulto puede nombrar cada animal y repetir la escucha en el orden del libro.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Mi primer Carnaval de los animales (Libros con sonido) se presenta en tapa dura y contiene 12 páginas. Es una opción física para compartir la exploración del libro y su componente musical, además de conservarlo en una biblioteca infantil.",
+      "texto": "Editorial Planeta lo publica en tapa dura, único formato disponible. Son 12 páginas para esta entrega de Libros con sonido.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mis animales de la música clásica. Con 7 melodías (Libros con sonido), de Séverine Cordier, comparte autora, animales y sonido. Aquí el marco es Carnaval de los animales; allí, la música clásica en general.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408320487"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e0b1c8e0d63c472",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

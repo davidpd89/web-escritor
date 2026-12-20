@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el café, del grano a la elaboración, según anuncia el título de James Hoffmann. No es una novela ni un recetario general de cocina, y sus 288 páginas piden lectura por partes.",
+      "texto": "Del grano a la elaboración: así delimita James Hoffmann su Atlas mundial del café. La mención GASTRONOMIA sitúa el volumen entre las guías de cocina.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, un formato pensado para consultar sus 288 páginas y dejarlo en la cocina o en una estantería. Para regalo, ese acabado se presenta mejor que una edición flexible.",
+      "texto": "Tapa dura de Cinco Tintas y 288 páginas definen esta edición fechada en 2026-03-23. No aparece Kindle ni audiolibro entre los formatos.",
       "evidencias": [
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bocabulario (Ensayo), de Pau Arenós, se anuncia como ensayo, frente al atlas cafetero de James Hoffmann. Guía del Vino: Fundamentos del Vino para ti, para Mí y Para Todos los que Conocemos: 1 (Club del Gourmet) traslada la guía al vino.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408317128",
+        "isbn-9788466246408"
       ]
     }
   ],

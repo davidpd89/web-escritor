@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que prefieren libros para leer por partes, detenerse en un poema y volver otro día. Quien busque narrativa o una historia continuada encontrará aquí Grietas de cristal: 56 (Colección Perversa), de Alba Muñoz Carbonell, con 178 páginas de poesía.",
+      "texto": "Grietas de cristal: 56 (Colección Perversa) sitúa a Alba Muñoz Carbonell en el número 56 de Colección Perversa, dentro de Averso Poesía. Sus 178 páginas lo alejan del poemario breve y lo acercan a una lectura poética de recorrido largo, en castellano.",
       "evidencias": [
-        "sinopsis_editorial",
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en la edición de Averso Poesía, práctica para llevar Grietas de cristal: 56 (Colección Perversa) y abrirlo en cualquier momento. Sus 178 páginas dan un volumen ligero para relecturas parciales en casa o fuera, sin necesidad de apoyarlo.",
+      "texto": "Averso Poesía publica Grietas de cristal: 56 (Colección Perversa) en tapa blanda, con 178 páginas. Alba Muñoz Carbonell no tiene en esta ficha alternativa en Kindle o audiolibro: el formato disponible es ese volumen en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
         "titulo",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mujer de esparto: 57 (Colección Perversa), de Juan Manuel Navarro Alfaro, sigue en numeración a Grietas de cristal: 56 (Colección Perversa). Ambos comparten colección, pero cambian la autoría y la imagen central que anuncia cada título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399099164"
       ]
     }
   ],

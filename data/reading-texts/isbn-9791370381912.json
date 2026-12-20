@@ -1,31 +1,43 @@
 {
   "id": "isbn-9791370381912",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El leviatán imaginado: La simbiosis del Estado y la nación (Plural -México-) encaja con quien investiga poder y política y la relación entre Estado y nación desde Juan Francisco Montalvo Cantú. Con 292 páginas en tapa blanda, no es lectura para quien busca ficción histórica o manual operativo breve.",
+      "texto": "Juan Francisco Montalvo Cantú estudia la simbiosis del Estado y la nación en El leviatán imaginado: La simbiosis del Estado y la nación (Plural -México-). Es lectura adulta sobre Estado y nación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda de Tirant Humanidades, con 292 páginas que permiten subrayar y llevar a clase o biblioteca. Ese formato de 292 páginas funciona para estudio continuado; no hay Tapa dura de fondo de armario ni audiolibro.",
+      "texto": "Tirant Humanidades presenta El leviatán imaginado: La simbiosis del Estado y la nación (Plural -México-), de Juan Francisco Montalvo Cantú, en encuadernación blanda. Son 292 páginas en castellano, con ISBN 9791370381912. No consta Kindle ni encuadernación dura, y la fecha editorial es 2026-11-11.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
+        "editorial",
         "titulo",
-        "editorial"
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El desafiante enigma del Líbano: Anatomía de un Estado fragmentado: 1 (Ciencia Política), de Francisco Salvador Barroso Cortés, también analiza un Estado, el del Líbano. El leviatán imaginado: La simbiosis del Estado y la nación (Plural -México-) se centra en Estado y nación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370403904"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97127ba666d30712",
+  "fuente_hash": "fffad52900a36e4d",
   "origen": "meta-web"
 }

@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan un cómic de Star Wars: Thrawn (Integral) (Star Wars: Cómics Tomo Marvel) firmado por Jody Houser. Quien prefiera una novela sin viñetas o una historia ajena a Star Wars encontrará aquí un formato distinto, con 256 páginas en castellano.",
+      "texto": "Thrawn protagoniza este integral de Star Wars: Cómics Tomo Marvel firmado por Jody Houser. Su encaje está en la lectura juvenil de cómic y novela gráfica, dentro de ese tomo Marvel.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 256 páginas en un tomo de Planeta Cómic pensado para conservar y releer en papel. En Kindle, el mismo título se lleva en el móvil o en un lector sin cargar con el volumen físico.",
+      "texto": "Planeta Cómic reúne Star Wars: Thrawn (Integral) (Star Wars: Cómics Tomo Marvel) en tapa dura de 256 páginas. Kindle figura como alternativa a ese volumen impreso.",
       "evidencias": [
-        "numero_paginas",
         "editorial",
+        "titulo",
+        "formato_edicion",
+        "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars. Yoda (Star Wars: Cómics Tomo Marvel), de Cavan Scott, Marc Guggenheim, comparte colección con Star Wars: Thrawn (Integral) (Star Wars: Cómics Tomo Marvel). La diferencia inmediata está en el personaje del título, Yoda frente a Thrawn.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411611879"
       ]
     }
   ],

@@ -1,33 +1,47 @@
 {
   "id": "isbn-9791387789923",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia la relación entre música y literatura y busca a Werner Wolf, Eric Prieto y otros autores en un volumen de 308 páginas. No encaja con quien quiere ficción, porque Melopoéticas: Nuevos caminos en los estudios sobre música y literatura (Análisis y Crítica) se encuadra en Manuales y formación.",
+      "texto": "Relaciones entre música y literatura vertebran Melopoéticas: Nuevos caminos en los estudios sobre música y literatura (Análisis y Crítica), coordinado por voces como Werner Wolf, Eric Prieto y Daniel Albright. Sus 308 páginas en castellano orientan la lectura hacia el estudio crítico y comparado.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aquí consta solo en Tapa blanda, la edición de Guillermo Escolar Editor con 308 páginas para Melopoéticas: Nuevos caminos en los estudios sobre música y literatura (Análisis y Crítica). Para un trabajo de Werner Wolf, Eric Prieto, Ivan Delazari y otros, la tapa blanda aligera las 308 páginas, permite subrayar y llevarlo a clase o biblioteca en castellano.",
+      "texto": "Melopoéticas: Nuevos caminos en los estudios sobre música y literatura (Análisis y Crítica) aparece en castellano con 308 páginas y la mención Tapa blanda · Guillermo Escolar Editor. Consta con fecha 2026-10-19 e ISBN 9791387789923, sin versión en tapa dura ni formato digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "titulo",
-        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
         "idioma",
-        "edicion"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los estudios postseculares. Historia, filosofía y literatura (Plural), de Azucena González Blanco y coautores, comparte el cruce interdisciplinar. Nueva gramática de la lengua latina (Estudios clásicos), de Álvaro Cancela Cilleruelo y coautores, se centra en la norma gramatical.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387789770",
+        "isbn-9791370381790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "135556279f0b127c",
-  "origen": "meta-web"
+  "fuente_hash": "70b52810b08c30a0",
+  "origen": "gemini-web"
 }

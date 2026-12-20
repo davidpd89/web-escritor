@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791370593216",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a estudiantes universitarios y profesionales interesados en las implicaciones jurídicas de la evaluación ambiental y la transición energética. Su carácter especializado se aparta de las lecturas introductorias sobre naturaleza o divulgación medioambiental general.",
+      "texto": "Pensado para juristas, investigadores y estudiantes que analizan la evaluación ambiental y la transición energética desde el derecho. El volumen reúne doce firmas —entre ellas Jennifer Sánchez González, Itziar Sobrino García y Juan Bellas Bereijo— dentro de Monografías Maior.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 340 páginas de contenido especializado. El soporte impreso permite subrayar conceptos jurídicos, incorporar anotaciones marginales y utilizar marcadores para recuperar apartados durante el estudio o la consulta profesional.",
+      "texto": "El volumen de 340 páginas en castellano, identificado con el ISBN 9791370593216, se edita en tapa blanda por Editorial Tirant Lo Blanch. Consta con fecha de publicación editorial del 23 de noviembre de 2026, sin ediciones alternativas en tapa dura, e-book ni audio. La decisión de compra queda acotada a ese único formato impreso.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con Estudios Fiscales e Inteligencia Artificial (Derecho tributario y fiscal -México-), Evaluación ambiental y transición energética: conflictos, garantías y perspectivas (Monografías Maior) traslada el análisis jurídico a los conflictos y garantías ambientales y energéticos. Frente a Seguros de responsabilidad civil de administradores y directivos (D&O) (Garrigues), cambia el objeto regulatorio hacia la transición ecológica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370597375",
+        "isbn-9791370212346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "232c2c2cc2121599",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8d3c59962b80c882",
+  "origen": "gemini-web"
 }

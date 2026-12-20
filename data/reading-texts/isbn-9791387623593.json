@@ -1,32 +1,46 @@
 {
   "id": "isbn-9791387623593",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en acercarse a Barcelona mediante el ensayo y la lectura vinculada a los viajes. Sus 116 páginas responden a la búsqueda de una obra breve sobre la ciudad, antes que a la de una novela ambientada en ella.",
+      "texto": "Barcelona es el centro de Barcelona, un libro abierto: 853 (Ensayo), de Santiago Tejedor. En 116 páginas, el ensayo se dirige a quien quiere leer sobre Barcelona y no sobre el viaje en general.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ediciones Carena contiene 116 páginas en castellano. Su extensión reducida facilita llevar el ensayo durante una estancia en Barcelona o leerlo antes del desplazamiento para complementar otras lecturas sobre la ciudad.",
+      "texto": "Barcelona, un libro abierto: 853 (Ensayo) llega el 2026-10-20 en castellano como único impreso en tapa blanda de Ediciones Carena. Sus 116 páginas quedan en ese volumen con ISBN 9791387623593, sin alternativa Kindle ni tapa dura para el ensayo de Santiago Tejedor.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un viaje a todos los viajes (Ensayo), también de Santiago Tejedor, amplía el foco a todos los viajes frente a la Barcelona concreta de este título. Europa y yo: Un hilo de Colonia a Barcelona, de Santiago Canales, llega a Barcelona desde Colonia, mientras aquí Barcelona es el punto de partida y el tema.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387623517",
+        "isbn-9798233082191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "adfa88d20da55e9a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4d69fb7388bfdf95",
+  "origen": "meta-web"
 }

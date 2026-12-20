@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la ficción romántica publicada en series. El título lo identifica como el n.º 1 de Adéntrate en la Oscuridad, por lo que resulta pertinente para quienes buscan comenzar una serie en lugar de limitarse a títulos independientes.",
+      "texto": "Con 496 páginas, A oscuras (Adéntrate en la Oscuridad 1) (Best Seller | Ficción) de Navessa Allen marca el inicio numerado de Adéntrate en la Oscuridad. Quien entra en la serie de romance empieza por este volumen.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne 496 páginas en castellano. Su presentación favorece el transporte durante desplazamientos y permite afrontar una lectura extensa en un volumen pensado para ocupar menos espacio que una edición convencional.",
+      "texto": "Penguin Bolsillo presenta esta versión como libro de bolsillo en tapa blanda de 496 páginas. Es el único formato registrado para A oscuras (Adéntrate en la Oscuridad 1) (Best Seller | Ficción).",
       "evidencias": [
+        "editorial",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la deriva contigo (Best Seller | Ficción), de Beth O'Leary, comparte el paréntesis Best Seller | Ficción con el libro de Navessa Allen. Cambia la imagen del título: estar a la deriva contigo frente a estar a oscuras.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466390200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "446218e3d9b6f891",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

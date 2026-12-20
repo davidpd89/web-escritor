@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue crónicas sobre narcotráfico y poder local y busca la edición de 376 páginas en libro de bolsillo. No encaja con quien espera una novela inventada sin base documental, porque el texto parte de investigación periodística.",
+      "texto": "Nacho Carretero firma Fariña (Best Seller | Ficción), clasificado en ensayo y política y actualidad. Quien busca no ficción española contemporánea tiene aquí un título breve y reconocible.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda, con 376 páginas según la edición de Penguin Bolsillo. Ese formato de bolsillo ocupa poco y facilita la lectura en transporte, con el mismo texto que otras ediciones más voluminosas.",
+      "texto": "Penguin Bolsillo lo presenta como libro de bolsillo en tapa blanda, con 376 páginas y en castellano. Fariña (Best Seller | Ficción) tiene fecha editorial 2026-09-17. No aparece en Kindle ni en audiolibro, y su ISBN es 9788466392754.",
       "evidencias": [
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ecosistema (Hispánica), de Nacho Carretero, es su primera novela y dibuja el crimen organizado hoy en España. Fariña (Best Seller | Ficción) comparte autor, pero se clasifica en ensayo y política y actualidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387975821"
       ]
     }
   ],

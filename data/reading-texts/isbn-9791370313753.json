@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791370313753",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y diseño y en una mirada de cultura y ocio firmada por RBA Revistas. No encaja con quien busque una novela o un ensayo de autor único con argumento continuo.",
+      "texto": "RBA Revistas firma EDIT & LIVE II: Una mirada extraordinaria, dentro de Cultura y Ocio. Es un volumen de 304 páginas identificado con el número II en el título y con esa mirada extraordinaria como reclamo.",
       "evidencias": [
-        "categorias",
+        "autores",
         "titulo",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición citada es en tapa blanda, con 304 páginas para hojear en casa y volver a secciones concretas. No consta versión digital, por lo que la consulta en móvil queda fuera de los formatos disponibles.",
+      "texto": "EDIT & LIVE II: Una mirada extraordinaria (Cultura y Ocio) lleva ISBN 9791370313753 y fecha 2026-10-13. RBA Libros lo deja en tapa blanda de 304 páginas, sin Kindle ni audiolibro. RBA Revistas firma esa única salida impresa en castellano.",
       "evidencias": [
+        "titulo",
+        "isbn13",
+        "fecha_publicacion",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Capitales de cine (Fuera de coleccion), de Pepe Alfaro, Paco Collado, Pablo Perez Rubio, Ada Salas, Pedro Triguero Lizana, también mira la cultura desde lugares y pantallas. EDIT & LIVE II se presenta, en cambio, como una mirada extraordinaria firmada por RBA Revistas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409762361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39f9f1307815a676",
+  "fuente_hash": "589c0fb72cb2b214",
   "origen": "meta-web"
 }

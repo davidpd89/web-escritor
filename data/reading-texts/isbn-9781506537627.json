@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías y memorias atraídos por el tema de ángeles y patriarcas que anuncia el título. Sus 106 páginas no encajan con quien busca una novela extensa.",
+      "texto": "Ángeles y Patriarcas: Viajando hacia la prosperidad pertenece al ámbito de las biografías y memorias y vincula su planteamiento con la prosperidad. Maria Amparo Chavarría firma esta obra, cuyo título incorpora referencias a los ángeles y los patriarcas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se tiene el ejemplar físico de 106 páginas de Ángeles y Patriarcas: Viajando hacia la prosperidad, útil para subrayar y prestar. En Kindle se lleva en el móvil o en un lector, con menos peso en viajes y lectura en trayectos cortos. Para regalo encaja mejor el papel; para leer fuera de casa, la edición digital evita cargar otro volumen.",
+      "texto": "Ángeles y Patriarcas: Viajando hacia la prosperidad puede elegirse en tapa blanda o Kindle. La edición impresa de Palibrio reúne 106 páginas en castellano, mientras que Kindle ofrece el texto en formato digital. El volumen se publicó el 2021-06-13 con ISBN 9781506537627.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Camino a la felicidad comparte con Ángeles y Patriarcas: Viajando hacia la prosperidad una orientación temática hacia objetivos positivos de la vida personal. La diferencia aparece en sus títulos: Maria de los Angeles De Leon Mesa plantea la felicidad como destino, mientras que Maria Amparo Chavarría introduce ángeles, patriarcas y prosperidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409923106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bcfffd59e5efe86a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

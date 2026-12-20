@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica interesados en fantasía. El título lo identifica como el n.º 3, por lo que no es el punto de entrada si se quiere seguir el orden.",
+      "texto": "El pájaro y la serpiente (Las Tres Noches 3), de Borja González, combina narrativa gráfica, fantasía y misterio. El título lo identifica como el n.º 3 de Las Tres Noches y presenta al pájaro y la serpiente como referencias centrales de esta entrega.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 192 páginas. El papel permite apreciar la parte gráfica a página completa y volver a una escena sin buscarla en pantalla, algo útil en una serie numerada. No consta Kindle ni audiolibro, así que la lectura queda ligada al ejemplar físico.",
+      "texto": "Las 192 páginas de El pájaro y la serpiente (Las Tres Noches 3) corresponden a una edición en tapa blanda de Reservoir Books. El volumen de Borja González se publicó en castellano en septiembre de 2023, con encuadernación flexible.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Grito nocturno (Las Tres Noches 2), de Borja González, por compartir autor y numeración en el título. Se diferencia porque este volumen se identifica como el n.º 3.",
+      "texto": "Grito nocturno (Las Tres Noches 2) comparte con El pájaro y la serpiente (Las Tres Noches 3) la serie Las Tres Noches, la autoría de Borja González y el formato de novela gráfica con misterio. Los títulos identifican entregas distintas: Grito nocturno como el n.º 2 y El pájaro y la serpiente como el n.º 3, con referencias temáticas diferentes desde sus nombres.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788418052675"
@@ -34,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fac7b90dca82cf9",
-  "origen": "meta-web"
+  "fuente_hash": "2d83511b8d65d014",
+  "origen": "copilot-web"
 }

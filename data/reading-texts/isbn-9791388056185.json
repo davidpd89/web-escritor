@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren entender qué significa ser ucraniano hoy, como plantea La vida en el límite: Ser ucraniano hoy: 374. No encaja con quien busca una novela ni un manual de historia general.",
+      "texto": "La experiencia de ser ucraniano en el presente constituye el asunto de La vida en el límite: Ser ucraniano hoy: 374. Tetyana Ogárkova y Volodímir Yermólenko firman esta obra vinculada al ensayo y la actualidad política. Su enfoque se sitúa en la identidad ucraniana contemporánea, tal como expresa el subtítulo.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vida en el límite: Ser ucraniano hoy: 374, de Tetyana Ogárkova y Volodímir Yermólenko, se ofrece solo en tapa blanda. Con 296 páginas, el papel permite subrayar, anotar al margen y volver a un pasaje sin depender de una pantalla. Quien prefiera leer en el móvil o ajustar la letra no tiene esa opción en este título.",
+      "texto": "La vida en el límite: Ser ucraniano hoy: 374 tiene 296 páginas en tapa blanda. Libros del Asteroide publica esta edición en castellano de Tetyana Ogárkova y Volodímir Yermólenko. El título incorpora el número 374 y el volumen está identificado mediante el ISBN 9791388056185.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra la España vacía (Hispánica), de Sergio del Molino, comparte con La vida en el límite: Ser ucraniano hoy: 374 el interés por cuestiones colectivas vinculadas a un territorio y su realidad contemporánea. Sergio del Molino identifica España y el problema de su despoblación mediante el título; Tetyana Ogárkova y Volodímir Yermólenko centran su obra en la experiencia de ser ucraniano hoy. La comparación distingue una cuestión territorial de otra relacionada con la identidad nacional.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420460512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "728e3930e37d0ff1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

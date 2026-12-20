@@ -4,26 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Qué soy, un ciervo? (Panorama de narrativas) de Polly Barton encaja con quien busca narrativa contemporánea en tapa blanda de 272 páginas. No encaja con quien busca fantasía, ciencia ficción o poesía, porque la editorial lo incluye en narrativa contemporánea.",
+      "texto": "Seguidores de la narrativa contemporánea en un recorrido de 272 páginas tienen en ¿Qué soy, un ciervo? (Panorama de narrativas) una obra de Polly Barton. La pertenencia a Panorama de narrativas y su publicación en Editorial Anagrama marcan un perfil de ficción breve o media en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda y en Kindle, edición de Editorial Anagrama. La tapa blanda de 272 páginas funciona para lectura continuada; el Kindle facilita llevarlo en el móvil y buscar pasajes.",
+      "texto": "Editorial Anagrama ofrece ¿Qué soy, un ciervo? (Panorama de narrativas) en tapa blanda, con 272 páginas, y también en Kindle. La edición en papel reúne esas 272 páginas bajo el sello Panorama de narrativas, sin audiolibro listado en los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9b8dd0f822675167",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

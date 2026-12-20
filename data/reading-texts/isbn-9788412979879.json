@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve, de 160 páginas, firmada por Makenna Goodman. Quien prefiera una novela extensa o un género marcado como misterio, fantasía o romance encontrará aquí una propuesta distinta, identificada en el título como Helena de nada: 5 (Oscilaciones).",
+      "texto": "160 páginas de narrativa contemporánea forman Helena de nada: 5 (Oscilaciones), de Makenna Goodman, en Mutatis Mutandis Editorial. El título lo identifica como el n.º 5 de Oscilaciones y pone a Helena, de nada, como centro nominal de una novela breve.",
       "evidencias": [
+        "numero_paginas",
+        "categorias",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, un formato ligero para llevar y leer fuera de casa. Sus 160 páginas hacen que el volumen resulte manejable también para una lectura seguida en pocos días.",
+      "texto": "Mutatis Mutandis Editorial edita Helena de nada: 5 (Oscilaciones), de Makenna Goodman, en Tapa blanda de 160 páginas, en castellano, el 11 de marzo de 2026. No hay Kindle ni audiolibro para este n.º 5 de Oscilaciones.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angie de las Torres Blancas (HARPER FICCIÓN) también nombra a una mujer en el título, pero la sitúa en las Torres Blancas frente a Helena de nada: 5 (Oscilaciones). Atentado (Narrativa (Circe)) nombra un atentado, no a Helena.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410645592",
+        "isbn-9788477653288"
       ]
     }
   ],

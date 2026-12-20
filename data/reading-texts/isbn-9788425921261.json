@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788425921261",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en el derecho sanitario español, la evolución de las leyes y el reparto de competencias públicas. Sus 198 páginas se centran en el acceso universal a la asistencia sanitaria. No responde al perfil de quien busca una guía práctica sobre tratamientos médicos o hábitos de salud.",
+      "texto": "Irene Sobrino Guijarro estudia el acceso universal a la asistencia sanitaria en España desde su evolución legislativa. Las controversias competenciales marcan un lector jurídico o sanitario institucional.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 198 páginas en castellano. El formato en papel permite subrayar y consultar los apartados dedicados a la legislación sanitaria y las controversias competenciales. La publica Centro de Estudios Politicos y Constitucionales y está orientada a la lectura y consulta de cuestiones jurídicas.",
+      "texto": "198 páginas en tapa blanda, en castellano, contienen el estudio de Irene Sobrino Guijarro sobre asistencia sanitaria en España. Centro de Estudios Politicos y Constitucionales lo publica el 6 de agosto de 2026 sin Kindle, así que evolución legislativa y controversias competenciales se leen en papel.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "titulo",
         "editorial",
-        "titulo"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crisis de la democracia representativa: parlamentarismo y democracia abierta (Exedra), de Ricardo García Macho, debate instituciones políticas. Irene Sobrino Guijarro debate asistencia sanitaria y competencias en España.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425921582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "527a415102a9b44c",
-  "origen": "copilot-web"
+  "fuente_hash": "273c74582e7e8391",
+  "origen": "meta-web"
 }

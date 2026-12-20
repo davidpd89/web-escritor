@@ -1,26 +1,49 @@
 {
   "id": "isbn-9781807661793",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la espiritualidad cristiana y en los relatos de intervención divina ante situaciones difíciles. Su perspectiva religiosa se aleja de lo que busca quien prefiere explicaciones científicas sobre las curaciones.",
+      "texto": "Sanidades, liberaciones y resurrecciones de los muertos centran la lectura que propone Smith Wigglesworth. Quien busca relatos de fe ante circunstancias desesperadas encuentra aquí ese planteamiento en español moderno.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Dios actuando cuando todo parece imposible es la cuestión que recorre estas páginas. El enfoque pasa por historias de milagros contadas por Smith Wigglesworth, no por un tratado sistemático.",
+      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar sus 129 páginas con comodidad durante la lectura personal. La tapa dura ofrece una encuadernación más rígida para conservar el ejemplar o regalarlo, mientras que Kindle permite leerlo desde dispositivos compatibles.",
+      "texto": "Cosmic Jive Publishing ofrece Fe Cada Vez Mayor en tapa dura, tapa blanda y Kindle. La referencia impresa citada tiene 129 páginas, dato que ayuda a situar su extensión frente a las tres opciones.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comunicando el Evangelio: 33 ideas para que la gente no abandone las iglesias (Persona y Cultura) también trata la misión cristiana, pero desde la comunicación eclesial. Fe Cada Vez Mayor se desplaza en cambio a sanidades y resurrecciones narradas como señales sobrenaturales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788431341848"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30012d144df03c9f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5f150e16c875705c",
+  "origen": "meta-web"
 }

@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía, romance y vampiros en 352 páginas. No encaja con quien evita el romance o prefiere fantasía sin vampiros.",
+      "texto": "Vampiros, fantasía y romance definen Belle Morte 1 - Belle Morte: Fantasía, romance y vampiros (Wattpad), de Bella Higgin. El título lo identifica como el n.º 1, un dato clave para empezar la serie en orden.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda queda el ejemplar físico para guardar y prestar. En Kindle, las 352 páginas se leen en el móvil sin cargar el libro.",
+      "texto": "Bella Higgin abre serie con Belle Morte 1 - Belle Morte: Fantasía, romance y vampiros (Wattpad), disponible en tapa blanda de 352 páginas y en Kindle. Montena publicó esta edición en castellano el 2022-09-08. El impreso fija el inicio de la serie en 352 páginas; el Kindle permite seguir ese n.º 1 en pantalla.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rey de guerra y sangre (Lo más visto), de Scarlett St. Clair, comparte el cruce de poder y sangre que sugiere su título. Luna de sangre (Lo más visto), de Britney S. Lewis, también pone la sangre en primer plano, sin anunciar vampiros como Belle Morte.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387809270",
+        "isbn-9788419650689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90bec658c63e1da0",
+  "fuente_hash": "261fbc176247f4ed",
   "origen": "meta-web"
 }

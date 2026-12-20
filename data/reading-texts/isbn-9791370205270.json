@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791370205270",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en religión y espiritualidad y en el tema que anuncia el título de Jack Valero. Quien busque ficción o un asunto ajeno a ese ámbito no encontrará aquí lo que pretende leer.",
+      "texto": "Jack Valero centra El Opus Dei sin filtros (Espiritualidad) en el Opus Dei, sin ampliar el foco a otras instituciones religiosas. Almuzara lo coloca en Espiritualidad, colección indicada en el propio título. La expresión sin filtros marca el tono directo que anuncia la portada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como volumen físico de 176 páginas, útil para subrayar y consultar. En Kindle se lleva en el móvil o en un lector electrónico sin cargar con el ejemplar impreso.",
+      "texto": "176 páginas tiene el impreso en tapa blanda de Almuzara para El Opus Dei sin filtros (Espiritualidad). También consta Kindle, así que cabe elegir entre volumen físico y lectura digital. Su fecha editorial es 2026-09-15.",
       "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conversos: De Salomón Leví, rabino, a Pablo de Santa María, obispo. Una historia sobre nuestros orígenes sigue una trayectoria de conversión entre dos nombres. El Opus Dei sin filtros (Espiritualidad) se concentra en una institución religiosa concreta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370204716"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9044c540477b1f5",
+  "fuente_hash": "e9846c59245ef205",
   "origen": "meta-web"
 }

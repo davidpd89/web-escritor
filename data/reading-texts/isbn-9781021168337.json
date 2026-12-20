@@ -1,31 +1,45 @@
 {
   "id": "isbn-9781021168337",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mes Del Sagrado Corazón De Jesús..., de Marguerite Marie Alacoque, encaja con quien busca una lectura devocional sobre el Sagrado Corazón de Jesús. Sus 532 páginas piden una lectura repartida en el tiempo, no una novela breve.",
+      "texto": "Marguerite Marie Alacoque organiza Mes Del Sagrado Corazón De Jesús... como devoción de un mes al Sagrado Corazón De Jesús. Con 532 páginas, es una lectura religiosa adulta extensa, pensada por su propio título para repartirse a lo largo de ese mes.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mes Del Sagrado Corazón De Jesús..., de Marguerite Marie Alacoque, solo aparece en tapa blanda de Legare Street Press. Sus 532 páginas en castellano se reparten a lo largo del mes, con el ejemplar como apoyo diario para la lectura devocional. Esta ficha no lista Kindle ni audiolibro.",
+      "texto": "Mes Del Sagrado Corazón De Jesús..., de Marguerite Marie Alacoque, tiene 532 páginas en tapa blanda. Es la edición de Legare Street Press del 2023-07-18, en castellano, y el único formato disponible para este mes devocional.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nuevo Mes Del Sagrado Corazon De Jesus En 33 Meditaciones Correspondientes A Los 33 Anos De La Vida Del Divino Salvador... reparte su mes en 33 meditaciones. Alianza De Amor Con El Corazón De Jesús..., de Henri Ramière, comparte el Corazón De Jesús, pero no la estructura de mes que anuncia este título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021274670",
+        "isbn-9781021295101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85aa53a11e4dfc3f",
+  "fuente_hash": "7165e836492b1177",
   "origen": "meta-web"
 }

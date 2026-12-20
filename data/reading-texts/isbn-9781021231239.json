@@ -1,28 +1,42 @@
 {
   "id": "isbn-9781021231239",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las Leyas Civiles En Su Orden Natural Obra Escrita En Francés, 1: Y Arreglada Para El Día De Los Españoles..., de Jean Domat, encaja con quien estudia las leyes civiles en su orden natural desde la obra escrita en francés. Sus 408 páginas piden lectura de estudio. El título lo identifica como el volumen 1, así que conviene situarlo dentro de la serie.",
+      "texto": "Jean Domat firma esta obra escrita en francés y arreglada para los españoles, según declara el título. Quien sigue las leyes civiles en su orden natural tiene aquí el volumen identificado con el 1.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda en esta edición. Con 408 páginas, se consulta bien en mesa y se lleva al estudio. La tapa blanda permite seguir el orden natural de las leyes por apartados.",
+      "texto": "Jean Domat ocupa 408 páginas en tapa blanda en la edición en castellano de Legare Street Press, fechada el 2023-07-18. Las Leyas Civiles En Su Orden Natural Obra Escrita En Francés, 1: Y Arreglada Para El Día De Los Españoles... solo consta en esa presentación, sin alternativa digital o en audio.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho Civil Aragones Ilustrado Con La Doctrina De Los Autores Forales: Con El Derecho Comun Y Con La Jurisprudencia Aragonesa Del Tribunal Supremo De Justicia... también ordena materia civil con doctrina y jurisprudencia. Las Leyas Civiles En Su Orden Natural Obra Escrita En Francés, 1: Y Arreglada Para El Día De Los Españoles... parte en cambio de Jean Domat y de una obra escrita en francés.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021258038"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4c0cbcd6ffe776d",
+  "fuente_hash": "94a5393fd592fd7e",
   "origen": "meta-web"
 }

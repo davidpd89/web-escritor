@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una aproximación personal al cáncer desde la literatura testimonial. El planteamiento mediante cartas favorece un acercamiento íntimo a la enfermedad, distinto del que buscan quienes necesitan información clínica, explicaciones diagnósticas o instrucciones sobre tratamientos médicos.",
+      "texto": "Cartas a Rufina: Otra mirada sobre el cáncer, de Silvina Fridman, se presenta en forma de cartas. Sus 178 páginas y su inclusión en biografías y memorias marcan una lectura personal sobre el cáncer.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una lectura en papel de 178 páginas, con espacio para señalar fragmentos y conservar el ejemplar. Kindle facilita leer las cartas en momentos breves desde un dispositivo electrónico, ajustar la letra y recuperar pasajes destacados sin necesidad de transportar el libro.",
+      "texto": "Cartas a Rufina: Otra mirada sobre el cáncer, de Silvina Fridman, sale en tapa blanda y en Kindle. Letrame edita en castellano el volumen impreso, de 178 páginas y fecha 2026-10-21, en Biografías y memorias. La alternativa real es entre ese papel y la lectura en Kindle, sin audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cancer, Amor y Fe, de Magda Lorenzo Kruse, comparte el cáncer como centro, unido a amor y fe en su título. Cartas a Rufina: Otra mirada sobre el cáncer se diferencia por su forma de cartas dirigidas a Rufina.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781312375789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ba4844972040edb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "658fde1ccaa5afee",
+  "origen": "meta-web"
 }

@@ -4,41 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una confesión amorosa breve, escrita como carta a un escritor renombrado en el día de su cumpleaños. No encaja con quien espere una relación correspondida o una trama con giros externos, porque el peso está en el amor sostenido y en la indiferencia recibida.",
+      "texto": "Un escritor renombrado recibe el día de su cumpleaños una carta escrita por una admiradora en sus últimos días. En 112 páginas, Stefan Zweig concentra una confesión de amor mantenido durante años y marcado por la indiferencia de él. Apunta a quien busca ese conflicto íntimo en forma de carta, no una trama de acción externa.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una lectura corta de 112 páginas construida alrededor de una carta escrita en los últimos días de vida de su remitente. El conflicto no es un suceso, sino la distancia entre lo que ella ha sentido durante años y el reconocimiento que nunca llegó.",
+      "texto": "Carta de una desconocida se construye como una confesión enviada por carta a un escritor renombrado. Ella le revela un amor mantenido durante años y la indiferencia con la que él la trató sin reconocerla.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda deja un ejemplar de 112 páginas fácil de guardar o regalar. El Kindle sirve para llevarlo en el móvil, y el audiolibro permite escucharlo seguido sin depender de la pantalla.",
+      "texto": "Carta de una desconocida tiene tres vías en Austral Editorial: tapa blanda de 112 páginas, Kindle y audiolibro. La fecha figura como 2027-01-13, el idioma es castellano y el isbn13 es 9788408331704. Esa triple opción permite leer la confesión de Stefan Zweig en papel o en pantalla, o escucharla en audiolibro.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Amok, de Stefan Zweig, por compartir autoría y una extensión contenida frente a novelas largas. También se acerca a Novela de ajedrez (Clásicos), de Stefan Zweig, aunque Carta de una desconocida se organiza como confesión en forma de carta y no alrededor de una partida.",
+      "texto": "Amok se anuncia con una sola palabra, frente a la carta y la remitente desconocida que estructuran este título. El candelabro enterrado desplaza el centro a un objeto, no a una confesión de amor al escritor.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781021186362",
-        "isbn-9791387833503",
-        "isbn-9791387833527"
+        "isbn-9788410900400"
       ]
     }
   ],

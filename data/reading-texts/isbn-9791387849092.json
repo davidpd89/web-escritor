@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una historia ilustrada del feminismo en formato de libro de conocimientos, de 48 páginas. No encaja con quien espera un ensayo extenso para adultos, porque es una edición en tapa dura de Litera Libros pensada como introducción visual.",
+      "texto": "Raquel Calvo presenta Nosotras como historia ilustrada del feminismo en un Libro de conocimientos. Son 48 páginas ilustradas, una extensión breve para recorrer ese tema en formato infantil.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 48 páginas aguantan mejor la manipulación y el regalo. Al ser el único formato disponible, es el que presenta Nosotras. Historia ilustrada del feminismo (Libro de conocimientos) de Raquel Calvo tal como lo edita Litera Libros.",
+      "texto": "Nosotras. Historia ilustrada del feminismo (Libro de conocimientos) lleva ISBN 9791387849092 y fecha 2026-10-13. Litera Libros lo edita en tapa dura, con 48 páginas, sin Kindle ni audiolibro. Raquel Calvo presenta así su historia ilustrada en un único álbum impreso en castellano.",
       "evidencias": [
+        "titulo",
+        "isbn13",
+        "fecha_publicacion",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
         "autores",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), de Sandra Elmert, también acerca figuras femeninas a lectores infantiles. Nosotras ordena el asunto como historia ilustrada del feminismo, no como una lista de 100 mujeres.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788427215023"
       ]
     }
   ],

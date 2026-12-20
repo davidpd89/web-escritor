@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo sobre libros y autores desde 1945 y quiere una lectura larga de 574 páginas en tapa blanda. No encaja con quien busca novela o una introducción breve.",
+      "texto": "Desde 1945 arranca el itinerario crítico de Maurice Nadeau a través de libros y autores. Son 574 páginas de ensayo para seguir esa trayectoria literaria con detalle, no una panorámica breve.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda en Ediciones del Subsuelo, con 574 páginas. Es un volumen de 2026-10-28 que, por extensión, se presta a lectura por tramos y a consulta de libros y autores desde 1945 en castellano. Al ser tapa blanda, pesa menos que la tapa dura para ese número de páginas.",
+      "texto": "574 páginas en tapa blanda reúne ¡Servidor!: Un itinerario crítico a través de libros y autores desde 1945 (Ensayo) en Ediciones del Subsuelo. Maurice Nadeau no consta en tapa dura, Kindle ni audiolibro, así que ese itinerario desde 1945 solo se ofrece impreso en blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
+        "edicion",
         "titulo",
-        "idioma",
-        "formato_edicion"
+        "editorial",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El crítico sin estatua: Servidumbre y grandeza de la vida literaria (Ensayo) nombra la vida literaria en el subtítulo, mientras ¡Servidor! ordena un itinerario a través de libros y autores desde 1945. Christopher Domínguez Michael firma aquel y Maurice Nadeau este, en 574 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388127236"
       ]
     }
   ],

@@ -4,33 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El procés se dirige a lectores adultos interesados en el teatro satírico y la política española. Su tratamiento caricaturesco del independentismo catalán se aleja de una exposición histórica neutral o de un análisis político exclusivamente documental.",
+      "texto": "El procés, de Gabriel Albendea, es una tragicomedia teatral que satiriza el intento de independencia de Cataluña. La obra utiliza personajes con nombres deformados, como Pokimón, Porras y Ronqueras, para representar a figuras relacionadas con aquellos acontecimientos. Su contenido político y su tratamiento sarcástico corresponden a una lectura adulta.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura propone una tragicomedia política escrita en verso, con personajes reales representados mediante nombres ficticios. El componente musical acompaña buena parte de los actos y forma parte de la construcción dramática. El reconocimiento de las figuras políticas caricaturizadas añade otra dimensión a la lectura.",
+      "texto": "La sátira política de El procés está escrita en verso y acompañada de música durante buena parte de sus actos. Gabriel Albendea emplea nombres como Kull, Kurull y Dell para transformar a los participantes del conflicto político en personajes teatrales. La obra incorpora referencias musicales que culminan con el Coro de los esclavos, de Verdi.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 104 páginas en tapa blanda permiten abordar la obra en un volumen de extensión reducida. La edición física facilita las anotaciones sobre los versos, las intervenciones de los personajes y las referencias políticas durante una lectura individual o compartida.",
+      "texto": "El procés se publica en tapa blanda bajo el sello de Eride Ediciones. El texto teatral de Gabriel Albendea tiene 104 páginas en castellano y corresponde al ISBN 9791388302381. La edición está fechada el 10 de noviembre de 2026 y contiene una tragicomedia escrita en verso.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
         "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Cura de Aldea: Drama en Tres Actos en Verso, de Enrique Pérez Escrich, comparte con El procés, de Gabriel Albendea, el uso del verso como forma de escritura teatral. El Cura de Aldea se presenta como un drama estructurado en tres actos; El procés adopta la tragicomedia y utiliza personajes políticos con nombres alterados para satirizar el conflicto independentista de Cataluña.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021222329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9d32d312bedbed03",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

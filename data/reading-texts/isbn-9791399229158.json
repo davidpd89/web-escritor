@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue ensayos de ciencia y filosofía y busca un texto breve de 184 páginas. SACU: Sistema de Asistencia Cognitiva Universal, de Aníbal San Frutos, encaja con lectores de Ensayo y Filosofía; no encaja con quien busque ficción o manual práctico.",
+      "texto": "Aníbal San Frutos presenta SACU como Sistema de Asistencia Cognitiva Universal. La clasificación en ciencia, ensayo y filosofía sitúa la propuesta entre reflexión cognitiva y pensamiento, en 184 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, con 184 páginas en castellano de Unquinto y fecha de publicación 2026-11-16. La obra de Aníbal San Frutos lleva por título SACU: Sistema de Asistencia Cognitiva Universal y en este formato deja subrayar, anotar y llevarse en bolso por su grosor manejable. Al no haber otros formatos disponibles, no existe opción en tapa dura, Kindle o audiolibro para este ensayo de filosofía.",
+      "texto": "Unquinto edita SACU: Sistema de Asistencia Cognitiva Universal en tapa blanda y en castellano. El volumen suma 184 páginas, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "editorial",
-        "fecha_publicacion",
         "titulo",
-        "autores",
-        "formato_edicion",
-        "categorias"
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo), de Roger Bartra, comparte el interés por cerebro y conciencia. SACU se diferencia porque formula un Sistema de Asistencia Cognitiva Universal, según su propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388054129"
       ]
     }
   ],

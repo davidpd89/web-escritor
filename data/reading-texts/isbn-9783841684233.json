@@ -1,27 +1,43 @@
 {
   "id": "isbn-9783841684233",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con directivos, gestores y responsables universitarios interesados en la formación y el desarrollo profesoral. Queda lejos de quienes buscan un tratado económico general o una lectura de ocio.",
+      "texto": "Directivos de programas de formación y desarrollo profesoral en el contexto universitario son los destinatarios que nombra el subtítulo de Juan Carlos Padierna Cardona, Liliana María Cardona Mejía y Arturo Díaz Suárez. Redes de Conocimiento y educación superior centran sus 72 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 72 páginas permiten una lectura rápida y directa para reuniones o revisión de criterios. Su brevedad lo hace práctico como dossier de trabajo, aunque menos rotundo como obsequio.",
+      "texto": "Publicia lo publica en tapa blanda, en castellano y con 72 páginas. los formatos disponibles no incluye Kindle ni audiolibro para Redes de Conocimiento: Una perspectiva en la educación superior: Pistas y rutas para directivos de programas de formación y desarrollo profesoral en el contexto universitario.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafíos para el gestor deportivo: dirección y estructura de la actividad física y el deporte, de Arturo Díaz Suárez, comparte autor y mirada a la gestión con Redes de Conocimiento. Se diferencia por tratar el deporte, frente a la educación superior y el desarrollo profesoral universitario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387710606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bd971f629eabbaf",
-  "origen": "gemini-web"
+  "fuente_hash": "67006718f101537f",
+  "origen": "meta-web"
 }

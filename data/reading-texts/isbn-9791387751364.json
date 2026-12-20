@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia reciente y las publicaciones de temática diplomática. El periodo comprendido entre 2017 y 2022 delimita su interés cronológico frente a las obras dedicadas a épocas históricas anteriores.",
+      "texto": "Los textos de Polonesas 2017-2022: 73 (La Valija Diplomática) encajan con lectores interesados en el análisis político y los escritos de Francisco Javier Sanabria Valderrama. El volumen reúne 248 páginas vinculadas al periodo 2017-2022 y al sello Cuadernos del Laberinto.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Cuadernos del Laberinto consta de 248 páginas en castellano y se presenta en tapa blanda. Para una lectura histórica centrada en el periodo 2017-2022, el soporte impreso permite marcar referencias cronológicas, subrayar fragmentos y contrastar pasajes durante la relectura. Su cubierta flexible favorece el transporte del ejemplar entre el domicilio y los espacios de estudio o consulta.",
+      "texto": "La encuadernación en rústica de Cuadernos del Laberinto es la única opción registrada para Polonesas 2017-2022: 73 (La Valija Diplomática). Cuenta con 248 páginas en castellano publicadas el 14 de diciembre de 2026.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Bitácora de una escribidora, de Soledad Morillo Belloso comparte el formato de escritura cercana sobre asuntos públicos y observación. Se separa de Conflicto, de Luis Bodoque Gómez por centrarse en el recorte temporal de 2017-2022 dentro de La Valija Diplomática.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780557781805",
+        "isbn-9788468592442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d60910160910569b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9a59ac586fc76ac8",
+  "origen": "gemini-web"
 }

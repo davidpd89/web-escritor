@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Raymond Chandler y Philip Marlowe colocan El largo adiós (Philip Marlowe 6): Ediciones icónicas en el misterio con detective de serie. El título lo identifica como el n.º 6, un dato a tener en cuenta si se prefiere empezar una serie por el principio.",
+      "texto": "El título El largo adiós (Philip Marlowe 6): Ediciones icónicas identifica esta novela de Raymond Chandler como el n.º 6 de Philip Marlowe. Su clasificación como misterio la sitúa entre las lecturas de investigación criminal, con una referencia de serie que permite reconocer su posición antes de elegirla.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "440 páginas en libro de bolsillo de Penguin Clásicos permiten llevar un Marlowe extenso sin el volumen de una tapa dura. La tapa blanda disponible sirve para leer en papel, anotar y completar la serie en la estantería.",
+      "texto": "Las 440 páginas de El largo adiós (Philip Marlowe 6): Ediciones icónicas se presentan en un libro de bolsillo de Penguin Clásicos. La encuadernación es de tapa blanda y el texto está en castellano; esta edición se identifica mediante el ISBN 9788491057895.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "edicion",
+        "formato_edicion",
         "editorial",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estudio en escarlata: Ediciones icónicas y El largo adiós (Philip Marlowe 6): Ediciones icónicas comparten el ámbito del misterio y su pertenencia a Ediciones icónicas. La diferencia está en sus referencias narrativas: el libro de Raymond Chandler identifica expresamente a Philip Marlowe y el n.º 6, mientras que el de Sir Arthur Conan Doyle se presenta como Estudio en escarlata.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788491057888"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e87de26a040496eb",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

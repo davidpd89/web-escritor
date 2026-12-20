@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea con interés por familia y crianza, según la clasificación editorial. No encaja con quien busque género fantástico o una lectura de pocas páginas, porque suma 216.",
+      "texto": "Luisa Castro firma Sangre de horchata (Hispánica), novela contemporánea de 216 páginas en Alfaguara. La colección Hispánica sitúa el libro junto a narrativa actual en castellano.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Alfaguara se lleva bien para leer fuera de casa y prestar después. En Kindle, las 216 páginas quedan en el móvil o en el lector, sin peso añadido en el bolso. Para quien subraya o marca pasajes en papel, la tapa blanda da esa opción física.",
+      "texto": "Alfaguara ofrece tapa blanda y Kindle para Sangre de horchata (Hispánica). La edición impresa tiene 216 páginas y fecha del 2023-03-09.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La víspera (Hispánica), de Manuel Jabois, comparte la colección Hispánica con Sangre de horchata (Hispánica). Cambian la autora, Luisa Castro, y la extensión de esta edición, 216 páginas en Alfaguara.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410299887"
       ]
     }
   ],

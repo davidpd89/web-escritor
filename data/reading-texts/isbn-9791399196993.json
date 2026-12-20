@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca en Dilo con lágrimas: Historias del pueblo gitano: 10 (Mateo Maximoff) un acercamiento directo a la memoria gitana contado por Mateo Maximoff. Con 248 páginas y anclaje en biografías y memorias e historia, encaja con lector de no ficción histórica; no encaja con quien espera novela contemporánea ligera.",
+      "texto": "Mateo Maximoff reúne historias del pueblo gitano en Dilo con lágrimas: Historias del pueblo gitano: 10 (Mateo Maximoff). El título lo identifica como el n.º 10, así que se inserta en una secuencia previa. Sus 248 páginas dan cabida a varias historias.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dilo con lágrimas: Historias del pueblo gitano: 10 (Mateo Maximoff) está en Tapa blanda. En tapa blanda sus 248 páginas se llevan bien para lectura con lápiz y para tener a mano el volumen de Editorial Kohelet.",
+      "texto": "Editorial Kohelet publica Dilo con lágrimas: Historias del pueblo gitano: 10 (Mateo Maximoff) en encuadernación blanda. Son 248 páginas en castellano, sin Kindle ni encuadernación dura. La fecha editorial indicada es 2026-11-11.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de Anne Frank (nueva edición escolar) (Contemporánea | Narrativa), de Anne Frank, se presenta como diario. Dilo con lágrimas: Historias del pueblo gitano: 10 (Mateo Maximoff) agrupa historias del pueblo gitano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466378567"
       ]
     }
   ],

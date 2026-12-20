@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791387803063",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales que necesitan aplicar el análisis multivariante con Python a datos reales. Sus 470 páginas piden base de estadística y manejo de programación. No encaja con quien busque una introducción breve o un libro de lectura general.",
+      "texto": "El análisis multivariante de datos mediante Python es la materia de Análisis multivariante de datos: Aplicaciones con Python. César Pérez López vincula una técnica estadística con su aplicación informática, por lo que el libro se orienta a quienes estudian o trabajan con métodos de análisis de datos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para tener sus 470 páginas abiertas junto al ordenador mientras se practica con Python. Permite consultar capítulos y volver a los ejemplos con facilidad. Resulta adecuado como material de estudio y de trabajo.",
+      "texto": "Las 470 páginas de Análisis multivariante de datos: Aplicaciones con Python se presentan en tapa blanda. Ibergarceta Publicaciones publica esta edición en castellano, con el ISBN 9791387803063 y fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estadística aplicada con jamovi comparte con Análisis multivariante de datos: Aplicaciones con Python el aprendizaje de técnicas estadísticas mediante herramientas informáticas. David Leiva Ureña, Antonio Solanas Pérez y Rumen Manolov sitúan jamovi en el centro de su obra, mientras que César Pérez López utiliza Python y delimita el contenido al análisis multivariante.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387803117"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "841c62997e638385",
-  "origen": "meta-web"
+  "fuente_hash": "674ddad5ad642eaa",
+  "origen": "copilot-web"
 }

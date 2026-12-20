@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El silencio detrás del ghosting encaja con lectores interesados en la narrativa breve y en la interrupción repentina de la comunicación entre personas, asunto anunciado en su título. Sus 48 páginas se alejan de lo que busca quien prefiere novelas extensas.",
+      "texto": "El ghosting da nombre a El silencio detrás del ghosting, de Rosa María Cuellar Gutierrez, Guillermo Cruz González. Es una pieza breve de narrativa contemporánea y relatos, con 48 páginas en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y las 48 páginas permiten disponer de un volumen breve para leer durante una pausa o un desplazamiento. Su reducida extensión también facilita recuperar pasajes concretos sin recorrer un libro voluminoso.",
+      "texto": "Liberlibro.com A.c. publica El silencio detrás del ghosting únicamente en tapa blanda. Son 48 páginas, sin versión en Kindle registrada para esta obra de Rosa María Cuellar Gutierrez, Guillermo Cruz González.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las hijas del silencio: Cuatro voces, una misma herida., de Eva Jaime Rentero, también pone el silencio en el título, pero lo articula en cuatro voces. Aquí el silencio se liga al ghosting y la extensión se queda en 48 páginas, un formato mucho más concentrado.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409949281"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a3b66f075fd49c46",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

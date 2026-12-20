@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía breve en castellano, por las 70 páginas de De hortensias y humo. No encaja con quien espera novela histórica de trama larga o misterio con investigación.",
+      "texto": "De hortensias y humo, de Elena Azcondo, es una obra poética para lectores adultos. Su título reúne dos imágenes concretas, las hortensias y el humo, dentro de una publicación de 70 páginas clasificada como poesía.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, De hortensias y humo resulta ligero para llevar y releer poemas sueltos. Al estar solo en tapa blanda por Grupo Editorial Trav, no hay versión en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "De hortensias y humo se publica en tapa blanda, con 70 páginas en castellano. Grupo Editorial Trav presenta esta edición de Elena Azcondo, identificada con el ISBN 9791399092547 y fechada el 22 de septiembre de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arena en septiembre, de Antonio Luis Estrada Limorte, comparte con De hortensias y humo el empleo de imágenes naturales en el título de una obra poética. El primero relaciona la arena con un mes concreto; Elena Azcondo contrapone las hortensias, un elemento vegetal, con el humo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399064162"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3393512178120b99",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

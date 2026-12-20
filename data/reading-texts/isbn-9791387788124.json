@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un thriller de Hannah Beckerman en una lectura de 352 páginas. Quien prefiera otro género o una extensión muy distinta encontrará aquí un planteamiento centrado en el misterio.",
+      "texto": "Hannah Beckerman coloca una verdad tras una puerta en La verdad tras la puerta (THRILLER), imagen de un secreto cerrado al otro lado. Sus 352 páginas sitúan ese thriller en una extensión de novela completa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, un formato que protege mejor las 352 páginas en casa y al prestarlo. Para llevarlo a diario pesa más que una edición ligera, así que conviene pensarlo como libro de mesilla o de regalo.",
+      "texto": "352 páginas en tapa dura forman La verdad tras la puerta (THRILLER), de Hannah Beckerman, publicado por Newton Compton Editores en castellano. Tapa dura es el único formato disponible, sin opción en Kindle o audiolibro para este thriller de 352 páginas.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de la librera (THRILLER) comparte la promesa de un secreto por revelar. La verdad tras la puerta (THRILLER) lo coloca tras una puerta, mientras que Valerie Keogh lo vincula a una librera.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387575601"
       ]
     }
   ],

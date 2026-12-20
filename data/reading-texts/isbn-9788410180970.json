@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Isabelle Genlis reúne leyendas felinas de Asia en 200 páginas de relatos, con El gato de oro como título que abre el conjunto. Encaja con quien disfrute de piezas breves, gatos y tradiciones asiáticas, leídas a ratos. Quien busque una novela larga y continua o temas ajenos a los gatos no encaja aquí.",
+      "texto": "Isabelle Genlis reúne en El gato de oro otras leyendas felinas de Asia, como precisa el subtítulo. Navona Editorial lo clasifica entre Fantasía y Relatos, con 200 páginas. Gatos, leyendas y Asia definen el territorio de lectura sin necesidad de una novela continuada.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Isabelle Genlis reúne en El gato de oro: Y otras leyendas felinas de Asia 200 páginas de relatos en tapa blanda de Navona Editorial. Ese formato permite leer una leyenda por rato, marcar la favorita, llevar el libro en el bolso y regalarlo a quien guste de los gatos. Es la única opción disponible, sin Kindle para leer en el móvil.",
+      "texto": "200 páginas tiene el volumen de Navona Editorial para El gato de oro. Va en tapa blanda y es el único formato disponible registrado. Kindle y audiolibro no acompañan a estas leyendas felinas de Asia de Isabelle Genlis.",
       "evidencias": [
-        "autores",
-        "titulo",
         "numero_paginas",
-        "categorias",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Leyendas de Bécquer: Ilustradas por Teresa Guzmán (Biblioteca Infantil y Juvenil), de María Teresa Guzmán Ruiz, comparte la forma leyendas. El gato de oro las orienta a lo felino y a Asia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410286641"
       ]
     }
   ],

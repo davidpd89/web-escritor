@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Novela histórica y Misterio y thriller que siguen a Felipe Pigna. No encaja si busca un ensayo historiográfico sin trama, porque la editorial lo incluye en narrativa contemporánea, novela histórica.",
+      "texto": "Conspiración en Londres reúne novela histórica y misterio y thriller bajo la firma de Felipe Pigna y el sello Editorial Planeta. La ficha la sitúa en publicación desde el 2026-10-21, orientada a quienes buscan intriga ambientada en el pasado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 344 páginas en la edición de Editorial Planeta, la Tapa blanda es cómoda para lectura continua. En Kindle, también, se lleva Conspiración en Londres completo en el móvil y permite búsquedas de nombres y fechas.",
+      "texto": "Editorial Planeta ofrece Conspiración en Londres en tapa blanda con 344 páginas y en formato Kindle en castellano. La edición en rústica marca el recorrido de 344 páginas, en tanto que Kindle replica el texto en soporte digital.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "76, de Felipe Pigna, mantiene la firma del autor dentro del mismo catálogo, pero Conspiración en Londres incorpora el reclamo de conspiración y misterio frente al título escueto de aquel volumen. Frente a La cena secreta (Autores Españoles e Iberoamericanos), de Javier Sierra, se distingue por su anclaje londinense y su extensión de 344 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408329695",
+        "isbn-9788408324867"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aca8cdd0e9812030",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

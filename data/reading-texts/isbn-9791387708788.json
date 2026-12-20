@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un reto musical en formato breve, con 50 páginas y tapa dura de Studio Imagebooks. No encaja con quien espera una novela extensa o un manual técnico de instrumento.",
+      "texto": "El planteamiento lúdico de Desafío musical, de Studio Imagebooks, encaja con quien busca un pasatiempo centrado en la música. Sus 50 páginas ofrecen una propuesta breve, alejada de desarrollos extensos o tratados especializados.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Desafío musical, de Studio Imagebooks, ofrece 50 páginas en edición de LU Ediciones en castellano, con cubierta rígida que aguanta el uso repetido en mesa. Al ser un volumen breve de 50 páginas, se guarda fácil y sirve para regalo.",
+      "texto": "Tapa dura identifica la edición de Desafío musical, de Studio Imagebooks, editada por LU Ediciones. Reúne 50 páginas en castellano bajo el ISBN 9791387708788, con publicación registrada el 2026-11-05. Al no figurar tapa blanda ni formato electrónico en la ficha, la elección se reduce a esa encuadernación rígida.",
       "evidencias": [
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
-        "formato_edicion",
         "idioma",
-        "formatos_disponibles"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Mini enigmas, de ImageBooks, comparte el formato de reto rápido y juego mental, aunque allí el foco pasa por acertijos de detective en lata. Respecto a 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, la diferencia está en el recorrido histórico deportivo frente al juego musical.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387708771",
+        "isbn-9788418735479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "241c52dd23c17267",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

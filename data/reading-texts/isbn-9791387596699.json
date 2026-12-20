@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y thriller, de Carmen Clara Balmaseda, que acepten una novela de 472 páginas. Esa extensión pide leer en varias sesiones y retomar la historia sin perder el hilo. Quien busque misterio corto o una lectura de fin de semana puede encontrarlo largo.",
+      "texto": "Misterio es la etiqueta editorial de El peso de la púrpura, de Carmen Clara Balmaseda. Adn Editorial Grupo Anaya lo publica en castellano con 472 páginas. Es, por extensión, una lectura de misterio larga, fechada el 15 de octubre de 2026.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite llevar las 472 páginas de Carmen Clara Balmaseda con menos peso que un tomo rígido y prestarlo al terminar. En Kindle se lee en el móvil y se guarda sin ocupar estantería, útil para trayectos y viajes. La elección cambia según se priorice el papel para casa o la pantalla para leer fuera.",
+      "texto": "Carmen Clara Balmaseda, Adn Editorial Grupo Anaya y 472 páginas en castellano definen la tapa blanda de El peso de la púrpura, ISBN 9791387596699. Kindle es la otra opción disponible. No constan tapa dura ni audiolibro, con publicación editorial el 15 de octubre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial",
+        "edicion",
+        "titulo",
+        "isbn13",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía de una coartada, de Ashley Elston, pone la coartada en el título frente a la púrpura de El peso de la púrpura. Ambos títulos se mueven en el terreno del misterio anunciado por sus nombres.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387845568"
       ]
     }
   ],

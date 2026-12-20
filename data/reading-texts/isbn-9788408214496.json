@@ -1,27 +1,56 @@
 {
   "id": "isbn-9788408214496",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a viajeros interesados en conocer Japón a través de sus lugares y experiencias locales. Encaja menos con quienes buscan una historia académica del país o una novela ambientada en su territorio.",
+      "texto": "Quienes priorizan una selección acotada de lugares y experiencias en Japón disponen de 332 páginas en Lo mejor de Japón 5: Experiencias y lugares auténticos (Guías Lo mejor de País Lonely Planet). El título lo identifica como el n.º 5 de Guías Lo mejor de País Lonely Planet, editado por Editorial Planeta. Benedict Walker, Ray Bartlett, Andrew Bender y el resto del equipo firman esta síntesis.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Experiencias y lugares auténticos en Japón articulan el contenido de esta edición de Editorial Planeta, fechada el 2020-01-09. Su extensión de 332 páginas en castellano ofrece un recorte más manejable que las guías enciclopédicas del país. El ISBN 9788408214496 identifica esta entrega en el catálogo.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las 332 páginas de la guía física y marcar los lugares previstos durante la preparación del itinerario. La versión Kindle facilita llevar el contenido en el móvil sin añadir otro libro al equipaje.",
+      "texto": "Tapa blanda y Kindle figuran entre las opciones de Lo mejor de Japón 5: Experiencias y lugares auténticos (Guías Lo mejor de País Lonely Planet). La edición impresa de Editorial Planeta reúne 332 páginas en castellano, sin audiolibro listado. La presencia de Kindle amplía el acceso frente a fichas restringidas al papel.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Japón 7 (Guías de País Lonely Planet) amplía el mismo destino hasta una guía de país extensa, en contraste con el enfoque selectivo de Lo mejor de Japón 5: Experiencias y lugares auténticos (Guías Lo mejor de País Lonely Planet). Explora Japón 1 (Guías Explora Lonely Planet) también comparte equipo parcial, con firmas como Ray Bartlett y Simon Richmond. El cruce entre ambos títulos muestra la distancia entre una guía de país exhaustiva y un compendio breve.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408214625",
+        "isbn-9788408296195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bb93d013b62362b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a1f4af60a1d8d567",
+  "origen": "gemini-web"
 }

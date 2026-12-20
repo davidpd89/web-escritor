@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aquel incendio, de Xisco Rojo, encaja con quien lee poesía en libros breves y concentrados. Con 54 páginas, se presta a la lectura pausada y a la relectura, así que no encaja con quien busque una novela con trama continuada.",
+      "texto": "54 páginas bastan para Aquel incendio, poemario de Xisco Rojo publicado en 2022. Quien quiera poesía en un volumen corto, centrado en la imagen del incendio del título, no encontrará aquí una recopilación extensa. Ediciones Venera - Colectivo Laika lo presenta como libro único de poesía.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aquel incendio solo consta en tapa dura entre los formatos disponibles. Con 54 páginas, esa encuadernación protege bien un libro breve pensado para conservar y releer.",
+      "texto": "Aquel incendio sale solo en tapa dura con Ediciones Venera - Colectivo Laika. El contraste es claro: encuadernación dura para apenas 54 páginas de poesía de Xisco Rojo. No hay tapa blanda ni Kindle en los formatos registrados.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo que debe estar roto, de Fabián D. Cuesta, se acerca a Aquel incendio por su planteamiento poético breve. Azca, de Alba Flores Robla, es otra alternativa cercana, distinta en autoría y en el motivo que anuncia su título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494853524",
+        "isbn-9788494853517"
       ]
     }
   ],

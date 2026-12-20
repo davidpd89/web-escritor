@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El misterio y thriller policial sostiene el interés de quien busca una trama extensa de 600 páginas. No encaja con lectores que prefieren piezas breves o relatos sin tensión criminal.",
+      "texto": "El título lo identifica como el n.º 3 de Los crímenes del bosque, de Anders de la Motte. Conviene tenerlo en cuenta antes de empezar por esta entrega de 600 páginas.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Edición en tapa blanda de Editorial Planeta pensada para afrontar sus 600 páginas en sesiones largas. Kindle aligera el transporte en pantalla y audiolibro permite escuchar el caso de Anders de la Motte en desplazamientos.",
+      "texto": "Editorial Planeta lo ofrece en tapa blanda con 600 páginas. Además consta en Kindle y en audiolibro, tres vías para una misma entrega extensa.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La princesa de hielo (Los crímenes de Fjällbacka): 1, de Camilla Läckberg, también abre una serie de crímenes con lugar propio en el título. Los crímenes del bosque: 3, en cambio, llega ya numerado como tercera entrega.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408325550"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1a8f87e2d28d9095",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

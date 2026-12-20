@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788430629176",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cartas (Serie Great Ideas) encaja con quienes buscan textos de religión y espiritualidad firmados por Hildegard von Bingen, con rasgos de ensayo y biografías y memorias. Queda lejos de quienes prefieren novela de ficción o manuales técnicos.",
+      "texto": "Cartas (Serie Great Ideas), de Hildegard von Bingen, interesa a quienes buscan textos de espiritualidad presentados en forma de correspondencia. La obra pertenece a Serie Great Ideas y se sitúa en el ámbito religioso. Su formato epistolar la distingue de los ensayos que desarrollan sus ideas mediante capítulos temáticos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 104 páginas en el sello Taurus, la tapa blanda ofrece un volumen ligero para subrayar y conservar en estantería. El formato Kindle facilita consultar las cartas en desplazamientos o en pantalla reducida sin sumar peso.",
+      "texto": "Cartas (Serie Great Ideas) cuenta con una edición de 104 páginas en tapa blanda y también figura en Kindle. Taurus publica el volumen impreso en castellano. La extensión corresponde a esa edición de la correspondencia de Hildegard von Bingen.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El niño del amanecer: Marcel Van, cartas, de Marie Michel, comparte con Cartas (Serie Great Ideas) el interés por la correspondencia vinculada a la espiritualidad. La diferencia está en la figura central: Marie Michel presenta cartas relacionadas con Marcel Van, mientras que el volumen de Taurus reúne textos de Hildegard von Bingen dentro de Serie Great Ideas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9783907227312"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66f9fdd9efd80e34",
-  "origen": "gemini-web"
+  "fuente_hash": "6d3d7a6369775db7",
+  "origen": "copilot-web"
 }

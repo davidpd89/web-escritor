@@ -4,39 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una memoria breve sobre silencio, fuerza y decisión desde Puerto Rico hasta la universidad. No encaja con quien espera un ensayo académico o ficción; es una edición de autor de 126 páginas contada en primera persona por Luis Rodriguez Rivas.",
+      "texto": "Quien busque un relato vital en primera persona o de autor sobre el trayecto desde Puerto Rico hasta la universidad encaja con esta obra. Luis Rodriguez Rivas plantea el recorrido como un proceso de silencio, fuerza y decisión.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda un recorrido de silencio, fuerza y decisión desde Puerto Rico hasta la universidad. Se presenta como Aysel: Desde el Silencio - Edición de Autor, editado por Lulu Press en tapa blanda y con 126 páginas, dentro de biografías y memorias.",
+      "texto": "Recorrido personal desde Puerto Rico hasta la universidad centra el relato de Luis Rodriguez Rivas. La edición de autor sale por Lulu Press en junio de 2025 con tono de memoria íntima.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica en Tapa blanda por Lulu Press, con 126 páginas, en castellano. Para Aysel: Desde el Silencio - Edición de Autor esa extensión cabe en una tarde, se guarda fácil en mochila y deja margen para notas al ser edición de autor.",
+      "texto": "Lulu Press comercializa esta edición de autor en tapa blanda con 126 páginas en castellano. Tapa blanda es el único formato disponible registrado para el título.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En relación con Belchite, una voz, en tu silencio., coincide en el peso del silencio como motivo titular, pero ancla su recorrido en Puerto Rico y la vida universitaria. Con Antonio Gramsci: Vidas Rebeldes (Rebel Lives) se distancia por centrarse en una trayectoria individual de autor en lugar de una figura histórica.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9780244850913",
+        "isbn-9781920888596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e7f0a294356b12a7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

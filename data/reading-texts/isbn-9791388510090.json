@@ -1,29 +1,39 @@
 {
   "id": "isbn-9791388510090",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en servicios sociales y necesita entender cómo la tecnología y la innovación afectan a su práctica diaria. No encaja con quien busque una novela o una lectura de divulgación general sobre tecnología.",
+      "texto": "Ana Rosa del Águila, José Manuel Ramírez, Jesús Ruiz y Antonio Jérez abordan la tecnología y la innovación aplicadas a los servicios sociales. El año 2026 del título marca el alcance temporal de Tecnología, innovación y servicios sociales 2026.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato manejable para consultar y subrayar sus 416 páginas en el trabajo o en clase. Su extensión lo hace más cómodo para la consulta por capítulos que para una lectura seguida de una sentada.",
+      "texto": "Atelier Libros ofrece Tecnología, innovación y servicios sociales 2026 en tapa blanda. Son 416 páginas y no consta edición en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los juristas y la tecnología: 5 (Colección Innovación y Legaltech) centra la tecnología en el ámbito de los juristas. Tecnología, innovación y servicios sociales 2026, en cambio, la vincula expresamente con los servicios sociales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388084942"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "173803d7ed366eef",
+  "fuente_hash": "56dc1b62d39d452d",
   "origen": "meta-web"
 }

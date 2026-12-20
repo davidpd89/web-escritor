@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791399293708",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual de Protocolos de Medicina Perinatal, de Juan Jesús Fernández Alba, Alberto Puertas Prieto, Gabriel Fiol Ruiz, encaja con profesionales que necesitan protocolos de medicina perinatal en castellano. No encaja con quien busca divulgación general o narrativa sobre embarazo, por su enfoque técnico.",
+      "texto": "Protocolos clínicos de medicina perinatal coordinados por Juan Jesús Fernández Alba, Alberto Puertas Prieto y Gabriel Fiol Ruiz para consulta profesional y formación sanitaria. La obra reúne 486 páginas bajo el sello Sociedad Andaluza de Ginecología y Obstetricia desde el 2026-10-04.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Manual de Protocolos de Medicina Perinatal reúne 486 páginas pensadas para consulta en servicio y estudio. Al estar solo en ese formato de Sociedad Andaluza de Ginecología y Obstetricia, se sostiene bien abierto y se transporta en bata o mochila.",
+      "texto": "Sociedad Andaluza de Ginecología y Obstetricia publica Manual de Protocolos de Medicina Perinatal en Tapa blanda con 486 páginas en español. No figura edición digital ni de audio asociada a esta ficha.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Guía andaluza para el manejo de la endometriosis, de Grupo Andaluz de Trabajo en Endometriosis de la SAGO, centrada en una patología concreta, este volumen abarca protocolos perinatales en 486 páginas. Con Ciencia de datos y propuestas para la accesibilidad (Monografías Maior), de Francisca Ramón Fernández y colaboradores comparte el peso de obra colectiva, pero con enfoque clínico.",
+      "evidencias": [
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399293715",
+        "isbn-9791370408084"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c2ab2e7b75a73fc",
-  "origen": "meta-web"
+  "fuente_hash": "d6a34e2c9ce6cb37",
+  "origen": "gemini-web"
 }

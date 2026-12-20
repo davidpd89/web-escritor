@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una lectura de desarrollo personal con enfoque Advaita firmada por Michael A. Singer. No encaja con quien espere una novela o una propuesta infantil, porque la edición de Gaia Ediciones lo sitúa en autoayuda dentro de Religión y espiritualidad.",
+      "texto": "Advaita enmarca La liberación de la sabiduría: El momento de las preguntas, de Michael A. Singer. Sus 320 páginas en Gaia Ediciones desarrollan ese momento de preguntas desde la sabiduría del título. Quien busca ese marco espiritual, y no una guía práctica paso a paso, tiene aquí su referencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 320 páginas de La liberación de la sabiduría: El momento de las preguntas. (Advaita) permiten subrayar y transportarlo en mochila. Al ser el único formato disponible, es el que sirve tanto para lectura en mesa como para consulta pausada.",
+      "texto": "320 páginas en tapa blanda forman el volumen de Gaia Ediciones firmado por Michael A. Singer. La liberación de la sabiduría: El momento de las preguntas. (Advaita) no figura en Kindle ni en audiolibro. La elección se reduce a ese impreso.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando las cosas no salen como quieres: Sabiduría zen para tiempos difíciles (SABIDURIA ASIÁTICA) nombra el zen en su subtítulo. La liberación de la sabiduría se inscribe, en cambio, en Advaita.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410427556"
       ]
     }
   ],

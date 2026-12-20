@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores que buscan poesía en castellano y disfrutan de una lectura centrada en el lenguaje poético. Por su naturaleza, encaja menos con quienes prefieren novelas construidas alrededor de una trama narrativa continua.",
+      "texto": "Sin cajón donde guardar. Poemas reúne poesía de Javier Bolaños en 130 páginas. Quien busca un poemario breve y cerrado en un solo volumen encuentra aquí esa medida, sin narrativa ni ensayo intercalados.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne la obra poética de Javier Bolaños en 130 páginas. El formato permite alternar la lectura de poemas con pausas, regresar a determinados pasajes y transportar el ejemplar para leer fuera de casa.",
+      "texto": "Sin cajón donde guardar. Poemas, de Javier Bolaños, se publica con Platero Ediciones en tapa blanda y 130 páginas en castellano. No hay Kindle ni audiolibro entre los formatos disponibles, así que el poemario se lee en ese volumen breve de 130 páginas. Su extensión lo deja muy por debajo de un libro extenso de poesía reunida.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "autores",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gitánjali (ofrenda de poemas): 45 (Litteraria), de Rabindranath Tagore, también se anuncia como poemas, pero dentro de Litteraria y con número 45. Sin cajón donde guardar. Poemas, de Javier Bolaños, se presenta sin colección numerada en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427152090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a45ef5f5dde5f818",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

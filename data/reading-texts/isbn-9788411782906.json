@@ -1,30 +1,40 @@
 {
   "id": "isbn-9788411782906",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de dirección, interpretación o dramaturgia que necesitan analizar texto dramático desde la práctica, como propone Cómo leer una obra de teatro: El análisis del texto desde el punto de vista del director (Artes Escénicas) de Damon Kiely. No encaja con quien busca una obra de teatro para leer por ocio, porque es un manual de 312 páginas.",
+      "texto": "Damon Kiely analiza el texto teatral desde el punto de vista del director. Cómo leer una obra de teatro: El análisis del texto desde el punto de vista del director (Artes Escénicas) se dirige a ese trabajo de dirección, dentro de Artes Escénicas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en tapa blanda de Alba Editorial, con 312 páginas. Ese formato permite subrayar, llevar marcas y consultar capítulos durante ensayos, sin alternativa en tapa dura o digital.",
+      "texto": "Alba Editorial lo ofrece en tapa blanda, con 312 páginas. No hay Kindle ni audiolibro entre los formatos disponibles de Cómo leer una obra de teatro: El análisis del texto desde el punto de vista del director (Artes Escénicas).",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo se pone en pie una obra de teatro: Manual para ayudantes de dirección (Teatro y artes escénicas) se presenta como manual para ayudantes de dirección. El libro de Damon Kiely se centra antes, en leer y analizar el texto desde el director.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788437650081"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddce6f924d5eb53e",
+  "fuente_hash": "97445291b689dada",
   "origen": "meta-web"
 }

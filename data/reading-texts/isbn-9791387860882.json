@@ -4,24 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo interesados en la relación entre derechos humanos y cristianismo que plantea Marcello Pera en el título. No encaja con quien busque ficción o una introducción ajena a ese debate, porque el asunto es el centro del libro.",
+      "texto": "Derechos humanos y cristianismo examina la relación entre la doctrina cristiana y la concepción moderna de los derechos individuales. Marcello Pera plantea una discusión filosófica sobre la dignidad humana, la autonomía personal y las consecuencias de fundamentar los derechos al margen de Dios.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El cambio histórico desde una moral centrada en obligaciones hacia otra basada en derechos constituye el eje del análisis de Marcello Pera. El autor contrasta la posición actual de la Iglesia con su anterior resistencia a ese lenguaje y examina si la caridad, la ley natural y la redención justifican los derechos contemporáneos. Su argumento cuestiona la autonomía del individuo como fundamento suficiente.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda resulta ligera para leer y anotar sus 211 páginas, también fuera de casa. Para conservarlo junto a otros ensayos, la cubierta flexible pide algo más de cuidado que una rígida.",
+      "texto": "CEU Ediciones publica Derechos humanos y cristianismo en tapa blanda, con 211 páginas en castellano. Esta edición de Marcello Pera tiene fecha editorial del 12 de enero de 2027 y presenta el ensayo en un único volumen impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derechos humanos y cristianismo y Veo a Satán caer como el relámpago (Compactos) estudian el cristianismo mediante argumentos que van más allá de la exposición religiosa. René Girard interpreta los Evangelios desde la historia y la antropología, mientras Marcello Pera analiza las tensiones filosóficas entre la doctrina cristiana y los derechos humanos modernos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433951885"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c02ee124014576f",
-  "origen": "meta-web"
+  "fuente_hash": "c6c24a374676861c",
+  "origen": "copilot-web"
 }

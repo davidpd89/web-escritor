@@ -1,34 +1,43 @@
 {
   "id": "isbn-9791387745172",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un trabajo de 348 páginas de Sabrina Costanzo sobre enfermedad y cura en América Latina. No encaja si espera ficción breve, porque es un estudio extenso de Visor Libros dentro de la Biblioteca Filológica Hispana.",
+      "texto": "Sabrina Costanzo estudia la narración de la enfermedad y la cura en América Latina. El volumen es el 317 de Biblioteca Filológica Hispana, un dato que sitúa su lectura en el ámbito filológico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias",
-        "idioma",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 348 páginas de Visor Libros permiten subrayado y consulta continuada para trabajo académico. Al figurar solo Tapa blanda, es la opción para lectura prolongada y biblioteca.",
+      "texto": "348 páginas ocupa Visor Libros en tapa blanda para Más allá del estigma, número 317 de Biblioteca Filológica Hispana. La fecha editorial es 2026-09-30 y el texto de Sabrina Costanzo está en castellano. No consta Kindle ni audiolibro, así que el estudio sobre enfermedad y cura en América Latina se compra en ese volumen impreso.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "titulo",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mariano Baquero Goyanes ante la novela: Trayectoria vital y académica: 310 (Biblioteca Filológica Hispana) comparte colección con este 317. Se diferencia porque se centra en Mariano Baquero Goyanes, mientras Sabrina Costanzo trata la enfermedad y la cura en América Latina.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387745103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "725fbf40ebe95ad5",
+  "fuente_hash": "0fae927b900dfa17",
   "origen": "meta-web"
 }

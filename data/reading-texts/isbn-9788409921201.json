@@ -1,35 +1,37 @@
 {
   "id": "isbn-9788409921201",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita fundamentos históricos, neurobiológicos y evolución clínica del lenguaje para estudio o trabajo clínico. AFASIA: Fundamentos históricos, neurobiológicos y evolución clínica del lenguaje, de Ernesto Luis García y García, con 309 páginas en tapa blanda, resulta denso para quien busca una lectura breve sin base técnica.",
+      "texto": "Los fundamentos históricos y neurobiológicos de la afasia son el eje de este libro de Ernesto Luis García y García. Su contenido se centra también en la evolución clínica del lenguaje, por lo que responde al interés por comprender las bases científicas y clínicas de este trastorno desde una perspectiva formativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 309 páginas se manejan bien para subrayar y llevar a clase. En Kindle, el mismo contenido de Elbg@editores se lleva entero en el móvil para consultas rápidas fuera de casa.",
+      "texto": "AFASIA: Fundamentos históricos, neurobiológicos y evolución clínica del lenguaje se ofrece en tapa blanda y Kindle. El volumen impreso de Elbg@editores tiene 309 páginas en castellano, con ISBN 9788409921201. La publicación está fechada el 20 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se complementa directamente con AFASIA .VOLUMEN II: Dimensión psicológica, familiar, social y rehabilitadora, de Ernesto Luis García y García, del mismo autor. Este primer volumen cubre fundamentos históricos, neurobiológicos y evolución clínica; el segundo amplía la dimensión psicológica, familiar, social y rehabilitadora.",
+      "texto": "Afasia .Volumen II: Dimensión psicológica, familiar, social y rehabilitadora, de Ernesto Luis García y García, comparte el estudio de la afasia, pero cambia el enfoque. AFASIA: Fundamentos históricos, neurobiológicos y evolución clínica del lenguaje se ocupa de los fundamentos y la evolución clínica del lenguaje; el otro volumen se centra en las dimensiones psicológica, familiar y social, además de la rehabilitación.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788409921904"
@@ -38,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "772ee03ae68d662c",
-  "origen": "meta-web"
+  "fuente_hash": "a4ee7de4d156b6d7",
+  "origen": "copilot-web"
 }

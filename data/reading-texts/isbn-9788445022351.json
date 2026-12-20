@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien lee terror y ciencia ficción y sigue a Carlos Sisí en Los caminantes nº 02/06 Necrópolis: 2 (Biblioteca Carlos Sisí). El título lo identifica como el n.º 02/06, por lo que no encaja con quien quiera una historia cerrada o evite el terror.",
+      "texto": "Carlos Sisí sitúa Necrópolis como entrega 02/06 de Los caminantes en Biblioteca Carlos Sisí. Quien sigue la saga debe leerla tras la primera parte; quien busca terror seriado entra en una historia ya empezada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 496 páginas en un volumen para leer en casa o llevar en la mochila. Kindle reduce el peso en el móvil y el audiolibro permite seguirlo sin leer en pantalla ni en papel.",
+      "texto": "Minotauro ofrece tapa blanda de 496 páginas, Kindle y audiolibro. Con esa extensión, el audiolibro es la opción que cambia de verdad el modo de seguir Necrópolis frente a las dos lecturas en texto.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los caminantes nº 03/06 Hades Nebula: 3 (Biblioteca Carlos Sisí), de Carlos Sisí, continúa directamente después de Necrópolis. Frente a Cuentos de Ciencia Ficción: 2, de Howard Phillips Lovecraft, aquí manda la continuidad de una saga larga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445022375",
+        "isbn-9788412917857"
       ]
     }
   ],

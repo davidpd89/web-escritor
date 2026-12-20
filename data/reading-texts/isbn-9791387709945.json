@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ximo Abadía pone la Luna y el Sol en el centro de Luna y Sol, un libro de 64 páginas para leer con niños y mirar el cielo con preguntas. Quien busque una historia larga con personajes y capítulos encontrará, en cambio, un volumen breve centrado en esos dos astros.",
+      "texto": "Ximo Abadía firma Luna y Sol para público infantil, incluido por la editorial en infantil y clasificado también en Divulgación científica. Sus 64 páginas centran el libro en Luna y Sol, con extensión breve para ese público.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Zahorí Books presenta Luna y Sol en tapa dura, y sus 64 páginas aguantan mejor aperturas repetidas, manos pequeñas y lecturas compartidas. Ximo Abadía gana con una cubierta firme para dejar el libro a la vista, regalarlo y volver a la Luna y al Sol muchas veces. Para una biblioteca infantil, ese acabado protege las esquinas más que una cubierta flexible.",
+      "texto": "Zahorí Books publica Luna y Sol únicamente en Tapa dura, en castellano, con 64 páginas. El ISBN 9791387709945 y la fecha 18 de febrero de 2026 identifican esa edición de Ximo Abadía.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eclipses: Cuando la luz desaparece (Mentes curiosas, curiosas mentes), de Noemí Fabra, comparte con Luna y Sol el interés por la luz y los cuerpos celestes, centrado en los eclipses. Iluminar la noche, de Arianna Squilloni y Nuria Solsona, desplaza ese interés hacia la noche.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387709693",
+        "isbn-9791388269165"
       ]
     }
   ],

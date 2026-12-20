@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo es vida, de Soledad López, se presenta como novela histórica de 440 páginas. Encaja con quien disfruta ficción de época extensa y puede seguirla durante varias sesiones; no encaja con quien prefiera narrativa contemporánea breve o un ensayo histórico con notas y documentos.",
+      "texto": "Todo es vida, de Soledad López, pertenece a la novela histórica y combina esa clasificación con la narrativa contemporánea. Se orienta a lectores adultos interesados en ficción que relaciona historia y narración, con una extensión de 440 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aliar 2015 Ediciones lo ofrece en tapa blanda y en Kindle, con 440 páginas. El papel conviene para quien subraya y deja el libro en la mesilla; Kindle evita cargar un volumen grueso y permite avanzar en trayectos o de viaje con el móvil.",
+      "texto": "Todo es vida puede adquirirse en tapa blanda o Kindle. La edición impresa de Aliar 2015 Ediciones tiene 440 páginas y está fechada el 19 de febrero de 2026; Kindle ofrece la alternativa digital de la novela de Soledad López.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trafalgar: Episodios nacionales (Colección Milano - Novela) comparte con Todo es vida su vinculación con la novela histórica. Benito Pérez Galdós identifica un episodio concreto mediante Trafalgar y su pertenencia a Episodios nacionales, mientras que Soledad López presenta una obra titulada Todo es vida, también clasificada como narrativa contemporánea.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388282188"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2284b7d73242af1a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

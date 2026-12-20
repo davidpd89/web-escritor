@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Novela histórica y Aventuras que siguen a Patrick O'Brian en castellano. El puerto de la traición: 9 (Narrativas Históricas) forma parte de una serie larga, así que no encaja con quien busque una novela autoconclusiva y breve.",
+      "texto": "Aubrey y Maturin afrontan reparaciones y sospechas de espionaje en Malta, con el título identificando el volumen como el n.º 9 de Narrativas Históricas. Resulta adecuada para seguidores de la Marina en tiempos de Nelson que valoren la recreación minuciosa de época. Exige familiaridad con el dúo protagonista y con el tono pausado de la serie.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La combinación de intriga naval y costumbrismo militar define esta entrega de Patrick O'Brian. Mientras La Surprise permanece en dique, la amistad con la señora Fielding introduce el riesgo de infiltración francesa. La novela equilibra maniobras de puerto con hábitos de oficiales.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En esta edición solo está en Tapa blanda, con 432 páginas en la edición de Edhasa en tapa blanda. Ese volumen se presta a lectura en casa y a conservar en estantería, sin opción Kindle o audiolibro.",
+      "texto": "Cuatrocientas treinta y dos páginas en tapa blanda integran la edición de Edhasa en castellano, único formato disponible en el catálogo. No ofrece variantes en Kindle ni en audiolibro dentro de esta ficha. La encuadernación rústica sostiene el volumen de 432 páginas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
+        "formato_edicion",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Misión en Jonia (VIII): 8 (Narrativas Históricas), de Patrick O'Brian comparte protagonistas, registro naval y continuidad directa, pero corresponde al tramo anterior de la campaña. El sitio de Calais: 3 (Narrativas Históricas), de Bernard Cornwell coincide en el marco bélico histórico, aunque traslada el conflicto a asedios terrestres medievales lejos de Malta.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788435065634",
+        "isbn-9788435065658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01ad4f44d101fd8b",
-  "origen": "meta-web"
+  "fuente_hash": "14989475ba054213",
+  "origen": "gemini-web"
 }

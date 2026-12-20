@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic europeo que buscan una obra firmada por tres autores, DORISON, CRISTAU y SERVAIN, en castellano. No encaja con quien busca una novela sin imágenes, porque la edición es un cómic de 172 páginas.",
+      "texto": "Ulises y cyrano reúne en portada a DORISON, CRISTAU y SERVAIN. El Comic europeo de Norma Editorial se clasifica en Narrativa contemporánea y Cómic y novela gráfica. Son 172 páginas para esta historia firmada por tres autores.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción recogida es la tapa dura de Norma Editorial. Con 172 páginas, protege las páginas ilustradas y se presta a la lectura pausada en casa.",
+      "texto": "172 páginas en tapa dura forman la única edición disponible de Norma Editorial. Ulises y cyrano (Comic europeo) lleva las firmas de DORISON, CRISTAU y SERVAIN.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cielo en la cabeza (Sin coleccion), de Antonio Altarriba, Sergio García, Lola Moral, comparte autoría múltiple con Ulises y cyrano. Detonation Island 06: 6, de Tsutomu Takahashi, se distingue por ser una entrega numerada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467970548",
+        "isbn-9788467966169"
       ]
     }
   ],

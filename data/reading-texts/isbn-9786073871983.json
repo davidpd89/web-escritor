@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el bienestar y la divulgación científica mediante la lectura de ensayos. Su planteamiento editorial pertenece a la no ficción, por lo que responde a intereses distintos de los de quienes buscan una novela o un cuento infantil.",
+      "texto": "¿Qué Quieres Ser de Mayor? / What Do You Want to Be When You Grow Up? formula su pregunta en castellano y en inglés en el título. Pere Estupinyà la desarrolla en 384 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 384 páginas escritas en castellano. El formato físico permite distribuir la lectura del ensayo en distintas sesiones, señalar pasajes de interés e incorporar anotaciones manuscritas junto al texto.",
+      "texto": "Debate edita el libro de Pere Estupinyà en tapa blanda. Tiene 384 páginas en castellano.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
+        "editorial",
+        "autores",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tiempo a nuestro favor: La ciencia de la longevidad (Ciencia y Tecnología) se centra en la ciencia de la longevidad. Dormir para vivir: La ciencia del descanso en la era del cansancio, en cambio, se ocupa del descanso.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387534271",
+        "isbn-9791387904494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9392950d9c564d5c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,41 +1,42 @@
 {
   "id": "isbn-9781021294982",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Catecismo De Los Pp. Ripalda Y Astete, 1..., de Jerónimo de Ripalda, encaja con lectores adultos interesados en la religión y la espiritualidad y en la formación doctrinal. No encaja con quien busque novela o ensayo literario, porque es un catecismo de preguntas y respuestas para el aprendizaje.",
+      "texto": "Ripalda y Astete dan nombre a este catecismo de Jerónimo de Ripalda, presentado como Catecismo De Los Pp. Ripalda Y Astete, 1... Quien compare catecismos históricos en castellano encuentra aquí ese texto concreto, diferenciado de una historia sagrada narrada o de un ceremonial de misa. Su extensión de 260 páginas lo sitúa como un volumen doctrinal completo, no como un folleto breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato práctico para sus 260 páginas de consulta repetida. Esa edición de Legare Street Press permite llevar el catecismo a clase o a casa y consultarlo por temas.",
+      "texto": "260 páginas en tapa blanda forman el volumen de Legare Street Press fechado el 2023-07-18. No consta otra encuadernación en los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Catecismo Histórico O Compendio De La Historia Sagrada Y De La Doctrina Cristiana ......, de Claude Fleury, comparte con el catecismo de Jerónimo de Ripalda la enseñanza de la doctrina cristiana, aunque lo hace desde la historia sagrada. Ceremonial Manual De Todo Lo Perteneciente Al Santo Sacrificio De La Misa Rezada Y Cantada......, de Joaquin Martinez, también pertenece al ámbito religioso, pero se centra en la celebración de la misa y no en el catecismo.",
+      "texto": "Curso Superior De Religion comparte el terreno doctrinal, pero su título anuncia un curso y no un catecismo de Ripalda y Astete. Catecismo Histórico O Compendio De La Historia Sagrada Y De La Doctrina Cristiana ...... añade historia sagrada al planteamiento catequético.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781021294067",
-        "isbn-9781021255303"
+        "isbn-9781021250063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7e0a2385731509a",
+  "fuente_hash": "4160bc15eb5e210e",
   "origen": "meta-web"
 }

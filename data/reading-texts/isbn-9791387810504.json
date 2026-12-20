@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quienes buscan romance en castellano con un desarrollo extenso de la mano de Laura K. Roma y Contraluz. No encaja con lectores que prefieran ensayo histórico, manuales prácticos o relatos breves.",
+      "texto": "440 páginas en castellano dan extensión a Lo que nunca fue nuestro, de Laura K. Roma, incluido por la editorial en romance y publicado por Contraluz. Quien busque romance en una novela larga, frente a títulos afines como Todo lo que nunca fuimos: 1, tiene aquí esa combinación de género y extensión.",
       "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
         "titulo",
         "autores",
         "editorial",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 440 páginas en tapa blanda ofrecen una opción física clásica para estantería o regalo, mientras que Kindle permite llevar toda la novela en el móvil o lector digital. No dispone de tapa dura ni audiolibro en este catálogo.",
+      "texto": "Contraluz lo publica en tapa blanda con ISBN 9791387810504 y fecha editorial de 1 de abril de 2026. Kindle completa los formatos disponibles para Lo que nunca fue nuestro, sin tapa dura ni audiolibro en la relación.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "formato_edicion",
+        "isbn13",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todo lo que nunca fuimos: 1, de Alice Kellen, comparte el nunca y una formulación cercana a Lo que nunca fue nuestro. Cambia la autoría, Alice Kellen frente a Laura K. Roma, y el título afín lleva el número 1.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408321187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1ab57198d9f6180d",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

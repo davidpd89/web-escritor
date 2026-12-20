@@ -1,28 +1,45 @@
 {
   "id": "isbn-9786125170514",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en la agricultura sostenible, el aprovechamiento de residuos y la fertilización orgánica. Su ámbito es la formación agrícola especializada, en lugar de la narrativa o el entretenimiento literario.",
+      "texto": "Agricultura sostenible y transformación de residuos agrícolas en bioabonos centran Producción de bioabonos orgánicos - Nutribiol. El trabajo reúne a Dr. Guillermo Gomer Cotrina Cabello, Jorge Luis Magallanes Magallanes, Carlos Eusebio Cabrera Vigil, Luis Felipe Bendezú Díaz y Orlando Rubén Balbín Cárdenas en Manuales y formación.",
       "evidencias": [
-        "categorias",
         "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 212 páginas. El soporte impreso permite incorporar anotaciones y marcar apartados relacionados con la producción de bioabonos para su consulta posterior.",
+      "texto": "Tapa blanda con 212 páginas define la edición de Producción de bioabonos orgánicos - Nutribiol disponible en el catálogo. Caduceus la publica en castellano desde el 2026-11-05, sin alternativa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bioagroquímicos para una agricultura sostenible, de Simón Navarro García, Ginés Navarro García, Gabriel Pérez Lucas se acerca a Producción de bioabonos orgánicos - Nutribiol por su enfoque agrícola. Agricultura Urbana En La Ciudad de Matanzas, Cuba: COMPORTAMIENTO ENTRE LOS AÑOS 2020-2025, de Milagros de la Conce Alfonso Cabrera, Yoel Sanabria Yanes delimita su alcance a un territorio concreto, mientras Nutribiol se centra en el proceso de bioabonos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786630318593",
+        "isbn-9788419934543"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4090a49ab7fd7723",
-  "origen": "chatgpt-web"
+  "fuente_hash": "176804b90e3f5a1b",
+  "origen": "gemini-web"
 }

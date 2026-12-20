@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano de Eva Tabares Ordoñez y sigue la entrega 5 de Horizontes; sus 92 páginas en tapa blanda permiten lecturas cortas. No encaja con quien quiere novela o relato extenso, porque la editorial la incluye en poesía y no en narrativa.",
+      "texto": "La voz de las ausentes constituye el motivo expresado en el título Habla De Las Ausentes, El: 5 (Horizontes). Eva Tabares Ordoñez presenta una obra poética integrada en la colección Horizontes, dirigida a lectores interesados en la expresión literaria de la ausencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Habla De Las Ausentes, El: 5 (Horizontes) está disponible en Tapa blanda, con 92 páginas en edición de Eolas Ediciones. Ese formato facilita subrayar, prestar y conservar el poemario, sin fragmentación de lectura en pantalla.",
+      "texto": "Habla De Las Ausentes, El: 5 (Horizontes) tiene 92 páginas y se publica en tapa blanda. Eolas Ediciones presenta el volumen de Eva Tabares Ordoñez en castellano, con el ISBN 9791388299315 y fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología poética de la especie humana: (Edición revisada y ampliada): 3 (Horizontes) comparte con Habla De Las Ausentes, El: 5 (Horizontes) la pertenencia a Horizontes y el ámbito de la poesía. La obra de Juan Ángel Asensio se presenta como una antología revisada y ampliada sobre la especie humana, mientras que Eva Tabares Ordoñez sitúa la ausencia y la voz de las ausentes en el título de su volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0d36e461da023a2a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

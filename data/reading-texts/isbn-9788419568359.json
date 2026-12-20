@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que siguen la poesía contemporánea en castellano y buscan el volumen Semblanzas: 10 (Poesía) de Rogelio Sánchez Molero. Encaja con quien disfruta de poemarios breves de 160 páginas; no encaja con quien busca narrativa o ensayo extenso.",
+      "texto": "Rogelio Sánchez Molero firma Semblanzas: 10 (Poesía), un libro de poesía de 160 páginas. El título anuncia semblanzas y lo sitúa como número 10 dentro de su serie entre paréntesis.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica en tapa blanda, en Erato Ediciones, con 160 páginas. El formato blando permite llevarlo en bolsillo y releer poemas sueltos en trayectos cortos. Al ser una edición ligera, resulta cómodo para lectura en voz alta y para anotaciones al margen.",
+      "texto": "Erato Ediciones lo edita en tapa blanda, sin otro formato disponible. Son 160 páginas en castellano para este Semblanzas: 10 (Poesía).",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "66 noches con Luna: 1 (Poesía) comparte la marca (Poesía) en el título, aunque allí el número es 1 y la imagen central es Luna. Semblanzas: 10 (Poesía) se diferencia por anunciar semblanzas y llevar el 10.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788494901331"
       ]
     }
   ],

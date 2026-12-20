@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes busquen lecturas breves centradas en los gatos encuentran en La vida es mejor con gatos, de Helen Redding, una propuesta de ocio directo. No encaja con lectores que esperen un manual técnico exhaustivo ni con quienes prefieran ficción extensa.",
+      "texto": "Gatos y tiempo libre resumen el terreno de La vida es mejor con gatos, de Helen Redding. Patas lo publicó el 15 de abril de 2026 en castellano, dentro de ocio y aficiones. Quien convive con gatos puede distinguirlo de los títulos sobre perros de la misma editorial por ese animal central.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 112 páginas en Tapa dura, esta entrega de Helen Redding resulta cómoda para hojear en casa o regalar con un acabado firme. No ofrece edición en tapa blanda, Kindle ni audiolibro dentro de las opciones listadas.",
+      "texto": "112 páginas en tapa dura componen la edición de Patas identificada con el ISBN 9788414073469. La vida es mejor con gatos, de Helen Redding, no tiene tapa blanda, Kindle ni audiolibro registrados. Esa salida en castellano lleva fecha del 15 de abril de 2026.",
       "evidencias": [
-        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El idioma secreto de los gatos: Cómo el vínculo y las emociones impactan en el comportamiento de tu gato también trata gatos, vínculo y emociones. La vida es mejor con gatos se distingue por su título afirmativo y por la firma de Helen Redding.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410942943"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "30f42d694f81ff0d",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

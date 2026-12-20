@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788410354975",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del crochet y busca proyectos concretos, desde bolsos representativos de Josune González hasta prendas y decoración. No encaja con quien espera una novela o un ensayo, porque Crochet esencial: 12 patrones para disfrutar tejiendo propone aprendizaje práctico con explicaciones paso a paso.",
+      "texto": "Josune González reúne doce proyectos de ganchillo orientados a quienes ya practican labores o buscan patrones guiados. Incluye bolsos asociados a la autora y su marca Deco Etxe, además de prendas y piezas para el hogar. Sus 168 páginas combinan instrucciones paso a paso, gráficos, esquemas y fotografías.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 168 páginas en la edición de Arcopress. Ese formato permite tenerlo abierto junto a la labor, pasar páginas con gráficos y llevarlo al taller sin depender de pantalla.",
+      "texto": "Arcopress Ediciones publica 168 páginas en rústica bajo la referencia Tapa blanda · Arcopress. El catálogo ofrece exclusivamente Tapa blanda, con fecha del 24 de noviembre de 2026. La presencia de esquemas y fotografías hace que este único formato impreso sea el referente de la ficha.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formato_edicion",
+        "edicion",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Fashion Crochet: Prendas de ropa cool punto a punto, de Molla Mills, este recetario pone el acento en doce patrones con bolsos destacados de Josune González. Frente a Bolsos, accesorios y quilts creativos de patchwork: 44 proyectos con sus patrones, de Akemi Shibata, sustituye el trabajo textil de retales por el ganchillo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788498748123",
+        "isbn-9788425236501"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b45fde1061ecd7c6",
-  "origen": "meta-web"
+  "fuente_hash": "9693dbd65ad61c7f",
+  "origen": "gemini-web"
 }

@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791399020694",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes y profesionales interesados en el deterioro y refuerzo de estructuras constructivas. Su ámbito comprende el hormigón armado, las estructuras metálicas y las de madera, por lo que responde a necesidades de formación técnica antes que a intereses generales de divulgación científica.",
+      "texto": "Las patologías y los refuerzos de estructuras de hormigón armado, metálicas y de madera constituyen el contenido técnico de la obra de Pascual Urbán Brotóns. Su enfoque corresponde a la formación especializada en construcción y estructuras, especialmente para quienes estudian problemas estructurales y las intervenciones destinadas a reforzar estos materiales.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física en tapa blanda reúne 324 páginas en castellano dedicadas a las patologías y los refuerzos estructurales. La cubierta flexible permite utilizar el volumen como material de consulta durante el estudio, señalar pasajes técnicos y realizar anotaciones junto a los contenidos sobre cada material constructivo.",
+      "texto": "Editorial ECU presenta Patologías y refuerzos en estructuras de hormigón armado, metálicas y de madera: 1 en tapa blanda, con 324 páginas. El volumen está editado en castellano, lleva el ISBN 9791399020694 y tiene fecha de publicación editorial 2026-07-13.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Control adaptativo predictivo experto: Metodología, Diseño y Aplicación (UNIDAD DIDÁCTICA), de Juan Manuel Martín Sánchez y José Rodellar Benedé, comparte con la obra de Pascual Urbán Brotóns su orientación hacia conocimientos técnicos aplicados. La diferencia está en el campo de estudio: el primero trata metodología y diseño de control adaptativo, mientras Patologías y refuerzos en estructuras de hormigón armado, metálicas y de madera: 1 se centra en problemas y refuerzos estructurales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788436245820"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35c8fff2359b1492",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e6275d7d171f7808",
+  "origen": "copilot-web"
 }

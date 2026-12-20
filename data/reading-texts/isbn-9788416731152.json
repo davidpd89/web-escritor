@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía en castellano y quieren un volumen breve de Roxana Méndez. Con 47 páginas en tapa blanda, queda lejos de quien espera novela, ensayo largo o teatro.",
+      "texto": "Roxana Méndez publica Las bañistas como poemario de 47 páginas vinculado al Premio Internacional de Poesía José Hierro. Es una lectura poética breve, con las bañistas como imagen central.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción listada es Tapa blanda. Para 47 páginas firmadas por Roxana Méndez, ese acabado ligero permite anotar y transportar el volumen sin rigidez y sin depender de pantalla.",
+      "texto": "Las bañistas sale solo en tapa blanda, con 47 páginas de poesía de Roxana Méndez. Lo edita el Ayuntamiento de San Sebastíán de los Reyes y no consta Kindle ni tapa dura. Es un poemario corto vinculado al Premio Internacional de Poesía José Hierro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dido: 32 (Premio Nacional de Poesía José Hierro), de Carmen Palomo Pinel, se sitúa en la misma línea de premios José Hierro que Las bañistas. Credo del ardor: 30 (Premio Nacional de Poesía José Hierro), de Julio César Jiménez, también comparte ese marco.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416731091",
+        "isbn-9788416731138"
       ]
     }
   ],

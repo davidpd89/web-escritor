@@ -1,30 +1,51 @@
 {
   "id": "isbn-9788432175237",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ayuda para la oración personal en Adviento, Navidad, Cuaresma, Semana Santa y Pascua. No encaja con quien busca ficción histórica o ensayo sin referencia litúrgica.",
+      "texto": "Meditaciones (I): Adviento, Navidad, Cuaresma, Semana Santa y Pascua (Religión. Fuera de Colección) ofrece reflexiones para acompañar la oración cristiana durante los principales tiempos litúrgicos. Cada meditación relaciona las lecturas del día con la vida personal y las enseñanzas de Jesucristo.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las meditaciones siguen el calendario litúrgico desde Adviento hasta Pascua y parten de las lecturas y plegarias correspondientes a cada jornada. José María Álvarez de Toledo, Javier Yániz, Gerard Jiménez y Andrés Cárdenas Matute incorporan referencias a san Josemaría, otros santos y papas recientes para desarrollar reflexiones sobre la oración y el servicio a los demás.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 696 páginas de Ediciones Rialp S.a. aguantan el uso diario durante todo el año litúrgico. En Kindle, Meditaciones (I): Adviento, Navidad, Cuaresma, Semana Santa y Pascua (Religión. Fuera de Colección) de José María Álvarez de Toledo, Javier Yániz, Gerard Jiménez, Andrés Cárdenas Matute se consulta rápido por fechas.",
+      "texto": "Meditaciones (I): Adviento, Navidad, Cuaresma, Semana Santa y Pascua (Religión. Fuera de Colección) figura en tapa blanda y Kindle. El volumen impreso de Ediciones Rialp tiene 696 páginas en castellano y lleva el ISBN 9788432175237.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rezar hoy con el santo del día y Meditaciones (I): Adviento, Navidad, Cuaresma, Semana Santa y Pascua (Religión. Fuera de Colección) relacionan la oración personal con la tradición cristiana. Pablo López González y Rafael Gil-Nogués toman como referencia la santidad cotidiana, mientras Meditaciones organiza sus reflexiones según Adviento, Navidad, Cuaresma, Semana Santa y Pascua, con lecturas litúrgicas y textos de san Josemaría.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410289314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5a68d45503c4da6",
-  "origen": "meta-web"
+  "fuente_hash": "e4b42dde2c714168",
+  "origen": "copilot-web"
 }

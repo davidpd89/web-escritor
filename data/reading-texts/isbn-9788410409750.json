@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788410409750",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de Administración y Dirección de Empresas que necesitan trabajar el álgebra lineal y los sistemas dinámicos en su carrera. Quien busque matemáticas generales sin aplicación a la empresa o una lectura divulgativa puede encontrarlo demasiado centrado en esa titulación.",
+      "texto": "Orientado a quienes estudian o trabajan en Administración y Dirección de Empresas y necesitan álgebra lineal y sistemas dinámicos. La obra de Alberto Augusto Álvarez López reúne esos contenidos en un volumen de 504 páginas publicado por Editorial Sanz y Torres.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, pensado para estudiar sus 504 páginas con ejercicios, apuntes y consultas frecuentes. Su tamaño lo hace un libro de mesa de estudio, no una lectura ligera para llevar sin peso.",
+      "texto": "Con 504 páginas en castellano y ISBN 9788410409750, la única opción registrada es la tapa blanda de Editorial Sanz y Torres, S.l. Su fecha de publicación editorial es el 23 de noviembre de 2026 y no incorpora tapa dura, Kindle ni audiolibro. Quien busque una edición de consulta matemática de gran volumen deberá contar con este único soporte físico.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cálculo aplicado a la empresa y los negocios, el enfoque de Álgebra Lineal y Sistemas Dinámicos: para Administración y Dirección de Empresas prioriza el álgebra lineal y los sistemas dinámicos frente al cálculo empresarial. Con Diseño De Organizaciones: 0 (Biblioteca de Gestión) comparte el marco de gestión, aunque aquella se centra en la estructura organizativa y no en los modelos matemáticos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410409767",
+        "isbn-9788433030931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "512b0b5ea1dca0e0",
-  "origen": "meta-web"
+  "fuente_hash": "9765da47215373a4",
+  "origen": "gemini-web"
 }

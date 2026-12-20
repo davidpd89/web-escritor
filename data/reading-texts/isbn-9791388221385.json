@@ -4,10 +4,11 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terapia EMDR -XS, de Christophe Marx, encaja con quien busca una aproximación breve a la terapia EMDR desde la psicología y la autoayuda. No encaja con quien espere novela o un manual clínico extenso, porque consta de 176 páginas y la editorial la incluye en autoayuda.",
+      "texto": "Christophe Marx reúne en Terapia EMDR -XS un acercamiento breve a este enfoque clínico dentro de la psicología. El volumen de Amat Editorial tiene 176 páginas y figura en la sección de autoayuda del sello. Quienes busquen un desarrollo extenso de casos o manuales técnicos hallarán aquí un recorrido acotado.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "categorias",
         "sinopsis_editorial"
@@ -15,17 +16,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De momento solo está en Tapa blanda, la edición de Amat en tapa blanda. Con 176 páginas pesa poco y se subraya sin depender de batería.",
+      "texto": "Amat Editorial publica Terapia EMDR -XS en castellano con encuadernación de tapa blanda y 176 páginas. Su ficha en el catálogo no ofrece alternativas digitales ni de audio junto a esta edición. Conviene elegir este ejemplar si se desea el texto impreso tal como sale de imprenta el 8 de enero de 2027.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El experto eres tú, centrado en estrategias para aplicar la Terapia Breve Centrada en Soluciones, Terapia EMDR -XS parte del marco EMDR. Con El autocuidado. Cuando vas a terapia por culpa de personas que no van a terapia comparte el vínculo con el trabajo terapéutico, aunque con un enfoque menos satírico en su enunciado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415436881",
+        "isbn-9791388038730"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ecceee8ab5db1e3c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

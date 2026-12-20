@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788467971361",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en arte y diseño y en libros ilustrados sobre arcane. Quien busque una novela no encontrará aquí una historia narrada como tal.",
+      "texto": "Christian Linke, Alex Yee, Pascal Charrue y Arnaud Delord firman La creación y el arte de arcane (Libros ilustrados). Quien busca el proceso creativo y visual de arcane tiene aquí un volumen ilustrado de 224 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la edición de Norma Editorial en tapa dura, de 224 páginas, publicada el 2024-12-20. La cubierta rígida protege mejor las páginas ilustradas de La creación y el arte de arcane (Libros ilustrados) al hojearlo sobre una mesa, guardarlo en la estantería o regalarlo.",
+      "texto": "Norma Editorial lo presenta en tapa dura dentro de Libros ilustrados. Sus 224 páginas corresponden a esa única encuadernación disponible.",
       "evidencias": [
-        "titulo",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Arte De Cuphead comparte el interés por el arte de una obra audiovisual en formato ilustrado. La creación y el arte de arcane (Libros ilustrados) se diferencia por centrarse en arcane y reunir a Christian Linke, Alex Yee, Pascal Charrue y Arnaud Delord.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467943207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e17a5b4d7e86010f",
+  "fuente_hash": "aaa62ad51c8ef0c2",
   "origen": "meta-web"
 }

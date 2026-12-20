@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Romance y Juvenil que quieren la bilogía Deja que ocurra reunida en Estuche Todo lo que nunca fuimos + Todo lo que somos juntos: Bilogía Deja que ocurra (Biblioteca Alice Kellen). No es para quien busque una obra infantil, es un volumen de 752 páginas de Alice Kellen publicado por Booket.",
+      "texto": "La bilogía Deja que ocurra llega reunida en un estuche de Alice Kellen con 752 páginas. Reúne Todo lo que nunca fuimos y Todo lo que somos juntos para leer la serie seguida.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
         "autores",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en formato libro de bolsillo de Booket que reúne las 752 páginas del estuche. Con esa extensión, la tapa blanda facilita llevar Estuche Todo lo que nunca fuimos + Todo lo que somos juntos: Bilogía Deja que ocurra (Biblioteca Alice Kellen) en mochila.",
+      "texto": "752 páginas en libro de bolsillo forman el estuche de Booket. Biblioteca Alice Kellen es la colección indicada y no figuran Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
+        "edicion",
+        "editorial",
         "titulo",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Deja que ocurra: Todo lo que nunca fuimos + Todo lo que somos juntos, de Alice Kellen, nombra la misma pareja de novelas sin la palabra estuche. Todo lo que nunca fuimos (Deja que ocurra, 1) (Biblioteca Alice Kellen) separa la primera entrega del conjunto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408317074",
+        "isbn-9788408320258",
+        "isbn-9788408323327",
+        "isbn-9788408323310"
       ]
     }
   ],

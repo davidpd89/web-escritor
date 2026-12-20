@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una aproximación breve a la historia local de Toledo de la mano de Ventura LEBLIC GARCÍA. Historia abreviada de Toledo son 102 páginas en tapa blanda, con enfoque en historia y arte; no encaja si buscas novela histórica extensa o guía de viaje con planos.",
+      "texto": "Toledo es la ciudad cuya historia abreviada firma Ventura LEBLIC GARCÍA. El calificativo de abreviada anuncia una síntesis histórica de Toledo, no una monografía de un solo periodo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está únicamente en Tapa blanda, edición de Editorial Ledoria. Con 102 páginas cabe en mochila para visita a la ciudad y para anotar; no hay edición en tapa dura, Kindle o audiolibro en las opciones.",
+      "texto": "Historia abreviada de Toledo, de Ventura LEBLIC GARCÍA, aparece en Editorial Ledoria solo en tapa blanda. Son 102 páginas en castellano, en historia y arte y diseño, publicadas el 2026-10-22. No consta Kindle ni audiolibro de esta historia abreviada de Toledo.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diez ermitas de Toledo, de Inés SÁNCHEZ GARCÍA, se limita a diez ermitas de la ciudad. Historia abreviada de Toledo, de Ventura LEBLIC GARCÍA, abarca la historia de Toledo en conjunto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419887962"
       ]
     }
   ],

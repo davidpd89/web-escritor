@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en los relatos de terror y misterio que abordan la muerte como tema literario. Se aleja de los gustos de quienes prefieren historias románticas o narraciones de temática cotidiana sin elementos inquietantes.",
+      "texto": "Relatos breves de terror y misterio articulan La Muerte como pretexto: 58 (Mexuar), firmado por Susana Collado Vázquez. Sus 164 páginas convienen a quien prefiere piezas cortas de intriga antes que una trama extendida.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 164 páginas en un volumen de extensión reducida. Su formato físico facilita llevar el libro durante los desplazamientos y alternar la lectura con otras actividades.",
+      "texto": "Tapa blanda constituye la única presentación registrada para La Muerte como pretexto: 58 (Mexuar). Editorial Nazarí S.l. edita este volumen de 164 páginas en castellano con fecha 2026-10-30.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Narraciones extraordinarias, de Edgar Allan Poe, comparte la apuesta por el cuento oscuro, aunque aquí la colección reúne piezas de Susana Collado Vázquez. Frente a Hotel París, de Manuel Ballagas, distribuye la intriga en relatos breves en lugar de un único escenario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781312430501",
+        "isbn-9788441444805"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1c1834b1e9f4aa6f",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

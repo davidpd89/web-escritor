@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marriage Toxin 06 encaja con lectores juveniles interesados en las aventuras contadas mediante viñetas. El título lo identifica como el n.º 06, por lo que se ajusta menos a quienes buscan una primera entrega o prefieren las novelas escritas íntegramente en prosa.",
+      "texto": "El título lo identifica como el n.º 06; Marriage Toxin 06 encaja con lectores juveniles que siguen un manga de aventuras por entregas. Joumyaku firma este volumen de 200 páginas, catalogado en Juvenil, Aventuras y Cómic y novela gráfica dentro de Editorial Ivrea.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marriage Toxin 06 se publica en tapa blanda con una extensión de 200 páginas. La edición física en castellano permite conservar el volumen como parte de una colección y leerlo fuera de casa sin depender de una pantalla.",
+      "texto": "Marriage Toxin 06 se publica en una sola edición de Tapa blanda. Reúne 200 páginas en castellano bajo este formato único.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte terreno de manga seriado con Isekai Samurai 05, de Keigo Saito, y One Punch Man 36, de ONE. Marriage Toxin 06 se diferencia de ambos por la autoría de Joumyaku y por situarse en el volumen 06 de su colección.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388450839",
+        "isbn-9791388450341"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "09eb3abb96bc6fc6",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

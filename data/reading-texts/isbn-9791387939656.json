@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en la poesía de Teresa Garbí y en libros cortos, de 116 páginas. Quien busque una historia continuada o un manual con instrucciones encontrará aquí otra clase de lectura.",
+      "texto": "Teresa Garbí firma Algo más frágil: 238 (Otros títulos), libro de poesía de 116 páginas publicado por Editorial Renacimiento. El 238 lo sitúa en Otros títulos y la fragilidad marca el título. Es un volumen poético breve, no una novela ni un ensayo extenso.",
       "evidencias": [
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en Editorial Renacimiento. Las 116 páginas favorecen una lectura en papel por sesiones breves, sin versión en Kindle ni en audiolibro entre los formatos disponibles.",
+      "texto": "116 páginas en tapa blanda y en castellano publica Editorial Renacimiento de Algo más frágil: 238 (Otros títulos), de Teresa Garbí. No consta Kindle ni audiolibro entre los formatos disponibles. La opción es ese volumen impreso de poesía en Otros títulos.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La suerte de matar (Poesía), de Rut Muñoz, comparte el terreno poético con Algo más frágil: 238 (Otros títulos). El título de Teresa Garbí apunta a la fragilidad, mientras el de Rut Muñoz introduce la suerte de matar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419154972"
       ]
     }
   ],

@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca recetas en castellano de Albert Molina reunidas en un volumen práctico de 246 páginas. No encaja con quien espera ensayo o narrativa, porque Libro de cocina Delicias Chisporroteantes pertenece a Cocina y Ocio y tiempo libre.",
+      "texto": "Delicias Chisporroteantes anuncia un recetario general de Albert Molina, sin limitarse en el título a un ingrediente o una técnica. Sus 246 páginas dan espacio a una selección amplia de cocina casera.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Libro de cocina Delicias Chisporroteantes solo consta en Tapa blanda en los formatos disponibles, con 246 páginas de Albert Molina. Ese soporte permite tenerlo abierto en la encimera y subrayar, sin alternativa Kindle o audiolibro en esta ficha.",
+      "texto": "246 páginas en tapa blanda componen Libro de cocina Delicias Chisporroteantes, de Albert Molina, publicado el 6 de junio de 2023. Albert Molina figura también como editorial de esta edición en castellano, la única encuadernación citada.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La guía última de patatas fritas y salsas, también de Albert Molina, estrecha el foco a patatas fritas y salsas frente al planteamiento general de Delicias Chisporroteantes. Cocinar sin cocinar, de Arturo Carrasco, se diferencia por la condición que anuncia su título: no cocinar.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "autores",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781835785140",
+        "isbn-9791388037511"
       ]
     }
   ],

@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo la proteccion de las estrellas encaja con lectores que buscan combinar incógnitas narrativas y aventuras en una misma lectura. Sus 210 páginas ofrecen una extensión contenida frente a las novelas largas que prefieren quienes buscan dedicar más tiempo a una historia.",
+      "texto": "Bajo la proteccion de las estrellas, de Marian I. Pop, combina intriga y aventura en 210 páginas. Es una novela breve de FFH en castellano, con las estrellas del título como referencia central. Su extensión queda lejos de una saga larga por entregas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 210 páginas, la edición en tapa blanda permite disponer de un volumen de extensión moderada para leer en casa o llevar durante los desplazamientos. Kindle ofrece una alternativa para quienes prefieren continuar la lectura desde distintos dispositivos.",
+      "texto": "210 páginas suma Bajo la proteccion de las estrellas en tapa blanda, con edición Kindle también registrada. FFH firma ambas opciones en castellano, con fecha editorial 2026-11-01 para el impreso. No consta tapa dura ni audiolibro.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cazatesoros 1 - El cromo de oro abre una serie numerada de cazatesoros. Bajo la proteccion de las estrellas no lleva número de serie en el título y se presenta como misterio y aventuras de Marian I. Pop.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387809126"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "18c5987f70e0a207",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

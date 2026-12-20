@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de vida, de Javier Bru Peral, encaja con lectores que buscan relatos breves en castellano y disfrutan con la forma de colección de piezas. No encaja tanto con quien quiere una novela larga de un solo arco, porque el libro se presenta como relatos y consta de 174 páginas.",
+      "texto": "Javier Bru Peral reúne en Cuentos de vida una lectura de relatos breves frente a la novela larga. Las 174 páginas permiten avanzar cuento a cuento sin seguir una única trama extensa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Adarve presenta Cuentos de vida en tapa blanda y en castellano. El tomo tiene 174 páginas.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Este título está disponible en tapa blanda. Con 174 páginas, la edición en tapa blanda de Editorial Adarve resulta manejable para lectura continuada y para guardar en estantería.",
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos, de Claudia Hernández, comparte la forma breve que anuncia Cuentos de vida. El matiz de Javier Bru Peral está en el añadido de vida del título, mientras Claudia Hernández deja el suyo en la sola palabra Cuentos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399267402"
       ]
     }
   ],

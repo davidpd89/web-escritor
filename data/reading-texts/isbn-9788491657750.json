@@ -1,28 +1,53 @@
 {
   "id": "isbn-9788491657750",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en liturgia y en las jornadas de la Asociación Española de Profesores de Liturgia. Quien busque ficción o una introducción general sin especialización encontrará un enfoque más concreto en 120 páginas.",
+      "texto": "Profesores de liturgia y lectores de pastoral tienen en las XLIX Jornadas de la aepl el origen de Liturgia en tiempos de increencia. Asociación Española de Profesores de Liturgia firma el número 27 de Culmen et fons. Son 120 páginas de Centre de Pastoral Litúrgica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Increencia contemporánea y celebración litúrgica se cruzan como problema central de las XLIX Jornadas de la aepl. Centre de Pastoral Litúrgica lo clasifica en religión y espiritualidad. El enfoque es colectivo, ligado a unas jornadas, no a un autor único.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Liturgia en tiempos de increencia funciona como ejemplar de trabajo de 120 páginas para leer, anotar y llevar a encuentros o sesiones de estudio. La cubierta flexible facilita transportarlo, aunque protege menos que una rígida si se consulta mucho. Es el único formato disponible, sin edición digital para buscar pasajes.",
+      "texto": "120 páginas en tapa blanda forman Liturgia en tiempos de increencia en Centre de Pastoral Litúrgica. El ISBN 9788491657750 identifica el número 27 de Culmen et fons. Está en castellano y fechado el 2026-09-08.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La liturgia Signo e instrumento de salvacion (Cuadernos phase), de Angel Cordovilla, Damian G Astigueta, comparte la liturgia como materia central. Liturgia en tiempos de increencia procede de las XLIX Jornadas de la aepl y ocupa el 27 de Culmen et fons.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491656517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9624c90275016368",
+  "fuente_hash": "680cbd75da4acdc7",
   "origen": "meta-web"
 }

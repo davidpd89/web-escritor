@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diario de emociones. Journal / Journal of Emotions, de Sierra Adály E. López, se sitúa en el ámbito del autoconocimiento emocional. Encaja con lectores interesados en observar sus emociones desde una perspectiva de desarrollo personal y psicología. No responde a quien busca una novela de misterio ni un tratado académico especializado en investigación psicológica.",
+      "texto": "Sierra Adály E. López plantea Diario de emociones. Journal / Journal of Emotions como un diario, no como un tratado. Quien quiere trabajar por escrito sobre sus emociones tiene 152 páginas con ese formato de journal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diario de emociones. Journal / Journal of Emotions cuenta con 152 páginas y se presenta en tapa blanda. El formato físico permite tener el volumen a mano para consultar sus contenidos relacionados con las emociones. La edición está publicada en castellano por Penguin Random House Grupo Editorial (usa) LLC.",
+      "texto": "Penguin Random House Grupo Editorial (usa) LLC edita Diario de emociones. Journal / Journal of Emotions en tapa blanda. La edición en castellano tiene 152 páginas y es el único formato disponible.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "idioma",
-        "editorial"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Educación emocional en 20 lecciones / Emotional Education in 20 Lessons ordena su propuesta en 20 lecciones, frente al formato de diario de Diario de emociones. Journal / Journal of Emotions. Ambos tratan las emociones, pero uno enseña por lecciones y el otro se presenta como journal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073870375"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7d15be43d4aab572",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en ciencia e historia a partir de los nombres científicos, como anuncia In Nomine: Las historias escondidas en los nombres científicos. Con 64 páginas, no encaja con quien busca un tratado extenso de Alex Nogués.",
+      "texto": "Alex Nogués dedica 64 páginas a las historias escondidas en los nombres científicos. Zahorí Books lo clasifica entre juvenil, historia y divulgación científica. In Nomine: Las historias escondidas en los nombres científicos salió el 18 de marzo de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
+        "titulo",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura y en Kindle. La tapa dura de Zahorí Books protege mejor un libro breve de 64 páginas para conservarlo o regalarlo; Kindle permite llevarlo en el móvil o en el lector electrónico.",
+      "texto": "In Nomine, de Alex Nogués, se ofrece en tapa dura y en Kindle con Zahorí Books. La edición impresa en castellano tiene 64 páginas. Su ISBN es 9791387709969 y su fecha editorial, el 18 de marzo de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dinosaurios en la cena: Cómo un grupo de personajes excéntricos puso el mundo patas arriba con el hallazgo de unos fósiles (DIVULGACIÓN), de Edward Dolnick, también parte de historias de la ciencia. In Nomine se detiene en los nombres científicos, no en fósiles.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411005173"
       ]
     }
   ],

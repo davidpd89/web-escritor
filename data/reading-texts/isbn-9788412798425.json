@@ -1,43 +1,55 @@
 {
   "id": "isbn-9788412798425",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica con un viaje interior a Florencia, como indica el título. Quien busque una novela solo en texto o una lectura larga encontrará 116 páginas en otro formato.",
+      "texto": "Lectores atraídos por cruces entre ensayo, arte y Florencia hallan en Eduardo Blázquez Mateos y Antonio Julio López Galisteo un recorrido breve de 116 páginas. El título vincula la figura del Caballero Oscuro con un itinerario interior.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda de Editorial Amarante, de 116 páginas, publicada el 2024-01-30. Para un cómic y novela gráfica, el papel deja ver cada página completa sin depender del tamaño de una pantalla. No hay Kindle registrado, y su extensión breve facilita llevarlo, prestarlo o regalarlo.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "autores",
         "numero_paginas",
-        "fecha_publicacion",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autoría de Eduardo Blázquez Mateos con Juana I, reina sonámbula y con Las lágrimas de Julieta. La diferencia está en el título: aquí el eje es el Caballero Oscuro y Florencia.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Florencia como espacio simbólico y reflexión estética sostienen este libro de Editorial Amarante. La ficha lo sitúa en ensayo y arte y diseño, con 116 páginas publicadas el 2024-01-30.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda de Editorial Amarante define la única opción registrada para Los laberintos del Caballero Oscuro: Viaje interior a Florencia. Incluye 116 páginas en castellano bajo el ISBN 9788412798425.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juana I, reina sonámbula, de Errikarta Rodríguez, Eduardo Blázquez Mateos comparte coautoría con Eduardo Blázquez Mateos y un giro hacia figuras históricas. La diferencia radica en que este título concentra su recorrido en Florencia y el Caballero Oscuro.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412637335",
-        "isbn-9788412543766"
+        "isbn-9788412637335"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fe38c9f0512bdff",
-  "origen": "meta-web"
+  "fuente_hash": "0ecc7483cdba200e",
+  "origen": "gemini-web"
 }

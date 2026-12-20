@@ -1,30 +1,45 @@
 {
   "id": "isbn-9786630464252",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga liderazgo docente y mediación humanizadora en primaria, obra de Lucy Bell Garcia de 52 páginas. No encaja con quien busca novela, fantasía o relatos de entretenimiento.",
+      "texto": "Una aproximación teórica al liderazgo docente en Educación Primaria es lo que trabaja El Liderazgo Docente como Mediación Humanizadora Transdisciplinaria: Una Aproximación Teórica desde la Visión Transdisciplinaria en la Educación Primaria, de Lucy Bell Garcia. Con 52 páginas en Editorial Academica Espanola, se lee como síntesis formativa breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Liderazgo Docente como Mediación Humanizadora Transdisciplinaria: Una Aproximación Teórica desde la Visión Transdisciplinaria en la Educación Primaria circula en tapa blanda de Editorial Academica Espanola, con 52 páginas. Ese formato breve facilita citar, fotocopiar fragmentos para clase y transportar.",
+      "texto": "Editorial Academica Espanola edita El Liderazgo Docente como Mediación Humanizadora Transdisciplinaria: Una Aproximación Teórica desde la Visión Transdisciplinaria en la Educación Primaria únicamente en tapa blanda. Reúne 52 páginas en castellano bajo el ISBN 9786630464252, sin versión Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Mejora de la convivencia escolar a través de la Educación Física: El Modelo de Responsabilidad Personal y Social, de Bernardino Javier Sánchez-Alcaraz Martínez, Arturo Díaz Suárez, Alfonso Valero Valenzuela, el texto de Lucy Bell Garcia coincide en el ámbito escolar, pero prioriza la mediación teórica frente a un modelo de aula concreto. Frente a El podcast como herramienta para la mejora de la expresión oral de contenidos científicos en sexto de Educación Primaria., de Javier Martínez García, no se centra en un formato sonoro ni en sexto curso.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388502491",
+        "isbn-9783848461264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43118a95c61fd766",
-  "origen": "meta-web"
+  "fuente_hash": "987b682a71f7364e",
+  "origen": "gemini-web"
 }

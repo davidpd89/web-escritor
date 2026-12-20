@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Estrategia clásica en la China del siglo XXI, de Enrique Villalba Díez, y sigue ensayo sobre poder y política. Con 118 páginas en tapa blanda, no encaja con quien espera ficción o un tratado extenso de historia general.",
+      "texto": "La intersección entre tradición estratégica y presente geopolítico en Estrategia clásica en la China del siglo XXI orienta la lectura hacia quienes siguen el análisis político. Enrique Villalba Díez concentra el argumento en 118 páginas, un formato breve para revisar conceptos sin rodeos. El enfoque resulta más próximo al examen conceptual que al reportaje extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 118 páginas en idioma es, publicada el 2026-11-13 por Autoedición. Ese volumen corto facilita la lectura seguida, el marcado de ideas y el transporte en mochila para quien sigue poder y política.",
+      "texto": "Editado en Autoedición con 118 páginas en tapa blanda, este título se ofrece en un único formato impreso en castellano. Quien busque edición digital o en audio no dispone de esas variantes en el catálogo. La publicación figura con fecha 2026-11-13.",
       "evidencias": [
-        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "editorial",
-        "categorias",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con A toda máquina: China y la gran carrera por el futuro, de Dan Wang, Estrategia clásica en la China del siglo XXI coincide en el foco sobre China, pero prioriza el marco estratégico clásico frente al pulso tecnológico y económico. Respecto a La organización de la cultura: UNA RELECTURA RADICAL DE ANTONIO GRAMSCI: 1 (FILOSOFÍA Y PENSAMIENTO), de Manuel Romero, se aparta de la exégesis de un autor concreto para centrarse en la proyección contemporánea del tema.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432321788",
+        "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "61dedc8af3ddce63",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

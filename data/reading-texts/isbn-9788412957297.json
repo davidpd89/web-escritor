@@ -4,18 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance con componentes de novela histórica y misterio. Quien prefiera una historia contemporánea sin intriga puede encontrar menos afinidad con la propuesta de Víctor M. del Pozo.",
+      "texto": "Cada tarde a las ocho, de Víctor M. del Pozo, se anuncia entre misterio, novela histórica y romance. Esa triple ubicación editorial y sus 408 páginas definen la expectativa antes de empezar. Suseya Ediciones lo publicó el 2024-11-01.",
       "evidencias": [
-        "categorias",
-        "autores"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 408 páginas. Es manejable para leer fuera de casa, aunque pide varias sesiones por su extensión.",
+      "texto": "Suseya Ediciones reúne las 408 páginas de Cada tarde a las ocho en tapa blanda. No consta Kindle ni audiolibro para la novela de Víctor M. del Pozo. La edición en castellano data de 2024-11-01.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sonata sin nombre (Grandes novelas), de Beatriz O'Shea, se presenta dentro de Grandes novelas. Cada tarde a las ocho, de Víctor M. del Pozo, no lleva colección en el título y se apoya en la hora repetida cada tarde.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466685108"
       ]
     }
   ],

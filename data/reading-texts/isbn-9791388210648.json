@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791388210648",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de Ciencias de la Actividad Física y del Deporte que cursan Fisiología y necesitan trabajar la materia con un cuaderno de José Antonio Ortiz Sánchez. Quien busque un libro de divulgación para leer sin hacer ejercicios encontrará otro tipo de obra.",
+      "texto": "Ciencias de la Actividad Física y del Deporte es el ámbito de este cuaderno de trabajo de Fisiología. José Antonio Ortiz Sánchez lo plantea como cuaderno de trabajo, no como tratado general.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en una edición de Editorial Wanceulen de 244 páginas. Ese formato se presta a escribir en él, resolver actividades y llevarlo a clase durante el curso.",
+      "texto": "Cuaderno de trabajo de Fisiología para Ciencias de la Actividad Física y del Deporte, de José Antonio Ortiz Sánchez, se edita en Wanceulen Editorial solo en tapa blanda. Suma 244 páginas en castellano, en manuales y formación, con fecha 2026-10-22. Al ser un cuaderno de trabajo, el formato disponible es ese impreso y no hay Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafíos para el gestor deportivo: dirección y estructura de la actividad física y el deporte, de Arturo Díaz Suárez, trata de gestión deportiva. Este cuaderno se centra en la Fisiología para Ciencias de la Actividad Física y del Deporte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387710606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a96ac117616e0eb4",
+  "fuente_hash": "3febdee078483f50",
   "origen": "meta-web"
 }

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en adquirir conocimientos introductorios sobre el cerebro desde la ciencia y la psicología. Sus 224 páginas responden a un propósito de iniciación más que a las necesidades de quien busca un tratado especializado o una lectura de ficción.",
+      "texto": "Siete lecciones y media sobre el cerebro: Una introducción (Portátiles) ofrece una aproximación introductoria al funcionamiento del cerebro. Lisa Feldman Barrett organiza el asunto en lecciones y lo sitúa entre la psicología y la divulgación científica, con una estructura anunciada desde el propio título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 224 páginas en castellano, una extensión manejable para alternar la lectura en casa con los desplazamientos. El soporte físico permite subrayar conceptos científicos y recuperar pasajes durante posteriores consultas.",
+      "texto": "Siete lecciones y media sobre el cerebro: Una introducción (Portátiles) cuenta con 224 páginas en tapa blanda. Ediciones Paidós publica esta edición de Lisa Feldman Barrett en castellano, dentro de Portátiles y con fecha de junio de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cerebro en reposo: Descubre cómo la ciencia y el arte de no hacer nada pueden mejorar tu vida (Divulgación) comparte con Siete lecciones y media sobre el cerebro: Una introducción (Portátiles) el estudio divulgativo del cerebro. Joseph Jebelli concentra su propuesta en el reposo y sus posibles beneficios, mientras Lisa Feldman Barrett plantea una introducción general organizada en lecciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788449345685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "106e57efad21198c",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

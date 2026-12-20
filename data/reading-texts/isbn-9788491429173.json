@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oveja Y Vaca 2 - patas Arriba! (Tinta) está orientado al público infantil que disfruta del humor y las aventuras en formato de cómic. La obra de Mikel Valverde tiene 48 páginas y se publica en tapa dura. Encaja menos con lectores que buscan novelas extensas o historias dirigidas principalmente a adultos.",
+      "texto": "Oveja Y Vaca 2 - patas Arriba! pone a sus dos animales en el título y el título lo identifica como el n.º 2. Mikel Valverde firma 48 páginas de humor en cómic para público infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Oveja Y Vaca 2 - patas Arriba! (Tinta) está disponible en tapa dura, con 48 páginas en castellano. La encuadernación rígida protege mejor el volumen durante las lecturas repetidas y resulta práctica para una biblioteca infantil. Su extensión permite manejarlo y compartir su lectura sin cargar con un libro voluminoso.",
+      "texto": "Oveja Y Vaca 2 - patas Arriba! (Tinta) se ofrece únicamente en tapa dura, en la edición de Algar firmada por Mikel Valverde. Suma 48 páginas en castellano de humor, cómic y novela gráfica e infantil y juvenil. No constan tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "edicion",
+        "autores",
         "numero_paginas",
         "idioma",
-        "categorias",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ariol 4. Una preciosa vaquilla también lleva un animal vacuno al título, como Oveja Y Vaca 2 - patas Arriba! con su vaca. Emmanuel Guibert firma Ariol 4 y Mikel Valverde pone a Oveja y Vaca patas arriba en 48 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387744199"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2495d00b2d1830ef",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

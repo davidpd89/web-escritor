@@ -4,31 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un libro de historia y arte y diseño centrado en Asturias, con lectura de 188 páginas. No encaja con quien busque ficción narrativa, porque Asturias [es] brutal es una obra incluida por la editorial en historia y arte y diseño.",
+      "texto": "El patrimonio construido en Asturias [es] brutal, obra de Rafael Suárez-Muñiz, atrae a lectores atentos a la historia y al arte y diseño. Sus 188 páginas delimitan un recorrido acotado a ese territorio.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, con 188 páginas, edición de Delallama Editorial en castellano publicada el 2026-10-02. Ese formato de Asturias [es] brutal pesa poco para llevarlo en visitas y deja subrayar y marcar imágenes, útil para historia y arte y diseño y como regalo manejable.",
+      "texto": "Delallama Editorial publica Asturias [es] brutal, de Rafael Suárez-Muñiz, en tapa blanda con 188 páginas en castellano y fecha de publicación 2026-10-02. La ficha identifica esta edición con el ISBN 9791399170283 y la etiqueta Tapa blanda · Delallama Editorial, sin versión digital ni encuadernaciones alternativas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "editorial",
+        "edicion",
         "fecha_publicacion",
-        "categorias",
+        "numero_paginas",
+        "formato_edicion",
         "idioma",
-        "formato_edicion"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Madrid brutal 2, de Alejandro García Alcántara, comparte el foco en la arquitectura de impacto, pero traslada el escenario de Madrid a Asturias. A diferencia de La iglesia del Juramento de San Rafael y la Córdoba de su tiempo (1652-2025) (Arte y patrimonio), de Enrique Garrido Montero, no se centra en un único monumento sino en el conjunto regional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370201784",
+        "isbn-9788498736229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ec005cbe8fa46c95",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

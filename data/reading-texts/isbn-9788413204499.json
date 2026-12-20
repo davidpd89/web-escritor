@@ -1,27 +1,54 @@
 {
   "id": "isbn-9788413204499",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de matemáticas y lectores familiarizados con los fundamentos del análisis complejo. Su especialización lo aleja de quienes buscan una primera aproximación divulgativa a las matemáticas.",
+      "texto": "Siete capítulos con más de cien ejercicios orientan este manual hacia quien ya domina nociones básicas de Análisis Complejo. Luis Alberto Tristán Vega, Félix Galindo Soto y Félix López Fernández-Asenjo plantean el acceso a las superficies de Riemann como base para estudios posteriores.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Mediante un recorrido analítico, el texto presenta las superficies de Riemann repartidas en siete capítulos. Incluye más de cien ejercicios para consolidar cada apartado antes de abordar desarrollos posteriores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 198 páginas en un volumen manejable para las sesiones de estudio. El soporte impreso facilita las anotaciones y la consulta simultánea de los desarrollos teóricos y los ejercicios.",
+      "texto": "Tapa blanda de 198 páginas es el único formato recogido para esta edición en castellano de Ediciones Universidad de Valladolid. No figuran variantes digitales ni de cubierta rígida en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Aprender jugando, de David Lobo Sánchiz, comparte el vínculo con las matemáticas, pero este manual exige base previa en Análisis Complejo y prioriza la práctica sistemática sobre el juego. Frente a Economía monetaria y bancaria: Fundamentos y perspectivas, de Francisco Rodríguez Fernández, se aparta de la teoría económica para centrarse en funciones analíticas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399068658",
+        "isbn-9791399201345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71c8ab7d58c7aa89",
-  "origen": "chatgpt-web"
+  "fuente_hash": "63b169eb13ca91cd",
+  "origen": "gemini-web"
 }

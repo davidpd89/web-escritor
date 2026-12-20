@@ -1,32 +1,49 @@
 {
   "id": "isbn-9791399143454",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer en castellano sobre Venecia como estado de ánimo, de la mano de Juan José Delgado Gelabert, con 352 páginas para detenerse en calles y canales. No encaja con quien busque guía práctica o novela, porque Confluencias lo incluye en viajes.",
+      "texto": "Venecia, un estado de ánimo (APENINOS), obra de Juan José Delgado Gelabert, se inscribe en Viajes con 352 páginas. Confluencias lo publica en castellano el 2026-11-16, dirigido a lectores atraídos por las crónicas de ciudad y el recorrido cultural.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
+        "numero_paginas",
         "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, y con 352 páginas permite lectura por capítulos durante el viaje o en casa. Al ser tapa blanda de Confluencias, se pliega mejor en mochila que un volumen rígido y deja margen para marcar páginas.",
+      "texto": "Confluencias dispone de Venecia, un estado de ánimo (APENINOS) en tapa blanda, con 352 páginas y edición fechada el 2026-11-16. No figura alternativa de tapa dura, Kindle o audiolibro en la ficha de Juan José Delgado Gelabert.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Venecia. Ciudad de pérdidas, de Enric Bou, Venecia, un estado de ánimo (APENINOS) comparte el escenario veneciano, pero desarrolla un recorrido de 352 páginas bajo la serie APENINOS. También dialoga con Caracas: Recuerdos de ciudad (CIUDADES Y HOMBRES), de Juan Carlos Méndez Guédez, por el enfoque urbano, aunque centrado en la laguna italiana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399268928",
+        "isbn-9791387521400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "578b77cd89387d9f",
-  "origen": "meta-web"
+  "fuente_hash": "03028f2cbad7a697",
+  "origen": "gemini-web"
 }

@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance que prefieren una novela larga, de 448 páginas, de Mariana Zapata. Quien busque relatos breves o misterio encontrará aquí otro género y otra extensión.",
+      "texto": "Mariana Zapata dirige De Lukov, con amor (Best Seller | Ficción) a Lukov ya desde el título. Penguin Bolsillo lo publica con 448 páginas dentro de romance.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, en edición de bolsillo, sus 448 páginas se llevan con más facilidad que en tapa dura. En Kindle se lee en el móvil o en el lector sin cargar el volumen.",
+      "texto": "Penguin Bolsillo lo ofrece en tapa blanda, como libro de bolsillo, y en Kindle. El impreso de De Lukov, con amor (Best Seller | Ficción) tiene 448 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor en juego (Best Seller | Ficción) comparte colección y la palabra amor, pero no nombra a un destinatario como Lukov. A la deriva contigo (Best Seller | Ficción) usa la deriva como imagen, frente a la dedicatoria de Mariana Zapata.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466390200",
+        "isbn-9788466374446"
       ]
     }
   ],

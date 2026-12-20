@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791370610043",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de derecho interesados en la rama pública vinculada al mar y a los océanos. No encaja con quien busca novela o divulgación general, porque Formulando un Derecho Público Azul (Estudios), de Fernando de Rojas Martínez-Parets, es un estudio de 310 páginas incluido en derecho.",
+      "texto": "La formulación de un Derecho Público Azul es el objeto de Formulando un Derecho Público Azul (Estudios). Fernando de Rojas Martínez-Parets plantea una aproximación jurídica identificada expresamente con ese concepto, dentro de una publicación especializada en derecho público.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 310 páginas de Formulando un Derecho Público Azul (Estudios) resultan cómodas para subrayar y llevar a clase o al despacho. Solo figura Tapa blanda, en edición de Aranzadi.",
+      "texto": "Formulando un Derecho Público Azul (Estudios) tiene 310 páginas y se presenta en tapa blanda. Aranzadi publica el volumen en castellano, con el ISBN 9791370610043 y fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Análisis de impacto normativo y administración pública: generar conocimiento para la calidad y efectividad del derecho (Estudios) comparte con Formulando un Derecho Público Azul (Estudios) el interés por el estudio del derecho público. Julia Carceller Stella centra su obra en la calidad de las normas y la efectividad del derecho, mientras que Fernando de Rojas Martínez-Parets plantea la formulación de un Derecho Público Azul.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410784963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43ddfd688b275cfa",
-  "origen": "meta-web"
+  "fuente_hash": "9756866e52e2a683",
+  "origen": "copilot-web"
 }

@@ -1,35 +1,37 @@
 {
   "id": "isbn-9791370476076",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de derecho y lectores interesados en el estudio jurídico de la persona y el patrimonio. Su carácter de compendio y sus 378 páginas lo sitúan en el ámbito de la formación especializada, frente a quienes buscan divulgación jurídica general o narrativa de entretenimiento.",
+      "texto": "Carlos Lasarte Álvarez, Fátima Yáñez Vivero y Araceli Donado Vara articulan Compendio de derecho de la persona y del patrimonio como manual de Derecho. Sus 378 páginas responden a una consulta sistemática de la materia.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 378 páginas destinadas al estudio y la consulta jurídica. El soporte físico permite incorporar anotaciones marginales, señalar conceptos y utilizar marcadores para localizar apartados durante las sesiones de estudio.",
+      "texto": "Compendio de derecho de la persona y del patrimonio se edita en Tapa blanda por Editorial Dykinson, identificada en la ficha como Tapa blanda · Editorial Dykinson, S.l. Reúne 378 páginas en castellano con ISBN 9791370476076 y fecha de publicación 2026-10-08. No figura versión Kindle ni audiolibro en el catálogo, por lo que la decisión recae en ese volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Compendio de Derecho de Familia y Manual sobre protección de consumidores y usuarios comparten con esta obra la participación de Carlos Lasarte Álvarez. El primero se concentra en las relaciones familiares y el segundo en la protección del consumidor, mientras que este compendio aborda el derecho de la persona y del patrimonio.",
+      "texto": "Compendio de Derecho de Familia, de Carlos Lasarte Álvarez, Juan C. de Peralta, mantiene la misma estructura de compendio y comparte autor principal, pero acota el ámbito familiar. Manual sobre protección de consumidores y usuarios, de Carlos Lasarte Álvarez, Ángel Juárez Torrejón, reduce el foco a un sector normativo concreto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791370475901",
@@ -39,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40b407984003ad49",
-  "origen": "chatgpt-web"
+  "fuente_hash": "21dc775e868ebf02",
+  "origen": "gemini-web"
 }

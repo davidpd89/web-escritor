@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de los cumpleaños y de los libros breves para leer acompañados. Vamos a una fiesta de cumpleaños, de Martha Mumford, tiene 24 páginas y no es un relato largo para lectores autónomos.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Vamos a una fiesta de cumpleaños (ELFOS) solo se ofrece en tapa dura, en la edición de Blume (naturart) en castellano. Con 24 páginas, es un álbum corto dentro de infantil: la tapa dura aguanta el uso repetido y la lectura acompañada, y el volumen queda firme en la estantería. Al no haber otra edición en la ficha, la tapa dura es la única opción para este libro de Martha Mumford.",
+      "texto": "Vamos a una fiesta de cumpleaños pone esa celebración en el centro del álbum de Martha Mumford. Blume lo incluye en infantil y dentro de ELFOS. Son 24 páginas, el formato breve propio de esta propuesta.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "24 páginas en tapa dura forman la única presentación registrada por Blume. Vamos a una fiesta de cumpleaños (ELFOS) consta en castellano con fecha 2026-04-20. Martha Mumford firma el ISBN 9791388023170.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historias loquísimas y absolutamente verídicas para ir a dormir (ELFOS), de Michael Rosen, comparte ELFOS y cambia la fiesta de cumpleaños por historias para dormir. Brunilda y Bruno ¿Dónde está Bruno?, de Valerie Thomas, se organiza como búsqueda de Bruno.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387881986",
+        "isbn-9791387881344"
       ]
     }
   ],

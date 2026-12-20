@@ -1,30 +1,52 @@
 {
   "id": "isbn-9788409903979",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de economía y empresa y manuales y formación que quieren el modelo MAPAS de Adam Serrano Segarrès para transmitir un oficio. No es narrativa ni ensayo general; son 110 páginas centradas en técnicas y ejemplos de andragogía.",
+      "texto": "Transmitir un oficio a personas adultas es el problema que aborda Adam Serrano Segarrès en Manual de andragogía. Técnicas, ejemplos y el modelo MAPAS dan al formador tres piezas concretas, en 110 páginas fechadas el 2026-09-21.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El modelo MAPAS articula Manual de andragogía junto a técnicas y ejemplos para enseñar un oficio. Adam Serrano Segarrès lo presenta como arte de transmitir, no como temario de una materia cerrada, en una edición en castellano de 110 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y Kindle, con 110 páginas. La tapa blanda sirve para anotar durante la formación y el Kindle permite llevar las 110 páginas en el móvil y consultar el modelo MAPAS en el taller.",
+      "texto": "110 páginas en tapa blanda o en Kindle son las dos vías para Manual de andragogía, de Adam Serrano Segarrès. La versión impresa lleva su nombre también como editorial y la digital mantiene técnicas, ejemplos y modelo MAPAS.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Biblia del Concejal de Fiestas: Un manual de oficio para gestionar las fiestas de tu municipio también es un manual de oficio, pero limitado a fiestas municipales. Manual de andragogía trata en cambio cómo transmitir un oficio con el modelo MAPAS.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399306002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ef7ca472a99ae5a",
+  "fuente_hash": "f38967038ffc60a8",
   "origen": "meta-web"
 }

@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Karim Kattan combina fantasía y romance en El Edén al alba (GEBARA), con 350 páginas para lectores adultos. Quien busque fantasía sin componente romántico o una lectura breve encontrará otro equilibrio.",
+      "texto": "Karim Kattan publica El Edén al alba (GEBARA) en Txalaparta, con 350 páginas. La mención GEBARA en el título y la extensión marcan una novela larga para quien sigue esa línea editorial.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Karim Kattan publica El Edén al alba (GEBARA) en tapa blanda de Txalaparta, con 350 páginas de fantasía y romance. La cubierta flexible aligera una novela larga para llevarla y leer por capítulos, y permite prestarla; la opción de pantalla no aparece entre los formatos disponibles.",
+      "texto": "GEBARA aparece entre paréntesis en el título de Karim Kattan catalogado como 9788410246867. Txalaparta lo edita en castellano en tapa blanda, con 350 páginas. No se recoge edición digital ni tapa dura entre los formatos disponibles de El Edén al alba.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "isbn13",
         "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciudad fracturada, de Kate Golden, plantea una ciudad en el título, mientras El Edén al alba (GEBARA) remite a un Edén al amanecer. Innamorata: Primera entrega de La casa de los dientes, de Ava Reid, se anuncia como primera entrega, dato que no aparece en el título de Karim Kattan.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387749217",
+        "isbn-9791387749002"
       ]
     }
   ],

@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791370476892",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una evaluación económica de la financiación del sistema de protección de la dependencia, en 166 páginas de Susana Roldán Ayuso. No encaja con quien busque una lectura generalista o una obra de ficción.",
+      "texto": "Evaluación económica de la financiación del sistema de protección de la dependencia define el eje de este estudio de Susana Roldán Ayuso. Encaja con lectores interesados en el cruce entre economía, derecho y políticas públicas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, adecuada para consultar sus 166 páginas en papel y subrayar o anotar al margen. Es la opción indicada si se va a trabajar con el texto de forma continuada.",
+      "texto": "Editorial Dykinson, S.l. publica La financiación del sistema de protección de la dependencia: Una evaluación económica en tapa blanda, con 166 páginas en castellano. Es la única opción recogida en el catálogo, con fecha del 2026-11-23.",
       "evidencias": [
+        "titulo",
+        "edicion",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Los límites al poder del estado: Diez reglas fiscales (Derecho y Libertad), La financiación del sistema de protección de la dependencia: Una evaluación económica examina un mecanismo concreto de gasto social en 166 páginas. Con Generación inquilina: Un nuevo paradigma de vivienda para acabar con la desigualdad (Ensayo) comparte el interés por las políticas públicas, aunque aquella se centra en la vivienda y este en la protección de la dependencia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399105988",
+        "isbn-9786316631664"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54cd6c1fd1eca908",
-  "origen": "meta-web"
+  "fuente_hash": "7f491770935936b7",
+  "origen": "gemini-web"
 }

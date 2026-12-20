@@ -1,40 +1,49 @@
 {
   "id": "isbn-9789893816950",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la literatura de viajes que buscan una lectura de recorrido amplio. Sus 492 páginas requieren más tiempo de lectura que una publicación breve, por lo que responde menos a quien busca únicamente una consulta rápida antes de una escapada.",
+      "texto": "Mónica Guillermina Rumeu Zamorano firma Un mundo a cuatro manos dentro del catálogo de viajes de Ibera. Su extensión de 492 páginas corresponde a una obra publicada en castellano el 2026-09-18. Quien busque un volumen extenso vinculado a ese sello y a esa fecha de salida tiene aquí su ficha de referencia.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 492 páginas en papel y conservar el ejemplar en una biblioteca personal. La edición Kindle resulta más cómoda para desplazamientos, ya que permite llevar el libro completo en un lector electrónico o en el móvil sin añadir peso al equipaje.",
+      "texto": "Tapa blanda y Kindle son las dos opciones registradas para Un mundo a cuatro manos. La edición impresa de Ibera reúne 492 páginas en castellano con encuadernación en tapa blanda. El formato digital de Kindle figura disponible junto a esa misma referencia con ISBN 9789893816950.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un mundo a cuatro manos comparte el interés por los viajes con 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA). El libro de Arantxa Neyra ofrece propuestas vinculadas a una ciudad concreta, mientras que la obra de Mónica Guillermina Rumeu Zamorano presenta una extensión de 492 páginas y un título de alcance geográfico más amplio.",
+      "texto": "El parque y el palacio del Capricho, de Mónica García Martínez aparece en el catálogo junto a Un mundo a cuatro manos como referencia de itinerario y espacio concreto. También figura 50 viajes en bicicleta por españa, de ConAlforjas, centrado en rutas sobre dos ruedas a diferencia del volumen de Mónica Guillermina Rumeu Zamorano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388015946"
+        "isbn-9791388158780",
+        "isbn-9788409893836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49f46c52b425e64a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f8ebad010e4211da",
+  "origen": "gemini-web"
 }

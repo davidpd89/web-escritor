@@ -4,33 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la historia y el arte y diseño y quiere profundizar en el arte modernista y la arquitectura de Julio Galán Carvajal. No encaja con quien busca novela, guía práctica o una visión general del modernismo sin centrarse en un autor concreto.",
+      "texto": "José Fernando González Romero firma El arte modernista y la arquitectura de Julio Galán Carvajal (1875–1939) (Estudios históricos La Olmeda) para lectores interesados en el recorrido vital y constructivo del arquitecto entre 1875 y 1939. Se inscribe en la colección Estudios históricos La Olmeda de Ediciones Trea.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata el arte modernista y la arquitectura de Julio Galán Carvajal (1875–1939) dentro de la colección Estudios históricos La Olmeda. Lo hace desde el estudio histórico, con foco en una figura y un periodo acotado.",
+      "texto": "El modernismo y la obra arquitectónica de Julio Galán Carvajal vertebran este estudio de 192 páginas publicado el 5 de enero de 2026. Combina el marco histórico con el análisis de su producción.",
       "evidencias": [
         "titulo",
-        "autores"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 192 páginas en edición de Ediciones Trea. Ese formato facilita subrayar y llevarlo a archivo o biblioteca, con menos peso que la tapa dura.",
+      "texto": "Única variante del catálogo: 192 páginas en rústica con el sello de Ediciones Trea. La ficha se identifica como Tapa blanda · Ediciones Trea en español, sin edición digital ni en cartoné.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "idioma",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia arquitectónica del Santuario y Real Sitio de Covadonga coincide en el estudio de patrimonio construido, pero se ciñe a un conjunto monumental concreto. En contraste con Historia nocturna de la arquitectura, el libro de José Fernando González Romero delimita su investigación a la trayectoria de Julio Galán Carvajal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399227925",
+        "isbn-9791387634711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "81d45963949dc8d5",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

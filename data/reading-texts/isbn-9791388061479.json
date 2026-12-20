@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo que buscan artículos breves reunidos en Mirada Escrita: Artículos: 43 (ENSAIO), de Abraham Trillo. No encaja con quien busca novela o manual paso a paso, porque la editorial lo incluye en guías y referencia y en ensayo.",
+      "texto": "Abraham Trillo reúne artículos en Mirada Escrita: Artículos: 43 (ENSAIO), dentro de la colección ENSAIO con el número 43. La lectura avanza por piezas de ensayo, no por un tratado continuo sobre un único tema. Sus 196 páginas dan espacio a esa sucesión de artículos de Trillo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 196 páginas de Mirada Escrita: Artículos: 43 (ENSAIO) se leen por bloques y se transportan con facilidad. Al ser el único formato disponible, resulta cómodo para lectura fragmentada sin depender de dispositivo.",
+      "texto": "Medulia Editorial S.l. edita Mirada Escrita: Artículos: 43 (ENSAIO) solo en tapa blanda. El volumen de Abraham Trillo suma 196 páginas en castellano. No hay Kindle ni audiolibro para estos artículos.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo el Fuego Cruzado. Artículos Sociopolíticos (2005) también reúne artículos, pero los define como sociopolíticos. Mirada Escrita: Artículos: 43 (ENSAIO) se presenta dentro de ENSAIO con el número 43.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781847995230"
       ]
     }
   ],

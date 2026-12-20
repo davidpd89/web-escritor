@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la masculinidad, las relaciones de poder y sus implicaciones políticas. Su planteamiento ensayístico se aleja tanto de los manuales de desarrollo personal como de las novelas centradas en conflictos individuales.",
+      "texto": "Michael Kimmel examina la masculinidad al final de una era en Hombres (blancos) cabreados [Edición actualizada]: La masculinidad al final de una era. Se trata de una edición actualizada, dato que forma parte del título.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 416 páginas de esta edición actualizada en un volumen físico. Permite distribuir la lectura en varias sesiones, subrayar argumentos y recuperar pasajes durante consultas posteriores.",
+      "texto": "Barlin Libros publica en tapa blanda las 416 páginas de Hombres (blancos) cabreados [Edición actualizada]: La masculinidad al final de una era. No aparece Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algoritmos de resistencia (Ensayo) pone los algoritmos en el centro, frente a la masculinidad de Michael Kimmel. Aperturas al pensamiento político posfundacional (fuera de colección) anuncia pensamiento político posfundacional, un marco distinto al de Hombres (blancos) cabreados [Edición actualizada]: La masculinidad al final de una era.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788483813218",
+        "isbn-9788425454059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "286b58db7d426c1d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

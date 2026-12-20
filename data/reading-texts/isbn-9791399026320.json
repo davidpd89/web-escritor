@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791399026320",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los fundamentos jurídicos de la convivencia internacional y la relación entre justicia y paz. Sus 874 páginas encajan menos con quienes buscan una aproximación breve a estas cuestiones.",
+      "texto": "Construyendo un Orden Mundial Justo: Principios del Derecho Internacional y la Promoción de la Paz, la Dignidad Humana y la Justicia (GRANDES PACIFISTAS), de Alfred de Zayas, examina la relación entre el Derecho Internacional y la construcción de un orden mundial basado en la paz y la justicia. Su planteamiento conecta principios jurídicos con la dignidad humana y las cuestiones políticas internacionales.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación rígida a un volumen de 874 páginas. Por su extensión, resulta un formato orientado a la lectura en casa y a la consulta reiterada, con menor comodidad para los desplazamientos diarios.",
+      "texto": "Editorial Dharana publica Construyendo un Orden Mundial Justo: Principios del Derecho Internacional y la Promoción de la Paz, la Dignidad Humana y la Justicia (GRANDES PACIFISTAS) en tapa dura, con 874 páginas en castellano. La edición de Alfred de Zayas corresponde a un volumen extenso sobre Derecho Internacional, paz y justicia, publicado en julio de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Geopolítica, politica exterior, hipocresia y politica internacional: desmentelan el orden y su sistema jurídico internacional, de Ibrahima Traore, comparte con Construyendo un Orden Mundial Justo: Principios del Derecho Internacional y la Promoción de la Paz, la Dignidad Humana y la Justicia (GRANDES PACIFISTAS) el interés por el orden internacional y su dimensión jurídica. La diferencia está en el enfoque anunciado: Ibrahima Traore plantea una crítica del sistema internacional, mientras que Alfred de Zayas centra su propuesta en los principios jurídicos y la promoción de la paz, la dignidad humana y la justicia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388206818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a28e2eec4f633c36",
-  "origen": "chatgpt-web"
+  "fuente_hash": "408f26e614d03809",
+  "origen": "copilot-web"
 }

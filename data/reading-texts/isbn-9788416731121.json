@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las voces de Jano: 17 (Premio Nacional de Poesía Joven Félix Grande), de María Domínguez del Castillo, encaja con quien lee poesía joven en castellano en volúmenes breves. Quien busque una novela no encontrará aquí trama, sino poemas en 50 páginas.",
+      "texto": "Las voces de Jano: 17 (Premio Nacional de Poesía Joven Félix Grande) pertenece a la poesía y está firmado por María Domínguez del Castillo. El título incorpora la referencia a Jano y vincula el libro al Premio Nacional de Poesía Joven Félix Grande, con el número 17.",
       "evidencias": [
         "titulo",
         "autores",
-        "idioma",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato cómodo para sus 50 páginas y para leer poemas sueltos. La edición del Ayuntamiento de San Sebastíán de los Reyes se lleva bien en el bolso.",
+      "texto": "Las voces de Jano: 17 (Premio Nacional de Poesía Joven Félix Grande) tiene 50 páginas en tapa blanda. El Ayuntamiento de San Sebastíán de los Reyes publicó esta edición en castellano el 2021-03-01, identificada con el ISBN 9788416731121.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cenotafios: 16 (Premio Nacional de Poesía Joven Félix Grande) comparte con Las voces de Jano: 17 (Premio Nacional de Poesía Joven Félix Grande) su pertenencia al ámbito del mismo premio de poesía joven. La diferencia aparece en sus referentes: Cenotafios alude a monumentos funerarios, mientras que Las voces de Jano invoca una figura de la mitología romana.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416731107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0072aaed87abdddf",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

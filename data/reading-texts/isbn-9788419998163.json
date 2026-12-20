@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788419998163",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a docentes y profesionales interesados en la enseñanza de la comunicación mediante propuestas didácticas. Su enfoque formativo responde a necesidades relacionadas con el trabajo en el aula, más que a las de quienes buscan una introducción general al mundo de los medios.",
+      "texto": "Elizabeth-Guadalupe Rojas-Estrada, Yamila Machado-Atienza y Cinta Prieto-Medel reúnen en Hackear el aula: Propuestas didácticas para formar comunicadores: 02 (Alfamed Joven) orientaciones aplicadas a la enseñanza. Responde a docentes y formadores interesados en metodologías comunicativas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda comprende 173 páginas en castellano. El formato facilita su traslado entre espacios de trabajo y enseñanza, además de permitir anotaciones y consultas durante la preparación de actividades didácticas.",
+      "texto": "Grupo Comunicar Ediciones ofrece este título únicamente en tapa blanda, con 173 páginas en castellano. El registro de formatos disponibles no contempla edición digital ni cubierta rígida.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra el estigma: Realidades y propuestas socioeducativas: 21 (Guías para la formación), de Álvaro Moraleda Ruano, Diego Galán-Casado, comparte el enfoque socioeducativo aplicado, pero se centra en el estigma en lugar de en la formación de comunicadores. Humanidades digitales y análisis estilístico: 4 (Lingüística y comunicación), de Pablo Ruano, Guadalupe Nieto, se orienta más al análisis textual que a la secuencia didáctica del aula.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427733572",
+        "isbn-9788466939072"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ab07feb77e71a83",
-  "origen": "chatgpt-web"
+  "fuente_hash": "281f78621a6bbffb",
+  "origen": "gemini-web"
 }

@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791388535536",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes de Educación Física que preparan clases para 4.º de ESO y necesitan programación, metodología y situaciones prácticas. No encaja con quien busque ejercicios para practicar por su cuenta sin enfoque docente.",
+      "texto": "4.º de ESO fija el curso al que José Miras Milla dedica programación, metodología y situaciones prácticas de Educación Física. Es una lectura para docentes de esa asignatura y ese nivel.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para llevar las 72 páginas al centro y consultar la programación entre clases. Su extensión breve facilita repasar la metodología y las situaciones prácticas de 4.º de ESO.",
+      "texto": "José Miras Milla edita Enseñar Educación Física en 4.º de ESO: programación, metodología y situaciones prácticas en tapa blanda con Palmito Books. El manual suma 72 páginas en castellano para programación, metodología y situaciones prácticas de 4.º de ESO. No consta otro formato.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Educación Física en Secundaria: planificación curricular y propuestas para el aula comparte asignatura y planificación, pero abarca Secundaria en general. Enseñar Educación Física en 4.º de ESO: programación, metodología y situaciones prácticas se estrecha a 4.º de ESO.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388535642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31d2fa38e7659570",
+  "fuente_hash": "d95427dfa8ab25b4",
   "origen": "meta-web"
 }

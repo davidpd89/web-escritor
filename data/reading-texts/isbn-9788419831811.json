@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La candidata favorita (Romántica), de Isabelle Engel, encaja con quien busca romance en formato novela juvenil. Son 368 páginas en tapa blanda de Fandom Books, historia centrada en el terreno romántico; no encaja con quien evita el romance o busca ensayo.",
+      "texto": "Isabelle Engel firma La candidata favorita (Romántica), una novela de romance vinculada a la novela juvenil en el catálogo de Fandom Books. Sus 368 páginas encajan con lectores habituales de historias románticas contemporáneas dentro de ese arco.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda y Kindle, con 368 páginas. La tapa blanda de Fandom Books sirve para regalo y estantería; el Kindle lleva las 368 páginas en el móvil para leer fuera de casa. Publicación del 2026-10-22.",
+      "texto": "Fandom Books publica esta novela en tapa blanda con 368 páginas y dispone además de edición en Kindle. No aparecen opciones en tapa dura ni en audiolibro en los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con Entre líneas (Romántica), de Mai M. Moreno, comparte la etiqueta romántica del catálogo, pero cada título desarrolla su propio conflicto sentimental. Frente a Altitud: No dejes que el pasado te corte las alas (Romántica), de Ema Dinkel, se mantiene en el mismo registro de romance sin repetir su planteamiento argumental.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419831798",
+        "isbn-9788419831590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "712e3f6dfa72d33f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

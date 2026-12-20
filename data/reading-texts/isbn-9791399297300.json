@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de La condición fotográfica, de Juan Jesús Torres, interesados en arte y diseño en un volumen de 120 páginas. No encaja con quien busca novela o manual práctico extenso, porque el enfoque es ensayístico y la extensión es breve.",
+      "texto": "Juan Jesús Torres plantea en La condición fotográfica una aproximación de ensayo centrada en la fotografía y el arte. Sus 120 páginas ofrecen un desarrollo contenido para quienes buscan reflexión teórica en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La condición fotográfica está en Tapa blanda, con 120 páginas manejables para anotar y consultar imágenes. Ese formato único facilita la lectura en mesa y el préstamo, sin depender de batería o de lector electrónico.",
+      "texto": "Ciento veinte páginas articula la edición de Reference en Tapa blanda, identificada como Tapa blanda · Reference. Es el único formato disponible en el catálogo para esta publicación fechada el 2026-10-25.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Música Sin Músicos: Inteligencia artificial y el futuro del ecosistema creativo, de Jesús Rivas Melchor, comparte el examen crítico de los procesos creativos, aunque desplaza el foco de la fotografía hacia la inteligencia artificial. Respecto a Ciclo de cine Japonés: Otros grandes cineastas, de Jesús Cortés, mantiene el vínculo con el lenguaje visual, pero cambia el eje hacia el cine.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399220629",
+        "isbn-9791399306019"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3816cff9430add4f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

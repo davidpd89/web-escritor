@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que también disfrutan de la ficción vinculada a la historia. Sus 208 páginas se ajustan a quienes prefieren novelas de extensión contenida frente a obras de varios volúmenes.",
+      "texto": "La ficción coral de La trenza (Best Seller | Ficción) encaja con quien busca una lectura breve de 208 páginas vinculada a la narrativa contemporánea. Laetitia Colombani firma esta entrega publicada en castellano por Penguin Bolsillo el 2026-10-08.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo reúne 208 páginas en una edición pensada para transportar. Kindle permite ajustar el tamaño de letra y leer desde dispositivos compatibles. El audiolibro ofrece una alternativa para escuchar la obra durante desplazamientos o tareas cotidianas.",
+      "texto": "Penguin Bolsillo publica La trenza (Best Seller | Ficción) en libro de bolsillo con 208 páginas, además de ofrecer Kindle y audiolibro. El formato impreso mantiene la encuadernación de tapa blanda registrada como Libro de bolsillo · Penguin Bolsillo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El vuelo de la cometa (Best Seller | Ficción), de Laetitia Colombani comparte autora y extensión con La trenza (Best Seller | Ficción). Frente a Casas y tumbas (Best Seller | Ficción), de Bernardo Atxaga, mantiene una relación de catálogo centrada en obras en castellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466380362",
+        "isbn-9788466355605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e7691aeec02a161",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

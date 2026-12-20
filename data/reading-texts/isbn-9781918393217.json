@@ -1,42 +1,53 @@
 {
   "id": "isbn-9781918393217",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a escritores que ya publican libros o desean adquirir conocimientos de marketing editorial para comercializar su obra. Su contenido se ocupa de la promoción y la actividad comercial del autor, por lo que encaja menos con quienes buscan formación en técnicas de escritura literaria.",
+      "texto": "Meses o años publicado en Amazon sin ventas describen al autor al que se dirige Marilena Mocanu. Su diagnóstico señala invisibilidad y falta de sistema, no de talento, y Marketing para Autores propone marketing editorial para vender libros y vivir de la escritura en 21 capítulos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "21 capítulos, de nivel básico a avanzado, organizan la guía de Marilena Mocanu según Bestseller Sin Fronteras. La autora se presenta con 26 libros publicados y más de 23.000 copias vendidas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda, con 378 páginas, permite trabajar sobre el manual mediante anotaciones y marcas en los capítulos relacionados con las necesidades comerciales del escritor. Kindle facilita consultar el contenido desde un móvil o lector electrónico, especialmente cuando se alterna la lectura con el trabajo de promoción de los libros.",
+      "texto": "Bestseller Sin Fronteras publica 378 páginas en tapa blanda y Kindle para Marketing para Autores. Marilena Mocanu organiza 21 capítulos en castellano, legibles en impreso extenso o en digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital la orientación hacia el aprendizaje profesional. La obra de María José Rivas aborda la gestión del talento y la digitalización, mientras que Marilena Mocanu concentra su contenido en la comercialización de libros y la actividad profesional del escritor.",
+      "texto": "Antes de que sean agentes: Un Modelo Operativo Para Los Humanos en la Era de la IA trata equipos e IA. Marilena Mocanu se dirige a autores que publican en Amazon y no venden por falta de sistema.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388334726"
+        "isbn-9788409938698"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e67ebf3febd3fa4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7bc5d35683ede4fd",
+  "origen": "meta-web"
 }

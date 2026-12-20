@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una lectura de autoayuda sobre estrés y felicidad firmada por Jordi Rotllan Torra. No encaja con quien quiere novela o ensayo académico sin pauta práctica, porque la obra se encuadra en Desarrollo personal.",
+      "texto": "Jordi Rotllan Torra titula su libro de desarrollo personal Estrés 0, felicidad 100!, con el 0 y el 100 marcando los dos polos. Editorial Autografía lo publica en 282 páginas, una extensión amplia para ese planteamiento.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda, con 282 páginas que permiten marcar ejercicios. Ese soporte favorece la relectura de capítulos y el préstamo, frente a una lectura rápida en móvil.",
+      "texto": "282 páginas en tapa blanda y en castellano tiene Estrés 0, felicidad 100! en Editorial Autografía, con fecha 2026-11-09. No aparece en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ansiosamente ansiosa, de Laura Trovero, se titula solo desde la ansiedad, repetida en adverbio y adjetivo. Estrés 0, felicidad 100!, de Jordi Rotllan Torra, opone en cambio estrés y felicidad con las cifras 0 y 100.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388470400"
       ]
     }
   ],

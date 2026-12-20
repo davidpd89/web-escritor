@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791399201352",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la relación entre los cuidados y el bienestar emocional y social de las personas. Su enfoque psicológico encaja menos con quienes buscan exclusivamente instrucciones sobre cuidados físicos o tratamientos médicos.",
+      "texto": "Jose Maria Aviles plantea el paso de los cuidados al bienestar socioemocional en 206 páginas. De los cuidados al bienestar socioemocional se sitúa entre psicología y formación aplicada.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 206 páginas en castellano. El soporte físico permite alternar la lectura continuada con consultas puntuales, además de incorporar anotaciones sobre la relación entre los cuidados y el bienestar socioemocional durante actividades de estudio o formación.",
+      "texto": "206 páginas en tapa blanda componen De los cuidados al bienestar socioemocional, de Jose Maria Aviles. Horsori Editorial lo publica en castellano el 21 de diciembre de 2026, entre psicología y manuales y formación. Sin Kindle ni tapa dura disponibles, se adquiere en esa edición impresa de Horsori.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las huellas del apego: Cómo promover el bienestar y la seguridad emocional en la infancia y la adolescencia (Manuales prácticos) comparte el bienestar emocional, acotado a infancia y adolescencia. La ciencia de la felicidad: Descifrando el bienestar subjetivo de México aplicando algoritmos de inteligencia artificial (Plural -México-) lo estudia con algoritmos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370385644",
+        "isbn-9788436851816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a0419b3392037ef",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4657ab43152ace98",
+  "origen": "meta-web"
 }

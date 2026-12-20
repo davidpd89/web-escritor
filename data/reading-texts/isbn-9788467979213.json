@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Who can define popularity 05: Ever after: 5, de Tak Bon, encaja con lectores de Romance y Cómic y novela gráfica que siguen series largas en tapa blanda. El título lo identifica como el n.º 5 y consta de 328 páginas, por lo que quien busca una historia autoconclusiva en un solo volumen encontrará otro tipo de lectura.",
+      "texto": "Who can define popularity 05: Ever after: 5 continúa una propuesta de romance juvenil en formato gráfico, y el título identifica esta entrega como el n.º 5. Tak Bon firma una obra centrada en la narrativa romántica ilustrada, vinculada a la serie Who can define popularity.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Who can define popularity 05: Ever after: 5 solo figura en Tapa blanda, con 328 páginas en edición de Norma Editorial. El acabado blando aligera un tomo de 328 páginas y facilita llevarlo en mano y guardarlo sin aumentar peso.",
+      "texto": "Con 328 páginas, Who can define popularity 05: Ever after: 5 se publica en tapa blanda por Norma Editorial. La edición está en castellano y corresponde a la entrega identificada como el n.º 5 de esta obra de romance juvenil y narrativa gráfica.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
         "edicion",
-        "editorial"
+        "editorial",
+        "idioma",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cherry Blossoms After Winter nº 02: 2 (Manhwa), de Bamwoo, comparte con Who can define popularity 05: Ever after: 5 el romance contado mediante narrativa gráfica y organizado en entregas numeradas. La diferencia está en la serie y su posición: el título de Bamwoo identifica el n.º 2 de Cherry Blossoms After Winter, mientras que Tak Bon firma el n.º 5 de Who can define popularity, subtitulado Ever after.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387779924"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4006e833e7015aef",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

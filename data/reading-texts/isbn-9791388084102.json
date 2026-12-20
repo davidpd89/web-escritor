@@ -1,31 +1,41 @@
 {
   "id": "isbn-9791388084102",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales de derecho y criminología que trabajan con prevención del delito y diseño urbano. No encaja con quien busca novela negra o divulgación ligera; es el número 4 de la Colección Delito, Conducta Criminal y Víctimas.",
+      "texto": "Criminología ambiental y Diseño Urbano forman el subtítulo de Geografía del crimen, firmado entre otros por Marta Aguilar Cárceles y Juan Enrique Soto Castro. Colección Delito, Conducta Criminal y Víctimas lo sitúa en ese ámbito en 340 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, con 340 páginas, de J.m. Bosch Editor, en castellano. Al ser una obra colectiva de once autores sobre Geografía del crimen: Criminología ambiental y Diseño Urbano, la rústica permite subrayar esquemas y llevarla a clase. La edición en tapa blanda ocupa menos que una tapa dura y se abre bien para trabajo en grupo.",
+      "texto": "J.m. Bosch Editor ofrece tapa blanda y Kindle para Geografía del crimen: Criminología ambiental y Diseño Urbano: 4 (Colección Delito, Conducta Criminal y Víctimas). El impreso citado tiene 340 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
         "titulo",
-        "autores",
-        "idioma"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corrupción, delincuencia socioeconómica, criminalidad organizada y delación (monografico) comparte el campo de la delincuencia con Geografía del crimen. Pensar como máquina, sentir como humano: Un diálogo entre inteligencias artificiales sobre la conciencia, la libertad y el misterio de lo humano, de Juan Enrique Soto Castro y Miguel Ángel Cortés Ruberte, cambia el crimen por las inteligencias artificiales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388409189",
+        "isbn-9791370115999"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa8b7db4d4b15269",
+  "fuente_hash": "d229953dca5958ce",
   "origen": "meta-web"
 }

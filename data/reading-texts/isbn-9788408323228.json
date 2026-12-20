@@ -4,19 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de romance que ya siguen a Tabea Bach y aceptan entrar en una serie empezada. El título lo identifica como el n.º 2; quien busque una novela independiente o de otro género encontrará aquí un encaje menor.",
+      "texto": "Un éxito a fuego lento se identifica en el título como el n.º 2 de La flor de la sal, de Tabea Bach. Quien ya leyó el volumen inicial sigue aquí la serie en una novela de 408 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda y suma 408 páginas. Resulta práctico para leer a diario y transportarlo, mientras que para una estantería de serie conviene protegerlo del desgaste en los bordes.",
+      "texto": "Editorial Planeta presenta este segundo volumen en tapa blanda, con 408 páginas. No aparece Kindle entre los formatos disponibles para esta entrega.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La flor de la sal. El sabor de un nuevo comienzo: 1 es el inicio de la misma serie de Tabea Bach. Un éxito a fuego lento se diferencia por su lugar posterior y por desplazar el foco del nuevo comienzo al éxito a fuego lento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408306207"
       ]
     }
   ],

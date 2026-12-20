@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de manhwa que buscan fantasía y aventuras en 280 páginas. El título lo identifica como el n.º 02, así que no es el punto de entrada para quien empiece la serie.",
+      "texto": "El título lo identifica como el n.º 02 de The World After the Fall (Manhwa). Quien siga esa serie juvenil de cómic y novela gráfica en orden tiene aquí la segunda entrega señalada en portada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The World After the Fall nº 02: 2 (Manhwa) solo está en tapa blanda, en la edición en castellano de Planeta Cómic. Sus 280 páginas en papel permiten hojear hacia atrás para revisar una escena de fantasía o aventuras sin depender de una pantalla. Esa cubierta blanda también hace el tomo más fácil de llevar en la mochila que un volumen rígido, aunque se dobla con más facilidad al guardarlo entre otros libros.",
+      "texto": "280 páginas en castellano tiene la entrega nº 02: 2 (Manhwa) en la edición en tapa blanda de Planeta Cómic, con ISBN 9791387919191. Su publicación editorial es de 1 de abril de 2026 y no consta Kindle entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo",
+        "formato_edicion",
+        "editorial",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lector omnisciente nº 05: 5 (Manhwa), de Sleepy-C, comparte la etiqueta Manhwa y una numeración de serie. The World After the Fall nº 02: 2 (Manhwa) pertenece a otra serie, con el mundo tras la caída como reclamo del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388100024"
       ]
     }
   ],

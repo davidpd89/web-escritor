@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el Camino de Santiago desde el arte. No encaja con quien busque una guía breve para caminar la ruta, porque son 808 páginas centradas en el arte.",
+      "texto": "El camino de Santiago por amor al arte (Fuera de Colección), de Enrique Agudo Mora, relaciona el Camino de Santiago con el patrimonio artístico. Su enfoque combina historia y arte a partir de un itinerario geográfico y cultural concreto. La obra se sitúa en el estudio artístico de ese recorrido.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege sus 808 páginas y se consulta como libro de referencia. Conviene tenerlo en casa para leerlo por tramos y volver a sus páginas.",
+      "texto": "PPC Editorial publica El camino de Santiago por amor al arte (Fuera de Colección) en tapa dura, con 808 páginas. La edición en castellano de Enrique Agudo Mora lleva el ISBN 9788428843652. El volumen pertenece a Fuera de Colección y presenta una extensión considerable para su temática artística e histórica.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Imaginario De La Aljafería En Il Trobatore, de Marta Vela, comparte con El camino de Santiago por amor al arte (Fuera de Colección) el interés por relacionar espacios históricos y manifestaciones artísticas. La diferencia está en el objeto: Marta Vela estudia la Aljafería en relación con Il Trobatore, mientras que Enrique Agudo Mora toma el Camino de Santiago como referencia de su aproximación al arte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419766991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4b648bbb13380087",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

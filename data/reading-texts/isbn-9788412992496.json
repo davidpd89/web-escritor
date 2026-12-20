@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Historia que disfrutan del cómic y la novela gráfica en formato corto, que es donde sitúa Geografía e historieta de Juaco Vizuete y Fran Toro sus 96 páginas. No encaja con quien quiere ensayo histórico extenso sin imágenes, porque la edición de Grafito Editorial en tapa blanda es historieta.",
+      "texto": "Geografía e historieta reúne a Juaco Vizuete y Fran Toro en Grafito Editorial. Sus 96 páginas cruzan territorio e historieta, entre historia y cómic. Quien quiere ese cruce concreto, y no una aventura gráfica al uso, tiene aquí el planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Geografía e historieta está en Tapa blanda según los formatos disponibles, con 96 páginas de Grafito Editorial que se abren bien para viñetas y mapas. Al ser solo Tapa blanda, no hay versión en tapa dura ni lectura en Kindle listada para este título.",
+      "texto": "96 páginas en tapa blanda componen el volumen de Grafito Editorial de Juaco Vizuete y Fran Toro. Geografía e historieta no figura en Kindle ni en audiolibro. La vía recogida es ese impreso en tapa blanda.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gorazde (Novela gráfica), de Joe Sacco, nombra Gorazde como lugar concreto desde el título. Geografía e historieta, de Juaco Vizuete y Fran Toro, plantea en cambio la relación entre geografía e historieta en general. Uno se ancla en un topónimo; el otro, en dos disciplinas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410492783"
       ]
     }
   ],

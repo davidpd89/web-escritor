@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca La Odisea, de Homer, en una edición en castellano de 386 páginas. No encaja con quien prefiera narrativa reciente o una lectura corta, por su extensión y su carácter clásico.",
+      "texto": "Homer aparece como autor de La Odisea en la edición de Pages Planet Publishing, fechada el 2024-08-20. El volumen en castellano suma 386 páginas. Esa presentación concreta se distingue de estuches o ediciones portátiles que aparecen entre sus libros afines.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La Odisea, de Homer, se lee como volumen físico de 386 páginas, cómodo para subrayar y retomar capítulos en casa. En Kindle pesa menos en viajes y permite llevarlo en el móvil, aunque se pierde el gesto de marcar el papel.",
+      "texto": "Pages Planet Publishing ofrece tapa blanda y Kindle para La Odisea, de Homer. La presentación impresa en castellano reúne 386 páginas y data del 2024-08-20. No consta tapa dura ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "titulo",
         "autores",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ODISEA Liberada (edición portátil) se anuncia como edición portátil y atribuye la obra a Homero. Estuche Ilíada & Odisea. Edición limitada con cantos decorados reúne Ilíada y Odisea en un estuche, frente a este volumen solo de La Odisea.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410323995",
+        "isbn-9788408322610"
       ]
     }
   ],

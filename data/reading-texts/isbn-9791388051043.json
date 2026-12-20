@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren acercarse a El jugador, de Fiodor Mijaïlovich Dostoevskiï, a través de una edición ilustrada en castellano. Quien busque el texto clásico sin imágenes o una novela contemporánea puede no encontrar aquí lo que espera.",
+      "texto": "El jugador, de Fiodor Mijaïlovich Dostoevskiï, se presenta en SEXTO PISO ILUSTRADO con 232 páginas. Quien busque esa obra en edición ilustrada tiene aquí una presentación más extensa que un volumen breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "idioma",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, un formato ligero para leer sus 232 páginas y apreciar las ilustraciones. Esa extensión permite terminarlo en pocas sesiones sin que el volumen resulte pesado.",
+      "texto": "232 páginas en tapa blanda de Ilustrados presentan El jugador (SEXTO PISO ILUSTRADO), de Fiodor Mijaïlovich Dostoevskiï, en castellano. Los formatos disponibles solo recogen Tapa blanda, sin Kindle ni audiolibro, por lo que las ilustraciones anunciadas en SEXTO PISO ILUSTRADO se leen en el volumen impreso. Tiene ISBN 9791388051043 y fecha editorial de 2026-05-25.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Noches Blancas (Clásicos ilustrados), de Fiodor Mijaïlovich Dostoevskiï, comparte autor y carácter ilustrado con El jugador. La diferencia está en el título y la colección: Clásicos ilustrados frente a SEXTO PISO ILUSTRADO.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387752552"
       ]
     }
   ],

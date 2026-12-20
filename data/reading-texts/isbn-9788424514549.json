@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788424514549",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quienes buscan manuales y formación vinculados a arte y diseño y práctica escénica; no encaja con quien prefiera narrativa de evasión o lectura infantil. Carlos Ansótegui firma esta obra de 214 páginas.",
+      "texto": "Carlos Ansótegui plantea un manual de narración oral escénica, con el subtítulo Nadie puede decir lo que haría el océano. Interesa a quien estudia o practica narración oral en escena, en 214 páginas de formación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda, resulta práctico para llevar a ensayos o clases y anotar referencias. Sus 214 páginas en castellano ofrecen una extensión manejable para trabajo continuo.",
+      "texto": "Carlos Ansótegui publica su manual de narración oral escénica en tapa blanda de Arte / Teoría Teatral, en castellano. Reúne 214 páginas, con fecha 2026-10-21, y no consta en Kindle ni en audiolibro.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo se pone en pie una obra de teatro: Manual para ayudantes de dirección (Teatro y artes escénicas) también es un manual teatral, pero orientado a ayudantes de dirección. Manual de narración oral escénica: Nadie puede decir lo que haría el océano: 247 se centra, en cambio, en contar oralmente en escena.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788437650081"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ca700d112f39b94",
-  "origen": "gemini-web"
+  "fuente_hash": "efd93974938eb41e",
+  "origen": "meta-web"
 }

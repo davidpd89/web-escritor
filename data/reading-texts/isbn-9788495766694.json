@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca una lectura muy corta en castellano, de 20 páginas, firmada por Elena Casero Viana. Encaja con lectores de narrativa contemporánea que quieren una pieza breve de la Colección Literatura Breve. No encaja con quien busca novela larga o ensayo.",
+      "texto": "Elena Casero Viana publica Los niños feos en Colección Literatura Breve/ Col·lecció Literatura Breu. Quien busca narrativa contemporánea muy breve tiene 20 páginas en este cuaderno.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda, con 20 páginas editadas por Ajuntament de Mislata. Ese formato de folleto se guarda fácil y sirve como lectura de trayecto. No hay otras opciones listadas para este título.",
+      "texto": "20 páginas en tapa blanda forman Los niños feos, de Elena Casero Viana. Ajuntament de Mislata lo edita en castellano el 2027-01-08 dentro de Colección Literatura Breve/ Col·lecció Literatura Breu. El título lo identifica como el n.º 106, una pieza de narrativa contemporánea muy breve.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Breve tratado de elefantes raros, de Claudio Fabián Pérez Míguez, comparte la idea de brevedad en el título. Los niños feos se distingue por Elena Casero Viana y por ser el n.º 106 de Colección Literatura Breve/ Col·lecció Literatura Breu.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399298536"
       ]
     }
   ],

@@ -1,30 +1,49 @@
 {
   "id": "isbn-9791388200724",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que siguen Obra musical eme moragues: Vol. Xxviii + gigantes del jazz - III de Eme Moragues y quieren una entrega sobre gigantes del jazz dentro de Arte y diseño. Con 91 páginas no es un tratado general, sino un volumen específico de la serie.",
+      "texto": "Vol. Xxviii + gigantes del jazz - III interesa a quien sigue gigantes del jazz en Obra musical eme moragues y busca su tercera entrega. Eme Moragues la publica en castellano con fecha editorial 2026-10-01.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 91 páginas ofrecen un manejo cómodo para consulta y lectura en mesa. Al publicarlo El Séptimo Cielo solo en este formato, mantiene coherencia visual con el resto de la obra de Eme Moragues en la estantería.",
+      "texto": "91 páginas suma el Vol. Xxviii en tapa blanda de El Séptimo Cielo, con ISBN 9791388200724 y edición en castellano. gigantes del jazz - III aparece solo en esa tapa blanda dentro de sus formatos. Eme Moragues lo fecha editorialmente el 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "autores"
+        "isbn13",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical eme moragues: Vol. Xxvii + gigantes del jazz - II precede a esta entrega. Obra musical eme moragues: Vol. XXVI + gigantes del jazz - I inicia la línea de gigantes del jazz.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388200700",
+        "isbn-9791388200717",
+        "isbn-9791388200526",
+        "isbn-9791388200458",
+        "isbn-9791388200465"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc458e2770465a91",
+  "fuente_hash": "97757f522db44bd6",
   "origen": "meta-web"
 }

@@ -1,32 +1,49 @@
 {
   "id": "isbn-9786073879293",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kpop Demon Hunters. El Arte de la Película / The Art of Kpop Demon Hunters se orienta a quienes se interesan por el arte y el diseño relacionados con Kpop Demon Hunters. El volumen de Jessica Yoon tiene 160 páginas y responde a una búsqueda distinta de la de quienes quieren leer una novela fantástica o seguir una trama original.",
+      "texto": "Arte y diseño centrado en el apartado visual de Kpop Demon Hunters. El Arte de la Película / The Art of Kpop Demon Hunters, firmado por Jessica Yoon. Sus 160 páginas atienden a quien busca materiales ligados a la producción de la película.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kpop Demon Hunters. El Arte de la Película / The Art of Kpop Demon Hunters se presenta en tapa dura, con 160 páginas en castellano. La encuadernación rígida resulta apropiada para conservar un libro de arte y diseño en una estantería o regalarlo como volumen físico; la edición pertenece a Montena.",
+      "texto": "Ciento sesenta páginas en tapa dura sostienen la edición de Montena para Kpop Demon Hunters. El Arte de la Película / The Art of Kpop Demon Hunters, de Jessica Yoon en castellano. Con publicación editorial prevista para 2027-03-23, es la única presentación registrada.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "categorias",
-        "editorial"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jessica Yoon comparte universo con Kpop Demon Hunters. Fan Book Oficial, aunque allí prima el enfoque de seguidor frente al recorrido visual de esta obra. Con Arte en 15 minutos. Dibujo y color: Aprende a dibujar, colorear y sombrear en seis pasos o menos, de Jessica Smith, el contraste está en el tutorial práctico frente al repaso de la película.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073882996",
+        "isbn-9791388222283",
+        "isbn-9788425236242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0d31a46c8988403",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3f9669a140519895",
+  "origen": "gemini-web"
 }

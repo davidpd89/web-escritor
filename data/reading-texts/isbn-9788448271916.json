@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El narciso en su opinión encaja con lectores interesados en la literatura dramática y en la obra de Guillén de Castro. Su naturaleza teatral lo distingue de las lecturas destinadas a quienes prefieren la narración en prosa.",
+      "texto": "Guillén de Castro es el autor de El narciso en su opinión, una pieza teatral cuyo título ya anuncia el narcisismo del personaje central. Interesa a quien lea teatro clásico español atendiendo a ese rasgo como conflicto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,29 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 128 páginas en un volumen de extensión reducida. Este formato facilita el transporte y permite realizar anotaciones durante la lectura o el estudio de la obra teatral.",
+      "texto": "Generalitat Valenciana edita El narciso en su opinión en tapa blanda, con 128 páginas. Es el único formato disponible en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El narciso en su opinión comparte con 1936: 278 (Teatro) su pertenencia a la literatura dramática. Se diferencian en la autoría: Guillén de Castro firma individualmente su obra, mientras que el otro título reúne a varios dramaturgos.",
+      "texto": "Los días lentos: 36 (Textos en escena) pertenece a Textos en escena, mientras El narciso en su opinión llega de Guillén de Castro. Se parecen como textos para escena, pero uno se ordena en una colección numerada y el otro se identifica por su autor clásico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410060739"
+        "isbn-9788448272036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "808bde8f08caaae9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

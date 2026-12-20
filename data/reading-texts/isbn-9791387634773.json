@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la arquitectura, la historia y el estudio de las canteras. Su objeto de estudio concreto lo distingue de los libros que ofrecen una introducción general al diseño arquitectónico o a la historia del arte.",
+      "texto": "Las canteras de igueldo (Arquitectura), de Óscar Cruz García, pone el foco en unas canteras concretas. Su interés está en la relación entre ese lugar y la arquitectura, dentro de arte y diseño.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece un volumen de 132 páginas dedicado a las canteras desde el ámbito arquitectónico. Su extensión permite utilizarlo como lectura temática independiente o incorporarlo a una colección de consulta sobre arquitectura.",
+      "texto": "132 páginas en tapa blanda reúnen Las canteras de igueldo (Arquitectura), de Óscar Cruz García, en Ediciones Asimetricas,s.l y en castellano, con fecha 2026-11-30. Es un volumen breve en papel para un tema acotado: unas canteras vinculadas a la arquitectura.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia nocturna de la arquitectura amplía la mirada a la arquitectura en clave nocturna, mientras Las canteras de igueldo (Arquitectura) se concentra en unas canteras. La arquería de nuevos ministerios: Cuarenta años de exposiciones y arquitectura. 1973-2023, en cambio, se centra en exposiciones durante 1973-2023.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387634711",
+        "isbn-9791387634872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f5362366677d360",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

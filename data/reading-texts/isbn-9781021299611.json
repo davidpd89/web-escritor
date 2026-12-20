@@ -4,20 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Diamantes De La Corona: Zarzuela En Tres Actos Y En Verso, de Francisco Asenjo Barbieri, encaja con lectores adultos interesados en el teatro y en la zarzuela escrita en verso. No encaja con quien busque novela o ensayo, porque es una obra en tres actos pensada para la escena.",
+      "texto": "Tres actos y verso definen esta zarzuela de Francisco Asenjo Barbieri sobre los diamantes de la corona. Quien lee teatro cantado encuentra aquí esa estructura anunciada en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato ligero para sus 94 páginas y cómodo para seguir el texto en verso durante la lectura o el ensayo. Esa edición de Legare Street Press se lleva bien en la bolsa y se consulta con facilidad.",
+      "texto": "94 páginas reúne la zarzuela en tapa blanda de Legare Street Press. El texto en verso se ofrece en castellano en un solo formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Cura de Aldea: Drama en Tres Actos en Verso comparte los tres actos en verso. Cambia el género anunciado: drama frente a zarzuela, y un cura de aldea frente a los diamantes de la corona.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021222329"
       ]
     }
   ],

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de salud en castellano sobre microbiota escrito por Andrea Aldana. No encaja con quien espera recetario de desayunos o plan de ejercicios para vientre, ni con quien evita lecturas de 216 páginas sobre bienestar.",
+      "texto": "Andrea Aldana aborda la microbiota en Hackea tu microbiota / Hack Your Microbiome a lo largo de 216 páginas bajo el sello de Penguin Random House Grupo Editorial. Encaja con quien busque un título bilingüe en el título sobre salud y bienestar en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 216 páginas que permiten subrayar y volver atrás sin peso. Al haber un único soporte entre los formatos disponibles, la decisión queda en si conviene esa encuadernación ligera para consulta.",
+      "texto": "La ficha registra únicamente Tapa blanda para Hackea tu microbiota / Hack Your Microbiome, en la edición Tapa blanda · Penguin Random House Grupo Editorial. Reúne 216 páginas publicadas el 2026-10-20.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Aliméntate según tus genes / Eat According to Your Genes, de Alejandra Ponce coincide en el doble título en español e inglés, aunque cambia la microbiota por la genética. Frente a Comer para adelgazar / Eat to Beat Your Diet: Burn Fat, Heal Your Metabolism, and Live Longer, de Dr William W Li, se distingue por no centrarse en el adelgazamiento ni en la firma de William W Li",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073872935",
+        "isbn-9786073869416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8ee1ad58861d9e81",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

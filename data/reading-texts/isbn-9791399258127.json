@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que sienten un vacío persistente pese a haber hecho terapias y talleres y quieren explorar la hipótesis del gemelo perdido. No encaja con quien busque un relato de maternidad o una guía general de autoayuda sin ese enfoque prenatal.",
+      "texto": "Alfred R. Austermann y Bettina Austermann plantean la hipótesis del gemelo perdido en el útero para explicar sensaciones de vacío o culpa tras terapias previas. Resulta pertinente para lectores interesados en constelaciones sistémicas y trauma gestacional.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 320 páginas para leer con calma y subrayar los pasajes sobre culpa, nostalgia y búsqueda de felicidad. Al no ofrecerse en otros formatos, la elección se reduce a esa edición impresa para la lectura pausada en casa.",
+      "texto": "Trescientas veinte páginas reúne la edición de Natural Ediciones en tapa blanda, sin alternativas de tapa dura ni electrónicas en el catálogo. El volumen fechado el 2026-11-09 mantiene esa extensión íntegra en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las últimas enseñanzas de Hellinger. se acerca por su vínculo con el trabajo sistémico, aunque adopta el formato de testimonio final de Bert Hellinger. Respecto a Terapia para llevar (edición limitada): 100 herramientas psicológicas para llevar mejor tu día a día (Best Seller | No Ficción), este libro concentra su tesis en un único fenómeno prenatal.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388248030",
+        "isbn-9788413149370"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "70007025e2f66084",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

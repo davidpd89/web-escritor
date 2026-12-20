@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El teatro y la resistencia son los dos ejes anunciados en Una historia de teatro y resistencia (Biografías y memorias), de Cristina Rota. Sus 304 páginas se orientan a lectores adultos interesados en las experiencias personales vinculadas al ámbito artístico; no es una obra teatral concebida para su representación.",
+      "texto": "Una historia de teatro y resistencia lleva a Cristina Rota a biografías y memorias, con arte y diseño como segunda clasificación. Teatro y resistencia quedan unidos en el propio título, no como temas separados. Sus 304 páginas recogen ese recorrido personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grijalbo edita Una historia de teatro y resistencia (Biografías y memorias) en tapa blanda, con 304 páginas en castellano. Este formato permite llevar el volumen para leerlo fuera de casa y conservarlo como libro físico sobre teatro y experiencias personales. La encuadernación flexible resulta menos rígida que una tapa dura.",
+      "texto": "304 páginas alcanza Una historia de teatro y resistencia (Biografías y memorias), de Cristina Rota, en la tapa blanda en castellano de Grijalbo fechada el 2026-05-07. El ISBN 9788425372261 identifica esa edición, que también está en Kindle. No consta audiolibro, por lo que la alternativa al impreso es solo la lectura digital.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo cambiar tu vida con Sorolla (Ensayo), de César Suárez, también parte de una figura artística. Cristina Rota habla de teatro y resistencia desde su historia; el otro título se organiza alrededor de Sorolla.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426418005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2565da8c614004aa",
-  "origen": "copilot-web"
+  "fuente_hash": "e8b713c001719630",
+  "origen": "meta-web"
 }

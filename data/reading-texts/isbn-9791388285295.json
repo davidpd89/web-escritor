@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que disfrutan de la poesía breve y de los textos que se leen en poco tiempo. No encaja con quien busque una novela larga, porque este libro de Isabel Alcaide Gómez tiene 66 páginas y la editorial lo incluye en poesía.",
+      "texto": "Isabel Alcaide Gómez reúne en La Bandolera y la Impostora: 363 (ITES) una propuesta clasificada en poesía y novela juvenil. La referencia 363 y la colección ITES forman parte de su identificación editorial.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 66 páginas en el bolso o la mochila. Esa brevedad lo hace cómodo para leerlo en una sentada y volver a algunos poemas después.",
+      "texto": "Poesía y novela juvenil son las etiquetas editoriales del tomo breve de Isabel Alcaide Gómez, de 66 páginas en tapa blanda. Olé Libros lo fecha el 2026-06-10 y lo identifica con el ISBN 9791388285295, en castellano. La referencia 363 (ITES) del título no tiene equivalente en Kindle ni audiolibro.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A solo un paso: 108 (Los Versos de Cordelia), de José María RosalVelázquez-Gaztelu, comparte con La Bandolera y la Impostora: 363 (ITES) la numeración en el título. Difieren en la colección citada, Los Versos de Cordelia frente a ITES.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387599454"
       ]
     }
   ],

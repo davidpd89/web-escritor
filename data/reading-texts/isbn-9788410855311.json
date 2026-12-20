@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788410855311",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trata y explotación de personas, con protección y reparación de víctimas, centran 240 páginas de Montserrat de Hoyos Sancho. Quien busque derecho penal general encontrará un problema delimitado y su respuesta jurídica.",
+      "texto": "Montserrat de Hoyos Sancho pone el foco en trata y explotación de personas, protección y reparación de las víctimas. Sus 240 páginas en Aranzadi sirven a quien trabaja la eficacia en esa lucha.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "240 páginas en tapa blanda se manejan bien para estudio y anotación. Aranzadi recoge Reforzar la eficacia en la lucha contra la trata y explotación de personas, en la protección y reparación de las víctimas en ese formato.",
+      "texto": "240 páginas en tapa blanda forman la edición de Aranzadi de Montserrat de Hoyos Sancho. No hay otros formatos disponibles para este estudio sobre víctimas.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "autores",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blockchain: un desafío legal (Monografía), de Ana Isabel Quiroz Ruiz, trata cadenas de bloques y contratos inteligentes. El volumen de Montserrat de Hoyos Sancho se diferencia por centrarse en trata, explotación y reparación de víctimas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370610265"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "574f7ec69b5a645b",
+  "fuente_hash": "3f63d6046d422892",
   "origen": "meta-web"
 }

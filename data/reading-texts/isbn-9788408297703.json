@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras y lectores adultos de romance de Megan Maxwell que asumen una novela larga de 496 páginas. No es para quien busque una historia breve o un género distinto al romance.",
+      "texto": "¿Tú lo harías? (Biblioteca Megan Maxwell) convierte una pregunta directa en título de la novela romántica de Megan Maxwell. Son 496 páginas en libro de bolsillo de Booket.",
       "evidencias": [
+        "titulo",
         "categorias",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, en libro de bolsillo, sus 496 páginas se llevan mejor fuera de casa. En Kindle se evita el grosor y se lee en el móvil o en lector electrónico.",
+      "texto": "Booket registra tapa blanda y Kindle para ¿Tú lo harías? (Biblioteca Megan Maxwell), con 496 páginas en bolsillo. No consta audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
         "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nuestro largo adiós (Biblioteca Megan Maxwell) comparte autora, colección y extensión de bolsillo en Booket. La diferencia está en el planteamiento del título: pregunta aquí, adiós largo allí.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408323297"
       ]
     }
   ],

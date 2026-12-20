@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adversis encaja con lectores que disfrutan de la fantasía combinada con aventuras y prefieren dedicar tiempo a una obra extensa. Sus 438 páginas responden menos a las preferencias de quienes buscan relatos breves o lecturas centradas en acontecimientos reales.",
+      "texto": "Adversis, obra de Jorge López Algarra, se presenta como una propuesta de fantasía y aventuras en castellano. El volumen reúne 438 páginas publicadas el 2026-10-26 bajo el sello Jorge López Algarra. Quienes buscan relatos extensos dentro de ese registro encuentran aquí una extensión considerable frente a entregas breves.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para conservar o regalar Adversis, la tapa dura ofrece una cubierta resistente. La tapa blanda reduce el peso añadido por la encuadernación de sus 438 páginas, mientras que Kindle permite llevar la obra en un dispositivo electrónico y adaptar el tamaño del texto.",
+      "texto": "Tapa dura, tapa blanda y Kindle conviven en el catálogo para Adversis, con la edición principal en Tapa dura · Jorge López Algarra. Sus 438 páginas en castellano permiten comparar el volumen físico de referencia con la alternativa de cubierta flexible o la versión digital.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "GUARDIANES SENDAI: Y la Puerta del Sol, de Oscar López comparte el terreno de la aventura fantástica, aunque en una entrega de serie con título propio frente a la extensión de 438 páginas de Adversis. La canción del hijo de la lluvia, de Jorge Rivadulla ofrece otra aproximación cercana en el catálogo de Jorge López Algarra sin coincidir en autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409947201",
+        "isbn-9791399114195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a744642134c4e945",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

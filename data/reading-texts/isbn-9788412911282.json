@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mente indomita encaja con lectores interesados en el ensayo vinculado al arte y la cultura. Su orientación editorial se aleja de las lecturas destinadas específicamente al aprendizaje infantil o de los manuales de ejercicios de desarrollo personal.",
+      "texto": "Angel Sala y Jordi Sanchez-Navarro firman juntos La mente indomita, catalogada en ensayo y en arte y diseño. Hermenaute la publica en castellano con 210 páginas. Esa doble autoría y esa adscripción artística definen su lector antes que cualquier trama.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 210 páginas se presentan en una edición en tapa blanda y en castellano. El soporte físico permite alternar la lectura continuada con la consulta de fragmentos señalados mediante anotaciones o marcadores.",
+      "texto": "Hermenaute presenta las 210 páginas de Angel Sala y Jordi Sanchez-Navarro en tapa blanda y en castellano. La fecha editorial es 2026-10-28. No constan tapa dura, Kindle ni audiolibro para La mente indomita.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Miradas desde el margen: Disidencias culturales en prácticas performáticas contemporáneas también se sitúa en el ensayo cultural contemporáneo. Su objeto son las prácticas performáticas, mientras La mente indomita queda catalogada junto al arte y el diseño.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781257861026"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6c622b71b405f279",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

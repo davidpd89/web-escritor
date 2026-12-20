@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de autoayuda que quieran trabajar el interior y el plano original en un texto corto de 94 páginas. No encaja con quien busque novela o análisis histórico, porque Trasciende: Gobierna tu interior.Activa tu plano original de Yurayny Suarez se incluye en autoayuda.",
+      "texto": "Quienes buscan un planteamiento breve de desarrollo personal centrado en el autoconocimiento tienen en Trasciende: Gobierna tu interior.Activa tu plano original una obra de Yurayny Suarez. Su extensión de 94 páginas en castellano encaja con lecturas concisas de autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 94 páginas de Trasciende: Gobierna tu interior.Activa tu plano original se subrayan y prestan con facilidad. En Kindle se lleva entero en el móvil para repasar ejercicios breves sin cargar libro.",
+      "texto": "Tapa blanda y Kindle figuran entre los formatos disponibles para esta edición de Yurayny Maria Suarez Oliveros, publicada el 29 de noviembre de 2026. La versión impresa reúne 94 páginas en castellano.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a El Plan B Interior: Cómo soltar el perfeccionismo, reducir la necesidad de control y desarrollar una mente más flexible, de Marian Cuesta Fernández, se sitúa en el trabajo interior del catálogo. Se separa de Almas cristalinas: 01 (Autoayuda), de María Colás, por no presentar una numeración de serie en su título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409909001",
+        "isbn-9791370631178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1a6e6ec953c745e0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

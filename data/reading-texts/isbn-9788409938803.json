@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una novela donde se cruzan romance y misterio, firmada por Bea Escribá. No encaja con quien quiere solo una historia de amor sin intriga, ni con quien prefiere un thriller sin componente romántico.",
+      "texto": "Bea Escribá firma Naufragio, clasificado a la vez en romance y en misterio y thriller. El volumen suma 337 páginas y se publicó el 12 de diciembre de 2026, con el naufragio como única palabra del título y sin protagonistas nombrados en él. Esa doble clasificación lo separa de una novela solo romántica o solo de misterio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 337 páginas en un volumen manejable para leer de forma seguida. Es la única opción disponible, sin alternativa en pantalla ni en audio para esta edición.",
+      "texto": "Naufragio se publica en tapa blanda bajo el nombre de Bea Escribá como editorial. La edición en castellano suma 337 páginas y está fechada el 12 de diciembre de 2026. No consta versión en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando nadie decide: 2 (Saga en las sombras) anuncia un segundo volumen de saga, mientras Naufragio no muestra numeración. Hilo Rojo (Secretos Ocultos) pone los secretos en el subtítulo, frente al naufragio de este título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409960958",
+        "isbn-9788409939725"
       ]
     }
   ],

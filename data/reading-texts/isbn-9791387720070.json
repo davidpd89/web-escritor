@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de 238 páginas de Luis David García Quesada. Quien prefiera poesía, ensayo o literatura infantil quedará fuera de su planteamiento.",
+      "texto": "Luis David García Quesada titula Un verano como aquel una obra de narrativa contemporánea publicada por Platero Editorial el 13 de junio de 2025. El verano señalado como aquel sugiere un tiempo concreto recordado. Tiene 238 páginas en castellano.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para Un verano como aquel, con 238 páginas en edición de Platero Editorial. Al ser un ejemplar físico único, sirve para leer en papel, prestar después y guardar sin depender de una aplicación. No consta opción en Kindle, así que la decisión es leerlo en papel o buscar otro título si se necesita pantalla.",
+      "texto": "Con fecha 13 de junio de 2025, Platero Editorial registra tapa blanda como única presentación. El volumen suma 238 páginas en castellano. No figura Kindle para Un verano como aquel.",
       "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El verano eterno (Narrativa), de Franziska Gänsler, también pone un verano en el título. Un verano como aquel, de Luis David García Quesada, lo formula como recuerdo de un verano concreto.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387605032"
       ]
     }
   ],

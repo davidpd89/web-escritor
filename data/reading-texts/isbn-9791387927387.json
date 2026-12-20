@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de cómic y novela gráfica que busquen Misterio y thriller en formato de novela gráfica. Encarna viva (Sillón Orejero), de Javi de Castro, se presenta en 208 páginas con foco en cómic. No encaja con quien busca novela solo en texto o ensayo sobre el género.",
+      "texto": "Encarna viva (Sillón Orejero), de Javi de Castro, combina el formato de cómic con su clasificación temática de misterio y thriller. Se orienta a lectores adultos interesados en la intriga desarrollada mediante narración gráfica, dentro de la colección Sillón Orejero.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es Tapa dura con 208 páginas, en Astiberri Ediciones y dentro de Sillón Orejero. Para Encarna viva (Sillón Orejero), de Javi de Castro, el cartón protege el dibujo y aguanta mejor el préstamo y la relectura en estantería. Con ese paginado sigue siendo manejable para lectura continuada sin irse a un integral muy pesado.",
+      "texto": "Las 208 páginas de Encarna viva (Sillón Orejero) se presentan en tapa dura. Astiberri Ediciones publica este volumen en castellano, identificado con el ISBN 9791387927387, dentro de la colección Sillón Orejero.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cenizas. Edición ampliada (Sillón Orejero) comparte con Encarna viva (Sillón Orejero) su pertenencia a la colección Sillón Orejero y el formato de narración gráfica. La obra de Álvaro Ortiz se identifica como una edición ampliada de Cenizas, mientras que la de Javi de Castro se vincula al misterio y al thriller.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418909955"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c5b3b1765fcf1019",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

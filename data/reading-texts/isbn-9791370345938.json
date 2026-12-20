@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que empiezan con astronomía y prefieren un libro corto; Susaeta - La astronomía (Explora) de Jorge Montoro tiene 48 páginas y se ubica en Infantil y juvenil y Divulgación científica. No encaja con quien busque un tratado extenso para adultos, porque su extensión y su edición en tapa dura apuntan a consulta inicial.",
+      "texto": "Jorge Montoro presenta la astronomía en la colección Explora, con 48 páginas para público infantil. Es una introducción breve a la astronomía, no un manual extenso de la materia.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, Susaeta - La astronomía (Explora) de Jorge Montoro mantiene sus 48 páginas a salvo del uso repetido y facilita abrirlo sobre mesa para mirar ilustraciones. No existe en Kindle dentro de los formatos disponibles, así que la lectura es en papel de Susaeta Ediciones.",
+      "texto": "Susaeta Ediciones edita Susaeta - La astronomía (Explora) en tapa dura de 48 páginas. Es el único formato indicado para este volumen de Jorge Montoro.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Experimentos de química, de Yomikoko, comparte el sello Susaeta y el terreno de la ciencia para niños. Susaeta - La astronomía (Explora), de Jorge Montoro, se centra en la astronomía frente a los experimentos de química.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410845602"
       ]
     }
   ],

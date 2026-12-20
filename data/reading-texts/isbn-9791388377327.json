@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791388377327",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de economía y profesionales interesados en analizar las consecuencias de las decisiones de política económica mediante modelos matemáticos. Encaja menos con quienes buscan una introducción divulgativa a la economía sin ejercicios de modelización ni programación.",
+      "texto": "Alberto Bañón Serrano enseña a construir y resolver modelos de equilibrio general aplicado mediante herramientas prácticas de programación y escenarios económicos. El volumen de 270 páginas encaja con economistas, analistas y estudiantes de posgrado o grado avanzado en Economía y empresa. Combina planteamiento técnico y manual práctico para evaluar el impacto de políticas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda, con 270 páginas, permite consultar el procedimiento de modelización junto al ordenador mientras se trabaja con las herramientas de programación. Kindle facilita llevar el manual en un dispositivo electrónico y consultar su contenido durante las sesiones de estudio.",
+      "texto": "Aula Magna Proyecto Clave Mcgraw Hill ofrece este manual de 270 páginas tanto en tapa blanda como en Kindle. La edición impresa en rústica sigue el registro ISBN 9791388377327 en castellano. El formato electrónico facilita revisar fórmulas y esquemas, mientras el impreso mantiene la paginación de referencia.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Teoría y modelos económicos comparte el interés por los modelos económicos, pero Guía práctica para Modelos de Equilibrio General Aplicado (MEGA) Computable General Equilibrium (CGE): Predecir como afecta la política a la economía pone el acento en la programación y resolución de escenarios. Frente a IA. Guía práctica para pymes: Planes de acción, herramientas y casos prácticos, no trata de implantación empresarial en pymes sino de equilibrio general.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387874629",
+        "isbn-9788490908990"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca112d59727b1f83",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8f06ebbedd278f56",
+  "origen": "gemini-web"
 }

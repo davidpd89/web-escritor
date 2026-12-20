@@ -4,19 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil interesado en una vida contada según las reglas de Liam Gallagher, en 322 páginas. No encaja con quien busque un libro de arte y diseño al uso, porque el título anuncia una vida en primera persona.",
+      "texto": "Liam Gallagher ordena la vida que anuncia Vivir en un oasis: Probarle a Nadie. Mi vida según las reglas de Liam Gallagher. Diana Lobos pone esa referencia musical en el centro para un público joven que sigue nombres de la música.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 322 páginas para leer en papel y conservar. En Kindle se lleva en el móvil o el lector electrónico sin cargar el volumen impreso.",
+      "texto": "322 páginas tiene la versión en tapa blanda de Diana Lobos. Kindle es la otra opción registrada para Vivir en un oasis: Probarle a Nadie. Mi vida según las reglas de Liam Gallagher, sin tapa dura.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Buscando a Rosalía: La promesa, la voz, la empoderada, la motomami, la santa: 39 pone también un nombre musical en el centro, como Liam Gallagher en el título de Diana Lobos. Aquella obra se anuncia sobre Rosalía; esta formula la vida según las reglas de Liam Gallagher.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418404757"
       ]
     }
   ],

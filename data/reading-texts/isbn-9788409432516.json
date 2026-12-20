@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788409432516",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sextante. Curso práctico, de Juan Ramón Pina Membrado, encaja con quien quiere aprender a manejar el sextante paso a paso y practicar con él. Su enfoque es práctico y de formación, así que no encaja con quien busque una lectura de ocio sin instrucciones ni ejercicios.",
+      "texto": "El manejo del sextante es la materia de El sextante. Curso práctico, de Juan Ramón Pina Membrado. Su planteamiento como curso práctico sitúa la obra en el aprendizaje de este instrumento, dentro de una materia relacionada con la ciencia y las actividades de tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para consultar y trabajar con sus 227 páginas junto al instrumento. Esa extensión lo hace manejable para llevarlo a clase o a bordo y para marcar los apartados que se quieran repasar.",
+      "texto": "El sextante. Curso práctico cuenta con una edición en tapa blanda de 227 páginas. Nova Casa Editorial publica este curso de Juan Ramón Pina Membrado en castellano, con el ISBN 9788409432516.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cessna 172 Manual del Piloto - Pilot's Manual: Manual bilingüe para hispanohablantes comparte con El sextante. Curso práctico su orientación hacia el aprendizaje técnico relacionado con la navegación. El libro de Facundo Conforti se centra en una aeronave concreta y anuncia un manual bilingüe, mientras que Juan Ramón Pina Membrado dedica su curso al sextante.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798182842693"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cdc088aaa916d29d",
-  "origen": "meta-web"
+  "fuente_hash": "0e8574aea50fc4ed",
+  "origen": "copilot-web"
 }

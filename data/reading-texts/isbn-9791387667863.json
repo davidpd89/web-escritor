@@ -1,28 +1,46 @@
 {
   "id": "isbn-9791387667863",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una lectura de 360 páginas sobre Japon oculto (Enigmas y conspiraciones) y sigue a Juan Miguel Tirado Lopez. No encaja con quien espera manual devocional o guía de práctica religiosa, porque la edición se presenta en tapa blanda dentro de misterio e historia.",
+      "texto": "Los aspectos ocultos y misteriosos de Japon son el asunto de Japon oculto (Enigmas y conspiraciones), de Juan Miguel Tirado Lopez. Su orientación combina el interés por los enigmas con cuestiones espirituales, para lectores adultos atraídos por esa perspectiva sobre Japon.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 360 páginas permiten lectura seguida y marcado de capítulos para consulta. En Kindle, Japon oculto (Enigmas y conspiraciones) se lleva entero en el móvil y facilita llevar notas en viajes.",
+      "texto": "Japon oculto (Enigmas y conspiraciones) se ofrece en tapa blanda y Kindle. La edición impresa de Ediciones Luciérnaga consta de 360 páginas en castellano y lleva el ISBN 9791387667863; Kindle es la alternativa electrónica de la obra de Juan Miguel Tirado Lopez.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Montañas sagradas: Secretos, misterios y leyendas (ENIGMAS Y CONSPIRACIONES) comparte con Japon oculto (Enigmas y conspiraciones) el interés por los misterios asociados a lugares y tradiciones espirituales. Raúl Ferrero Martínez centra su obra en montañas, secretos y leyendas, mientras Juan Miguel Tirado Lopez delimita la suya a Japon.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387667603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ce89ac161a0c712",
-  "origen": "meta-web"
+  "fuente_hash": "b99db02d7a6a086f",
+  "origen": "copilot-web"
 }

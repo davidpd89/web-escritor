@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes buscan una obra de misterio de extensión contenida. Sus 194 páginas responden mejor a las preferencias de lectores que desean una lectura relativamente breve que a las de quienes buscan narraciones de gran extensión.",
+      "texto": "Mick Connelly firma una novela de misterio de 194 páginas titulada El aliento del íncubo. La extensión breve y el íncubo del título marcan una lectura de misterio concentrada.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 194 páginas forman un volumen manejable para leer fuera de casa o conservar en una biblioteca personal. La versión Kindle permite acceder a la obra desde un lector electrónico o un móvil y ajustar el tamaño de la letra.",
+      "texto": "194 páginas impresas ofrece El aliento del íncubo en tapa blanda. Ediciones Rubeo / José Antonio Quesada Montilla añade Kindle como segundo formato, sin audiolibro. Ambas opciones corresponden a la edición en castellano de Mick Connelly.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El raíl roto comparte editorial y terreno de misterio, pero su título remite a un raíl frente al íncubo de Mick Connelly. Caso: El novato: Serie del inspector Paco López se presenta como serie del inspector Paco López, una estructura seriada que no anuncia El aliento del íncubo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399335910",
+        "isbn-9791399322002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fec83e12f09bb56b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,26 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil al que se quiere acercar a la poesía en dosis breves, porque Cuarto de juguetes: 6 (Abril), de Ana María Romero Yebra, tiene 40 páginas y la editorial lo incluye en poesía e infantil. Es más para leer poemas sueltos, en voz alta y volviendo a los favoritos, que para seguir una historia de principio a fin. No es para quien busque un cuento narrativo extenso o una novela infantil de capítulos.",
+      "texto": "Familias y lectores de poesía infantil encuentran en Cuarto de juguetes: 6 (Abril) veintidós poemas breves de Ana María Romero Yebra. El libro gira en torno a objetos cotidianos que cobran vida, como una cometa, un tren sobre la alfombra, una peonza o la muñeca Nancy. Las ilustraciones de Carmela Mayor acompañan el tránsito entre juguetes de distintas generaciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, ligera para un volumen de 40 páginas de lectura infantil que un niño puede sostener y hojear sin ayuda. Esa flexibilidad facilita llevarlo en una carpeta o mochila, pero exige guardarlo plano para que no se marquen las esquinas con la relectura. Para un uso intensivo en aula, una cubierta rígida protegería más.",
+      "modulo": "esta_edicion",
+      "texto": "Editorial Iglú edita este ejemplar como el número 6 de Abril, fechado el 28 de diciembre de 2026 y con ISBN 9788418488849. Consta de 40 páginas en castellano y se cataloga como Tapa blanda · Editorial Iglú.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Su estructura en veintidós poemas permite leerlo en voz alta por piezas sueltas o enlazar los objetos con juegos en casa. La presencia de un gato jefe de estación y de canicas de la abuela facilita conversar sobre recuerdos compartidos. Sirve como apoyo de lectura en familia a partir de elementos reconocibles.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda es el único formato disponible para Cuarto de juguetes: 6 (Abril). Suma 40 páginas en español publicadas por Editorial Iglú, sin constar edición cartoné, digital o sonora.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El Caracol Felipe y otros cuentos (Esquimal), también de Ana María Romero Yebra, este volumen organiza el juego en verso en vez de relatos en prosa. Con EPP. El pirata Pepe comparte autora y enfoque infantil, pero sustituye la aventura pirata por escenas centradas en la habitación de juegos.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418488573",
+        "isbn-9788413923925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38fbb07c1bc91f5f",
-  "origen": "meta-web"
+  "fuente_hash": "0bcb5c60a70a9ea4",
+  "origen": "gemini-web"
 }

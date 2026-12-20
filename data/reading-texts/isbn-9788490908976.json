@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788490908976",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Derecho interesados en La Inteligencia artificial y los retos de los derechos de autor y conexos. El libro de Daniela Patricia Lucio Espino, Paula Vega García, Óscar Rafael Hernández Meneses es un análisis jurídico de 260 páginas; quien busque manual práctico de uso de la tecnología no encaja.",
+      "texto": "Los derechos de autor y conexos ante la inteligencia artificial son el objeto de La Inteligencia artificial y los retos de los derechos de autor y conexos. Daniela Patricia Lucio Espino, Paula Vega García y Óscar Rafael Hernández Meneses sitúan la obra en el ámbito jurídico de la propiedad intelectual y los desafíos asociados a esta tecnología.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 260 páginas, manejable para llevar a clase o al despacho. La edición en tapa blanda de Bosch México facilita el subrayado. No consta en tapa dura, Kindle ni audiolibro en los formatos disponibles.",
+      "texto": "La Inteligencia artificial y los retos de los derechos de autor y conexos tiene 260 páginas en tapa blanda. Bosch México publica el volumen en castellano, con el ISBN 9788490908976 y fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gobernanza algorítmica de la justicia y el delito en el marco europeo de la IA: IA, mitos, realidad y desafíos (Monografía) comparte con La Inteligencia artificial y los retos de los derechos de autor y conexos el análisis de problemas jurídicos derivados de la inteligencia artificial. Miriam Esther Garcia Perez examina su aplicación a la justicia y al ámbito penal europeo; Daniela Patricia Lucio Espino, Paula Vega García y Óscar Rafael Hernández Meneses centran su estudio en la autoría y los derechos conexos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610340"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7de6c4bcf189a304",
-  "origen": "meta-web"
+  "fuente_hash": "e789868f037b4efc",
+  "origen": "copilot-web"
 }

@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que empiezan a leer álbumes ilustrados como Lo dificil: Edición 10º aniversario TTT: 1 de Raúl Nieto Guridi. Quien busque una novela larga o una lectura para adultos encontrará otra propuesta en este catálogo.",
+      "texto": "Raúl Nieto Guridi abre con Lo dificil la Edición 10º aniversario TTT de Tres Tigres Tristes, publicada el 2023-10-01. El título lo identifica como el n.º 1 y la ficha lo sitúa en infantil y juvenil, con solo 36 páginas para una lectura corta.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa dura, con 36 páginas pensadas para la lectura compartida y para pasar las páginas muchas veces sin que el libro se deteriore. La versión de Tres Tigres Tristes, con Raúl Nieto Guridi, aguanta el uso repetido con niños y se deja abierto sobre la mesa. Quien busque una versión ligera para el móvil no encontrará aquí esa opción.",
+      "texto": "36 páginas en tapa dura componen esta edición de Tres Tigres Tristes de Lo dificil: Edición 10º aniversario TTT: 1, en castellano desde el 2023-10-01. Es el único formato disponible, un álbum infantil breve sin alternativa digital en la ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "autores"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las Hadas de Cottingley: Edición 10º aniversario TTT: 2, de Ana Sender Quintana, comparte la misma edición aniversario y la numeración consecutiva. Lo dificil se sitúa antes en esa serie, mientras que Pequeño emocionario instantáneo (ALBUMES ILUSTRADOS), de Gastón Hauviller, se presenta como emocionario.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412347043",
+        "isbn-9788412347036"
       ]
     }
   ],

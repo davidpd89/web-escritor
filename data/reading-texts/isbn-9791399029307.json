@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo y filosofía interesados en el tiempo y la nostalgia. Nuestras últimas veces: Un desafío al tiempo y a la nostalgia, de Sophie Galabru, tiene 272 páginas y no encaja con quien busca ficción o consejos prácticos.",
+      "texto": "Sophie Galabru dedica 272 páginas de ensayo y filosofía a nuestras últimas veces. El subtítulo lo plantea como un desafío al tiempo y a la nostalgia. Tiempo y nostalgia son los dos términos que ordenan esa pregunta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nuestras últimas veces: Un desafío al tiempo y a la nostalgia, de Sophie Galabru, consta en tapa blanda y en Kindle. La tapa blanda, con 272 páginas, sirve para subrayar y localizar pasajes al releer un ensayo de filosofía. Kindle conviene a quien prefiera llevarlo en el móvil o en el lector electrónico y ajustar el tamaño de letra.",
+      "texto": "Editorial Rosamerón ofrece tapa blanda y Kindle para las 272 páginas de Sophie Galabru. La salida impresa está fechada el 2025-09-03, en castellano, con ISBN 9791399029307. El audiolibro no figura entre las opciones.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía de la nostalgia: Una disertación médica (fuera de colección), de Johannes Hofer, comparte la nostalgia con Sophie Galabru. Nuestras últimas veces la une al tiempo y a las últimas veces, no a una disertación médica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425453281"
       ]
     }
   ],

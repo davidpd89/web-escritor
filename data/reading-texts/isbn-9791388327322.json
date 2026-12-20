@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pedro Gandía reúne poemas excluidos entre 1972-2024 en Marginalia: Poemas excluidos (1972-2024): 63. Quien busque narrativa seguida o poesía de un solo momento puede encontrar un arco temporal muy amplio.",
+      "texto": "Pedro Gandía reúne poemas excluidos de 1972-2024 en Marginalia: Poemas excluidos (1972-2024): 63. Averso Poesía lo incluye en poesía, con 108 páginas para ese arco temporal citado en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Averso Poesía edita Marginalia: Poemas excluidos (1972-2024): 63 en tapa blanda, con 108 páginas de Pedro Gandía. Es un poemario breve para llevar encima, releer piezas sueltas y marcar favoritos sin cargar un tomo grande. No consta otro formato disponible para quien prefiera leer poesía en pantalla.",
+      "texto": "Marginalia: Poemas excluidos (1972-2024): 63, de Pedro Gandía, reúne 108 páginas en tapa blanda en Averso Poesía. Es el formato disponible en castellano, con fecha editorial del 29 de mayo de 2026, para los poemas excluidos de 1972-2024.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poemas escogidos (1971-2023): 61, de Cristina Peri Rossi, selecciona poemas de 1971-2023, mientras Marginalia: Poemas excluidos (1972-2024): 63 anuncia poemas excluidos. La selección frente a la exclusión marca el contraste.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388327360"
       ]
     }
   ],

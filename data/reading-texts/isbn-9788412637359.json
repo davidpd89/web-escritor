@@ -4,28 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo e historia y se interesa por Almería, en un libro de 212 páginas de José Navarro Ballesteros. Quien espere una biografía centrada en una persona puede encontrar un enfoque más territorial.",
+      "texto": "José Navarro Ballesteros pone Almería en el título de Tierras de Almería y lo desarrolla en 212 páginas. Publicado por Editorial Amarante en 2023, el libro se sitúa entre guías y referencia, narrativa contemporánea y ensayo, una combinación que lo aleja de una guía práctica al uso.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Editorial Amarante hace ligero un volumen de 212 páginas centrado en Tierras de Almería, fácil de llevar para leerlo por partes o consultarlo fuera de casa. Es la única presentación disponible, así que quien prefiera pantalla tendrá que valorar si le compensa leerlo en papel a cambio de poder anotarlo y hojearlo con rapidez.",
+      "texto": "212 páginas componen Tierras de Almería en la edición en tapa blanda de Editorial Amarante. Salió en castellano en 2023 y esa tapa blanda es la única opción recogida, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "edicion",
-        "titulo"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es La España de hoy (ENSAYO Y BIOGRAFIAS), también de José Navarro Ballesteros, por autoría compartida. Aquel título abarca un marco más amplio y este se concentra en Tierras de Almería.",
+      "texto": "La España de hoy (ENSAYO Y BIOGRAFIAS), también de José Navarro Ballesteros, amplía el marco a España en su título. Tierras de Almería acota en cambio su referencia geográfica a Almería.",
       "evidencias": [
         "titulo",
         "autores",
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f424b278e22fef4",
+  "fuente_hash": "78e0e587c767928a",
   "origen": "meta-web"
 }

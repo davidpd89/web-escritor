@@ -1,27 +1,40 @@
 {
   "id": "isbn-9788468599595",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la neurobiología, las lesiones cerebrales y los mecanismos de respuesta celular. Su especialización temática lo aleja de quienes buscan una introducción general al funcionamiento del cerebro.",
+      "texto": "Metaloproteasas, reacción microglial y lesión mecánica de la corteza cerebral del ratón adulto definen un estudio muy especializado. Fermín Rubio Úbeda y los otros cinco autores firman un trabajo de laboratorio, no una obra general sobre el cerebro.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne el contenido en 48 páginas. Su extensión permite transportarla con facilidad y utilizarla como material de consulta durante el estudio de cuestiones neurobiológicas.",
+      "texto": "Efecto de la inhibición de metaloproteasas sobre la reacción microglial en una lesión mecánica de la corteza cerebral del ratón adulto ocupa 48 páginas en tapa blanda de Bubok Publishing. Firman Fermín Rubio Úbeda, Francisco Miguel Cabeza Martín, Esther Granero López, Alba María Martínez Soto, Antonio Matas López y Gemma Martínez Soto, y no hay versión digital entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tópicos selectos de oncología I reúne también materia médica especializada, pero sobre oncología. Efecto de la inhibición de metaloproteasas sobre la reacción microglial en una lesión mecánica de la corteza cerebral del ratón adulto se concentra en un único mecanismo y en un modelo animal.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388349973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5c5a4c92ee40226",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a951715e37eb77ff",
+  "origen": "meta-web"
 }

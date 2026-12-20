@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos aficionados a la poesía contemporánea que prefieren un volumen conciso de 108 páginas. No es la opción para quien busca novela, ensayo extenso o lectura infantil.",
+      "texto": "Inventar la alegría: 620 lleva el número 620 en el propio título y la firma de José Sarria. Quien busque poesía en castellano, publicada por Valparaíso Ediciones el 19 de octubre de 2026, puede identificarla por esa alegría inventada que anuncia la cubierta.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Inventar la alegría: 620 solo aparece en tapa blanda, con 108 páginas editadas por Valparaíso Ediciones. Resulta un ejemplar ligero, práctico para llevar encima y leer sin prisas en cualquier momento.",
+      "texto": "108 páginas en tapa blanda forman Inventar la alegría: 620, de José Sarria. Valparaíso Ediciones lo fecha el 19 de octubre de 2026 en castellano, y no consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando dejó de llover, de Yago Gómez Duro, ofrece un título de imagen meteorológica frente a Inventar la alegría: 620. José Sarria nombra una acción sobre la alegría; Yago Gómez Duro, el cese de la lluvia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388007248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "39d5a8f5ec7e37d5",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

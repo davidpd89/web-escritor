@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles a los que se les ofrece un libro breve, de 36 páginas, vinculado a aventuras, poesía y relatos. No es la opción para quien necesite un libro de preguntas y respuestas o de juegos.",
+      "texto": "Kawaii: 0 (LA MIRADA DE DANIEL), de Teresa Jaldón Walls, está incluido en aventuras, poesía, relatos e infantil. Babidi-bú lo publica en castellano el 30 de marzo de 2026, con solo 36 páginas. Esa brevedad y la colección LA MIRADA DE DANIEL son sus datos más identificativos.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, útil para que un libro infantil de 36 páginas aguante lecturas repetidas y se conserve en la estantería. No consta edición en Kindle para llevarlo en el móvil o en una tableta.",
+      "texto": "Babidi-bú presenta Kawaii: 0 (LA MIRADA DE DANIEL), de Teresa Jaldón Walls, en tapa dura de 36 páginas. La edición en castellano está fechada el 30 de marzo de 2026. No aparece Kindle entre los formatos, así que solo consta ese volumen infantil en tapa dura.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuéntalo: 0 (La mirada de Daniel), de Sara Vallejo Pascual, comparte colección y numeración 0. Kawaii: 0 (LA MIRADA DE DANIEL) se distingue por su título y por la autoría de Teresa Jaldón Walls.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388436482"
       ]
     }
   ],

@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen poesía actual búlgara y buscan la voz de Dimana Ivanova en un volumen corto. No encaja con quien espera novela o antología extensa, porque son 88 páginas centradas en poesía.",
+      "texto": "Mujeres y espejo se cruzan en Mujeres en el espejo: 11 (Bulgaria: poesía actual), de Dimana Ivanova. Es el número 11 de Bulgaria: poesía actual, así que encaja en una búsqueda de poesía búlgara actual leída en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda y tiene 88 páginas, por lo que se lee de una sentada y cabe en cualquier bolso. Ese formato favorece la relectura de poemas sueltos y el regalo ligero.",
+      "texto": "88 páginas suma Mujeres en el espejo: 11 (Bulgaria: poesía actual) en tapa blanda, en la edición de La Tortuga Búlgara del 2026-10-20. Dimana Ivanova aparece en castellano y solo en impreso, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Detrás del espejo, de África Valls, comparte la imagen del espejo en el título, aunque no anuncia la colección Bulgaria: poesía actual. Las Sinsombrero: Poesía de las mujeres de la generación del 27: 50 (Colección Inversa), de Averso Poesía, coincide en mujeres y poesía, pero se sitúa en la generación del 27.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399071290",
+        "isbn-9791388327421"
       ]
     }
   ],

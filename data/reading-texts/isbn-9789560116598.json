@@ -1,27 +1,44 @@
 {
   "id": "isbn-9789560116598",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la gestión del cuidado y en una dimensión de salud centrada en las personas. No encaja con quien busca narrativa o consejos generales sin enfoque profesional, porque tiene 358 páginas.",
+      "texto": "Luz Galdames C. trata la gestión del cuidado como dimensión de salud centrada en las personas. Gestión del cuidado: Una dimensión de salud centrada en las personas suma 358 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, adecuada para consultar, subrayar y llevar a sesiones de trabajo. Con 358 páginas, resulta más cómoda en mesa que como lectura ligera de transporte diario.",
+      "texto": "358 páginas componen Gestión del cuidado: Una dimensión de salud centrada en las personas, de Luz Galdames C., en tapa blanda de RIL Editores. La edición en castellano lleva fecha 2025-02-05 y no consta en otro formato. El ISBN 9789560116598 identifica esta presentación.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual para el cuidado de personas mayores y dependientes: Técnicas de higiene, movilización, alimentación y cuidados (CICLOS FORMATIVOS) detalla técnicas concretas de cuidado. Gestión del cuidado: Una dimensión de salud centrada en las personas plantea la gestión y la dimensión sanitaria del cuidado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387764265"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10ba18e62104400f",
+  "fuente_hash": "1a2359842d69ab2e",
   "origen": "meta-web"
 }

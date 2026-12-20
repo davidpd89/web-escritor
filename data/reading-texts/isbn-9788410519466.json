@@ -4,26 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patrulla-x especial. centinelas encaja con quien lee cómic y novela gráfica de ciencia ficción y quiere un tomo de 128 páginas de Alex Paknadel. No encaja con quien prefiera narrativa solo en texto, una novela larga o una lectura infantil.",
+      "texto": "Centinelas centra este especial de Patrulla-x que firma Alex Paknadel en 128 páginas. Quien siga esa serie en cómic encuentra aquí un volumen clasificado en cómic y novela gráfica, además de ciencia ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace ligero un cómic de 128 páginas para leerlo de una sentada o llevarlo junto a otros tomos. Si se guarda en una colección, conviene mantenerlo plano y cuidar las esquinas, porque la cubierta flexible se marca con más facilidad.",
+      "texto": "128 páginas en tapa blanda forman el especial de Alex Paknadel que Panini España fecha el 2025-05-01. Patrulla-x especial. Centinelas se publica en castellano como cómic y novela gráfica con componente de ciencia ficción, sin otro formato entre los disponibles.",
       "evidencias": [
-        "categorias",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es Patrulla-X Especial: Mística, de Alex Paknadel, por compartir autor y serie anunciada en el título. Patrulla-x especial. centinelas se diferencia por el foco que nombra su propio título.",
+      "texto": "Patrulla-X Especial: Mística comparte autor, Alex Paknadel, y la condición de especial con Patrulla-x especial. Centinelas. La diferencia está en el nombre que sigue: Mística frente a Centinelas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -36,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6115ddb03dc49717",
+  "fuente_hash": "c6c6d53cd95db0f5",
   "origen": "meta-web"
 }

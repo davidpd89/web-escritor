@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788410477223",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Arte y diseño que buscan un volumen breve de 116 páginas de Miguel Ángel Peñuelas Ayllon editado por Fundación Provincial de Cultura Antonio Pérez. No encaja con quien espera novela con conflicto y personajes, porque la obra se presenta en tapa dura dentro de arte y diseño.",
+      "texto": "Endiablada, de Miguel Ángel Peñuelas Ayllon, se presenta dentro de arte y diseño. Quien sigue publicaciones de la Fundación Provincial de Cultura Antonio Pérez tiene aquí su referencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 116 páginas de Endiablada se conservan mejor para consulta y regalo. Al figurar únicamente Tapa dura entre los formatos disponibles, esa edición es la que permite manejar el libro como objeto de arte y diseño.",
+      "texto": "116 páginas en tapa dura forman el volumen de Fundación Provincial de Cultura Antonio Pérez. No consta otro formato.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Composición de plano para cine, fotografía y arte, de Miguel Ángel Postigo Palacios, comparte el terreno del arte, pero lo aplica a cine y fotografía. Coruña brutalista: Una década de arquitecturas radicales (1965-1975) se concentra en arquitecturas de Coruña.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412922950",
+        "isbn-9791388198632"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "443f90c629147d9b",
+  "fuente_hash": "a08cc389a507e106",
   "origen": "meta-web"
 }

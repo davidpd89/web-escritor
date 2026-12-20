@@ -1,29 +1,44 @@
 {
   "id": "isbn-9786316631664",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los límites al poder del estado: Diez reglas fiscales (Derecho y Libertad) encaja con lectores interesados en el cruce entre derecho, economía y política. Resulta menos afín para quien busca ficción o un manual introductorio sin marco jurídico. Ricardo Manuel Rojas firma esta obra publicada por Unión Editorial.",
+      "texto": "Ricardo Manuel Rojas plantea diez reglas fiscales para limitar el poder del estado. Los límites al poder del estado: Diez reglas fiscales (Derecho y Libertad) se inscribe en Derecho y Libertad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda ofrece un volumen manejable de 256 páginas para consultar anotaciones en mesa o estantería. Kindle permite llevar el texto completo en el móvil o lector electrónico durante desplazamientos. La edición de Unión Editorial reúne ambos caminos según el hábito de estudio.",
+      "texto": "Unión Editorial da a elegir entre tapa blanda y Kindle para Los límites al poder del estado: Diez reglas fiscales (Derecho y Libertad), de Ricardo Manuel Rojas. La salida está fechada el 2026-03-24 y el impreso en castellano tiene 256 páginas. No hay audiolibro, así que las diez reglas fiscales se leen en ese impreso o en Kindle.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elección Pública: Un Manual para los Políticamente Sobrios, de John Cobin, se presenta como manual. En los márgenes del Estado moderno: Teoría crítica y derecho, de Seyla Benhabib, anuncia teoría crítica frente a las reglas fiscales de Ricardo Manuel Rojas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798905937378",
+        "isbn-9788425452932"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6fe7f7e2a55f373",
-  "origen": "gemini-web"
+  "fuente_hash": "0f6c8ed59165c11f",
+  "origen": "meta-web"
 }

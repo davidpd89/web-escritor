@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todos somos Ulises encaja con lectores interesados en la expresión poética y en títulos con referencias a la tradición clásica. Sus 55 páginas permiten una lectura pausada y sucesivas relecturas, frente a quienes buscan una narración extensa con una trama continuada.",
+      "texto": "Ulises da nombre al poemario de Salvador de Anta, Todos somos Ulises, publicado por Ajuntament de Calvià. Sus 55 páginas en castellano forman un conjunto breve de poesía, abordable en una lectura seguida o repartida. La referencia a Ulises marca el eje que anuncia el título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Todos somos Ulises contiene 55 páginas en castellano. Su reducida extensión facilita transportar el ejemplar, alternar la lectura con otras obras y regresar a determinados pasajes sin recorrer un volumen extenso.",
+      "texto": "Ajuntament de Calvià edita las 55 páginas en tapa blanda. No aparece Kindle ni audiolibro en los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Para siempre fue para siempre, de Salvador Marmol Navarro, comparte vecindad poética en el catálogo. Todos somos Ulises se distingue por la referencia a Ulises en el título y por sus 55 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788409954988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ddb5eb7431045cb6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

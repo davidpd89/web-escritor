@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía en castellano que buscan un volumen de extensión reducida. Sus 66 páginas permiten incorporarlo a una rutina de lectura breve, frente a quienes prefieren una novela con una trama continuada.",
+      "texto": "Daniel Fernández titula su poemario La vida por delante: 1306 y lo deja en 66 páginas. Es una opción breve para quien busque poesía en un volumen corto de Visor Libros.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 66 páginas de poesía en castellano. Su extensión facilita llevar el ejemplar consigo, alternar la lectura con otros libros y volver sobre determinados textos sin recurrir a un dispositivo electrónico.",
+      "texto": "66 páginas en tapa blanda forman la única presentación de Visor Libros. No hay Kindle ni audiolibro disponibles para La vida por delante: 1306.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mares y halagos: Variaciones poéticas: 1301, de Carmen Verde Arocha, es otro poemario breve con numeración cercana, 1301 frente a 1306. Aquí el título mira a la vida por delante; allí manda la imagen de mares y halagos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387745318"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9e23ce0632114f5f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

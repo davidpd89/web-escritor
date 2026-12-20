@@ -1,34 +1,46 @@
 {
   "id": "isbn-9788418016158",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un libro de tiempo libre en castellano de 80 páginas sobre identidad española, firmado por Manuel Marqués Martín. Es una lectura breve de la Editorial Modus Operandi en tapa blanda, pensada para consulta rápida o regalo ligero. No encaja con quien quiere una novela de misterio o un ensayo extenso de historia.",
+      "texto": "Manuel Marqués Martín titula su libro Yo soy español, español, español, con la identidad española repetida tres veces. Es una lectura breve, de 80 páginas, dentro del tiempo libre.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "idioma",
-        "editorial",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yo soy español, español, español, de Manuel Marqués Martín solo consta en tapa blanda, con 80 páginas que se leen de una sentada y se guardan fácil. Esa edición única facilita el regalo y la consulta sin dispositivo.",
+      "texto": "80 páginas en tapa blanda componen Yo soy español, español, español, de Manuel Marqués Martín. Editorial Modus Operandi lo fecha el 2026-10-27, con ISBN 9788418016158. No consta en Kindle ni en audiolibro, así que es un volumen breve impreso en castellano.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, se acerca a Yo soy español, español, español por el terreno del ocio y la afición. Frente a las historias del Rayo, el libro de Manuel Marqués Martín se anuncia desde la identidad española.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418735479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00001269bec67c54",
+  "fuente_hash": "693dd86370691dbd",
   "origen": "meta-web"
 }

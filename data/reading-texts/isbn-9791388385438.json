@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La salud mental bajo el capitalismo. El sistema nos vuelve locos se dirige a lectores interesados en la relación entre la organización económica y la salud psicológica. Su enfoque combina cuestiones sociales y psicológicas, por lo que encaja menos con quien busca una novela juvenil o un manual de técnicas terapéuticas. Es una obra de Fernando Luis Cabal Riera publicada en castellano.",
+      "texto": "Quienes se interesen por el vínculo entre salud mental y capitalismo encuentran en La salud mental bajo el capitalismo. El sistema nos vuelve locos un ensayo de 350 páginas de Fernando Luis Cabal Riera. Su título plantea un choque directo entre el malestar psíquico y la estructura económica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La salud mental bajo el capitalismo. El sistema nos vuelve locos está disponible en tapa blanda, con 350 páginas en castellano. Esta edición de Mandala Ediciones permite consultar y marcar pasajes en papel, algo práctico para una lectura centrada en cuestiones sociales y psicológicas. Su extensión también permite repartir la lectura en varias sesiones.",
+      "texto": "Tapa blanda es la única encuadernación registrada para La salud mental bajo el capitalismo. El sistema nos vuelve locos, con 350 páginas y sello de Mandala Ediciones. La ficha corresponde al castellano con ISBN 9791388385438.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "categorias"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autismo y Acupuntura. Teoría y práctica, de Fernando Luis Cabal Riera comparte autoría y editorial con La salud mental bajo el capitalismo. El sistema nos vuelve locos. Cambia el eje del volumen de 350 páginas hacia el vínculo entre salud mental y sistema económico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388385247"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59fa862d80556676",
-  "origen": "copilot-web"
+  "fuente_hash": "d36058747c3c91d7",
+  "origen": "gemini-web"
 }

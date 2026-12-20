@@ -1,42 +1,40 @@
 {
   "id": "isbn-9788466246378",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca pasatiempos en papel para ratos libres y con quien colecciona cuadernos de sopas de letras. No encaja con quien espera narrativa o un libro de otro tipo de ocio.",
+      "texto": "Equipo Editorial Libsa anuncia más de 350 sopas de letras en este volumen numerado como 2. Es un libro de pasatiempos de ocio y aficiones, sin hilo narrativo anunciado en el título.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Libsa con 320 páginas. Más de 350 Sopas de Letras. 2 está pensado para escribir con lápiz directamente en la página. El bloque de tapa blanda aguanta el uso repetido en mesa sin depender de pantalla.",
+      "texto": "320 páginas en tapa blanda componen la edición de Libsa de este segundo volumen. No consta en Kindle ni en audiolibro entre sus formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Más de 350 Sopas de Letras: 1, del mismo Equipo Editorial Libsa, mantiene el mismo formato de pasatiempos y cambia la selección de cuadrículas. Ambas entregas son intercambiables en uso y se diferencian solo por el contenido de cada volumen.",
+      "texto": "Más de 350 Sopas de Letras: 1, de Equipo Editorial Libsa, es el volumen anterior a este número 2. La mansión Graywood: El último gran truco - Sólo las sopas de letras te ayudarán a escapar: 2 (Escape Books de sopas de letras), de Helena Holmes, añade una mansión y una huida como hilo conductor.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466246163"
+        "isbn-9788466246163",
+        "isbn-9791399315813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71d9ea93d2082460",
+  "fuente_hash": "db29a21b3ae7eef7",
   "origen": "meta-web"
 }

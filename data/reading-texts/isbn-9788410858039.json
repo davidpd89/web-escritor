@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788410858039",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales del derecho que necesitan estudiar el derecho de daños con un manual de Pilar Álvarez Olalla. No encaja con quien busque divulgación general o un caso práctico aislado, porque Manual de Derecho de daños (Manuales) es un texto de estudio.",
+      "texto": "Pilar Álvarez Olalla dedica Manual de Derecho de daños (Manuales) al estudio de esa rama concreta del derecho. Sus 256 páginas en Aranzadi lo hacen un manual breve frente a otros manuales jurídicos más extensos, centrado solo en daños.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato cómodo para subrayar y consultar sus 256 páginas durante el curso. Esa encuadernación aguanta el uso repetido en clase y en la biblioteca mejor que una edición pensada solo para una lectura.",
+      "texto": "256 páginas en tapa blanda publica Aranzadi para Manual de Derecho de daños (Manuales), de Pilar Álvarez Olalla. Los formatos disponibles se limitan a ese impreso en castellano, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho de contratos: Aproximación teórico-práctica al sistema español vigente (Manual Universitario) se centra en contratos y en el sistema español vigente. Manual de Derecho de daños (Manuales) se concentra en daños, otra parcela del derecho privado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410856530"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9919465e9900858",
+  "fuente_hash": "afacb3a57d8b1887",
   "origen": "meta-web"
 }

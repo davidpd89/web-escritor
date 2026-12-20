@@ -4,41 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de primera infancia que empiezan con el libro de cartón y con familias que buscan títulos de Editorial Kókinos en castellano. ¡Y yo más! (INFANTIL JUVENIL), de Tami Harel, con 22 páginas, no encaja con quien busca novela por capítulos o lectura autónoma larga.",
+      "texto": "Tami Harel firma ¡Y yo más! (INFANTIL JUVENIL) dentro de la franja infantil y familiar que marca Editorial Kókinos. Con 22 páginas en castellano, responde a quienes buscan una lectura breve vinculada a la crianza cotidiana.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
-        "formato_edicion",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza como libro de cartón de 22 páginas para pasar páginas gruesas, señalar imágenes y repetir en voz alta. La edición Libro de cartón · Editorial Kókinos, en tapa dura, está pensada para manipulación repetida en casa o escuela.",
+      "texto": "El juego gira en torno a un libro de cartón de 22 páginas publicado por Editorial Kókinos el 2026-04-08. Su extensión reducida permite recorrerlo de principio a fin en sesiones cortas en voz alta.",
       "evidencias": [
-        "titulo",
-        "formato_edicion",
-        "numero_paginas",
         "edicion",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo consta solo en Tapa dura como Libro de cartón · Editorial Kókinos. Sus 22 páginas resisten el uso diario y el préstamo entre hermanos; ¡Y yo más! (INFANTIL JUVENIL) aguanta mejor en mochila que una edición blanda.",
+      "texto": "Tapa dura es la única opción registrada para ¡Y yo más! (INFANTIL JUVENIL), presentada como libro de cartón por Editorial Kókinos. Reúne 22 páginas en español según la ficha del ISBN 9791387686369.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
         "titulo",
-        "edicion"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Bluey. Libro juguete - Hora de dormir. Pequeña biblioteca (Pequeñas manitas), de Bluey: Bluey., este título comparte el enfoque de libro objeto breve, aunque aquí el eje figura como ¡Y yo más! (INFANTIL JUVENIL) de Tami Harel. Con No hay ninguna mamá como tú (Libros para regalar), de Jess Racklyeft: No hay ninguna mamá como tú (Libros para regalar), de Jess Racklyeft. coincide en el vínculo afectivo, sin repetir su planteamiento de regalo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448872823",
+        "isbn-9788448867775",
+        "isbn-9788408310983"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "98e81485bacfeac1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

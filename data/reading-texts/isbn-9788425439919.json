@@ -4,34 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las biografías vinculadas con la religión y la espiritualidad. Su atención a Alberto Iniesta responde a una búsqueda centrada en una figura concreta, más que en una introducción general a las creencias religiosas.",
+      "texto": "Alberto Iniesta y las periferias marcan el retrato de Emilia Robles, publicado por Herder Editorial en 2017-03-20. Quien busca una vida religiosa situada en esos márgenes, entre biografías y memorias y religión y espiritualidad, tiene aquí ese eje en 256 páginas. El centro es Alberto Iniesta, no una panorámica de varias figuras.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El eje del libro es la figura de Alberto Iniesta, abordada por Emilia Robles desde una perspectiva biográfica y espiritual. El título vincula su trayectoria con las periferias y sitúa la dimensión religiosa en el centro del retrato.",
+      "texto": "La caricia de Dios en las periferias funciona como clave de lectura de Alberto Iniesta. Emilia Robles lo presenta fuera de colección para Herder Editorial, con ese territorio como centro. Biografía y espiritualidad se cruzan en esa formulación del título.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Herder Editorial publica esta biografía en tapa blanda, con 256 páginas. La encuadernación flexible facilita su transporte y permite alternar la lectura continuada con consultas puntuales.",
+      "texto": "256 páginas forman Alberto Iniesta, la caricia de Dios en las periferias en Herder Editorial, en tapa blanda desde 2017-03-20. Emilia Robles consta únicamente en ese impreso en castellano, con ISBN 9788425439919. Kindle y audiolibro no figuran entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carmen Hernández. Notas biográficas: 134 (MAIOR), de Aquilino Cayuela, también es nota biográfica religiosa, pero sobre Carmen Hernández y no sobre Alberto Iniesta. Geneviève Lanfranchi: En busca de la existencia esencial, de Teresa Guardans, comparte el retrato de una vida, con Geneviève Lanfranchi como centro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387715151",
+        "isbn-9788422022046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aa41acce5b069dd5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

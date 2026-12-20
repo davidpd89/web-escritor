@@ -1,30 +1,57 @@
 {
   "id": "isbn-9781506538525",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Responsabilidad Social Y Su Impacto En Las Organizaciones, de Nora Hilda González Durán, Edalid Álvarez Velázquez y Lázaro Salas Benítez, encaja con quien trabaja en organizaciones y quiere entender la responsabilidad social. Quien busque ficción encontrará aquí un texto de economía y empresa.",
+      "texto": "Organizaciones y responsabilidad social delimitan al lector de estas 142 páginas de Palibrio. Su clasificación en economía y empresa lo orienta a gestión y estudio empresarial, sin centrarse en un sector concreto.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Responsabilidad social y su impacto en las organizaciones delimitan el asunto, sin limitarse a un sector como hoteles o banca. Palibrio lo incluye en ensayo y en economía y empresa, con tres firmantes en la portada. Esa triple autoría marca un enfoque de trabajo académico compartido.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La Responsabilidad Social Y Su Impacto En Las Organizaciones tiene 142 páginas en castellano y trata la responsabilidad social en las organizaciones. En tapa blanda es un volumen manejable para consultar en el despacho, subrayar pasajes y volver a un capítulo concreto. En Kindle esas 142 páginas caben en el móvil y permiten buscar un pasaje durante el trabajo sin llevar el ejemplar físico.",
+      "texto": "La Responsabilidad Social Y Su Impacto En Las Organizaciones tiene 142 páginas en tapa blanda de Palibrio y versión Kindle. El ISBN 9781506538525 corresponde a la edición impresa en castellano de agosto de 2021. No figura audiolibro ni tapa dura entre las opciones.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "editorial",
+        "isbn13",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Plan de Marketing Turístico en Hoteles de Tampico, Mex. comparte a Dr. Nora Hilda González Durán, pero se limita a hoteles de Tampico. La empresa como fuente de riqueza y prosperidad social: Reflexiones sobre la ética en los negocios (Astrolabio Economía y Empresa) plantea la ética empresarial desde Víctor Rodríguez Gallón.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781506538716",
+        "isbn-9788431341534"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46557375d10722b9",
+  "fuente_hash": "0026c14ba3859ea7",
   "origen": "meta-web"
 }

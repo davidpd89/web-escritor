@@ -4,30 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El clavo solitario. encaja con lectores interesados en publicaciones relacionadas con el arte y las biografías. La obra de Javier Castro Florez tiene 126 páginas y se presenta en una edición de Newcastle. Su orientación temática se aleja de la ficción de aventuras y de los manuales técnicos.",
+      "texto": "Javier Castro Florez cruza biografías y memorias con arte y diseño en El clavo solitario. Son 126 páginas, un recorrido corto para quien busca ese cruce sin un volumen extenso de Newcastle.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
+        "titulo",
         "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El clavo solitario. está disponible en tapa blanda, con 126 páginas en castellano. Su extensión facilita llevarlo en una bolsa y distribuir la lectura en sesiones breves. La edición de Newcastle ofrece un volumen físico manejable para consultar o guardar en una biblioteca personal.",
+      "texto": "Javier Castro Florez consta solo en tapa blanda con El clavo solitario., publicado por Newcastle en castellano. Son 126 páginas entre biografías y memorias y arte y diseño, sin tapa dura, Kindle ni audiolibro. La fecha editorial indicada es 2026-10-28.",
       "evidencias": [
-        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "idioma",
-        "edicion",
-        "editorial"
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antoni Gaudí, vida y obra (Biografía) nombra en el título a la persona biografiada, mientras El clavo solitario. no identifica a su protagonista en la cubierta. Ambos se mueven entre biografía y arte, pero Armand Puig firma aquel y Javier Castro Florez este de 126 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387833732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f802446d4c1dcde3",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

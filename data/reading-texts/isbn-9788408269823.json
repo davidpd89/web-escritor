@@ -1,38 +1,51 @@
 {
   "id": "isbn-9788408269823",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta guía de Barbara Woolsey encaja con quien prepara una escapada a Ámsterdam y quiere rutas a pie, mapas y los mejores lugares. Quien busque una novela o una guía de un país entero encontrará aquí una guía centrada en una ciudad y en estancias cortas.",
+      "texto": "Barbara Woolsey firma esta guía de 192 páginas pensada para organizar una escapada a Ámsterdam con rutas a pie y mapas. Pertenece a Guías De cerca Lonely Planet y responde a quien busca una selección concreta de lugares para estancias cortas.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas a pie, mapas y lugares seleccionados articulan Ámsterdam de cerca 6: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet). Publicada por Geoplaneta en julio de 2023, prioriza el recorrido urbano breve frente a otros enfoques de viaje.",
       "evidencias": [
         "titulo",
-        "autores"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para sus 192 páginas y para consultarlo caminando por Ámsterdam. Su tamaño permite llevarlo en el bolso y abrirlo por la ruta que se vaya a seguir.",
+      "texto": "Geoplaneta edita este ejemplar únicamente en tapa blanda, en castellano, con 192 páginas. Es la sexta entrega de la serie en este formato dentro del catálogo.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), de Andrea Schulte-Peevers, Marc Di Duca, Harmony Difo, Anthony Haywood, Hugh McNaughtan, Leonid Ragozin, Barbara Woolsey, Kat Barber, comparte colección y planteamiento con la guía de Ámsterdam de Barbara Woolsey. La diferencia es el ámbito: una es una guía de país y la otra es una guía de cerca centrada en una ciudad, con rutas a pie y mapas.",
+      "texto": "Frente a Ámsterdam 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Ciudad Lonely Planet), de Catherine Le Nevez, Barbara Woolsey, Kate Morgan, comparte destino y firma parcial, pero aquí el planteamiento es de escapada breve. Con Bangkok de cerca 2: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet), de Barbara Woolsey, repite estructura de guía corta cambiando la ciudad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408288367"
+        "isbn-9788408231509",
+        "isbn-9788408225652"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "923cf5db54466c81",
-  "origen": "meta-web"
+  "fuente_hash": "862fcd480ad30f37",
+  "origen": "gemini-web"
 }

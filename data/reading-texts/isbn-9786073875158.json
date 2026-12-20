@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Nir Eyal encaja con lectores de Desarrollo personal y Psicología que buscan autoayuda y ensayo en 320 páginas. Quien no busque ese enfoque de Conecta en castellano encontrará menos encaje.",
+      "texto": "Cree Lo Increíble, Logra Lo Imposible / Beyond Belief, firmado por Nir Eyal, cruza Desarrollo personal y Psicología a lo largo de 320 páginas. El título bilingüe apunta a la relación entre creencias y metas personales. Encaja con quien busca un volumen amplio centrado en conducta y cambio personal.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible solo en Tapa blanda entre los formatos disponibles, con 320 páginas en castellano de Conecta, edición del 2026-10-20 en tapa blanda. El soporte físico permite subrayar y abrir el libro en sesiones de trabajo sin depender de batería. Al no figurar Kindle ni audiolibro, no se presta a llevarlo entero en el móvil ni a escucha.",
+      "texto": "Conecta edita Cree Lo Increíble, Logra Lo Imposible / Beyond Belief en castellano con una extensión de 320 páginas. La ficha recoge únicamente Tapa blanda, en la edición Tapa blanda · Conecta. Carece de variantes en Kindle o audiolibro dentro del catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "titulo",
         "editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "edicion",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cree lo increíble, logra lo imposible: Supera tus límites y alcanza resultados extraordinarios (Desarrollo personal), de Nir Eyal, Julie Li, esta edición de Nir Eyal comparte el mismo núcleo temático con distinta firma de autoría. A diferencia de Amar sin ansiedad: Cómo pasar de la inseguridad a la calma en tus relaciones (Autoayuda y superación), de Emma Iglesias, enfocada en vínculos y ansiedad, aquí el eje se formula desde las creencias y el logro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387513320",
+        "isbn-9788408317562",
+        "isbn-9789709688979"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f9c3f0292cdb5a2e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

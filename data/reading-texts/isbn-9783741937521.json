@@ -1,43 +1,43 @@
 {
   "id": "isbn-9783741937521",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el arte y la historia a partir del tema que anuncia Baroque (ARTE). No es un manual de técnica artística, sino un volumen de Kristina Menzel dedicado a ese asunto.",
+      "texto": "Kristina Menzel firma Baroque (ARTE), un recorrido de 588 páginas por el barroco en la serie ARTE. Encaja en una consulta de arte e historia centrada en ese periodo, más que en un artista concreto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Baroque (ARTE), de Kristina Menzel, se ofrece solo en tapa dura. Sus 588 páginas en Konemann piden lectura sobre mesa y un hueco fijo en la estantería; para llevarlo fuera de casa a diario, el tamaño del volumen es el principal inconveniente.",
+      "texto": "588 páginas en tapa dura forman la única opción de Konemann para Baroque (ARTE). No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora, Kristina Menzel, y la indicación ARTE con Renaissance (ARTE). Baroque (ARTE) se diferencia por el término que nombra su título, frente a Renaissance en el título del otro libro.",
+      "texto": "Renaissance (ARTE), también de Kristina Menzel, permite contrastar barroco y renacimiento dentro de la misma serie. Art deco (ARTE), de Markus Hattstein, cambia de periodo y de autor manteniendo el formato de panorama artístico.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9783741937644"
+        "isbn-9783741937644",
+        "isbn-9783741937101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9cbdd1f8b9c796af",
+  "fuente_hash": "aded9c08c02e3c80",
   "origen": "meta-web"
 }

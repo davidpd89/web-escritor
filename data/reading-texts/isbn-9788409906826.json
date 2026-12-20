@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Igor Yebra y quiere leer en primera persona una historia de vida vinculada a la danza y al desarrollo personal. No encaja con quien busca un manual práctico o una biografía de otro autor, porque el libro lo firma Igor Yebra y la editorial lo sitúa en Biografías y memorias.",
+      "texto": "Quienes siguen la trayectoria de Igor Yebra o leen testimonios vitales combinados con autoayuda tienen aquí una obra de 288 páginas. Bao Bilbao publica este título en la intersección entre las memorias y el desarrollo personal.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, edición de Bao Bilbao. Con 288 páginas aguanta mejor el uso continuado y el regalo que una rústica, y resulta más cómodo para lectura en mesa que para llevar en el móvil.",
+      "texto": "Bao Bilbao edita Igor Yebra - ¿Por qué somos tan estúpidos y no estamos ya bailando? únicamente en tapa dura, con 288 páginas en castellano. No hay versión en tapa blanda ni edición digital en este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano e Inge Kloepfer, comparte la mezcla de experiencia personal y reflexión vital desde la trayectoria de un artista. A su vez, Bajo el aro: Aprender del éxito y del fracaso (Best Seller | No Ficción), de Pau Gasol, traslada ese formato de aprendizaje en primera persona al ámbito del deporte.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9788466369466"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ef72d3c936ca3b22",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -1,28 +1,42 @@
 {
   "id": "isbn-9781967382194",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que leen narrativa contemporánea y ciencia ficción. El título lo identifica como el n.º 3, así que quien empiece por aquí entra en una serie ya iniciada.",
+      "texto": "Jaque al Rey: Una vida entera jugada sin conocer el propósito: 3 (AJEDREZ NEURONAL), de Aíram Nidluam, se orienta a lectores interesados en el propósito vital y el desarrollo personal. El título utiliza el ajedrez como referencia para plantear una vida vivida sin conocer su finalidad. También lo identifica como el n.º 3 de AJEDREZ NEURONAL.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jaque al Rey: Una vida entera jugada sin conocer el propósito: 3 (AJEDREZ NEURONAL), de Aíram Nidluam, está en tapa blanda y en Kindle. En papel son 268 páginas, una extensión cómoda para prestar, regalar o seguir la serie en la estantería. En Kindle se lleva en el móvil o en un lector, útil para leer fuera de casa sin cargar el ejemplar.",
+      "texto": "Jaque al Rey: Una vida entera jugada sin conocer el propósito: 3 (AJEDREZ NEURONAL) cuenta con una edición de 268 páginas en tapa blanda y también está disponible en Kindle. Editorial Unseen Ink publica la versión impresa en castellano. La diferencia entre las opciones es el soporte de lectura: libro encuadernado o edición digital.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El vacío no se llena (Sin límites), de Dani Marrero, comparte con Jaque al Rey: Una vida entera jugada sin conocer el propósito: 3 (AJEDREZ NEURONAL) el interés por cuestiones personales relacionadas con el vacío y el sentido de la vida. La diferencia está en el planteamiento anunciado: Jaque al Rey utiliza el ajedrez y la búsqueda de propósito como referencias, mientras que El vacío no se llena sitúa el vacío personal en el centro de su título. Ambos pertenecen a colecciones identificadas expresamente.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418915772"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a06584a3c1970c3",
-  "origen": "meta-web"
+  "fuente_hash": "e84f13bf47a89586",
+  "origen": "copilot-web"
 }

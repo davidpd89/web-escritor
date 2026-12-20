@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las mujeres que transformaron el arte son el eje de Feminist Art. Mujeres que revolucionaron el arte: 2ª edición, cartoné. (Bromelia), de Valentina Grande. Sus 136 páginas combinan el interés por la creación artística con el lenguaje del cómic y la novela gráfica. Quien busque una novela de ficción convencional encontrará aquí un enfoque distinto, centrado en el arte y sus protagonistas.",
+      "texto": "Valentina Grande repasa a mujeres que revolucionaron el arte en Feminist Art, dentro de Bromelia. Son 136 páginas en una 2ª edición, cartoné, pensadas para acercarse al arte desde esas protagonistas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Feminist Art. Mujeres que revolucionaron el arte: 2ª edición, cartoné. (Bromelia) está disponible en tapa dura. Esta edición de Liana Editorial reúne 136 páginas en castellano, una extensión manejable para consultar sus contenidos sobre arte y conservar el volumen en una biblioteca. La encuadernación en cartoné también permite identificarla como una edición física de cubierta rígida.",
+      "texto": "Bromelia es la colección indicada para esta 2ª edición, cartoné, de Valentina Grande. Liana Editorial la presenta en tapa dura y en castellano, con 136 páginas dedicadas a mujeres que revolucionaron el arte. Los formatos disponibles no añaden tapa blanda ni versión digital.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gaudí. La Sagrada Familia y el éxtasis, de Salva Rubio, Agustin Comotto, se centra en Gaudí y la Sagrada Familia, frente al conjunto de mujeres de Feminist Art. Wigman. La danza o la vida (NOVELA GRÁFICA), de Fernando González Viñas, Joaquín Santiago García, pone el foco en la danza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387969332",
+        "isbn-9788419188649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8c663a59bc13593a",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

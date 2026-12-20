@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan Hartura en castellano y en tapa blanda de 192 páginas de J. P. J. Scotta y no encaja con quien espera novela o ensayo breve.",
+      "texto": "Hartura reúne poemas en un volumen de 192 páginas, una extensión amplia para leerlo por partes o de seguido. El título, una sola palabra ligada al hartazgo, marca el tono que cabe esperar de Scotta en este libro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "idioma",
         "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda de Exlibric, con 192 páginas en castellano publicadas el 2026-10-21. El formato blando facilita llevarlo, subrayar y anotar en casa, sin el peso de la dura.",
+      "texto": "Hartura, de Scotta, sale en tapa blanda de Exlibric y en castellano, con fecha 2026-10-21. Son 192 páginas de poemas en papel, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion",
         "editorial",
-        "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algún día pintaré flores mira hacia una acción futura y hacia las flores, mientras Hartura se queda en una palabra de hartazgo. Sembrando bambú también recurre a una imagen vegetal, distinta de la sequedad del título de Scotta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388255793",
+        "isbn-9791388445286"
       ]
     }
   ],

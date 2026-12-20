@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y thriller que buscan Historias soñadas, de Jorge Urreta, en 296 páginas. Quien busque romance o fantasía como eje principal encontrará aquí una clasificación de misterio.",
+      "texto": "Historias soñadas, de Jorge Urreta, se sitúa en Misterio y thriller y ocupa 296 páginas. El título une historias y sueño, un marco distinto al de un caso policial nombrado de forma directa. Quien busca misterio en castellano, en una extensión cercana a las 296 páginas y con ese punto de partida onírico en el título, tiene aquí los datos centrales para decidir.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Titanium Editorial lo edita en tapa blanda, con 296 páginas. Sus páginas forman una extensión media de misterio, cómoda para leer en casa o llevar en un bolso sin la rigidez de la tapa dura. Quien quiera leerlo en el móvil no tiene Kindle entre los formatos disponibles.",
+      "texto": "296 páginas en tapa blanda forman Historias soñadas, de Jorge Urreta, en Titanium Editorial. La edición en castellano se publicó el 2024-11-21. Entre los formatos disponibles aparece únicamente esa tapa blanda, sin Kindle ni audiolibro.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuento sin hadas, de Mónica Munch, dialoga por el título con Historias soñadas al contraponer cuento e historias. Jorge Urreta sitúa su libro en Misterio y thriller, mientras aquel título niega las hadas propias del cuento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412792362"
       ]
     }
   ],

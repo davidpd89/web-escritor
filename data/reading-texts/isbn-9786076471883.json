@@ -1,31 +1,42 @@
 {
   "id": "isbn-9786076471883",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un estudio sobre legitimidad judicial dentro de Doctrina Jurídica. Legitimidad judicial a debate: 1079 (Doctrina Jurídica), de Karina Ansolabehere, Paulina Barrera Rosales, con 242 páginas y encuadre en derecho, no encaja con quien busca ficción o divulgación general.",
+      "texto": "Karina Ansolabehere y Paulina Barrera Rosales ponen a debate la legitimidad judicial en el número 1079 de Doctrina Jurídica. El asunto es institucional y jurídico, desarrollado en 242 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda como único formato disponible, edición del Instituto de Investigaciones Juridicas. Con 242 páginas, la tapa blanda facilita anotaciones y transporte entre clase y biblioteca.",
+      "texto": "Karina Ansolabehere y Paulina Barrera Rosales publican en tapa blanda el número 1079 de Doctrina Jurídica, editado por Instituto de Investigaciones Juridicas. Sus 242 páginas sobre legitimidad judicial quedan en esa única presentación de Derecho.",
       "evidencias": [
+        "autores",
         "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La impronta de las Leyes de Reforma en la sociedad mexicana: 1045 (Doctrina Jurídica) comparte colección, pero mira hacia las Leyes de Reforma. Legitimidad judicial a debate: 1079 (Doctrina Jurídica) se concentra en la legitimidad de lo judicial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786076428023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc2536c2a6034566",
+  "fuente_hash": "99c409d581b1c628",
   "origen": "meta-web"
 }

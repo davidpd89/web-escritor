@@ -4,35 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan romance entre dos jóvenes actores y conflicto entre vida pública y privada. Juniper quiere dejar de ser niña estrella y Kai se implica a fondo en sus personajes. Quien prefiera fantasía o misterio sin historia de amor encontrará otro tipo de novela.",
+      "texto": "Juniper y Kai protagonizan Un final, de Hollywood, de John Green, una novela romántica juvenil ambientada en el mundo del cine. Ambos son elegidos para interpretar una película biográfica de Andy Warhol, mientras sus aspiraciones profesionales y sus sentimientos se entrecruzan con la exposición pública de sus vidas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela juvenil de 384 páginas centrada en personajes, fama y confianza. Juniper y Kai protagonizan la película biográfica de Andy Warhol mientras sus carreras cambian en lo bueno y en lo malo.",
+      "texto": "El conflicto de Un final, de Hollywood combina una relación amorosa con las consecuencias personales de la fama. Juniper intenta superar su pasado como actriz infantil y Kai utiliza experiencias dolorosas para construir sus personajes; la película sobre Andy Warhol reúne sus trayectorias y plantea tensiones entre identidad, trabajo y vida privada.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda encaja para leer en casa, prestar el libro y seguir sin interrupciones la historia de Juniper y Kai durante el rodaje sobre Andy Warhol. Son 384 páginas, así que el Kindle resulta más cómodo para llevar la novela juvenil de John Green en el móvil y leer por ratos en transporte o entre clases. Si se piensa regalar o conservar junto a otros libros de romance, el ejemplar en papel se entrega y se guarda mejor.",
+      "texto": "Un final, de Hollywood puede elegirse en tapa blanda o Kindle. La edición impresa de Nube de Tinta tiene 384 páginas en castellano y lleva fecha editorial de noviembre de 2026. Kindle constituye la alternativa digital escrita de esta novela de John Green sobre Juniper, Kai y el entorno cinematográfico de Hollywood.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Noches blancas: Tres historias de amor inolvidables comparte con Un final, de Hollywood el romance y la participación de John Green. La diferencia está en la estructura y el conflicto: Noches blancas: Tres historias de amor inolvidables reúne tres historias firmadas por John Green, Lauren Myracle y Maureen Johnson, mientras que Un final, de Hollywood sigue a Juniper y Kai durante el rodaje de una película sobre Andy Warhol.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415594772"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "de749d8b01d3f6fd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788428575904",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 90 páginas, el texto de Jaime Comabella Callizo encaja con lectores interesados en cuestiones de religión y espiritualidad que prefieran una lectura breve. No resulta adecuado para quien busque ficción narrativa, manuales técnicos o desarrollos exhaustivos.",
+      "texto": "Jaime Comabella Callizo titula Amén (pero no a todo) (Ahora lo entiendo) con una reserva explícita tras Amén. Ahora lo entiendo marca la colección en la que se presenta esa reflexión.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial San Pablo reúne 90 páginas ligeras, fáciles de transportar o entregar como detalle impreso. Al no constar versiones en Kindle ni en audiolibro, la consulta se limita al ejemplar físico.",
+      "texto": "Amén (pero no a todo) (Ahora lo entiendo) tiene 90 páginas en tapa blanda de Editorial San Pablo. Jaime Comabella Callizo queda en castellano y en impreso único, sin Kindle ni audiolibro disponibles. Ahora lo entiendo es la colección que nombra el título.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caer y levantarse. 12 razones para seguir enumera 12 razones en su título. Amén (pero no a todo) (Ahora lo entiendo), de Jaime Comabella Callizo, se distingue por el pero no a todo que matiza el Amén.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788413685762"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d91df89266975d4",
-  "origen": "gemini-web"
+  "fuente_hash": "b9778e3d9820fa65",
+  "origen": "meta-web"
 }

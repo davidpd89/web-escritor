@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que busca humor en un libro corto de 32 páginas de Maggie Hutchings. Quien busque chistes sueltos o una novela por capítulos encontrará un formato distinto en ¡Tu cumple fue el mejor!.",
+      "texto": "¡Tu cumple fue el mejor!, de Maggie Hutchings, está destinado al público infantil y combina el humor con una temática relacionada con los cumpleaños. El título sitúa la atención en una celebración ya ocurrida, dentro de una obra publicada por Pijama Books.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de Pijama Books, pensado para leer en papel y no en pantalla. Con 32 páginas, ¡Tu cumple fue el mejor! se termina en una sentada y se puede releer enseguida si el humor funciona con ese lector infantil. La tapa dura lo hace más práctico para regalar, llevar en la mochila o dejarlo en una estantería infantil de uso frecuente.",
+      "texto": "¡Tu cumple fue el mejor!, de Maggie Hutchings, se presenta en tapa dura, con 32 páginas y una edición en castellano de Pijama Books. El volumen pertenece a la literatura infantil de humor y tiene como tema una celebración de cumpleaños. Esta edición, publicada el 25 de marzo de 2026, reúne la propuesta de Maggie Hutchings en un libro impreso de extensión breve.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
+        "autores",
+        "edicion",
         "formatos_disponibles",
-        "categorias"
+        "formato_edicion",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición), de Anouk Ricard, comparte con ¡Tu cumple fue el mejor!, de Maggie Hutchings, su orientación infantil y humorística. La obra de Anouk Ricard identifica una pandilla y se presenta como el tomo 3, mientras Maggie Hutchings sitúa el humor alrededor de un cumpleaños.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388154355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b69a225c07bc8d5c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788412587548",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuidar la tierra del huerto en Permacultura se centra en mejorar la tierra de cultivo, según su subtítulo. Quien no tenga huerto ni interés por cultivar encontrará un manual muy concreto de 120 páginas.",
+      "texto": "Blaise Leclerc centra Cuidar la tierra del huerto en Permacultura en cómo mejorar la tierra de cultivo. Quien cultiva un huerto y sigue la permacultura tiene el asunto concreto en el subtítulo.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "120 páginas de Cuidar la tierra del huerto en Permacultura en tapa blanda permiten consultarlo cerca del huerto, marcar apartados sobre la tierra de cultivo y volver a ellos en otra temporada. Para usarlo como manual de consulta, el papel aguanta mejor el ir y venir entre páginas que una lectura seguida. Al no constar formato digital, no se puede ampliar una tabla o buscar un término en el móvil desde el propio libro.",
+      "texto": "Cuidar la tierra del huerto en Permacultura: Cómo mejorar la tierra de cultivo: 36, de Blaise Leclerc, llega en tapa blanda con La Fertilidad de la Tierra Ediciones. Son 120 páginas en castellano centradas en mejorar la tierra de cultivo. Kindle y audiolibro no figuran entre los formatos disponibles de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que quieren las abejas: La apicultura tal como la Naturaleza la concibió: 11 (Los libros de Ceres), de Jacqueline Freeman y Susan Chernak, pasa del huerto a la apicultura. Ciencia de la escalada y otras mentiras: De la teoría a la realidad, de Gonzalo Riobó Brosse, se aleja hacia la escalada, frente a la tierra de cultivo de Blaise Leclerc.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412587586",
+        "isbn-9788498297270"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6ec0de53c51b29f",
+  "fuente_hash": "dd2dda5bb0aae33a",
   "origen": "meta-web"
 }

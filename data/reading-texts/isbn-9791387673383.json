@@ -4,34 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los árboles monumentales de Euskal Herria y en un enfoque de ensayo. No encaja con quien busca ficción ni con quien espera un manual infantil de naturaleza.",
+      "texto": "Quienes se interesan por el arbolado singular de Euskal Herria hallan en Euskal Herriko zuhaitz monumentalak / Árboles monumentales de Euskal Herria (Ensayo) un trabajo de Vicente Guinea González de Artaza. La obra cruza la mirada científica con el interés visual por el patrimonio natural.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda los árboles monumentales de Euskal Herria, como anuncia el título bilingüe Euskal Herriko zuhaitz monumentalak / Árboles monumentales de Euskal Herria (Ensayo). Vicente Guinea González de Artaza firma una obra de 134 páginas situada entre ciencia, arte y diseño.",
+      "texto": "Los ejemplares arbóreos monumentales de Euskal Herria centran este ensayo bilingüe en el título y editado en castellano. Combina divulgación científica y arte y diseño desde su publicación el 2026-05-13.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa dura para esta edición de Ediciones Beta III Milenio. En 134 páginas, ese formato favorece conservarlo y consultarlo en casa más que llevarlo como lectura ligera de bolsillo.",
+      "texto": "Ediciones Beta III Milenio, S.l. reúne Euskal Herriko zuhaitz monumentalak / Árboles monumentales de Euskal Herria (Ensayo) en un volumen de tapa dura en castellano con 134 páginas. Esta tirada del 13 de mayo de 2026, identificada con el ISBN 9791387673383, constituye la única opción disponible en esta ficha, sin alternativa en tapa blanda ni en digital.",
       "evidencias": [
+        "titulo",
+        "edicion",
+        "idioma",
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El arte de ser humanos (Imago Mundi), de David Bueno Torrens, comparte el cruce entre reflexión científica y cultura, aunque cambia el territorio vasco por la antropología. Respecto a De Saturno a la locura: Ciencia en el Museo del Prado: 23 (Arca de Darwin), de Álvaro Martínez Camarena, mantiene el diálogo con lo visual pero sustituye los árboles por colecciones museísticas.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423366866",
+        "isbn-9788419964472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8d2be9d4d331703b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

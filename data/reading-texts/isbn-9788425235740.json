@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788425235740",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien quiere aprender a dibujar flores con un manual paso a paso de 144 páginas, centrado en ese motivo concreto. Encaja con aficionados al dibujo que prefieren seguir instrucciones por fases antes que teoría general del arte. Quien busque anatomía, cerámica o acuarela encontrará aquí un tema y una técnica distintos.",
+      "texto": "Chloe Wilson propone Dibujar flores como manual paso a paso, centrado en flores y en avanzar por pasos. Sus 144 páginas y su clasificación en arte y diseño lo orientan a practicar dibujo con una guía concreta. Editorial GG lo publicó el 2025-03-17.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda de Editorial GG y en Kindle, con 144 páginas en la edición física. El papel se puede dejar abierto junto a la hoja de dibujo y consultar el paso siguiente sin tocar una pantalla; el Kindle sirve para ampliar la vista en un dispositivo y llevarlo a clase. Para practicar con las manos ocupadas, el ejemplar físico resulta más directo.",
+      "texto": "144 páginas en tapa blanda forman el impreso de Editorial GG para Dibujar flores. También hay Kindle, así que el manual paso a paso se puede seguir en papel o en digital. La fecha editorial es 2025-03-17.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Taller de dibujo. Flores: Aprende a dibujar con formas simples 60 flores, animales y otros elementos comparte las flores, pero añade animales y otros elementos. Arborum trazo a trazo: Un manual para crear árboles con acuarela se diferencia porque se centra en árboles con acuarela, no en flores paso a paso.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425236068",
+        "isbn-9788425235689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9dedb7ad539e2da",
+  "fuente_hash": "ec444ac20bb3561d",
   "origen": "meta-web"
 }

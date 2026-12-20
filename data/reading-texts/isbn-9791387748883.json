@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que quieren una novela de 320 páginas de Peter Heller. Quien prefiera romance, historia sin especulación o lecturas muy breves tendrá aquí otra propuesta.",
+      "texto": "Peter Heller firma La constelación del perro / The Dog Stars, clasificada en ciencia ficción. Quien busque narrativa de ese género en castellano encuentra aquí una novela de 320 páginas.",
       "evidencias": [
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La constelación del perro / The Dog Stars se maneja como novela de lectura continuada, con 320 páginas en un ejemplar flexible para llevar a diario. El papel conviene a quien subraya o dobla esquinas, pero ocupará más que una edición digital. Es el único formato disponible, sin tapa dura ni lectura en pantalla.",
+      "texto": "Blackie Books la edita en tapa blanda con 320 páginas. No consta edición en Kindle ni en audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuna de Gato / Cat's Cradle, de Kurt Vonnegut, sirve como contraste dentro de la ciencia ficción. Aquí el título bilingüe La constelación del perro / The Dog Stars y la autoría de Peter Heller marcan otra propuesta frente a Kurt Vonnegut.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387748784",
+        "isbn-9791387748906"
       ]
     }
   ],

@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela contemporánea de Catherine Lacey en castellano, en una lectura de 224 páginas. No encaja con quien prefiera relatos breves o una trama de misterio, porque el libro se presenta como narrativa contemporánea.",
+      "texto": "Catherine Lacey firma El libro moebius (Literaturas) dentro de la colección Literaturas de Alfaguara. Su extensión de 224 páginas lo sitúa como una novela breve frente a títulos más largos de esa misma colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 224 páginas se prestan a la lectura tranquila en casa y al préstamo. En Kindle, el mismo texto de Catherine Lacey se lleva entero en el móvil y pesa menos en la bolsa.",
+      "texto": "El libro moebius (Literaturas), de Catherine Lacey, se edita en Alfaguara en castellano con 224 páginas en tapa blanda. La alternativa es Kindle, con el mismo título de la colección Literaturas. No consta tapa dura ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los infinitos (Literaturas), de John Banville, comparte la colección Literaturas, pero cambia la autoría de Catherine Lacey. Nueva York: 6 (¡Buen viaje!) mantiene a Catherine Lacey y se presenta con otra colección en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399142525",
+        "isbn-9788420479323"
       ]
     }
   ],

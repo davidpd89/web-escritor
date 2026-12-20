@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arkady Martine firma La casa de la rosa: 46 (Noches Negras), ciencia ficción y relatos en 128 páginas. Quien busca una novela larga y única encontrará una extensión breve y otro formato.",
+      "texto": "Arkady Martine firma La casa de la rosa: 46 (Noches Negras), incluido en relatos y ciencia ficción. El título lo identifica como el n.º 46 de Noches Negras y concentra la atención en una casa y una rosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La casa de la rosa: 46 (Noches Negras), de Arkady Martine, suma 128 páginas vinculadas a relatos y ciencia ficción. La Tapa blanda de Nocturna Ediciones da un volumen ligero para una tarde, un trayecto o una lectura entre libros más largos. Como regalo, esa brevedad reduce el compromiso frente a una novela extensa del mismo registro.",
+      "texto": "128 páginas en tapa blanda forman La casa de la rosa: 46 (Noches Negras), de Arkady Martine. Nocturna Ediciones publica en castellano el volumen identificado por el título como el n.º 46 de Noches Negras, vinculado a relatos y ciencia ficción. Su fecha editorial es 2026-02-16 y el formato disponible es la tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial",
         "formatos_disponibles",
-        "editorial"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El diseño de los dioses: 4 (El Protocolo de Edén) también forma parte de una serie numerada, pero su referencia es El Protocolo de Edén frente a Noches Negras. Dragonflies: Nada es lo que parece plantea un engaño desde el subtítulo, mientras Arkady Martine nombra una casa concreta en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781794850323",
+        "isbn-9798237284720"
       ]
     }
   ],

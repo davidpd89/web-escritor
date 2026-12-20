@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores de público infantil y juvenil que disfrutan con relatos de fantasía de largo aliento, pues alcanza las 336 páginas. No encaja con quien busca libros muy cortos de iniciación o textos informativos sin ficción.",
+      "texto": "Adecuado para público infantil y juvenil que busque fantasía breve o de extensión media con un título de aire fabuloso. La canción del saltamontes, escrita por Julia Kahrs, figura en el catálogo bajo fantasía e infantil y juvenil. Se publicó el 2026-10-19 en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La canción del saltamontes se ofrece en tapa blanda y en Kindle. La tapa blanda de Nórdica Libros funciona bien para tener el ejemplar en papel o regalar, mientras que la versión Kindle permite llevar sus 336 páginas en el móvil o en un lector electrónico.",
+      "texto": "Nórdica Libros publica La canción del saltamontes en tapa blanda con 336 páginas y también en formato Kindle. Ambas opciones corresponden al ISBN 9791388306334 en castellano.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a MÁGICAS 2 - La canción secreta de las sirenas: (Libros para niñas de 7, 8 y 9 años) (Jóvenes lectores), de María Lozano Cano, La canción del saltamontes no figura en la ficha como numerada y alcanza 336 páginas. Con A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte, comparte el terreno de fantasía para lectores jóvenes, pero aquí la firma es de Julia Kahrs.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387741389",
+        "isbn-9788410558595"
       ]
     }
   ],

@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde mueren las bestias, de Scott Preston, plantea su misterio en 320 páginas, ya una extensión para varias sesiones. Encaja con quien busca misterio con recorrido y no una historia resuelta en una tarde. Quien evita ese género, o prefiere narrativa contemporánea sin misterio, encontrará una propuesta demasiado centrada en él.",
+      "texto": "Donde mueren las bestias, de Scott Preston, pertenece al misterio y thriller, con una clasificación editorial vinculada también a la narrativa contemporánea. El título introduce la muerte de las bestias como elemento central de su identidad. Impedimenta publica esta obra en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "320 páginas de Scott Preston en Tapa blanda de Impedimenta dan un ejemplar completo para leer en casa, prestar o regalar a un lector de misterio. Kindle lleva Donde mueren las bestias al móvil o al lector electrónico, útil si esas 320 páginas se van a leer en desplazamientos. La elección depende de si se quiere objeto en papel o lectura sin cargar el volumen.",
+      "texto": "Impedimenta ofrece Donde mueren las bestias en tapa blanda y Kindle. La edición impresa de Scott Preston tiene 320 páginas en castellano y lleva el ISBN 9791387641252. Kindle constituye la alternativa digital al volumen publicado en tapa blanda.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bestias extrañas, de Yan Ge, comparte con Donde mueren las bestias, de Scott Preston, la presencia de las bestias como referencia central del título. La diferencia está en el aspecto destacado: Yan Ge pone el acento en su carácter extraño, mientras que Scott Preston introduce su muerte. Esta comparación permite distinguir los motivos anunciados por ambas obras sin atribuirles conflictos concretos.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399274523"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "80df55f5649d9486",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

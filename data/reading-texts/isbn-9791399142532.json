@@ -1,28 +1,46 @@
 {
   "id": "isbn-9791399142532",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de viajes interesados en Japón, en un libro de Isabella Bird de 336 páginas. El título lo identifica como el n.º 2 de Meridianos, y no encaja con quien busca una guía práctica de direcciones y horarios.",
+      "texto": "Japón es el territorio central de Japón inexplorado: 2 (Meridianos), de Isabella Bird. El título anuncia una aproximación viajera al país desde el interés por sus lugares menos explorados. Su pertenencia a Meridianos lo relaciona con otras obras de viajes, y el título lo identifica con el número 2.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato cómodo para leer sus 336 páginas en casa y prestarlo o regalarlo. Al no figurar Kindle entre los formatos disponibles, la lectura queda ligada al ejemplar en papel.",
+      "texto": "Las 336 páginas de Japón inexplorado: 2 (Meridianos) se presentan en tapa blanda. La Línea del Horizonte Ediciones publica esta edición en castellano de la obra de Isabella Bird. El volumen lleva el ISBN 9791399142532.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónica japonesa: 1 (Meridianos), de Nicolas Bouvier, comparte con Japón inexplorado: 2 (Meridianos) el escenario japonés y la pertenencia a Meridianos. La diferencia está en el enfoque anunciado: Nicolas Bouvier presenta una crónica de Japón, mientras que Isabella Bird destaca su carácter inexplorado. Los títulos identifican ambos volúmenes con los números 1 y 2, respectivamente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412901337"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e366d55d8b4f68ce",
-  "origen": "meta-web"
+  "fuente_hash": "aa642f7947de8390",
+  "origen": "copilot-web"
 }

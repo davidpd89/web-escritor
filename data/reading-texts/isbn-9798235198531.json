@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tegre Solitario, de Hassan Mambosasa, encaja con quien quiere probar una aventura en formato muy breve antes de comprometerse con una novela larga. Sus 50 páginas permiten leerlo de una sentada y decidir si el tono del autor convence. No encaja con quien espere subtramas, un mundo desarrollado durante cientos de páginas o una saga extensa.",
+      "texto": "Hassan Mambosasa firma Tegre Solitario, incluido en aventuras, fantasía y relatos. Esa triple clasificación lo aleja de una novela larga de un solo género y lo acerca al relato breve de aventuras con fantasía. El adjetivo Solitario del título pone el foco en un personaje o figura en solitario.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Mambosasa viene en tapa blanda y es la única disponible. Con 50 páginas, funciona como lectura de trayecto, de sala de espera o de una tarde, y apenas ocupa en un bolsillo grande. Su cubierta flexible lo hace menos adecuado para guardar años entre tomos pesados que lo deformen.",
+      "texto": "Tegre Solitario tiene solo 50 páginas en la edición de Mambosasa. Salió el 2024-10-21 en tapa blanda y en castellano. Es el único formato disponible para este texto de Hassan Mambosasa.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arzan Cuernoscuro (Valkiria), de Nacho Ruiz Hens, se presenta dentro de Valkiria. Tegre Solitario, de Hassan Mambosasa, se diferencia por su clasificación conjunta en aventuras, fantasía y relatos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412825152"
       ]
     }
   ],

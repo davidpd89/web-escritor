@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca memorias de emigración contadas en primera persona, con Barcelona en 1960 como contexto. No encaja con quien espera ficción o un ensayo general sobre migración, porque Orígenes: Mi emigración a Barcelona en 1960 es un relato biográfico de Etelvina Pasión Martín Morales.",
+      "texto": "Barcelona en 1960 es el destino y el año que anuncia Orígenes: Mi emigración a Barcelona en 1960. Etelvina Pasión Martín Morales cuenta esa emigración en primera persona según el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 304 páginas de extensión media que se sostienen bien en mano para lectura reposada. Ese formato de El Punt Volat, Serveis Editorials facilita el subrayado y el préstamo.",
+      "texto": "Orígenes: Mi emigración a Barcelona en 1960, de Etelvina Pasión Martín Morales, se publica en tapa blanda con 304 páginas. El Punt Volat, Serveis Editorials firma la edición en castellano fechada el 2026-11-13, con ISBN 9791399122893. No figuran Kindle, tapa dura ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas por Barcelona: 7 comparte Barcelona como referencia central. Orígenes: Mi emigración a Barcelona en 1960 se diferencia porque narra una emigración fechada en 1960, frente al planteamiento de crónicas de Crónicas por Barcelona: 7.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412869125"
       ]
     }
   ],

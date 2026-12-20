@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea dispuestos a una novela de 400 páginas. El título, Últimos especímenes antes de la extinción, sugiere pérdida y final, así que encaja menos con quien busque una lectura ligera.",
+      "texto": "Últimos especímenes antes de la extinción, de Maria Reva, pertenece a la narrativa contemporánea. El título introduce la idea de unos últimos especímenes ante una posible desaparición, que constituye su referencia temática explícita. Feltrinelli Editores presenta la obra dentro de la ficción contemporánea.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 400 páginas de Últimos especímenes antes de la extinción se manejan mejor que en un formato rígido para leer a diario, doblar la cubierta y llevarlo en una bolsa. En Kindle se lleva entero sin cargar el volumen y se retoma en cualquier pausa. Para lectura continuada en casa el papel resulta cercano; para una novela larga en movimiento, el Kindle reduce el peso.",
+      "texto": "Las 400 páginas de Últimos especímenes antes de la extinción corresponden a la edición en tapa blanda de Feltrinelli Editores. La novela de Maria Reva también figura en Kindle. La publicación impresa está editada en castellano y lleva el ISBN 9791388111068.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A pesar de todo, yo comparte con Últimos especímenes antes de la extinción una formulación titular marcada por la persistencia ante una situación adversa. María Macarena Clavería Mayoral utiliza una afirmación personal, mientras que Maria Reva introduce una referencia colectiva a los últimos especímenes y su posible desaparición. Esta última obra está clasificada como narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388508554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b5dd948554ca7278",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

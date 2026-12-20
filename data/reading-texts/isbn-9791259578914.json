@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blanco y negro. El libro de alto contraste nº1 para bebés (FICCIÓN), de Tana Hoban, encaja con familias que buscan estimulación visual desde los primeros días. No encaja con quien busca texto narrativo largo, porque reúne 14 imágenes en blanco y negro.",
+      "texto": "14 imágenes en blanco y negro de Tana Hoban se dirigen a bebés desde sus primeros días, cuando sus ojos necesitan altos contrastes. Blanco y negro. El libro de alto contraste nº1 para bebés busca estimular la visión con esas imágenes, sin relato que seguir. Es para mirar contraste, no para escuchar una historia.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Blanco y negro. El libro de alto contraste nº1 para bebés (FICCIÓN) ofrece 8 páginas en libro acordeón resistente que se sostiene solo. Al ser el único formato disponible, está pensado para manipulación diaria y apoyo en cuna.",
+      "texto": "8 páginas en tapa dura y forma de acordeón resistente que se sostiene solo definen Blanco y negro, de Tana Hoban. Magazzini Salani reúne ahí 14 imágenes en blanco y negro para bebés. El formato físico es parte del uso: se despliega y queda en pie frente al bebé.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mis primeros instrumentos de la música clásica. Con 7 melodías (Libros con sonido) estimula mediante melodías, mientras Blanco y negro trabaja con 14 imágenes de alto contraste. Bienvenidos a la orquesta. Una exploración musical de la orquesta usando la Sinfonía n.º 5 de Beethoven (NO FICCIÓN) se centra en la orquesta, no en la visión del bebé.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791259578662",
+        "isbn-9788408320494"
       ]
     }
   ],

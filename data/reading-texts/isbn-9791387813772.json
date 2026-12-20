@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo que buscan un texto firmado por Oyirum en torno a la deconstrucción que anuncia el título. No encaja con quien busca una novela o una lectura infantil, porque Antes muerta que sin silla: Cómo me empoderé desde la deconstrucción se presenta como ensayo y suma 216 páginas.",
+      "texto": "Antes muerta que sin silla: Cómo me empoderé desde la deconstrucción, de Oyirum, interesa a lectores adultos que buscan un relato personal sobre el empoderamiento y la revisión de las propias ideas. El título presenta ese proceso en primera persona y la obra aparece vinculada tanto a las memorias como a las cuestiones políticas y sociales.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda sirve para leer y anotar en papel un volumen de 216 páginas, fácil de llevar en una bolsa. En Kindle, Antes muerta que sin silla: Cómo me empoderé desde la deconstrucción se lee en el móvil o en un lector electrónico sin cargar el ejemplar impreso.",
+      "texto": "Antes muerta que sin silla: Cómo me empoderé desde la deconstrucción puede elegirse en tapa blanda o Kindle. La edición impresa de Plataforma Editorial tiene 216 páginas y está publicada en castellano; Kindle figura como la alternativa digital de la obra de Oyirum.",
       "evidencias": [
         "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desobedientes: Familiares de genocidas por la Memoria, la Verdad y la Justi (HISTORIA URGENTE), de Verónica Estay Stange, comparte con Antes muerta que sin silla: Cómo me empoderé desde la deconstrucción el interés por procesos personales vinculados a cuestiones sociales y políticas. La primera obra identifica a familiares de genocidas y su relación con la memoria y la justicia; Oyirum centra su título en el empoderamiento mediante la deconstrucción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789878231297"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4dac8af4977a17dc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

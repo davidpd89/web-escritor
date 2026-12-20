@@ -1,29 +1,31 @@
 {
   "id": "isbn-9788410906945",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a personas interesadas en desarrollar una actividad profesional relacionada con la organización de bodas. Su enfoque formativo y empresarial responde a intereses laborales, frente a quienes buscan una novela romántica o una lectura de ficción ambientada en celebraciones nupciales.",
+      "texto": "MARRY ME: El máster para conseguir el éxito como Wedding Planner, de Yessi Morel, se centra en la formación para desarrollar una actividad profesional relacionada con la organización de bodas. El título presenta el aprendizaje como un máster y vincula esa preparación con el éxito profesional. Su orientación combina formación y actividad empresarial.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 196 páginas y permite incorporar anotaciones durante la formación profesional. La edición Kindle facilita la consulta desde dispositivos compatibles, especialmente cuando se alterna la lectura con otras actividades de trabajo.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "MARRY ME: El máster para conseguir el éxito como Wedding Planner puede elegirse en tapa blanda o Kindle. La edición impresa de Editorial Letra Minúscula tiene 196 páginas y está publicada en castellano. Kindle ofrece la alternativa digital del manual de Yessi Morel, mientras que la extensión indicada corresponde al volumen en papel.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la orientación empresarial con Cómo crear y consolidar tu propia marca de joyería, de Jose Luis Fettolini, y Cómo crear y gestionar tu proyecto craft. Guía de negocios para makers y artesanos (GGDIY), de Mònica Rodríguez Limia. La diferencia reside en el sector profesional: Yessi Morel aborda la organización de bodas, frente a la joyería y los negocios artesanales.",
+      "texto": "Cómo crear y consolidar tu propia marca de joyería, de Jose Luis Fettolini, comparte con MARRY ME: El máster para conseguir el éxito como Wedding Planner el interés por desarrollar una actividad empresarial en un sector especializado. Jose Luis Fettolini se centra en la creación y consolidación de una marca de joyería, mientras que Yessi Morel plantea la formación para ejercer como Wedding Planner.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,13 +33,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410650534",
-        "isbn-9788425229626"
+        "isbn-9788410650534"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1dec2f10fa58d807",
-  "origen": "chatgpt-web"
+  "fuente_hash": "36389d2351885b08",
+  "origen": "copilot-web"
 }

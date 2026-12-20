@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica sobre historia y sigue a José Luis Pescador; La caída de Tenochtitlan / The Fall of Tenochtitlan entra por esa combinación que indica Grijalbo. No encaja con quien quiere solo texto ensayístico o una novela sin componente gráfico.",
+      "texto": "Tenochtitlan y su caída dan título bilingüe a la obra de José Luis Pescador, incluida en cómic y novela gráfica e historia. El interés está en ese episodio nombrado, contado en formato gráfico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 256 páginas que en cómic facilitan pasar viñetas y consultar mapas a doble página. Para esta edición de Grijalbo, ese soporte sostiene mejor la lectura visual que una versión solo digital.",
+      "texto": "José Luis Pescador desarrolla La caída de Tenochtitlan / The Fall of Tenochtitlan en 256 páginas de cómic y novela gráfica e historia. Grijalbo lo publica en castellano en tapa blanda, con fecha de 2023-05-23.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "categorias",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La interminable conquista de México / The Endless Conquest of Mexico, de RIUS, comparte el título bilingüe y el marco de la conquista de México. La caída de Tenochtitlan / The Fall of Tenochtitlan se concentra en Tenochtitlan.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073872911"
       ]
     }
   ],

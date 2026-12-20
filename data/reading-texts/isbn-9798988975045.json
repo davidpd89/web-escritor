@@ -1,29 +1,43 @@
 {
   "id": "isbn-9798988975045",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca religión y espiritualidad centrada en la evangelizacion, en un texto breve de 94 páginas de R. Larry Moyer. El título anuncia doce intimidaciones y mentiras que obstaculizan esa tarea, así que la elección es temática y directa. Queda lejos de quien busque ficción, una lectura larga o un enfoque ajeno a ese asunto.",
+      "texto": "R. Larry Moyer enumera 12 intimidaciones relacionadas con la evangelizacion en el subtítulo. Quien trabaja en evangelizacion y busca identificar esas mentiras atribuidas a Satanas tiene aquí el planteamiento.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 94 páginas para llevar y consultar. 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion se lee en papel por apartados.",
+      "texto": "94 páginas reúne 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion en la tapa blanda de Evantell, Inc, publicada el 2024-03-01. R. Larry Moyer queda en ese único volumen impreso breve, identificado como Tapa blanda · Evantell, Inc.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprende a manejar la Biblia: Para disfrutar y asombrarse con la lectura de la Sagrada Escritura (Nueva Evangelización), de Óscar García Aguado, comparte el terreno de la evangelización. R. Larry Moyer se centra en intimidaciones concretas, frente al manejo de la Biblia de Óscar García Aguado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788497156899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc799bcb28420000",
+  "fuente_hash": "9c6b8785c80d277d",
   "origen": "meta-web"
 }

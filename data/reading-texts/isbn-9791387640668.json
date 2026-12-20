@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de narrativa criminal interesados en historias construidas alrededor de un asesinato. El planteamiento anunciado en el título sitúa el delito en el monte Fuji, por lo que responde a un interés diferente del de quienes buscan aventuras sin un componente criminal.",
+      "texto": "Shizuko Natsuki coloca un asesinato en el monte Fuji, como dice el título de Asesinato en el monte Fuji. Se clasifica en misterio y thriller y se lee en castellano. Quien busca un crimen con escenario nombrado en el propio título, el monte Fuji, encuentra aquí esa propuesta.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la novela ocupa 304 páginas en castellano y puede conservarse junto a otros títulos de narrativa criminal. La edición Kindle permite continuar la lectura durante desplazamientos, utilizar marcadores digitales y ajustar el tamaño del texto.",
+      "texto": "Salamandra lo ofrece en tapa blanda de 304 páginas y en Kindle, en castellano. Asesinato en el monte Fuji tiene fecha editorial 2026-09-17. El ISBN 9791387640668 identifica la edición impresa.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinato en la Casa Rosa (Los crímenes de Loeiro 1) (Narrativa), de Arantza Portabales, también parte de un asesinato con lugar propio. Asesinato en el monte Fuji sitúa el suyo en el monte Fuji y firma Shizuko Natsuki.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426426710"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aa0cb5e771ecf8c4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

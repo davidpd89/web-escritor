@@ -1,41 +1,50 @@
 {
   "id": "isbn-9791388586545",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien estudia o trabaja en distribución y reparto de productos alimenticios a domicilio, con código COML0010, de Félix Sánchez Paredes. No encaja con quien busca cocina, recetas o gestión general sin logística de última milla.",
+      "texto": "Distribución, reparto y recogida de productos alimenticios a domicilio-COML0010 desarrolla formación sobre repartos y recogidas alimentarias de la mano de Félix Sánchez Paredes. En el catálogo aparece vinculada a economía y ensayo con fecha 2026-10-15.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 188 páginas, una extensión contenida para consulta en almacén o ruta. La edición de Ediciones Playa Blanca en tapa blanda facilita marcar procedimientos y llevarlo en mano.",
+      "texto": "Distribución, reparto y recogida de productos alimenticios a domicilio-COML0010 cuenta con 188 páginas en tapa blanda publicadas en castellano por Ediciones Playa Blanca. La ficha asigna el ISBN 9791388586545 y la fecha editorial 2026-10-15, con Tapa blanda · Ediciones Playa Blanca como única presentación registrada. No se listan ediciones digitales ni en audio para este manual de Economía y empresa y Manuales y formación.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "edicion"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Logística de flotas y sistemas telemáticos-COML009PO, de Félix Sánchez Paredes, del mismo autor, amplía la parte de flotas, mientras este se centra en el reparto a domicilio de alimentos. Trazabilidad y codificación-COML002PO, de Félix Sánchez Paredes, también de Félix Sánchez Paredes, coincide en lo alimentario pero aborda codificación y no el reparto.",
+      "texto": "Mientras Comercialización de productos turísticos-HOTT003PO, de María Dolores Ortuño Fernández, aborda la venta turística, este manual se concentra en la logística alimentaria a domicilio. Frente a Logística de flotas y sistemas telemáticos-COML009PO, de Félix Sánchez Paredes, aterriza el recorrido en la última milla de alimentos y recogidas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388586323",
-        "isbn-9791388586231"
+        "isbn-9791388586484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9adc4d80acba3701",
-  "origen": "meta-web"
+  "fuente_hash": "fd465fbc3bfd36fd",
+  "origen": "gemini-web"
 }

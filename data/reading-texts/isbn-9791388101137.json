@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Romance y Cómic y novela gráfica en manga y ya conoce a Machi Suehiro. No encaja si busca novela solo con texto o una entrega que no esté ligada a Fake fact lips n? 02/02 (Manga boys' love).",
+      "texto": "El título lo identifica como el n.º 02/02 de Manga boys' love, es decir, cierre de una serie de dos. Machi Suehiro firma Fake fact lips n? 02/02 (Manga boys' love), clasificado en romance y cómic y novela gráfica con 440 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda dentro de los formatos disponibles, con 440 páginas que se abren bien para la lectura de viñetas. Ese volumen se guarda como colección de Planeta Cómic y se transporta sin funda rígida.",
+      "texto": "440 páginas edita Planeta Cómic en tapa blanda. Esa es la única opción en formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fake Fact Lips nº 01/02 (Manga Boys Love) abre la serie de Machi Suehiro y marca el punto de entrada. Fake fact lips n? 02/02 (Manga boys' love) la cierra con 440 páginas, frente a otros Manga Yuri del catálogo como Café Liebe nº 12 (Manga Yuri).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387920364",
+        "isbn-9791387921880"
       ]
     }
   ],

@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mamá encaja con lectores adultos de narrativa contemporánea que buscan una obra breve de Pino Montalvo Jahrbeck, publicada por Editorial Calla Canalla. Sus 120 páginas lo alejan de quien espera una novela extensa o una saga.",
+      "texto": "Pino Montalvo Jahrbeck titula Mamá una obra de narrativa contemporánea publicada el 2024-12-18 por Editorial Calla Canalla. Con 120 páginas, la lectura se concentra en torno a la figura que nombra el título, sin la amplitud de una saga ni de una novela extensa. Es una opción breve dentro de la narrativa contemporánea en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "fecha_publicacion",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, en la edición de Editorial Calla Canalla de 120 páginas. Es un volumen fino en papel, fácil de llevar, de terminar en pocas sesiones y de regalar sin cubierta rígida.",
+      "texto": "Mamá se presenta en tapa blanda en Editorial Calla Canalla, fechada el 2024-12-18 y con ISBN 9788412814026. Son 120 páginas en castellano, un volumen fino frente a novelas de varios centenares de páginas. La ficha de formatos recoge únicamente esa encuadernación blanda.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que calla el humo se sitúa también en un terreno narrativo cercano por su título centrado en lo no dicho. Mamá, en cambio, pone el foco nominal en la figura materna y se resuelve en 120 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388532108"
       ]
     }
   ],

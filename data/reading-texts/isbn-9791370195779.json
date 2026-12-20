@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera una lectura breve de 66 páginas en castellano vinculada a la obra de Stefan Zweig y a los clásicos. Quienes busquen un desarrollo largo o géneros de evasión no encontrarán aquí ese formato.",
+      "texto": "Mendel y su relación con los libros dan nombre a Mendel, el de los libros: 1 (Clásicos Libres), de Stefan Zweig. La editorial lo sitúa entre clásicos y narrativa contemporánea. Sus 66 páginas lo diferencian de una novela extensa de Stefan Zweig y lo dejan como pieza corta dentro de Clásicos Libres.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
+        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 66 páginas se leen de una sentada y caben sin peso en cualquier bolso o mochila. No figura disponible en tapa dura, Kindle ni audiolibro en esta edición de Ed. Perelló.",
+      "texto": "Ed. Perelló ofrece las 66 páginas en tapa blanda, y además constan Kindle y audiolibro. La elección queda entre esa tapa blanda de Ed. Perelló y las dos versiones no impresas citadas.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Amok, de Stefan Zweig, y con Veinticuatro horas en la vida de una mujer, de Stefan Zweig, manteniendo el mismo horizonte de lectura. Se diferencia en su extensión de 66 páginas y en la edición de Ed. Perelló.",
+      "texto": "Novela de ajedrez (Clásicos), de Stefan Zweig, gira en su título en torno al ajedrez, mientras Mendel, el de los libros: 1 (Clásicos Libres) remite a Mendel y los libros. Carta de una desconocida (Clásicos), también de Stefan Zweig, se distingue por la carta que anuncia.",
       "evidencias": [
+        "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781021186362",
-        "isbn-9791387964443"
+        "isbn-9791387833503",
+        "isbn-9791387833527"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bad4163fb3dd76e",
-  "origen": "gemini-web"
+  "fuente_hash": "6c9c5c53ef8029e9",
+  "origen": "meta-web"
 }

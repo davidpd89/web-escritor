@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía en castellano y en obras de extensión reducida. Sus 96 páginas ofrecen una alternativa a la lectura de novelas, aunque pertenecen a un género distinto del que busca quien prefiere una narración extensa.",
+      "texto": "María Gómez Lara reúne poesía en La voz se nos expande: 25 (MÍNIMA). La referencia a la voz y el número 25 de la colección MÍNIMA dan las claves para quien sigue poemarios breves contemporáneos.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Sabina Editorial S.l. reúne 96 páginas de poesía en castellano. Su extensión permite llevar el volumen en el bolso o la mochila y leerlo en sesiones breves durante los desplazamientos. El formato en papel también facilita marcar versos, realizar anotaciones y recuperar fragmentos concretos durante la relectura.",
+      "texto": "96 páginas en tapa blanda componen La voz se nos expande: 25 (MÍNIMA), de María Gómez Lara, editado por Sabina Editorial S.l. en castellano el 2026-11-30. El número 25 y MÍNIMA identifican esta entrega poética dentro de su colección.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A solas, de María Jesús Martínez Ramos, sugiere intimidad desde el título, mientras La voz se nos expande: 25 (MÍNIMA) habla de una voz que se expande. Ambos son poemarios de autoras llamadas María, pero uno parte de la soledad y el otro de la expansión vocal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410907539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e5a07706baae2c57",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

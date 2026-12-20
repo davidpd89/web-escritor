@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige principalmente a lectores jóvenes que disfrutan de las historias románticas y disponen de tiempo para una lectura de 408 páginas. Encaja menos con quienes prefieren relatos breves o novelas juveniles alejadas de los conflictos sentimentales.",
+      "texto": "Sarah Dessen publica Cambio de planes (Ficción) con Gran Travesía, en romance juvenil. Son 408 páginas y el cambio de planes es el giro nombrado en el título. La marca (Ficción) acompaña al título en esta presentación.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disfrutar de sus 408 páginas en papel y conservar el ejemplar físico. La edición Kindle evita transportar ese volumen durante los desplazamientos y permite ajustar el tamaño de letra en dispositivos compatibles.",
+      "texto": "408 páginas en tapa blanda y versión en Kindle ofrece Gran Travesía para Cambio de planes (Ficción). Sarah Dessen firma una presentación fechada el 2026-10-21. La elección recogida es entre ese impreso y el Kindle, sin audiolibro listado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 citas a ciegas (Ficción), de Ashley Elston, comparte marca (Ficción) y pone las citas en el título. Sarah Dessen titula en cambio un cambio de planes, sin número de citas. Ambas se mueven en ficción juvenil romántica según sus títulos y marcas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d37def8841b1d34a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

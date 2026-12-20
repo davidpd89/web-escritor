@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en conocer los escritos de Antonio Benaiges y Nogués mediante la lectura de sus propios textos. Su naturaleza ensayística responde a una búsqueda diferente de la de quienes prefieren una novela o una narración de ficción.",
+      "texto": "Ediciones Valnera publica Escritos: Antonio benaiges y nogués: 51, de Antonio Benaiges y Nogués, dentro del ensayo y con el 51 en el título. Interesa a quien busque los escritos de Antonio Benaiges y Nogués reunidos bajo su propio nombre, en un volumen de 168 páginas.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne los escritos en un volumen de 168 páginas con cubierta flexible. El soporte impreso permite alternar la lectura continuada con la consulta de pasajes previamente señalados.",
+      "texto": "168 páginas reúne Ediciones Valnera en tapa blanda. Es el único formato disponible para estos Escritos de Antonio Benaiges y Nogués.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los ojos verdes: Escritos para Cahiers du cinéma (Cine) también reúne escritos de una autora, Marguerite Duras, pero vinculados a Cahiers du cinéma. Escritos: Antonio benaiges y nogués: 51 se ordena en cambio como n.º 51 y gira sobre Antonio Benaiges y Nogués.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388127229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "779776875299e091",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

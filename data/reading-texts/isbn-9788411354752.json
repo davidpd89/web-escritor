@@ -1,44 +1,43 @@
 {
   "id": "isbn-9788411354752",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un manual breve de guion, contenido y publicidad en redes, con 82 páginas en castellano situado en economía y empresa. No encaja con quien busque ficción o ensayo largo, porque Guion, contenido y publicidad en redes sociales-ADGG12 de Elsa Rubio Duce es formación práctica.",
+      "texto": "ADGG12 junta guion, contenido y publicidad en redes sociales en un mismo curso de Elsa Rubio Duce. Lo busca quien se forma en preparar piezas, publicarlas y promocionarlas, tres tareas que el título separa expresamente. Sus 82 páginas marcan un recorrido breve y centrado en redes sociales.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, edición de Avanza Editorial de 2026-10-27. Con 82 páginas, sirve para anotar y llevar a clase, sin versión digital o audio en la lista disponible.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "82 páginas suma el impreso en tapa blanda de Avanza Editorial, con fecha de publicación 2026-10-27. Guion, contenido y publicidad en redes sociales-ADGG12 se edita en castellano y firma Elsa Rubio Duce. No hay versión en Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Inteligencia artificial en el marketing digital, de Elsa Rubio Duce, comparte autora y ámbito de marketing digital, pero uno trata guion, contenido y publicidad en redes sociales-ADGG12 y el otro inteligencia artificial en el marketing. Frente a Psicología de ventas en pequeños establecimientos comerciales-COMT0107, de Elsa Rubio Duce, ambos son manuales breves de la misma autora, con canal distinto: redes sociales frente a pequeño comercio.",
+      "texto": "Inteligencia artificial en el marketing digital se acerca por el terreno digital y comercial. Este título se centra en guion, contenido y publicidad en redes sociales; el afín pone el acento en la inteligencia artificial aplicada al marketing.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411354653",
-        "isbn-9788411354721"
+        "isbn-9788411354653"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c21c89e37625b11",
+  "fuente_hash": "e42656f02ea53fa6",
   "origen": "meta-web"
 }

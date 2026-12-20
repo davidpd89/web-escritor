@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788491597322",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a estudiantes y lectores adultos interesados en las biorrefinerías desde una perspectiva científica y económica. Por la especialización de su temática, responde a necesidades de formación concretas antes que a la búsqueda de una introducción general a la ciencia.",
+      "texto": "Ciencias Experimentales y de la Salud enmarca Biorrefinerías, una ineludible opción de futuro, con Eulogio Castro Galiano entre sus autores. UJA Editorial lo incluye en ciencia y economía.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 214 páginas de contenido especializado. El formato impreso facilita su utilización como material de estudio, con posibilidad de incorporar notas y señalar los pasajes que se quieran consultar posteriormente.",
+      "texto": "214 páginas tiene Biorrefinerías, una ineludible opción de futuro (Ciencias Experimentales y de la Salud) en tapa blanda. Es el único formato registrado para esta edición de UJA Editorial.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafíos de la economía: una perspectiva sectorial (Sociedad y Ciencias Sociales) comparte vecindad económica y autoría colectiva. Biorrefinerías, una ineludible opción de futuro se centra en las biorrefinerías dentro de Ciencias Experimentales y de la Salud.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491597223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b026a468c4c7a01e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0a3a30f56ad8d918",
+  "origen": "meta-web"
 }

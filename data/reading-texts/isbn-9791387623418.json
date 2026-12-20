@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quienes leen ensayo y política y actualidad en un volumen de 160 páginas. Quien busque narrativa de ficción o entretenimiento ligero encontrará un planteamiento distinto.",
+      "texto": "Joaquín Araújo reúne manifiestos en El libro de los manifiestos (Ensayo). Quien busca un ensayo construido en torno a manifiestos, y no una novela, tiene aquí esa forma declarada en el título.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Combina Tapa blanda y Kindle en la oferta de Ediciones Carena. La edición física de 160 páginas sirve para subrayar o regalar, mientras que Kindle facilita llevar el texto en el móvil o lector electrónico.",
+      "texto": "160 páginas en tapa blanda de Ediciones Carena forman El libro de los manifiestos (Ensayo). Hay también Kindle, sin tapa dura entre los formatos citados.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colonialismo digital: Por una crítica hacker-fanoniana nombra un objeto concreto, el colonialismo digital. El libro de los manifiestos (Ensayo), de Joaquín Araújo, se define por la forma manifiesto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399306408"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "648c63929a488fc2",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

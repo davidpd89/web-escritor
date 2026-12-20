@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren una extensión contenida de 160 páginas. Quien busque literatura infantil o un ensayo encontrará otro tipo de lectura en La mala mar: 99, de Valentín Carrera.",
+      "texto": "La mala mar, número 99, es la narrativa de Valentín Carrera en Ediciones del Viento. Quien busca una novela breve con el mar adverso como imagen central tiene 160 páginas con ese planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La mala mar: 99, de Valentín Carrera, está en tapa blanda en la edición de Ediciones del Viento en castellano. Con 160 páginas, resulta ligera para leer de una sentada larga o por partes en transporte público. La decisión es sencilla si se busca papel; no aparece una alternativa digital para leerla en el móvil.",
+      "texto": "La mala mar: 99, de Valentín Carrera, llega en castellano en tapa blanda de Ediciones del Viento, con 160 páginas y fecha editorial 2026-10-19. No hay versión en Kindle ni audiolibro entre los formatos disponibles, así que el número 99 se lee en ese impreso.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gorriona (Otras narrativas), de Reyes Aguilar, comparte la narrativa breve de colección. Carrera pone el peso en la mala mar y el número 99; Aguilar, en la gorriona del título y la serie Otras narrativas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410286702"
       ]
     }
   ],

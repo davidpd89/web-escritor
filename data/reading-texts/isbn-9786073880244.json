@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cara oculta de Sheinbaum / The Hidden Face of the President interesa a lectores de Poder y política y Ensayo que quieren acercarse a una figura pública concreta de la mano de Elena Chávez. No encaja con quien busca novela ni con quien evita los perfiles políticos de 216 páginas.",
+      "texto": "Elena Chávez firma en La cara oculta de Sheinbaum / The Hidden Face of the President un trabajo vinculado al poder y la política, pensado para quienes siguen el debate sobre la presidencia. Quienes busquen un tratado teórico extenso o un relato de ficción encontrarán aquí un enfoque pegado a la coyuntura institucional.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en Tapa blanda, con 216 páginas que facilitan la lectura continua y las anotaciones al margen. Al ser el único registro, no hay que elegir entre digital o audiolibro para esta edición.",
+      "texto": "Con 216 páginas en castellano, la edición impresa de Penguin Random House Grupo Editorial llega en tapa blanda y convive con versiones en Kindle y audiolibro. El formato digital y el audio amplían el acceso a este título con fecha de publicación del 2027-03-16 frente al volumen físico.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formato_edicion",
+        "idioma",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a «Totalitarismo total / Total Totalitarianism», de Pedro Salazar Ugarte, este volumen se acerca al examen de los regímenes y el poder, aunque aquí el foco recae en la figura de Sheinbaum. También comparte espacio en el catálogo con «Narcopedia», de Alejandro Almazán, con un abordaje menos centrado en una única jefatura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073880305",
+        "isbn-9786073871099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d45cbafee27e037",
-  "origen": "meta-web"
+  "fuente_hash": "4b8363a75f5b7bc8",
+  "origen": "gemini-web"
 }

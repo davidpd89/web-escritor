@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Secretos, mentiras y Shakespeare encaja con lectores adultos que buscan narrativa contemporánea. Su extensión de 448 páginas corresponde a una novela de recorrido amplio, en edición de Roca Editorial.",
+      "texto": "Patricia Lorente firma Secretos, mentiras y Shakespeare (Novela), una novela de 448 páginas. Quien busca narrativa contemporánea con Shakespeare nombrado en el título tiene aquí esa combinación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 448 páginas de Secretos, mentiras y Shakespeare en una edición física de Roca Editorial. Es un volumen de extensión considerable, en castellano y con encuadernación flexible, adecuado para quien prefiere leer en papel y conservar el libro en una estantería. Es el único formato disponible en esta edición de Patricia Lorente.",
+      "texto": "448 páginas en castellano forman Secretos, mentiras y Shakespeare (Novela), de Patricia Lorente, en Roca Editorial. La fecha de publicación es 2027-02-11 y la encuadernación, en tapa blanda. No se ofrece en Kindle ni en audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "idioma",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "idioma",
-        "edicion"
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mentira que nos separa (Verdades y mentiras), de Laura Grey, comparte la mentira como palabra central del título. Secretos, mentiras y Shakespeare (Novela), de Patricia Lorente, añade secretos y Shakespeare a ese eje.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409960910"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b4f4f356ef59554d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que quieren un libro de 50 páginas en castellano sobre crianza compartida con tramo infantil, firmado por Isabel Muñiz Ordieres. No encaja si se busca una novela juvenil extensa o un tema fuera de Familia e Infantil y juvenil.",
+      "texto": "Isabel Muñiz Ordieres firma este título de 50 páginas enmarcado en el ámbito familiar e infantil. A partir de su planteamiento de secreto que ha llegado el momento de contar, se ajusta a lecturas compartidas en familia con niños pequeños.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Te cuento un secreto?: El momento ha llegado. está en Tapa blanda, con 50 páginas en la edición de Isabel Muñiz. Ese formato ligero se presta a la lectura en voz alta y a guardarlo para releer en momentos concretos.",
+      "texto": "Isabel Muñiz publica este libro de 50 páginas en tapa dura y en tapa blanda. Con la misma extensión en castellano, la diferencia reside en elegir cubiertas rígidas o flexibles para la lectura en casa.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Corazón Crece, El. Enzo Tiene Una Hermanita: 5 | CUENTO interactivo con SOLAPAS para gestionar los celos de manera respetuosa cuando llega un nuevo hermanito. de Marta Prada, que emplea solapas interactivas para tratar los celos, la obra de Isabel Muñiz Ordieres mantiene un formato convencional de 50 páginas. También se distingue de Diario secreto de 2 hermanas magas: Magia, pifias y mucha superación. Lectura preadolescente de Niñas del Mago, que apunta a un público preadolescente con fantasía y magia.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409924523",
+        "isbn-9788410252585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84e5b6c6edd82e26",
-  "origen": "meta-web"
+  "fuente_hash": "6585db73dce9427d",
+  "origen": "gemini-web"
 }

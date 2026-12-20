@@ -1,28 +1,49 @@
 {
   "id": "isbn-9788411723756",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la cartomancia, el simbolismo de las hadas y las prácticas de reflexión espiritual. No responde a las expectativas de quien busca una novela fantástica o una explicación científica de la suerte.",
+      "texto": "Barajar el mazo, formular una pregunta y recibir el mensaje de un hada concreta estructura la consulta de Nina Llinares. Las Hadas de la Suerte actúan mediante hechos sincrónicos y una afinidad femenina dirigida a metas y sueños.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Suerte, optimismo y energía al barajar guían cada respuesta del oráculo de Nina Llinares. El libro profundiza en el mundo de las hadas y en cómo una pregunta encuentra al hada idónea para responderla.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 168 páginas y permite conservar el volumen como material de consulta habitual. La cubierta rígida resulta práctica para protegerlo durante las sucesivas consultas del oráculo.",
+      "texto": "168 páginas en tapa dura de Ediciones Obelisco, en Cartomancia y tarot, acompañan el mazo de las Hadas de la Suerte. Oráculo de las hadas de la suerte consta solo en ese formato impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los arcanos del folclore (CARTOMANCIA Y TAROT) se presenta como caja con 50 cartas y libro guía de 112 páginas. Nina Llinares, autora de más de 29 libros según su presentación, centra su oráculo en hadas que responden a cada pregunta formulada.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411724166"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9370015b4244fec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "748e8f429a934bd1",
+  "origen": "meta-web"
 }

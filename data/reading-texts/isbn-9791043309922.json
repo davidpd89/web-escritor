@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mochi y sus amigos, 1 (Seinen - Mochi), de Hiromu Shinozuka, encaja con quien busca cómic y novela gráfica de aventuras en castellano y un arranque de 192 páginas. Quien prefiera solo texto sin viñetas no lo encontrará aquí, porque Pika Ediciones lo edita en tapa dura dentro de cómic y novela gráfica.",
+      "texto": "Hiromu Shinozuka abre con Mochi y sus amigos, 1 (Seinen - Mochi) una serie de cómic infantil de aventuras. Pika Ediciones lo publica en tapa dura con 192 páginas en castellano, clasificado también en Infantil y juvenil. Es el punto de entrada para quien quiera empezar por el primer volumen de Mochi.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Mochi y sus amigos, 1 (Seinen - Mochi) protege sus 192 páginas y resiste mejor el uso infantil y el préstamo. Es el único formato disponible, pensado para lectura en mesa y para conservar la edición de Pika Ediciones.",
+      "texto": "Pika Ediciones reserva Mochi y sus amigos, 1 (Seinen - Mochi) a la tapa dura, sin Kindle ni audiolibro registrados. Hiromu Shinozuka firma 192 páginas en castellano con ISBN 9791043309922. La fecha editorial indicada es 2026-10-08.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mochi y sus amigos, 2 (Seinen - Mochi), de Hiromu Shinozuka, continúa con Yukâ y Ali, mientras este primer volumen presenta a Mochi y sus amigos. Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids), de Tui T. Sutherland, arranca en cambio desde una profecía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791043312731",
+        "isbn-9788427223516"
       ]
     }
   ],

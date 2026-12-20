@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Aristóteles sobre ética en 320 páginas, en libro de bolsillo y en castellano. La extensión da para una lectura de estudio sin el peso de un tomo grande. No encaja con quien busca consejos prácticos de autoayuda actual o ejemplos de la vida diaria de hoy.",
+      "texto": "Ética a Nicómaco pertenece a la obra filosófica de Aristóteles y centra la lectura en la ética, tal como indica su título. Penguin Clásicos la presenta en castellano dentro de su catálogo de clásicos, en una edición de bolsillo de 320 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
+        "editorial",
         "edicion",
-        "idioma"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda, en libro de bolsillo, facilita llevarlo y anotarlo. Kindle conviene si se prefiere leer en pantalla y buscar pasajes sin cargar papel.",
+      "texto": "Ética a Nicómaco puede adquirirse en tapa blanda o Kindle. La versión impresa de Penguin Clásicos es un libro de bolsillo de 320 páginas, mientras Kindle ofrece la opción digital de esta obra de Aristóteles.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se diferencia de Metafísica, del mismo Aristóteles, porque el título anuncia ética frente a metafísica y el foco pasa a cómo actuar. Frente a Acerca del alma: 027, también de Aristóteles, el centro se desplaza del alma a la conducta. Quien venga de esos títulos encontrará al mismo autor con otro asunto principal.",
+      "texto": "Política (Clásicos) comparte con Ética a Nicómaco su pertenencia a la filosofía de Aristóteles. La diferencia temática está en los propios títulos: Ética a Nicómaco se centra en la ética, mientras Política (Clásicos) orienta la lectura hacia las cuestiones políticas. Ambas permiten abordar ámbitos distintos del pensamiento del mismo autor.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788424939397",
-        "isbn-9791387896652",
-        "isbn-9791387896294"
+        "isbn-9791387833497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc8144095349555a",
-  "origen": "meta-web"
+  "fuente_hash": "10a52ae068ed5f82",
+  "origen": "copilot-web"
 }

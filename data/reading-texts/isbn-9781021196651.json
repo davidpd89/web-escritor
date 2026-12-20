@@ -4,34 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en las biografías religiosas y en la historia de las órdenes espirituales. Su planteamiento responde al interés por las vidas de figuras veneradas dentro de una tradición concreta, frente a la ficción de temática religiosa.",
+      "texto": "Estudiosos de la historia eclesiástica y de la orden agustiniana pueden recurrir a Chronica Espiritual Augustiniana: Vidas De Santos, Beatos, Y Venerables Religiosos, Y Religiosas Del Orden De Su Gran Padre San Augustin, Para Todos ... A Tres Meses, Ano De 1651. De Octubre, .... Sebastian de Portillo Y Aguilar y Francisco de Aviles compilan vidas vinculadas a la tradición de San Augustin.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El contenido aborda las vidas de figuras religiosas pertenecientes a la orden agustiniana. Su perspectiva combina la dimensión biográfica con la espiritual, incluyendo tanto a hombres como a mujeres vinculados a dicha tradición.",
+      "texto": "Vidas de santos, beatos y venerables agustinos dispuestas por trimestres desde el año 1651 articulan el corpus. La compilación combina crónica religiosa y biografía devocional bajo el sello Legare Street Press.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen en tapa blanda contiene 516 páginas de materia biográfica y religiosa. Su presentación en papel permite señalar las distintas vidas recogidas en la obra y recuperar pasajes concretos durante las consultas posteriores.",
+      "texto": "Quinientas dieciséis páginas componen la edición en Tapa blanda de Legare Street Press fechada el 2023-07-18. El catálogo lista únicamente este formato en español para el ISBN 9781021196651.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Leyenda De Oro Para Cada Dia Del Año: Vidas De Todos Los Santos Que Venera La Iglesia... comparte el santoral, aunque Chronica Espiritual Augustiniana: Vidas De Santos, Beatos, Y Venerables Religiosos, Y Religiosas Del Orden De Su Gran Padre San Augustin, Para Todos ... A Tres Meses, Ano De 1651. De Octubre, ... acota el recorrido a la familia agustiniana y a un corte trimestral. Santoral Español: Colección De Biografias De Todos Los Santos Nacidos En España. Arreglado Por Meses En Forma De Año Cristiano... sigue el calendario mensual.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021245984",
+        "isbn-9781021253941"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "67574823f1259f79",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

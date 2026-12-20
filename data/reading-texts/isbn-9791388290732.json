@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuarteto inacabado encaja con quien busca una novela juvenil de tono contemporáneo firmada por Alberto Moreno. La edición de Platero CoolBooks lo presenta en castellano como narrativa contemporánea y novela juvenil, con una historia pensada para lectores jóvenes. No encaja con quien espera un ensayo o una novela histórica extensa de autor diferente.",
+      "texto": "Alberto Moreno firma Cuarteto inacabado, una narrativa juvenil de Platero CoolBooks. El cuarteto inacabado del título y sus 226 páginas marcan una lectura juvenil de extensión media. Está escrita en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "editorial"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuarteto inacabado está disponible en Tapa blanda, con 226 páginas según la edición de Platero CoolBooks. Ese formato ligero facilita llevarlo en mochila y subrayar. Al ser la única opción, no hay alternativa en tapa dura o Kindle.",
+      "texto": "Platero CoolBooks edita Cuarteto inacabado, de Alberto Moreno, en encuadernación blanda con 226 páginas. La edición en castellano lleva ISBN 9791388290732 y fecha 2026-11-11. No consta Kindle ni encuadernación dura entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Retroverso. Bajo las lunas de mongo (Flash gordon), de Alberto Moreno, comparte autor con Cuarteto inacabado. Aquel título apunta a lunas, mientras este se anuncia como cuarteto inacabado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388074394"
       ]
     }
   ],

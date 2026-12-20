@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Misterio y thriller en castellano y quiere una novela autoconclusiva de 304 páginas como La Jaula del Cuatro y Medio de Hilario Jiménez Gómez. No encaja con quien busca infantil o guía práctica.",
+      "texto": "Hilario Jiménez Gómez titula La Jaula del Cuatro y Medio a su libro de misterio. Una jaula y ese cuatro y medio quedan como imagen central del título. Quien busca misterio y thriller bajo esa denominación concreta tiene aquí su propuesta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. En tapa blanda, sus 304 páginas sirven para lectura continuada y préstamo; en Kindle, el mismo texto se lleva entero en el móvil y permite búsquedas.",
+      "texto": "304 páginas en tapa blanda componen La Jaula del Cuatro y Medio, con Hilario Jiménez Gómez también como editorial. Kindle figura como segundo formato disponible. Fecha editorial 2026-11-13 e isbn13 9788409926602 identifican el impreso.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuatro muñecas rusas, de Enrique Vaqué, abre con cuatro y nombra muñecas rusas. La Jaula del Cuatro y Medio, de Hilario Jiménez Gómez, abre con una jaula y precisa cuatro y medio. El número compartido se combina en un caso con objetos y en el otro con un encierro nombrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410046887"
       ]
     }
   ],

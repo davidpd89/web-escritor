@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cepillar al gato, de Jane Campbell, reúne relatos de narrativa contemporánea en 184 páginas, así que encaja con quien lee a ratos y prefiere cerrar una pieza antes de dejar el libro. Quien busque seguir a unos personajes durante una novela completa encontrará aquí historias breves que se pueden leer en distinto orden y retomar sin recordar capítulos anteriores. Quien evite la ficción breve o quiera una sola trama sostenida tendrá que elegir otro título.",
+      "texto": "Cepillar al gato, de Jane Campbell, reúne piezas breves en 184 páginas publicadas por Impedimenta. Quien busca lecturas cortas para retomar entre una y otra, sin seguir una única trama larga, tiene aquí ese formato de lectura fragmentada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Cepillar al gato, de Jane Campbell, tiene tapa blanda y Kindle entre sus formatos disponibles. El impreso de Impedimenta suma 184 páginas en castellano. Quien elige entre papel y digital decide aquí entre ese volumen de 184 páginas y la lectura en Kindle de la misma obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "184 páginas de Cepillar al gato en tapa blanda sirven para leer relato a relato en papel, marcar los favoritos y prestar el volumen de Jane Campbell a otra persona. Kindle permite llevar esos mismos relatos en un lector o en el móvil, útil para aprovechar trayectos cortos sin cargar el ejemplar de Impedimenta. Para regalarlo en mano pesa más el papel; para leer fuera de casa con poco equipaje, la versión digital ocupa menos.",
+      "modulo": "lecturas_afines",
+      "texto": "El rey ha muerto: Los relatos completos, de Walter Tevis, anuncia relatos completos en el subtítulo. Esta es tu casa, de Jon Bilbao, cambia el motivo del gato por una casa, mientras Cepillar al gato se presenta solo como relatos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387641696",
+        "isbn-9791387641986"
       ]
     }
   ],

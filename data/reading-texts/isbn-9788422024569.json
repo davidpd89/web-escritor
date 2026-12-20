@@ -1,27 +1,51 @@
 {
   "id": "isbn-9788422024569",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que desean comprender los textos bíblicos desde una perspectiva histórica y espiritual, tanto especialistas como personas interesadas en profundizar en su fe. Se aleja de las lecturas devocionales breves por la amplitud de su análisis.",
+      "texto": "Estudiantes de teología, catequistas y lectores interesados en exégesis bíblica disponen aquí de 544 páginas dedicadas al segundo Evangelio. Pedro Cabello Morales articula el estudio con un tono académico que conserva aplicación pastoral. No es una lectura devocional breve, sino un comentario extenso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El análisis textual, literario, histórico y exegético guía el recorrido por el Evangelio según san Marcos dentro de la serie Comprender la Palabra. Atiende a los vínculos con el Antiguo Testamento y a la recepción litúrgica y eclesial en la Tradición.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 544 páginas de comentario bíblico. El soporte impreso permite marcar pasajes, incorporar anotaciones y volver a las explicaciones durante la consulta de los textos religiosos.",
+      "texto": "Tapa blanda es el único formato registrado para esta edición de BAC fechada el 2026-11-06. Sus 544 páginas en castellano responden a la extensión propia de un comentario bíblico sistemático.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Panoramas del Nuevo Testamento (Estudios Bíblicos), que reconstruye el contexto histórico y la Iglesia primitiva, este volumen se centra en el comentario de un solo Evangelio. Frente a La Biblia: Una enciclopedia ilustrada, prescinde del atlas visual para profundizar en la exégesis de Marcos.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410633315",
+        "isbn-9780241837702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "651a758e168a0255",
-  "origen": "chatgpt-web"
+  "fuente_hash": "12d71a48291e8b3a",
+  "origen": "gemini-web"
 }

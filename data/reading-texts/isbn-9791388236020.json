@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un volumen breve de Galaxia Gutenberg; Siempre chicos en mis poesías propone 136 páginas de Sandro Penna. No encaja con quien espera novela o guía práctica, porque la editorial lo sitúa en poesía.",
+      "texto": "Siempre chicos en mis poesías sitúa a los chicos en el centro del interés poético anunciado por Sandro Penna. Se trata de una obra de poesía en castellano cuya extensión de 136 páginas permite conocer el alcance material de esta edición.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 136 páginas resultan ligeras para llevar y subrayar, con edición de Galaxia Gutenberg. Solo consta Tapa blanda, por lo que no hay alternativa en tapa dura o audiolibro para este título.",
+      "texto": "Galaxia Gutenberg edita Siempre chicos en mis poesías, de Sandro Penna, en tapa blanda. El volumen contiene 136 páginas en castellano y tiene como fecha de publicación el 14 de octubre de 2026.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
         "editorial",
-        "titulo"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La insomne felicidad. Antología poética- rústica (POESÍA), de Pier Paolo Pasolini, ofrece otra referencia poética del catálogo para comparar con Siempre chicos en mis poesías, de Sandro Penna. La primera se identifica expresamente como antología, mientras la segunda destaca en su título la presencia recurrente de los chicos dentro de la poesía del autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388236112"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1c5008f03438b7e9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

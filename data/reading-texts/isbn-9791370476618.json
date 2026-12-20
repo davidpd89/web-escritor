@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791370476618",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de Derecho, profesionales jurídicos y lectores interesados en las relaciones familiares desde la perspectiva del derecho internacional privado. Su ámbito temático es jurídico, por lo que responde a una búsqueda distinta de la orientación psicológica o educativa sobre las relaciones familiares.",
+      "texto": "Derecho internacional privado. Personas y familia, de Carmen Otero García-Castrillón, responde a quienes necesitan un manual de estudio o consulta jurídica sobre personas y familia. Su planteamiento doctrinal y docente se orienta a la formación especializada más que al ensayo divulgativo. Editorial Dykinson la publicó en castellano el 2026-11-16.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura ofrece una encuadernación adecuada para conservar el volumen como material de consulta jurídica. Sus 364 páginas permiten incorporarlo a una biblioteca especializada y recurrir a él en sucesivas sesiones de estudio sin depender de dispositivos electrónicos.",
+      "texto": "Tapa dura y 364 páginas estructuran la edición de Editorial Dykinson, S.l. para Derecho internacional privado. Personas y familia. No figuran Kindle ni audiolibro entre los formatos disponibles, por lo que la consulta se apoya en ese volumen impreso en castellano.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cuaderno de trabajo de Derecho Internacional Privado (monografico), de Gloria Esteban de la Rosa, este título se apoya en sus 364 páginas como manual general de personas y familia más que en un cuaderno de ejercicios. Con Compendio de Derecho de Familia, de Carlos Lasarte Álvarez, Juan C. de Peralta, comparte el eje familiar, pero acota el marco al derecho internacional privado.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370475901",
+        "isbn-9791370119065"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cba75e375503d05",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8c2feeded492a02e",
+  "origen": "gemini-web"
 }

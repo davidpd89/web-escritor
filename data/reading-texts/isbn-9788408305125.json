@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Minecraft. Diario de un aldeano pringao. Héroe: Narrativa 8. Una aventura de Minecraft, de Cube Kid, encaja con lectores infantiles que ya conocen la serie y quieren una aventura más extensa y sus 224 páginas piden lecturas más largas sin encajar con quien busca un cómic breve o no conoce Minecraft",
+      "texto": "Héroe y Narrativa 8 definen este volumen de Cube Kid dentro del diario del aldeano pringao. Son 224 páginas de aventuras infantiles en Planeta Junior.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 224 páginas aguantan mejor la relectura y el uso frecuente. En Kindle, la novela completa se lleva en el móvil sin peso. La tapa dura conviene para regalar y guardar en la estantería.",
+      "texto": "Planeta Junior lo publica en tapa dura, con 224 páginas, y también en Kindle. La fecha editorial registrada es 2025-07-16.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Minecraft. Diario de un aldeano pringao. Aventurero: Narrativa 7. Una aventura de Minecraft es el volumen anterior por numeración. Este cambia Aventurero por Héroe y Narrativa 7 por Narrativa 8 en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408283621",
+        "isbn-9788408154044"
       ]
     }
   ],

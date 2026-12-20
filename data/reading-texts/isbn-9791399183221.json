@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de los cuentos y de las historias breves contadas con voz de abuelo, en la propuesta de Luis Ricardo Súarez. No encaja con quien busque una novela larga con una sola trama sostenida durante cientos de páginas. Cuentos del abuelo se lee por entregas, un relato cada vez.",
+      "texto": "Luis Ricardo Súarez reúne Cuentos del abuelo en 166 páginas publicadas por Editorial Niebla el 1 de mayo de 2026. La figura del abuelo da unidad al título frente a una antología de varios autores. Su extensión permite leerlo por cuentos sueltos sin enfrentarse a una novela de 166 páginas seguidas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, por lo que la decisión es leerlo en papel o esperar a otro formato. Sus 166 páginas lo convierten en un libro manejable para leer en casa o llevar de viaje. La edición de Editorial Niebla en tapa blanda invita a leer un cuento y retomarlo al día siguiente.",
+      "texto": "Editorial Niebla edita Cuentos del abuelo solo en tapa blanda, con 166 páginas en castellano. Luis Ricardo Súarez aparece como autor único en esta edición del 1 de mayo de 2026. Kindle y audiolibro quedan fuera de las opciones citadas.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antes de los dieciocho. Antología de cuentos (Contemporánea), de Varios autores, es una antología colectiva, mientras Cuentos del abuelo lleva la firma de Luis Ricardo Súarez. Cuando fui chofer del Papa y otros cuentos, de Julio Ramos, parte de una experiencia concreta de chofer, distinta al abuelo del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408309819",
+        "isbn-9781329644939"
       ]
     }
   ],

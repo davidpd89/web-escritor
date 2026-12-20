@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con el público infantil que muestra curiosidad por los libros protagonizados temáticamente por animales y las propuestas de lectura breve. Sus 36 páginas responden a un tipo de lectura distinto del que buscan quienes prefieren novelas infantiles extensas.",
+      "texto": "Barroux firma un álbum infantil cuyo título anuncia una jirafa con cinco patas. Quien busque un cuento breve en castellano, centrado en un animal insólito, encuentra esa idea ya en la cubierta nominal.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 36 páginas en castellano y ofrece una cubierta rígida que protege el interior durante el uso frecuente. Es un formato pensado para conservar el ejemplar en la biblioteca familiar y compartir momentos de lectura.",
+      "texto": "Barroux firma La jirafa de cinco patas (INFANTIL), fechado el 2026-10-26 con ISBN 9791387884246. Tramuntana Editorial lo edita en castellano con 36 páginas en tapa dura, sin Kindle ni audiolibro disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Capibara y un día patas arriba, de Carla Gracia Mercadé, también pone un animal en el centro del título. La jirafa de cinco patas (INFANTIL), de Barroux, se distingue por las cinco patas de su jirafa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788424677800"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dac8acc9581e555d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

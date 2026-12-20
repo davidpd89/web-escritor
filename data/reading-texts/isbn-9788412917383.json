@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer sobre Black Mirror desde el miedo, la distopía y la nueva ciencia ficción, en 246 páginas. No encaja con quien busque ficción distópica en lugar de un texto sobre ese tema.",
+      "texto": "Black Mirror centra el ensayo de Javier Campelo Bermejo y Jorge González del Pozo. Miedo y distopía y La nueva ciencia ficción precisan el ángulo desde el que se aborda Black Mirror.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Black Mirror: Miedo y distopía. La nueva ciencia ficción, de Javier Campelo Bermejo, Jorge González del Pozo, está solo en tapa blanda de Underdog Ventures, con 246 páginas que se pueden llevar y marcar sin el peso de un ensayo extenso. El papel ayuda si se quiere comentar el libro con notas o prestarlo tras la lectura. Quien lea ensayos en Kindle o en el móvil no tiene edición digital entre los formatos disponibles.",
+      "texto": "246 páginas tiene el volumen de Underdog Ventures en tapa blanda. Ese es el único formato disponible que consta.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "numero_paginas",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La máquina del tiempo y otros viajes temporales (Biblioteca No Ficción), de Luis Martínez Vallés, comparte el interés por motivos de ciencia ficción como los viajes temporales. Ojo al dato: Inteligencia artificial y artes visuales (Vegap Contextos) se desplaza hacia inteligencia artificial y artes visuales, frente a Black Mirror, miedo y distopía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788445018545",
+        "isbn-9788412835199"
       ]
     }
   ],

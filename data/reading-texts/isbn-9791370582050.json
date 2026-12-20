@@ -4,40 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que prefieren la narración mediante imágenes y viñetas. Sus 232 páginas corresponden a una obra de autoría compartida, distinta de las novelas fantásticas escritas exclusivamente en prosa.",
+      "texto": "Biblioteca vertigo the sandman 02. Casa de muñecas continúa la historia fantástica de Sueño y amplía el universo de The Sandman. El título identifica esta entrega como el n.º 02, y el contenido reúne episodios posteriores a los de Biblioteca vertigo the sandman 01. Preludios y nocturnos.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Casa de muñecas amplía el universo de Sueño mediante una nueva entrega de The Sandman. Biblioteca vertigo the sandman 02. Casa de muñecas reúne los episodios 9-16 de la serie, con Neil Gaiman entre sus autores. Chris Bachalo, Michael Zulli, Mike Dringenberg y Steve Parkhouse también participan en esta recopilación de fantasía gráfica.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de tipo bunko reúne 232 páginas de narrativa gráfica. Esta encuadernación reduce el peso de la cubierta y facilita el almacenamiento junto a otros volúmenes de la colección.",
+      "texto": "Biblioteca vertigo the sandman 02. Casa de muñecas se publica en tapa blanda con encuadernación Bunko. La edición de Panini DC reúne The Sandman 9-16 en 232 páginas en castellano. El volumen lleva el ISBN 9791370582050 y tiene como fecha editorial el 17 de diciembre de 2026.",
       "evidencias": [
+        "titulo",
         "edicion",
         "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coraline comparte con esta obra la presencia de la fantasía y la participación de Neil Gaiman. La diferencia reside en la autoría: Coraline figura bajo su nombre, mientras que Biblioteca vertigo the sandman 02. casa de muñecas reúne el trabajo de varios autores.",
+      "texto": "Biblioteca vertigo the sandman 01. Preludios y nocturnos es la comparación directa para Biblioteca vertigo the sandman 02. Casa de muñecas porque ambas pertenecen a The Sandman y comparten la participación de Neil Gaiman y Mike Dringenberg. El título identifica Preludios y nocturnos como el n.º 01 y Casa de muñecas como el n.º 02. Esta segunda entrega contiene The Sandman 9-16 y amplía el universo de Sueño.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418637032"
+        "isbn-9791370580674"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e29463bb32b8647a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "83dbaccd195be91d",
+  "origen": "copilot-web"
 }

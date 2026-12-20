@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que siguen series largas, porque el título lo identifica como el n.º 17 de la Serie Kostas Jaritos. Con 224 páginas, queda corto para quien busca una novela extensa o un primer contacto sin entregas anteriores.",
+      "texto": "Petros Márkaris continúa la Serie Kostas Jaritos y el título lo identifica como el 17. Quien sigue a Jaritos entra aquí en orden de serie; quien empieza por este volumen lo hace con muchos casos anteriores.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 224 páginas se leen como ejemplar físico ligero de Tusquets Editores. En Kindle, el mismo título se lleva en el móvil o el lector sin ocupar espacio en la estantería.",
+      "texto": "El fraude es el futuro (Serie Kostas Jaritos 17) (Andanzas) tiene 224 páginas en tapa blanda de Tusquets Editores y también está en Kindle. Para seguir la Serie Kostas Jaritos de Petros Márkaris, la alternativa es ese tomo breve de Andanzas o la lectura digital. No figura audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ira de los humillados (Serie Kostas Jaritos, 16), de Petros Márkaris, es la entrega inmediatamente anterior a El fraude es el futuro. Leerla antes mantiene la continuidad de Jaritos; Cielo rojo sobre Glasgow (Serie Joseph Gunner 1) (Andanzas) abre, en cambio, otra serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411077811",
+        "isbn-9788411077958"
       ]
     }
   ],

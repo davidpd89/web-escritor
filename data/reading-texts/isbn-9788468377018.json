@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un tesoro bajo el hielo y el título lo identifica como el n.º 3 orientan a lectores infantiles de fantasía y aventuras. Quien prefiera historias realistas o empiece la serie por el principio puede notar que entra en una entrega avanzada.",
+      "texto": "Rory y el tesoro bajo el hielo: 3, de Josan Hatero e Isabel Sanjust, pertenece a la narrativa infantil de fantasía y aventuras. El título plantea una búsqueda relacionada con un tesoro bajo el hielo y lo identifica con el número 3. Esa numeración permite distinguir esta entrega dentro de los libros de Rory.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "256 páginas en tapa blanda resultan manejables para llevar en la mochila y leer por capítulos. No hay opción digital en los formatos disponibles, así que el uso principal es el papel ligero.",
+      "texto": "Rory y el tesoro bajo el hielo: 3 cuenta con una edición de Edebé en tapa blanda de 256 páginas. El libro de Josan Hatero e Isabel Sanjust se publica en castellano. Esta edición lleva el ISBN 9788468377018.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Emma Spark 2, El fénix de hielo (Fantasy), de Abi Elphinstone, comparte con Rory y el tesoro bajo el hielo: 3 la fantasía infantil y la presencia del hielo en el título. La diferencia está en el elemento central anunciado: Emma Spark se vincula con un fénix de hielo, mientras que la aventura de Rory gira alrededor de un tesoro bajo el hielo. Además, los títulos identifican sus entregas con los números 2 y 3, respectivamente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399073058"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bcbcf2c514d399fd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

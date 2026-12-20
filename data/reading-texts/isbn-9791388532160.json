@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en las aventuras que giran alrededor de un misterio y de situaciones aparentemente imposibles. Su planteamiento se distancia de las lecturas centradas en conocimientos científicos o actividades didácticas.",
+      "texto": "Álvaro protagoniza Álvaro y el misterio de las cosas imposibles, de Jésica Ballesteros Muñoz, una aventura infantil de misterio. Sus 192 páginas dan espacio a un caso desarrollado, más allá de un álbum breve.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 192 páginas en castellano. La cubierta flexible facilita su transporte en la mochila, mientras que la extensión permite distribuir la lectura entre ratos de ocio y sesiones de lectura autónoma.",
+      "texto": "Con ISBN 9791388532160, Álvaro y el misterio de las cosas imposibles sale en Editorial Autografía en tapa blanda y suma 192 páginas en castellano. La fecha recogida es el 2026-11-30 y esa tapa blanda es el formato que figura para la aventura de Jésica Ballesteros Muñoz.",
       "evidencias": [
+        "isbn13",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black 3 - El último minuto (Juan Gómez-Jurado y Bárbara Montes) también pone un nombre propio al frente de un misterio infantil, aunque su título marca el número 3 de una serie. Álvaro y el misterio de las cosas imposibles, en cambio, se presenta sin numeración y con las cosas imposibles como enigma.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418054525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "96a52f81d1620cd9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

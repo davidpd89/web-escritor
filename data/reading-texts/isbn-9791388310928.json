@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Colección El trastero encantado: 0 (Cuentos para alargar la vida), de María Pereiro Díaz De La Espina, encaja con lector infantil que busca fantasía y aventuras en cuento corto. Con 40 páginas en tapa dura, no es novela juvenil extensa ni libro para adultos.",
+      "texto": "Los pequeños lectores interesados en cuentos de aventuras con elementos fantásticos constituyen el público de Colección El trastero encantado: 0 (Cuentos para alargar la vida). La referencia a un trastero encantado en el título vincula la fantasía infantil con un espacio cotidiano.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura entre los formatos disponibles, con 40 páginas. Esa encuadernación resiste uso infantil y lectura compartida; en esta edición de Babidi-bú no figura tapa blanda ni versión digital.",
+      "texto": "Babidi-bú publica el cuento de María Pereiro Díaz De La Espina en un volumen de 40 páginas encuadernado en tapa dura. Su extensión corresponde a una publicación infantil breve en castellano, fechada en octubre de 2026 y perteneciente a Cuentos para alargar la vida.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Iris y Luna en Magic Land 2 - El secreto del unicornio de las nieves: ¡Un libro con purpurina en la cubierta! (Primeras lecturas) comparte el componente mágico de la literatura infantil. Su título presenta un misterio relacionado con un unicornio y lo sitúa dentro de Primeras lecturas, mientras que el cuento de María Pereiro Díaz De La Espina pertenece a Cuentos para alargar la vida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387695705",
+        "isbn-9791387695057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e4c076e5fcb8b173",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

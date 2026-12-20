@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Santiago Mazarrasa firma Casilla vacía dentro de la narrativa contemporánea. Sus 232 páginas convienen a quien busca novela actual de extensión media; no a quien pide ensayo o poesía.",
+      "texto": "Santiago Mazarrasa firma Casilla vacía dentro de la narrativa contemporánea de Alianza Editorial. Sus 232 páginas sitúan la lectura en una extensión media, sin serie indicada en el título.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Casilla vacía, de Santiago Mazarrasa, suma 232 páginas en la edición de Alianza Editorial. Tapa blanda da un ejemplar ligero para bolso, préstamo y lectura en papel con marcadores. Kindle permite llevarlo en el móvil, ajustar el tamaño de letra y aprovechar trayectos cortos sin añadir peso.",
+      "texto": "Alianza Editorial ofrece Casilla vacía en tapa blanda y en Kindle. La versión impresa suma 232 páginas; la digital mantiene el mismo título de Santiago Mazarrasa sin encuadernación.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cruz torcida, de Sally Carson, comparte vecindad de catálogo con Casilla vacía como narrativa contemporánea breve. Afterwork, de Laia Castel, ofrece otra opción contemporánea, mientras Santiago Mazarrasa queda identificado por Alianza Editorial y sus 232 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370092344",
+        "isbn-9788467081282"
       ]
     }
   ],

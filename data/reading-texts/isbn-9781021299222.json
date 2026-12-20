@@ -1,30 +1,53 @@
 {
   "id": "isbn-9781021299222",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la Virgen Maria De Guadalupe y en el origen de su milagrosa imagen, tema central del título de Luis Bezerra-Tanco. No encaja con quien busca ficción o un estudio ajeno a esa devoción.",
+      "texto": "Luis Bezerra-Tanco firma esta cuarta edición de 146 páginas pensada para lectores atraídos por la historia y la devoción vinculadas a la Virgen Maria de Guadalupe y su imagen. Su extensión contenida facilita una lectura seguida del relato.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Felicidad De Mexico En La Admirable Aparicion De La Virgen Maria De Guadalupe Y Origen De Su Milagrosa Imagen, Que Se Venera Extramuros De Aquella Cindad. 4. Ed se centra en el origen de la imagen y su veneración extramuros. La edición de Legare Street Press, fechada el 2023-07-18, se inscribe en la tradición historiográfica y devocional.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y suma 146 páginas, en la edición de Legare Street Press del texto de Luis Bezerra-Tanco sobre la Virgen Maria De Guadalupe. Es breve para leer en pocas sesiones el relato de la aparición y el origen de su milagrosa imagen. También resulta ligero para llevarlo a una lectura fuera de casa o prestarlo sin que ocupe mucho.",
+      "texto": "Legare Street Press distribuye Felicidad De Mexico En La Admirable Aparicion De La Virgen Maria De Guadalupe Y Origen De Su Milagrosa Imagen, Que Se Venera Extramuros De Aquella Cindad. 4. Ed en tapa blanda, con 146 páginas en castellano y fecha del 2023-07-18. El ISBN 9781021299222 fija esta cuarta edición en un único formato impreso, sin alternativa en tapa dura ni digital en la ficha. Su extensión compacta permite leer el texto entero de una vez en formato físico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "autores",
-        "titulo"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mercedes De La Virgen Maria: Sea Meditaciones Sobre Las Mercedes Y Gracias Q. La Virgen Ha Recibido De Dios Y Nosotros Hemos Recibido De Esta Señora ... Á La Letania Y A Los Misterios Del Rosario... de Anónimo trata la devoción mediante meditaciones, sin el relato de origen de la imagen. Nueva Devoción Al Esposo De La Virgen María, Ó Sea, La Novena Meditada De San José: Acompañada De Otras Consideraciones Para Los Dias Del Desposorio ... En El Cielo, Y Del Alto Patrocinio Que... de Rafael José Ferriol gira en torno a una novena.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021232397",
+        "isbn-9781021210036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58b5414eb449d858",
-  "origen": "meta-web"
+  "fuente_hash": "4aa7195de9c92591",
+  "origen": "gemini-web"
 }

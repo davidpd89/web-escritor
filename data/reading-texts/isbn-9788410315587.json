@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788410315587",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales responsables de la seguridad informática en empresas y a lectores interesados en adquirir conocimientos operativos sobre ciberseguridad. Su planteamiento abarca protocolos de actuación ante 19 tipos de incidentes, por lo que responde a necesidades profesionales más que a una búsqueda de divulgación tecnológica general.",
+      "texto": "Juan Miguel Rosa Mondragón y Fernando Romero Urdiain reúnen en Ciberseguridad: protocolos y procedimientos prácticos: Guía operativa ante los 19 incidentes más frecuentes en la empresa una referencia operativa sobre 19 incidentes empresariales. Son 400 páginas publicadas por Fundación Confemetal el 2026-10-09, en el cruce de Economía y empresa y Manuales y formación. Su extensión apunta a consulta procedimental en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 400 páginas en castellano y permite consultar los procedimientos en soporte físico durante la jornada laboral. Su extensión favorece el uso como manual de escritorio, con la posibilidad de marcar protocolos y localizar instrucciones mediante separadores.",
+      "texto": "Tapa blanda es el formato de Ciberseguridad: protocolos y procedimientos prácticos: Guía operativa ante los 19 incidentes más frecuentes en la empresa en Fundación Confemetal, con 400 páginas. El registro ISBN 9788410315587 no recoge variantes en Kindle ni audiolibro. Quien lo solicite accede directamente a ese volumen impreso en castellano.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Dirección de proyectos: Integrando modelos ágiles e inteligencia artificial (Libros profesionales de empresa), Ciberseguridad: protocolos y procedimientos prácticos: Guía operativa ante los 19 incidentes más frecuentes en la empresa acota su trabajo a 19 incidentes de seguridad en la empresa. Respecto a Derechos y obligaciones laborales de empresas y trabajadores 2026: Modificaciones contractuales, extinción de contratos y despidos, ambos se sitúan en el entorno corporativo pero difieren en el foco de respuesta ante incidentes.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410315495",
+        "isbn-9788411922364"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4919cd076dad3569",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7475c8e49c765e30",
+  "origen": "gemini-web"
 }

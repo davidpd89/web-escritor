@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que disfruta de álbumes ilustrados y de historias de Navidad. Quien busque un libro de adviento largo o lectura juvenil encontrará aquí 32 páginas centradas en Jay y en la Navidad.",
+      "texto": "Jay y la Navidad diaria marcan la lectura infantil de Dawn McNiff en Álbumes ilustrados. Sus 32 páginas plantean un álbum breve centrado en ese personaje y en la celebración navideña.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Para Jay... ¡todos los días son Navidad! (Álbumes ilustrados) se sostiene bien durante la lectura compartida y resiste mejor el uso repetido propio de un álbum infantil. Sus 32 páginas se recorren en una sesión breve y se vuelven a abrir sin que el ejemplar se resienta tanto. Es el único formato disponible para esta edición de Dawn McNiff en Editorial Luis Vives.",
+      "texto": "Dawn McNiff aparece en Editorial Luis Vives (edelvives) con un álbum ilustrado de 32 páginas en tapa dura. La edición en castellano, fechada el 2026-10-15, es el único formato disponible, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Navidad musical (Álbumes ilustrados) comparte álbum ilustrado y tema navideño con la historia de Jay. Aquella propuesta de Guido van Genechten añade el componente musical del título, mientras Dawn McNiff se centra en vivir la Navidad todos los días.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414073414"
       ]
     }
   ],

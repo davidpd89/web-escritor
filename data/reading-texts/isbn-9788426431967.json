@@ -4,39 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la narrativa contemporánea y en cuestiones relacionadas con la familia y la crianza. Su vinculación con el ensayo la aleja de las lecturas centradas exclusivamente en la ficción de entretenimiento.",
+      "texto": "Ave Barrera publica en Lumen una obra de narrativa contemporánea de 256 páginas. Quien sigue la narrativa actual en castellano y busca un título reciente de la colección Narrativa tiene esta opción.",
       "evidencias": [
+        "autores",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Lumen de Notas desde el interior de la ballena (Narrativa), de Ave Barrera, se publicó en castellano el 27 de marzo de 2025. Sus 256 páginas en tapa blanda ofrecen un volumen de extensión media que combina narrativa contemporánea con contenidos vinculados al ensayo, la familia y la crianza. Para localizar esta presentación concreta al comprar el libro, su ISBN es 9788426431967.",
+      "texto": "Narrativa acoge en Lumen Notas desde el interior de la ballena, de Ave Barrera. La editorial la vincula además a ensayo y a familia y crianza, junto a narrativa contemporánea. Esta edición en castellano salió el 2025-03-27.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias",
+        "autores",
         "sinopsis_editorial",
-        "isbn13"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece un volumen de 256 páginas manejable para alternar la lectura en casa y durante los desplazamientos. La encuadernación flexible también facilita su transporte habitual.",
+      "texto": "256 páginas en tapa blanda componen el volumen de Ave Barrera publicado por Lumen. Narrativa es la colección y 2025-03-27 la fecha editorial. No figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ama de casa (Narrativa), de Maria Roig, comparte con Ave Barrera la colección Narrativa indicada en ambos títulos. El título de Maria Roig apunta al ámbito doméstico; Notas desde el interior de la ballena usa la ballena como imagen central.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426424785"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1d30935ef766d4e3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

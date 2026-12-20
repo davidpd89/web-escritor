@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una novela corta de Samantha Kolesnik, de 192 páginas, con un tono oscuro desde el título Descarriada: 9 (Deméter). No encaja con público infantil ni con quien prefiera historias cotidianas sin amenaza ni extrañeza.",
+      "texto": "Descarriada: 9 (Deméter) pertenece al ámbito del terror y lleva la identificación 9 dentro de Deméter. Samantha Kolesnik firma esta obra de 192 páginas, cuyo título la vincula a una colección concreta de narrativa de terror. La numeración aparece expresamente en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato ligero para una lectura de 192 páginas en casa o en transporte. No figura Kindle, así que quien lea en móvil tendrá que pasar al ejemplar físico.",
+      "texto": "Descarriada: 9 (Deméter) se presenta en tapa blanda, con 192 páginas de narrativa de terror. La biblioteca de Carfax publica esta edición en castellano, firmada por Samantha Kolesnik. El volumen lleva la identificación 9 (Deméter) en el título, un dato útil para localizar esta entrega concreta dentro de la colección.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como aceite en sus huesos: 8 (Deméter) comparte con Descarriada: 9 (Deméter) su vinculación a Deméter y su presentación como narrativa de la misma colección. El título de Kaaron Warren lleva el número 8, mientras que el de Samantha Kolesnik se identifica con el 9. Esta diferencia permite distinguir ambos volúmenes dentro de la colección sin atribuirles una continuidad argumental.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412822151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "747ec38ce0f1cfa2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

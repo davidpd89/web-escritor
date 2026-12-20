@@ -1,28 +1,48 @@
 {
   "id": "isbn-9791388250965",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la relación entre el derecho y los movimientos políticos de ultraderecha. Su perspectiva se centra en los argumentos y mecanismos jurídicos, frente a las lecturas dedicadas exclusivamente a la historia electoral o al análisis de partidos políticos.",
+      "texto": "José Mateos Martínez examina en El derecho frente a la ultraderecha. Razones y herramientas jurídicas contra la nueva barbarie los argumentos y mecanismos legales frente a la ultraderecha. El volumen suma 256 páginas publicadas el 2026-09-18 por Atelier Libros en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de 256 páginas en tapa blanda permite abordar la lectura por sesiones y conservar el ejemplar para posteriores consultas. El papel facilita el subrayado de argumentos jurídicos y la incorporación de anotaciones durante el estudio de las cuestiones políticas tratadas.",
+      "texto": "De 256 páginas en tapa blanda, El derecho frente a la ultraderecha. Razones y herramientas jurídicas contra la nueva barbarie de José Mateos Martínez se ofrece en una única presentación física. Corresponde al sello Atelier Libros S.a. en castellano, fechado el 2026-09-18 bajo el ISBN 9791388250965, y no dispone de alternativa en tapa dura ni en soporte digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "autores",
+        "edicion",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cronica sobre el control judicial de la deportacion masiva de venezolanos en los EE. UU. Y de su envio a prision en el salvador. La Ley de Enemigos ... Y el acecho contra los Jueces Federales, de Allan R Brewer-Carías, coincide en el pulso entre poder político y garantías jurídicas con El derecho frente a la ultraderecha. Razones y herramientas jurídicas contra la nueva barbarie. Contra el castigo (Biblioteca Ciudadana), de Gemma Ubasart, plantea una revisión penal y ciudadana distinta del enfoque contra la ultraderecha.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387639747",
+        "isbn-9798896925088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ef902d67657fe7d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4778e2c9bb83eeb0",
+  "origen": "gemini-web"
 }

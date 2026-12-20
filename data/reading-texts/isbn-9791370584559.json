@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en el misterio contado mediante narrativa gráfica y en la lectura de colecciones numeradas. Su formato de cómic responde a preferencias distintas de las de quienes buscan una novela de suspense escrita en prosa.",
+      "texto": "Quienes siguen la serie de Akira Amano encuentran en este volumen una entrega de misterio y cómic; el título lo identifica como el n.º 19. La ficha lo encuadra en Juvenil, Misterio y thriller y Cómic y novela gráfica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda (Bunko) reúne 208 páginas en castellano. Su presentación facilita el transporte y permite incorporar el ejemplar a una colección física de volúmenes numerados, conservando la composición gráfica de las páginas durante la lectura.",
+      "texto": "Doscientas ocho páginas en encuadernación bunko definen la edición Tapa blanda (Bunko) · Panini Comics de esta entrega en castellano. Panini Comics la sitúa en el catálogo con fecha de 2027-01-21 y ISBN 9791370584559, sin edición digital ni alternativa en tapa dura. La elección se reduce a ese formato impreso único dentro de la colección.",
       "evidencias": [
+        "editorial",
         "edicion",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
+        "formato_edicion",
         "idioma",
-        "titulo",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de As the Gods Will: La secuela 2 (Shônen), de Muneyuki Kaneshiro, Akeji Fujimura, este tomo gira en torno a la investigación de misterio más que a un juego de supervivencia. Frente a Patrulla-X Especial: Mística, de Alex Paknadel, mantiene una continuidad serial numerada en formato bunko.",
+      "evidencias": [
+        "afines_catalogo",
+        "edicion",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419686480",
+        "isbn-9788419819925",
+        "isbn-9791370130190"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7488412e61fce27d",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

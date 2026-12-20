@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía breve en castellano de Shanna X. Jimenez Arias y Angélica Rodríguez, con 84 páginas. No encaja con quien busca novela larga o una lectura de cientos de páginas.",
+      "texto": "Amar en todas mis lenguas lleva el subtítulo Las personas que me hicieron país y lo firman Shanna X. Jimenez Arias y Angélica Rodríguez. Son 84 páginas de poesía donde lengua, personas y país aparecen ya en la portada como ejes.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
         "numero_paginas",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en tapa blanda en los formatos disponibles, edición de Talón de Aquiles con 84 páginas. Esa tapa blanda lo hace ligero para llevar y para anotar, sin alternativa en tapa dura, Kindle o audiolibro.",
+      "texto": "Amar en todas mis lenguas: Las personas que me hicieron país reúne 84 páginas de poesía en tapa blanda de Talón de Aquiles. Lo firman Shanna X. Jimenez Arias y Angélica Rodríguez, en castellano, con publicación editorial 2026-08-10. Es el único formato disponible, sin versión Kindle para este volumen breve.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "categorias",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo referente al alma, de Carla Laredo, se acerca por el tono íntimo que sugiere su título. Amar en todas mis lenguas se separa al nombrar lenguas y país, y al estar firmado por Shanna X. Jimenez Arias y Angélica Rodríguez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388122132"
       ]
     }
   ],

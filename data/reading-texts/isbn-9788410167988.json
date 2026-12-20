@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788410167988",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa el grado de Derecho o prepara oposiciones y necesita Lecciones Y Prácticas De Seguridad Social (Adaptadas Al Eees), 14.ª Ed.: 26 (Universidad) con enfoque universitario. No encaja con quien busca divulgación general o una lectura narrativa sin base jurídica.",
+      "texto": "Seguridad Social adaptada al Eees articula estas lecciones y prácticas de Fernando Ballester Laguna y Nancy Sirvent Hernández. La 14.ª edición, en la colección Universidad, apunta a estudio jurídico universitario.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda entre los formatos disponibles, con 294 páginas que se prestan al subrayado y a llevar a clase. Esa edición de Ediciones Cinca permite trabajar directamente las prácticas junto a los apuntes.",
+      "texto": "294 páginas en tapa blanda tiene la 14.ª edición de Lecciones Y Prácticas De Seguridad Social (Adaptadas Al Eees): 26 (Universidad). Ediciones Cinca la publica en castellano como único formato, con autoría de Fernando Ballester Laguna y Nancy Sirvent Hernández.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de seguridad social 2026, de Francisco Lozano Lares, comparte materia con estas lecciones. La diferencia está en el planteamiento adaptado al Eees y en el componente de prácticas que anuncia el título de Fernando Ballester Laguna y Nancy Sirvent Hernández.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388511059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09d37ad9843b529c",
+  "fuente_hash": "18f175a2db99e504",
   "origen": "meta-web"
 }

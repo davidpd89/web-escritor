@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Curando el mundo: Diario de un cirujano nómada, de Diego González Rivas y María Ferreira, encaja con quien disfruta de los diarios de viaje y de la vida profesional de un cirujano que se desplaza de un lugar a otro. Quien busque una novela de ficción no encontrará ese registro aquí, aunque la edición lo etiquete como ficción.",
+      "texto": "Curando el mundo: Diario de un cirujano nómada (Best Seller | Ficción) combina el relato personal de un cirujano con la temática de los viajes. Diego González Rivas y María Ferreira firman una obra presentada como diario, donde la condición de cirujano nómada determina su enfoque. Su planteamiento reúne experiencias profesionales y desplazamientos en una narración de carácter autobiográfico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en libro de bolsillo de Penguin Bolsillo, con 216 páginas. Ese formato ligero se lleva bien en la mochila y se presta a la lectura por entradas, como un diario.",
+      "texto": "Curando el mundo: Diario de un cirujano nómada (Best Seller | Ficción) se presenta como libro de bolsillo de 216 páginas, con encuadernación de tapa blanda. Penguin Bolsillo publica esta edición en castellano, identificada con el ISBN 9788466389839. El volumen está firmado por Diego González Rivas y María Ferreira.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "edicion",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diarios de viaje (Contemporánea | Narrativa), de Albert Camus, comparte con Curando el mundo: Diario de un cirujano nómada (Best Seller | Ficción) la estructura anunciada de diario y la relación con los desplazamientos. La diferencia está en el punto de vista profesional: Curando el mundo identifica expresamente a un cirujano nómada, mientras que Diarios de viaje presenta los viajes como asunto principal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466355773"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b128fafe64f0410e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

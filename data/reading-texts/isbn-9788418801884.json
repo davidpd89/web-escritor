@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren revisar cómo recuerdan y cómo esa memoria influye en su felicidad. No encaja con quien busque un manual clínico ni con quien prefiera una novela.",
+      "texto": "La relación entre felicidad y recuerdos es el eje de Reingeniería de la Felicidad: Resetear el recuerdo, de Naty Fernández. La obra pertenece al desarrollo personal y se orienta a lectores adultos interesados en reflexionar sobre la memoria personal y su relación con el bienestar.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Reingeniería de la Felicidad: Resetear el recuerdo, de Naty Fernández, está disponible en tapa blanda, un formato fácil de llevar y de abrir en cualquier momento. Sus 188 páginas se prestan a leer un capítulo por sesión y a volver atrás para releer los pasajes sobre el recuerdo.",
+      "texto": "Reingeniería de la Felicidad: Resetear el recuerdo se presenta en tapa blanda, con 188 páginas en castellano. Editorial Kier España publica esta edición de Naty Fernández, identificada con el ISBN 9788418801884.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "75 amaneceres y un despertar: Un viaje íntimo hacia ti para volver a encontrate, de Cristina Gómez Fernández, comparte con Reingeniería de la Felicidad: Resetear el recuerdo el interés por la reflexión personal. El primero plantea un proceso de reencuentro con uno mismo; Naty Fernández sitúa el foco en la felicidad y en la idea de resetear los recuerdos.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410484863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e9675b194f9c6fb1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

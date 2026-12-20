@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque una novela contemporánea de Unai Sordo Calvo, de 304 páginas, para leer en unas pocas sesiones. No encaja con quien prefiera ensayo, historia documentada o relatos de hechos reales.",
+      "texto": "Unai Sordo Calvo publica Al norte: 118 (Sensibles a las Letras) en Hoja de Lata, dentro de la narrativa contemporánea. Sus 304 páginas y el norte del título marcan una novela actual en castellano, no un ensayo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 304 páginas en el bolso o la mochila. Quien lea en trayectos lo manejará con más comodidad que una edición en tapa dura.",
+      "texto": "Hoja de Lata lo edita únicamente en tapa blanda, con 304 páginas, como número 118 de Sensibles a las Letras. No hay Kindle entre los formatos disponibles de Al norte: 118 (Sensibles a las Letras).",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hambre: La prueba de Gu: 115 (Sensibles a las Letras), de Choi Jin-young, comparte colección con Al norte: 118 (Sensibles a las Letras), pero su título anuncia a Gu y una prueba frente al norte de Unai Sordo Calvo. El Inglés que Subió una Colina pero Bajó una Montaña: 117 (Sensibles a las Letras), de Christopher Monger, es el número anterior de la misma colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387554262",
+        "isbn-9791387554149"
       ]
     }
   ],

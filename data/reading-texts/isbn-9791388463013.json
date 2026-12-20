@@ -4,32 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las biografías de escritores y en la relación entre sus experiencias personales y su creación poética. Su combinación de historia personal y análisis literario encaja menos con quienes buscan exclusivamente una selección de poemas.",
+      "texto": "Vida de Lord Byron sigue la trayectoria personal y literaria de George Gordon Byron desde su infancia hasta su muerte en Missolonghi. Karl Elze combina los acontecimientos biográficos con el estudio de obras como Childe Harold, Don Juan y Manfred, de modo que la vida del poeta y su producción literaria forman parte de una misma investigación.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Karl Elze relaciona la trayectoria personal del poeta con su desarrollo intelectual y literario. Examina el matrimonio, el exilio y la participación en la independencia de Grecia desde una perspectiva biográfica. También estudia obras como Don Juan, Manfred y Caín, junto con su repercusión cultural.",
+      "texto": "La formación de George Gordon Byron en Cambridge, sus viajes, su matrimonio y su exilio articulan el recorrido biográfico de Karl Elze. El análisis se extiende a la evolución de su poesía y termina con una valoración crítica de su posición en la literatura inglesa y de su influencia en la cultura europea.",
       "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 408 páginas en un volumen físico. La encuadernación favorece su conservación en una biblioteca personal y las consultas posteriores de los apartados dedicados al análisis literario.",
+      "texto": "Las 408 páginas de Vida de Lord Byron se presentan en tapa dura, en una edición en castellano de El Desvelo. El volumen de Karl Elze abarca desde la infancia de George Gordon Byron hasta su muerte en Missolonghi e incorpora un ensayo crítico sobre su lugar en la literatura inglesa y su influencia europea. La extensión comprende tanto la reconstrucción biográfica como el análisis de obras como Childe Harold, Don Juan, Manfred y Caín.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agustín penón y Federico García Lorca, de Juan Carlos García de Polavieja, comparte con Vida de Lord Byron el interés por reconstruir la vida de una figura literaria. El primero se vincula a la investigación de Agustín Penón sobre Federico García Lorca; Karl Elze desarrolla una biografía de George Gordon Byron que incorpora el examen de su poesía y de su influencia literaria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418567933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aee2066b8a6c871f",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

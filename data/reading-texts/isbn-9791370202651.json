@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cesar Alcala recorre una historia desconocida de Barcelona desde arte y patrimonio para quien le interesa la ciudad. Quien busque una guía de restaurantes o planes actuales no la hallará, porque el enfoque es histórico.",
+      "texto": "La historia de Barcelona es el eje de Historia desconocida de Barcelona (Arte y patrimonio), de Cesar Alcala. Su enfoque reúne historia y patrimonio artístico de la ciudad, con una dimensión religiosa reflejada en su clasificación temática. Es una obra de no ficción centrada en un lugar concreto, Barcelona, y en su pasado.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "248 páginas en tapa blanda de Almuzara sirven para leer en casa y llevar de paseo por Barcelona. Kindle conviene a quien prefiere consultar el texto en el móvil durante la visita.",
+      "texto": "Historia desconocida de Barcelona (Arte y patrimonio) cuenta con una edición de Almuzara en tapa blanda de 248 páginas y una versión Kindle. La edición impresa está publicada en castellano y tiene el ISBN 9791370202651. Ambas opciones corresponden al título de Cesar Alcala.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Semana Santa de León (Arte y patrimonio), de Jorge Revenga, comparte con Historia desconocida de Barcelona (Arte y patrimonio) el interés por el patrimonio de una ciudad. La diferencia está en el alcance: el primero se centra en la Semana Santa de León, mientras que Cesar Alcala plantea una historia de Barcelona de temática más amplia. Ambos títulos pertenecen al ámbito del arte y el patrimonio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370201890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fc6b616ed5f35bee",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

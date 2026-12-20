@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amelia Noguera sitúa La hija de Goya (Literadura) en la novela histórica, con 490 páginas. Quien prefiera lecturas breves o contemporáneas tendrá aquí una novela larga vinculada a Goya desde el título.",
+      "texto": "Amelia Noguera coloca La hija de Goya (Literadura) en Novela histórica, con Goya en el título y Literadura como colección. Sus 490 páginas lo convierten en la opción extensa frente a novelas históricas más cortas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Funambulista publica La hija de Goya (Literadura) en tapa blanda, pero sus 490 páginas piden leer apoyando el volumen y avanzando por sesiones. Amelia Noguera ocupa un tomo grueso que en casa se marca con separadores y se retoma sin prisa. Quien lo lleve de viaje debe contar con ese grosor en la maleta, a cambio de tener la novela completa en papel.",
+      "texto": "Editorial Funambulista publica La hija de Goya (Literadura) en tapa blanda. Son 490 páginas en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La verdadera historia de Gaudí (Literadura), de Mario Lacruz Muntadas, comparte Literadura y un apellido histórico, Gaudí frente a Goya. Hasta que acabe la guerra, de Bruno Puelles, se diferencia al poner la guerra en el centro del título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399161328",
+        "isbn-9788410439115"
       ]
     }
   ],

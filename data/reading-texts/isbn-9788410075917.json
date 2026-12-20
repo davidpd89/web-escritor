@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Los seres lentos (Contemporánea), de Luis Miguel Morales Peinado, que buscan narrativa contemporánea breve en castellano. No encaja con quien quiere novela histórica, romance o lecturas muy extensas.",
+      "texto": "Luis Miguel Morales Peinado publica Los seres lentos dentro de Contemporánea, como narrativa contemporánea en castellano. Durii Editorial lo sacó en diciembre de 2026, con los seres lentos como centro declarado del título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los seres lentos (Contemporánea), de Luis Miguel Morales Peinado, está en Tapa blanda y en Kindle. La tapa blanda de 170 páginas de Durii Editorial, en castellano, facilita anotar y regalar. El Kindle reúne esas 170 páginas en el móvil para trayectos, con diccionario integrado y control de tipografía.",
+      "texto": "Los seres lentos (Contemporánea), de Luis Miguel Morales Peinado, se ofrece en tapa blanda y en Kindle. La impresa de Durii Editorial tiene 170 páginas en castellano y fecha 2026-12-03. Su ISBN 9788410075917 distingue esa tapa blanda de la presentación en Kindle.",
       "evidencias": [
         "titulo",
         "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las pirañas nombra unos animales concretos, frente a los seres lentos sin especie en el título de Luis Miguel Morales Peinado. De niño a mujer traza un paso de niño a mujer, mientras Los seres lentos (Contemporánea) se detiene en la lentitud.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419519443",
+        "isbn-9788412782776"
       ]
     }
   ],

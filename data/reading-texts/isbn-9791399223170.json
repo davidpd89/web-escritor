@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Devocional, de Esther Cabrales, encaja con lectores de poesía en castellano que buscan un volumen breve, de 64 páginas, en tapa blanda. No encaja con quien quiere novela extensa o manual práctico, por su extensión y su adscripción a poesía.",
+      "texto": "Esther Cabrales titula Devocional un libro breve de poesía de 64 páginas en castellano. La palabra del título marca el tono devocional frente a un poemario sin esa indicación. Editorial Páramo lo incluye en poesía, con una extensión claramente corta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
         "idioma",
-        "formato_edicion"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro circula en Tapa blanda, con 64 páginas en la edición de Editorial Páramo. Ese soporte favorece la lectura pausada de poemas y el regalo, y resulta ligero para llevar 64 páginas en mano.",
+      "texto": "Editorial Páramo publica Devocional solo en tapa blanda, con ISBN 9791399223170. La edición en castellano tiene 64 páginas y fecha 2026-11-03. Tapa dura, Kindle y audiolibro no están entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
+        "isbn13",
+        "idioma",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor divino: 16 (Libros Inútiles), de Ángela Segovia, comparte con Devocional un vocabulario religioso, amor divino frente a devoción. Algo referente al alma, de Carla Laredo, desplaza ese foco hacia el alma ya en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388122132",
+        "isbn-9788495291660"
       ]
     }
   ],

@@ -1,30 +1,48 @@
 {
   "id": "isbn-9791399237603",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un manual sobre derecho hipotecario desde la práctica notarial, pues La ejecución extrajudicial de la hipoteca: Estudio de práctica notarial es de Carlos Marín Calero y consta de 804 páginas. No encaja con quien busca narrativa o una introducción breve.",
+      "texto": "Carlos Marín Calero desarrolla en 804 páginas un estudio de práctica notarial sobre la ejecución extrajudicial de la hipoteca, pensado para juristas y operadores que trabajan el procedimiento. Su volumen extenso responde a un tratamiento especializado y no a una introducción divulgativa. Quienes no necesiten derecho hipotecario aplicado no sacarán partido de su densidad.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 804 páginas de edición de Fundación Notariado. Ese grosor pide mesa de trabajo y consulta con marcapáginas, no lectura en movilidad.",
+      "texto": "Fundación Notariado edita este estudio en tapa blanda con 804 páginas en castellano y fecha del 2026-10-30. No existe edición en tapa dura, Kindle ni audiolibro. El volumen físico de 804 páginas en rústica es la única opción registrada.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ejecución extrajudicial de la hipoteca, de Carlos Marín Calero comparte asunto y autoría, pero esta entrega añade Estudio de práctica notarial y alcanza 804 páginas. Frente a Cómo ejecutar sentencias en el orden contencioso-administrativo. Paso a paso: Guía práctica sobre el procedimiento de ejecución de sentencias contenido en la LJCA, de Departamento de Documentación Iberley, el texto se centra en la vía notarial hipotecaria y no en el litigio contencioso.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo",
-        "editorial"
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399112788",
+        "isbn-9791370650988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b4acc82e2ce2429",
-  "origen": "meta-web"
+  "fuente_hash": "3da13a83b5a87708",
+  "origen": "gemini-web"
 }

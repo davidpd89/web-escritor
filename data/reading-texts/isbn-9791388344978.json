@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un libro breve de 80 páginas de Elena Helsinki. No encaja con quien busque una novela o un ensayo, porque Lengua de nadie pertenece a poesía.",
+      "texto": "80 páginas de poesía componen Lengua de nadie, de Elena Helsinki, publicado por Talón de Aquiles. El título junta lengua y nadie, dos palabras que orientan la lectura hacia el lenguaje y la ausencia de un dueño claro. Quien busque un poemario breve en castellano tiene aquí esa medida concreta.",
       "evidencias": [
+        "numero_paginas",
+        "categorias",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Talón de Aquiles. Sus 80 páginas lo hacen fácil de llevar y de leer en sesiones cortas.",
+      "texto": "9791388344978 es el ISBN de la tapa blanda de Talón de Aquiles, fechada el 2026-05-04. Reúne 80 páginas en castellano. Kindle y tapa dura no constan como formatos disponibles para esa misma referencia.",
       "evidencias": [
+        "isbn13",
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amar en todas mis lenguas: Las personas que me hicieron país, de Shanna X. Jimenez Arias, Angélica Rodríguez, comparte con Lengua de nadie la lengua como imagen central. Aquel título la vincula a amar y a un país; este la deja en manos de nadie.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388519062"
       ]
     }
   ],

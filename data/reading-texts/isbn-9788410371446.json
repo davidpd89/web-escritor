@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer en castellano Cartas después de la muerte: 77 (Aktual), de Marta Albaladejo Mur, un texto breve de 144 páginas que La Mar de Fácil encuadra en Biografías y memorias, autoayuda y narrativa contemporánea. No encaja con quien busca una novela extensa o un ensayo académico, porque su propuesta es testimonial y contenida.",
+      "texto": "La escritura de cartas y la muerte son las referencias centrales de Cartas después de la muerte: 77 (Aktual), de Marta Albaladejo Mur. La obra se orienta a lectores adultos interesados en textos relacionados con la pérdida y la memoria personal, dentro de una publicación vinculada a las biografías y al desarrollo personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta como Tapa blanda, en la edición de La Mar de Fácil con 144 páginas. Ese formato permite llevarlo en el bolso, marcar páginas y prestarlo sin pensar en funda. Al ser tapa blanda, no hay alternativa en tapa dura, Kindle o audio en esta ficha.",
+      "texto": "Cartas después de la muerte: 77 (Aktual) se publica en tapa blanda, con 144 páginas en castellano. La Mar de Fácil presenta esta edición de Marta Albaladejo Mur, identificada con el ISBN 9788410371446 y perteneciente a Aktual.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La muerte es lo que nos pasa cuando el tiempo deja de pasarnos: 6 (Catálogo a ciegas), de Anónimo, comparte con Cartas después de la muerte: 77 (Aktual) el interés por la muerte como asunto de reflexión. El primero plantea una relación conceptual entre muerte y tiempo; Marta Albaladejo Mur utiliza las cartas y su vinculación con la muerte como elementos centrales del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418690839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c3b47ce0709aae4d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

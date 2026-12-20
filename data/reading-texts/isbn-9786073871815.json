@@ -1,30 +1,46 @@
 {
   "id": "isbn-9786073871815",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue temas de Poder y política y Política y actualidad y quiere leer a Ernesto Núñez Albarrán en Que el pueblo decida / Let the People Have Their Say. No encaja con quien busca ficción o evita el análisis político en castellano.",
+      "texto": "La participación del pueblo en las decisiones políticas es el asunto anunciado por Que el pueblo decida / Let the People Have Their Say. Ernesto Núñez Albarrán sitúa la decisión popular en el centro del título, dentro de una obra vinculada con la historia y el poder político. Su enfoque corresponde a lectores interesados en la relación entre ciudadanía y política.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 288 páginas según la edición de Penguin Random House Grupo Editorial. Ese formato facilita subrayar y llevarlo en la mochila, y aguanta bien la lectura continuada de un ensayo.",
+      "texto": "Que el pueblo decida / Let the People Have Their Say reúne 288 páginas en tapa blanda. Penguin Random House Grupo Editorial publica esta edición de Ernesto Núñez Albarrán en castellano, con el ISBN 9786073871815. El volumen conserva en su denominación el título español y su equivalente inglés.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre la pluma y la política / Between the Pen and Politics, de Roberto Ampuero, comparte con Que el pueblo decida / Let the People Have Their Say su vinculación con la política y la presentación bilingüe del título. El primero anuncia una relación entre escritura y actividad política; el segundo sitúa la capacidad de decisión del pueblo como asunto central. Ambos parten de referencias políticas diferentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073877015"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6853d8b75b3ece7f",
-  "origen": "meta-web"
+  "fuente_hash": "7553319273ccd1df",
+  "origen": "copilot-web"
 }

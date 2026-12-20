@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieran repasar cultura general en 49 lecciones. Quien busque un ensayo centrado en un solo tema encontrará aquí un recorrido amplio de Sheehan Quirke, de 480 páginas.",
+      "texto": "49 lecciones organizan El tutor cultural, de Sheehan Quirke, como repaso de lo aprendido en la escuela. Su cruce de historia, ensayo y arte y diseño indica un recorrido cultural amplio, no una materia única.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Destino es en tapa blanda. Con 480 páginas, El tutor cultural: Todo lo que quisieras haber aprendido en la escuela en 49 lecciones (Imago Mundi) conviene para consultar por lecciones en casa, marcar apartados y llevarlo solo cuando se quiera leer una parte concreta.",
+      "texto": "El tutor cultural, de Sheehan Quirke, alcanza 480 páginas en tapa blanda de Ediciones Destino, dentro de Imago Mundi. Las 49 lecciones del título se leen en ese único formato disponible, en castellano.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La música indie: Una historia cultural, de Chris Deville, también aborda la cultura desde una perspectiva histórica. El tutor cultural amplía el foco a 49 lecciones sobre lo aprendido en la escuela, frente al tema musical concreto de aquel título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411004862"
       ]
     }
   ],

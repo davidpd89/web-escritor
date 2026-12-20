@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Modelo a Seguir / Role Model (Game Changers), de Rachel Reid, encaja con quien sigue romance contemporáneo y la serie Game Changers. No encaja con quien busca memorias o divulgación, porque la editorial lo incluye en romance.",
+      "texto": "Modelo a Seguir / Role Model (Game Changers), de Rachel Reid, une el título en castellano con Role Model. Se sitúa en romance dentro de Game Changers y alcanza 400 páginas. Quien siga la serie lo distinguirá por esa doble denominación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo está en Tapa blanda, con 400 páginas. Ese volumen da margen para marcar escenas y prestar el ejemplar, mientras que la edición en tapa blanda mantiene el libro manejable en lectura prolongada.",
+      "texto": "400 páginas en tapa blanda reúne Montena para Modelo a Seguir / Role Model (Game Changers). La edición está en castellano y no añade tapa dura entre los formatos disponibles. Tampoco aparecen Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un mismo objetivo (Game Changers 4): Common Goal (Lo más visto) lleva número de serie, a diferencia de Modelo a Seguir / Role Model (Game Changers). Ambos son de Rachel Reid y comparten Game Changers.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387973605"
       ]
     }
   ],

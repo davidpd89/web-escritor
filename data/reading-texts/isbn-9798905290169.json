@@ -1,29 +1,40 @@
 {
   "id": "isbn-9798905290169",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Derecho interesados en procedimiento tributario, en concreto en la verificación tributaria. No encaja con quien espera una guía práctica general o una obra de otro ámbito, porque El \"procedimiento\" de verificación tributaria es un estudio jurídico de Serviliano Abache Carvajal.",
+      "texto": "Serviliano Abache Carvajal estudia El \"procedimiento\" de verificación tributaria dentro del derecho. La verificación tributaria delimita su uso para quien trabaja esa materia.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 248 páginas facilitan la consulta continuada y las anotaciones al margen. En Kindle, El \"procedimiento\" de verificación tributaria se transporta completo y permite localizar términos de Serviliano Abache Carvajal en segundos.",
+      "texto": "248 páginas reúne el estudio de Serviliano Abache Carvajal en su versión impresa. Esa versión lleva cubierta blanda; la otra opción consignada es Kindle.",
+      "evidencias": [
+        "numero_paginas",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vigencia temporal de los criterios jurisprudenciales en materia tributaria, de Taormina Cappello Paredes, comparte la materia tributaria. Su foco es la vigencia temporal de criterios jurisprudenciales, frente al procedimiento de verificación de Serviliano Abache Carvajal.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798905290244"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "331bc2bab0239673",
+  "fuente_hash": "39ce7974d3b0c863",
   "origen": "meta-web"
 }

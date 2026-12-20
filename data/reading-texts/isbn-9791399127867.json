@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La trastienda: food and drinks, de Verónica Cervilla, encaja con lectores de terror y narrativa contemporánea que buscan una novela de 156 páginas. Su tema se aleja de la lectura infantil y juvenil. No encaja con quien busque un libro de cocina o una historia sin tensión.",
+      "texto": "La trastienda: food and drinks sitúa el terror de Verónica Cervilla en una trastienda nombrada con comida y bebida en inglés. Sus 156 páginas, publicadas por Obscura Editorial el 2026-05-06, hacen de la brevedad parte de la decisión.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 156 páginas. Ese formato se lleva con facilidad y sirve para una lectura seguida en casa o fuera. También funciona como regalo para lectores de terror que prefieren el papel.",
+      "texto": "156 páginas en tapa blanda componen La trastienda: food and drinks en Obscura Editorial, con fecha de 2026-05-06. Verónica Cervilla queda así en una edición breve en castellano, sin otra presentación recogida.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Quién cuidará de ti, también de Verónica Cervilla, comparte firma con La trastienda: food and drinks. La diferencia visible está en el título: una pregunta sobre cuidado frente a una trastienda con food and drinks.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412633221"
       ]
     }
   ],

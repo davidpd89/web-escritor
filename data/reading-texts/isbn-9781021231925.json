@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer una novela histórica como El Conde Fernan Gonzalez, de Narciso Buenaventura Selva. No encaja con quien busque un estudio histórico ni una novela ambientada en el presente.",
+      "texto": "El Conde Fernan Gonzalez centra El Conde Fernan Gonzalez: Novela Histórica... de Narciso Buenaventura Selva. Quien busca una novela histórica construida alrededor de ese conde, y no de otro héroe, tiene aquí el personaje en portada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es la tapa blanda de Legare Street Press, en castellano. Con 218 páginas, El Conde Fernan Gonzalez se lee en varias sesiones sin convertirse en un volumen pesado, y cabe en una bolsa junto a otros libros. En papel permite retomar la trama donde quedó y volver atrás para comprobar un nombre o un episodio.",
+      "texto": "218 páginas tiene El Conde Fernan Gonzalez: Novela Histórica... de Narciso Buenaventura Selva en Legare Street Press. La fecha es 2023-07-18, el ISBN 9781021231925 y el idioma el castellano. Solo se ofrece en Tapa blanda, sin tapa dura ni Kindle para esta novela histórica.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cid Rodrigo De Vivar (el Cid Campeador): Novela Histórica Original..., de Manuel Fernández Y González, comparte la novela histórica centrada en una figura nombrada. El protagonista cambia: Cid Rodrigo De Vivar frente a El Conde Fernan Gonzalez de Narciso Buenaventura Selva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021295750"
       ]
     }
   ],

@@ -1,43 +1,51 @@
 {
   "id": "isbn-9781105771927",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca religión y espiritualidad sobre iniciaciones del Congo y palo mayombe firmado por Carlos Antonio de Bourbon-Galdiano-Montenegro. No encaja con quien busca novela contemporánea o infantil.",
+      "texto": "Ozain centra el título de Carlos Antonio de Bourbon-Galdiano-Montenegro, junto a las iniciaciones del Congo. Palo mayombe, palo monte y kimbisa nombran las tradiciones que busca quien se acerca a estas 91 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ozain abre un título centrado en iniciaciones del Congo y en hechizos magicos. Palo mayombe, palo monte y kimbisa nombran tres tradiciones concretas dentro de ese ámbito. Carlos Antonio de Bourbon-Galdiano-Montenegro firma esta obra de 2012 editada por Lulu.com.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ozain, los secretos de las iniciaciones del Congo y hechizos magicos, palo mayombe, palo monte, kimbisa solo consta en tapa blanda, con 91 páginas en castellano en edición de Lulu.com. Al ser corto y centrado en religión y espiritualidad, sirve para consulta directa por apartados.",
+      "texto": "Lulu.com edita en tapa blanda este volumen de 91 páginas. No consta otro formato para Ozain, los secretos de las iniciaciones del Congo y hechizos magicos, palo mayombe, palo monte, kimbisa.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "editorial",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con La religion de quimbanda, los secretos de la magia afro-brasilena, hechizos y rituales, de Carlos Antonio de Bourbon-Galdiano-Montenegro, mismo autor y temática afro-brasileña. Ozain, los secretos de las iniciaciones del Congo y hechizos magicos, palo mayombe, palo monte, kimbisa se centra en palo mayombe y Congo, el otro en quimbanda.",
+      "texto": "EL RAYADO, Los Secretos De Las Iniciaciones Del Congo, PALO MAYOMBE - PALO MONTE - KIMBISA comparte iniciaciones del Congo y las tres tradiciones nombradas. La religion de quimbanda, los secretos de la magia afro-brasilena, hechizos y rituales cambia ese marco por la quimbanda afro-brasilena.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9781105772719",
         "isbn-9781105770975"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "649f44bc538fd285",
+  "fuente_hash": "e1aa00914cdc4647",
   "origen": "meta-web"
 }

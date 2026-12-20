@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El asesino en serie y el medico forense encaja con lectores adultos interesados en la dimensión científica de la criminalidad y la medicina forense. Su orientación temática resulta menos adecuada para quienes buscan una novela policiaca de ficción o una lectura infantil.",
+      "texto": "FRONTELA cruza al asesino en serie con el medico forense en El asesino en serie y el medico forense. El interés está en ese encuentro entre crimen serial y medicina forense, tratado como divulgación científica.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 212 páginas y permite alternar la lectura continuada con sesiones más breves. El soporte físico facilita marcar pasajes relacionados con la temática forense para volver a consultarlos posteriormente.",
+      "texto": "El asesino en serie y el medico forense, de FRONTELA, tiene 212 páginas en tapa blanda de Marbán. Ese volumen en castellano de Divulgación científica no ofrece tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Palabras con bata blanca: Medicina en español VIII.Dudas y curiosidades varias del lenguaje médico: 24 (Arca de Darwin) también acerca la medicina, desde su lenguaje. El asesino en serie y el medico forense la aborda desde el asesino en serie y el trabajo forense.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419964519"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2eafe0e97b7a6fc1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

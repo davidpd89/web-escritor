@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El grimorio perdido (HISTÓRICA), de Morgan Ryan, se sitúa entre la novela histórica y la fantasía según su clasificación. Sus 416 páginas responden a quien busca una lectura extensa dentro de esos géneros; encaja menos con lectores interesados exclusivamente en narrativa contemporánea realista o novelas breves.",
+      "texto": "Morgan Ryan firma El grimorio perdido (HISTÓRICA), clasificado como fantasía y novela histórica, con 416 páginas. El grimorio perdido como objeto y la marca HISTÓRICA orientan la lectura hacia un pasado con elemento fantástico, en un volumen extenso de 416 páginas. Quien busque esa mezcla concreta la tiene anunciada en el propio título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 416 páginas de El grimorio perdido (HISTÓRICA) están disponibles en tapa blanda y Kindle. La edición física permite conservar el volumen y consultarlo sin dispositivos electrónicos, mientras que Kindle reduce el espacio necesario para transportar una novela de esta extensión y permite modificar el tamaño de letra.",
+      "texto": "Stefano Books ofrece El grimorio perdido (HISTÓRICA), de Morgan Ryan, en tapa blanda y en Kindle. El impreso tiene 416 páginas en castellano, frente a la lectura digital de esta novela histórica con fantasía. No hay audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La esposa del zorro (HISTÓRICA), de Yangsze Choo, comparte HISTÓRICA con El grimorio perdido (HISTÓRICA). Allí el centro es una esposa y un zorro; aquí, un grimorio perdido de Morgan Ryan.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387595388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d1f734607a5814da",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

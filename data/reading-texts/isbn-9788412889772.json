@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niñas en la casa vieja (Narrativa Amarillo), de Dazra Novak, se sitúa en la narrativa contemporánea y encaja con quienes buscan ficción de este género. Sus 240 páginas ofrecen una extensión intermedia; quien prefiera una lectura breve o un libro de carácter práctico encontrará aquí una propuesta distinta.",
+      "texto": "Dazra Novak sitúa Niñas en la casa vieja en Narrativa Amarillo, de Amarillo Editora, en castellano. Es narrativa contemporánea con 240 páginas. La publicación data del 2 de marzo de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "idioma",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 240 páginas de Niñas en la casa vieja (Narrativa Amarillo) pueden leerse en tapa blanda o Kindle. La primera permite conservar el volumen físico y consultar sus páginas en papel; Kindle facilita llevar el texto en un lector electrónico o dispositivo compatible sin transportar el ejemplar impreso.",
+      "texto": "240 páginas en tapa blanda, con ISBN 9788412889772, frente a la edición Kindle de Niñas en la casa vieja. La publicación en castellano data del 2 de marzo de 2026. No consta audiolibro ni tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "isbn13",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Funcionario público, de Dolores Medio, se identifica por ese oficio en el título. Niñas en la casa vieja, de Dazra Novak, se identifica por las niñas y la casa vieja, dentro de Narrativa Amarillo. Cambian autoría, colección anunciada y el elemento que nombra cada título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412889796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c35918d991b6460b",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

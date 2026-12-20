@@ -1,27 +1,40 @@
 {
   "id": "isbn-9791370650421",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a profesionales del ámbito jurídico y fiscal, así como a particulares interesados en la exención tributaria por reinvertir en vivienda habitual. Su materia es específica y queda fuera de las necesidades de quien busca una introducción general a la fiscalidad inmobiliaria.",
+      "texto": "Quien vende su vivienda habitual y reinvierte puede aplicar una exención si cumple los requisitos. El monografico ordena las claves de ese beneficio fiscal y las dudas que genera. Sirve para comprobar la reinversión antes de declarar.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 156 páginas de la edición en tapa blanda permiten utilizar el manual como material de consulta fiscal. El formato impreso facilita marcar requisitos, incorporar anotaciones y volver a los apartados relacionados con la reinversión en vivienda habitual.",
+      "texto": "156 páginas en tapa blanda forman este monografico sobre exención por reinversión en vivienda habitual. Colex lo publica en castellano el 2026-09-22. Departamento de Documentación Iberley aparece como autor.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo reclamar deudas dinerarias mediante monitorio. Paso a paso: Requisitos y especialidades para la reclamación de deudas dinerarias por la vía monitoria también detalla requisitos, pero para cobrar deudas. Aquí los requisitos son los de la exención por reinversión.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370650100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "755d20a0bebe4466",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ac8cd405e01563a7",
+  "origen": "meta-web"
 }

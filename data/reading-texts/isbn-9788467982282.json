@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788467982282",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un portafolio de Arte y diseño de Manuel Prieto Muriana centrado en personajes del oeste. No es para quien espera una historia larga, porque consta de 8 páginas.",
+      "texto": "Grandes personajes del oeste. Portafolio Manuel Prieto muriana (Comic americano) se presenta como portafolio de Manuel Prieto Muriana. Son solo 8 páginas sobre grandes personajes del oeste.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en Tapa blanda, con 8 páginas. Es un formato breve y ligero, pensado más para hojear el portafolio que para una lectura prolongada.",
+      "texto": "8 páginas en tapa blanda y castellano forman Grandes personajes del oeste. Portafolio Manuel Prieto muriana (Comic americano), de Manuel Prieto Muriana. Norma Editorial lo fecha el 20 de marzo de 2026. Es un portafolio breve, sin tapa dura ni Kindle.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gaudí. La Sagrada Familia y el éxtasis comparte el interés gráfico por una figura nombrada, frente a los grandes personajes del oeste. Salva Rubio y Agustin Comotto firman Gaudí. La Sagrada Familia y el éxtasis; Manuel Prieto Muriana firma el portafolio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387969332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "716a4c089a761227",
+  "fuente_hash": "1c7839fb640b1aae",
   "origen": "meta-web"
 }

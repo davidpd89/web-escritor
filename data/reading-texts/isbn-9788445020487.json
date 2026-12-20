@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788445020487",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en arte y diseño y en el universo que nombra el título, con autoría de Ubisoft Entertainment Inc. y Rick Barba. Quien busque una novela de aventuras o fantasía en texto encontrará un libro de arte, no una narración.",
+      "texto": "Assassin's Creed Shadows es el objeto de este volumen de arte firmado por Ubisoft Entertainment Inc. y Rick Barba. Sus 256 páginas se dirigen a quien sigue la saga desde su apartado visual, no desde una novela de aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 256 páginas se protegen mejor para consultarlas y conservar el volumen en estantería. Es un formato pensado para abrirlo en una mesa y mirar las páginas con calma.",
+      "texto": "El arte de Assassin's Creed Shadows, de Ubisoft Entertainment Inc. y Rick Barba, se publica en tapa dura de Minotauro. La edición del 2025-07-09 reúne 256 páginas en castellano y es el único formato disponible del volumen de arte.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo se hizo Assassin's Creed. 15 aniversario comparte universo y la firma de Ubisoft Entertainment Inc., con un enfoque de aniversario. Dungeons & Dragons - Mundos y reinos: Aventuras Desde Greyhawk Hasta Faerun Y Mas Alla (No ficción ilustrados), de Adam Lee, traslada el libro ilustrado a otro mundo de fantasía.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445016114",
+        "isbn-9788410396623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51b90798fdb9a0a4",
+  "fuente_hash": "ed5d410031e2efb5",
   "origen": "meta-web"
 }

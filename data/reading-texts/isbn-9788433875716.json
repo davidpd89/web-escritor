@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788433875716",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos vinculados a la formación, el arte y diseño y el patrimonio universitario, en 318 páginas. Quien busque una lectura general sin interés por la gestión, la conservación o la investigación lo verá especializado.",
+      "texto": "María Luisa Bellido Gant y Luis Méndez Rodríguez tratan gestión, conservación e investigación del patrimonio universitario, en Patrimonio UGR. Quien trabaja o estudia patrimonio en la universidad encuentra esos tres ejes nombrados en el subtítulo.",
       "evidencias": [
-        "categorias",
-        "titulo",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, publicado por Editorial Universidad de Granada, con 318 páginas sobre gestión, conservación e investigación del patrimonio universitario. Es un formato de consulta para tener sobre la mesa, anotar referencias y trasladarlo entre despacho y biblioteca; no hay Kindle para quien prefiera buscar un término en pantalla o llevarlo junto a otros manuales en un lector.",
+      "texto": "Editorial Universidad de Granada publica Patrimonio Universitario: Gestión, Conservación e Investigación (Patrimonio UGR) en tapa blanda. Tiene 318 páginas en castellano, sin Kindle ni audiolibro citados.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vidrieras históricas: estudio, catalogación y conservación, de Teresa Palomar Sanz, comparte la conservación, pero se centra en vidrieras. Reconstruyendo la memoria: Un mural dedicado a Federico García Lorca en la Universidad de Granada: 21 (Cuadernos Técnicos de Patrimonio), de José Ignacio Barrera Maturana, se concentra en un mural concreto frente al patrimonio universitario general.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433875884",
+        "isbn-9788433876171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae026b33cc0a6186",
+  "fuente_hash": "188b6ac0692b719e",
   "origen": "meta-web"
 }

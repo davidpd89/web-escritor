@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los asquerosos encaja con lectores adultos que buscan una narración contemporánea en la que el humor tenga presencia. Responde menos a las preferencias de quienes quieren un repertorio de chistes independientes o un libro exclusivamente informativo.",
+      "texto": "Santiago Lorenzo firma Los asquerosos, una obra de narrativa contemporánea según su ficha editorial. Su título, breve y directo, marca el tono con el que se presenta esta edición de Blackie Books.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 240 páginas que puede transportarse durante los desplazamientos habituales. Kindle permite prescindir del ejemplar impreso, ajustar el tamaño de letra y continuar la lectura desde dispositivos compatibles.",
+      "texto": "240 páginas suma Los asquerosos en tapa blanda con Blackie Books. Kindle aparece también entre las opciones para leer a Santiago Lorenzo.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los millones comparte autor, Santiago Lorenzo, y una titulación igual de escueta. Cambia el objeto nombrado: millones frente a asquerosos, dos focos distintos dentro de su narrativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388154966"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "235cd9101ac14a02",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

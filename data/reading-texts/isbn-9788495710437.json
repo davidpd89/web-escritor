@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gnomon, de Jose Ivan Suarez, encaja con quien lee poesía en castellano y busca un libro breve para leer despacio. Sus 96 páginas se prestan a la lectura en sesiones cortas. Quien busque novela o un relato largo no encontrará aquí esa estructura.",
+      "texto": "Gnomon, de Jose Ivan Suarez, es un poemario de título breve publicado por SAN Sebastian de los Reyes. Su clasificación en poesía marca el tipo de lectura, sin subtítulo que la matice.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para llevar y subrayar. Con 96 páginas, resulta ligero en la mochila y fácil de manejar. Sirve tanto para la lectura en casa como para leer fuera.",
+      "texto": "Gnomon, de Jose Ivan Suarez, se publica en tapa blanda con 96 páginas en SAN Sebastian de los Reyes. La edición en castellano lleva fecha 2023-11-01 e ISBN 9788495710437. Es un poemario impreso, sin versión Kindle recogida.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fábulas de un tiempo nuevo, de Julio Alfredo Egea, se acerca a Gnomon por su presencia en el mismo entorno poético de SAN Sebastian de los Reyes. Se aparta en el planteamiento del título, centrado en fábulas y un tiempo nuevo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788495710161"
       ]
     }
   ],

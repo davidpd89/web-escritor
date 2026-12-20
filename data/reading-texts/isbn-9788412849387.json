@@ -1,28 +1,56 @@
 {
   "id": "isbn-9788412849387",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la crítica de la economía política y en el desarrollo desigual del capitalismo. Quien busque una novela o una introducción breve a la economía encontrará aquí un volumen colectivo de 290 páginas con nueve autores.",
+      "texto": "Crítica de la economía política es el enfoque para quien busque ensayos colectivos sobre el desarrollo desigual del capitalismo. Xabier Arrizabalo Montoro encabeza una lista de nueve autores. Ecobook - Editorial del Economista publica las 290 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Desarrollo desigual del capitalismo se aborda mediante ensayos desde la crítica de la economía política. La autoría colectiva, encabezada por Xabier Arrizabalo Montoro, marca el enfoque plural. La fecha editorial es el 13 de noviembre de 2025.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Ecobook - Editorial del Economista. Con 290 páginas, ese formato se maneja bien para subrayar, consultar capítulos sueltos y llevarlo en la mochila.",
+      "texto": "290 páginas en castellano suma Ecobook - Editorial del Economista para estos ensayos sobre capitalismo. La presentación es en tapa blanda, con ISBN 9788412849387. Su publicación editorial consta el 13 de noviembre de 2025.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Capital de Marx: breve historia de una larga controversia comparte la crítica al capitalismo y a Fahd Boundi Chraki, pero se concentra en El Capital de Marx. Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global pone el foco en materias primas y amiguismo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399202724",
+        "isbn-9788410424647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "594790ee5394f8c0",
+  "fuente_hash": "22b7d93ec82d1ee6",
   "origen": "meta-web"
 }

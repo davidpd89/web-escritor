@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Animales salvajes, de Ana H. Camacho, encaja con lectores adultos de narrativa contemporánea que buscan un libro breve. Sus 90 páginas no encajan con quien prefiera una novela extensa.",
+      "texto": "Ana H. Camacho titula Animales salvajes una narrativa contemporánea de 90 páginas en Editorial La Calle. Esa extensión breve contrasta con novelas de varios cientos de páginas y marca una lectura corta. La fecha registrada es 2025-03-27 y la edición es en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, en la edición en castellano de Editorial La Calle, con 90 páginas. Animales salvajes, de Ana H. Camacho, queda así en un ejemplar breve y ligero para llevar en el bolso, leer en un trayecto y terminar en pocas sesiones en papel. No consta en Kindle, por lo que quien lea habitualmente en el móvil no tiene aquí esa opción.",
+      "texto": "90 páginas en tapa blanda forman Animales salvajes, de Ana H. Camacho, en Editorial La Calle. Es narrativa contemporánea en castellano, con fecha de publicación de 2025-03-27 e ISBN 9788419519337. No figura Kindle, tapa dura ni audiolibro, así que solo consta ese volumen breve impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
-        "idioma"
+        "editorial",
+        "categorias",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las sombras no tienen género, de Arantza Ibarra Basañez, comparte un título de imagen abstracta frente a los animales de Animales salvajes. Puñales que matan mal, de José Antonio Gómez de Toro, introduce armas en el título, un registro más violento que el de Ana H. Camacho.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419519375",
+        "isbn-9788419519306"
       ]
     }
   ],

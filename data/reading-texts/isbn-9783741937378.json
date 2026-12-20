@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia y en el arte y diseño, en un volumen de 480 páginas de Ruth Dangelmaier. Quien busque una novela o una lectura breve no encontrará aquí ese tipo de libro.",
+      "texto": "Art of rome (ARTE), de Ruth Dangelmaier, dedica 480 páginas al tema que anuncia su título dentro de la serie ARTE. La clasificación editorial lo vincula a historia además de arte y diseño, útil para quien cruza ambos intereses.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 480 páginas en castellano. Es el formato para leerlo en papel y consultarlo en casa; no consta edición en Kindle ni en tapa dura entre los formatos disponibles.",
+      "texto": "Ruth Dangelmaier reúne Art of rome (ARTE) en 480 páginas en tapa blanda de Konemann, en castellano. El título se clasifica en historia y arte y diseño, con publicación editorial del 17 de marzo de 2026. No consta Kindle ni tapa dura para este volumen de la serie ARTE.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gainsborougn (LOS GRANDES MAESTROS DEL ARTE), de Ruth Dangelmaier, comparte autora pero se centra en un maestro. Historia y arte del jardín japonés, de Javier Vives, desplaza el foco histórico-artístico al jardín japonés.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9783741939129",
+        "isbn-9788410404236"
       ]
     }
   ],

@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788411628280",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o ejerce en derecho y quiere entender cómo protege el Tribunal Europeo de Derechos Humanos frente a la devolución. No encaja con quien busca una guía práctica de extranjería o un relato divulgativo sobre migraciones.",
+      "texto": "Andrea Bartomeu Navarro estudia la prohibición de devolver a personas en situación de migración forzada. Se apoya en el artículo 3. Ese precepto pertenece al Convenio Europeo de Derechos Humanos, y su lectura se completa con decisiones judiciales sobre tortura.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 360 páginas se manejan bien para subrayar y llevar a clase o al despacho. Al ser el único formato disponible, es el pensado para consulta continuada y trabajo con sentencias.",
+      "texto": "Andrea Bartomeu Navarro desarrolla el principio de non-refoulement en 360 páginas. Aranzadi lo publica en castellano y solo en tapa blanda dentro de Estudios, sin otra presentación registrada.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La neutralidad del Estado en el sistema constitucional español: Realidad normativa y apariencia jurisprudencial (Estudios) se pregunta por la laicidad estatal y las libertades civiles. El principio de non-refoulement en el Tribunal Europeo de Derechos Humanos: Un análisis de la protección de las víctimas de migraciones forzadas a la luz de la prohibición de la tortura (Estudios) se centra en no devolver a víctimas de migraciones forzadas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410856240"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b88a0d48aef4037c",
+  "fuente_hash": "18427e9f00c37e8d",
   "origen": "meta-web"
 }

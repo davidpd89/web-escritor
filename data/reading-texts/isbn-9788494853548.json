@@ -4,21 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en un volumen corto y manejable: El silencio una piel, de Aye Pín, suma 56 páginas en la edición de Ediciones Venera - Colectivo Laika. Es una lectura para abrir por un poema, cerrar y volver otro día, sin compromiso de seguir una trama. No encaja con quien espera novela, ensayo argumentado o una historia continuada con personajes.",
+      "texto": "56 páginas de poesía componen El silencio una piel, de Aye Pín, publicado el 2025-05-07 por Ediciones Venera - Colectivo Laika. El silencio del título y la brevedad lo orientan a una lectura poética concentrada, no a un poemario extenso. Quien busque narrativa o ensayo encontrará aquí solo poesía en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, formato adecuado para conservar un poemario breve y volver a poemas sueltos. Sus 56 páginas hacen que el volumen resulte ligero pese a la cubierta rígida.",
+      "texto": "Ediciones Venera - Colectivo Laika publica El silencio una piel en tapa dura, con 56 páginas en castellano desde el 2025-05-07. Aye Pín no aparece en Kindle ni en tapa blanda entre los formatos disponibles. La elección es ese volumen breve en tapa dura o ningún otro formato de esta edición.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En silencio, un cuerpo en guerra, de Sheila Calonge, comparte el silencio como palabra central del título. El silencio una piel, de Aye Pín, lo vincula a una piel y se presenta en 56 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399177541"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee cómic y novela gráfica de terror y ciencia ficción en castellano. Wild strawberry 06: 6, de Ire Yonemoto, no encaja con quien busca solo novela escrita sin dibujo.",
+      "texto": "Wild strawberry avanza hasta el tomo que el título identifica como el n.º 6, firmado por Ire Yonemoto. Terror, ciencia ficción y cómic juvenil se mantienen como coordenadas de la serie.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,12 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible únicamente en tapa blanda. Con 200 páginas, es un tomo de Norma Editorial de manejo ligero para estantería y lectura en papel.",
+      "texto": "200 páginas contiene Wild strawberry 06: 6, de Ire Yonemoto, publicado por Norma Editorial con fecha 2026-09-04. La edición es en castellano y se clasifica en terror, juvenil, ciencia ficción y cómic y novela gráfica. La presentación recogida es en tapa blanda.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Wild strawberry 03: 3 permite volver a una entrega anterior de Ire Yonemoto dentro de la misma serie. In Utero: Una novela gráfica de ciencia ficción y horror sobre monstruos, amistad y supervivencia. (Cómic), de Chris Grooch, comparte ciencia ficción y horror, pero se presenta como novela gráfica con esos temas en el título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467979398",
+        "isbn-9788418266379"
       ]
     }
   ],

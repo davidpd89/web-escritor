@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388279010",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pienso, entonces puedo, de Hiroyuki Nomura, encaja con lectores que quieren practicar el pensamiento lógico con retos. Su ubicación en tiempo libre y ocio apunta a una lectura para resolver poco a poco. Quien busque una novela o un libro de teoría sin ejercicios encontrará otra propuesta.",
+      "texto": "Los retos de inteligencia natural de Pienso, entonces puedo: Desarrolla tu pensamiento lógico con estos increíbles retos de inteligencia natural para aplicar en tu día a día (Voces de hoy) buscan ejercitar el razonamiento aplicable a situaciones cotidianas. Hiroyuki Nomura centra la propuesta en el pensamiento lógico mediante desafíos, dentro de una actividad de ocio basada en resolver problemas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 360 páginas permiten trabajar los retos con calma y volver a ellos. En Kindle se lleva entero en el móvil y sirve para resolver retos en ratos cortos. La edición es de Temas de Hoy, en castellano.",
+      "texto": "Tapa blanda y Kindle son las dos opciones de Pienso, entonces puedo: Desarrolla tu pensamiento lógico con estos increíbles retos de inteligencia natural para aplicar en tu día a día (Voces de hoy). Temas de Hoy publica el volumen físico con 360 páginas y encuadernación flexible. La versión Kindle corresponde a la alternativa electrónica de esta obra de Hiroyuki Nomura.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Murdle: La universidad del crimen: Gradúate con honores y conviértete en el gran experto en deducción (Voces de hoy) comparte con Pienso, entonces puedo: Desarrolla tu pensamiento lógico con estos increíbles retos de inteligencia natural para aplicar en tu día a día (Voces de hoy) el ejercicio del razonamiento. Hiroyuki Nomura plantea desafíos de lógica aplicables a situaciones cotidianas, mientras que G. T. Karber centra la deducción en el crimen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387869939"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89f310c973621c50",
-  "origen": "meta-web"
+  "fuente_hash": "5b3f9d9003471973",
+  "origen": "copilot-web"
 }

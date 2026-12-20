@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes y lectores interesados en las implicaciones educativas de la inteligencia artificial. Su enfoque relaciona la pedagogía con los algoritmos, por lo que responde a intereses distintos de los de quien busca aprender programación o manejar aplicaciones informáticas.",
+      "texto": "Valentina Marquez examina el impacto educativo y cultural de los sistemas automatizados en un ensayo de 124 páginas. La IA no sabe decir \"No se\". Pedagogias del Umbral en tiempos de algoritmos resulta adecuado para docentes y lectores atentos a la mediación algorítmica. El tono privilegia el análisis crítico del umbral pedagógico antes que el recetario técnico.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 124 páginas en castellano. Su extensión permite distribuir la lectura en varias sesiones de estudio y utilizar el ejemplar físico para subrayar conceptos relacionados con la pedagogía y la inteligencia artificial.",
+      "texto": "Homo Sapiens Argentina edita este volumen solo en tapa blanda, con fecha de publicación 2026-11-11. Consta de 124 páginas en castellano. No se ofrecen alternativas en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algoritmos de resistencia (Ensayo), de Emiliano Treré, Tiziano Bonini comparte el terreno de los sistemas algorítmicos, pero desplaza el centro hacia las prácticas de contestación colectiva. Respecto a El posthumanismo: La conspiración de los algoritmos (Divulgación), de Daniel Estulin, este ensayo mantiene un anclaje pedagógico más sobrio y menos especulativo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788483813218",
+        "isbn-9788448049645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "28ffed71681e7b84",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

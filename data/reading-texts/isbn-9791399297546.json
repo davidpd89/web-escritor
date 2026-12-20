@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca misterio y thriller en castellano en formato breve: La chica del puente, de Marc Sans, tiene 148 páginas y se termina en un par de tardes. No encaja si esperas ensayo extenso, aunque la editorial lo mencione también en ensayo, porque la base es narrativa de intriga.",
+      "texto": "Marc Sans firma La chica del puente en Ápeiron Ediciones, con 148 páginas. Quien busca misterio en una novela corta, por extensión, tiene aquí ese dato frente a volúmenes más largos del mismo sello.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, edición de Ápeiron Ediciones en tapa blanda. Con 148 páginas es fácil de llevar y subrayar; al no constar Kindle ni audiolibro, no hay opción para lectura en móvil o escucha.",
+      "texto": "148 páginas suma Ápeiron Ediciones en tapa blanda para La chica del puente. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La lengua de oro, de Luis Carlos Hernández, comparte sello Ápeiron Ediciones y misterio como marco. Se separa por autor y por el objeto del título, lengua de oro frente a chica del puente de Marc Sans.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399297553"
       ]
     }
   ],

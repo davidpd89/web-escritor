@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788410315433",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María Claudia Londoño Mateus aborda competencias profesionales de secretarias y asistentes con claves para el éxito empresarial. Quien busque teoría económica general o ficción de oficina queda fuera de su destinatario natural.",
+      "texto": "María Claudia Londoño Mateus trata competencias profesionales de secretarias y asistentes vinculadas al éxito empresarial, en FC Editorial. Su clasificación como Economía y empresa y Manuales y formación lo define como manual para esos puestos.",
       "evidencias": [
+        "autores",
         "titulo",
-        "autores"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Competencias profesionales de las secretarias y asistentes: Claves para el éxito empresarial, de María Claudia Londoño Mateus, ocupa 244 páginas en tapa blanda de FC Editorial. Funciona como manual de papel para subrayar, consultar en el puesto y llevar a una sesión de formación. Sin Kindle, la consulta rápida en pantalla o en el móvil queda fuera.",
+      "texto": "244 páginas en tapa blanda publica FC Editorial para Competencias profesionales de las secretarias y asistentes: Claves para el éxito empresarial. Solo consta la tapa blanda entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ÉTICA EMPRESARIAL: Dignidad, responsabilidad y sentido de la empresa contemporánea (Libros profesionales de empresa) mira a la empresa desde la ética. Competencias profesionales de las secretarias y asistentes: Claves para el éxito empresarial se centra en competencias de secretarias y asistentes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411922777"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a7eca04eb8a6e03",
+  "fuente_hash": "f85ac129f3bd777c",
   "origen": "meta-web"
 }

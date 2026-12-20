@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan del teatro contemporáneo y de leer textos pensados para la escena. Quien busque una novela con trama larga y narrador no encontrará aquí esa estructura.",
+      "texto": "Paralelo 38: 279 (Teatro), de Alfonso Mendiguchía, es un texto dramático perteneciente a una colección teatral. El título incorpora una referencia geográfica mediante el paralelo 38 y una numeración editorial. Su formato corresponde a una obra de teatro, con una orientación distinta de la narrativa en prosa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,21 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ediciones Antígona, en castellano, hace manejable un texto de 130 páginas para llevar al ensayo, marcar intervenciones y leer en voz alta. Esa extensión permite leer Paralelo 38: 279 (Teatro), de Alfonso Mendiguchía, en una sesión o repartirlo en varias lecturas según los personajes y las escenas que se quieran trabajar.",
+      "texto": "Ediciones Antígona publica Paralelo 38: 279 (Teatro) en tapa blanda, con 130 páginas. La edición en castellano de Alfonso Mendiguchía lleva el ISBN 9788410060746. El volumen está identificado con el número 279 dentro de Teatro.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
         "idioma",
-        "categorias"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1936: 278 (Teatro), de Andrés Lima, Albert Boronat, Juan Cavestany y Juan Mayorga, comparte con Paralelo 38: 279 (Teatro), de Alfonso Mendiguchía, su pertenencia a una colección de textos dramáticos numerados. La diferencia está en la referencia central: 1936: 278 (Teatro) utiliza un año histórico como título, mientras que Paralelo 38: 279 (Teatro) emplea una coordenada geográfica. Ambos aparecen identificados con números consecutivos dentro de Teatro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410060739"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a1e0e64f3a041227",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,28 +1,47 @@
 {
   "id": "isbn-9791399271379",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el populismo y su relación con la comunicación digital contemporánea. Su temática política responde a quienes buscan reflexionar sobre el ejercicio del poder, antes que a quienes desean una guía práctica para gestionar redes sociales.",
+      "texto": "Andrés Roemer plantea Brainwashing con el subtítulo Populismo en la era del like, en 292 páginas. Última Línea lo incluye en poder y política y lo publica en castellano. La fecha editorial es 2026-11-19.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 292 páginas en castellano. El formato impreso permite subrayar argumentos, incorporar anotaciones en los márgenes y recuperar pasajes concretos durante la consulta de sus contenidos políticos.",
+      "texto": "292 páginas en tapa blanda publica Última Línea para Brainwashing: Populismo en la era del like. No figura Kindle ni audiolibro entre los formatos disponibles. Andrés Roemer firma la edición en castellano.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fascismo y populismo (Serie ENDEBATE): Mussolini Hoy une fascismo y populismo con Mussolini en el subtítulo, mientras Brainwashing: Populismo en la era del like une populismo y like. Ernesto Laclau y Chantal Mouffe: Populismo y Hegemonía: 301608 (Pensamiento Político Posfundacional) nombra a Ernesto Laclau y Chantal Mouffe, frente al planteamiento de Andrés Roemer.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418525056",
+        "isbn-9788410214026"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02038c7a4c664a50",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5dab2612f1a38ed3",
+  "origen": "meta-web"
 }

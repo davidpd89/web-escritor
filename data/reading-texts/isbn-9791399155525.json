@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noventa y dos páginas de ciencia ficción concentran La flor de la belleza, de Adrián Castrelo Ruadas. Encaja con quienes prefieren lecturas breves de género especulativo en una tarde y no resulta idónea para quien busque una saga extensa o ensayo histórico.",
+      "texto": "La flor de la belleza, de Adrián Castrelo Ruadas, pertenece a la ciencia ficción y presenta una extensión de 92 páginas. Su título introduce la belleza como referencia central dentro de una obra de este género, destinada a lectores interesados en ficción especulativa breve.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,36 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La flor de la belleza, de Adrián Castrelo Ruadas, se limita a Tapa blanda en su edición de Terra Ignota Ediciones con fecha 2026-10-01. Sus 92 páginas caben en cualquier bolsillo para una sesión corta de lectura física y resultan cómodas como detalle impreso breve. No dispone de edición para Kindle ni de versión en audio para escuchar en movimiento.",
+      "texto": "Terra Ignota Ediciones publica La flor de la belleza en tapa blanda, con 92 páginas en castellano. Esta edición de Adrián Castrelo Ruadas reúne la obra de ciencia ficción en un volumen breve, identificado con el ISBN 9791399155525.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elysia. La máquina y el sueño, de Héctor Díez Gutiérrez, permite comparar dos propuestas de ficción especulativa construidas alrededor de imágenes conceptuales. El título de Héctor Díez Gutiérrez relaciona una máquina con el sueño, mientras que La flor de la belleza, de Adrián Castrelo Ruadas, utiliza una imagen floral asociada a la belleza y se presenta como una obra de ciencia ficción de 92 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388529177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f9fe7c9d6a1d72ac",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

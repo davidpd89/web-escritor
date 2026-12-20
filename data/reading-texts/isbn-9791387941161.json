@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la divulgación sobre exploración espacial y quiere conocer historias de este campo en castellano. No encaja con quien busque una novela o un manual técnico, porque Historias extraordinarias de la exploracion espacial, de Pedro León, se presenta como divulgación.",
+      "texto": "La exploración espacial ordena estas historias extraordinarias de Pedro León en 384 páginas. Quien busque divulgación científica extensa tiene aquí ese recorrido, no una introducción breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que la elección es esa edición de Guadalmazán. Con 384 páginas, resulta manejable para leer en casa o llevar en la mochila sin depender de un dispositivo.",
+      "texto": "Guadalmazán lo edita en tapa blanda y en castellano, con 384 páginas. No hay tapa dura ni Kindle entre las opciones de Historias extraordinarias de la exploracion espacial (Divulgación Científica).",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ECLIPSES; HISTORIA Y CIENCIA DE LA SOMBRA LUNAR: Historia y ciencia de la ocultación extemporánea del Sol (Divulgación Científica), de Nuñez Moncho, se concentra en la sombra lunar. Historias extraordinarias de la exploracion espacial (Divulgación Científica) abarca en cambio la exploración espacial en conjunto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387941055"
       ]
     }
   ],

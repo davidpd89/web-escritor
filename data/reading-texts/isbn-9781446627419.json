@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781446627419",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad y en los milagros de Jesús, en un volumen corto de Jesus Mari. No encaja con quien busca una novela o un manual extenso, porque tiene 104 páginas.",
+      "texto": "Los milagros de Jesús son el asunto que Jesus Mari anuncia en el título. Quien busca religión y espiritualidad centrada en esos milagros tiene aquí un volumen breve de 104 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,20 +14,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle, con 104 páginas. La tapa blanda ofrece un volumen muy ligero para leerlo en pocas sesiones; el Kindle permite llevarlo en el móvil y consultarlo por secciones. Para un primer acercamiento al tema, el formato corto facilita la lectura.",
+      "texto": "Jesus Mari firma esta edición de Lulu.com fechada el 2023-12-18 y publicada en castellano. Los Milagros de Jesús que cambiaron el Mundo: Los Milagros de Jesús ocupa 104 páginas en tapa blanda. Frente a ese impreso breve, la otra opción registrada es Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La guia para el amor y la sabiduria, enseñanzas de Jesús: Enseñanzas de Jesús, Los Milagros de Jesús que cambiaron el Mundo: Los Milagros de Jesús comparte autor, Jesus Mari, y tema, pero se distingue por su enfoque: este volumen tiene 104 páginas sobre los milagros, mientras el otro trata las enseñanzas.",
+      "texto": "La guia para el amor y la sabiduria, enseñanzas de Jesús: Enseñanzas de Jesús comparte autor, Jesus Mari, pero se centra en enseñanzas, amor y sabiduría. Este título se diferencia por poner los milagros de Jesús como eje.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9781446642566"
@@ -36,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c221eb435ee7159",
+  "fuente_hash": "7d737552519f989d",
   "origen": "meta-web"
 }

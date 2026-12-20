@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que busquen una novela de 322 páginas en castellano publicada por Editorial Letra Minúscula. No encaja con quien busca ensayo académico, aunque la editorial la incluya también en ensayo y misterio, porque la obra figura como Memorias de la chusma de Rafael Ramos.",
+      "texto": "Rafael Ramos titula su novela Memorias de la chusma y la publica Editorial Letra Minúscula. Quien busca narrativa contemporánea con ese tono colectivo sugerido por la chusma encuentra aquí el punto de partida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda conserva las 322 páginas para lectura continua y anotaciones. En Kindle permite llevar Memorias de la chusma entero en el móvil y ajustar letra, útil para las tiradas largas.",
+      "texto": "322 páginas suma Memorias de la chusma, de Rafael Ramos, en tapa blanda de Editorial Letra Minúscula. También puede elegirse en Kindle, según los formatos disponibles. La edición indicada es en castellano, con fecha 2026-10-06.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Liturgia perversa, de Bernardo Rodríguez Vidal, figura junto a Memorias de la chusma en el catálogo afín. Rafael Ramos pone el acento en unas memorias ligadas a la chusma, frente al título de Bernardo Rodríguez Vidal, centrado en una liturgia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410907836"
       ]
     }
   ],

@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sin remedio / No Remedy encaja con lectores adultos que buscan narrativa contemporánea relacionada con el poder y la política. Sus 648 páginas plantean una lectura extensa, más adecuada para quien quiere dedicar tiempo a una novela larga. No responde a la búsqueda de una obra breve ni de una lectura centrada en contenidos infantiles.",
+      "texto": "Sin remedio / No Remedy, de Antonio Caballero, plantea una novela extensa de 648 páginas vinculada al poder y a la política. Resulta adecuada para quien busca narrativa de largo aliento con peso institucional y social.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sin remedio / No Remedy se presenta en tapa blanda, con 648 páginas en castellano. Por su extensión, conviene tener en cuenta el volumen físico si se va a transportar durante los desplazamientos diarios. Esta edición de Alfaguara permite leer y conservar el libro en papel.",
+      "texto": "Alfaguara publica esta obra en tapa blanda con 648 páginas, sin edición Kindle ni audiolibro. El volumen exige contemplar un tomo físico amplio desde el primer capítulo.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rebelión en la granja: Edición conmemorativa 80.º aniversario (Áncora & Delfín), de George Orwell dialoga con el eje político del catálogo, aunque mediante fábula alegórica y no como novela extensa de 648 páginas. Con La hija de la española (Narrativa), de Karina Sainz Borgo comparte el cruce entre narrativa y tensión pública, con un foco distinto en el recorrido de cada obra.",
+      "evidencias": [
+        "afines_catalogo",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788423367771",
+        "isbn-9788426406941"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6b387e2ef5d19ecc",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

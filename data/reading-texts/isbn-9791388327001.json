@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan poesía en castellano y prefieren un libro corto para leer de una sentada o por partes: Todos los caballos muertos: 59 (Perversa), de Conchi Salas, tiene 60 páginas y lo publica Averso Poesía. No encaja con quien espera una novela, una trama continuada o un volumen extenso, porque su extensión y su inclusión en poesía apuntan a una lectura breve y fragmentada.",
+      "texto": "Conchi Salas firma Todos los caballos muertos: 59 (Perversa), poemario de 60 páginas publicado por Averso Poesía. El número 59 lo coloca dentro de Perversa y la imagen de los caballos muertos abre el libro desde el título. Su brevedad corresponde a un poemario concentrado, no a una antología extensa.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible es la tapa blanda de Averso Poesía, así que la decisión no es entre formatos, sino si se quiere el ejemplar impreso. Con 60 páginas, ese tapa blanda resulta ligero para llevar en el bolso, subrayar o releer poemas sueltos, aunque protege menos que una cubierta rígida si se va a guardar mucho tiempo en la estantería.",
+      "texto": "Todos los caballos muertos: 59 (Perversa), de Conchi Salas, sale con Averso Poesía en tapa blanda. Son 60 páginas en castellano, sin Kindle entre los formatos disponibles. El poemario solo figura en ese impreso breve.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Galería de intimidades: 58 (Colección Perversa), de Christian Nieto Tavira, precede en numeración dentro de Perversa y cambia caballos por intimidades. La mujer de esparto: 57 (Colección Perversa), de Juan Manuel Navarro Alfaro, pone a una mujer en el centro del título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399099171",
+        "isbn-9791399099164"
       ]
     }
   ],

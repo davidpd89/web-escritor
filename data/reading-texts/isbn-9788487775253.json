@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para niños que empiezan con aventuras cortas en castellano. El dinosaurio Tolomeo: Aventura en Fuengirola, de Ignacio Pangua, tiene 24 páginas en tapa blanda y transcurre en Fuengirola. No encaja con quien busque novela juvenil extensa o ensayo.",
+      "texto": "Infantil y de aventuras es el cruce de El dinosaurio Tolomeo: Aventura en Fuengirola, escrito por Ignacio Pangua. Encaja con público infantil que busca un relato breve ambientado en Fuengirola.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
         "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda, con 24 páginas del Ayuntamiento de Fuengirola0. Ese formato fino sirve para lectura compartida y para llevar en mochila. No hay tapa dura, Kindle ni audiolibro en esta ficha.",
+      "texto": "Tapa blanda es el único formato registrado para El dinosaurio Tolomeo: Aventura en Fuengirola, sin edición en tapa dura ni en e-book. Publicada por Ayuntamiento de Fuengirola0 el 2026-12-01 en castellano, concentra su contenido en 24 páginas. Su ficha identifica la tirada como Tapa blanda · Ayuntamiento de Fuengirola0 con el ISBN 9788487775253.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas",
+        "edicion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cerca por tono juvenil y de aventuras aparece Escuadrón K 1. Sin límites (Superhéroes Roberto Santiago), de Roberto Santiago, Patricia García-Rojo. El dinosaurio Tolomeo: Aventura en Fuengirola se desmarca con 24 páginas y un escenario local ligado a Fuengirola.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408275541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eb00c6042cd9431e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

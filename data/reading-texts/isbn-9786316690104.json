@@ -1,28 +1,42 @@
 {
   "id": "isbn-9786316690104",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita estudiar fisiologia renal y medio interno con un tratado extenso en castellano de Gabriel Aranalde. No encaja con quien busca una lectura breve o ajena al ámbito de Manuales y formación.",
+      "texto": "Gabriel Aranalde centra Tratado de fisiologia & biofisica renal y medio interno en la fisiología renal y el medio interno. Su planteamiento de tratado lo sitúa en consulta técnica sobre ese ámbito, no en divulgación general de ciencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tratado de fisiologia & biofisica renal y medio interno circula en Tapa blanda, con 872 páginas. Ese volumen en tapa blanda permite subrayar y llevarlo a clase o a guardia.",
+      "texto": "Corpus Editorial publica 872 páginas en tapa blanda para Tratado de fisiologia & biofisica renal y medio interno. No consta Kindle ni audiolibro entre los formatos disponibles de esta edición en castellano.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bioagroquímicos para una agricultura sostenible comparte el carácter técnico de Tratado de fisiologia & biofisica renal y medio interno, pero se ocupa de agricultura sostenible. Frente a ese campo aplicado, Gabriel Aranalde se concentra en fisiología renal y medio interno.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419934543"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96e678f3e2c8c487",
+  "fuente_hash": "bc0e8f796341e560",
   "origen": "meta-web"
 }

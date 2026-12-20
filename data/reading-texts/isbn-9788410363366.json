@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de ensayo interesados en asuntos de ámbito vallisoletano, tal como anticipa el título. Queda fuera de las preferencias de quienes buscan ficción narrativa o una lectura infantil.",
+      "texto": "Vallisoletanías II (Clásicos del siglo XXIII) orienta su lectura hacia el ensayo con un título que proyecta piezas hacia el siglo XXIII. José Peláez firma esta entrega en castellano pensada para quienes buscan prosa ensayística de extensión media.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 274 páginas y permite combinar la lectura doméstica con el transporte habitual del ejemplar. El formato impreso facilita marcar fragmentos y volver sobre ellos en posteriores consultas.",
+      "texto": "Doscientas setenta y cuatro páginas integran la edición en tapa blanda de Editorial Difácil, única disponible para Vallisoletanías II (Clásicos del siglo XXIII). La ficha registra su publicación en castellano el 2026-11-25.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alta cultura descafeinada: Situacionismo low cost y otras escenas del arte en el cambio de siglo: 1257 (Varios Siglo XXI) dialoga con Vallisoletanías II (Clásicos del siglo XXIII) desde el ensayo cultural y el juego con marcos temporales. A diferencia de ese recorrido centrado en el cambio de siglo y el arte, este libro sitúa su título en el horizonte del siglo XXIII.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432319396"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c8bb218817667eb",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

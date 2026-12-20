@@ -1,27 +1,47 @@
 {
   "id": "isbn-9791370404543",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales interesados en el liderazgo empresarial y en la incorporación de la inteligencia artificial a la dirección de organizaciones. Su enfoque resulta menos afín a quienes buscan una introducción técnica a la programación o al desarrollo de herramientas informáticas.",
+      "texto": "Adolfo Castilla y José María González del Álamo plantean este manual en torno a la Dirección Inteligente Colectiva (DIC-IAC) aplicada a organizaciones. Su enfoque cruza economía y formación práctica sobre inteligencia artificial para equipos directivos. Publicado el 2026-10-19 por Editorial Tirant Lo Blanch, reúne 388 páginas centradas en ese marco operativo.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 388 páginas en un volumen físico adecuado para la consulta profesional. Permite incorporar anotaciones en los márgenes y utilizar marcadores para localizar apartados durante sucesivas consultas.",
+      "texto": "Tapa blanda es la única edición registrada para Liderar organizaciones en la era de la Inteligencia Artificial. Dirección Inteligente Colectiva (DIC-IAC) (Empresas). Cuenta con 388 páginas en castellano bajo el sello Editorial Tirant Lo Blanch.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Dirección de proyectos: Integrando modelos ágiles e inteligencia artificial (Libros profesionales de empresa), de Francisco Javier Llamazares Robles y Jose Ramon Romero Roldan, este título se centra en el liderazgo organizativo DIC-IAC más que en la gestión ágil de proyectos. Con Gestión de Procesos de Negocio (BPM). De la estrategia a la automatización inteligente con inteligencia artificial, de Martha Leticia Rujano Silva, comparte el eje de inteligencia artificial aplicada a empresas, aunque aquí el foco recae en la dirección colectiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788411922364",
+        "isbn-9791388349799"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ec75e960a8c3cd1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "514bd233a26a8390",
+  "origen": "gemini-web"
 }

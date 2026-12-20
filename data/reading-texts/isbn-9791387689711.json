@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic de aventuras interesados en Mandrake el mago 1936-1937, de Lee Falk, y en material fechado en esos años. Quien busque romance juvenil o una novela en prosa no encontrará aquí ese tipo de lectura.",
+      "texto": "Mandrake el mago 1936-1937, de Lee Falk, recopila aventuras fechadas en 1936-1937 dentro de cómic y novela gráfica. Sus 192 páginas interesan a quien ordena su lectura por periodos del personaje, porque el tramo queda delimitado en el propio título.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura y suma 192 páginas. Para conservar un volumen de 1936-1937 y consultarlo por partes, la cubierta rígida protege mejor el ejemplar en la estantería.",
+      "texto": "Mandrake el mago 1936-1937, de Lee Falk, se edita en tapa dura de Sin Fronteras con 192 páginas en castellano. La recopilación fechada en 1936-1937 salió el 12 de marzo de 2026 y los formatos disponibles no incluyen tapa blanda ni Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The phantom 1976-1978, de Sy Barry, Lee Falk, comparte a Lee Falk con Mandrake el mago 1936-1937, pero cambia de héroe y de periodo recopilado. Frente a las 192 páginas dedicadas a Mandrake el mago en 1936-1937, el otro volumen se anuncia por 1976-1978 y suma a Sy Barry en la autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388441233"
       ]
     }
   ],

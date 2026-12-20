@@ -1,53 +1,43 @@
 {
   "id": "isbn-9791370597375",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antonio Sánchez Sierra y otros once autores firman Estudios Fiscales e Inteligencia Artificial (Derecho tributario y fiscal -México-). El encaje es jurídico y fiscal mexicano, con inteligencia artificial como objeto de estudio.",
-      "evidencias": [
-        "autores",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Derecho tributario y fiscal de México frente a inteligencia artificial ordena estos estudios colectivos. Editorial Tirant Lo Blanch reúne a autores como Marco Antonio Daza Mercado y Domingo Ruiz López en ese cruce.",
+      "texto": "Estudios Fiscales e Inteligencia Artificial (Derecho tributario y fiscal -México-), coordinado por Antonio Sánchez Sierra y coautores, está pensado para perfiles jurídicos y fiscales interesados en el ámbito mexicano. Sus 300 páginas abordan el cruce entre tributación y sistemas automatizados.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Tirant Lo Blanch reúne en 300 páginas en tapa blanda a Antonio Sánchez Sierra, Marco Antonio Daza Mercado, Javier Ramírez Chávez y otros autores sobre derecho tributario y fiscal de México. Estudios Fiscales e Inteligencia Artificial (Derecho tributario y fiscal -México-) sale en castellano el 1 de diciembre de 2026. Kindle y audiolibro no figuran entre los formatos disponibles de ese volumen colectivo.",
+      "texto": "Editorial Tirant Lo Blanch edita Estudios Fiscales e Inteligencia Artificial (Derecho tributario y fiscal -México-) en tapa blanda con 300 páginas. La edición registrada en el catálogo corresponde a esa encuadernación de 300 páginas.",
       "evidencias": [
+        "titulo",
         "editorial",
         "numero_paginas",
-        "autores",
-        "titulo",
-        "fecha_publicacion",
-        "sinopsis_editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estado de derecho, función jurisdiccional y administración pública en México comparte México y a Domingo Ruiz López, pero trata función jurisdiccional y administración, no estudios fiscales. No es ninguna tonterIA: Aprende a usar IA en tu trabajo con seguridad y criterio enseña uso laboral de IA, frente al derecho tributario de este volumen.",
+      "texto": "Derecho tributario en la era de la Inteligencia artificial: Un análisis desde el ordenamiento jurídico español (Monografía), de Carlos Pedrosa Lopez trata el mismo cruce normativo, pero Estudios Fiscales e Inteligencia Artificial (Derecho tributario y fiscal -México-) se ancla en México y en una autoría colectiva. Con Valuación de Empresas e Intangibles. Aspectos fiscales y financieros (Derecho tributario y fiscal -México-), de Ismael Bustamante Sámano, coincide el marco fiscal mexicano y cambia el peso hacia la valoración.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388349805",
-        "isbn-9788409967636"
+        "isbn-9791370596477",
+        "isbn-9791370610586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d69842782a0eaabf",
-  "origen": "meta-web"
+  "fuente_hash": "4377b55708ea3a9e",
+  "origen": "gemini-web"
 }

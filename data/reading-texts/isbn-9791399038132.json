@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de la fantasía en castellano. Sus 116 páginas lo hacen manejable para una lectura seguida o por partes. No encaja con quien busque una novela extensa para adultos, porque la editorial lo incluye en fantasía e infantil.",
+      "texto": "Laila y Blanca protagonizan Artistas de los sueños, de Edu Bueso, dentro de fantasía infantil. Sus 116 páginas lo sitúan como lectura infantil extensa, con dos protagonistas nombradas desde la cubierta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Suseya Ediciones. Ese formato resulta cómodo para llevar sus 116 páginas en la mochila y leerlas en casa o en el colegio. No hay opción en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Laila y Blanca. Artistas de los sueños, de Edu Bueso, sale con Suseya Ediciones en tapa blanda y 116 páginas. Es un libro infantil de fantasía sin Kindle ni audiolibro entre los formatos disponibles, de modo que Laila y Blanca se leen en ese impreso de 116 páginas. No existe una versión digital alternativa de esta edición en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hilo de los sueños: La semana de los hilos dorados, de Álvaro Gallego, comparte los sueños como materia, pero los organiza en una semana de hilos dorados. Laila y Blanca. Artistas de los sueños, de Edu Bueso, pone el acento en dos artistas, Laila y Blanca.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409946877"
       ]
     }
   ],

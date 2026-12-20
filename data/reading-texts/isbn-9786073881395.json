@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de ensayo que buscan una obra extensa de no ficción, con 576 páginas. Por su género y extensión, responde a intereses distintos de los de quienes prefieren relatos ficticios o lecturas breves.",
+      "texto": "Denise Dresser firma Más gritos, menos susurros / More Shouting, Less Whispering como ensayo adulto de 576 páginas. Es una lectura larga de no ficción, muy alejada del ensayo breve de una sentada. El contraste entre gritos y susurros del título anuncia un tono de intervención pública.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 576 páginas en castellano. Dada su extensión, el ejemplar físico permite organizar la lectura en varias sesiones, incorporar marcadores y realizar anotaciones durante la consulta.",
+      "texto": "Penguin Random House Grupo Editorial reúne tapa blanda, Kindle y audiolibro. El ISBN 9786073881395 identifica el impreso en castellano, con fecha editorial del 23 de marzo de 2027. Para un volumen tan extenso, el audiolibro es la alternativa de escucha frente al papel.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las armas de la ilusión / The Weapons of Illusion, de Jordi Soler, comparte el ensayo con una imagen bélica en el título. La merma / The Decline, de María Moreno, resume su asunto en una sola palabra.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073873109",
+        "isbn-9786073878180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1fb2dc19d2d610c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "420d5bc90c7d8fa3",
+  "origen": "meta-web"
 }

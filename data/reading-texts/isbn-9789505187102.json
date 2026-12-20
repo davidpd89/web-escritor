@@ -1,34 +1,37 @@
 {
   "id": "isbn-9789505187102",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien estudia o trabaja con psicoanálisis y busca el enfoque de Juan David Nasio en formato breve. No es un manual de autoayuda general, porque la edición de Amorrortu lo ubica en psicología, ensayo y consta de 256 páginas.",
+      "texto": "Silencio en psicoanálisis, el 2a ED (Psicologia y psicoanalisis), de Juan David Nasio, se centra en el silencio dentro del ámbito psicoanalítico. Su orientación hacia la psicología y la formación lo sitúa entre las lecturas para adultos interesados en estudiar ese aspecto concreto del psicoanálisis.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda según los formatos disponibles, con 256 páginas en la edición de Amorrortu. Ese formato facilita subrayar y llevarlo a clase o consulta sin depender de dispositivos.",
+      "texto": "Silencio en psicoanálisis, el 2a ED (Psicologia y psicoanalisis) tiene 256 páginas en tapa blanda. Amorrortu publica esta edición de Juan David Nasio en castellano, con fecha de publicación de noviembre de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Enseñanza de 7 conceptos cruciales del psicoanálisis (Biblioteca de Psicoanálisis), coincide en autor, Juan David Nasio, y en el área de psicoanálisis. Se diferencia por el recorte temático, ya que Silencio en psicoanálisis, el 2a ED (Psicologia y psicoanalisis) se centra en el silencio dentro del encuadre clínico.",
+      "texto": "Enseñanza de 7 conceptos cruciales del psicoanálisis (Biblioteca de Psicoanálisis), de Juan David Nasio, comparte con Silencio en psicoanálisis, el 2a ED (Psicologia y psicoanalisis) su orientación al estudio del psicoanálisis. La primera obra anuncia una exposición de 7 conceptos, mientras la segunda concentra su atención en el silencio como cuestión específica.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88af96f77c7d3468",
-  "origen": "meta-web"
+  "fuente_hash": "5aa242c91c56b108",
+  "origen": "copilot-web"
 }

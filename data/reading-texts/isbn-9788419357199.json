@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles de fantasía y aventuras que ya conocen ese universo de unicornios. El título lo identifica como el n.º 4 y suma 128 páginas, un dato a tener en cuenta si se busca empezar la serie desde el primer volumen.",
+      "texto": "Ana Punset firma el volumen que el título identifica como el n.º 4 de Unicornia, dentro de Universo Unicornia. Está clasificado para público infantil y en fantasía, con los cupcakes como elemento nombrado en el título.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda, cómoda para transportar sus 128 páginas y para leer fuera de casa. La purpurina de la cubierta forma parte del objeto físico y no consta formato digital.",
+      "texto": "Ana Punset firma el volumen 4, centrado en unos cupcakes y fechado por Montena el 2023-02-16. Se presenta en castellano, en tapa blanda y con 128 páginas, además de purpurina en la cubierta dentro de Universo Unicornia. El ISBN 9788419357199 identifica esa presentación, sin tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
         "formatos_disponibles",
         "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unicornia 8 - Unos patines voladores: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) lleva una numeración posterior a la de este volumen. El contraste entre ambos títulos está en el objeto de cada episodio, patines voladores frente a cupcakes.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419746474"
       ]
     }
   ],

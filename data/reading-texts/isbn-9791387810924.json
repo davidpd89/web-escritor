@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que buscan una novela romántica integrada en una serie y disfrutan de historias centradas en las relaciones sentimentales. Encaja menos con quienes prefieren lecturas breves, dado que esta obra tiene 392 páginas.",
+      "texto": "Para toda la vida: Serie Spunes 2 continúa Serie Spunes con Tarah DeWitt dentro del romance. El título lo identifica como el 2 de Serie Spunes, así que el orden de la serie importa antes de leerlo. Son 392 páginas en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 392 páginas en un ejemplar físico que puede conservarse junto a otros libros de la serie. Kindle permite transportar la novela en un dispositivo compatible y adaptar el tamaño de letra durante sesiones prolongadas de lectura.",
+      "texto": "392 páginas en tapa blanda componen el impreso en castellano de Contraluz para Para toda la vida: Serie Spunes 2. También puede leerse en Kindle, sin audiolibro entre los formatos disponibles. La fecha editorial de esta entrega de Tarah DeWitt es 2026-10-08.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abismo (Serie Atenea 2) (Ficción), de Arantxa Alarcón, también es una entrega 2, pero de Serie Atenea y con un abismo como imagen. Para toda la vida: Serie Spunes 2, de Tarah DeWitt, es la entrega 2 de Serie Spunes. Su promesa de duración para toda la vida contrasta con la caída que sugiere Abismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425373039"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3a5552a08101c7d2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788431341503",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un manual sobre discurso y medioambiente desde la lingüística, con enfoque académico. No encaja con quien busca una lectura divulgativa corta o narrativa sobre ecología.",
+      "texto": "Lingüística, discurso y medioambiente delimitan Discurso y medioambiente (Lingüística). Antonio Miguel Bañón Hernández firma un volumen de 452 páginas clasificado en manuales y formación. La edición en castellano está fechada el 2026-08-28.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, con 452 páginas en castellano editadas por Ediciones Universidad de Navarra, S.a., pensadas para subrayar y volver atrás. Como manual de Lingüística con ese volumen, el papel aguanta la consulta continuada en mesa y la marca de capítulos.",
+      "texto": "452 páginas en tapa blanda hacen extenso Discurso y medioambiente (Lingüística) de Antonio Miguel Bañón Hernández. La edición en castellano se fecha el 2026-08-28. Kindle no figura entre los formatos registrados.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antropología médica: Prácticas, narrativas y resistencias comparte el interés por narrativas, pero desde la antropología médica. Biociencias y humanismo: Reflexiones sobre ética, tecnociencia y vida (Fuera de Colección) desplaza el medioambiente hacia ética y tecnociencia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413204055",
+        "isbn-9788431341398"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5e31a46d2b04af6c",
+  "fuente_hash": "c2dccfdca88a740d",
   "origen": "meta-web"
 }

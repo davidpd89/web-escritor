@@ -4,23 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que disfrutan de la poesía y prefieren una experiencia literaria distinta de la narración convencional. Sus 128 páginas ofrecen espacio para una lectura pausada, menos ajustada a quienes buscan una novela con una trama continua.",
+      "texto": "Plácido Rodríguez reúne poesía bajo el título Una siesta lisérgica. Son 128 páginas en castellano, una extensión que permite leerlo como un poemario completo y no como una plaquette breve.",
       "evidencias": [
+        "autores",
         "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita el transporte de este volumen de 128 páginas y permite alternar su lectura con otras obras. El formato impreso también resulta práctico para marcar fragmentos y volver a ellos sin necesidad de recorrer el libro completo.",
+      "texto": "Una siesta lisérgica se edita en tapa blanda con 128 páginas de poesía. Plácido Rodríguez publica en castellano, con fecha editorial 2026-12-01. El ISBN 9791399328004 corresponde a esta edición, clasificada en Poesía.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amorfosis, de Lucía Ramírez Reina, comparte terreno poético con Una siesta lisérgica, pero su título apunta a una transformación. El vientre que persigue a dios, de Antonino Nieto Rodríguez, pone el acento en el vientre y en dios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388599415",
+        "isbn-9791399302561"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "43d19c841e7f2311",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

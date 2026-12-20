@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Gaudí y el Park Güell, en historia y en arte y diseño, con tiempo para una lectura de 320 páginas de Bruno Bérchez Cagigal. No encaja con quien busque una guía breve de visita o una novela, porque el libro se presenta como un viaje al interior de un sueño.",
+      "texto": "Gaudí y el Park Güell ocupan el centro del libro de Bruno Bérchez Cagigal, subtitulado Viaje al interior de un sueño. Centre de Pastoral Litúrgica lo sitúa entre historia y arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, la edición de Centre de Pastoral Litúrgica. Sus 320 páginas se llevan con facilidad en una visita o en un viaje, y la tapa blanda permite consultarlo sin el peso de una edición de gran formato.",
+      "texto": "320 páginas en tapa blanda reúne Gaudí y el Park Güell. Viaje al interior de un sueño: 0 (..). Centre de Pastoral Litúrgica lo publica así en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Notre-Dame (Éxitos), de Ken Follett, pone otro edificio en el título, frente al Park Güell de Bruno Bérchez Cagigal. El mundo del revés: Encuentros con los maestros neerlandeses (Fuera de colección), de Benjamin Moser, anuncia encuentros con varios maestros, no un solo lugar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433947864",
+        "isbn-9788401040320"
       ]
     }
   ],

@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "PURO TEATRO: Homenaje a un oficio: 21 (Pigmalión Candilejas), de Daniel Migueláñez, encaja con lectores interesados en el teatro como oficio y en su homenaje. Quien busque una obra dramática para representar no encontrará aquí ese texto.",
+      "texto": "Daniel Migueláñez firma PURO TEATRO: Homenaje a un oficio: 21 (Pigmalión Candilejas), centrado en el oficio teatral. Su lugar como 21 en Pigmalión Candilejas lo sitúa dentro de una colección ya avanzada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 406 páginas, una extensión amplia para leer en casa y consultar con calma. Es la única presentación disponible, así que no hay que elegir entre formatos.",
+      "texto": "406 páginas en tapa blanda publica Grupo Editorial Sial Pigmalión desde el 2021-03-27. Kindle y audiolibro no aparecen para este título.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Charla entre teatristas (2): Teatro, Performance, Praxis teatral reúne a Cipriano Argüello Pitt, José Castillo, Graciela Córdoba, Gustavo Geirola y Sandra Mangano en formato de charla. PURO TEATRO: Homenaje a un oficio: 21 (Pigmalión Candilejas) lleva en cambio la firma única de Daniel Migueláñez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781300773917",
+        "isbn-9781944508715"
       ]
     }
   ],

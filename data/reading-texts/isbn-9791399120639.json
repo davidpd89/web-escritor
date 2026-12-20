@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer sobre la conquista vikinga del rey olaf en un libro extenso, de 544 páginas, firmado por Don Hollway. No encaja igual con quien busque una lectura breve o una novela de ficción sin un personaje histórico en el centro del título.",
+      "texto": "Don Hollway centra El martillo de los dioses en la conquista vikinga del rey olaf, como anuncia el subtítulo, dentro de Historia en Editorial Pasado y Presente. Las 544 páginas marcan una lectura histórica extensa, no una síntesis breve sobre vikingos. La editorial lo incluye en historia y en juvenil, una doble ubicación que conviene tener en cuenta antes de elegirlo para un lector concreto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, una opción manejable para un volumen de 544 páginas que se lee por tramos. En papel resulta más cómodo volver atrás entre capítulos que en una lectura rápida en el móvil.",
+      "texto": "Editorial Pasado y Presente publica El martillo de los dioses en tapa blanda. Sus 544 páginas corresponden a esa única presentación disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El primer fascista: La fascinante vida y el oscuro legado del marqués de Morès (HISTORIA), de Sergio Luzzatto, sigue a una figura histórica individual. El martillo de los dioses se anuncia, en cambio, como conquista vikinga del rey olaf.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399120622"
       ]
     }
   ],

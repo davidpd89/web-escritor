@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de cuentos y leyendas breves para leer antes de dormir. Reúne 50 historias, así que no encaja con quien busca una sola novela larga y continuada.",
+      "texto": "Historias para soñar despiertos: 50 cuentos y leyendas de todo el mundo (SIN COLECCION) está pensado para el público infantil interesado en cuentos tradicionales de distintas procedencias. Angela McAllister reúne 50 narraciones entre cuentos y leyendas, una estructura que permite leer historias independientes dentro de un mismo volumen.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones SM es en tapa dura y reúne 128 páginas con 50 cuentos y leyendas. Esa cubierta resiste mejor el uso compartido, las lecturas repetidas antes de dormir y el paso de unas manos infantiles a otras. También ayuda a mantener el libro abierto en el regazo mientras se lee en voz alta, aunque pesa más que un tomo blando para llevarlo de viaje.",
+      "texto": "Ediciones SM presenta Historias para soñar despiertos: 50 cuentos y leyendas de todo el mundo (SIN COLECCION) en tapa dura, con 128 páginas. El volumen de Angela McAllister está publicado en castellano y reúne los cuentos y leyendas anunciados en el título en una única edición encuadernada en tapa dura.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 cuentos cortos comparte con Historias para soñar despiertos: 50 cuentos y leyendas de todo el mundo (SIN COLECCION) el formato de recopilación de narraciones breves. La obra de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein y Michael Espinosa anuncia 100 cuentos cortos, mientras que Angela McAllister reúne 50 cuentos y leyendas de diferentes lugares del mundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c8c01d3cca4f70e0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

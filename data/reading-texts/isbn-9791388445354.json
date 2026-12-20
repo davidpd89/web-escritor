@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer un ensayo breve sobre guerra de sexos y sociedad fragmentada de Diana Jordán. No encaja con quien busca ficción o un tema ajeno a ensayo y política y actualidad.",
+      "texto": "Diana Jordán plantea Guerra de sexos y sociedad fragmentada como un ensayo sobre la relación entre sexos y fragmentación social. Quien lee ensayo y política y actualidad encuentra el asunto declarado ya en el propio título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,14 +13,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Guerra de sexos y sociedad fragmentada de Diana Jordán está en tapa blanda, edición de Exlibric con 152 páginas en castellano. Con 152 páginas se lee en pocas sesiones y se guarda en vertical sin ocupar mucho en la balda de ensayo. La tapa blanda facilita llevarlo en bolso y anotar al margen.",
+      "texto": "Guerra de sexos y sociedad fragmentada, de Diana Jordán, ocupa 152 páginas en tapa blanda dentro del catálogo de Exlibric. Su fecha de publicación es 2026-09-21 y su ISBN, 9791388445354, identifica esta edición en castellano. No consta versión en tapa dura, Kindle o audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ideas periódicas: Introducción a la sociedad de hoy, de Carlos Peña, también pone la sociedad actual en el centro de su título. Guerra de sexos y sociedad fragmentada acota ese marco al conflicto entre sexos, frente al planteamiento introductorio general de Ideas periódicas: Introducción a la sociedad de hoy.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789569986741"
       ]
     }
   ],

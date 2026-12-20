@@ -1,27 +1,40 @@
 {
   "id": "isbn-9791370476748",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de derecho interesados en cómo cambian los escenarios jurídicos y qué respuestas normativas piden esos cambios. Quien busque un manual de una sola materia o un texto de divulgación ligera puede quedarse corto ante su planteamiento más amplio.",
+      "texto": "Nuria Belloso Martín y Jesús E. Caldera Ynfante plantean nuevos escenarios jurídicos y respuestas normativas ante tiempos de cambio. Sus 452 páginas apuntan a una lectura jurídica extensa, no a una consulta breve sobre un caso concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, manejable para trabajar sus 452 páginas con subrayados y notas. Sirve como libro de estudio y consulta en la mesa de trabajo, más que como volumen de biblioteca para conservar sin tocar.",
+      "texto": "Editorial Dykinson lo publica en tapa blanda con 452 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles para esta edición.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Desafíos jurídicos en el sector agrario, centrado en un sector concreto, este título aborda el cambio jurídico en términos generales. También se diferencia de Autonomía del paciente y derechos en la atención sanitaria: Información, consentimiento y documentación clínica, limitado al ámbito sanitario.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388535499",
+        "isbn-9791370476199"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f94fd558227d05e2",
+  "fuente_hash": "7800e2a4de77ab87",
   "origen": "meta-web"
 }

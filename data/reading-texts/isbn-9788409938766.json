@@ -1,31 +1,39 @@
 {
   "id": "isbn-9788409938766",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales de PYME que necesitan implantar BIM y entender consultoría aplicada, tema de Bim ON site: Consultoría e implantación BIM en PYME de Mario B.G.. No encaja con quien busca novela o divulgación general sin enfoque técnico. Libro de 250 páginas en tapa blanda de Mario Baeza Gaitero.",
+      "texto": "Consultoría e implantación BIM en PYME define el uso de Bim ON site, de Mario B.G. Está pensado para quien trabaja esa implantación en una PYME, no para una lectura general sobre empresa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 250 páginas sirven para tener a mano esquemas y notas en obra o despacho. En Kindle, el mismo contenido de Mario B.G. se lleva en el móvil para consulta rápida en la PYME.",
+      "texto": "Mario Baeza Gaitero edita 250 páginas en tapa blanda. La alternativa citada es Kindle, útil si se consulta el texto de Mario B.G. en pantalla.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La pmo invisible: Gestión de proyectos holónica para despachos de arquitectura, ingeniería y consultoría de 15 a 50 personas, de Jordi Folch Ayuso, también habla de gestión en despachos técnicos. Bim ON site se centra en consultoría e implantación BIM en PYME, un objeto más específico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409935536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0c2d5e3a82565bc",
+  "fuente_hash": "17b1ad06817e4543",
   "origen": "meta-web"
 }

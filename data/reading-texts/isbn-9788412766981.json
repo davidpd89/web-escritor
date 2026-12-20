@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nuestro consuelo: 61, de Rafael Coiro Font, se sitúa en la narrativa contemporánea y tiene una extensión de 128 páginas. Por su clasificación y longitud, encaja con lectores adultos que buscan una obra narrativa breve, pero no con quienes necesitan un manual técnico o una lectura centrada en contenidos formativos.",
+      "texto": "Rafael Coiro Font firma Nuestro consuelo: 61, incluido en narrativa contemporánea y también citado por la editorial junto a ciencia y ensayo. El 61 del título y sus 128 páginas marcan una pieza breve. Su publicación editorial es el 3 de febrero de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 128 páginas, Nuestro consuelo: 61 se presenta en tapa blanda bajo el sello Editorial Comba. Es un volumen físico de extensión reducida que permite llevar la lectura en el bolso o la mochila y retomarla sin depender de un dispositivo electrónico. También puede conservarse en una biblioteca personal ocupando menos espacio que una novela extensa.",
+      "texto": "Nuestro consuelo: 61, de Rafael Coiro Font, consta solo en tapa blanda entre los formatos disponibles. Editorial Comba lo registra como Tapa blanda · Editorial Comba, en castellano y con 128 páginas. Su ISBN es 9788412766981 y su fecha editorial, el 3 de febrero de 2026. No consta Kindle, audiolibro ni tapa dura para esta obra de narrativa contemporánea.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
         "editorial",
+        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "isbn13",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Luna llena (Andanzas), de Aki Shimazaki, ofrece otro título narrativo breve en su denominación. Nuestro consuelo: 61 se distingue por incorporar 61 tras el título y por la autoría de Rafael Coiro Font.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411070713"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fde2e76465e7dcb1",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

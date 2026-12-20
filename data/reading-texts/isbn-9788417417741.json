@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan Galápagos, de Fátima Vélez, en la edición de Caballo de Troya. Son 280 páginas de ficción, una extensión media para leer en varios días. Quien busque ensayo, misterio o una guía sobre un lugar encontrará aquí una novela.",
+      "texto": "Galápagos, de Fátima Vélez, es narrativa contemporánea de 280 páginas publicada por Caballo de Troya el 2024-02-01. Quien busca una novela actual en castellano, de extensión media y con un topónimo como título, tiene aquí esos rasgos concretos. Su clasificación no es ensayo ni relatos.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
+        "categorias",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Constan tapa blanda y Kindle para las 280 páginas de Galápagos, de Fátima Vélez. La tapa blanda de Caballo de Troya sirve para prestar, regalar o dejar el ejemplar en la estantería tras leerlo. Kindle conviene si se lee en el móvil o en un lector y se quiere evitar cargar el libro en viajes.",
+      "texto": "Caballo de Troya ofrece Galápagos en tapa blanda con 280 páginas y también en Kindle. La elección es entre el ejemplar impreso de Fátima Vélez y la versión digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dugongo, de Ale Oseguera, comparte con Galápagos un título breve de resonancia marina. Fátima Vélez nombra Galápagos, un topónimo, frente al animal que da título a Dugongo. Además, Galápagos se clasifica en Narrativa contemporánea y suma 280 páginas en Caballo de Troya.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
+        "categorias",
+        "numero_paginas",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788417417925"
       ]
     }
   ],

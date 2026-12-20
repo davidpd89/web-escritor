@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788466391078",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en correr, en el tiempo libre y en la historia de una tribu oculta, un grupo de superatletas y la mayor carrera de la historia. No encaja con quien busque una novela de ficción ni con quien no tenga interés por el deporte y la carrera.",
+      "texto": "Superatletas, una tribu oculta y la mayor carrera de la historia componen el relato anunciado por Christopher McDougall. Penguin Bolsillo lo sitúa en ensayo y tiempo libre, no como manual de entrenamiento. El recorrido ocupa 400 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en libro de bolsillo, un formato cómodo para llevar sus 400 páginas en la mochila o el bolso. La edición resulta práctica para leer por tramos, entre entrenamientos o desplazamientos.",
+      "texto": "Libro de bolsillo es la presentación registrada por Penguin Bolsillo, equivalente a tapa blanda en los formatos disponibles. Nacidos para correr suma 400 páginas y fecha editorial 2026-04-16. El ISBN 9788466391078 distingue esta referencia.",
       "evidencias": [
+        "edicion",
+        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del boxeo (Contemporánea | Narrativa), de Joyce Carol Oates, cambia la carrera de Christopher McDougall por el boxeo como materia. C'est Le Dakar: Historias de un periodista en la carrera más dura del mundo se acerca por la competición de resistencia, aunque desde el periodismo de Mario Galán.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466330237",
+        "isbn-9791370633912"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "088b4e199c7f6867",
+  "fuente_hash": "02b1edf2721824ca",
   "origen": "meta-web"
 }

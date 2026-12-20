@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el arte flamenco que anuncia el título, en una lectura breve de 76 páginas. No encaja con quien busca una biografía extensa o una novela, porque Miguelina Cabral Domínguez firma un texto corto.",
+      "texto": "Miguelina Cabral Domínguez une en el título La Campanera de la Giralda y el arte flamenco. Quien busca ese cruce concreto, dentro de Octaedro Andalucía, tiene aquí un texto breve y centrado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Campanera de la Giralda y el arte flamenco (Octaedro Andalucía) está en tapa blanda de Ediciones Mágina S.l., con solo 76 páginas de Miguelina Cabral Domínguez. Es un ejemplar ligero para leer de una sentada, llevar a una charla o guardar junto a otros libros de arte. Quien busque tapa dura para regalo o edición digital no la tiene entre los formatos disponibles.",
+      "texto": "Octaedro Andalucía enmarca el texto de Miguelina Cabral Domínguez sobre La Campanera de la Giralda y el arte flamenco. Ediciones Mágina S.l. lo deja en 76 páginas en tapa blanda. Esa brevedad impresa es la única opción recogida.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Correspondencia reúne, por su título, un intercambio escrito vinculado a Arnold Schönberg. La Campanera de la Giralda y el arte flamenco se aparta de ese formato epistolar y pone el acento en la Giralda y el flamenco.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399308907"
       ]
     }
   ],

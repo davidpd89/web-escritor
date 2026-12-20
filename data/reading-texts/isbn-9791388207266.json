@@ -4,34 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en semblanzas universitarias y en la figura del profesor Francisco Javier García Alonso, con testimonios personales y contexto científico. No encaja con quien busca una biografía novelada o un tratado técnico de química sin componente humano.",
+      "texto": "Francisco Javier García Alonso centra este homenaje firmado por M. Alejandro Presa Soto y M. Elena Lastra Bengochea. Conecta con lectores interesados en trayectorias científicas y semblanzas vinculadas a la química.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la trayectoria del profesor desde perspectivas, recuerdos y aportaciones científicas, como homenaje colectivo. El enfoque combina memoria personal con divulgación vinculada a la química y al ámbito universitario.",
+      "texto": "Recuerdos, perspectivas y ciencia articulan el tributo editado por Servicio de Publicaciones de la Universidad de Oviedo. El volumen combina memoria personal y referencia académica en torno al profesor homenajeado.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 202 páginas conservan mejor el homenaje y aguantan la relectura y el préstamo entre colegas. Al estar solo en ese formato, es la opción para biblioteca, regalo institucional y conservación.",
+      "texto": "Doscientas dos páginas integran la edición en tapa dura de Paco, la química de la serenidad. Perspectivas, recuerdos y ciencia: Homenaje al profesor Francisco Javier García Alonso, publicada por Servicio de Publicaciones de la Universidad de Oviedo el 2026-10-21. El volumen de M. Alejandro Presa Soto y M. Elena Lastra Bengochea se registra en castellano con ISBN 9791388207266 y cuenta únicamente con tapa dura en los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "idioma",
+        "isbn13",
         "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eduardo Benot: vida y obra del sabio gaditano (Fuera de colección), de Rafael Ángel Jimenez Gámez se aproxima al retrato de una figura intelectual, pero desde una biografía de recorrido más clásico. El silencio de una artista, la pianista Sara Guzman (Ensayo y biografias), de Francisco Javier Laso Guzmán traslada el enfoque memorialístico a la creación musical.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388112317",
+        "isbn-9788412408072"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b6316c975e3ed9b7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

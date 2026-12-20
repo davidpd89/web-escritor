@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de relatos y narrativa contemporánea que leen a ratos. La luna nómada (Las Hespérides), de Leonardo Valencia, tiene 248 páginas, así que no encaja con quien quiere una sola trama novelística continuada.",
+      "texto": "Leonardo Valencia publica La luna nómada en Las Hespérides, clasificada como relatos. Quien prefiere piezas breves frente a una novela extensa tiene aquí 248 páginas con esa estructura.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda. Con 248 páginas, es un volumen manejable para llevar y retomar entre relato y relato.",
+      "texto": "Leonardo Valencia aparece en Las Hespérides con La luna nómada en tapa blanda de La Huerta Grande. Son 248 páginas en castellano, con fecha de publicación 2025-09-03. Kindle y audiolibro quedan fuera de los formatos disponibles para esta edición.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madera de cedro: y Otros relatos (LA HESPÉRIDES), de Beatriz Olivenza y Varios autores, comparte colección y forma de relatos, pero reúne varias firmas. 40 microrrelatos covidianos: Cuarentena de microrrelatos, de Hernan Eliseo Becerra Salazar, anuncia microrrelatos ligados a la cuarentena frente al título lunar de Leonardo Valencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418657733",
+        "isbn-9781304312587"
       ]
     }
   ],

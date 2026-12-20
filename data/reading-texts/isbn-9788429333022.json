@@ -1,32 +1,45 @@
 {
   "id": "isbn-9788429333022",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luciano Sandrin Mi trata a Jonás y la compasión fallida en 160 páginas de religión y espiritualidad. Quien lea sobre figuras bíblicas desde esa perspectiva encaja; quien busque una novela histórica encontrará otro tipo de texto.",
+      "texto": "Jonás centra Jonás: la compasión fallida (EL POZO DE SIQUEM), de Luciano Sandrin Mi. El subtítulo plantea la compasión fallida y la colección es EL POZO DE SIQUEM. Son 160 páginas de religión y espiritualidad en Editorial SAL Terrae.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jonás: la compasión fallida (EL POZO DE SIQUEM), de Luciano Sandrin Mi, viene en tapa blanda de Editorial SAL Terrae. Sus 160 páginas de religión y espiritualidad se reparten bien por capítulos para un grupo de lectura o estudio, con el ejemplar a mano para subrayar. No hay alternativa digital entre los formatos disponibles.",
+      "texto": "160 páginas en tapa blanda forman Jonás: la compasión fallida (EL POZO DE SIQUEM), de Luciano Sandrin Mi. Editorial SAL Terrae lo publica con fecha 2026-02-23. Solo consta tapa blanda entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contar a Jesús (EL POZO DE SIQUEM): Lectura orante de 24 textos del evangelio: 503 (El Pozo de Siquén) comparte colección, pero se centra en Jesús y en textos del evangelio. Bailar con dios (EL POZO DE SIQUEM): 505 (El Pozo de Siquén) cambia Jonás por el baile con dios.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788429333244",
+        "isbn-9788429333107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d78bd1a5b5e1664",
+  "fuente_hash": "e26c82ab1123b079",
   "origen": "meta-web"
 }

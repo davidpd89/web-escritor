@@ -4,39 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía contemporánea y quiere una edición bilingüe portugués-español firmada por Judite Canha Fernandes. No encaja con quien busca narrativa o ensayo, porque Lo más difícil del capitalismo es encontrar dónde poner las bombas: edición bilingüe portugués-español: 20 (horizontes: poesía) pertenece a Poesía.",
+      "texto": "Lectores de Poesía interesados en el cotejo portugués-español encuentran en Lo más difícil del capitalismo es encontrar dónde poner las bombas: edición bilingüe portugués-español: 20 (horizontes: poesía) una entrega de 220 páginas. Su autora es Judite Canha Fernandes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es la de La Tortuga Búlgara en tapa blanda y castellano, con 220 páginas. El propio título la identifica como edición bilingüe portugués-español y como número 20 de horizontes: poesía, lo que la distingue de otras ediciones monolingües.",
+      "texto": "Se trata de una edición bilingüe portugués-español identificada como el número 20 de la colección horizontes: poesía. La Tortuga Búlgara la publica en castellano el 30 de junio de 2026 con 220 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo figura solo en Tapa blanda, en edición de La Tortuga Búlgara con 220 páginas. Al ser la edición bilingüe portugués-español de Lo más difícil del capitalismo es encontrar dónde poner las bombas: edición bilingüe portugués-español: 20 (horizontes: poesía), de Judite Canha Fernandes, el blanda permite llevar el poemario completo y subrayar sin depender de lector electrónico.",
+      "texto": "Disponible únicamente en Tapa blanda, el volumen de La Tortuga Búlgara reúne 220 páginas en su edición bilingüe portugués-español. No figuran variantes digitales ni de audio asociadas a esta ficha del 30 de junio de 2026.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo",
-        "autores",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el formato bilingüe con Devociones. Poesía reunida (edición bilingüe inglés-español): Poesía reunida / Collected Poetry, de Mary Oliver, aunque cambia el par de lenguas al inglés-español. Frente a Sonetos a Orfeo (edición bilingüe alemán-español) (edición con poemas y cartas inéditos): Nueva edición con poemas y cartas inéditos (Poesía), de Rainer Maria Rilke, reúne obra de una autora contemporánea en su propio catálogo.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426431943",
+        "isbn-9788426433695"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "223425fe8eb0b60c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

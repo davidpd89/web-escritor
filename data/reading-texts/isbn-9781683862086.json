@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con alumnado de Grade 3 que usa Eureka Math en castellano y necesita el libro de los Modules 1 & 2. Sus 194 páginas se trabajan al inicio del curso. Quien busque un libro de lectura o un cuento encontrará otro tipo de obra.",
+      "texto": "Grade 3 comienza con Modules 1 & 2 en Student Edition Book #1. El título Spanish - Eureka Math - Grade 3 Student Edition Book #1 (Modules 1 & 2) lo distingue de los volúmenes siguientes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para sus 194 páginas y para el trabajo diario. La edición de Great Minds en castellano está pensada para el uso escolar. Al ser el único formato, la elección es esa edición en papel.",
+      "texto": "194 páginas tiene el Book #1 de Grade 3, encuadernado en tapa blanda por Great Minds. No figura audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Spanish - Eureka Math - Grade 3 Student Edition Book #4 (Modules 6 & 7) cierra Grade 3, frente a esta apertura. Spanish - Eureka Math - Grade 2 Student Edition Book #1 (Modules 1-3) inicia el curso anterior con tres módulos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781683862031",
+        "isbn-9781683862116"
       ]
     }
   ],

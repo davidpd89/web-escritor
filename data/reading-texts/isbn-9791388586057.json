@@ -1,34 +1,45 @@
 {
   "id": "isbn-9791388586057",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara el módulo Organización de caterings y eventos-HOTR0040 y necesita contenidos de Economía y empresa. No encaja con quien busca una novela o recetas, porque es un manual de formación de Elsa Rubio Duce.",
+      "texto": "HOTR0040 nombra directamente caterings y eventos, el trabajo que organiza este manual de Elsa Rubio Duce. Sus 168 páginas lo sitúan entre formación hostelera y gestión de eventos. La edición de Ediciones Playa Blanca es de 2026-10-15.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Organización de caterings y eventos-HOTR0040, de Elsa Rubio Duce, solo está en Tapa blanda, con 168 páginas en castellano. Es la edición Tapa blanda · Ediciones Playa Blanca, de Ediciones Playa Blanca, con publicación editorial 2026-10-15. Ese formato permite subrayar procedimientos de Economía y empresa y llevar el manual a clase y a prácticas de sala.",
+      "texto": "168 páginas en castellano componen la tapa blanda de Ediciones Playa Blanca para HOTR0040. No aparece Kindle ni audiolibro entre los formatos disponibles. El ISBN 9791388586057 identifica el impreso fechado el 2026-10-15.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "edicion",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Prevención de riesgos laborales y ergonomía en hostelería-SEAD02 comparte el ámbito hostelero con Organización de caterings y eventos-HOTR0040. Uno trata prevención y ergonomía; el otro, la organización de caterings y eventos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586651"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "203c03c4412a3a9a",
+  "fuente_hash": "ebfbc6d7c23ffddf",
   "origen": "meta-web"
 }

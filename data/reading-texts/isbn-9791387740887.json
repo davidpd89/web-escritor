@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de cómic y novela gráfica con componente de biografías y memorias, firmada por Zerocalcare. No encaja con quien busque solo texto corrido o una historia infantil.",
+      "texto": "Zerocalcare firma una obra de 200 páginas que reúne viñetas y testimonio personal bajo el sello Reservoir Books. Resulta adecuada para lectores habituados al cómic autobiográfico con carga íntima y social. Su extensión media permite recorrer el relato en pocas sesiones.",
       "evidencias": [
-        "categorias",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite ver las viñetas en papel en sus 200 páginas y prestarlo con facilidad. Kindle sirve para llevarlo en el móvil, aunque la lectura gráfica se sigue mejor en pantalla grande.",
+      "texto": "La ficha contempla Tapa blanda y Kindle para En el nido de las serpientes, con 200 páginas en su edición impresa. Reservoir Books publicó la edición en castellano el 2026-09-23. La edición física en rústica conserva el diseño original de la colección sin versión en audiolibro.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Persépolis (edición especial estuche por el 25º aniversario), de Marjane Satrapi, comparte la memoria dibujada, aunque esta obra prescinde del formato de estuche conmemorativo. Con ¿Eres mi madre?: Un drama comico / A Comic Drama, de Alison Bechdel se asemeja en el tono confesional, pero se aparta de su planteamiento de drama familiar.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418897481",
+        "isbn-9788410352568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "be44c0dba8e10b1b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

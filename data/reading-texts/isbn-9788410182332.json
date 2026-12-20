@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gregor von Rezzori y la colección Memoria de la humanidad sitúan Tras mi rastro: 3 (Memoria de la humanidad) en biografías y memorias. El título lo identifica como el n.º 3, dato útil antes de entrar en la serie.",
+      "texto": "Gregor von Rezzori firma Tras mi rastro: 3 (Memoria de la humanidad), un texto de memoria de 408 páginas. El número 3 y la colección Memoria de la humanidad sitúan la lectura dentro de una serie editorial de De Conatus.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "408 páginas en tapa blanda piden lectura continuada en casa más que bolsillo ligero. Sin Kindle en los formatos disponibles, el volumen físico es la única vía de lectura de esta edición.",
+      "texto": "408 páginas tiene el volumen en tapa blanda de De Conatus. Tras mi rastro: 3 (Memoria de la humanidad) también está en Kindle, única alternativa digital recogida.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bobi, de Roberto Calasso, presenta un título de una sola palabra frente a Tras mi rastro: 3 (Memoria de la humanidad), numerado y con colección. Cuando el deporte te abandona (No Ficción), de Julio García Mera, traslada el relato personal al deporte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433949264",
+        "isbn-9788410075238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b3c8f9d27940fbf",
+  "fuente_hash": "66023c1383ac1e45",
   "origen": "meta-web"
 }

@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie Tierras de la Nieve Roja de Pilar Tena y busca la entrega Luciana: 78 (Tierras de la Nieve Roja). Con 236 páginas en tapa blanda y encuadre en narrativa contemporánea, no encaja con quien quiere un libro autoconclusivo fuera de saga o una lectura de otro género.",
+      "texto": "Luciana da título a esta novela de Pilar Tena identificada con el número 78 en Tierras de la Nieve Roja. Quien sigue esa colección y busca su entrega correspondiente encuentra aquí el volumen señalado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Luciana: 78 (Tierras de la Nieve Roja) de Pilar Tena está disponible en tapa blanda, con 236 páginas en edición de Tres Hermanas. Ese formato sirve para lectura tranquila en casa y para regalo, al no haber en esta edición Kindle ni audiolibro para llevarlo en el móvil o escucharlo.",
+      "texto": "Luciana: 78 (Tierras de la Nieve Roja), de Pilar Tena, se publica en tapa blanda de Tres Hermanas con 236 páginas. El número 78 identifica su lugar dentro de Tierras de la Nieve Roja y la extensión queda en novela media. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los ojos de la diosa: 72 (Tierras de la Nieve Roja) comparte autora, Pilar Tena, y colección, con un número anterior al 78. Luciana: 78 (Tierras de la Nieve Roja) se distingue por poner un nombre propio como título frente a esa imagen de la diosa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419243676"
       ]
     }
   ],

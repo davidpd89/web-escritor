@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere conocer a Jesús múgica errasti, presentado como \"El toro de la carretera\", en un libro de 416 páginas de Emilio Quílez Parra. No encaja con quien busque una biografía breve o sin ese apodo como gancho.",
+      "texto": "Jesús múgica errasti \"El toro de la carretera\" se centra en la figura que da nombre al libro y en su identificación con el sobrenombre \"El toro de la carretera\". Emilio Quílez Parra firma una obra clasificada entre las biografías y memorias, con una extensión de 416 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jesús múgica errasti \"El toro de la carretera\", de Emilio Quílez Parra, se ofrece solo en tapa blanda, con 416 páginas que forman un volumen grueso para leer sobre todo en casa. La cubierta flexible se abre con más facilidad que una rígida y permite llevarlo en mochila, aunque las esquinas se marcan si se transporta a diario. No hay Kindle para aligerar ese grosor ni para leerlo en el móvil en desplazamientos.",
+      "texto": "Emilio Quílez Parra publica Jesús múgica errasti \"El toro de la carretera\" en una edición de 416 páginas en tapa blanda. El volumen está escrito en castellano y lleva fecha editorial del 21 de agosto de 2026.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Best: El rebelde encantador: 02 (Cromos) y Jesús múgica errasti \"El toro de la carretera\" comparten el enfoque en una figura individual vinculada al ámbito deportivo. El libro de Emilio Quílez Parra identifica a Jesús múgica errasti por su sobrenombre, mientras que el título de Best incorpora una referencia a Cromos. C'est Le Dakar: Historias de un periodista en la carrera más dura del mundo ofrece otra perspectiva deportiva, centrada expresamente en las experiencias de un periodista durante una competición.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410435964",
+        "isbn-9791370633912"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "53e126a5e62fb7ef",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

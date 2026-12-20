@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca teatro breve en castellano firmado por Candela Holgado; Desamores y otras pequeñas reflexiones: 2 (Nueva Escena) tiene 121 páginas. No encaja si se espera novela histórica extensa o una guía de viajes.",
+      "texto": "Candela Holgado reúne desamores y pequeñas reflexiones en Desamores y otras pequeñas reflexiones: 2 (Nueva Escena). El título lo identifica como el n.º 2 de Nueva Escena. Teatro es su clasificación, así que esas reflexiones se presentan en clave escénica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Desamores y otras pequeñas reflexiones: 2 (Nueva Escena) se lee en 121 páginas con la edición de Eris Ediciones SL, fácil de llevar a un ensayo. Al ser el único entre los formatos disponibles, no hay alternativa en Kindle para este título.",
+      "texto": "Eris Ediciones SL publica Desamores y otras pequeñas reflexiones: 2 (Nueva Escena) en tapa blanda. Tiene 121 páginas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "editorial",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 de noviembre o el comportamiento de las Mariposas se organiza alrededor de una fecha y unas mariposas. Desamores y otras pequeñas reflexiones: 2 (Nueva Escena) se organiza alrededor de desamores y reflexiones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388282782"
       ]
     }
   ],

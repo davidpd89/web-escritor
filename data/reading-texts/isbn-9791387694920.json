@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ramoncín: No apartes la vista de la carretera. Diario de una gira, de Gabriel Abril, recoge una gira en 310 páginas de Sílex Ediciones. Interesa a quien siga a Ramoncín y quiera leer el recorrido en formato de diario. Quien no siga su música o busque una novela encontrará un contenido centrado en esa gira.",
+      "texto": "Ramoncín protagoniza el diario de gira que Gabriel Abril titula No apartes la vista de la carretera, dentro de Ramoncín: No apartes la vista de la carretera. Diario de una gira. Sílex Ediciones lo clasifica entre Biografías y memorias y Arte y diseño, con 310 páginas publicadas el 2026-02-11.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "categorias",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "310 páginas en tapa blanda de Sílex Ediciones se transportan mejor que un volumen rígido de igual extensión. Sirve para leer por etapas, como un diario, y conservarlo después en papel. No hay formato digital ni audio disponibles.",
+      "texto": "310 páginas en tapa blanda de Sílex Ediciones, ISBN 9791387694920, es la forma anunciada del diario de gira de Ramoncín escrito por Gabriel Abril. No consta Kindle ni audiolibro para esta edición en castellano del 2026-02-11.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "isbn13",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amaia: Plano secuencia, de Luis Álvarez Borrero, también pone un nombre propio musical en primer plano. Ramoncín: No apartes la vista de la carretera. Diario de una gira se diferencia por anunciarse como diario de una gira de Ramoncín.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388205606"
       ]
     }
   ],

@@ -4,30 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un otoño para ser feliz encaja con lectores juveniles de romance que quieren una novela extensa, de 560 páginas, firmada por Julie Olivia y publicada por Montena. La extensión pide varias sesiones, así que no encaja con quien busca una historia breve para terminar en una tarde. Tampoco encaja con quien evita la trama amorosa o prefiere fantasía, misterio o no ficción.",
+      "texto": "Romance en castellano de 560 páginas es lo que ofrece Un otoño para ser feliz, de Julie Olivia. Montena publica esta edición con fecha 2026-10-01, pensada para quienes buscan una historia extensa dentro del catálogo romántico. Su extensión la diferencia de lecturas breves del mismo sello.",
       "evidencias": [
+        "categorias",
+        "idioma",
+        "numero_paginas",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un otoño para ser feliz, de Julie Olivia, tiene 560 páginas, así que la tapa blanda de Montena es un volumen grueso para leer en casa, prestar o colocar en la estantería. En Kindle se lleva entero en el móvil, pesa lo mismo en la primera página que en la última y permite avanzar en pausas cortas sin cargar el ejemplar físico. Para lectura diaria fuera de casa conviene la pantalla; para conservar la novela juvenil en papel, la tapa blanda.",
+      "texto": "Dos modalidades figuran para Un otoño para ser feliz: Tapa blanda y Kindle. Montena edita la versión impresa en castellano con 560 páginas, mientras que la edición digital ofrece el mismo título sin encuadernación física.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un Otoño Para Ser Feliz / If It Makes You Happy, de Julie Olivia: Un Otoño Para Ser Feliz / If It Makes You Happy, de Julie Olivia. remite a la misma obra de Julie Olivia bajo una titulacion bilingüe, frente a Un otoño para ser feliz. Amor sin riendas (Lo más visto), de Hannah Cowan: Amor sin riendas (Lo más visto), de Hannah Cowan. ocupa un espacio cercano en el catálogo sin compartir la edición de Montena ni sus 560 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9786073878739",
+        "isbn-9791387724054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46811ae464773ece",
-  "origen": "meta-web"
+  "fuente_hash": "3e5b7626447b8896",
+  "origen": "gemini-web"
 }

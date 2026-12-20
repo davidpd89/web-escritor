@@ -4,34 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee Terror y Misterio y thriller y sigue a Džena Andersone, buscando un edificio histórico gestionado por Eustace Manzev con restricciones y vecinos que observan. No encaja con quien espera novela juvenil amable o una historia sin claustrofobia tras un divorcio.",
+      "texto": "Quienes prefieren el horror báltico breve y claustrofóbico tienen en La casa Manzev: Una historia de horror báltico una trama de 154 páginas centrada en Gwenda. La novela de Džena Andersone gira en torno a un edificio histórico y a la vigilancia vecinal tras un divorcio.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de terror contenida en 154 páginas a partir de un apartamento lujoso recibido tras un divorcio. Lo que empieza como nueva etapa se vuelve encierro con restricciones, vecinos que observan y secretos del edificio gestionado por el enigmático Eustace Manzev.",
+      "texto": "Un apartamento recibido tras un divorcio se convierte en encierro psicológico bajo la gestión de Eustace Manzev. Džena Andersone mezcla intriga y tensión doméstica en una historia corta de 154 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 154 páginas, se lee de una sentada y resulta cómodo para subrayar y prestar. En Kindle, incluido, La casa Manzev: Una historia de horror báltico se lleva entero en el móvil para avanzar entre trayectos sin peso.",
+      "texto": "Tapa blanda y Kindle conviven en el catálogo de Samarcanda para La casa Manzev: Una historia de horror báltico. La edición impresa reúne 154 páginas en castellano y se publica el 30 de octubre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Más cercano a La carnicería de El Sacro por el clima de desconfianza en un entorno cerrado, este relato concentra el peligro en el edificio de Eustace Manzev en lugar de un pueblo. Frente a Última Navidad en Madrid, prescinde del giro de posesión para sostener el agobio de los vecinos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388445668",
+        "isbn-9791387905064"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b90e913ba660575f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

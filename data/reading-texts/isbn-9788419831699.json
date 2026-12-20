@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance con fantasía en castellano y lectura de extensión media. No encaja con quien evita el romance juvenil o quiere ensayo, porque la editorial lo incluye en fantasía, romance y novela juvenil.",
+      "texto": "Condenados: El amor de mi muerte (Romántica), de María R. G., combina fantasía y romance dentro de la narrativa juvenil. Su planteamiento reúne elementos fantásticos y relaciones sentimentales, los componentes centrales de la romantasy. El propio título vincula el amor con la muerte, mientras que Fandom Books la presenta también como una obra de aventuras.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "idioma"
+        "autores",
+        "categorias",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. Condenados: El amor de mi muerte (Romántica), de María R. G., son 288 páginas en castellano, edición de Fandom Books del 2026-09-03. La Tapa blanda sirve para prestar y tener en estantería; en Kindle se lleva entero en el móvil y permite cambiar tamaño de letra y llevar marcas.",
+      "texto": "Condenados: El amor de mi muerte (Romántica) tiene una edición de 288 páginas en tapa blanda y también figura en Kindle. Fandom Books publica el volumen impreso en castellano. La cifra de páginas corresponde a esa edición física de la obra de María R. G.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los insomnes: Bilogía Insomnes 1 (Fantasía), de Jen Williams, comparte con Condenados: El amor de mi muerte (Romántica) su pertenencia a la ficción fantástica. La diferencia está en la presentación: Los insomnes se identifica como parte de una bilogía, mientras que la obra de María R. G. destaca expresamente su componente romántico y juvenil.",
+      "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419831484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "390c9a867bf77b4d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Farmacopea, de Antonio Campana, encaja con quien consulta una farmacopea histórica y trabaja con textos de historia y ciencia. Sus 456 páginas no encajan con quien busque una guía actual de medicamentos para uso diario.",
+      "texto": "Antonio Campana firma Farmacopea, un volumen de 456 páginas clasificado en manuales y formación. Es lectura adulta de consulta farmacéutica por su propio título, distinta de un tratado centrado en una sola enfermedad.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 456 páginas se prestan a la consulta pausada y a tener el volumen a mano. Es la única opción disponible, por lo que no hay que decidir entre tapa dura, Kindle o audiolibro.",
+      "texto": "456 páginas en tapa blanda componen Farmacopea, de Antonio Campana. Es la edición de Legare Street Press del 2023-07-18, en castellano, y el único formato disponible.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Farmacopea En Castellano O Colección De Las Fórmulas Más Usuales Y Acreditadas De La Matritense Y La Española: Con Un Breve Catálogo De Algunas ... Farmacéutico De Cadet De Gassicourt Y Otros también reúne fórmulas. Tratado De Las Enfermedades Epidémicas, Pútridas, Malignas, Contagiosas Y Pestilentes. [historia De La Peste..., de Antonio Lavedan, trata enfermedades, no fórmulas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021287809",
+        "isbn-9781021298669"
       ]
     }
   ],

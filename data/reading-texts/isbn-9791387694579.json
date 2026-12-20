@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terra incognita (N.Histórica) encaja con lectores que prefieren acercarse al pasado mediante la ficción narrativa. Sus 356 páginas plantean una lectura de extensión media, distinta de lo que busca quien prefiere consultar estudios históricos o textos documentales.",
+      "texto": "José Manuel Lechado firma Terra incognita (N.Histórica), una novela histórica de 356 páginas. Su extensión pide un lector adulto dispuesto a seguir una narración larga dentro de ese género.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 356 páginas de la novela en un ejemplar pensado para la lectura en papel. Este formato facilita su transporte y permite utilizar marcadores físicos para retomar la narración entre sesiones de lectura.",
+      "texto": "356 páginas en tapa blanda publica Sílex Ediciones para Terra incognita (N.Histórica), de José Manuel Lechado. Es una novela histórica en castellano con una única presentación impresa. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arde Malta (Histórica) sitúa Malta en el título, mientras Terra incognita (N.Histórica) anuncia un territorio desconocido. Las murallas de Cetina: Análisis de las fortificaciones cetineras y una hipótesis sobre su origen es del mismo autor, José Manuel Lechado, pero analiza fortificaciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388205712",
+        "isbn-9791387787929"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "88e0e739b1227621",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

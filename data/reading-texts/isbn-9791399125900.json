@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias en primera persona y quiere un relato de 264 páginas de Natxo Allende. Soy un putero nato no encaja con quien evita memorias de contenido sexual explícito o el testimonio personal sin ficción.",
+      "texto": "Natxo Allende presenta Soy un putero nato dentro de biografías y memorias. El yo del título anuncia un relato personal y las 264 páginas le dan extensión de libro completo, no de testimonio breve. Ramona Films, S.l.u. lo publica en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y suma 264 páginas. Ese acabado de Natxo Allende resulta cómodo para una lectura seguida y para llevarlo fuera de casa.",
+      "texto": "Ramona Films, S.l.u. publica Soy un putero nato en tapa blanda. Son 264 páginas en castellano, sin Kindle ni audiolibro en los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "autores",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "12 canastas: 1 (Autor), de Carlos Álvarez, pone el acento en las canastas, lejos del asunto que anuncia Soy un putero nato. 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro, se centra en William Shakespeare y en un año concreto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387719883",
+        "isbn-9791388032813"
       ]
     }
   ],

@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de las aventuras en cómic y quieren un pack para leer seguido. No encaja con quien busque una novela en prosa ni una aventura sin viñetas, aunque Pack 2 - tarzan comparta su tradición de aventuras.",
+      "texto": "Pack 2 - tarzan, de Edgar Rice Burroughs, es cómic de aventuras y el 2 del título lo coloca como segunda entrega en pack. Con 200 páginas, conviene a quien ya sigue esa recopilación y busca continuar tarzan en orden.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 200 páginas de Pack 2 - tarzan quedan protegidas para la relectura y para prestar el pack sin que se deteriore tan rápido como una edición blanda. La edición de Plan B Publicaciones, en castellano, resulta manejable como regalo y cómoda de guardar en la estantería. Es la presentación recogida para esta edición, sin otra alternativa entre los formatos disponibles.",
+      "texto": "Plan B Publicaciones publica Pack 2 - tarzan en tapa dura, con 200 páginas. Es el único formato disponible.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "sinopsis_editorial"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pack - natacha, de Walthéry, Mittéï, Étienne Borgers, Seron, Jidéhem, comparte la fórmula pack de cómic de Plan B Publicaciones. Pack 2 - tarzan se diferencia por Edgar Rice Burroughs, por tarzan como centro y por ser segunda entrega en 200 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388441028"
       ]
     }
   ],

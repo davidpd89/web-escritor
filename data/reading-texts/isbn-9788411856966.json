@@ -1,39 +1,40 @@
 {
   "id": "isbn-9788411856966",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales que buscan formación sobre sistemas telefónicos y comunicaciones interiores. Su orientación técnica lo aleja de las lecturas divulgativas sobre telefonía destinadas al público general.",
+      "texto": "Telefonía y comunicación interior delimitan UF0426 Instalaciones de Telefonía y Comunicación Interior. Euroinnova Editorial S.L. firma el manual formativo sobre esas instalaciones.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 148 páginas en tapa blanda, el manual ofrece un soporte físico para estudiar las instalaciones de comunicación interior. Permite marcar contenidos, incorporar anotaciones y alternar la lectura continuada con sesiones de consulta.",
+      "texto": "148 páginas en tapa blanda forman UF0426 Instalaciones de Telefonía y Comunicación Interior. Es la edición de Euroinnova Editorial y el único formato consignado.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "UF0427 Montaje de Instalaciones de Telefonía y Comunicación Interior aborda los mismos sistemas desde la perspectiva específica de su montaje. UF0425 Mantenimiento y Reparación de Instalaciones de Antenas en Edificios pertenece también al ámbito de las telecomunicaciones, aunque cambia el objeto de estudio hacia las antenas y su conservación.",
+      "texto": "UF0427 Montaje de Instalaciones de Telefonía y Comunicación Interior comparte telefonía y comunicación interior. UF0426 Instalaciones de Telefonía y Comunicación Interior nombra las instalaciones en general, mientras que UF0427 Montaje de Instalaciones de Telefonía y Comunicación Interior especifica el montaje.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788411856959",
         "isbn-9788411856973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a1e62f6c7294700",
-  "origen": "chatgpt-web"
+  "fuente_hash": "07866076dcfce1ce",
+  "origen": "meta-web"
 }

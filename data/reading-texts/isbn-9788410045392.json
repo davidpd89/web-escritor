@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Norman Mailer firma Marilyn, un libro de 304 páginas situado entre biografías y memorias y arte y diseño. Su lector natural es quien quiere acercarse a una figura a través de una mirada autoral, no quien espera una trama inventada. Tampoco responde a una búsqueda infantil ni a una lectura de pocas páginas para una sola tarde.",
+      "texto": "304 páginas de biografías y memorias, con arte y diseño, forman Marilyn, de Norman Mailer. El título se limita al nombre Marilyn, sin apellido ni subtítulo, y Contra lo publica en castellano para quien busca esa figura en clave biográfica.",
       "evidencias": [
+        "numero_paginas",
+        "categorias",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Contra edita Marilyn en tapa blanda, con 304 páginas para leer, subrayar o prestar sin la rigidez de un volumen de coleccionista. Ese formato favorece llevarlo en una mochila y abrirlo en cualquier sitio, aunque se resiente más si se busca un regalo para conservar. La escucha y la lectura en pantalla quedan fuera de las opciones registradas.",
+      "texto": "Contra ofrece Marilyn, de Norman Mailer, en Tapa blanda de 304 páginas y en Kindle, en castellano, desde el 11 de marzo de 2026. No consta audiolibro para esta biografía, de modo que la alternativa al impreso es solo Kindle.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo) acota un año en una vida; Marilyn se presenta con un solo nombre propio. Gaudí. La Sagrada Familia y el éxtasis une persona y obra, frente al nombre único de Marilyn.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032813",
+        "isbn-9791387969332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2cf8cf9c84ebf71b",
+  "fuente_hash": "6bbf1b9c9ff9b14c",
   "origen": "meta-web"
 }

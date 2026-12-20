@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores de manga BL interesados en historias románticas entre personajes masculinos. Su combinación de romance y narrativa gráfica se aleja de las preferencias de quienes buscan una novela convencional o una historia centrada en la acción.",
+      "texto": "Yoriko firma Clumsy Love Step (BL), cómic y novela gráfica de romance con 192 páginas en Distrito Manga. La etiqueta BL del título y la clasificación en romance marcan el tipo de vínculo que centra la obra. Quien lee manga romántico en un volumen de 192 páginas, sin numeración de serie en el título, encuentra aquí esa propuesta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 192 páginas permiten seguir la distribución original de las viñetas y conservar el manga en formato físico. Kindle resulta práctico para la lectura digital, especialmente desde dispositivos con una pantalla suficientemente amplia para apreciar los dibujos.",
+      "texto": "Distrito Manga ofrece 192 páginas en tapa blanda y también Kindle para Clumsy Love Step (BL), de Yoriko. La edición en castellano está fechada el 21 de mayo de 2026 y mantiene la etiqueta BL en ambos soportes. El audiolibro no aparece entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Honey lemon soda 1 (Shôjo), de Mayu Murata, abre con el número 1 una serie Shôjo, mientras Honey lemon soda 2 (Shôjo) y Honey lemon soda 3 (Shôjo) muestran su continuidad. Yoriko presenta Clumsy Love Step (BL) sin número de entrega y con etiqueta BL, frente a la etiqueta Shôjo de Mayu Murata. La diferencia práctica está en entrar en una serie numerada o en un volumen sin numeración anunciada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387962203",
+        "isbn-9791387962210",
+        "isbn-9791387962227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c1cc4e39cb03609e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

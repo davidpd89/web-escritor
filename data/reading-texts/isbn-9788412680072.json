@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía breve en torno a las diosas, como anuncia Las diosas que hay en MÍ / les deesses que HI ha en mi, de Amalia Sanchís. Con 90 páginas, no encaja con quien busque narrativa o un ensayo extenso.",
+      "texto": "Amalia Sanchís presenta Las diosas que hay en MÍ / les deesses que HI ha en mi como poemario bilingüe en el título. In-verso Ediciones de Poesía lo publicó el 2025-02-28. Sus 90 páginas lo sitúan como un libro de poesía breve centrado en las diosas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las diosas que hay en MÍ / les deesses que HI ha en mi, de Amalia Sanchís, está en tapa blanda de In-verso Ediciones de Poesía. Con 90 páginas, es un poemario ligero para llevar encima, abrir por cualquier poema y releer en ratos cortos sin el peso de una antología extensa. Quien prefiera leer poesía en el móvil o subrayar en pantalla no tiene esa opción entre los formatos disponibles, limitados al papel.",
+      "texto": "In-verso Ediciones de Poesía encuaderna en Tapa blanda las 90 páginas de Amalia Sanchís. La edición en castellano data de 2025-02-28, según consta para Las diosas que hay en MÍ / les deesses que HI ha en mi. No aparece Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asuntos del cielo, de Miguel Hernández, comparte el ámbito poético con un título celestial. Cantos de experiencia, de William Blake, se presenta como cantos, frente a las diosas de Amalia Sanchís.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412680058",
+        "isbn-9788412085464"
       ]
     }
   ],

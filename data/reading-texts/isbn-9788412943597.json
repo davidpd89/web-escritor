@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que buscan una obra extensa en castellano como Los olvidados de Fortuna: 1 (Furia Divina, Sangre Mortal) de Pedro López Aurrekoetxea. No encaja con quien quiere lecturas breves, porque son 812 páginas en un solo tomo.",
+      "texto": "Los olvidados de Fortuna: 1 (Furia Divina, Sangre Mortal) corresponde a una entrega inicial de 812 páginas firmada por Pedro López Aurrekoetxea. Su extensión y encuadre en novela histórica apuntan a lectores dispuestos a sostener un volumen amplio de ficción ambientada en el pasado. El título lo identifica como el n.º 1, por lo que abre la secuencia de Los Libros del Salvaje.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura y en Kindle, con 812 páginas. La tapa dura de Los olvidados de Fortuna: 1 (Furia Divina, Sangre Mortal) aguanta mejor el peso y la relectura; en Kindle permite llevar las 812 páginas en el móvil.",
+      "texto": "Tapa dura y Kindle son las dos opciones registradas para Los olvidados de Fortuna: 1 (Furia Divina, Sangre Mortal). La edición impresa de Los Libros del Salvaje reúne 812 páginas en castellano con encuadernación rígida, mientras que la alternativa digital ofrece el mismo texto en formato electrónico.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ANIMAL: Barcelona a sangre y pólvora: 1 (LC Ediciones - Lectura Masiva), de Carlos Polo Prieto comparte con Los olvidados de Fortuna: 1 (Furia Divina, Sangre Mortal) el arranque numerado dentro de una serie. Frente a El capitán Alatriste: (edición pack con: El capitán Alatriste | Limpieza de sangre | El sol de Breda |: 26200 (Best Seller | Ficción), de Arturo Pérez-Reverte, esta obra se presenta como un volumen único de 812 páginas y no como un paquete recopilatorio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412524321",
+        "isbn-9788466356732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cfefe943178fcbab",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

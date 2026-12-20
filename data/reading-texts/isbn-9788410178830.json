@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Después de Eternidad: 357, de Maksim Ósipov, se clasifica dentro de los relatos y la narrativa contemporánea. Sus 296 páginas ofrecen una extensión intermedia para quien busca este tipo de literatura. Encaja menos con lectores que prefieren específicamente una novela larga de argumento continuo frente a una obra clasificada como relatos.",
+      "texto": "Maksim Ósipov firma Después de Eternidad: 357, clasificado como relatos y también incluido por la editorial en narrativa contemporánea. El 357 del título y sus 296 páginas lo distinguen de un cuaderno breve de piezas sueltas. Su fecha editorial es 2026-02-02.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Después de Eternidad: 357 reúne 296 páginas en una edición de tapa blanda publicada por Libros del Asteroide. Es un volumen físico de extensión intermedia, manejable para leer en distintos lugares y guardar en una estantería. La encuadernación flexible favorece el transporte frente a una cubierta rígida.",
+      "texto": "Libros del Asteroide lo registra como Tapa blanda · Libros del Asteroide, en castellano. Son 296 páginas con ISBN 9788410178830 y fecha 2026-02-02. No consta Kindle ni audiolibro entre sus formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biografía del fuego: 301 comparte con Después de Eternidad: 357 la presencia de una cifra tras el título principal. Frente a Carlota Gurt, aquí la autoría corresponde a Maksim Ósipov y la obra se clasifica como relatos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419089625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f35417a9779ee3a0",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,19 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mínor el Brutolote nº 04. La bestia de Poowerania: 4 (Cómic infantil juvenil), de Artur Laperla, Gabriel Corbera, encaja con lectores infantiles que siguen la serie y disfrutan del cómic de ciencia ficción. Quien empiece aquí puede necesitar los volúmenes anteriores para situar la historia.",
+      "texto": "La bestia de Poowerania es la aventura de Mínor el Brutolote firmada por Artur Laperla y Gabriel Corbera. El título lo identifica como el n.º 04 de Cómic infantil juvenil, por lo que llega después de los volúmenes anteriores.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para un cómic de 64 páginas. Se lee en una sentada y se guarda fácil junto a los demás volúmenes.",
+      "texto": "Con 64 páginas en tapa blanda de Planeta Cómic, mantiene el formato de álbum de la serie. No hay otro formato disponible para este volumen.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mínor el Brutolote nº 01. La maldición de Bahlfagor: 1 (Cómic infantil juvenil), de Artur Laperla y Gabriel Corbera, es el inicio frente a este cuarto volumen. Mínor el Brutolote nº 03. Mundo Tumba: 3 (Cómic infantil juvenil), de los mismos autores, es el paso inmediatamente anterior a La bestia de Poowerania.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411409377",
+        "isbn-9788411610261"
       ]
     }
   ],

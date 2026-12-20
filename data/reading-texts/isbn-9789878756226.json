@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de ciencia ficción que aceptan una novela de 334 páginas de Alba Mena. Quien busque no ficción o relatos breves encontrará otra propuesta, clasificada en ciencia ficción.",
+      "texto": "Y sin embargo, se mueve, de Alba Mena, plantea desde el título una afirmación de movimiento frente a una objeción. Sus 334 páginas en castellano lo sitúan como una novela extensa para quien sigue historias guiadas por esa tensión entre duda y desplazamiento.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "autores"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Y sin embargo, se mueve, de Alba Mena, solo está en tapa blanda en la edición de Editorial Autores de Argentina. Son 334 páginas de ciencia ficción, una extensión media que se puede leer en papel en varias sesiones sin el volumen de una novela mucho más larga. El ejemplar físico permite prestarlo o conservarlo en la estantería al terminarlo. Quien lea habitualmente en pantalla no encontrará edición en Kindle ni versión en audiolibro.",
+      "texto": "Alba Mena publica Y sin embargo, se mueve en 334 páginas en tapa blanda con Editorial Autores de Argentina, con fecha 2024-12-04. Quien lo busque en castellano tiene esa edición impresa; los formatos disponibles no incluyen Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas de Gaia, de Robert García, plantea su mundo desde el nombre Gaia y la forma de crónicas. Elysia. La máquina y el sueño, de Héctor Díez Gutiérrez, pone máquina y sueño en el subtítulo, mientras Y sin embargo, se mueve deja su conflicto en una frase de movimiento.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388292170",
+        "isbn-9791388529177"
       ]
     }
   ],

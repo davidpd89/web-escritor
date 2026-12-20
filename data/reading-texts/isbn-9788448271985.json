@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de literatura dramática que desean acercarse a textos teatrales de distintas autorías dentro de un mismo volumen. Se ajusta menos a quienes prefieren la estructura narrativa de una novela convencional.",
+      "texto": "Borja López Collado, Mertxe Aguilar Cánovas, Arantxa Cortés y Manuel Vall reúnen Èdip-X, Finisterra, La fe y El negro. Es el n.º 6 de Ínsula Dramatària Josep Lluís Sirera, con cuatro piezas en un volumen.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y anotar las 440 páginas durante la lectura o el estudio teatral. Por su extensión, resulta más apropiada para sesiones de lectura en casa o sobre una mesa que para llevar el volumen constantemente encima.",
+      "texto": "Generalitat Valenciana edita este conjunto teatral en tapa blanda. Alcanza 440 páginas en castellano y consta solo en ese formato.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Happy meal - La platja dels alemanys – Voraz - Los que miran: 8 (Ínsula Dramatària Josep Lluis Sirera) comparte colección y estructura de varias piezas. Los días lentos: 36 (Textos en escena), de Lola Blasco Mena, pertenece a otra serie teatral.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448271879",
+        "isbn-9788448272036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a02aed4441a8a72b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791388586019",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia el certificado COMT027PO y necesita una base de 424 páginas sobre negocios online y comercio electrónico firmada por Beatriz Álvarez Moreno. No encaja con quien busca una novela de empresa o crónica periodística, porque su enfoque es de manual de economía y empresa.",
+      "texto": "Beatriz Álvarez Moreno dirige este manual de formación vinculado al código COMT027PO a quienes estudian o trabajan en comercio electrónico. La obra apareció el 15 de octubre de 2026 en castellano y se articula en torno a los negocios digitales. Encaja con quien busca un temario estructurado de economía aplicada y gestión comercial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo disponible en Tapa blanda, con 424 páginas en edición de Ediciones Playa Blanca. El volumen físico facilita estudiar por bloques, anotar procesos de tienda online y consultar esquemas durante la formación.",
+      "texto": "Únicamente consta Tapa blanda entre los formatos disponibles, con una extensión de 424 páginas en Ediciones Playa Blanca. La edición se identifica como Tapa blanda · Ediciones Playa Blanca y corresponde al ISBN 9791388586019. Tampoco se registran variantes en tapa dura, Kindle o audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "edicion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Detección, prevención y gestión del fraude-ADGN132PO, de Beatriz Coronado García, mantiene el enfoque de código formativo empresarial, pero prioriza el canal de venta online frente al control del fraude. En contraste con Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08, de José Antonio Vela Martín, cambia el sector de alojamiento por el comercio electrónico.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388586521",
+        "isbn-9791388586446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91811f713484a749",
-  "origen": "meta-web"
+  "fuente_hash": "b20fa141501f6999",
+  "origen": "gemini-web"
 }

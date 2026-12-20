@@ -4,33 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia epigrafía hispana y dedicaciones de estatuas divinas en contexto romano. No encaja con quien busca una introducción divulgativa a la mitología o un libro de arte general.",
+      "texto": "Investigadores y lectores especializados en epigrafía hispana encuentran en Estatuas divinas. Un estudio de sus dedicaciones y contexto a través de la epigrafía hispana: 45 (Anejos de Veleia. Series Minor) un trabajo técnico firmado por Marina Bastero Acha. La obra se apoya en el análisis de dedicaciones y contextos vinculados a estatuas votivas o conmemorativas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda las estatuas divinas a partir de sus dedicaciones y contexto, a través de la epigrafía hispana. El enfoque es académico, con estudio de inscripciones y su entorno, de autoría de Marina Bastero Acha.",
+      "texto": "El estudio examina las dedicaciones y el marco contextual de las estatuas a partir de testimonios epigráficos hispanos. Publicado dentro de la serie Anejos de Veleia. Series Minor por Universidad del País Vasco, adopta una perspectiva documental y académica.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Universidad del País Vasco, las 368 páginas de Estatuas divinas. Un estudio de sus dedicaciones y contexto a través de la epigrafía hispana: 45 (Anejos de Veleia. Series Minor) facilitan la toma de notas y la consulta de inscripciones. Como único formato disponible, está pensado para trabajo en biblioteca y transporte a archivo.",
+      "texto": "Universidad del País Vasco publica esta edición en tapa blanda con 368 páginas en castellano. Es la única opción recogida en el catálogo para este título, fechada el 10 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Iglesias y cofradías españolas en la Roma barroca: Exigencias espirituales y prácticas sociales (siglos XVI-XVII) (Historia), de Antonio Vertunni, el volumen de Marina Bastero Acha centra su foco en la epigrafía hispana y las dedicaciones escultóricas. Con Hijos del 27: Los escritores cinematográficos de la Generación de la República: 1 (Ensayo), de Fernando Lara Pérez comparte el registro de investigación especializada, aunque se aparta del ámbito epigráfico y del estudio de estatuas.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433877529",
+        "isbn-9791399253900"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "65e6418b74b20108",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que juegan al ajedrez y quieren aprender a ganar a su papá, con un libro de 134 páginas pensado para el tiempo libre. No encaja con quien busque una novela o un tratado para jugadores adultos.",
+      "texto": "Cómo ganar a tu papá al ajedrez (2ª ED.) convierte al papá en rival a batir sobre el tablero. Murray Chandler firma 134 páginas incluidas en tiempo libre por la editorial. La 2ª ED. indica una edición revisada de ese planteamiento infantil.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Editorial la Casa del Ajedrez para Cómo ganar a tu papá al ajedrez (2ª ED.), de Murray Chandler. Son 134 páginas en castellano, un tamaño que se abre bien junto al tablero y se consulta partida a partida. La edición es de 2026-10-22, por lo que quien prefiera Kindle o audiolibro deberá esperar a otra edición.",
+      "texto": "134 páginas en tapa blanda forman Cómo ganar a tu papá al ajedrez (2ª ED.). Editorial la Casa del Ajedrez limita los formatos disponibles a esa tapa blanda en castellano. Murray Chandler firma esta 2ª ED. fechada el 2026-10-22.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formato_edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Problemas de ajedrez para niños (2ª ED.) también es de Murray Chandler y comparte edición numerada. Ese título se centra en problemas para niños; Cómo ganar a tu papá al ajedrez convierte al papá en rival concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399289220"
       ]
     }
   ],

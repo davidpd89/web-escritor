@@ -1,28 +1,50 @@
 {
   "id": "isbn-9788448272012",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el arte y en la obra asociada a Txema Rodríguez, con textos de Paz Puente Greene y Txema Rodríguez. Sus 132 páginas lo sitúan como una lectura concentrada; quien busque una novela o un manual práctico encontrará otro tipo de libro.",
+      "texto": "Firmado por Paz Puente Greene y Txema Rodríguez, En algún lugar. Txema Rodríguez reúne 132 páginas editadas por Generalitat Valenciana. Publicado el 1 de enero de 2027 en castellano, encaja con lectores interesados en una monografía breve vinculada al nombre del artista.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, una opción ligera para leer y transportar sus 132 páginas. Si se va a consultar a menudo, conviene guardarlo plano para cuidar la cubierta flexible.",
+      "texto": "Con una única opción en Tapa blanda, En algún lugar. Txema Rodríguez presenta 132 páginas bajo el sello Generalitat Valenciana. La edición tapa blanda se identifica con el ISBN 9788448272012 en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Todo lo sólido se desvanece en el aire, de Diana Padrón, Rafael Pinilla Melguizo, este título coincide en el sello Generalitat Valenciana y en la encuadernación en tapa blanda. Se aparta al centrarse en una figura concreta, Txema Rodríguez, junto a Pepa L. Poquet: Traçar-Ordenar-Construir, de Antoni Pinent, Josep-Vicent Mascarell.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "formato_edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448272128",
+        "isbn-9788448272029"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0be0af4ee0c64d95",
-  "origen": "meta-web"
+  "fuente_hash": "a531edb5ad0ac389",
+  "origen": "gemini-web"
 }

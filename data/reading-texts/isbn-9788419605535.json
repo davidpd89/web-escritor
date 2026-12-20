@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las crónicas de Rema 2: El reino del agua encaja con lectores a partir de 9 años atraídos por el cómic de fantasía y misterio; quienes busquen una obra única sin continuidad o un relato realista quedarán fuera. Amy Kim plantea una cacería contra los geists, secretos familiares y conflictos de lealtad en 240 páginas.",
+      "texto": "A partir de 9 años, Tabby debe salvar a Philip, capturado tras dejar de funcionar los portales de Rema. Amy Kim cruza fantasía y misterio con geists, secretos sobre su padre y lealtad puesta a prueba.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Las crónicas de Rema 2: El reino del agua ofrece una edición ligera de 240 páginas publicada por Andana Gráfica, cómoda para llevar y regalar. En este catálogo no figura en tapa dura, Kindle ni audiolibro.",
+      "texto": "Andana Gráfica publica Las crónicas de Rema 2: El reino del agua en tapa blanda. Son 240 páginas para esta entrega.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Teatro fantasma: Novela gráfica sobrenatural ambientada en un teatro embrujado. (Cómic) sitúa a Bruna en el orfanato Pitágoras frente a un teatro embrujado. Rema, en cambio, mueve a Tabby entre portales, geists y el reino del agua para rescatar a Philip.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418266546"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d02b052f9ee69712",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en publicaciones de carácter biográfico con formato de cuaderno. Sus 60 páginas responden a una búsqueda de lectura breve, frente a quienes prefieren biografías de gran extensión.",
+      "texto": "Gema María Juanino Gamero firma Cuaderno Lili: 1, identificado en el título como parte de Musiquearte. Deculturas Ediciones lo publica en castellano. Son 60 páginas para ese primer cuaderno numerado.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "editorial",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física consta de 60 páginas con encuadernación en espiral. Esta presentación permite mantener el cuaderno abierto sobre una superficie plana y pasar las hojas sin necesidad de sujetar el lomo.",
+      "texto": "Encuadernación en espiral es el dato de edición de Deculturas Ediciones. Cuaderno Lili: 1 (Musiquearte) suma 60 páginas y se registra en tapa blanda. Su ISBN es 9791399272017, con fecha 2026-11-23.",
       "evidencias": [
-        "numero_paginas",
         "edicion",
-        "formatos_disponibles"
+        "editorial",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abrazando cada desafío: Después de 690 noches sin dormir, de María del Carmen Zamora Z., pone noches sin dormir en el título frente al cuaderno Musiquearte de Gema María Juanino Gamero. Confesiones de un divorcio: 113 (Narrativas), de Na Hye-seok, se numera en Narrativas y trata de un divorcio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789993929697",
+        "isbn-9788419168979"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dd948f3f71cdd09d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

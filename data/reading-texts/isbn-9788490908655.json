@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788490908655",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los delitos económicos y patrimoniales constituyen el ámbito de esta guía práctica de Redaccion Aranzadi LA LEY. Con 900 páginas, se orienta a lectores adultos que necesitan profundizar en cuestiones jurídicas relacionadas con estas conductas. No encaja con quien busca una novela de crímenes financieros ni una explicación breve de economía doméstica.",
+      "texto": "Redaccion Aranzadi LA LEY firma una guía práctica de delitos económicos y patrimoniales de 900 páginas. Bosch la publica para quien necesita ese repertorio de delitos en formato guía.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La guía de 900 páginas está editada por Bosch en tapa blanda. Su extensión favorece la consulta en una mesa de trabajo frente al transporte cotidiano, especialmente cuando se utiliza para estudiar cuestiones penales concretas. El volumen reúne en papel una materia jurídica amplia, centrada en los delitos económicos y patrimoniales.",
+      "texto": "900 páginas en tapa blanda componen la guía de Bosch sobre delitos económicos y patrimoniales. No constan otros formatos disponibles de Guía práctica de delitos económicos y patrimoniales.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Delitos contra la libertad sexual. Paso a paso: Análisis teórico-práctico de los delitos sexuales en el derecho penal español: aspectos técnicos, ... de la agresión sexual tras la LO 10/2022 se centra en delitos sexuales. Esta guía se diferencia por cubrir delitos económicos y patrimoniales en 900 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370116392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7225b2001b51f5db",
-  "origen": "copilot-web"
+  "fuente_hash": "6ed3bc5745da0436",
+  "origen": "meta-web"
 }

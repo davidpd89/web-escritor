@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía y quiere los poemas de Evaristo Silió Y Gutiérrez en 214 páginas. No encaja con quien busque una novela en verso con argumento continuo, porque Poesías De Evaristo Silió reúne poesías del autor.",
+      "texto": "Evaristo Silió Y Gutiérrez reúne las poesías de Evaristo Silió en 214 páginas. Quien busca una antología precedida de la historia de sus libros encontrará ese planteamiento en otro título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción listada es la tapa blanda de Legare Street Press, en castellano, con 214 páginas y fecha de publicación de 2023-07-18. Esa extensión permite leer Poesías De Evaristo Silió poema a poema, sin la obligación de seguir un orden continuo. El formato se lleva en un bolso, se abre en cualquier poema y sirve para releer los textos marcados en lecturas posteriores.",
+      "texto": "Poesías De Evaristo Silió, de Evaristo Silió Y Gutiérrez, suma 214 páginas en tapa blanda. Legare Street Press publicó la edición en castellano el 2023-07-18. Es el único formato disponible para este poemario.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "fecha_publicacion",
-        "sinopsis_editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poesías De Andres Cassard reúne poesías bajo el nombre de Andres Cassard. Poesías De Evaristo Silió hace lo mismo con Evaristo Silió, sin anunciar antología ni historia de sus libros.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021247537"
       ]
     }
   ],

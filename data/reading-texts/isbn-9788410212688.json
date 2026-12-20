@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y sigue a Irene Díaz Lázaro en un libro corto. No encaja con quien busca narrativa o un libro extenso, porque Sábanas blancas (Poesía) tiene 108 páginas.",
+      "texto": "Irene Díaz Lázaro titula su poemario Sábanas blancas (Poesía), con la indicación de género incorporada al título. Quien busca poesía identificada sin ambigüedad y con una imagen doméstica como eje nominal tiene esa referencia inmediata.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sábanas blancas (Poesía) de Irene Díaz Lázaro está solo en tapa blanda, edición de La Consentida Editorial con 108 páginas en castellano. La tapa blanda deja pasar páginas rápido entre poemas y se presta sin depender de cargador. Con 108 páginas, es un volumen fino que cabe en mano y se guarda junto a otros de poesía.",
+      "texto": "Sábanas blancas (Poesía), de Irene Díaz Lázaro, tiene 108 páginas en tapa blanda con La Consentida Editorial. La fecha registrada es 2026-09-21 y el ISBN 9788410212688 corresponde a esta edición en castellano. No aparece otra encuadernación ni formato en Kindle o audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colores que me pintaron, de Irene Aliaga, comparte una imagen cotidiana y sensorial en el título, cercana a Sábanas blancas (Poesía). Se diferencian en la autoría, Irene Díaz Lázaro frente a Irene Aliaga, y en que Sábanas blancas (Poesía) añade la marca (Poesía).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410212695"
       ]
     }
   ],

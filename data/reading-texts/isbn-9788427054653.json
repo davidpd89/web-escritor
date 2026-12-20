@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Y en mi caos, tú: 2 (Matchstories) encaja con lectores juveniles atraídos por el romance y las historias de corte juvenil. Con 328 páginas, resulta menos adecuada para quienes buscan ensayo, no ficción o tramas ajenas al romance.",
+      "texto": "Eva López firma Y en mi caos, tú: 2 (Matchstories), identificado en el título como el n.º 2. Ese orden importa para quien siga la serie y quiera situar esta entrega de 328 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda conviene para conservar en estantería los 328 páginas editados por Ediciones Martínez Roca. Kindle facilita llevar la lectura en el móvil o lector digital, y audiolibro permite seguir la historia de Eva López escuchando.",
+      "texto": "Ediciones Martínez Roca publica esta entrega en tapa blanda con 328 páginas. También consta en Kindle y en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hechos de colores (Matchstories), de Sarah Mey, comparte colección con Y en mi caos, tú: 2 (Matchstories). Cambia la autoría, Eva López frente a Sarah Mey, y este título además va numerado como segunda entrega.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055209"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "23910053bc1a4f80",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de biografías y memorias que quieran acercarse a Felicidad Blanc en Espejo de sombras (Letras Hispánicas). Con 384 páginas, pide una lectura continuada y no encaja con quien busque ficción breve o un libro infantil.",
+      "texto": "Felicidad Blanc firma Espejo de sombras (Letras Hispánicas), incluido en biografías y memorias. Quien busque ese terreno en la colección Letras Hispánicas tiene aquí un volumen de 384 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 384 páginas se leen como volumen tradicional para casa o transporte. En Kindle, el mismo texto se lleva en el móvil o en un lector electrónico y ocupa menos espacio en la estantería.",
+      "texto": "Ediciones Cátedra sitúa Espejo de sombras (Letras Hispánicas) en tapa blanda, con 384 páginas en castellano e ISBN 9788437650012. La colección Letras Hispánicas forma parte del título y Kindle consta como alternativa al impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "formato_edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carmen Martín Gaite (1925-2025) Un paradigma de mujer de letras (Serie Conmemorativa, XXI), de José Teruel Benavente, nombra a Carmen Martín Gaite en el título. Espejo de sombras (Letras Hispánicas), de Felicidad Blanc, no nombra a una persona en el título y pertenece a Letras Hispánicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410911475"
       ]
     }
   ],

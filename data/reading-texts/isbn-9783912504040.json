@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores infantiles que disfrutan de la fantasía y de historias centradas en un personaje. Sus 92 páginas no encajan con quien busca un cuento muy breve para una sola sentada.",
+      "texto": "Greyson Grim es la figura central de Cómo vender el mundo: La historia del corazón de piedra de Greyson Grim (Las Crónicas de Chugwater). Matt Van Rensburg sitúa su historia dentro de la fantasía infantil y la serie Las Crónicas de Chugwater, con el corazón de piedra como elemento distintivo del título.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cómo vender el mundo: La historia del corazón de piedra de Greyson Grim (Las Crónicas de Chugwater), de Matt Van Rensburg, se ofrece en tapa blanda. Con 92 páginas, cabe bien en una mochila y permite leer por tramos en casa, en el colegio o de viaje. No consta opción de Kindle entre los formatos disponibles.",
+      "texto": "Cómo vender el mundo: La historia del corazón de piedra de Greyson Grim (Las Crónicas de Chugwater) se edita en tapa blanda, con 92 páginas en castellano. Chugwater Studios publica este volumen de Matt Van Rensburg, perteneciente a Las Crónicas de Chugwater. La edición impresa reúne la historia de Greyson Grim.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Paula y Corazón en busca del pétalo perdido y Cómo vender el mundo: La historia del corazón de piedra de Greyson Grim (Las Crónicas de Chugwater) comparten una referencia al corazón dentro de historias infantiles con elementos fantásticos. Patricia Hernández Calatayud plantea una búsqueda relacionada con un pétalo perdido, mientras que Matt Van Rensburg presenta la historia de Greyson Grim y su corazón de piedra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409939992"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1ab26fa165c314ae",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,28 +1,55 @@
 {
   "id": "isbn-9791387852207",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kate Belew propone crear un grimorio para trabajar la magia creativa, como indica Palabra de bruja; cómo invocar y cultivar la magia creativa que hay dentro de ti: Crea tu grimorio para invocar y cultivar la magia creativa que hay dentro de ti. Quien busque doctrina cristiana o una novela encontrará otro planteamiento.",
+      "texto": "Kate Belew propone crear un grimorio para invocar y cultivar la magia creativa. Quien busca una práctica de bruja centrada en la creatividad encuentra ese objetivo en Palabra de bruja.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Crear un grimorio es la tarea práctica que Kate Belew une a invocar y cultivar la magia creativa. Palabra de bruja repite esa fórmula en título y subtítulo, subrayando que la magia se sitúa dentro de ti. Hestia lo clasifica en religión y espiritualidad, con ensayo también citado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "256 páginas en tapa blanda dejan espacio para consultar el libro mientras se prepara el grimorio. Al no constar Kindle, el uso queda ligado al ejemplar físico.",
+      "texto": "256 páginas en castellano, en tapa blanda de Hestia, forman la edición fechada el 2026-04-14 de Kate Belew. Palabra de bruja; cómo invocar y cultivar la magia creativa que hay dentro de ti no consta en tapa dura, Kindle ni audiolibro. El ISBN 9791387852207 identifica ese único impreso centrado en crear un grimorio.",
       "evidencias": [
         "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de la bruja novata: Un grimorio para sacar la magia que hay en ti (No ficción ilustrados), de AIGUADVALENCIA, comparte grimorio y magia interior. Kate Belew añade el calificativo creativa a esa magia y a su invocación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419191281"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f26c2c3a5da38ef",
+  "fuente_hash": "3cee68f26cdacab7",
   "origen": "meta-web"
 }

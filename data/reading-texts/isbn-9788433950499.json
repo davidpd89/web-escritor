@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en formato breve y quiere leer Seda (Panorama de narrativas) de Alessandro Baricco de una sentada. Con sus 128 páginas, no encaja con quien quiere una novela extensa o una trama coral larga.",
+      "texto": "Seda, de Alessandro Baricco, pertenece a Panorama de narrativas y se queda en 128 páginas. Esa brevedad y esa colección definen la propuesta frente a novelas más extensas de Panorama de narrativas. Quien busque a Alessandro Baricco en formato breve tiene aquí Seda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 128 páginas de Seda (Panorama de narrativas) se leen cómodas en papel y sirven para regalo o préstamo. En Kindle, ese mismo texto cabe entero en el móvil para leer en trayectos.",
+      "texto": "Editorial Anagrama ofrece Seda (Panorama de narrativas) en tapa blanda y Kindle. Alessandro Baricco suma 128 páginas en el impreso de Panorama de narrativas. La fecha registrada es 2026-08-26.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Día de mareas (Panorama de narrativas), de Maylis de Kerangal, comparte Panorama de narrativas y anuncia un día de mareas. Seda (Panorama de narrativas), de Alessandro Baricco, anuncia la seda como título breve.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433951137"
       ]
     }
   ],

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mientras escribo el verso de tu nombre se ajusta a quienes buscan una lectura poética en castellano de extensión contenida. Con 104 páginas, permite alternar la lectura de versos con otros libros, aunque responde a intereses distintos de los de quien prefiere una novela con desarrollo argumental.",
+      "texto": "Mientras escribo el verso de tu nombre, de Francesc Catalá Gorgues, pertenece a la poesía y sitúa la escritura de un nombre en el centro de su título. Su planteamiento resulta pertinente para lectores interesados en la expresión poética de los vínculos personales y en una obra construida desde el lenguaje del verso.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de 104 páginas que resulta fácil de llevar y consultar en distintos momentos del día. El soporte impreso permite señalar versos y recuperar fragmentos concretos sin depender de un dispositivo electrónico.",
+      "texto": "Las 104 páginas de Mientras escribo el verso de tu nombre se presentan en tapa blanda, bajo el sello Talón de Aquiles. Esta edición en castellano está identificada con el ISBN 9791388458798 y tiene como fecha de publicación editorial el 2026-07-13.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cosas por decir(nos), de Sara Fuente Matallanos, comparte con Mientras escribo el verso de tu nombre el interés por la expresión personal a través de la poesía. La diferencia está en el enfoque sugerido por sus títulos: Francesc Catalá Gorgues vincula el verso a un nombre concreto, mientras Sara Fuente Matallanos pone el acento en aquello que queda por comunicar entre personas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387930134"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "75bf224e843b0266",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

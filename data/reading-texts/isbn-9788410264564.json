@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Robert Crumb reúne relatos de paranoia en un cómic de humor de 44 páginas para lector adulto. Quien busque novela gráfica larga o cómic infantil encontrará aquí un volumen mucho más breve y de otro tono.",
+      "texto": "Robert Crumb firma Relatos de la Paranoia: Relatos de la Paranoia (Robert Crumb), cómic breve de 44 páginas. Quien busca relatos en viñetas de Robert Crumb, con la paranoia como eje del título, tiene aquí ese volumen.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "44 páginas en tapa blanda se leen de una sentada y se guardan entre revistas o cómics finos. Para coleccionar, la cubierta flexible protege menos que una encuadernación rígida ante dobleces.",
+      "texto": "44 páginas en tapa blanda y en castellano componen Relatos de la Paranoia: Relatos de la Paranoia (Robert Crumb), de Robert Crumb. Ediciones la Cúpula lo fecha el 5 de marzo de 2026 con ISBN 9788410264564, como único formato registrado.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Astral panic (Novela grafica), de Katie Hicks, comparte el terreno de la novela gráfica afín con Relatos de la Paranoia: Relatos de la Paranoia (Robert Crumb). Difieren en la autoría, Katie Hicks frente a Robert Crumb, y en el título, Astral panic frente a paranoia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410264748"
       ]
     }
   ],

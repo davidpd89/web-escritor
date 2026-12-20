@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un volumen breve, de 104 páginas, firmado por Carmen Serrano Coello. Quien espere una novela con trama seguida encontrará en Cambios de estación un libro de otro género.",
+      "texto": "Cambios de estación reúne poesía de Carmen Serrano Coello en 104 páginas publicadas por Editorial Letras Cubanas. Quien busque un poemario breve en castellano tiene aquí esa medida concreta, frente a una antología extensa. La fecha editorial es 2025-03-06.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne sus 104 páginas en un ejemplar manejable para leer a ratos y volver a páginas concretas. Al ser el único formato disponible, no hay opción de lectura en pantalla para esta edición.",
+      "texto": "Editorial Letras Cubanas lo edita en tapa blanda como único formato disponible para Cambios de estación. Son 104 páginas en castellano, con fecha editorial 2025-03-06. No hay una alternativa digital entre los formatos indicados.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Belleza opresiva (Poesía), de Carmen Alcalde Garriga, comparte el terreno poético con un título centrado en la belleza. Calma desinquieta, de Carmen María Berjano Rodríguez, se diferencia ya en el contraste de su título frente a los cambios de estación de Carmen Serrano Coello.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388292125",
+        "isbn-9791388036637"
       ]
     }
   ],

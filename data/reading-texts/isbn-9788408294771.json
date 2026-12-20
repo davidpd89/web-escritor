@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía y aventuras en formato de novela ligera. Quien prefiera cómic dibujado encontrará aquí texto narrativo de Luis Montes en 350 páginas.",
+      "texto": "Luis Montes firma Planeta Manga: Gryphoon (novela ligera) (Universo Planeta Manga), narrativa juvenil de fantasía y aventuras. Quien lee novela ligera dentro de ese universo tiene 350 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, práctica para llevar una novela ligera de 350 páginas en la mochila. Su extensión pide sesiones algo seguidas o marcapáginas, porque no es lectura de una sentada breve. En casa se lee mejor con apoyo para que el lomo no se resienta al avanzar.",
+      "texto": "Planeta Cómic publica Planeta Manga: Gryphoon (novela ligera) (Universo Planeta Manga) en tapa blanda. El volumen suma 350 páginas y no aparece en otro formato.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mundo no es un isekai. Volumen I: El primero en morir no es un héroe: El último en morir no es un héroe, de Kaoru Yu, comparte aire de novela ligera seriada con Planeta Manga: Gryphoon (novela ligera) (Universo Planeta Manga). Uno se presenta como Volumen I; el otro se adscribe al Universo Planeta Manga.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786125042552"
       ]
     }
   ],

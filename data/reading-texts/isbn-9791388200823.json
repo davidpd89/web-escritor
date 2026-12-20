@@ -1,29 +1,47 @@
 {
   "id": "isbn-9791388200823",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al jazz y lectores interesados en la producción musical de Eme Moragues. Quienes prefieran una historia de ficción encontrarán una propuesta perteneciente al ámbito artístico y musical.",
+      "texto": "El jazz centra este Vol. Xxxviii de Eme Moragues, identificado en el título como el tramo V de esa parte. Quien sigue la serie por géneros musicales encuentra aquí la entrega dedicada al jazz, no a un compositor concreto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 69 páginas se presentan en tapa blanda y en castellano. Es una edición de extensión reducida que facilita llevar el volumen fuera de casa o conservarlo junto a otros títulos de la colección.",
+      "texto": "69 páginas en tapa blanda componen esta entrega V sobre el jazz, publicada por El Séptimo Cielo el 2026-10-01. El título lo identifica como Vol. Xxxviii dentro de Obra musical eme moragues, de Eme Moragues. No hay Kindle ni audiolibro entre los formatos disponibles, así que la compra se limita a ese volumen breve en castellano.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "titulo"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical eme moragues: Vol. Xxxviii + el jazz - VI continúa la numeración inmediata tras este V. Frente a Obra musical eme moragues: Vol VIII + Franz Schubert, el contraste está en pasar del jazz a Franz Schubert dentro de la misma serie de Eme Moragues.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388200830",
+        "isbn-9791388200526",
+        "isbn-9791388200458",
+        "isbn-9791388200465",
+        "isbn-9791388200472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb9dac9ad056c7d5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4c1933cde50072cd",
+  "origen": "meta-web"
 }

@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "604 páginas sostienen Ocaso en las columnas de Hércules, de María José Vidal Castillo, dentro del misterio y thriller. Quien busque una lectura de una tarde tendrá aquí un compromiso mucho más largo.",
+      "texto": "604 páginas dan escala de novela extensa a Ocaso en las columnas de Hércules, de María José Vidal Castillo. Samarcanda la sitúa entre misterio, narrativa contemporánea, novela histórica y novela juvenil, con las columnas de Hércules como referencia del título. Es una lectura larga, publicada el 2 de marzo de 2026, para quien acepta ese cruce de registros.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "604 páginas se ofrecen en tapa blanda y Kindle desde Samarcanda. Kindle evita el peso durante una lectura larga de misterio y permite retomarla en el móvil. La tapa blanda interesa a quien prefiere pasar páginas, usar marcapáginas y guardar el ejemplar en la estantería.",
+      "texto": "604 páginas separan la lectura impresa en tapa blanda de la opción Kindle de Ocaso en las columnas de Hércules. Samarcanda publica ambas en castellano según los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cruz de san Isidoro, de Luis Ángel de Pablo, también coloca un referente histórico y religioso en el título. María José Vidal Castillo elige en cambio las columnas de Hércules y un ocaso como eje nominal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387868130"
       ]
     }
   ],

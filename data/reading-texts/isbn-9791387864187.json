@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance que siguen la serie indicada en el título, Hollow Boys 2, en una novela de 512 páginas de Monty Jay. Quien busque una historia breve o ajena al romance encontrará otro perfil en Las verdades que quemamos (Hollow Boys 2) (DARK ROMANCE).",
+      "texto": "Las verdades que quemamos (Hollow Boys 2) (DARK ROMANCE), de Monty Jay, pertenece al romance oscuro para adultos. El título lo identifica como el n.º 2 de Hollow Boys, por lo que resulta relevante para lectores que siguen esta serie y buscan situar la entrega dentro de su continuidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda se tiene el ejemplar físico de sus 512 páginas, más voluminoso para llevar a diario. En Kindle, esa misma extensión se lee en el móvil o en un lector sin cargar el peso del papel.",
+      "texto": "Las verdades que quemamos (Hollow Boys 2) (DARK ROMANCE) se ofrece en tapa blanda y Kindle. La edición impresa de Siren Books tiene 512 páginas en castellano, mientras Kindle constituye la alternativa digital de la obra de Monty Jay.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sangre que anhelamos: parte dos (Hollow Boys 4) (DARK ROMANCE), de Monty Jay, comparte con Las verdades que quemamos (Hollow Boys 2) (DARK ROMANCE) la serie Hollow Boys y su identificación como romance oscuro. Los títulos los identifican como los números 4 y 2, respectivamente; además, La sangre que anhelamos indica expresamente que corresponde a una segunda parte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387864408"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8be679e15d5c2448",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

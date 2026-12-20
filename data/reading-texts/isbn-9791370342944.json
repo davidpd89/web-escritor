@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que busca una propuesta breve centrada en un zorro, mientras que queda lejos de quien prefiere novelas largas o lecturas para adultos. Sus 10 páginas y su edición de cartón de Susaeta Ediciones apuntan a un primer contacto sencillo.",
+      "texto": "Soy un zorro (Brilla en la oscuridad) centra sus 10 páginas de cartón en un zorro y en el efecto de brillo. No recorre varios animales: el protagonista único permite nombrarlo, seguirlo y volver a él en cada página. Encaja con quien busca al zorro en concreto y el juego de oscurecer la habitación.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
         "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El juego gira en torno a la lectura compartida a oscuras gracias al efecto Brilla en la oscuridad de Soy un zorro (Brilla en la oscuridad). Al tratarse de un libro de cartón de 10 páginas, admite pasarlo de mano en mano con facilidad.",
+      "texto": "Mirar al zorro con luz, apagarla y observar cómo brilla la página es la secuencia que propone la colección. Las 10 páginas se pueden repasar en ese orden para comparar el aspecto del zorro en ambas situaciones. Repetir el contraste convierte una lectura breve en un juego de anticipar qué brillará.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura disponible en Tapa dura, respaldada por su edición como libro de cartón de Susaeta Ediciones. Con 10 páginas, resulta práctico para regalar o guardar en una estantería infantil sin depender de pantallas.",
+      "texto": "Soy un zorro (Brilla en la oscuridad) llega en tapa dura como libro de cartón de Susaeta Ediciones, fechado el 2026-04-14. Son 10 páginas en castellano en una única presentación física. No figura en tapa blanda ni en digital, donde el brillo de las páginas del zorro no se reproduciría igual.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "edicion",
-        "autores",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Soy un hámster (Brilla en la oscuridad) comparte colección y efecto luminoso, con un hámster en lugar del zorro. Soy un gato (Brilla en la oscuridad) cambia el protagonista por un gato.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370342951",
+        "isbn-9791370342937"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cb5efd3968449cc8",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

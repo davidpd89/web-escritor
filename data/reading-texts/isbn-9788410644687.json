@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del suspense alrededor de una vida que parece perfecta y resulta ser una mentira. No encaja con quien busque una historia familiar ligera, porque el subtítulo anuncia engaño y tensión desde el principio.",
+      "texto": "Una vida aparentemente perfecta que esconde una mentira constituye el conflicto anunciado en El secreto de la esposa perfecta: Su vida es perfecta. Su vida es una mentira. (SUSPENSE / THRILLER), de Liane Child. La obra pertenece al suspense y relaciona el misterio con el ámbito familiar. Su planteamiento parte de la contradicción entre apariencia y realidad.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 336 páginas se llevan con facilidad y se leen en sesiones largas. En Kindle se lleva entero en el móvil, y el audiolibro permite seguir la trama sin tener el libro delante.",
+      "texto": "Harpercollins ofrece El secreto de la esposa perfecta: Su vida es perfecta. Su vida es una mentira. (SUSPENSE / THRILLER) en tapa blanda, Kindle y audiolibro. La edición impresa tiene 336 páginas en castellano y lleva el ISBN 9788410644687. Kindle permite la lectura digital y el audiolibro ofrece una versión sonora.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El misterio de las hermanas Flowers, de Michelle Collins Anderson, comparte con El secreto de la esposa perfecta: Su vida es perfecta. Su vida es una mentira. (SUSPENSE / THRILLER) la relación entre misterio y vínculos familiares. La diferencia está en el núcleo anunciado: Michelle Collins Anderson sitúa el misterio alrededor de unas hermanas, mientras que Liane Child presenta a una esposa cuya vida aparentemente perfecta esconde una mentira.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410479371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "18d08844ef3f530b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

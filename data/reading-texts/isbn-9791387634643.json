@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791387634643",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes y profesionales interesados en la concepción del espacio escénico. Su enfoque sobre los conceptos fundamentales y el desarrollo creativo responde a intereses formativos, frente a quienes buscan obras dramáticas para leer o representar.",
+      "texto": "Quienes estudian o trabajan la puesta en escena hallan en Espacio escénico: (Terminología, fundamentos y proceso creativo) (Pragmatika) un recorrido técnico por conceptos y fases de creación. Jara Martínez Valderas articula el volumen dentro del cruce entre manuales y formación y arte y diseño.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 180 páginas en castellano. El soporte impreso permite subrayar términos, incorporar anotaciones y consultar conceptos durante el desarrollo de proyectos escénicos.",
+      "texto": "Ediciones Asimetricas,s.l edita este título en castellano con 180 páginas bajo la referencia Tapa blanda · Ediciones Asimetricas,s.l. Tapa blanda es el único formato recogido, sin edición digital asociada.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA), de Marísa García Vergara, David Mesa Cedillo, Antonio Pizza, se aparta del archivo editorial y de la historia de revista para centrarse en la práctica escénica. Frente a Los paisajes del desecho: Reactivación de los lugares del deterioro (POLIÊDRICA), de Israel Alba Ramis, privilegia la terminología de montaje frente a la intervención territorial.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387634728",
+        "isbn-9791387634780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a03dfe2de56878ad",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d3e2330bad25c6e6",
+  "origen": "gemini-web"
 }

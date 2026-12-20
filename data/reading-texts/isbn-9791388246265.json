@@ -1,26 +1,45 @@
 {
   "id": "isbn-9791388246265",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El esplendor del Modernismo catalán encaja con lectores interesados en los movimientos artísticos y el patrimonio cultural catalán. Su temática específica lo aleja de quienes buscan una introducción general al arte o una lectura de ficción.",
+      "texto": "El Modernismo catalán es el movimiento artístico que centra la obra de Hubertus Pöppinghaus. El esplendor del Modernismo catalán responde al interés por conocer esta corriente desde el ámbito del arte y el diseño, con una aproximación dedicada específicamente a su expresión catalana.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 216 páginas y ofrece una encuadernación rígida para conservar el volumen en una biblioteca personal. Es un formato orientado a la consulta en casa, la relectura y el regalo.",
+      "texto": "El esplendor del Modernismo catalán tiene 216 páginas y se publica en tapa dura. Triangle Books edita este volumen de Hubertus Pöppinghaus en castellano, con el ISBN 9791388246265.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprender a empezar comparte con El esplendor del Modernismo catalán su relación con el ámbito del arte y el diseño. Berta Bardí-Milà, Anna Clivillé y Daniel García Escudero plantean desde el título una aproximación al inicio de un proceso, mientras Hubertus Pöppinghaus centra su obra en un movimiento artístico concreto: el Modernismo catalán.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399289121"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fca99a2d40d2a65c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0e0ebc704b8b7078",
+  "origen": "copilot-web"
 }

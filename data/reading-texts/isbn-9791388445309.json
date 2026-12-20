@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano Yo fui madame. Crónicas de una moral distraída, de María del Mar Cano Balsera, publicada por Exlibric. Encaja menos con quien espere novela inventada, porque aparece catalogada en el apartado de biografías y memorias.",
+      "texto": "El testimonio en primera persona de Yo fui madame. Crónicas de una moral distraída encaja con lectores interesados en memorias centradas en entornos marginales o controvertidos. María del Mar Cano Balsera articula el relato desde la experiencia autobiográfica y el contraste moral. Quien busque un análisis estadístico o una biografía coral de terceros no encontrará ese formato aquí.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 318 páginas se llevan con comodidad y permiten subrayar y volver atrás sin peso extra. Al estar disponible en Tapa blanda, es el formato que da acceso directo al ejemplar de Exlibric.",
+      "texto": "Exlibric edita Yo fui madame. Crónicas de una moral distraída en tapa blanda con 318 páginas. El catálogo recoge únicamente esta edición en castellano, sin alternativas en tapa dura, Kindle o audio.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Biografía De Don Santiago De Masarnau..., centrada en la vida documentada de otra figura, Yo fui madame. Crónicas de una moral distraída se apoya en el recuerdo propio de María del Mar Cano Balsera. Con Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 comparte el interés por perfiles fuera de la norma, aunque aquí prima el testimonio unitario frente al retrato múltiple.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387964719",
+        "isbn-9781021238757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "97ff96bcdbd632c4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

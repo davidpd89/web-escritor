@@ -4,29 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luc-ia encaja con lectores interesados en la narrativa contemporánea que prefieren obras de extensión reducida. Sus 120 páginas se ajustan menos a quienes buscan una lectura prolongada durante varias semanas.",
+      "texto": "Obra breve de narrativa contemporánea firmada por Lucía Saldaña Ortega y publicada por Editorial Numancia. Su extensión contenida encaja con quienes prefieren una lectura de corta duración dentro del catálogo en castellano.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Luc-ia, de Lucía Saldaña Ortega, está disponible en una edición en tapa blanda de 120 páginas publicada por Editorial Numancia. Su extensión reducida y su cubierta flexible favorecen el transporte en un bolso o una mochila durante los desplazamientos diarios. Al tratarse de una obra breve de narrativa contemporánea en castellano, permite organizar la lectura durante un fin de semana sin reservar el tiempo que exigiría una novela extensa.",
+      "texto": "Con 120 páginas en tapa blanda, Luc-ia se distribuye como edición impresa única en castellano bajo el ISBN 9791388477539. Editorial Numancia fija su fecha de publicación en 2026-10-31 sin alternativa en tapa dura, audiolibro ni formato electrónico en esta ficha. Quien busque una obra breve de narrativa contemporánea en papel tiene aquí la referencia exacta de la tirada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima a Colegio mayor (Éxitos), de Lucía Taboada por su inscripción en la narrativa actual en español, si bien Luc-ia opta por un volumen más reducido de 120 páginas. A diferencia de Broma, de Lucía Marín, no toma el giro cómico explícito que sugiere ese título.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412837995",
+        "isbn-9788401022661"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "867e1bf0f1598810",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

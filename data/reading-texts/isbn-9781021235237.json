@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las figuras históricas y en las conferencias de época, especialmente en la figura de Toussaint L'Ouverture. Sus 56 páginas recogen una intervención de 1880, por lo que responde a un interés más específico que el de quienes buscan una panorámica histórica extensa.",
+      "texto": "Toussaint L'Ouverture es el centro de una conferencia de Rafael María Labra dada la noche del 8 De Enero De 1880. Con 56 páginas, sirve a quien quiere una pieza breve sobre el Negro Santos De Santo Domingo en el Fomento De Las Artes.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Rafael María Labra centra su exposición histórica en Toussaint L'Ouverture mediante el formato de una conferencia. El texto corresponde a una intervención pronunciada en el Fomento de las Artes el 8 de enero de 1880, circunstancia que sitúa su tratamiento del personaje en el contexto intelectual de aquella época.",
+      "texto": "Santo Domingo y Toussaint L'Ouverture se presentan desde una conferencia, no desde una biografía extensa. El enfoque queda marcado por la ocasión: El Fomento De Las Artes y la fecha 8 De Enero De 1880.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene únicamente 56 páginas, una extensión que permite leer la conferencia en una sesión. Su reducido volumen facilita el transporte y la consulta puntual como parte de una lectura histórica más amplia.",
+      "texto": "56 páginas en tapa blanda recogen la conferencia de Rafael María Labra sobre Toussaint L'Ouverture. Legare Street Press la fecha el 2023-07-18 en castellano y no ofrece otro formato para El Negro Santos De Santo Domingo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biografía De Don Santiago De Masarnau... también retrata a una figura concreta, Santiago De Masarnau, desde Josep Maria Quadrado. Aquí, en cambio, Rafael María Labra habla de Toussaint L'Ouverture en forma de conferencia de 1880.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021238757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7bae918b745a80f0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

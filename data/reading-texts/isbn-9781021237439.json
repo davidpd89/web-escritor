@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer teatro clásico en verso, con un drama en cinco actos como Los Siete Niños De Ecija, de Luís Mejías Y Escassy. No encaja con quien busque una novela ni una obra contemporánea en prosa.",
+      "texto": "Cinco actos y verso definen Los Siete Niños De Ecija: Drama En Cinco Actos Y En Verso... de Luís Mejías Y Escassy. Quien lee teatro rimado y busca a los Siete Niños De Ecija como asunto central tiene aquí esa combinación.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 114 páginas permiten leer la obra completa sin un volumen grueso y tener el texto a mano para la lectura en voz alta.",
+      "texto": "Los Siete Niños De Ecija: Drama En Cinco Actos Y En Verso... de Luís Mejías Y Escassy ocupa 114 páginas en Legare Street Press. La fecha consignada es 2023-07-18 y el ISBN es 9781021237439, en castellano. El formato es Tapa blanda y no aparece tapa dura, Kindle ni audiolibro para esta pieza en cinco actos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Cura de Aldea: Drama en Tres Actos en Verso, de Enrique Pérez Escrich, comparte el drama en verso, pero se cierra en tres actos. Los Siete Niños De Ecija: Drama En Cinco Actos Y En Verso... extiende su estructura a cinco actos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021222329"
       ]
     }
   ],

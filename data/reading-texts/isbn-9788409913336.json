@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes buscan romance histórico en castellano ambientado en el siglo XX bajo el franquismo. Queda lejos de lectores que prefieren ensayo, no ficción o tramas contemporáneas sin componente amoroso.",
+      "texto": "Bajo el franquismo se sitúan los amores prohibidos que anuncia El sexto mandamiento: novela romántica histórica de amores prohibidos bajo el franquismo, de Laura Novelle. Sus 335 páginas combinan romance y ambientación en el siglo XX.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El sexto mandamiento: novela romántica histórica de amores prohibidos bajo el franquismo solo figura en Tapa dura con 335 páginas. Esa encuadernación sostiene bien la estantería y el regalo, aunque no ofrece edición electrónica ni audio.",
+      "texto": "335 páginas reúne el volumen de Laura Novelle en tapa dura. No figuran Kindle ni audiolibro entre los formatos disponibles para esta novela.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antes de ser tuya: Novela romántica histórica en Escocia también une romance y época pasada, pero traslada el escenario a Escocia. Aquí el marco es el franquismo, mientras que Palabra de mohicano, corazón de highlander: Una novela romántica histórica entre la frontera americana y Escocia reparte su acción entre la frontera americana y Escocia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399339819",
+        "isbn-9791399339802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "07b5e201effcdd84",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -1,31 +1,37 @@
 {
   "id": "isbn-9788410544796",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales sanitarios que trabajan en cirugía y quieren mejorar el diagnóstico precoz y la prevención de la fuga de anastomosis. No encaja con un lector general que busca divulgación médica, porque el tema son los marcadores inflamatorios y el programa de mejora.",
+      "texto": "Melody Baeza Murcia concentra en 41 páginas Diagnóstico precoz y prevención de la fuga de anastomosis: de los marcadores inflamatorios al programa de mejora. Orienta a profesionales o estudiantes que buscan una síntesis técnica sobre marcadores inflamatorios y prevención. Su brevedad lo sitúa como texto acotado de consulta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para consultar en el entorno de trabajo. Sus 41 páginas permiten una lectura directa y una consulta rápida del programa de mejora.",
+      "texto": "Monsalvez2007 edita este trabajo en tapa blanda con 41 páginas bajo el sello Monsalvez2007 S.l. Es el único formato disponible en el catálogo para el ISBN 9788410544796, publicado en castellano el 2026-10-07. No se registran ediciones alternativas en Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Fuga de anastomosis en cirugía colorrectal: fundamentos, diagnóstico y manejo, de Melody Baeza Murcia, este libro se centra en el diagnóstico precoz y la prevención desde los marcadores inflamatorios al programa de mejora. Ambos comparten autora y tema, pero este volumen acota su alcance a la detección temprana y la prevención.",
+      "texto": "Frente a Fuga de anastomosis en cirugía colorrectal: fundamentos, diagnóstico y manejo, de Melody Baeza Murcia, este título pone el acento en el recorrido desde los marcadores inflamatorios hasta un programa de mejora. Ambas obras comparten autora y problema clínico, pero difieren en el recorte expositivo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788410544802"
@@ -34,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e76ac12da400fdf5",
-  "origen": "meta-web"
+  "fuente_hash": "8d4a67d0af8e6129",
+  "origen": "gemini-web"
 }

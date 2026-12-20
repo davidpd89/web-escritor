@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca un recorrido panorámico por el periodo desde 1776 hasta la actualidad encuentra en Breve historia del mundo contemporáneo- 2026: Desde 1776 hasta hoy (Ensayo) una síntesis de 312 páginas. Juan Pablo Fusi Aizpurúa plantea un ensayo histórico que encaja con lectores interesados en procesos de largo alcance. No responde a quienes prefieren ficción, microhistorias locales ni tratados especializados sobre un único conflicto.",
+      "texto": "Juan Pablo Fusi Aizpurúa abarca desde 1776 hasta hoy en Breve historia del mundo contemporáneo. Sus 312 páginas y la colección Ensayo lo plantean como síntesis histórica para lectores adultos. El arco contemporáneo completo, no un país concreto, define su alcance.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible solo en tapa blanda, este volumen de Galaxia Gutenberg reúne 312 páginas en un formato manejable para consulta y estudio continuado. La encuadernación flexible facilita llevarlo en mochila o subrayar pasajes durante el repaso. Quien busque edición en tapa dura o lectura digital no lo hallará en este catálogo.",
+      "texto": "Galaxia Gutenberg publica Breve historia del mundo contemporáneo- 2026 solo en tapa blanda, con 312 páginas. Es la edición en castellano de Juan Pablo Fusi Aizpurúa, en Ensayo. No consta Kindle ni tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Armas, gérmenes y acero: Breve historia de la humanidad en los últimos trece mil años, de Jared Diamond, comparte la síntesis histórica amplia. Breve historia del mundo contemporáneo se limita al periodo desde 1776 hasta hoy.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388387692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4c8039a227a9c977",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores curiosos por la ciencia que quieran leer Mas alla hay dragones, de Cristina Amanda Tur, con calma y atención. No encaja con quien busque un manual técnico ni una novela, porque el libro se sitúa en la divulgación científica.",
+      "texto": "Mas alla hay dragones, de Cristina Amanda Tur, pertenece al ámbito de la divulgación científica. Su clasificación editorial lo sitúa en ciencia y sus 372 páginas corresponden a una obra de extensión considerable dentro de esta materia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mas alla hay dragones, de Cristina Amanda Tur, solo se ofrece en tapa blanda, así que la decisión no es entre formatos sino si esa edición conviene para el uso previsto. Sus 372 páginas lo convierten en un volumen de lectura por capítulos, manejable en casa y transportable sin ser un libro de bolsillo. Al estar en castellano y situarse en divulgación científica, esa tapa blanda de Tundra sirve para leerlo con calma y volver a pasajes concretos.",
+      "texto": "Tundra publica Mas alla hay dragones en una edición de tapa blanda de 372 páginas. El volumen de Cristina Amanda Tur está escrito en castellano, lleva el ISBN 9791387759483 y tiene fecha de publicación del 2026-11-01.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bello: Del Big Bang al Homo sapiens: la evolución en busca de la belleza (Fuera de Colección) comparte con Mas alla hay dragones su pertenencia al ámbito de la divulgación científica. Natalia López Moratalla y María Font Arellano delimitan su obra mediante la evolución desde el Big Bang hasta el Homo sapiens y la búsqueda de la belleza, mientras que Cristina Amanda Tur presenta su trabajo bajo el título Mas alla hay dragones.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "categorias",
-        "idioma",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432172731"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "157352011d09e6fd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

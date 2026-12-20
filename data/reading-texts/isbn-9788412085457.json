@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Éxodo y otros poemas encaja con quien busca Poesía de Jaime D. Parra en 134 páginas y tapa blanda. Quien no quiera poemario breve ni una lectura de 134 páginas en castellano tendrá menos encaje.",
+      "texto": "Jaime D. Parra firma Éxodo y otros poemas, un poemario en castellano publicado por In-verso Ediciones de Poesía el 2021-10-18. El título anuncia un poema central, Éxodo, acompañado de otros poemas, sin una trama continua. Sus 134 páginas permiten leerlo por piezas sueltas y volver a un poema concreto sin seguir un argumento.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 134 páginas que hacen cómodo leer Éxodo y otros poemas por poemas sueltos y llevarlo en la mano. Al ser la única opción de los formatos disponibles, centra la lectura en papel de In-verso Ediciones de Poesía.",
+      "texto": "In-verso Ediciones de Poesía publica Éxodo y otros poemas en tapa blanda con 134 páginas. No consta otra encuadernación en esta ficha, así que la elección se reduce a ese volumen impreso.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cúmulos de plutonio, de Felipe Sérvulo, comparte con Éxodo y otros poemas el formato de poemario breve firmado por un solo autor. Asuntos del cielo, de Miguel Hernández, cambia el foco hacia un autor clásico frente a Jaime D. Parra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412680058",
+        "isbn-9788412680003"
       ]
     }
   ],

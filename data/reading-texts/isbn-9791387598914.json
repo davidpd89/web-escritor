@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los 50 argumentos políticos anunciados en La ultraderecha contra la verdad: 50 argumentos políticos para vencer el odio (GROU), de Adriana Hest, sitúan el libro en el debate sobre la ultraderecha y el discurso político. Sus 224 páginas responden a un interés por la argumentación y la actualidad política, no a la búsqueda de una novela o de una narración de ficción.",
+      "texto": "Adriana Hest reúne 50 argumentos políticos para vencer el odio en La ultraderecha contra la verdad: 50 argumentos políticos para vencer el odio (GROU). Es un libro de intervención política argumentativa, no una crónica histórica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Montena publica La ultraderecha contra la verdad: 50 argumentos políticos para vencer el odio (GROU) en tapa blanda, con 224 páginas. El volumen físico permite consultar los argumentos, volver a pasajes concretos y conservarlos como referencia para la lectura o el debate. Es una edición en castellano publicada por Adriana Hest.",
+      "texto": "224 páginas en rústica reúnen los 50 argumentos políticos de Adriana Hest en la colección GROU de Montena. La referencia 9791387598914, en castellano y fechada el 2026-02-05, no cuenta con Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "isbn13",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra todo esto: Un manifiesto rebelde (Hispánica), de Manuel Rivas, comparte el gesto de réplica, pero se formula como manifiesto. Ensimismados (GROU), de Denisa Praje (Psidenisa), comparte colección GROU con un título centrado en el ensimismamiento.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420431857",
+        "isbn-9791388222894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "994c4d9d0fef56a7",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

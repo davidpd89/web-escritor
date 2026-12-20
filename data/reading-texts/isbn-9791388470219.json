@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gabelith: La grieta del equilibrio encaja con lectores interesados en la narrativa fantástica de extensión media. Sus 302 páginas permiten dedicar varias sesiones a la obra, frente a quienes buscan una lectura breve o prefieren textos de carácter informativo.",
+      "texto": "P. Germa firma Gabelith: La grieta del equilibrio, con 302 páginas y clasificación de fantasía. El nombre Gabelith y esa grieta del equilibrio son las referencias concretas que da el título.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite alternar la lectura doméstica de Gabelith: La grieta del equilibrio con los desplazamientos habituales. Sus 302 páginas ofrecen una extensión apropiada para repartir la lectura en varias jornadas y utilizar un marcapáginas entre sesiones.",
+      "texto": "Editorial Autografía lo saca en tapa blanda, único formato disponible. La edición en castellano alcanza 302 páginas.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cantar de los nibelungos: El gran poema épico de la literatura germánica medieval (Clásicos) se presenta como poema épico medieval. Gabelith: La grieta del equilibrio, de P. Germa, no anuncia época ni forma poética en el título y se clasifica en fantasía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387833879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2cef0eec9023428e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

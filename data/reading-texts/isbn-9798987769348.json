@@ -4,22 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que busca un libro muy breve, Antaño, de Kenneth Bourne, con 28 páginas. No encaja con quien espera una novela infantil larga o un álbum de muchas páginas.",
+      "texto": "Kenneth Bourne firma Antaño como libro infantil de 28 páginas en castellano. Bourne Anew lo publicó el 2025-08-15, con una extensión pensada para lectura compartida o primeros pasos lectores. El título de una sola palabra no anuncia saga ni colección.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace de Antaño un ejemplar de solo 28 páginas, ligero para manos infantiles, para llevar en una mochila o para leer en voz alta en casa. Al no constar tapa dura, conviene tener en cuenta que resistirá peor el uso diario repetido que un álbum reforzado. Tampoco consta formato digital, así que la compra es para quien quiere el libro físico y breve, no para leerlo en pantalla.",
+      "texto": "28 páginas en tapa blanda forman la única presentación de Antaño en Bourne Anew. Su ISBN es 9798987769348 y la fecha registrada, 2025-08-15. Tapa dura y formato digital quedan fuera de los disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciar y el miedo a la oscuridad: Un cuento de Hormitrópolis nombra un temor concreto y un mundo propio. Antaño, de Kenneth Bourne, se presenta con un título de una palabra y 28 páginas infantiles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409876440"
       ]
     }
   ],

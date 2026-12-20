@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca fantasía y aventuras en un volumen extenso, con 688 páginas de Javier Imaz Fandos. Quien prefiera una lectura breve o alejada de la fantasía tendrá aquí una propuesta larga y de género, también vinculada a relatos.",
+      "texto": "Javier Imaz Fandos firma Lágrimas Errantes, entre fantasía, aventuras y relatos, con 688 páginas. Esa paginación lo convierte en una lectura larga dentro de la fantasía, no en una novela breve de aventuras.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Lágrimas Errantes es un tomo de 688 páginas de Universo de Letras, pensado para leerlo apoyado en casa y volver a pasajes de fantasía, aventuras y relatos marcando páginas. En Kindle, ese mismo volumen de Javier Imaz Fandos se lee en el móvil o en el lector electrónico sin cargar el grosor del papel en la mochila. Para regalar o guardar en estantería pesa más la presencia del papel; para avanzar a ratos fuera de casa pesa más la portabilidad.",
+      "texto": "Universo de Letras ofrece Lágrimas Errantes, de Javier Imaz Fandos, en tapa blanda o Kindle, con fecha editorial 2026-03-24. El impreso en castellano alcanza 688 páginas, una paginación muy alta para fantasía y aventuras. Frente a ese volumen, Kindle es la otra opción recogida; el audiolibro no figura.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De promesas y mentiras: Runas de los antiguos, de Mila L. Alzérreca, anuncia runas en el subtítulo. Lágrimas Errantes, de Javier Imaz Fandos, no lleva subtítulo que concrete su mundo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388243189"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d8198c637f4f739",
+  "fuente_hash": "e2e0ba2ba0f6e865",
   "origen": "meta-web"
 }

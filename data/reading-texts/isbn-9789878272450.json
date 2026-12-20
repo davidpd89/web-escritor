@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Máquina y soberanía, de Yuk Hui, encaja con lectores adultos interesados en la filosofía y en las relaciones conceptuales entre tecnología y poder. Sus 456 páginas apuntan a una lectura de estudio o reflexión, más que a quien busca una introducción breve o una narración de ficción.",
+      "texto": "456 páginas de Yuk Hui en Caja Negra colocan Máquina y soberanía en el ensayo filosófico extenso, no en una intervención breve. La editorial lo incluye en Ensayo y Filosofía, y el título une dos asuntos, máquina y soberanía, que hay que seguir a lo largo de todo el volumen. Su publicación editorial es el 1 de febrero de 2026, en castellano.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
+        "editorial",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 456 páginas de Máquina y soberanía se presentan en tapa blanda, publicada por Caja Negra en castellano. Es una opción física para leer con el libro abierto, consultar pasajes y volver sobre ellos durante el estudio. El volumen permite conservar en papel una obra de extensión considerable.",
+      "texto": "Caja Negra publica Máquina y soberanía en tapa blanda, con 456 páginas. No consta otro formato entre los disponibles, así que la elección se reduce a esa edición impresa en castellano.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cancel·lar l'humà: Hem de deixar de ser humans per ser lliures? Estem condemnats a ser màquines?: 5 plantea también la relación entre humano y máquina. Máquina y soberanía desplaza el foco hacia la soberanía, mientras aquel título pregunta por dejar de ser humanos para ser libres.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399136265"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a4ae919d0ef4ccfc",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788433039590",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y lectores adultos interesados en la técnica de la caja de arena en la adolescencia. No encaja con quien busca lectura general sobre adolescentes sin enfoque psicológico o formativo.",
+      "texto": "La técnica de la caja de arena en la adolescencia es el eje de El lenguaje silencioso, de José Luis Gonzalo Marrodán e Iván Rodríguez Ibarra. Sus 248 páginas pertenecen a psicología y formación, con la adolescencia como ámbito de trabajo.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Desclée de Brouwer, con 248 páginas, sin tapa dura ni digital entre los formatos disponibles. Para un libro sobre la técnica de la caja de arena en la adolescencia, ese formato facilita subrayar, poner notas y llevarlo a sesiones o clases. A cambio, aguantará peor el uso intensivo continuado que una edición rígida.",
+      "texto": "El lenguaje silencioso: La técnica de la caja de arena en la adolescencia: 0 (AMAE), de José Luis Gonzalo Marrodán e Iván Rodríguez Ibarra, está en tapa blanda de Desclée de Brouwer. Son 248 páginas en castellano, publicadas el 2025-07-14, sin otro formato disponible.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La confianza en psicoterapia: 282 (Biblioteca de Psicología), de John G. Allen, aborda la relación terapéutica desde otro concepto central. Manual práctico de escritura expresiva para profesionales: 293 (Biblioteca de Psicología), de Lucía Etxebarria de Asteinza, cambia la caja de arena por la escritura expresiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433032775",
+        "isbn-9788433039644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed9345049c9ab6a9",
+  "fuente_hash": "6cfa4bd79f0836c6",
   "origen": "meta-web"
 }

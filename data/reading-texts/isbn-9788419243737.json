@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Leonora Christina Ulfeldt y la Torre Azul centran un libro de biografías y memorias de 236 páginas. Quien busque una novela contemporánea o una lectura infantil quedará fuera de este relato.",
+      "texto": "Leonora Christina Ulfeldt firma Entre los muros de la Torre Azul, dentro de Otros Mares. El título lo identifica como el n.º 19 y el encierro entre muros marca el relato biográfico.",
       "evidencias": [
         "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre los muros de la Torre Azul: 19 (Otros Mares), de Leonora Christina Ulfeldt, tiene 236 páginas y consta en tapa blanda de Tres Hermanas. Es un volumen manejable para leer en papel durante varias sesiones y conservar en estantería sin gran peso. Kindle y audiolibro no aparecen entre los formatos disponibles.",
+      "texto": "Entre los muros de la Torre Azul: 19 (Otros Mares), de Leonora Christina Ulfeldt, se edita en Tres Hermanas solo en tapa blanda. El libro tiene 236 páginas en castellano y fecha de publicación 2026-02-25, sin Kindle entre los disponibles.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi madre en el espejo: 77 (Tierras de la Nieve Roja), de Laura Freixas, pone el foco en la madre frente a los muros de la Torre Azul. Siete hermanas: María Antonieta y el legado de los Habsburgo (Historia) también trata una figura histórica femenina, pero desde María Antonieta y los Habsburgo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419243775",
+        "isbn-9788430625963"
       ]
     }
   ],

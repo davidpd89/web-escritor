@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Fidel Castro y la Revolución y en el ensayo histórico sobre poder y política. No encaja con quien busque una novela o una biografía novelada, porque se presenta como ensayo de 89 páginas.",
+      "texto": "Fidel Castro y la Revolución, de Alberto Prieto, examina una figura política concreta y su relación con un proceso revolucionario. El título sitúa a Fidel Castro como referencia central, mientras que su clasificación histórica y política orienta la lectura hacia el estudio de ese contexto. La obra tiene 89 páginas.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, el formato de su edición de Seven Stories Press en castellano. Sus 89 páginas lo sitúan como un ensayo breve de historia, poder y política, fácil de llevar y de terminar en pocas sesiones. Quien prefiera un volumen más resistente o la lectura en pantalla no tiene aquí otra opción en este catálogo, porque no hay tapa dura, Kindle ni audiolibro.",
+      "texto": "Fidel Castro y la Revolución se presenta en una edición de 89 páginas en tapa blanda. Seven Stories Press publica el trabajo de Alberto Prieto en castellano, con fecha editorial de mayo de 2026. El volumen impreso está dedicado a Fidel Castro y su relación con la Revolución.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Declaraciones de La Habana, de Fidel Castro, comparte con Fidel Castro y la Revolución el interés por la figura de Fidel Castro y su contexto político. La diferencia principal está en la autoría y el enfoque anunciado: Declaraciones de La Habana reúne declaraciones atribuidas a Fidel Castro, mientras que Alberto Prieto presenta un estudio sobre su relación con la Revolución.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781925019582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5406ed0fed09b8b1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

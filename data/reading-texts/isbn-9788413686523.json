@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788413686523",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la espiritualidad católica y en la reflexión sobre las contradicciones de la vida cotidiana. Su planteamiento se distancia de los manuales de desarrollo personal que ofrecen respuestas categóricas ante problemas complejos.",
+      "texto": "El et-et católico, mantener unidos los opuestos, es el punto de partida de Fabio Rosini. Su reflexión se dirige a quien tiende a absolutizar o trivializar lo complejo, según plantea el subtítulo.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Paradojas, desapego, sana autoironía, santa pereza y sana superficialidad aparecen como vías para decir «Mejor, no» en Fabio Rosini. Los contrapone a atajos lógicos, simplistas y primarios, desde el et-et católico de mantener unidos los opuestos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 256 páginas dedicadas a la reflexión religiosa. El soporte físico permite marcar pasajes, incorporar anotaciones manuscritas y regresar a las paradojas planteadas durante distintas sesiones de lectura.",
+      "texto": "Ediciones Palabra publica 256 páginas en tapa blanda como único formato, sin Kindle ni audiolibro. Mejor que no, de Fabio Rosini, queda como volumen impreso en castellano, publicado el 2026-11-05, sobre la complejidad y el arte del et-et.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y perspectiva religiosa con De Pascua en Pascua, centrado en interpretar las palabras y acciones de Jesús. Fabio Rosini dedica aquí su atención a las contradicciones humanas y a la búsqueda de respuestas que eviten reducir la realidad a posiciones extremas.",
+      "texto": "De Pascua en Pascua, también de Fabio Rosini, pregunta por palabras, gestos y silencios de Jesús. Mejor que no: El desafío de la complejidad y el arte del et-et...para salvarse de las absolutizaciones y de las banalizaciones se centra en el et-et y las paradojas.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -34,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63621787183f87f5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b22c40b846d9c6d5",
+  "origen": "meta-web"
 }

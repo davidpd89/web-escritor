@@ -4,25 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer las memorias de Cristina Llanos, publicadas por La Esfera de los Libros. No encaja con quien busca una novela, porque el libro se presenta como memorias.",
+      "texto": "Cristina Llanos firma unas memorias cuyo título anuncia una noche en la que ya nadie pudo salvarla. Quien busca un relato personal en primera persona, marcado como MEMORIAS, encuentra aquí esa voz.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, en castellano y en edición de La Esfera de los Libros, con publicación el 2026-09-02. Sus 448 páginas recogen las memorias de Cristina Llanos en un volumen consistente, más resistente al uso repetido y a la consulta. La tapa dura lo hace más adecuado para conservarlo en la estantería y para regalarlo que una edición de bolsillo.",
+      "texto": "La Esfera de los Libros edita 448 páginas en tapa dura. Es el único formato disponible para estas memorias de Cristina Llanos.",
       "evidencias": [
-        "formatos_disponibles",
-        "idioma",
+        "autores",
         "editorial",
-        "fecha_publicacion",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una historia de teatro y resistencia (Biografías y memorias), de Cristina Rota, comparte nombre de pila de la autora y marco biográfico, pero se ancla en el teatro. La noche cayó y ya nadie pudo salvarme (MEMORIAS) se anuncia desde una experiencia nocturna y extrema.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425372261"
       ]
     }
   ],

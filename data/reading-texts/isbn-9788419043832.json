@@ -4,34 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan recetas clásicas para cocinar en casa con ingredientes de temporada y técnicas sencillas. Su enfoque es culinario y práctico, por lo que encaja menos con lectores interesados en estudios históricos de gastronomía o nutrición teórica.",
+      "texto": "Thomas Straker reúne recetas clásicas y fáciles para cocinar en casa con productos de temporada. Quien cocina en casa y busca técnicas sencillas tiene ese programa en el subtítulo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Reúne recetas clásicas y fáciles del chef Thomas Straker, orientadas a preparar platos en casa con productos de temporada. Sus 288 páginas ofrecen contenido culinario centrado en la elaboración de comidas y el uso de técnicas sencillas.",
+      "texto": "Recetas clásicas y fáciles, productos de temporada y técnicas sencillas forman el contenido anunciado. GASTRONOMIA es la colección de Cinco Tintas que lo incluye.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Cinco Tintas se presenta en tapa dura y reúne 288 páginas de recetas. Este formato permite conservar el volumen como libro de consulta en la cocina y volver a las preparaciones cuando cambian los productos de temporada.",
+      "texto": "Cinco Tintas lo edita en tapa dura con 288 páginas. Es el único formato disponible.",
       "evidencias": [
         "editorial",
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pasta, pronto: Recetas rápidas y sencillas de Pasta Man: Recetas rápidas y sencillas para cocinar una y otra vez (GASTRONOMIA), de Mateo Zielonka, se limita a la pasta. Thomas Straker abarca recetas clásicas con productos de temporada.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419043818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8c7b207a17118727",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

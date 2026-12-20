@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788412491227",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arquitectura y en cómo el diseño se adapta a entornos rurales y urbanos. Quien busque una novela o una lectura de ocio sin relación con el diseño encontrará aquí un enfoque distinto, centrado en el contexto del proyecto.",
+      "texto": "The Plan aplica el diseño contextual a entornos rurales y urbanos en Arquitectura viva. Arte y diseño enmarca esa comparación entre lo rural y lo urbano en 240 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, en una edición de 240 páginas de Promopress. Ese formato facilita consultar el libro sobre una mesa y conservarlo en una estantería de trabajo o de estudio.",
+      "texto": "Promopress publica Arquitectura viva únicamente en tapa dura, sin Kindle entre los formatos disponibles. La referencia de The Plan tiene fecha editorial de 2026-04-09. El volumen en castellano alcanza 240 páginas dedicadas al diseño contextual rural y urbano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Promotoras de arquitectura. Mujeres, poder y paisajes urbanos: 1 (Estudios Críticos de Patrimonio), de Verónica Benedet, pone a las mujeres y el poder en el centro frente al diseño contextual de The Plan. ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA) se organiza alrededor de un nombre y una revista concretos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413197449",
+        "isbn-9791387634728"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca64575a0a8a3cb6",
+  "fuente_hash": "865cb2e610019872",
   "origen": "meta-web"
 }

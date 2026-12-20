@@ -4,26 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer la biografía del astrónomo español Don José Joaquín De Ferrer Y Cafranga, escrita por Antonio Alcalá Galiano. No encaja con quien busque una biografía extensa, porque consta de 58 páginas y se lee en una sola sesión.",
+      "texto": "Don José Joaquín De Ferrer Y Cafranga, astrónomo español, es el biografiado por Antonio Alcalá Galiano. Quien busca una biografía breve de un astrónomo tiene aquí ese perfil concreto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aquí la tapa blanda de Legare Street Press, en castellano y con fecha de publicación 2023-07-18, es la única presentación. Con 58 páginas, la biografía de Antonio Alcalá Galiano sobre Don José Joaquín De Ferrer Y Cafranga se lee de una vez y se consulta como un texto breve de referencia. El papel resulta práctico para localizar un dato concreto sin buscar entre archivos digitales.",
+      "texto": "58 páginas suma Biografía Del Astrónomo Español Don José Joaquín De Ferrer Y Cafranga... en tapa blanda. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
         "numero_paginas",
-        "autores",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Caudillo De Morella... gira en torno a un caudillo vinculado a Morella, no a un astrónomo. Biografía Del Astrónomo Español Don José Joaquín De Ferrer Y Cafranga... se centra en Don José Joaquín De Ferrer Y Cafranga.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021294241"
       ]
     }
   ],

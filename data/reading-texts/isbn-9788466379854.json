@@ -4,20 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciudad Victoria, de Salman Rushdie, encaja con quien busca fantasía con aventuras y fondo de narrativa contemporánea. Quien prefiera una fantasía de mundo cerrado y sin referencias al presente puede encontrar aquí otro tipo de relato.",
+      "texto": "Salman Rushdie firma Ciudad Victoria para lectores adultos de fantasía con aventuras y narrativa contemporánea. Penguin Bolsillo lo incluye en Contemporánea | Narrativa, con 368 páginas. Salió en castellano el 16 de abril de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en edición de bolsillo, un formato cómodo para llevar una novela de 368 páginas. Esa extensión permite leerla en varias sesiones sin que el ejemplar resulte pesado.",
+      "texto": "Penguin Bolsillo lo publica en libro de bolsillo, recogido como tapa blanda y sin Kindle en la lista. Ciudad Victoria (Contemporánea | Narrativa), de Salman Rushdie, suma 368 páginas. Es la edición en castellano del 16 de abril de 2026.",
       "evidencias": [
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El caballero de los Siete Reinos (Canción de Hielo y Fuego) (Best Seller | Ficción) comparte el terreno de la fantasía con Ciudad Victoria. Salman Rushdie aparece en Contemporánea | Narrativa, mientras aquel título se vincula a Canción de Hielo y Fuego.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466392679"
       ]
     }
   ],

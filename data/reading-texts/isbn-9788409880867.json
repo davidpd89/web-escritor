@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras interesados en motivos relacionados con la transmutación y los elementos quiméricos. Su planteamiento temático se aleja de quienes prefieren una narrativa estrictamente realista, sin componentes fantásticos.",
+      "texto": "La transmutación y una obra denominada El libro de la tinta dividida constituyen las referencias centrales de Los protocolos quiméricos de transmutación y El libro de la tinta dividida., de Shaharee Vyaas. La obra pertenece a la fantasía y también se vincula editorialmente con las aventuras y la narrativa contemporánea.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 254 páginas, una extensión que permite llevar el volumen físico durante desplazamientos y utilizar marcadores para retomar la lectura. Kindle ofrece una alternativa digital con tamaño de letra ajustable para leer desde el móvil o un lector electrónico.",
+      "texto": "Los protocolos quiméricos de transmutación y El libro de la tinta dividida. cuenta con tapa blanda y Kindle. La edición impresa de Jan Bostoen tiene 254 páginas en castellano y está identificada con el ISBN 9788409880867; Kindle ofrece la alternativa digital de la obra de Shaharee Vyaas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Venganza de Tinta: Saga Mundo de Tinta 4: 19, de Cornelia Funke, comparte con Los protocolos quiméricos de transmutación y El libro de la tinta dividida. el uso de la tinta como elemento destacado en una obra fantástica. Cornelia Funke presenta una historia de venganza identificada con Mundo de Tinta, mientras que Shaharee Vyaas relaciona la tinta dividida con protocolos de transmutación quimérica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387688400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3d1466a650f1a7c7",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

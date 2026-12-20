@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amor contra las cuerdas, de Carlos Azorín, es romance en 376 páginas, una extensión que pide varias sesiones y no una tarde suelta. La expresión del título sugiere un amor en apuros, así que el conflicto sentimental está anunciado desde la cubierta. Quien evite las historias románticas o busque algo breve no encaja con esta propuesta.",
+      "texto": "Amor contra las cuerdas es una novela romántica de Carlos Azorín cuyo título relaciona el amor con una situación de dificultad o presión. Su planteamiento resulta afín a quienes buscan ficción sentimental en la que la adversidad forma parte de la referencia principal de la obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "376 páginas en tapa blanda de Suma de Letras se llevan bien para leer a diario sin el peso de una cubierta rígida. En Kindle, Amor contra las cuerdas cabe entero en el móvil y se retoma en cualquier trayecto. Papel para quien lee en casa; pantalla para quien aprovecha huecos cortos.",
+      "texto": "Amor contra las cuerdas ofrece tapa blanda y Kindle. La edición impresa de Suma de Letras tiene 376 páginas en castellano y está fechada el 18 de junio de 2026. Kindle constituye la alternativa digital de esta novela de Carlos Azorín.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor en la adversidad (ELA) comparte con Amor contra las cuerdas la relación entre sentimientos amorosos y situaciones difíciles. Xabier Agiart incorpora ELA a su título, mientras Carlos Azorín utiliza la expresión contra las cuerdas para presentar el conflicto sentimental. La primera identifica una circunstancia concreta y la segunda plantea una situación de presión sin delimitarla del mismo modo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388241079"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e64e134043fab161",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sombra de la noche, de Deborah Harkness, combina fantasía y romance en una novela de 672 páginas. Se ajusta a lectores que buscan elementos fantásticos junto a una dimensión sentimental y prefieren historias extensas. No responde a quien quiere una novela realista sin componentes fantásticos o una lectura breve.",
+      "texto": "La sombra de la noche, de Deborah Harkness, llega en Umbriel con 672 páginas. Esa cifra marca una novela extensa para quien sigue a Deborah Harkness por el título nocturno. La edición en castellano consta con fecha editorial de 2026-09-01.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 672 páginas de La sombra de la noche se publican en tapa blanda bajo el sello Umbriel. Es una edición física de extensión considerable, pensada para leer en papel y conservar en una estantería. Su encuadernación flexible evita la rigidez de una tapa dura, aunque el volumen sigue siendo largo por su número de páginas.",
+      "texto": "672 páginas en tapa blanda de Umbriel componen La sombra de la noche, de Deborah Harkness. No hay Kindle ni audiolibro entre los formatos disponibles, así que el volumen se lee en ese impreso en castellano. Su publicación editorial es 2026-09-01.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "editorial",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Príncipe de la noche / The Night Prince (El Rey De Los Lobos) también usa la noche, ligada a un príncipe. La sombra de la noche, de Deborah Harkness, pone el acento en la sombra, no en un príncipe.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073880435"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "362cc846a7a7990d",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

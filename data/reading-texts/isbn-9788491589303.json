@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Volando van: Relatos de aves viajeras (Guías Singulares) encaja con lectores interesados en las aves, sus desplazamientos y la divulgación sobre la naturaleza. Se aleja de los intereses de quienes buscan ficción de aventuras o historias protagonizadas por personajes imaginarios.",
+      "texto": "Aves viajeras protagonizan los relatos de Antonio Juan Sandoval Rey y Carlos de Hita Moreno. Guías Singulares enmarca esa mirada sobre sus desplazamientos. Ciencia es el terreno de sus 264 páginas de relatos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 264 páginas en un ejemplar físico para leer en casa o llevar durante las salidas al campo. La edición Kindle facilita la lectura desde dispositivos electrónicos sin transportar el volumen impreso.",
+      "texto": "Anaya Touring ofrece Volando van en 264 páginas en tapa blanda. La versión Kindle también está registrada en castellano. Antonio Juan Sandoval Rey y Carlos de Hita Moreno quedan en impreso o Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El drama de los insectos. Crónicas de los bichos de seis patas, de Jose Carlos Otero, ambos ponen animales en el título. Aquí son aves viajeras en relatos; allí, insectos de seis patas en crónicas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387759438"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c5ef8609d4d4706d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

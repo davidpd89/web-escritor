@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y de temática de religión y espiritualidad que buscan Doña Gracia: La mujer que le recordó el camino a su pueblo, de Aaron Nommaz. No encaja con quien busca biografía documental estricta, porque la editorial lo incluye en biografías y memorias, novela histórica y religión y espiritualidad pero como novela.",
+      "texto": "Doña Gracia protagoniza la novela histórica de Aaron Nommaz, subtitulada La mujer que le recordó el camino a su pueblo. El conflicto une a esa mujer con su pueblo y con el camino que les recordó. Magen Publishers la incluye también en biografías y memorias y en religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 313 páginas ofrecen una lectura manejable para llevar y subrayar. En Kindle, el mismo texto de Doña Gracia: La mujer que le recordó el camino a su pueblo se lleva entero en el móvil y permite buscar nombres y pasajes.",
+      "texto": "Magen Publishers ofrece Doña Gracia: La mujer que le recordó el camino a su pueblo en tapa blanda y en Kindle. Aaron Nommaz firma una edición impresa de 313 páginas en castellano. No hay audiolibro entre los formatos de esta novela histórica.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pronunciaré sus nombres / I Will Say Their Names pone el acento en nombrar a varias personas. Doña Gracia: La mujer que le recordó el camino a su pueblo concentra el relato en una mujer y en su pueblo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073852128"
       ]
     }
   ],

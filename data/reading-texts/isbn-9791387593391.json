@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan cómic de fantasía con un caballero como protagonista. Al ser el vol.01, permite empezar la serie desde el principio sin haber leído entregas anteriores.",
+      "texto": "El título identifica Old knight, new post: la nueva espada de la reina vol.01 como el volumen 01 de una obra de fantasía juvenil. Akemi Mikoto, Han2go Hisago y AMAZAKE-NO firman este cómic, cuyo título introduce la figura de un caballero y una nueva espada vinculada a la reina. Su planteamiento corresponde a lectores juveniles interesados en la fantasía gráfica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en formato bunko de Ediciones Babylon, con 190 páginas. Ese formato manejable sirve para la lectura en casa o fuera y para iniciar la colección sin ocupar mucho espacio.",
+      "texto": "Old knight, new post: la nueva espada de la reina vol.01 se publica en tapa blanda con presentación bunko y 190 páginas. Ediciones Babylon edita este cómic de Akemi Mikoto, Han2go Hisago y AMAZAKE-NO en castellano. El volumen lleva el ISBN 9791387593391.",
       "evidencias": [
+        "titulo",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acero de sol y luna, vol. 10, de Daruma Matsuura, comparte con Old knight, new post: la nueva espada de la reina vol.01 la presentación de una narración mediante volúmenes identificados numéricamente. El título de Daruma Matsuura señala el volumen 10 y utiliza el acero como referencia, mientras el de Akemi Mikoto, Han2go Hisago y AMAZAKE-NO identifica el volumen 01 y sitúa una espada vinculada a la reina en su planteamiento fantástico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388495052"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4d85968ccf2eb878",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

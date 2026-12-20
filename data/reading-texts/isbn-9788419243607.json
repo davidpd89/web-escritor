@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque narrativa contemporánea de Elsa Veiga en una extensión media: La certeza de tu bondad: 70 (Tierras de la Nieve Roja) tiene 330 páginas. La edición de Tres Hermanas de 2025-05-16 no es una lectura de una sentada breve. No es para quien quiera muy pocas páginas o un género distinto.",
+      "texto": "Elsa Veiga firma La certeza de tu bondad, donde el título lo identifica como el n.º 70 de Tierras de la Nieve Roja. Quien sigue esa colección de narrativa contemporánea tiene aquí un volumen de 330 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La certeza de tu bondad: 70 (Tierras de la Nieve Roja), de Elsa Veiga, consta solo en tapa blanda de Tres Hermanas, que reúne sus 330 páginas en papel para leer en casa o llevar fuera con un grosor medio. Es la única opción de esta edición, pensada para lectura física continuada. Quien lea en pantalla o escuche audiolibros no tiene Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "330 páginas suma La certeza de tu bondad: 70 (Tierras de la Nieve Roja), de Elsa Veiga, en tapa blanda de Tres Hermanas. La fecha en castellano es 2025-05-16. Es un tomo más extenso que otros de Tierras de la Nieve Roja y el formato recogido es ese impreso.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
+        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los ojos de la diosa: 72 (Tierras de la Nieve Roja), de Pilar Tena, comparte colección con La certeza de tu bondad: 70 (Tierras de la Nieve Roja). Difieren en autora y número, Elsa Veiga en el 70 frente a Pilar Tena en el 72.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419243676"
       ]
     }
   ],

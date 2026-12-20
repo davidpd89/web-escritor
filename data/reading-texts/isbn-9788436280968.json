@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de grado que necesitan un manual de paleografía y diplática de 750 páginas de Tomás Marín Martínez. Quien busque una introducción breve a la historia encontrará aquí un volumen mucho más extenso y especializado.",
+      "texto": "Tomás Marín Martínez firma un texto de GRADO sobre paleografía y diplática, pensado para estudiar escritura y documentos antiguos. Sus 750 páginas marcan un manual de consulta amplia, no una introducción breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 750 páginas, por lo que resulta más adecuado para consulta en mesa que para llevarlo a diario. El papel facilita volver a apartados concretos durante el estudio.",
+      "texto": "750 páginas componen Paleografía y diplática (GRADO), de Tomás Marín Martínez, en la edición en tapa blanda de Uned fechada el 2025-07-01. El manual en castellano no suma Kindle ni audiolibro a los formatos disponibles, así que su uso pasa por ese único tomo.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contenidos y líneas de investigación en archivos eclesiásticos: El ejemplo de los archivos de los Seminarios se acerca por el trabajo con fondos documentales. La diferencia está en el foco: ese título mira archivos de seminarios, mientras Paleografía y diplática (GRADO) se organiza como manual de grado sobre esas dos disciplinas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9783659068898"
       ]
     }
   ],

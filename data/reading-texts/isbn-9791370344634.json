@@ -4,52 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil atraído por los insectos y las propuestas manipulativas de ocio. No encaja con quien busque una lectura larga o una obra literaria convencional, ya que se trata de un volumen de 12 páginas firmado por Equipo Susaeta.",
+      "texto": "Insectos se dirige a público infantil que construye además de mirar un libro de cartón. Equipo Susaeta lo incluye en Construye en 3D, colección que marca el tipo de actividad. Las 12 páginas mantienen breve la parte de libro.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Funciona como un material de montaje tridimensional en torno a los insectos, pensado para manipular sus 12 páginas de cartón. La edición de Susaeta Ediciones en castellano combina el soporte físico del libro con una dinámica constructiva.",
+      "texto": "Construye en 3D convierte Insectos en una actividad de montaje además de un libro de cartón de 12 páginas. Equipo Susaeta firma la propuesta para Susaeta Ediciones. El tema construido son los insectos que dan título al volumen.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura y con estructura de libro de cartón, sus 12 páginas resisten mejor la manipulación repetida en casa o como regalo infantil. No ofrece edición digital ni audiolibro, algo coherente con su componente constructivo en 3D.",
+      "texto": "12 páginas en libro de cartón, registradas como tapa dura, componen la edición de Susaeta Ediciones. Equipo Susaeta presenta Insectos dentro de Construye en 3D con esa presentación breve. La fecha editorial registrada es 2026-06-10.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "edicion",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "titulo",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría de Equipo Susaeta y mecánica de montaje en 3D con Construye un robot (Construye en 3D), aunque cambia los insectos por la temática robótica. Con Recorta y construye Notre Dame coincide en el trabajo manual, pero se aleja del patrimonio arquitectónico.",
+      "texto": "Construye un robot (Construye en 3D) y Construye una excavadora (Construye en 3D), ambos de Equipo Susaeta, comparten colección con Insectos. La diferencia está en el objeto construido: robot o excavadora frente a insectos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791370344641",
-        "isbn-9791370342340"
+        "isbn-9791370344658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8ae3845699bd5527",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

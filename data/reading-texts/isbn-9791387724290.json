@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que siguen el Universo Unicornia y buscan fantasía y aventuras en un libro breve. El título lo identifica como el n.º 15 y anuncia una cabaña misteriosa y purpurina en la cubierta. Quien prefiera historias realistas o empiece por el primer volumen encontrará aquí una entrega avanzada de la serie.",
+      "texto": "Una cabaña misteriosa centra Unicornia 15, identificado por el título como el n.º 15 de Ana Punset. Montena lo clasifica en fantasía, aventuras e infantil, dentro de Universo Unicornia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en una edición de Montena de 128 páginas. Ese formato resulta ligero para llevarlo en la mochila y para leerlo en casa sin el peso de un volumen mayor. La purpurina de la cubierta forma parte de esta presentación en papel.",
+      "texto": "2026-03-17 es la fecha registrada para Unicornia 15 - Una cabaña misteriosa en tapa blanda. Montena edita a Ana Punset en castellano con 128 páginas y purpurina en la cubierta. 9791387724290 queda así limitado a esa opción impresa, sin Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "isbn13",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unicornia 16 - Un mar de colores: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) sigue a la cabaña misteriosa dentro de Universo Unicornia. Ana Punset pasa del misterio de la cabaña al mar de colores nombrado en ese título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387973056"
       ]
     }
   ],

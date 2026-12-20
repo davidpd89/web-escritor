@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que quieran acercarse a Cinco islas: 113 (Los Versos de Cordelia), de Maru Bernal, dentro de la colección Los Versos de Cordelia. No encaja con quien busque una novela o un ensayo, porque es un libro de poesía de 120 páginas.",
+      "texto": "Cinco islas: 113 (Los Versos de Cordelia), de Maru Bernal, se sitúa en Poesía y en esa colección numerada. Quien coleccione Los Versos de Cordelia puede ordenarlo por el 113, entre el 111 y el 115 citados en títulos afines. Sus 120 páginas lo dejan como poemario de extensión media dentro de la colección.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "afines_catalogo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, publicada por Reino de Cordelia el 24 de agosto de 2026. Sus 120 páginas lo hacen un volumen breve y fácil de llevar para leer en sesiones cortas.",
+      "texto": "Reino de Cordelia S.l. aparece en la edición en tapa blanda de 120 páginas. No hay otro formato disponible para Cinco islas: 113 (Los Versos de Cordelia).",
       "evidencias": [
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A solo un paso: 108 (Los Versos de Cordelia) y Como la vida: 110 (Los Versos de Cordelia) comparten colección y numeración cercana. Cinco islas se diferencia por su título insular y por ser el 113 de Los Versos de Cordelia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387599454",
+        "isbn-9791387599430"
       ]
     }
   ],

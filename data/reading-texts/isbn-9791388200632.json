@@ -1,32 +1,31 @@
 {
   "id": "isbn-9791388200632",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien colecciona Obra musical eme moragues: Vol. XIX + piotr Ilich tchaikovksy de Eme Moragues y busca el volumen XIX de la serie. Con 67 páginas y encuadre en arte y diseño, no encaja con quien quiere ficción narrativa o un ensayo largo.",
+      "texto": "piotr Ilich tchaikovksy nombra el Vol. XIX de Eme Moragues, dentro de Arte y diseño. Quien busca esa grafía exacta lo distingue de entregas vecinas por el XIX y por la edición de El Séptimo Cielo del 2026-10-01. Conviene copiar el título tal cual al localizarlo en un catálogo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, con 67 páginas en edición de El Séptimo Cielo. Obra musical eme moragues: Vol. XIX + piotr Ilich tchaikovksy de Eme Moragues se maneja como cuaderno de consulta breve y se archiva bien junto a los otros volúmenes de la serie.",
+      "texto": "67 páginas tiene el ejemplar en tapa blanda de El Séptimo Cielo. Es una edición en castellano sin otro formato registrado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte serie y autoría con Obra musical eme moragues: Vol. I + ludwig van Beethoven y Obra musical eme moragues: Vol. II + Franz Joseph haydn, de Eme Moragues. Coinciden en planteamiento de volúmenes cortos sobre un compositor; aquí el centro es piotr Ilich tchaikovksy, allí Beethoven y Haydn.",
+      "texto": "Obra musical eme moragues: Vol. III + Johann Sebastian Bach comparte la fórmula de nombre propio tras el volumen. Aquí el nombre es piotr Ilich tchaikovksy y la entrega avanza hasta el XIX.",
       "evidencias": [
         "titulo",
         "autores",
@@ -43,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ed6bcb533952389",
+  "fuente_hash": "9e207787f4a65ed7",
   "origen": "meta-web"
 }

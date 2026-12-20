@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Drácula: El eterno narcisista: 01 (Autoayuda) se dirige a lectores interesados en el narcisismo desde la perspectiva del desarrollo personal. Quienes busquen una novela de terror encontrarán una propuesta distinta, orientada a la autoayuda en lugar de a la ficción.",
+      "texto": "Charo de Luna usa a Drácula como figura del narcisista en Drácula: El eterno narcisista: 01 (Autoayuda). El título lo identifica como el n.º 01 y lo orienta a quien quiere reconocer ese perfil.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 178 páginas. Su extensión facilita una lectura repartida en sesiones cortas y el soporte físico permite subrayar pasajes o incorporar anotaciones personales durante la lectura.",
+      "texto": "178 páginas en tapa blanda componen Drácula: El eterno narcisista: 01 (Autoayuda), de Charo de Luna, en Letrame. Ni Kindle ni audiolibro figuran entre los formatos disponibles para esta entrega identificada en el título como 01. Su ISBN es 9791370631666 y sale en castellano el 2026-10-08.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "isbn13",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abrazar la tormenta: Mi viaje a través de la ansiedad y las herramientas que me ayudaron a recuperar mi vida, de Sergio Bobante Fernández, parte de la ansiedad vivida en primera persona. Drácula: El eterno narcisista: 01 (Autoayuda) parte en cambio de una figura ajena, el narcisista, representada por Drácula.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410908789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dfb19381dd1e06bc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

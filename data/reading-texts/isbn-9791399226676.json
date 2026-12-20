@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia que busquen una obra extensa de Federico Goded y acepten dedicarle muchas sesiones. El título, El siglo de la libertad, anuncia un marco temporal amplio, no un episodio concreto. No encaja con quien quiera una síntesis breve, una novela histórica o una lectura de 653 páginas repartida en pocos días.",
+      "texto": "Federico Goded recorre en El siglo de la libertad un siglo entero desde la idea de libertad, en castellano. Sus 653 páginas piden constancia y tiempo, muy lejos de una lectura de una tarde.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Art Literum, y ese dato pesa con 653 páginas. El ejemplar será grueso para llevarlo a diario y el lomo sufrirá si se abre del todo o se transporta suelto. Resulta más práctico para leer en casa, apoyado en mesa, que para trayectos largos.",
+      "texto": "Art Literum ofrece El siglo de la libertad, de Federico Goded, en tapa blanda y en Kindle, en castellano. La edición en papel suma 653 páginas con fecha 2026-10-21, mientras el Kindle evita cargar ese volumen.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1929: La historia de la mayor crisis del capitalismo en el siglo XX comparte el siglo XX como marco histórico. El siglo de la libertad, de Federico Goded, pone la libertad en el título en lugar de una crisis del capitalismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387904548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f7543e45de69179",
+  "fuente_hash": "035c15f9decc8ea2",
   "origen": "meta-web"
 }

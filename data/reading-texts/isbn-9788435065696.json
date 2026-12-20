@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela histórica sobre Carlos V e Isabel de Portugal, de Víctor Fernández Correas. Quien no disfrute de la ficción ambientada en el pasado encontrará aquí un libro ajeno a sus gustos.",
+      "texto": "Víctor Fernández Correas centra Desiderium: Carlos V e Isabel de Portugal (Narrativas Históricas) en las figuras de Carlos V e Isabel de Portugal. Sus 480 páginas conectan novela histórica e historia en una publicación del 2026-10-14.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 480 páginas se sostienen mejor para la relectura y el regalo. En Kindle, el mismo texto se lleva entero en el móvil sin cargar con el volumen.",
+      "texto": "Entre Tapa dura y Kindle, Desiderium: Carlos V e Isabel de Portugal (Narrativas Históricas) ofrece una edición impresa de 480 páginas en castellano. Editora y Distribuidora Hispano Americana, S.a. firma la encuadernación en tapa dura del 2026-10-14.",
       "evidencias": [
+        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amazonas: Las reinas guereras (Narrativas Históricas), de Javier Pellicer comparte la colección Narrativas Históricas con Desiderium: Carlos V e Isabel de Portugal (Narrativas Históricas), pero desplaza el foco hacia figuras femeninas guerreras. Cadenas de hierro y barro (Narrativas Históricas), de Miquel Fornera mantiene el marco histórico con otro conflicto y reparto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788435065429",
+        "isbn-9788435065443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c0d68c6ede4a286",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -1,29 +1,42 @@
 {
   "id": "isbn-9789585163522",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida especialmente a mujeres interesadas en la lectura bíblica en castellano. Por su naturaleza religiosa y su extensión de 2036 páginas, responde a una necesidad distinta de la de quienes buscan una introducción breve a la espiritualidad.",
+      "texto": "Alina Herrera firma Biblia Ovejitas - Mujer - Morado, una Biblia identificada por ovejitas, mujer y color morado. Sus 2036 páginas muestran un volumen completo y extenso.",
       "evidencias": [
         "titulo",
-        "idioma",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece la conservación de un volumen de 2036 páginas destinado a consultas y lecturas recurrentes. Por su extensión, resulta más manejable sobre una mesa que durante los desplazamientos.",
+      "texto": "2036 páginas en tapa dura forman Biblia Ovejitas - Mujer - Morado, de Alina Herrera. Editorial CLC fecha esta edición en castellano el 2027-05-01. El color morado del título identifica la presentación recogida, sin tapa blanda ni Kindle.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblia Católica Biblia de Jerusalén Latinoamericana símil piel rosada / Spanish Catholic Jerusalem Bible, Pink Leathersoft comparte ser una Biblia identificada por color y acabado. Allí es rosada y de Jerusalén Latinoamericana; aquí, morada y con ovejitas para mujer.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798890989536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba6e07a2e581b426",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3af729b27c622036",
+  "origen": "meta-web"
 }

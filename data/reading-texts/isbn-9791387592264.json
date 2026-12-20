@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Janice Hallett plantea un misterio infantil de aventuras en 456 páginas, pensado para lectoras y lectores jóvenes que disfrutan resolviendo casos. Quien busque una lectura corta para primeros lectores encontrará una extensión considerable.",
+      "texto": "Janice Hallett plantea Una caja llena de misterios para resolver el misterio, según el subtítulo. Quien busca misterio infantil con participación del lector en resolverlo tiene aquí esa propuesta.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "456 páginas en tapa blanda permiten hojear atrás y revisar pistas con las manos. Al no ofrecerse en Kindle, la lectura queda ligada al ejemplar impreso y a compartirlo en casa o en clase.",
+      "texto": "Atico de los Libros saca Una caja llena de misterios: Resuelve el misterio más emocionante que jamás hayas leído, de Janice Hallett, en tapa blanda. Son 456 páginas en castellano para un título clasificado en aventuras, misterio e infantil, con fecha editorial del 25 de mayo de 2026. Esa tapa blanda de Atico de los Libros es el único formato, sin tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡Resuelve el misterio! Escape Book 1 - La mansión de los enigmas: ¡Con páginas selladas! (Colección Resuelve el misterio), de Lauren Magaziner, también invita a resolver el misterio. Janice Hallett lo plantea desde una caja llena de misterios, no desde una mansión de los enigmas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427256279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "446ac95a42da4b0f",
+  "fuente_hash": "678206d6ffbd8833",
   "origen": "meta-web"
 }

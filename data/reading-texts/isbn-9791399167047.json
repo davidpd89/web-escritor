@@ -1,28 +1,44 @@
 {
   "id": "isbn-9791399167047",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en publicaciones artísticas centradas en una figura concreta y elaboradas por varios autores. Su enfoque resulta más específico que el de una introducción general al arte o un manual de aprendizaje de técnicas creativas.",
+      "texto": "JAIME GILI: The Thread and the Course / El hilo y el rumbo presenta a JAIME GILI con título bilingüe en inglés y castellano. Natalia Valencia Arango, Ramón del Castillo, Torrivilla y Pablo León de la Barra firman el volumen.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 224 páginas para la lectura y la consulta artística. El soporte físico permite alternar sesiones de lectura con revisiones puntuales y conservar el volumen junto a otras publicaciones especializadas.",
+      "texto": "224 páginas en tapa blanda componen JAIME GILI: The Thread and the Course / El hilo y el rumbo, editado por This Side Up en castellano pese al título bilingüe. Es un libro de arte y diseño firmado por Natalia Valencia Arango, Ramón del Castillo, Torrivilla y Pablo León de la Barra, disponible solo en ese ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magdalena: Ni santa ni pecadora centra su título en Magdalena, mientras este volumen lo centra en JAIME GILI. Cancionero anuncia un cancionero, género distinto al libro de arte y diseño sobre JAIME GILI.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788448271763",
+        "isbn-9788468582115"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57b9ac8c35ec428e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8b466e55d31d45d1",
+  "origen": "meta-web"
 }

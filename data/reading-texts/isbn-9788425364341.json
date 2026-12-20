@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro sobre salud mental y felicidad, desde el desarrollo personal y la psicología. No encaja con quien busque una novela o un tratado clínico, porque el libro de Jaume Funes se centra en construir la salud mental y recuperar la felicidad.",
+      "texto": "Jaume Funes plantea Cuando la vida nos duele: Construir la salud mental y recuperar la felicidad (Crecimiento personal) desde el dolor y la salud mental. Está clasificado en Desarrollo personal y Psicología, con 288 páginas en Grijalbo. El subtítulo marca dos movimientos: construir salud mental y recuperar felicidad.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas permiten una lectura por capítulos y volver a los pasajes que más interesen. Es la única presentación disponible en los datos, pensada para leer en casa y para subrayar.",
+      "texto": "288 páginas en tapa blanda forman Cuando la vida nos duele (Crecimiento personal), de Jaume Funes, en Grijalbo. Se publicó en castellano el 2022-09-22. La colección Crecimiento personal y esa paginación lo sitúan como un volumen flexible de desarrollo personal y psicología.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frena tu cabeza (Crecimiento personal), de Marina Mammoliti, comparte colección y un título centrado en la cabeza. El poder del apego en pareja: Claves de la ciencia del apego para construir un buen-amor (Crecimiento personal), de Soledad Grunert, se acota en cambio a la pareja.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425373503",
+        "isbn-9788425373053"
       ]
     }
   ],

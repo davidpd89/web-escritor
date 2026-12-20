@@ -4,18 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror que prefieren una obra breve, de 100 páginas, para leer en pocas sesiones. No encaja con quien busca una novela extensa o una historia alejada del género de terror.",
+      "texto": "100 páginas bastan para El Muñeco Melancólico, de Tamara López Ruiz, clasificado en terror. La brevedad y el muñeco del título definen una lectura corta centrada en ese objeto. Frente a una novela extensa de terror, aquí el compromiso de lectura es de solo 100 páginas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda resulta ligera para un libro de 100 páginas y fácil de transportar. Es una opción práctica si se quiere leer fuera de casa o regalar sin un volumen voluminoso.",
+      "texto": "Suseya Ediciones presenta El Muñeco Melancólico en tapa blanda, con 100 páginas y fecha 2025-02-03. Está en castellano y no figura en otro formato. El ISBN 9788412957280 identifica la edición de Tamara López Ruiz.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El horror acecha y Motel Penumbra anuncian amenaza y un motel desde sus títulos. El Muñeco Melancólico concreta el foco en un muñeco calificado como melancólico, sin motel ni acecho en el nombre. Esa imagen central permite distinguirlo de los títulos de Fran Moreno citados como afines.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399246902",
+        "isbn-9791399038163"
       ]
     }
   ],

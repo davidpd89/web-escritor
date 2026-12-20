@@ -1,31 +1,53 @@
 {
   "id": "isbn-9798177895796",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La salvación de la humanidad y la cuestión del quinto dogma sitúan UMBE, el quinto dogma: \"Vengo por toda la humanidad. Concedemos la salvación\" (19/9/1971), de Agustín Aranda y Arturo Picatoste, en el ámbito religioso. Sus 714 páginas se orientan a lectores adultos interesados en religión y espiritualidad. No encaja con quien busque una lectura breve o alejada de cuestiones doctrinales.",
+      "texto": "Agustín Aranda y Arturo Picatoste firman un volumen sobre UMBE y el quinto dogma. Quien busca un texto religioso extenso sobre ese anuncio tiene aquí 714 páginas dedicadas a la cita «Vengo por toda la humanidad. Concedemos la salvación».",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "UMBE ocupa el centro del título de Agustín Aranda y Arturo Picatoste, unido al quinto dogma. La fecha 19/9/1971 y la frase «Vengo por toda la humanidad. Concedemos la salvación» fijan el episodio religioso que ordena las 714 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 714 páginas de UMBE, el quinto dogma: \"Vengo por toda la humanidad. Concedemos la salvación\" (19/9/1971) se ofrecen en tapa blanda. Es un volumen extenso en castellano, publicado por Independently Published, cuyo formato físico permite conservarlo y consultar sus páginas sin dispositivos electrónicos. Su longitud conviene tenerla presente si se va a transportar habitualmente.",
+      "texto": "Independently Published limita UMBE, el quinto dogma a un impreso en tapa blanda fechado el 2026-09-29. Agustín Aranda y Arturo Picatoste ocupan 714 páginas en castellano en torno a la fecha 19/9/1971. Sin Kindle ni audiolibro, la lectura religiosa queda en ese volumen único.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
         "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafíos para vivir mejor: La fe supera la razón: 3 (Anselm Grun II ( Anselm Grün )), de Anselm Grün, también trata la fe desde la religión y la espiritualidad. Frente a ese planteamiento general, Agustín Aranda y Arturo Picatoste se concentran en UMBE y en una fecha concreta, 19/9/1971.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798668185962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01c97667f00c7dbc",
-  "origen": "copilot-web"
+  "fuente_hash": "e11db0748f5d46f7",
+  "origen": "meta-web"
 }

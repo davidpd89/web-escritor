@@ -1,45 +1,47 @@
 {
   "id": "isbn-9788422024613",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un mapa de ideas de Joseph Ratzinger / Benedicto XVI en 152 páginas y en castellano, sin novela intercalada. No encaja con quien busca memorias personales o liturgia práctica, ya que la editorial lo incluye en religión y espiritualidad.",
+      "texto": "Articulado como un mapa de ideas sobre Joseph Ratzinger / Benedicto XVI . Un mapa de sus ideas ( 2ª ed.), el ensayo de Pablo Blanco Sarto se dirige a quienes buscan una síntesis conceptual del pensamiento teológico del autor. La segunda edición reúne en 152 páginas un recorrido temático antes que una crónica biográfica.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
+        "autores",
         "categorias",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, edición de BAC Editorial con 152 páginas. Ese cuerpo aguanta subrayado y transporte en bolso para estudio pausado.",
+      "texto": "Segunda edición en tapa blanda · BAC Editorial reúne 152 páginas en castellano para Joseph Ratzinger / Benedicto XVI . Un mapa de sus ideas ( 2ª ed.), bajo el ISBN 9788422024613. El catálogo no recoge alternativas en tapa dura ni soporte electrónico para esta entrega. Publicada el 2026-10-30, su extensión contenida facilita anotar pasajes o llevarla como obra de consulta puntual.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "edicion",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "isbn13",
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Benedicto XVI. El Papa de la razón (vol. III): El pontificado, la renuncia y el retiro (2005-2022): 3 (Biblioteca Ratzinger), de Pablo Blanco Sarto, comparte autoría de Pablo Blanco Sarto y tema Ratzinger, pero este volumen es un mapa de ideas en 152 páginas y no un recorrido por el pontificado. Con El misterio eucarístico (Apuntes), de Pablo Blanco Sarto, coincide en enfoque de síntesis teológica, aunque uno se centra en Ratzinger y el otro en eucaristía.",
+      "texto": "El misterio eucarístico (Apuntes), de Pablo Blanco Sarto mantiene la misma firma y un enfoque doctrinal puntual, frente al panorama general de este mapa. Benedicto XVI. El Papa de la razón (vol. III): El pontificado, la renuncia y el retiro (2005-2022): 3 (Biblioteca Ratzinger), de Pablo Blanco Sarto aborda el recorrido histórico del pontificado y el retiro, con mayor peso cronológico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788428576116",
-        "isbn-9788431341558"
+        "isbn-9788431341558",
+        "isbn-9788428576116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "102285c22d058ceb",
-  "origen": "meta-web"
+  "fuente_hash": "281fdc78a85fe5ca",
+  "origen": "gemini-web"
 }

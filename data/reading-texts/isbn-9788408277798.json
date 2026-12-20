@@ -1,29 +1,50 @@
 {
   "id": "isbn-9788408277798",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara la ruta por Chile y la isla de Pascua y necesita rutas detalladas, mapas y consejos de expertos. Son 384 páginas de varios autores. No encaja con quien busque una novela ambientada en ese destino.",
+      "texto": "Chile y la isla de Pascua forman el territorio de Isabel Albiston, Ashley Harrell, Mark Johanson, Kevin Raub y Shafik Meghji. Quien prepara ese viaje largo tiene una guía de país completa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Geoplaneta reúne en 384 páginas las rutas detalladas, los mapas y los consejos de expertos que anuncia el título de Chile y la isla de Pascua 8. En papel se puede marcar una ruta, volver a un mapa y comparar dos zonas sin cambiar de pantalla, algo útil al preparar cada jornada. La cubierta flexible entra mejor en una mochila cargada que una tapa rígida, aunque conviene protegerla de la humedad al consultar la guía en la calle.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Chile y la isla de Pascua 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) une país e isla en el mismo recorrido editorial. El título lo identifica como el n.º 8.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Geoplaneta publicó Chile y la isla de Pascua 8 el 2024-02-21 en tapa blanda, con 384 páginas en castellano. Es el único formato disponible para la guía de Isabel Albiston, Ashley Harrell, Mark Johanson, Kevin Raub y Shafik Meghji. Quien prepare Chile y la isla de Pascua tendrá ese impreso de 384 páginas como opción.",
+      "evidencias": [
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Panamá 3: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte a Mark Johanson con Chile y la isla de Pascua 8. La elección entre ambas pasa por el territorio cubierto y por la numeración que muestra cada título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408281313"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2e1e37c44a5d975",
+  "fuente_hash": "ab2e21d5370b6d71",
   "origen": "meta-web"
 }

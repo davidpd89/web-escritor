@@ -1,11 +1,12 @@
 {
   "id": "isbn-9791370475369",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Advice. Valoración integral en esclerosis múltiple encaja con profesionales y estudiantes que necesitan valorar la esclerosis múltiple de forma integral. Sus 308 páginas recogen una materia técnica para consultar y estudiar, y no encajan con quien busque información general ni un relato sobre la enfermedad.",
+      "texto": "Jacobo A. Rubio Arias aborda la valoración integral en esclerosis múltiple en Advice. Valoración integral en esclerosis múltiple. Es un manual técnico centrado en esa enfermedad, en 308 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
         "categorias"
@@ -13,16 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para un manual de 308 páginas. Se lleva bien a clase, a la consulta o a la biblioteca para consultarlo por partes. En papel permite subrayar y volver a las secciones de valoración cuando haga falta.",
+      "texto": "Editorial Dykinson, S.l. publica Advice. Valoración integral en esclerosis múltiple solo en tapa blanda. El volumen suma 308 páginas en castellano, sin versión digital disponible.",
       "evidencias": [
+        "edicion",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lecciones de Derecho Financiero y Tributario II: 10.ª edición: 252 (Textos docentes), de María Cristina Bueno Maluenda, Olga Carreras Manero, Sabina Elisabet De Miguel Arias, Antonio García Gómez, Ismael Jiménez Compaired, Lucía María Molinos Rubio, es también un texto docente especializado. La diferencia es el tema: derecho financiero y tributario frente a esclerosis múltiple.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370141615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc8002248ad7852d",
+  "fuente_hash": "cb840ae2f6db0f6b",
   "origen": "meta-web"
 }

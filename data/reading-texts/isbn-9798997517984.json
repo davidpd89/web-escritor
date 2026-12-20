@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una novela en castellano de narrativa contemporánea firmada por Angelica Lowe, con edición de Itan Grameno Media. No encaja con quien busca un ensayo breve, porque El Vestido de Santorini consta de 290 páginas y la editorial la encuadra también en autoayuda y familia y crianza.",
+      "texto": "Angelica Lowe firma El Vestido de Santorini, una obra de 290 páginas en castellano editada por Itan Grameno Media. Quien lea narrativa contemporánea encontrará aquí un título que la editorial asocia también con autoayuda y familia y crianza.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, El Vestido de Santorini ofrece 290 páginas para lectura pausada en casa. En Kindle, ese mismo texto de Angelica Lowe ocupa poco y se lee en el móvil en desplazamientos.",
+      "texto": "El Vestido de Santorini figura en tapa blanda, con 290 páginas en Itan Grameno Media, y también en Kindle. La alternativa digital evita la edición impresa de 290 páginas sin cambiar el título.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Ama de casa (Narrativa), de Maria Roig, se mantiene dentro de la narrativa en castellano con una extensión acotada de 290 páginas. A diferencia de A la sombra de las muchachas en flor (En busca del tiempo perdido 2) (Literaturas), de Marcel Proust, no se presenta como parte de un ciclo largo numerado.",
+      "evidencias": [
+        "titulo",
+        "idioma",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410299290",
+        "isbn-9788426424785"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c295ff3023675ab2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

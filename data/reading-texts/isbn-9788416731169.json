@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que sigan el Premio Nacional de Poesía Joven Grande Aguirre y la obra de Hugo Martín Isabel. No encaja con quien busque narrativa extensa, porque La sensibilidad enferma: 33 (Premio Nacional de Poesía Joven Grande Aguirre) tiene 84 páginas en tapa blanda.",
+      "texto": "Hugo Martín Isabel presenta La sensibilidad enferma como n.º 33 del Premio Nacional de Poesía Joven Grande Aguirre. Ayuntamiento de San Sebastíán de los Reyes lo incluye en poesía.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La sensibilidad enferma: 33 (Premio Nacional de Poesía Joven Grande Aguirre) solo está en Tapa blanda, con 84 páginas editadas por Ayuntamiento de San Sebastíán de los Reyes. El formato ligero permite llevarlo y releer poemas sueltos sin depender de dispositivo.",
+      "texto": "La sensibilidad enferma: 33 (Premio Nacional de Poesía Joven Grande Aguirre), de Hugo Martín Isabel, suma 84 páginas. Ayuntamiento de San Sebastíán de los Reyes lo publicó el 2023-03-01 en tapa blanda y en castellano, sin otro formato citado.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cenotafios: 16 (Premio Nacional de Poesía Joven Félix Grande), de German García Martorell, comparte el marco de premio de poesía joven con otro nombre, Félix Grande. La señal: 8 (Premio Nacional de Poesía Joven Félix Grande), de Jacob Lorenzo, lleva el n.º 8 frente al 33 de este libro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788416731107",
+        "isbn-9788495710659"
       ]
     }
   ],

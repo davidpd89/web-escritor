@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "César González-Ruano confiesa medio siglo en Memorias. Mi medio siglo se confiesa a medias: 3 (Biblioteca de la Memoria), con 632 páginas. Quien busque ficción breve se alejará de este tono memorialístico y extenso.",
+      "texto": "César González-Ruano confiesa a medias medio siglo en Memorias. Mi medio siglo se confiesa a medias: 3 (Biblioteca de la Memoria), según indica el título. El volumen se ordena como memoria personal dentro de Biblioteca de la Memoria.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "632 páginas en tapa blanda de Editorial Renacimiento piden lectura pausada en casa. El papel ayuda a señalar pasajes de Memorias. Mi medio siglo se confiesa a medias: 3 (Biblioteca de la Memoria) y a localizarlos después. Para desplazamientos largos, el grosor es el principal inconveniente.",
+      "texto": "632 páginas componen el ejemplar de Editorial Renacimiento en tapa blanda. No figuran Kindle ni audiolibro entre los formatos de Memorias. Mi medio siglo se confiesa a medias: 3 (Biblioteca de la Memoria).",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Epistolario. 1956-1978: 22 (Biblioteca de la Memoria) comparte colección con estas memorias de César González-Ruano. Aquél reúne cartas fechadas entre 1956 y 1978, mientras este título anuncia el relato de medio siglo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388381355"
       ]
     }
   ],

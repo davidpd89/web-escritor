@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca una novela breve de Elisea Marqués Gómez y acepta empezar una serie, ya que el título lo identifica como el n.º 1 de Hijos de la sombra. Con 136 páginas se lee en pocas sesiones; no conviene a quien prefiera una historia cerrada y extensa en un solo volumen.",
+      "texto": "Elisea Marqués Gómez abre Hijos de la sombra con Un jardín oscuro, identificado en el título como I y como 1 de Constelaciones. Quien quiera empezar esa serie tiene aquí el primer volumen, de 136 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, suficiente para un libro de 136 páginas que cabe en un bolso y se lee sin esfuerzo. Ese formato facilita prestarlo o llevarlo de viaje, aunque protege menos que una tapa dura si se quiere conservar la serie completa.",
+      "texto": "136 páginas en tapa blanda de Binomio Editorial es el único formato disponible. No consta Kindle ni audiolibro para Un jardín oscuro: Hijos de la sombra I.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ahora el viento es más oscuro, de Osiris Madera, comparte con Un jardín oscuro la oscuridad como imagen central del título. La diferencia es de estructura: el libro de Elisea Marqués Gómez se presenta como inicio de Hijos de la sombra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781105061615"
       ]
     }
   ],

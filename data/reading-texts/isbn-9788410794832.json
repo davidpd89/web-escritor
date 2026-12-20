@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil y familias que buscan un cuento breve sobre cómo se construye la paz en el día a día. No es la opción más adecuada para quienes prefieren novelas extensas o tramas complejas, ya que consta de 32 páginas.",
+      "texto": "¿A qué suena la paz?, de Sonia París Albert, es un cuento infantil sobre la paz en el día a día. Usa imágenes y palabras y presenta la paz como semilla que se siembra entre todas las personas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, este título de 32 páginas resulta ligero y manejable para una lectura compartida o para llevar en mochila. No cuenta con edición en tapa dura, Kindle ni audiolibro en esta ficha.",
+      "texto": "32 páginas en tapa blanda publica Editorial Octaedro, en castellano y con fecha editorial 2026-11-01. ¿A qué suena la paz? consta solo en ese formato breve, sin tapa dura ni edición digital registradas. Es el cuento de Sonia París Albert con imágenes y palabras.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Buenas noches, bosque: Un cuento tierno infantil con rimas para dormir, ideal para bebés y niños pequeños (Buenas Noches, Naturaleza) es un cuento con rimas para dormir. ¿A qué suena la paz? trata en cambio la construcción de la paz en pequeños actos cotidianos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9783912159028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3a46e4c878f2777c",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

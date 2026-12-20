@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los artículos periodísticos y los estudios literarios de Agustín González de Amezúa. Sus 496 páginas lo sitúan lejos de quien busque una lectura breve o una obra de ficción.",
+      "texto": "Agustín González de Amezúa reúne artículos periodísticos en Agustín G. de Amezúa. Artículos periodísticos: 19 (Estudios literarios. 'El niño de la noche'). Las 496 páginas y el n.º 19 lo sitúan como volumen extenso de Estudios literarios.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, así que la elección es esa edición en papel de UJA Editorial. Con 496 páginas, conviene pensarlo como libro de consulta y lectura en casa más que para llevar a diario.",
+      "texto": "Agustín G. de Amezúa. Artículos periodísticos: 19 (Estudios literarios. 'El niño de la noche'), de Agustín González de Amezúa, sale en UJA Editorial en tapa blanda. Son 496 páginas para el número 19 de Estudios literarios, un volumen grueso de artículos periodísticos en castellano. Su fecha editorial es 2026-03-05.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hacia un oscuro dominio: Lo extraño en la poesía española contemporánea (Estudios Literarios) comparte la colección Estudios Literarios en el título. Agustín G. de Amezúa. Artículos periodísticos: 19 (Estudios literarios. 'El niño de la noche') se diferencia por recoger artículos periodísticos de un solo autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419874979"
       ]
     }
   ],

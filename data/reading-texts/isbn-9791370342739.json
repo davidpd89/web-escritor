@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de dragones y libros visuales de la colección Caleidoscopio. No encaja con quien busca una novela con capítulos largos, porque Susaeta - Dragones (Caleidoscopio) de Susaeta Ediciones está pensado como libro ilustrado.",
+      "texto": "Caleidoscopio acompaña a los dragones en este título infantil de Susaeta Ediciones en castellano. La publicación editorial de Susaeta - Dragones (Caleidoscopio) es del 9 de septiembre de 2026. El paréntesis permite distinguirlo de otros libros de dragones del catálogo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa dura de Susaeta Ediciones con 64 páginas como Susaeta - Dragones (Caleidoscopio). La tapa dura protege el efecto visual de Caleidoscopio y aguanta el uso frecuente en casa. Con esa extensión, se hojea entero en una sentada y sirve para mirar y comentar dragones.",
+      "texto": "64 páginas en tapa dura componen Susaeta - Dragones (Caleidoscopio), identificado por el ISBN 9791370342739. Susaeta Ediciones lo publica en castellano. No hay tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "isbn13",
         "editorial",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - La granja (Caleidoscopio) comparte Caleidoscopio con Susaeta - Dragones (Caleidoscopio) y cambia los dragones por la granja. Susaeta - Animales (Aprendizaje divertido) se centra en animales desde Aprendizaje divertido.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370342722",
+        "isbn-9791370342685"
       ]
     }
   ],

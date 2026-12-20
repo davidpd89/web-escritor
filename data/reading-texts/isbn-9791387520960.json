@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Educa chicos buenos: Ayúdalos a ser emocionalmente inteligentes y protégelos de la machosfera encaja con personas adultas que crían o acompañan a chicos. Quien busque un cuento infantil encontrará una obra de crianza, con 240 páginas.",
+      "texto": "Educa chicos buenos: Ayúdalos a ser emocionalmente inteligentes y protégelos de la machosfera se centra en la crianza y la educación emocional de los chicos frente a la machosfera. Sarah Ockwell-Smith publica este trabajo dentro de Familia y crianza con un enfoque práctico para adultos que acompañan el desarrollo de menores. El título deja claro el problema central que articula el volumen.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Educa chicos buenos: Ayúdalos a ser emocionalmente inteligentes y protégelos de la machosfera, de Sarah Ockwell-Smith, se ofrece en tapa blanda y en Kindle. El papel de Larousse encaja para subrayar, poner pestañas y dejarlo a mano en casa cuando se quiere volver a un capítulo concreto sobre inteligencia emocional o machosfera. Kindle conviene si la consulta va a hacerse fuera de casa desde el móvil, o si se prefiere leer sus 240 páginas en ratos breves sin llevar el ejemplar encima.",
+      "texto": "Larousse edita este título en Tapa blanda con 240 páginas y también lo ofrece en Kindle. La edición impresa de 240 páginas corresponde al registro de fecha 2026-10-22 en castellano. El formato digital en Kindle permite acceder al mismo texto de Sarah Ockwell-Smith sin depender de la encuadernación física.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adictos a las pantallas (Padres e hijos), de Rafa Guerrero comparte el foco en el acompañamiento familiar frente a riesgos contemporáneos, aunque acota el problema a las pantallas en lugar de la machosfera. No, porque te quiero: Preparar la adolescencia con amor, paciencia y límites. Crianza activa. 9-12 años, de Nora Kurtin delimita una franja de 9-12 años y pone el acento en los límites, mientras Educa chicos buenos: Ayúdalos a ser emocionalmente inteligentes y protégelos de la machosfera prioriza la inteligencia emocional.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387520861",
+        "isbn-9788448049089"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f50fccdd09d3287",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

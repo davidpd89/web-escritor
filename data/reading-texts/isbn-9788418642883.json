@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien empieza a observar aves en la ciudad de Ceuta y quiere una introducción de 70 páginas firmada por José Navarrete Pérez. No encaja con quien busca un manual extenso de ornitología general o de otras regiones.",
+      "texto": "Ceuta es el territorio de este manual de iniciación a la observación de aves de José Navarrete Pérez. Quien empieza a observar aves en Ceuta encuentra una guía acotada a esa ciudad.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 70 páginas caben en una mochila de campo y permiten consulta rápida durante la salida. Al figurar como único, es la opción prevista para llevar y anotar sobre el terreno.",
+      "texto": "José Navarrete Pérez firma este manual ceutí únicamente en tapa blanda del Instituto de Estudios Ceutíes. Tiene 70 páginas en castellano e ISBN 9788418642883, extensión breve para una iniciación a la observación de aves en Ceuta.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía de Campo del Observador de Aves: Para Principiantes y para Ornitólogos se presenta para principiantes y ornitólogos. Manual de iniciación a la observación de aves ciudad de Ceuta limita su ámbito a Ceuta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428217996"
       ]
     }
   ],

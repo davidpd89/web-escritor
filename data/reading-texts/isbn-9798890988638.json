@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia política y en el ejercicio del poder. Sus 88 páginas permiten abordar estas materias mediante una lectura breve, frente a quienes buscan estudios históricos de mayor extensión o prefieren la ficción.",
+      "texto": "Walter Isaacson firma La mejor declaración de la historia / The Greatest Sentence Ever Written, un texto breve de 88 páginas. Su título bilingüe y su vínculo con historia y política lo orientan a quien busca una lectura corta sobre una declaración.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 88 páginas en castellano. Su reducida extensión y su cubierta flexible facilitan el transporte y permiten repartir la lectura en sesiones cortas sin manejar un volumen de gran tamaño.",
+      "texto": "Vintage Espanol edita La mejor declaración de la historia / The Greatest Sentence Ever Written en tapa blanda. El volumen suma 88 páginas y no figura en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elon Musk (Best Seller | Ficción), de Walter Isaacson, comparte autor con La mejor declaración de la historia / The Greatest Sentence Ever Written. Este último se diferencia por centrarse en una declaración y por su brevedad, con 88 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466381598"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "106704ec3034409a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

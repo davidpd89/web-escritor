@@ -4,36 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en las memorias vinculadas a lugares concretos, especialmente aquellos que sienten curiosidad por Castellanos de Castro. Su carácter memorialístico responde a intereses distintos de los de quienes buscan ficción narrativa o una guía turística.",
+      "texto": "Margarita María Miguel firma unas memorias de Castellanos de Castro bajo el título Senderos con Aroma. El interés está en ese lugar concreto y en el relato memorialístico, no en una biografía de otra persona.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Senderos con Aroma: Memorias de Castellanos de Castro publicada el 14 de septiembre de 2026 contiene 168 páginas. Está escrita en castellano, encuadernada en tapa blanda y corresponde al ISBN 9788409910885.",
+      "texto": "Edición Revisada identifica esta salida de Senderos con Aroma: Memorias de Castellanos de Castro. Margarita María Miguel aparece como autora en una edición en castellano de 168 páginas.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion",
-        "isbn13"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato en tapa blanda permite conservar estas memorias como ejemplar físico y compartirlo con otros lectores. Sus 168 páginas ofrecen una extensión contenida para una lectura repartida en varias sesiones.",
+      "texto": "Senderos con Aroma: Memorias de Castellanos de Castro, de Margarita María Miguel, tiene 168 páginas en tapa blanda. Edición Revisada publica esa versión en castellano con ISBN 9788409910885. Su fecha editorial es 2026-09-14.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andrea. Memorias con nombre de mujer comparte la forma de memorias, aunque su título pone el nombre Andrea en primer plano. Senderos con Aroma: Memorias de Castellanos de Castro ancla el relato en Castellanos de Castro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388580529"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c9b0d6de83649fe3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

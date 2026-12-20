@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores habituales de poesía en castellano que buscan un volumen de extensión reducida. Sus 92 páginas permiten distribuir la lectura en sesiones breves, frente a quienes prefieren una novela extensa con continuidad argumental.",
+      "texto": "Tripas, de Loly Amas Donate, figura en el catálogo bajo Poesía con 92 páginas en castellano. Su extensión breve lo acerca a lectores habituados a poemarios concisos dentro de la oferta editorial de Rubric.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
+        "numero_paginas",
         "idioma",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 92 páginas de poesía en castellano. Su extensión reducida facilita llevar el ejemplar durante los desplazamientos, alternar la lectura con otros libros y volver sobre determinados pasajes.",
+      "texto": "Rubric edita Tripas en tapa blanda con 92 páginas en castellano, bajo la referencia Tapa blanda · Rubric y fecha de publicación 2026-10-16. El catálogo no contempla otras encuadernaciones ni formatos alternativos para esta entrega.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "idioma",
+        "edicion",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Tripas, de Alberte Momán Noval: Tripas, de Alberte Momán Noval. coincide en el título exacto, pero cambia la autoría y la voz propia del poemario. Frente a 100 poemas para matar el tiempo, de Manuel Vivanco: 100 poemas para matar el tiempo, de Manuel Vivanco., se aparta de una estructura numérica declarada en la portada.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494695933",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d9a53ce940e08a3b",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

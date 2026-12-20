@@ -1,29 +1,45 @@
 {
   "id": "isbn-9789560118110",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien estudia psicología y subjetividad y busca aportes teóricos. Paisajes epistémicos: Aportes para el estudio de la psicología y la subjetividad, de Rodrigo Piñones-Valenzuela, tiene 182 páginas y se encuadra en psicología y manuales y formación, por lo que no encaja con quien busque autoayuda o un caso clínico narrativo.",
+      "texto": "Psicología y subjetividad son el objeto de estudio declarado por Rodrigo Piñones-Valenzuela en Paisajes epistémicos. Con 182 páginas y clasificación en psicología y manuales y formación, apunta a estudio especializado más que a autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda. Con 182 páginas es un volumen de estudio que permite subrayar y llevar a seminario sin peso extra.",
+      "texto": "Paisajes epistémicos: Aportes para el estudio de la psicología y la subjetividad, de Rodrigo Piñones-Valenzuela, tiene 182 páginas en tapa blanda de RIL Editores. La edición en castellano, entre psicología y manuales y formación, está fechada el 2026-08-05. Sin Kindle, el estudio de psicología y subjetividad se consulta en ese único volumen blando.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Creatividad,subjetividad y salud mental: Fundamentos contemporáneos de las terapias creativas comparte la subjetividad como eje. Paisajes epistémicos la aborda desde el estudio psicológico, no desde terapias creativas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399269000"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f45dc374d7fc15c",
+  "fuente_hash": "fd5d14f2d4974dc5",
   "origen": "meta-web"
 }

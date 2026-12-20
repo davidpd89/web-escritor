@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que leen poesía de Carolina Corvillo y buscan un libro breve para leer en pocas sesiones. Sus 80 páginas permiten leer poema a poema y volver a los que más les interesen. Quien busque una novela juvenil con trama seguida encontrará aquí un texto en verso.",
+      "texto": "La muerte de Penélope (Poesía), de Carolina Corvillo, se presenta como una obra poética cuyo título sitúa a Penélope en el centro de su referencia temática. Su clasificación como poesía orienta la lectura hacia ese género, mientras que la extensión de 80 páginas delimita un volumen breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de 80 páginas, ligera para llevar al instituto, a clase o de viaje. Ese formato facilita marcar poemas y releerlos en voz alta. Al ser un libro corto, la tapa blanda cubre bien su lectura habitual.",
+      "texto": "Las 80 páginas de La muerte de Penélope (Poesía) se publican en tapa blanda. Editorial Loto Azul edita la obra de Carolina Corvillo en castellano, con fecha del 19 de octubre de 2026 y el ISBN 9791387838928.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alfonsina Sttorni. Poesía, de Alfonsina Storni, comparte con La muerte de Penélope (Poesía), de Carolina Corvillo, su identificación explícita como obra poética. La primera presenta el nombre de Alfonsina Storni como referencia central, mientras que la segunda introduce a Penélope mediante un título que vincula a esa figura con la muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789500354066"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d143459aa56d70da",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

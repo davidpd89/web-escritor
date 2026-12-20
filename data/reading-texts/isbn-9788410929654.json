@@ -1,43 +1,42 @@
 {
   "id": "isbn-9788410929654",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para familias que quieren guardar por escrito la historia de mamá y papá a partir de preguntas guiadas. Encaja con quien busca un libro de 116 páginas para rellenar juntos; no es una novela ni un manual de crianza al uso.",
+      "texto": "140 preguntas para que mamá y papá las rellenen: ese es el contenido que anuncia Habla de tu vida en el subtítulo. El libro se completa escribiendo respuestas sobre su vida, en lugar de leerse como un relato ya cerrado.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción listada es tapa blanda, con 116 páginas para 140 preguntas en el libro para que mamá y papá las rellenen. El libro de Habla de tu vida, editado por Bod - Books On Demand, deja espacio para escribir a mano y se guarda sin ocupar mucho.",
+      "texto": "Mamá y Papá, hablad de vuestra vida reúne 140 preguntas para rellenar en 116 páginas en tapa blanda de Bod - Books On Demand, en castellano. Al ser un libro de Habla de tu vida pensado para escribir las respuestas, el formato registrado es solo ese impreso. No consta Kindle ni tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abuelos, hablad de vuestra vida: 140 preguntas en el libro para que la abuela y el abuelo las rellenen comparte autoría de Habla de tu vida y la misma estructura de 140 preguntas, pero cambia a abuelos como protagonistas. Frente a otros títulos del catálogo, este se centra en mamá y papá, no en aficiones o en relatos.",
+      "texto": "Abuelos, hablad de vuestra vida: 140 preguntas en el libro para que la abuela y el abuelo las rellenen mantiene las 140 preguntas y cambia los destinatarios. Mamá, ¿quién eras antes de mí?: 60 preguntas para descubrir la vida que vivió antes de ti reduce el cuestionario y lo centra solo en mamá.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410929661"
+        "isbn-9788410929661",
+        "isbn-9791399094091"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39d756550ed7ccff",
+  "fuente_hash": "71ab8562cf9915d9",
   "origen": "meta-web"
 }

@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las autobiografías y el mundo empresarial desde una perspectiva personal. Su carácter autobiográfico lo distingue de los manuales orientados a enseñar técnicas de gestión o inversión.",
+      "texto": "Henry Ford cuenta su vida y su obra en primera persona en Henry Ford | Mi vida y mi obra: Autobiografía: 6 (BIOGRÁFICA). Quien busca una autobiografía firmada por su protagonista tiene aquí ese planteamiento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda resulta práctica para leer sus 328 páginas fuera de casa. La presentación en papel también facilita el subrayado y la consulta posterior de pasajes concretos.",
+      "texto": "Editorial Sapere Aude publica Henry Ford | Mi vida y mi obra: Autobiografía: 6 (BIOGRÁFICA) en tapa blanda. Son 328 páginas, sin edición en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Steve Jobs (Best Seller), de Walter Isaacson, lleva el nombre del biografiado pero firma otra persona. Henry Ford | Mi vida y mi obra: Autobiografía: 6 (BIOGRÁFICA) se presenta, en cambio, como autobiografía de Henry Ford.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788499897318"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bcdbad69e12fe22e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

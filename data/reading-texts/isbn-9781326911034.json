@@ -1,28 +1,45 @@
 {
   "id": "isbn-9781326911034",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en salud y prevención que buscan un texto aplicado, como anuncia Cómo llevar a la acción ¡La otra prevención! de Pablo Alberto Sanchez Donate. Quien prefiera ficción o una lectura breve encontrará aquí 314 páginas de otro tipo de contenido.",
+      "texto": "Cómo llevar a la acción ¡La otra prevención! anuncia un paso de la prevención a la acción. Pablo Alberto Sanchez Donate lo desarrolla en 314 páginas, clasificado en manuales y formación y vinculado editorialmente a salud. Es un planteamiento extenso, no una guía breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 314 páginas. Ese formato facilita subrayar, llevarlo a sesiones de trabajo y consultarlo por partes sin el peso de una encuadernación rígida.",
+      "texto": "Lulu Press publica Cómo llevar a la acción ¡La otra prevención! en tapa blanda de 314 páginas. El ISBN 9781326911034 y la fecha 2024-09-23 identifican esa presentación. Kindle y audiolibro no constan.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bacteriemia Zero: innovación y liderazgo de la enfermería en la prevención de infecciones en unidades de cuidados intensivos. centra la prevención en enfermería y cuidados intensivos. Cómo llevar a la acción ¡La otra prevención!, de Pablo Alberto Sanchez Donate, anuncia un planteamiento más general desde el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388608346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb18ed37373903ce",
+  "fuente_hash": "ed6268d963f82df0",
   "origen": "meta-web"
 }

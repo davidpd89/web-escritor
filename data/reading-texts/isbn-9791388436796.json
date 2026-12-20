@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El escondite: 0 (Viva la vida) está orientado al público infantil y puede interesar a quienes buscan lecturas breves relacionadas con la familia y el desarrollo personal. Sus 36 páginas sitúan la obra lejos de las novelas juveniles extensas. Tampoco responde a la búsqueda de un manual de crianza dirigido específicamente a adultos.",
+      "texto": "Viva la vida es la colección de El escondite: 0 (Viva la vida), de Estefanía Pazos, un título infantil de Babidi-bú. Su extensión breve y el asunto del escondite marcan una lectura infantil corta.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El escondite: 0 (Viva la vida) se presenta en tapa dura, con 36 páginas en castellano. La edición de Babidi-bú ofrece un libro físico breve, apropiado para lecturas compartidas y para guardarlo después en una biblioteca infantil. Su encuadernación rígida facilita conservarlo frente al desgaste de las consultas repetidas.",
+      "texto": "Babidi-bú lo edita en tapa dura con 36 páginas, en castellano, dentro de Viva la vida. El escondite: 0 (Viva la vida) consta solo en ese formato, con fecha editorial 2026-11-02. No hay tapa blanda ni edición digital registradas para este cuento de Estefanía Pazos.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fini se come su miedo: 0 (La mirada de Daniel) pone una emoción, el miedo, en el centro del título. El escondite: 0 (Viva la vida) pone en cambio un juego, el escondite, y pertenece a Viva la vida frente a La mirada de Daniel.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388436703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2c99e5d7f321b00f",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

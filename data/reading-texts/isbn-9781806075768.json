@@ -4,35 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños pequeños que comparten la rutina de acostarse con sus familiares, especialmente cuando se quiere incorporar la voz de la abuela a ese momento. Su propuesta se basa en escuchar mensajes breves, por lo que encaja menos con quienes buscan un cuento de argumento desarrollado.",
+      "texto": "Cuatro familias de animales dan mensajes de buenas noches en Abuelita, dame las buenas noches (Libros sonoros grabables). Joanne Parry reserva la última página para un mensaje especial de la abuela.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro combina mensajes sonoros de familias de animales con una grabación personalizable en la página final. Para registrar la voz de la abuela, se mantiene pulsado el botón hasta oír un pitido, se habla y después se libera. Una pulsación permite reproducir el mensaje, que puede sustituirse por nuevas grabaciones.",
+      "texto": "Botón de sonido en la última página: se mantiene presionado hasta el pitido, se habla y se suelta al terminar. Pulsarlo reproduce el mensaje y permite volver a grabarlo tantas veces como se desee.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física consta de 10 páginas de cartón e incorpora un mecanismo de grabación y reproducción sonora. La rigidez de las páginas facilita su manipulación durante la lectura compartida, mientras que el mensaje personalizado permite reutilizar el libro en distintas noches.",
+      "texto": "Libros sonoros grabables define la presentación de Joanne Parry en Ediciones Usborne: cartón, tapa dura y 10 páginas. ISBN 9781806075768 y fecha 2026-11-11 corresponden a esa salida en castellano. El botón de la última página permite grabar y regrabar el mensaje de la abuela.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡Miau! Sonidos de los animales. Mi primer libro de sonidos (Libros con sonido) también trabaja con sonidos de animales de compañía. Abuelita, dame las buenas noches (Libros sonoros grabables) se distingue porque la abuela puede grabar su propio mensaje en la última página.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408323112"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a4e536849c6f0ad1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

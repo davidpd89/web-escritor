@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en las historias románticas y en novelas centradas en las relaciones sentimentales. Sus 252 páginas ofrecen una extensión intermedia para quienes buscan ficción juvenil, frente a lectores que prefieren aventuras fantásticas o investigaciones criminales como eje narrativo.",
+      "texto": "Relato juvenil de romance firmado por Holly Lampert, con 252 páginas publicadas en octubre de 2026. El título Premier Love (FRIENDS CONNECTION) apunta a una historia centrada en vínculos cercanos dentro de su línea editorial.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 252 páginas forman un volumen de extensión moderada que puede llevarse durante los desplazamientos cotidianos o conservarse en una colección de novelas románticas. Kindle permite continuar la lectura desde dispositivos compatibles y adaptar el tamaño de letra a las preferencias personales.",
+      "texto": "Dos ediciones figuran para Premier Love (FRIENDS CONNECTION): tapa blanda con 252 páginas y versión Kindle. Laura Loyo Ezquerro figura como editorial de esta edición en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Sunshine in Love (FRIENDS CONNECTION), de Holly Lampert, comparte autoría y pertenencia a FRIENDS CONNECTION, mientras que Solo tú eres para mí: Sólo nosotros I, de Holly Lampert, mantiene la misma firma sin compartir esa etiqueta. Con ambas difiere en el título propio de cada entrega del catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409958931",
+        "isbn-9791388039911"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9e0217cd74a6c2a6",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

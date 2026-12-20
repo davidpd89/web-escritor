@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguro De Tordesillas, de Pedro Fernández de Velasco (Conde de Ha, encaja con quien se interesa por un episodio histórico concreto en un texto breve. Con 156 páginas, se lee en pocas sesiones, pero no encaja con quien busque un panorama general extenso.",
+      "texto": "Tordesillas y un seguro dan título a Seguro De Tordesillas, de Pedro Fernández de Velasco (Conde de Ha. La editorial lo sitúa en historia y lo ofrece en castellano. Sus 156 páginas se concentran en ese asunto ligado a Tordesillas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Seguro De Tordesillas, de Pedro Fernández de Velasco (Conde de Ha, solo está disponible en tapa blanda, y esa opción basta para un libro de 156 páginas que se lee en pocas sesiones. La edición de Legare Street Press en castellano, publicada el 2023-07-18, resulta cómoda para una lectura concentrada y para volver sobre un pasaje concreto sin cargar con un volumen pesado.",
+      "texto": "Con ISBN 9781021243829, Seguro De Tordesillas salió en tapa blanda en Legare Street Press el 2023-07-18. Son 156 páginas en castellano en un solo volumen. No aparece otra encuadernación entre los formatos disponibles.",
       "evidencias": [
+        "isbn13",
         "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma",
         "fecha_publicacion",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ejercicios Metódicos Para Facilitar El Estudio De La Historia De España... propone ejercicios para estudiar la historia de España. Seguro De Tordesillas se centra en un seguro ligado a Tordesillas, no en ejercicios de estudio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021237729"
       ]
     }
   ],

@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el pensamiento filosófico y el ensayo de reflexión. Sus 168 páginas permiten abordar una obra de extensión moderada, alejada de las preferencias de quienes buscan ficción argumental.",
+      "texto": "Eugenio Trías escribe sobre la memoria perdida de las cosas en Clásicos Radicales. Es ensayo filosófico breve en extensión, centrado en la relación con los objetos que anuncia el título.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 168 páginas y permite realizar anotaciones directamente sobre el papel. El formato Kindle facilita la consulta durante los desplazamientos y permite ajustar el tamaño de la letra.",
+      "texto": "Taurus publica La memoria perdida de las cosas (Clásicos Radicales), de Eugenio Trías, en tapa blanda con 168 páginas y también en Kindle. Son los dos formatos disponibles para este ensayo filosófico breve. La fecha editorial es el 28 de mayo de 2026, dentro de Clásicos Radicales.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los límites del mundo (Ensayo), de Eugenio Trías, comparte autor y desplaza el foco hacia los límites del mundo. No-cosas: Quiebras del mundo de hoy (Pensamiento), de Byung-Chul Han, dialoga por las cosas negadas en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387605681",
+        "isbn-9788430624348"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "795dd31855036ae6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

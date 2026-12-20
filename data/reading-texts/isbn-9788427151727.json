@@ -1,29 +1,39 @@
 {
   "id": "isbn-9788427151727",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan pensar la intersección entre identidad gay y vida católica desde el testimonio personal de H. G. Serrano. No encaja con quien espera un manual doctrinal o un texto ajeno a religión y espiritualidad.",
+      "texto": "H. G. Serrano formula Sycomorus: Gay en un mundo católico, católico en un mundo gay: 8 (Nocturlabio) como doble pertenencia. El título lo identifica como el n.º 8 de Nocturlabio.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 176 páginas se llevan fácil y resultan manejables para subrayar y releer. Es el único formato disponible en Ediciones Mensajero, con edición en castellano.",
+      "texto": "176 páginas en tapa blanda publica Ediciones Mensajero. Sycomorus: Gay en un mundo católico, católico en un mundo gay: 8 (Nocturlabio) queda en impreso único.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La montaña de los siete círculos: Autobiografía: 27 (Litteraria) se presenta como autobiografía de Thomas Merton. Sycomorus: Gay en un mundo católico, católico en un mundo gay: 8 (Nocturlabio) se reconoce por la tensión gay y católico de su subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788427152069"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf49b82984b552ed",
+  "fuente_hash": "6686e053e6118773",
   "origen": "meta-web"
 }

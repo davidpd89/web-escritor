@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La poesía es el género de Semiótica nuclear: 1309, un volumen de Ben Clark publicado por Visor Libros. Con 88 páginas, se orienta a quienes buscan una lectura poética de extensión contenida; no responde a las expectativas de quien prefiera una novela con desarrollo argumental continuo o un manual sobre semiótica.",
+      "texto": "Ben Clark publica Semiótica nuclear: 1309 como volumen de poesía de 88 páginas en Visor Libros. La numeración 1309 lo sitúa junto a otras entregas poéticas numeradas de la misma editorial. Quien busca un poemario breve y cerrado, sin la extensión de una antología amplia, encuentra aquí ese tamaño concreto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,20 +15,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Semiótica nuclear: 1309 se presenta en tapa blanda, con 88 páginas en castellano. El formato físico permite conservar el volumen de Ben Clark y volver a sus textos durante distintas sesiones de lectura. La edición pertenece al catálogo de Visor Libros y está clasificada como poesía.",
+      "texto": "Tapa blanda y 88 páginas definen la edición en castellano de Semiótica nuclear: 1309, de Ben Clark. Visor Libros la fecha el 20 de mayo de 2026 y la mantiene como único formato disponible. No hay versión Kindle ni audiolibro para este volumen 1309.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "autores",
         "editorial",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Baluarte: 1303, de Elvira Sastre, se acerca por la numeración cercana dentro de la poesía de Visor Libros. Ben Clark firma el 1309 con Semiótica nuclear, frente al título único Baluarte del 1303.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387745332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "df55ff35a9718062",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788426742063",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en los agentes IA y en comprender y crear en ese campo, como anuncia el título de Miguel Ángel Nuñez Sabin y Ramón Serrano Valero. No encaja con quien busque ficción ni con quien no quiera un enfoque de programación e inteligencia artificial.",
+      "texto": "Miguel Ángel Nuñez Sabin y Ramón Serrano Valero escriben Agentes IA. Despierte, comprenda, cree y visione el futuro dentro de PROGRAMACION E INTELIGENCIA ARTIFICIAL. El enfoque en agentes IA lo distingue de un manual general de inteligencia artificial.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en Tapa blanda, publicada por Marcombo en castellano, sin opción en Kindle ni en audiolibro entre los formatos recogidos. Sus 172 páginas hacen manejable el ejemplar para tenerlo junto al ordenador mientras se trabaja con agentes IA y volver a un apartado sin depender de una pantalla. Para quien prefiera leer en el móvil o escuchar, este título exige en cambio reservar tiempo de lectura en papel.",
+      "texto": "Agentes IA. Despierte, comprenda, cree y visione el futuro (PROGRAMACION E INTELIGENCIA ARTIFICIAL) tiene edición de Marcombo en tapa blanda, con 172 páginas, y también versión Kindle. El impreso en castellano de Miguel Ángel Nuñez Sabin y Ramón Serrano Valero lleva fecha editorial de 2026-03-05. La elección práctica es entre ese volumen de 172 páginas y leer el mismo manual en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "idioma",
         "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual práctico de inteligencia artificial en entornos sanitarios se parece en el carácter práctico, pero limita su campo a entornos sanitarios. Agentes IA. Despierte, comprenda, cree y visione el futuro se centra en agentes, según su título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413829548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e49e818ce0ba7d5",
+  "fuente_hash": "f0f089117c1e9b2f",
   "origen": "meta-web"
 }

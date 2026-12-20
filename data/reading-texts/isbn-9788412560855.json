@@ -1,31 +1,45 @@
 {
   "id": "isbn-9788412560855",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las conversaciones sobre vidrieras y creación artística centran La vidriera liberada: Conversaciones con Carlos Muñoz de Pablos (Palabras Hilanderas), de Juan Manuel Moreno Yuste. Sus 168 páginas se orientan a adultos interesados en el arte y en el diálogo con sus creadores. Quien busque una novela de ficción o un manual de técnicas artísticas encontrará un enfoque diferente, basado en conversaciones.",
+      "texto": "La vidriera liberada: Conversaciones con Carlos Muñoz de Pablos (Palabras Hilanderas), de Juan Manuel Moreno Yuste, aborda el arte de la vidriera mediante conversaciones con Carlos Muñoz de Pablos. Su planteamiento permite acercarse a esta disciplina artística a través del diálogo con una persona identificada expresamente en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vidriera liberada: Conversaciones con Carlos Muñoz de Pablos (Palabras Hilanderas) se presenta en tapa blanda, con 168 páginas y edición de Editorial Huso. El volumen físico permite consultar las conversaciones y retomar sus distintos pasajes sin utilizar dispositivos electrónicos. Su extensión ofrece una lectura centrada en un asunto artístico concreto dentro de un formato manejable.",
+      "texto": "Editorial Huso publica La vidriera liberada: Conversaciones con Carlos Muñoz de Pablos (Palabras Hilanderas) en tapa blanda. La edición de Juan Manuel Moreno Yuste reúne 168 páginas en castellano y está fechada el 29 de junio de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "categorias"
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escribir en imágenes: Conversaciones sobre el cine sensorial de Pablo Berger: 23 (Cuadernos Tecmerin), de Vicente Rodríguez Ortega, comparte con La vidriera liberada: Conversaciones con Carlos Muñoz de Pablos (Palabras Hilanderas) el uso de conversaciones para abordar una práctica artística. La diferencia está en la disciplina: Vicente Rodríguez Ortega se centra en el cine sensorial de Pablo Berger, mientras que Juan Manuel Moreno Yuste trata la vidriera mediante conversaciones con Carlos Muñoz de Pablos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410132498"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fadb5bab12aced64",
+  "fuente_hash": "b90faa529ae8bc8c",
   "origen": "copilot-web"
 }

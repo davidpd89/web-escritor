@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "K-On! Vol. 3 se dirige a lectores juveniles interesados en el cómic y el humor. Sus 128 páginas ofrecen una extensión relativamente breve; quienes busquen una novela extensa en prosa o una obra centrada en el misterio encontrarán aquí otro tipo de lectura.",
+      "texto": "Kakifly firma K-On! Vol. 3, cuyo título lo identifica como el n.º 3 de la serie. Es cómic y novela gráfica con humor, en 128 páginas editadas por Sekai Editorial. Leerlo después de los volúmenes anteriores mantiene el orden de la serie.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "K-On! Vol. 3 está editado en tapa blanda y contiene 128 páginas en castellano. Su extensión facilita transportarlo y leerlo en varias sesiones cortas, mientras que la edición física permite conservarlo junto a otros volúmenes de la colección.",
+      "texto": "Sekai Editorial edita K-On! Vol. 3 en tapa blanda, con 128 páginas en castellano. Es el único formato disponible para este volumen.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "K-On! Vol. 2 precede directamente a este tercer volumen de Kakifly y comparte serie y autor. Akane banashi, vol. 11 también numera su entrega, pero llega al volumen 11 de otra serie. La diferencia práctica está en seguir K-On! en orden o empezar una serie distinta ya avanzada.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399226904",
+        "isbn-9791388055935"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6588a3a03d5ecc3e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

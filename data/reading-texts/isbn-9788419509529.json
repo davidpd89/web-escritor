@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Matty Matheson reúne sopas, ensaladas y sándwiches en Sopas, ensaladas, sándwiches. (NeoPerson Cook). Quien busque repostería, cocina infantil o un recetario de un solo ingrediente encontrará un repertorio distinto, centrado en esos tres tipos de plato.",
+      "texto": "Sopas, ensaladas y sándwiches son las preparaciones que delimitan Sopas, ensaladas, sándwiches. (NeoPerson Cook), de Matty Matheson. El libro pertenece a NeoPerson Cook y se orienta a lectores adultos interesados en esas tres familias de platos, reunidas bajo un mismo título de cocina.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "368 páginas en tapa dura aguantan mejor el uso en cocina y el regalo. No figura Kindle, así que la consulta se hace con el volumen de Neo Person abierto junto a la encimera.",
+      "texto": "Sopas, ensaladas, sándwiches. (NeoPerson Cook) cuenta con 368 páginas y encuadernación de tapa dura. Neo Person publicó esta edición en castellano el 26 de febrero de 2026, con Matty Matheson como autor y dentro de la línea NeoPerson Cook.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cosas ricas: Recetas y rituales para compartir con la gente que quieres.(NeoPerson Cook) comparte con Sopas, ensaladas, sándwiches. (NeoPerson Cook) la colección y el interés por la preparación de comida. Samin Nosrat y Aya Brackett presentan recetas vinculadas a rituales y momentos compartidos, mientras que Matty Matheson organiza el asunto de su libro alrededor de sopas, ensaladas y sándwiches.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419509567"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "20244b546ca5ba59",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

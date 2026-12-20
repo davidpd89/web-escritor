@@ -4,39 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone, de J.K. Rowling, reúne fantasía y aventuras para público infantil y juvenil en 288 páginas. Quien prefiera lecturas realistas o muy breves tendrá aquí una novela de extensión media.",
+      "texto": "Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone pertenece a la fantasía infantil de J.K. Rowling. El título reúne las denominaciones castellana e inglesa de la obra, que forma parte del universo de Harry Potter y está clasificada también dentro de las aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "288 páginas en tapa blanda resultan más ligeras para llevar en la mochila, mientras que Kindle permite leerlas en el móvil o en un lector. La tapa blanda conserva el objeto físico; el formato digital evita cargar con el volumen.",
+      "texto": "Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone se ofrece en tapa blanda y Kindle. La edición impresa de Salamandra tiene 288 páginas en castellano y fecha editorial de 2026-12-22; Kindle constituye la alternativa digital de esta publicación.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Harry Potter y el legado maldito (Harry Potter 8): Partes uno y dos, de J.K. Rowling, comparte autoría y el nombre Harry Potter en el título. Este otro título se anuncia en dos partes, mientras que Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone se presenta como un solo volumen de 288 páginas.",
+      "texto": "Harry Potter y la piedra filosofal (Harry Potter [edición con ilustraciones de Xavier Bonet] 1): La edición perfecta para los lectores más jóvenes permite comparar dos presentaciones de la misma obra de J.K. Rowling. La versión afín destaca las ilustraciones de Xavier Bonet y su orientación hacia lectores más jóvenes, mientras que Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone incorpora ambos títulos, en castellano e inglés, en su denominación.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418796746",
-        "isbn-9788466393621"
+        "isbn-9788498388879",
+        "isbn-9788418174070",
+        "isbn-9788498382662",
+        "isbn-9788419868282",
+        "isbn-9788419275806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d01e91007800a115",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

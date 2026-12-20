@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que prefieren una extensión corta, de 170 páginas, de Lucía Huidobro. Quien busque una saga extensa o narrativa realista no encontrará ese planteamiento en La pionera del fin del mundo.",
+      "texto": "Lucía Huidobro plantea ciencia ficción en La pionera del fin del mundo, publicada por Platero Editorial el 12 de junio de 2025. La pionera del título y el fin del mundo marcan el conflicto anunciado. Son 170 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La pionera del fin del mundo, de Lucía Huidobro, solo figura en tapa blanda en la edición de Platero Editorial. Con 170 páginas, es un volumen ligero para llevar fuera de casa, leer en trayectos y terminar sin cargar una novela extensa de ciencia ficción. Al no constar Kindle ni audiolibro, la lectura queda en el ejemplar en papel.",
+      "texto": "Platero Editorial fecha el 12 de junio de 2025 La pionera del fin del mundo, de Lucía Huidobro, en castellano. El impreso en tapa blanda tiene 170 páginas de ciencia ficción. No figura Kindle, así que esa es la única vía de compra registrada.",
+      "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "idioma",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2.350, ¡El año del contacto!, de Carlos García Barbé, anuncia el futuro con una fecha y un contacto. La pionera del fin del mundo, de Lucía Huidobro, lo anuncia con una protagonista pionera y un mundo que se acaba. Ambas propuestas miran hacia adelante, pero una pone el acento en el año y la otra en la persona.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560809582"
       ]
     }
   ],

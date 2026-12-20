@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia interesados en Segovia y en sus claustros, en 166 páginas. Quien busque una novela ambientada en el pasado encontrará aquí un trabajo histórico, no ficción.",
+      "texto": "Segovia y sus claustros silenciados centran el trabajo de Carmen de Pablos Martín. Quien busca historia local segoviana encuentra aquí un estudio acotado a esos espacios, en 166 páginas.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Claustros silenciados de Segovia, de Carmen de Pablos Martín, se ofrece en tapa blanda con 166 páginas. El ejemplar se lleva a una visita, se consulta por apartados y se marca con separadores sin cargar un volumen grueso. En casa queda junto a otros libros de historia para volver a nombres y lugares.",
+      "texto": "Carmen de Pablos Martín llega con Claustros silenciados de Segovia en una sola presentación: tapa blanda de Ediciones Derviche, en castellano. Son 166 páginas, con ISBN 9791399168280 y publicación editorial el 2026-10-30, sin versión Kindle entre los formatos disponibles.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al-Mutamid de Sevilla: Un rey de leyenda (Otras narrativas) también mira a un pasado concreto, aunque centrado en un rey de Sevilla. Claustros silenciados de Segovia se desplaza en cambio a los claustros de Segovia con Carmen de Pablos Martín.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410286511"
       ]
     }
   ],

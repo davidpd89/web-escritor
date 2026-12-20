@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de humor gráfico que prefieren publicaciones de extensión reducida. Sus 51 páginas permiten una lectura breve y el título lo identifica como el n.º 3, características que lo alejan de quienes buscan novelas extensas en prosa.",
+      "texto": "El tren de la Bruja 3: El amigo imaginario se presenta como una entrega de cómic vinculada al humor. El título identifica este volumen de Carlos Gamero Morales con el número 3 y señala al amigo imaginario como elemento distintivo, dos referencias útiles para situarlo dentro de la serie.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 51 páginas en castellano. La combinación de una cubierta flexible y una extensión reducida facilita su transporte y permite disfrutar de la lectura gráfica sin manejar un volumen grueso.",
+      "texto": "Carlos Gamero Morales publica El tren de la Bruja 3: El amigo imaginario en tapa blanda, con 51 páginas en castellano. Es una edición de cómic y novela gráfica fechada el 3 de agosto de 2026. El número 3 forma parte del título de este volumen.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria) y El tren de la Bruja 3: El amigo imaginario permiten comparar entregas numeradas de cómic vinculadas a referencias mágicas. La obra de Sergio Sánchez Morán remite a la Enseñanza Mágica Obligatoria, mientras que Carlos Gamero Morales utiliza el tren de la Bruja y la figura del amigo imaginario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "209155f1b95ff071",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

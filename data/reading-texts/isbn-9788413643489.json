@@ -1,30 +1,53 @@
 {
   "id": "isbn-9788413643489",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que siguen debates de economía, política y crisis climática. No encaja con quien busque una novela o un manual práctico de empresa, porque el título anuncia planificación económica en ese contexto climático.",
+      "texto": "Paul Cockshott dirige Planificación económica en la era de la crisis climática (Estructuras y Procesos. Ciencias Sociales) a lectores interesados en discutir mecanismos de planificación frente al cambio climático. El cruce entre economía, política y poder resulta adecuado para quien busca debate macroeconómico aplicado.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Trotta es en tapa blanda, así que la lectura es en papel y permite subrayar los pasajes sobre planificación económica y crisis climática. Con 216 páginas, pesa menos que un volumen rígido para llevarlo a diario y se puede consultar por partes sin abrirlo como un libro de mesa. Para regalar a quien sigue debates de economía y política, esa misma edición en papel es la que se entrega en mano.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro examina la viabilidad y el papel de la planificación económica ante el escenario de crisis climática, adscrito a Estructuras y Procesos. Ciencias Sociales. Editorial Trotta lo publica en castellano el 16 de marzo de 2026.",
       "evidencias": [
         "titulo",
         "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Trotta distribuye Planificación económica en la era de la crisis climática (Estructuras y Procesos. Ciencias Sociales) en tapa blanda con 216 páginas en castellano, sin edición en tapa dura ni versión digital o sonora. El lanzamiento figura con fecha del 16 de marzo de 2026 bajo el sello Estructuras y Procesos. Ciencias Sociales. Quien busque lectura en pantalla o en audio no encontrará sustituto en este catálogo.",
+      "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Manual de resistencia económica: Lo que se ve y lo que no se ve de tu dinero, de Chico Alba, centrado en finanzas cotidianas, aquí el debate se sitúa en la planificación económica ante la crisis climática. Con Un lugar al que llegar: Mapa político de la transición energética: 6 (Regiones Salvajes), de Daniel Carralero, Marta Victoria, Cristóbal Gallego, comparte el eje energético pero prioriza el diseño de planificación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409941605",
+        "isbn-9791399008128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3b293e0f03faf2d",
-  "origen": "meta-web"
+  "fuente_hash": "c042afcbf9c281c2",
+  "origen": "gemini-web"
 }

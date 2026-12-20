@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca relatos en castellano y una lectura contenida de 172 páginas. No encaja con quien espera una novela extensa, porque Pictures Of Me figura en Relatos y consta de 172 páginas en tapa blanda.",
+      "texto": "Pictures Of Me, de Lino García Morales, se sitúa en el terreno de los relatos, con elementos de fantasía y misterio en su clasificación editorial. El título introduce una referencia a imágenes personales, mientras que su vinculación con el cómic y la novela gráfica añade una dimensión narrativa visual a las materias asociadas con la obra.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es Tapa blanda, con 172 páginas en edición de Bod - Books On Demand. Ese formato de Pictures Of Me facilita el transporte y la anotación, y corresponde a la edición publicada el 2026-09-25.",
+      "texto": "Pictures Of Me tiene una edición de 172 páginas en tapa blanda, publicada por Bod - Books On Demand. El volumen de Lino García Morales está editado en castellano y lleva fecha del 25 de septiembre de 2026. La extensión corresponde a esta edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
         "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antes de que te Extingas, de Takashi Ushiroyato, y Pictures Of Me, de Lino García Morales, utilizan títulos que remiten a la identidad personal y a la existencia. La diferencia está en la perspectiva anunciada: Pictures Of Me apunta a imágenes del propio yo, mientras que Antes de que te Extingas introduce una referencia directa a la desaparición de alguien.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388487354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "717ccc8aef063f46",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

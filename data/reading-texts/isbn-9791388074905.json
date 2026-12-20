@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para seguidores de la aventura clásica en tira de prensa y de la colección de Frank Robbins. JOHNNY HAZARD 1961-1964 Sundays pages recopila páginas dominicales y se encuadra en Aventuras y Cómic y novela gráfica. No es lectura para quien busca novela contemporánea o relato solo textual.",
+      "texto": "Las páginas dominicales de JOHNNY HAZARD correspondientes a 1961-1964 constituyen el contenido de esta obra de Frank Robbins. Su formato de cómic de aventuras interesa a lectores adultos que buscan historietas organizadas alrededor de un personaje y un periodo de publicación concreto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa dura, con 192 páginas, en edición de Sin Fronteras. La tapa dura mantiene el color dominical y el formato grande de las Sundays.",
+      "texto": "JOHNNY HAZARD 1961-1964 Sundays pages se publica en tapa dura, con 192 páginas. Sin Fronteras presenta esta edición en castellano, identificada con el ISBN 9791388074905, dedicada a las páginas dominicales de Frank Robbins.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pack - johnny hazard comparte con JOHNNY HAZARD 1961-1964 Sundays pages el protagonista JOHNNY HAZARD y la autoría de Frank Robbins. El primero se presenta como un conjunto de aventuras centradas en combates aéreos, mientras que el segundo delimita su contenido a las páginas dominicales publicadas entre 1961 y 1964.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388441318"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "35f3551a4ca12c0b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

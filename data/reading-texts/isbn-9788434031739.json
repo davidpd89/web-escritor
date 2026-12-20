@@ -1,27 +1,50 @@
 {
   "id": "isbn-9788434031739",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las relaciones entre economía, progreso científico y problemas sociales. Su perspectiva histórica queda alejada de quienes buscan instrucciones para gestionar empresas o aplicar técnicas financieras actuales.",
+      "texto": "Quien estudia el pensamiento económico español de 1838-1849 tiene aquí una antología de Ramón de la Sagra editada por alfonso sánchez hormigo. El estudio introductorio acompaña unos escritos alejados de la economía clásica.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las Lecciones de Economía social (1840) resumen su ideario reformista, con influencias de Villeneuve-Bargemont, Constantin Pecqueur y Ahrens. Su propuesta parte de analizar los males sociales para aplicar después los remedios.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 596 páginas de textos económicos acompañados de un estudio introductorio. La estructura de antología permite distribuir la lectura en sesiones dedicadas a cada escrito y realizar consultas independientes.",
+      "texto": "596 páginas en tapa blanda de Agencia Estatal Boletín Oficial del Estado forman el número 34 de Clásicos del Pensamiento Económico Español. Dentro van los escritos de Ramón de la Sagra de 1838-1849 con estudio introductorio de alfonso sánchez hormigo, en castellano y sin otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Discursos sobre economía política y otros escritos: 35 (Clásicos del Pensamiento Económico Español) continúa la misma colección con Enrique Ramos Muñoz. La diferencia está en el autor y el periodo: aquí manda Ramón de la Sagra y su Economía Social de 1840.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788434031722"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bf572a6002cedf5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8e006b31205e3293",
+  "origen": "meta-web"
 }

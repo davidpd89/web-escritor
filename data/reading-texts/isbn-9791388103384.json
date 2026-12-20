@@ -4,46 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historias románticas de ambientación histórica que disfrutan de la narración mediante dibujos. Se aparta de quienes buscan una novela exclusivamente textual o un romance contemporáneo, pues los compromisos matrimoniales y las convenciones sociales de la Inglaterra del siglo XVIII condicionan la historia.",
+      "texto": "Ana Oncina Tortosa adapta el cortejo de Elizabeth Bennet y el señor Darcy para lectores que prefieren la novela gráfica sobre la Inglaterra del siglo XVIII. Funciona para quien ya conoce el armazón de Orgullo y prejuicio y quiere revisitarlo en 320 páginas ilustradas. Si buscas un análisis crítico extenso o una novela en prosa íntegra, este formato cumple otro papel.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela gráfica romántica que utiliza los encuentros sociales y las relaciones sentimentales para explorar las expectativas matrimoniales de su época. Los bailes y las reuniones de las hermanas Bennet sirven para desarrollar tanto los vínculos amorosos como la responsabilidad social asociada a la elección de marido.",
+      "texto": "Bailes, encuentros sociales y matrimonios concertados vertebran una lectura centrada en las restricciones de época, con apoyo del Ministerio de Cultura.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Planeta Cómic reúne en un estuche la novela gráfica de 320 páginas, encuadernada en tapa dura, y varios complementos. Además del libro, el conjunto contiene una camiseta, cuatro postales y una réplica de la carta escrita por el señor Darcy.",
+      "texto": "Planeta Cómic reúne 320 páginas en cartoné con un cofre coleccionable, camiseta, carta facsímil de Mr. Darcy y cuatro tarjetas ilustradas. Se publica en castellano el 2026-11-25 con ISBN 9791388103384 bajo el sello Tapa dura · Planeta Cómic. Está pensada como tirada de regalo con complementos físicos más allá del cómic.",
       "evidencias": [
         "editorial",
-        "titulo",
         "numero_paginas",
         "formato_edicion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 320 páginas de narración gráfica en una edición concebida también como objeto de colección. El estuche, la camiseta, las postales y la reproducción de la carta aportan elementos adicionales para quienes buscan un regalo que incluya algo más que el libro.",
+      "texto": "Tapa dura con extras físicos de Planeta Cómic contrasta con la opción Kindle, sin que conste edición en rústica estándar. Elegir el volumen impreso aporta los objetos del estuche y las 320 páginas en castellano. El formato digital deja fuera esos añadidos materiales.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Croqueta y Empanadilla en Japón (Novela gráfica) comparte autoría y medio narrativo con esta obra de Ana Oncina Tortosa. La diferencia se encuentra en el marco de referencia: frente a la localización japonesa anunciada por aquel título, esta novela gráfica aborda las relaciones amorosas y las convenciones matrimoniales de la Inglaterra del siglo XVIII.",
+      "texto": "Croqueta y Empanadilla en Japón (Novela gráfica), de Ana Oncina Tortosa comparte autoría y formato de viñetas, pero abandona el drama de época decimonónico de Orgullo y prejuicio (Novela gráfica) Edición especial.",
       "evidencias": [
         "afines_catalogo",
         "autores",
@@ -57,6 +60,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d37ec66ca6ec6142",
-  "origen": "chatgpt-web"
+  "fuente_hash": "633cadf2a7e96540",
+  "origen": "gemini-web"
 }

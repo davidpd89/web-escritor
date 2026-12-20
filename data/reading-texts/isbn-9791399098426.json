@@ -4,22 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un libro de Ricardo de Pascual en castellano, con 180 páginas. No encaja con quien busca una novela o un relato con personajes y trama continuada, porque Vértebra: 42 (Letra Bastarda) se presenta como poesía.",
+      "texto": "Ricardo de Pascual ocupa el número 42 de Letra Bastarda con Vértebra: 42 (Letra Bastarda). Letraversal lo incluye en poesía y lo publica en castellano. Son 180 páginas fechadas el 18 de marzo de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Letraversal. Con 180 páginas, ese formato se lleva con facilidad y permite leerlo a ratos o volver a poemas concretos sin cargar un volumen rígido.",
+      "texto": "Vértebra: 42 (Letra Bastarda) se limita a tapa blanda entre los formatos disponibles de Letraversal. La edición de Ricardo de Pascual suma 180 páginas en castellano. Su ISBN es 9791399098426 y salió el 18 de marzo de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Espacios liminales: 48 (Letra Bastarda), de Nacho Pérez Cerón, comparte colección con Vértebra: 42 (Letra Bastarda). Cambian el autor, Ricardo de Pascual, y el número dentro de Letra Bastarda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388528019"
       ]
     }
   ],

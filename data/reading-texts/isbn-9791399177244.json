@@ -1,30 +1,40 @@
 {
   "id": "isbn-9791399177244",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "TERRITORIO. arquia/próxima 2026: X Edición (arquia/catálogos) encaja con lectores adultos interesados en arte, diseño y territorio. Quien busque una novela o una guía práctica general encontrará un catálogo especializado de 208 páginas.",
+      "texto": "Fundación Arquia y José María Sánchez García firman TERRITORIO. Arquia/próxima 2026: X Edición (arquia/catálogos). Es un catálogo vinculado a esa X Edición, no un manual general de arquitectura.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "TERRITORIO. arquia/próxima 2026: X Edición (arquia/catálogos), de Fundación Arquia y José María Sánchez García, consta solo en tapa blanda. Sus 208 páginas se manejan bien para revisar el catálogo en mesa, llevarlo a una presentación o consultarlo junto a otros materiales de arte y diseño. No figura Kindle entre los formatos disponibles, así que la consulta en móvil o lector electrónico no es una vía prevista para esta edición.",
+      "texto": "208 páginas en tapa blanda publica Fundación Arquia para TERRITORIO. Arquia/próxima 2026: X Edición (arquia/catálogos). La edición en castellano tiene fecha editorial 2026-10-22 y se incluye en guías y referencia y arte y diseño. No constan tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arganzuela: Atocha Delicias Legazpi se concentra en Atocha, Delicias y Legazpi. TERRITORIO. Arquia/próxima 2026: X Edición (arquia/catálogos) se presenta como catálogo de una edición concreta, la X Edición.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415801788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b74f342e9a8104b7",
+  "fuente_hash": "a778ce25d37e7ae5",
   "origen": "meta-web"
 }

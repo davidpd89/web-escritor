@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en obras situadas entre la fantasía y el terror, con una extensión de 136 páginas. Por su género, se aleja de las preferencias de quienes buscan exclusivamente narrativa realista o historias cotidianas.",
+      "texto": "El coleccionista de sombras: Las crónicas de Blackwood Bay, de José María Ávila Pérez, combina terror y fantasía. Su título presenta la figura de un coleccionista de sombras y la vincula con Blackwood Bay, dentro de una obra de 136 páginas orientada a lectores adultos de narrativa fantástica y de terror.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 136 páginas en castellano y permite llevar el ejemplar durante los desplazamientos. Su extensión resulta manejable para distribuir la lectura en sesiones breves sin cargar con un volumen demasiado grueso.",
+      "texto": "Las 136 páginas de El coleccionista de sombras: Las crónicas de Blackwood Bay se presentan en tapa blanda. Punto Rojo Libros publica esta obra de José María Ávila Pérez en castellano, con fecha del 15 de octubre de 2026 y el ISBN 9787548515173.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cosamala (Novela Gótica) / Wicked Thing (a Gothic Novel), de Alana S. Portero, comparte con El coleccionista de sombras: Las crónicas de Blackwood Bay su vinculación con formas de narrativa oscura. El primero se identifica expresamente como novela gótica; José María Ávila Pérez sitúa su obra entre el terror y la fantasía, con Blackwood Bay como referencia de sus crónicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073948531"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5bac4172e577fa46",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788478857487",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a profesionales sanitarios y estudiantes de medicina interesados en la terapéutica dermatológica. Su carácter de manual especializado y sus 424 páginas lo alejan de las lecturas divulgativas dirigidas al público general que busca consejos cotidianos sobre el cuidado de la piel.",
+      "texto": "Quien trabaja con terapéutica médica en dermatología encuentra aquí un manual en su segunda edición. Gloria Garnacho Saucedo, Manuel Gutiérrez Galán y Rafael Salido Vallejo firman un texto de consulta profesional, no una introducción general.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La segunda edición se presenta en tapa blanda, con 424 páginas en castellano. El soporte impreso permite incorporar anotaciones, marcar contenidos de interés y utilizar el manual como material de consulta durante el estudio de la terapéutica dermatológica.",
+      "texto": "424 páginas en tapa blanda forman la única presentación de esta segunda edición de Grupo Aula Médica. No figura Kindle ni audiolibro entre los formatos, así que la consulta de terapéutica médica en dermatología queda ligada a ese volumen impreso en castellano.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dermatología general básica, de Juan Ferrando Barberá, se anuncia como base general, mientras este manual se centra en terapéutica médica. Guía Esencial de Psicogeriatría cambia de especialidad y se orienta, por su título, a la psicogeriatría.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788478857500",
+        "isbn-9788411064590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d409da5ebd37b1a7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9f1d9a7093fd0bbb",
+  "origen": "meta-web"
 }

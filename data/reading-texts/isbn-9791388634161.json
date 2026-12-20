@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca en La salud está en tus manos, de Sotoc Patriciu Florín, una lectura sobre salud en castellano. Entra en Nutrición y bienestar y no encaja con quien espere ficción o un manual clínico extenso.",
+      "texto": "Sotoc Patriciu Florín titula su propuesta La salud está en tus manos, con la responsabilidad personal como idea de partida. Interesa a quien busca un libro de salud de 156 páginas centrado en lo que puede hacer por sí mismo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 156 páginas pesa poco, se subraya y se lleva en la mochila sin añadir volumen.",
+      "texto": "La salud está en tus manos, de Sotoc Patriciu Florín, se edita en Punto Rojo Libros S.l. en tapa blanda. El volumen en castellano suma 156 páginas y su publicación editorial es el 27 de noviembre de 2026; es el único formato disponible.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Activa tus mitocondrias: El secreto para una vida más longeva, de Antonio Valenzuela, centra su propuesta en las mitocondrias y en vivir más años. La salud está en tus manos, en cambio, plantea el cuidado desde el control personal que anuncia su título, sin nombrar un mecanismo corporal concreto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413442747"
       ]
     }
   ],

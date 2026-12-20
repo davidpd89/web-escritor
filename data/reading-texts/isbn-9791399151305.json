@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patrick Barb firma 230 páginas de terror con fantasía y aventuras para público adulto. Quien evite el terror o busque romance contemporáneo no encontrará ese registro en La Casa de las Nueces: 36.",
+      "texto": "Patrick Barb firma La Casa de las Nueces: 36 dentro del terror. El título lo identifica como el n.º 36, dato a tener en cuenta si se sigue la numeración de Dimensiones Ocultas Paperback.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "230 páginas caben bien en tapa blanda para lectura continuada sin peso excesivo. Es el formato disponible, sin versión Kindle para alternar con el móvil.",
+      "texto": "230 páginas en tapa blanda forman la edición de Dimensiones Ocultas Paperback de La Casa de las Nueces: 36. No hay Kindle ni audiolibro entre los formatos de Patrick Barb en este caso.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carcoma, de Layla Martínez, aparece junto a La Casa de las Nueces: 36 entre las lecturas cercanas de terror. Frente a ese título sin numeración visible, el de Patrick Barb lleva el 36 en el propio nombre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788494704376"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61d01e144b9f176c",
+  "fuente_hash": "f2b24bef052f0cec",
   "origen": "meta-web"
 }

@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alberto Cormillot se ocupa de prepararse para una longevidad plena y saludable en 124 páginas. Quien busque ficción o temas ajenos a la salud y el paso de los años no encaja aquí.",
+      "texto": "Longevidad plena y saludable orienta el libro de Alberto Cormillot. Prepararse para vivir más es la pregunta que formula el título.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vivimos más, lleguemos mejor tiene 124 páginas en tapa blanda, una extensión ligera para leer a ratos y volver sobre consejos concretos. Es el único formato disponible, así que la consulta fuera de casa depende de llevar el ejemplar. En papel se anotan rutinas y se marca lo que se quiera revisar después.",
+      "texto": "124 páginas forman el volumen en tapa blanda. No constan otros formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Medicina de la longevidad: Optimiza tu salud celular y envejece mejor, de Francisco Martínez Peñalver, comparte la longevidad como tema. Vivimos más, lleguemos mejor la plantea como preparación para una longevidad plena y saludable.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388406027"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee14817de05d0e43",
+  "fuente_hash": "80f06055b0be08e7",
   "origen": "meta-web"
 }

@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bilbao aparece en el título de Bilbao. Fiebre y veneno (Novela), de Santiago Valcárcel Alonso. Quien busca misterio con anclaje urbano tiene esa pista; quien evita el thriller no encaja.",
+      "texto": "Bilbao da título a esta novela de Santiago Valcárcel Alonso, planteada como misterio. Quien busca narrativa contemporánea con ese componente y una extensión contenida encuentra aquí 298 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bilbao. Fiebre y veneno (Novela), de Santiago Valcárcel Alonso, se publica en Tapa blanda con Ediciones Beta III Milenio. Sus 298 páginas dan un tamaño cómodo para lectura continuada y para llevarlo a diario. En papel resulta sencillo retroceder a una escena anterior o dejar el punto marcado entre sesiones.",
+      "texto": "9791387673406 identifica la salida de Ediciones Beta III Milenio, S.l. fechada el 20 de abril de 2026. Bilbao. Fiebre y veneno (Novela) consta en tapa blanda con 298 páginas en castellano. Kindle y audiolibro quedan fuera de los formatos registrados para Santiago Valcárcel Alonso en esta referencia.",
       "evidencias": [
+        "isbn13",
+        "edicion",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El asesino que murió de viejo (Novela), de Ángel Barrios Begoña, este título sitúa el misterio en Bilbao desde el propio nombre. Muerte en la mina (Novela), de Acelino Ramos Ruiz, desplaza en cambio el escenario que anuncia su título a una mina.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387673437",
+        "isbn-9791387673482"
       ]
     }
   ],

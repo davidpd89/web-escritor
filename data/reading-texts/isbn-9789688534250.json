@@ -1,40 +1,48 @@
 {
   "id": "isbn-9789688534250",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viktor E. Frankl aborda el análisis existencial y la conciencia espiritual del ser humano en 240 páginas de psicología y ensayo. No es una novela ni un manual de ejercicios rápidos para quien busque ficción o instrucciones paso a paso.",
+      "texto": "Viktor E. Frankl y el sentido último orientan la lectura hacia el análisis existencial. Quien busque la conciencia espiritual del ser humano desde esa firma encuentra el tema en el propio subtítulo.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Análisis existencial y conciencia espiritual del ser humano son las dos cuestiones que anuncia El Hombre En Busca del Sentido Último. Viktor E. Frankl las reúne también bajo el título en inglés Man's Search for Ultimate Meaning.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para releer y anotar ideas, la tapa blanda de 240 páginas permite subrayar y volver a pasajes concretos. Kindle resulta útil si se quiere consultar el texto en el móvil y buscar términos dentro del libro.",
+      "texto": "Editorial Planeta ofrece tapa blanda y Kindle para este título de Viktor E. Frankl. El impreso suma 240 páginas en castellano, dato que no se traslada igual a la lectura en Kindle.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis), de Julia Kristeva, comparte el cruce entre pensamiento psicológico y fe. Viktor E. Frankl se diferencia por centrarse en el análisis existencial y la conciencia espiritual del ser humano.",
+      "texto": "La presencia ignorada de Dios: Psicoterapia y religión comparte autor, Viktor Frankl, y desplaza el acento hacia psicoterapia y religión. Dogma y convicción: Comprensión psicológica del abuso espiritual, de Miguel Perlado, se diferencia al centrarse en el abuso espiritual.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425454462"
+        "isbn-9788425454745",
+        "isbn-9788425454677"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5851ad6e504749df",
+  "fuente_hash": "15a7fe41a9bddace",
   "origen": "meta-web"
 }

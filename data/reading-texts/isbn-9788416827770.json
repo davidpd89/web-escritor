@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la narrativa literaria de Virginia Woolf y en historias centradas en la convivencia familiar. La estancia junto al mar y la expectativa de visitar un faro sitúan la lectura lejos de las aventuras dominadas por la acción.",
+      "texto": "Al Faro: 81 (NUEVA FONTANA), de Virginia Woolf, se orienta a lectores adultos de narrativa literaria interesados en una historia familiar situada junto al mar. La presencia de una excursión al faro cuya realización resulta incierta introduce una expectativa concreta en torno a la familia y sus planes.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,30 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta la novela en castellano a lo largo de 256 páginas. Su extensión permite llevar el volumen durante los desplazamientos y alternar la lectura fuera de casa con sesiones más prolongadas.",
+      "texto": "Al Faro: 81 (NUEVA FONTANA) tiene 256 páginas en tapa blanda. Olmak Trade figura como editorial de esta publicación en castellano, fechada el 2026-10-31. El número 81 y la denominación NUEVA FONTANA permiten identificar esta versión de la obra de Virginia Woolf.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "idioma",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al faro: Nueva traducción al español: 82 (Clásicos en español) presenta la misma obra de Virginia Woolf con una nueva traducción. La señora Dalloway (edición especial limitada con cantos tintados) comparte autoría, pero sustituye el entorno familiar junto al mar por una jornada en la vida de una mujer de clase alta.",
+      "texto": "Al faro: Nueva traducción al español: 82 (Clásicos en español) permite comparar otra versión de la misma historia familiar junto al mar con Al Faro: 81 (NUEVA FONTANA). La primera anuncia expresamente una nueva traducción al español y pertenece a Clásicos en español; la segunda figura bajo NUEVA FONTANA y está publicada por Olmak Trade.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781836472568",
-        "isbn-9788491057031"
+        "isbn-9781836472568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "41889b5b85a43bed",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

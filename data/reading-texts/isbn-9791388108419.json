@@ -4,32 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en la fantasía académica, los misterios sobrenaturales y las relaciones románticas entre personajes enfrentados. Encaja menos con quienes prefieren romances ligeros, debido a la presencia de asesinatos, secuelas de guerra y prácticas de magia oscura.",
+      "texto": "Mira Winters, antes sanadora y ahora matriculada en la Universidad de Ivercrest, protagoniza una historia de magia oscura y asesinato en el campus. Aidric Dawson, Portador letal y exsoldado, actúa como aliado en esa investigación.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El hechizo más oscuro combina fantasía universitaria, investigación criminal y tensión romántica. El conflicto sentimental se desarrolla en paralelo a una conspiración que amenaza a la comunidad mágica, mientras los protagonistas afrontan las consecuencias personales de una guerra anterior.",
+      "texto": "Demonología, hechizos malignos y una cicatriz incurable marcan el conflicto de Mira Winters tras la guerra. La conspiración en la sociedad mágica y la amenaza de otra guerra sostienen la tensión junto a Aidric Dawson.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación resistente para conservar una novela de 552 páginas. Kindle facilita la lectura de una obra extensa sin cargar con el volumen físico. El audiolibro permite seguir la narración durante desplazamientos o actividades compatibles con la escucha.",
+      "texto": "Faeris publica 552 páginas en tapa dura, con Kindle y audiolibro como alternativas. Es la extensión más larga entre los formatos citados para El hechizo más oscuro de Wanda Hellmund.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatema (edición limitada) (El Bosque Voraz 1) (Campaña | Ahora por menos) también combina magia sombría y un asesino protector, con Maevyth cruzando una frontera prohibida. Aquí el escenario es la Universidad de Ivercrest y el detonante, un asesinato en el campus investigado por Mira Winters.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466393553"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bfca3e0ff9b3b752",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

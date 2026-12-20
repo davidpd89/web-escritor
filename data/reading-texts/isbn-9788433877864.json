@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier López Alós ensaya sobre lo postacadémico en Homo postacademicus: de la reproducción a la supervivencia (Filosofía y Pensamiento), con 234 páginas. Quien busque ficción o divulgación ligera encontrará ensayo y filosofía para público adulto.",
+      "texto": "Homo postacademicus: de la reproducción a la supervivencia (Filosofía y Pensamiento) plantea una reflexión sobre el paso de la reproducción a la supervivencia en el ámbito académico. Javier López Alós sitúa esta cuestión dentro del ensayo filosófico, por lo que interesa a lectores adultos que estudian la universidad y las transformaciones de la actividad académica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Homo postacademicus: de la reproducción a la supervivencia (Filosofía y Pensamiento), de Javier López Alós, suma 234 páginas de ensayo y filosofía. En tapa blanda de Editorial Universidad de Granada se subraya, se cita en trabajos y se lleva a la biblioteca con poco peso; al ser el único formato disponible, la lectura y las notas quedan en papel.",
+      "texto": "Homo postacademicus: de la reproducción a la supervivencia (Filosofía y Pensamiento) tiene 234 páginas en tapa blanda. Editorial Universidad de Granada publica esta edición en castellano de Javier López Alós. El volumen está fechado en enero de 2026 y pertenece a Filosofía y Pensamiento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crítica, docencia y universidad: Ensayos en homenaje a Antonio Miguel López Molina (Análisis y crítica) comparte con Homo postacademicus: de la reproducción a la supervivencia (Filosofía y Pensamiento) el interés por la universidad como objeto de reflexión. La obra de Ana Isabel Rábade Obradó, Mariana Urquijo Reguera y Laura Herrero Olivera se presenta como un conjunto de ensayos de homenaje relacionados con la docencia universitaria. Javier López Alós, en cambio, centra su título en el paso de la reproducción a la supervivencia dentro del ámbito académico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387789756"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "082493b14b824130",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

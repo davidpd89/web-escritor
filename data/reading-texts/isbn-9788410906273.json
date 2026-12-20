@@ -1,32 +1,40 @@
 {
   "id": "isbn-9788410906273",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "DrPH Brenda J. Hernández-Rivera escribe unas memorias de 70 páginas sobre un amor peludo. Quien busque una novela extensa o una guía práctica encontrará un relato breve y personal.",
+      "texto": "Mi gordita y yo: Memorias de un amor peludo anuncia memorias desde el subtítulo y firma DrPH Brenda J. Hernández-Rivera. Con 70 páginas, es un relato personal breve, no una biografía extensa.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "70 páginas en tapa blanda de Editorial Letra Minúscula, en castellano y con publicación editorial el 3 de abril de 2026, forman el único formato disponible de Mi gordita y yo: Memorias de un amor peludo. Sin Kindle ni audiolibro entre los formatos disponibles, estas memorias se leen y se prestan en papel. Su extensión de 70 páginas permite terminarlas en poco tiempo y guardar el ejemplar sin ocupar el espacio de una novela extensa.",
+      "texto": "Editorial Letra Minúscula publica Mi gordita y yo: Memorias de un amor peludo en tapa blanda. El volumen tiene 70 páginas y no aparece en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
         "titulo",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Por miedo a decepcionar: Una historia de superación, fútbol y vida (No Ficción), de Robin Le Normand, también se apoya en una historia personal, pero la suya se vincula al fútbol. Mi gordita y yo: Memorias de un amor peludo centra su subtítulo en un amor peludo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408318811"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "213dcd94af4e1595",
+  "fuente_hash": "f989e7ca63375045",
   "origen": "meta-web"
 }

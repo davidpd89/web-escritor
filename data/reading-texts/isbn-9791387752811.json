@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 144 páginas, Cómo ser un líder (Pensamiento Ilustrado) encaja con lectores atraídos por el cruce entre filosofía, poder y reflexión sobre el mando. Plutarco ofrece un texto breve que funciona para consultas puntuales, aunque puede quedarse corto para quien busque manuales operativos actuales o tratados extensos.",
+      "texto": "Plutarco firma Cómo ser un líder dentro de Pensamiento Ilustrado, entre filosofía, economía y empresa y poder y política. Sus 144 páginas lo plantean como lectura breve sobre liderazgo desde un autor clásico. El cruce entre filosofía y liderazgo define a su lector adulto.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editado en tapa dura por Editorial Alma, este ejemplar de 144 páginas resiste bien el manejo repetido y las estanterías. Su extensión contenida favorece una lectura seguida en pocas sesiones y un acabado sobrio para regalar. Carece de alternativas en tapa blanda o formato electrónico.",
+      "texto": "Editorial Alma edita Cómo ser un líder solo en tapa dura, con 144 páginas y en castellano. Es la edición de Pensamiento Ilustrado de Plutarco. No aparece Kindle ni tapa blanda entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amigos, aduladores, charlatanes, de Plutarco, comparte autor y atención a las relaciones y la adulación. Cómo ser un líder concentra esa mirada clásica en el liderazgo, dentro de Pensamiento Ilustrado. Uno se orienta a amigos y aduladores y el otro a cómo ser líder.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788441445307"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "de54dfdb619cd304",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

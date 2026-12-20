@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Genera plantea una guía para una justicia feminista y transformativa, con el vínculo y el daño como ejes del título. Quien busque una novela o un manual jurídico técnico encontrará un ensayo de intervención y debate.",
+      "texto": "La justicia feminista y transformativa constituye el asunto central de Cuidar el vínculo, enfrentar el daño: Guía para una justicia feminista y transformativa. Genera plantea el cuidado de los vínculos y la respuesta al daño como cuestiones relacionadas, dentro de un enfoque que combina reflexión política y orientación práctica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuidar el vínculo, enfrentar el daño: Guía para una justicia feminista y transformativa, de Genera, tiene 244 páginas en tapa blanda de Katakrak. El papel facilita anotar, prestar el ejemplar y trabajar pasajes en grupo sin depender de una pantalla. Los formatos disponibles no incluyen Kindle ni audiolibro para leer o escuchar fuera de casa.",
+      "texto": "Cuidar el vínculo, enfrentar el daño: Guía para una justicia feminista y transformativa tiene una edición de 244 páginas en tapa blanda. Katakrak publica el texto en castellano, con fecha del 26 de enero de 2026 e ISBN 9788410316256.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Educación menstrual: Un libro colectivo desde el sentipensar, la experiencia y la investigación científica, en clave feminista, interseccional e internacional comparte con Cuidar el vínculo, enfrentar el daño: Guía para una justicia feminista y transformativa una perspectiva feminista. Carolina Ackermann Barreiro presenta un trabajo colectivo sobre educación menstrual, mientras que Genera centra su guía en la justicia transformativa y las respuestas al daño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412441772"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a5162de494cb27a5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

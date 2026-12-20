@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Fantasía una historia con la pregunta que plantea el título de Hotel Dear Grace: ¿Qué estarías dispuesto a olvidar para ser feliz? (GRANDES ÉXITOS DE ASIA) de Min Ian. No encaja con quien evita la ciencia ficción y la narrativa contemporánea que la editorial asocia al libro.",
+      "texto": "Hotel Dear Grace, de Min Ian, gira sobre qué estarías dispuesto a olvidar para ser feliz. Pertenece a GRANDES ÉXITOS DE ASIA y se clasifica en fantasía, con 320 páginas. Esa pregunta sobre el olvido define su propuesta para lectores adultos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 320 páginas de Hotel Dear Grace: ¿Qué estarías dispuesto a olvidar para ser feliz? (GRANDES ÉXITOS DE ASIA) se leen y subrayan con comodidad. En Kindle, el mismo texto de Neko Books viaja completo en el móvil para leer por partes.",
+      "texto": "Neko Books edita Hotel Dear Grace en tapa blanda con 320 páginas, en castellano. Kindle figura como segundo formato para la novela de Min Ian. No consta audiolibro ni tapa dura entre las opciones disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antes de que se enfríe el café: 1 (Best Seller | Ficción), de Toshikazu Kawaguchi, comparte la ficción asiática de tono fantástico. Hotel Dear Grace se distingue por el olvido como condición para ser feliz que plantea su subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466364041"
       ]
     }
   ],

@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ricardo Barral Torres titula El orinoco en llamas una obra de narrativa contemporánea de 432 páginas. Quien prefiera novelas cortas o géneros muy marcados desde la cubierta puede no encajar con esa extensión.",
+      "texto": "El orinoco en llamas, de Ricardo Barral Torres, se sitúa en la narrativa de aventuras y toma el Orinoco como referencia geográfica central. El título introduce una imagen de conflicto asociada a ese territorio, lo que permite reconocer una orientación hacia la acción. La obra pertenece al ámbito de la ficción narrativa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ricardo Barral Torres alcanza 432 páginas en El orinoco en llamas, publicado en tapa blanda por Esstudio Ediciones. Es una novela larga para leer en casa o en trayectos largos, todavía transportable pero ya con peso en la bolsa. Como no consta otro formato disponible, quien prefiera leer en móvil no tiene alternativa dentro de esta edición.",
+      "texto": "Esstudio Ediciones publica El orinoco en llamas en tapa blanda, con 432 páginas. La edición en castellano de la obra de Ricardo Barral Torres lleva el ISBN 9791387638726. El volumen conserva como título la referencia al Orinoco.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abdul Bashur, soñador de navíos: 545 (Letras Hispánicas), de Álvaro Mutis, comparte con El orinoco en llamas, de Ricardo Barral Torres, referencias asociadas al mundo fluvial y marítimo. La diferencia está en el elemento central de cada título: Abdul Bashur, soñador de navíos: 545 (Letras Hispánicas) presenta a un personaje vinculado a los barcos, mientras que El orinoco en llamas sitúa un territorio fluvial y una imagen de conflicto en primer plano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437620718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe1d47a0e9247059",
-  "origen": "meta-web"
+  "fuente_hash": "ef770d14481eb49b",
+  "origen": "copilot-web"
 }

@@ -1,42 +1,48 @@
 {
   "id": "isbn-9791388409240",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rare Dunhill Pipes encaja con quien busca un libro de ocio y tiempo libre centrado en pipas Dunhill. No encaja con quien busca novela, ensayo o guía general de aficiones distintas a este coleccionismo concreto.",
+      "texto": "Rare Dunhill Pipes, de Toni Pascual Cadena, se centra en pipas Dunhill calificadas como raras en el título en inglés. J.m. Bosch Editor lo sitúa en ocio y aficiones y lo publica en castellano con 270 páginas. Es un tema de coleccionismo muy concreto, alejado de una guía general de tiempo libre.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible únicamente en tapa blanda. Las 270 páginas de la edición de J.m. Bosch Editor permiten consultar fotos y texto con el libro abierto sobre la mesa.",
+      "texto": "270 páginas en tapa blanda componen la edición de J.m. Bosch Editor identificada por el ISBN 9791388409240. Rare Dunhill Pipes, de Toni Pascual Cadena, sale en castellano el 2026-09-03. Kindle y tapa dura no acompañan a este volumen sobre pipas Dunhill.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "isbn13",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, comparte la etiqueta de ocio y aficiones como recopilación temática, pero Rare Dunhill Pipes es de Toni Pascual Cadena y trata un objeto de coleccionismo, no un club de fútbol. Con 1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION), de Foro De Opinión El Caballo Español, coincide en tiempo libre especializado, aunque difiere por centrarse en pipas y no en equitación.",
+      "texto": "100 motivos para que te guste el rugby: 38 (Cien x 100), de Fernando Castán, comparte el terreno de las aficiones. Toni Pascual Cadena se concentra en pipas Dunhill raras, no en un deporte.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788493189631",
-        "isbn-9788418735479"
+        "isbn-9788418735837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "527cd98930ce6315",
+  "fuente_hash": "ce1883ff6c93183d",
   "origen": "meta-web"
 }

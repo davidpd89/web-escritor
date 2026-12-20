@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que quieran un libro corto de Arturo Dávila para leer en sesiones breves. La edición de Blurb suma 66 páginas, así que se termina antes que un poemario amplio. No encaja con quien busque narrativa extensa, ensayo o una historia con personajes.",
+      "texto": "Arturo Dávila titula También garganta el mar este libro de poesía de 66 páginas. Mar y garganta quedan unidos en el título como imágenes de partida.",
       "evidencias": [
-        "categorias",
         "autores",
-        "editorial",
+        "titulo",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y suma 66 páginas, por lo que se transporta con facilidad en bolso o mochila. Sirve para lecturas breves fuera de casa y para releer poemas sueltos sin cargar un volumen grande. Como regalo, su brevedad y cubierta flexible lo acercan más a un detalle lector que a un libro de sobremesa.",
+      "texto": "9781961722040 señala el único ejemplar listado, en tapa blanda. Arturo Dávila no aparece aquí en Kindle ni en audiolibro, de modo que Blurb lo ofrece solo impreso. Esa ausencia de alternativa digital es el punto a comprobar antes de pedirlo.",
       "evidencias": [
+        "isbn13",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuello Mao, de Mario Arteca, comparte vecindad poética con También garganta el mar, aunque su título nombra una prenda frente al mar de Arturo Dávila. La luna en el cuenco roto: 6 (Artemisa de poesía), de Gregorio Dávila de Tena, también lleva Dávila en la autoría y coloca la luna en un cuenco roto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781961722033",
+        "isbn-9788410279636"
       ]
     }
   ],

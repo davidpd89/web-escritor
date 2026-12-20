@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a quien busca fantasía en cómic y sigue la obra de Daruma Matsuura. El título lo identifica como el n.º 10 y tiene 176 páginas, de modo que no funciona como tomo aislado para quien empiece desde cero.",
+      "texto": "Acero de sol y luna, vol. 10, de Daruma Matsuura, pertenece al cómic de fantasía y está pensado para lectores interesados en esta serie. El título lo identifica como el n.º 10, un dato relevante para localizar la entrega dentro de la colección. La fantasía constituye su principal referencia temática.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Acero de sol y luna, vol. 10 reúne 176 páginas de Daruma Matsuura en un tomo ligero que cabe en mochila y se guarda sin ocupar mucho en la estantería de serie. Milky Way Ediciones lo publica en castellano en ese formato desde 2026-09-29, pensado para lectura seguida y para quien colecciona volúmenes numerados, sin alternativa en dura en los formatos disponibles.",
+      "texto": "Milky Way Ediciones publica Acero de sol y luna, vol. 10 en tapa blanda, con 176 páginas en castellano. Esta edición tiene el ISBN 9791388495052 y fecha de publicación del 29 de septiembre de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores",
         "editorial",
-        "idioma",
+        "edicion",
         "formatos_disponibles",
-        "fecha_publicacion",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Albus cambia el mundo vol.1, de Akihisa Maki y Miki Yatsubo, permite comparar Acero de sol y luna, vol. 10 con otra obra organizada en entregas numeradas. Ambas se presentan como series de cómic, pero el título de Daruma Matsuura identifica el n.º 10 y el de Akihisa Maki y Miki Yatsubo señala el volumen inicial. Acero de sol y luna, vol. 10 se clasifica dentro de la fantasía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4eba1b3afc7e6516",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee biografías y memorias de vínculo familiar, como anuncia El Amor Incondicional De Mi Madre de Oscar Enrique Castillo Sabillon. No encaja con quien busca una novela o un ensayo general sobre maternidad.",
+      "texto": "Oscar Enrique Castillo Sabillon centra El Amor Incondicional De Mi Madre en la figura materna del título, dentro de biografías y memorias. Lulu Press lo publicó el 2024-07-26 con 126 páginas. Quien busque un relato memorialístico breve sobre una madre tiene aquí autor, extensión y clasificación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 126 páginas, en la edición de Lulu Press de El Amor Incondicional De Mi Madre, de Oscar Enrique Castillo Sabillon. Es un volumen breve de biografías y memorias que se lee en una sentada larga, se presta con facilidad y se guarda sin ocupar como un tomo grueso. Es el único formato disponible, sin tapa dura para regalo ni edición digital para el móvil.",
+      "texto": "Lulu Press lo publica en tapa blanda con 126 páginas. Es el único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un Miedo Constante: Viviendo con una Madre Moribunda, de Daniel Laubhan, también pone a la madre en el título. El Amor Incondicional De Mi Madre lo hace desde el amor incondicional, mientras Un Miedo Constante: Viviendo con una Madre Moribunda lo hace desde el miedo constante.",
+      "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780359273539"
       ]
     }
   ],

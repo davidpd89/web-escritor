@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maldito Amor / Damned Love se dirige a lectores adultos interesados en relatos contemporáneos relacionados con el amor. Sus 160 páginas responden a una extensión breve, menos adecuada para quien busca una novela romántica larga o una saga de varios volúmenes.",
+      "texto": "Jorge Franco reúne piezas breves en Maldito Amor / Damned Love que resultan adecuadas para lectores interesados en el relato contemporáneo con componente amoroso. Quienes prefieran una novela larga con trama sostenida verán una estructura fragmentada en 160 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Maldito Amor / Damned Love está disponible en tapa blanda y reúne 160 páginas en castellano. Esta extensión facilita llevar el ejemplar en el bolso o la mochila y leerlo en papel sin cargar con un volumen grueso.",
+      "texto": "Debolsillo publica esta edición en castellano de 160 páginas en tapa blanda, el único formato registrado en la ficha. La encuadernación rústica define la lectura de un título fechado el 2027-03-16.",
+      "evidencias": [
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con «Melodrama», de Jorge Franco, comparte el pulso dramático de su autor, pero este libro se organiza en piezas breves en lugar de un desarrollo unitario. Respecto a «Caperucita se come al lobo / Little Red Riding Hood Eats the Wolf», de Pilar Quintana, mantiene un tono centrado en los vínculos afectivos sin recurrir a la reescritura de cuentos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786287897656",
+        "isbn-9786287880610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "77b724ac2d6921fc",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

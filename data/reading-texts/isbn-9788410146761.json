@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788410146761",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Psicología y en Manuales y formación que trabajen el afrontamiento de enfermedades crónicas desde la inteligencia emocional. No encaja con quien busque una novela o divulgación general, porque el texto de June Barcina Lopez se centra en la persona que sufre y el entorno sanitario.",
+      "texto": "La aplicación de la inteligencia emocional al afrontamiento de enfermedades crónicas es el objetivo de La inteligencia emocional comoherramineta imprescindible en el aforntamiento de enfermedades cronicas: Enfoque sobre la persona que la sufre y el entorno sanitario. June Barcina Lopez relaciona la experiencia del paciente con la intervención del entorno sanitario, un enfoque dirigido a adultos interesados en ambos aspectos.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, con 52 páginas, formato breve pensado para consulta rápida en consulta o en casa. Esa extensión facilita subrayar y compartir entre profesionales sin cargar con un volumen extenso.",
+      "texto": "El volumen de June Barcina Lopez tiene 52 páginas y se presenta en tapa blanda. European School Health Education publica esta edición en castellano, identificada con el ISBN 9788410146761, dedicada a la inteligencia emocional ante las enfermedades crónicas.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "EMDR y Procesamiento emocional: Trabajando en pacientes con desregulación grave comparte con La inteligencia emocional comoherramineta imprescindible en el aforntamiento de enfermedades cronicas: Enfoque sobre la persona que la sufre y el entorno sanitario el interés por la dimensión emocional de la atención clínica. Anabel Gonzalez se centra en el procesamiento emocional de pacientes con desregulación grave, mientras June Barcina Lopez examina la inteligencia emocional ante las enfermedades crónicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409146246"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f93f34f3b806e2a9",
-  "origen": "meta-web"
+  "fuente_hash": "83853a0d54256ed1",
+  "origen": "copilot-web"
 }

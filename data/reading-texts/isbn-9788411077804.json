@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela extensa de Almudena Grandes. Sus 800 páginas piden tiempo y continuidad; quien prefiera lecturas breves o de otro género encontrará aquí un compromiso mayor.",
+      "texto": "Los aires difíciles, de Almudena Grandes, pertenece a Biblioteca Almudena Grandes y se clasifica en narrativa contemporánea. Sus 800 páginas en libro de bolsillo marcan una lectura extensa dentro de esa colección de Maxi-tusquets.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la edición en libro de bolsillo de Maxi-tusquets, manejable pese a sus 800 páginas. En Kindle se lleva sin cargar ese volumen y el audiolibro permite avanzar escuchando en trayectos.",
+      "texto": "Maxi-tusquets lista tapa blanda, Kindle y audiolibro para Los aires difíciles. La edición de bolsillo en castellano tiene 800 páginas, un dato que pesa al comparar el ejemplar impreso con Kindle o audiolibro.",
       "evidencias": [
-        "edicion",
+        "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las edades de Lulú (Biblioteca Almudena Grandes), de Almudena Grandes, comparte colección con Los aires difíciles. La diferencia inmediata es la extensión de 800 páginas de este título.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411077798"
       ]
     }
   ],

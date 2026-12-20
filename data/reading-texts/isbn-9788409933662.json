@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adolescentes interesados en el terror, los misterios y las ficciones que incorporan androides. Sus 89 páginas permiten abordar una narración de extensión reducida, frente a las preferencias de quienes buscan historias largas o desean evitar las temáticas inquietantes.",
+      "texto": "El Taxidermista de Androides, de Vanadey Z., se sitúa en el terror juvenil con elementos de misterio. El título combina la figura de un taxidermista con los androides, mientras que su clasificación editorial lo vincula expresamente con el terror, el misterio y la novela juvenil.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una narración de 89 páginas en castellano, con una extensión que permite concentrar la lectura en pocas sesiones. La edición Kindle conserva la comodidad de una lectura breve y permite llevar el libro en el móvil sin transportar un ejemplar físico.",
+      "texto": "Vanadey Z. publica El Taxidermista de Androides en tapa blanda y Kindle. La edición impresa tiene 89 páginas en castellano y está fechada el 22 de octubre de 2026; Kindle ofrece la alternativa digital de esta obra de terror juvenil.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El misterio de la casa torcida, de Marta Cruces, comparte con El Taxidermista de Androides, de Vanadey Z., el misterio como componente narrativo. La diferencia está en el elemento que identifica cada obra: Marta Cruces presenta una casa torcida, mientras que Vanadey Z. combina la taxidermia con los androides dentro de una propuesta clasificada como terror juvenil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412955392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e45a67c06aea06e2",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

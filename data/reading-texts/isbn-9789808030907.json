@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poemas breves de amor y desamor firmados por Lautaro Márquez S.; la edición de Athena Ediciones lo sitúa en poesía. No encaja con quien espera novela o ensayo extenso, porque consta de 84 páginas.",
+      "texto": "El amor y el desamor son los asuntos centrales de Memorias de veinticinco lunas llenas: Colección de poemas de amor y desamor. Lautaro Márquez S. reúne composiciones poéticas bajo una referencia temporal expresada mediante las lunas llenas, con una orientación hacia la experiencia sentimental.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda; con 84 páginas, la edición de Athena Ediciones se transporta y guarda como libro físico. No aparece Kindle ni audiolibro para este título en lo listado.",
+      "texto": "Las 84 páginas de Memorias de veinticinco lunas llenas: Colección de poemas de amor y desamor se presentan en tapa blanda. Athena Ediciones publica este poemario en castellano, identificado con el ISBN 9789808030907 y fechado editorialmente el 27 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inminencia de la primavera. Conversación con el otoño. Poemas comparte con Memorias de veinticinco lunas llenas: Colección de poemas de amor y desamor el empleo de referencias temporales y naturales en sus títulos poéticos. Rafael Gomez Perez contrapone la primavera y el otoño, mientras que Lautaro Márquez S. utiliza las lunas llenas para enmarcar una colección dedicada al amor y al desamor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388088148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6066e294eda78d2a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

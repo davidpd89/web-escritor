@@ -4,32 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la memoria histórica, la educación rural y las biografías narradas mediante viñetas. Se aleja de quienes buscan un manual pedagógico centrado exclusivamente en métodos de enseñanza.",
+      "texto": "Bañuelos de Bureba, escuela rural y técnica Freinet sitúan a Antoni Benaiges antes de su desaparición en julio de 1936. Sergi Bernal cuenta esa historia en cómic de 132 páginas. Blume lo publica el 2026-11-10.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Sergi Bernal aborda la renovación pedagógica, la violencia de 1936 y la recuperación de la memoria mediante una historia personal. El cómic incorpora además la reproducción de una publicación escolar de abril de 1936, vinculando la narración gráfica con documentación de la época.",
+      "texto": "Técnica Freinet, escuela rural y exhumación en La Pedraja en agosto de 2010 articulan la memoria de Antoni Benaiges. La promesa del mar conecta su trabajo en Bañuelos de Bureba con su desaparición en 1936.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite recorrer las 132 páginas del cómic en papel y consultar la reproducción del documento escolar incluido. Kindle facilita su lectura en dispositivos compatibles, preferiblemente con una pantalla que permita apreciar las viñetas y los textos.",
+      "texto": "132 páginas en castellano tiene la tapa blanda de Blume, también disponible en Kindle. Al cómic lo acompaña una reproducción escolar fechada en abril de 1936. El ISBN 9791388454349 identifica el impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los niños de la Resistencia. Memorias vivas 1: Josette y Jean-Jacques trata historias reales durante la Segunda Guerra Mundial en novela gráfica. La Promesa: Antonio Benaiges. El maestro que prometió el mar se concentra en un maestro desaparecido en 1936.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388439148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d2a87390acd44bfa",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

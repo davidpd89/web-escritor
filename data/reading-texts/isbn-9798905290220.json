@@ -1,27 +1,40 @@
 {
   "id": "isbn-9798905290220",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diálogo jurisprudencial en Venezuela se dirige a estudiantes de Derecho, profesionales jurídicos y lectores interesados en la jurisprudencia venezolana. Su delimitación geográfica y temática lo distingue de las introducciones generales al ordenamiento jurídico.",
+      "texto": "Gonzalo Federico Pérez Salazar aborda el Diálogo jurisprudencial en Venezuela dentro del derecho. Venezuela y la jurisprudencia marcan el ámbito de la obra.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 234 páginas en soporte físico para subrayar y realizar anotaciones jurídicas. La edición Kindle permite transportar la obra en un dispositivo electrónico y consultarla sin llevar el ejemplar impreso.",
+      "texto": "234 páginas reúne el estudio de Gonzalo Federico Pérez Salazar en su versión impresa. Esa versión lleva cubierta blanda; la otra opción consignada es Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los referendos en el ordenamiento constitucional venezolano, de Nélida Peña Colmenares, comparte el marco venezolano y constitucional. Su tema son los referendos, frente al diálogo jurisprudencial de Gonzalo Federico Pérez Salazar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798905290183"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40c7edbca59f5b3c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4f9d33b962011238",
+  "origen": "meta-web"
 }

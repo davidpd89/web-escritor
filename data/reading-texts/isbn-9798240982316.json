@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El agua que anuncia el título marca el tema de Gian Gonzales, en un volumen de 314 páginas que la editorial incluye en ciencia. También figura en Economía y empresa y en Política y actualidad, así que apunta a quien cruza ese asunto con decisiones públicas o económicas. Quien busque ficción, personajes o una trama novelada no encontrará ese planteamiento aquí.",
+      "texto": "El Codigo Del Agua, de Gian Gonzales, figura editorialmente como una publicación de ciencia y se relaciona también con economía y política. Sus 314 páginas presentan una obra situada en la intersección de estos ámbitos, publicada en castellano por Gian Gonzales.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gian Gonzales publica en castellano un volumen de 314 páginas que en tapa blanda se puede subrayar, anotar al margen y dejar abierto sobre la mesa mientras se consulta otro documento. En Kindle, El Codigo Del Agua queda en el móvil para buscar una palabra, retomar un capítulo en un trayecto y no cargar el ejemplar entre casa y trabajo. Si la lectura va a ser de consulta repetida con notas a mano, pesa más el papel; si va a ser intermitente y fuera de casa, pesa más la pantalla.",
+      "texto": "Gian Gonzales publica El Codigo Del Agua en tapa blanda, con 314 páginas en castellano. También figura Kindle entre sus formatos disponibles, de modo que esta obra cuenta con opciones impresa y digital. La edición en papel tiene fecha de publicación del 21 de junio de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Codigo Del Agua puede relacionarse con El futuro de Europa: Cómo decrecer para una reindustrialización urgente (Imago Mundi), de Antonio Turiel, por su ubicación en un entorno de cuestiones científicas, económicas y políticas. Gian Gonzales presenta una obra titulada El Codigo Del Agua, mientras que Antonio Turiel concreta su enfoque en el decrecimiento y la reindustrialización de Europa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423366415"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9aa14b230dffb13a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

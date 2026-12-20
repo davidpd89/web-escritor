@@ -4,19 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que aceptan un componente de fantasía y una novela de 320 páginas. Quien busque romance sin elementos fantásticos puede preferir otra opción de Ashley Poston.",
+      "texto": "A siete años de ti, de Ashley Poston, marca siete años de distancia en el título y suma 320 páginas. Titania lo clasifica en romance, con publicación el 2025-06-03 en castellano. Es una novela de extensión media dentro de ese estante.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como libro físico para casa o transporte. En Kindle, las 320 páginas se llevan en el móvil o en el lector y ocupan menos espacio al viajar.",
+      "texto": "Titania ofrece A siete años de ti en tapa blanda de 320 páginas y también en Kindle. La fecha recogida es 2025-06-03, en castellano. No figura audiolibro entre los formatos disponibles de Ashley Poston.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jardín de algún día, también de Ashley Poston, cambia los siete años por un jardín de algún día. Un amor de novela, de Ashley Poston, nombra el amor y la novela en el título frente a la distancia temporal de A siete años de ti.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410391598",
+        "isbn-9788410391208"
       ]
     }
   ],

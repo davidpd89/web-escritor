@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien sigue la narrativa contemporánea de Pascal Quignard y quiere una novela corta en castellano. No es para quien busca ensayo o texto práctico, porque la edición de Galaxia Gutenberg lo sitúa en narrativa.",
+      "texto": "Pascal Quignard publica Tesoro oculto en la colección Narrativa de Galaxia Gutenberg. Se clasifica como narrativa contemporánea y suma 248 páginas. Esa combinación de autor, colección y extensión lo sitúa para lectores adultos de ficción contemporánea.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 248 páginas, que es la edición de Galaxia Gutenberg listada. Ese volumen lo hace manejable para lectura continuada sin requerir otro soporte.",
+      "texto": "Galaxia Gutenberg publica Tesoro oculto solo en tapa blanda, con 248 páginas en castellano. Es la edición de Narrativa de Pascal Quignard. No consta Kindle ni tapa dura entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo la luna negra (Narrativa), de José Ovejero, comparte la colección Narrativa. Tesoro oculto se distingue por la autoría de Pascal Quignard y su título centrado en un tesoro oculto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388019753"
       ]
     }
   ],

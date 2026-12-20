@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788433039705",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca psicología en torno a los padres que duelen, en 248 páginas. No encaja con quien busque una novela o un manual de crianza práctica, porque el enfoque anunciado es psicológico.",
+      "texto": "Padres que duelen (Serendipity maior): 84 sitúa las relaciones con los padres en el centro de una obra de psicología. Beatriz Ortega López aborda desde el título la dimensión dolorosa de esos vínculos familiares, por lo que el tema se relaciona con lectores adultos interesados en las consecuencias emocionales de la relación parental.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Padres que duelen (Serendipity maior): 84, de Beatriz Ortega López, consta solo en tapa blanda, en la edición de Desclée de Brouwer de 248 páginas. El papel ayuda a detenerse, anotar al margen y releer un pasaje sobre los padres sin depender de marcadores digitales. Quien busque escucharlo o llevarlo en el móvil no encontrará otro formato registrado para este título.",
+      "texto": "Padres que duelen (Serendipity maior): 84 se publica en tapa blanda y tiene 248 páginas. Desclée de Brouwer edita en castellano esta obra de Beatriz Ortega López, fechada en octubre de 2025. El título incorpora la identificación Serendipity maior y el número 84.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Origen emocional de nuestros comportamientos, El: 81 (Serendipity Maior) comparte con Padres que duelen (Serendipity maior): 84 el interés por la dimensión emocional de la conducta y su vinculación a Serendipity Maior. Carlos López-Obrero Carmona plantea un tema general sobre el origen emocional del comportamiento, mientras que Beatriz Ortega López concentra la atención en el dolor asociado a las relaciones con los padres.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433032911"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31513bd83d4b3533",
-  "origen": "meta-web"
+  "fuente_hash": "07a77ca2076cc95a",
+  "origen": "copilot-web"
 }

@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que prefieren una extensión contenida, 186 páginas, y un plazo de siete días anunciado en el subtítulo. Quien busque una saga larga o fantasía encontrará otra clase de lectura.",
+      "texto": "Garret: Un alma y siete días corresponde a lectores adultos interesados en el misterio y las aventuras. David P. Yuste presenta una obra cuyo título relaciona a Garret con un alma y un plazo de siete días. Esa referencia temporal introduce un límite concreto en el planteamiento anunciado.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la opción disponible y resulta ligera para sus 186 páginas. Es práctica para leer en trayectos cortos y guardarla sin ocupar mucho espacio.",
+      "texto": "Garret: Un alma y siete días tiene 186 páginas en tapa blanda. Suseya Ediciones publicó esta edición de David P. Yuste en castellano en abril de 2025, con ISBN 9788412816259.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cada tarde a las ocho comparte con Garret: Un alma y siete días el uso del tiempo como referencia narrativa. El título de Víctor M. del Pozo señala una hora recurrente, mientras que David P. Yuste vincula a Garret con un alma y un plazo de siete días.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412957297"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eb3dbb1e3d5292dc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

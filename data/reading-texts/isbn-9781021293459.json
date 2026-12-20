@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el arte de pensar y en la lógica tal como la presenta Antoine Arnauld. No encaja con quien busque un manual breve de técnicas, porque el libro alcanza 682 páginas y se sitúa en la filosofía.",
+      "texto": "Pensar y logica se unen en Arte De Pensar Ò Logica Admirable ..., de Antoine Arnauld, dentro de Filosofía. Quien busca un tratado extenso sobre el arte de pensar, y no un ensayo breve sobre un tema moral, asume 682 páginas de lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 682 páginas piden leerlo por partes y tenerlo a mano para repasar los razonamientos con calma.",
+      "texto": "682 páginas en tapa blanda componen Arte De Pensar Ò Logica Admirable ..., de Antoine Arnauld, editado por Legare Street Press el 2023-07-18. La edición en castellano es el único formato disponible, un volumen grueso para este tratado de logica.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cerca de El Egoismo..., de Anónimo, la diferencia está en el objeto anunciado: un arte de pensar y una logica frente al egoismo como tema único. Quien duda entre método de pensamiento y un asunto moral concreto distingue así los dos títulos sin salir de su enunciado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021296443"
       ]
     }
   ],

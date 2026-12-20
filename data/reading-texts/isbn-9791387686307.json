@@ -4,21 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de las aventuras contadas en álbum ilustrado, en una lectura corta de 40 páginas para compartir. No encaja con lectores que buscan una novela larga, porque La gran aventura jamás contada (Loes Riphagen) es un libro infantil de Editorial Kókinos.",
+      "texto": "Cuarenta páginas sitúan La gran aventura jamás contada (Loes Riphagen) en la lectura infantil breve de aventuras. Loes Riphagen firma una propuesta incluida por Editorial Kókinos en infantil.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 40 páginas resisten bien la lectura repetida y el manejo de los más pequeños. Es el único formato disponible para La gran aventura jamás contada (Loes Riphagen), pensado para leer en casa y releer.",
+      "texto": "Editorial Kókinos registra La gran aventura jamás contada (Loes Riphagen) como Tapa dura · Editorial Kókinos, con ISBN 9791387686307. Son 40 páginas en castellano para un título incluido en infantil y aventuras. La fecha editorial es el 6 de mayo de 2026 y no hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
+        "isbn13",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kö: La historia más grande jamás contada (LITERATURA INFANTIL - Premio Anaya (Infantil)) comparte el juego con una aventura presentada como excepcional. Frente a ese título de Care Santos y Adrián Olmedo, el de Loes Riphagen se resuelve en 40 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414362853"
       ]
     }
   ],

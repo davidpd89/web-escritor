@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de desarrollo personal que buscan una lectura de 210 páginas de José Gabriel Cruz Rivera. Quien prefiera ficción, un libro infantil o un manual técnico con instrucciones cerradas encontrará otro planteamiento en La vida no trae manual…: ¡pero sí factura!",
+      "texto": "José Gabriel Cruz Rivera plantea que la vida no trae manual, pero sí factura, en La vida no trae manual…: ¡pero sí factura!. Son 210 páginas alrededor de esa factura que anuncia el subtítulo.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de Segunda Oportunidad Editorial. Sus 210 páginas se transportan con facilidad y admiten subrayado, mientras que una cubierta flexible exige más cuidado si se lleva a diario en el bolso.",
+      "texto": "La vida no trae manual…: ¡pero sí factura!, de José Gabriel Cruz Rivera, se publica el 29 de noviembre de 2026 con Segunda Oportunidad Editorial. La edición en castellano suma 210 páginas en tapa blanda. Tapa blanda es el único formato recogido, sin tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual práctico del opositor, de Maritza Izquierdo, sí se presenta como manual, el que La vida no trae manual…: ¡pero sí factura! niega en su título. Contigo en cada cambio: El manual imprescindible para centrarte cuando la vida se descentra (Prácticos), de Bego La Ordenatriz, también usa manual, pero para centrarse cuando la vida se descentra.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370181994",
+        "isbn-9788408324942"
       ]
     }
   ],

@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madres: 20 (Clásicos modernos), de Teodora Dímova, encaja con quien busca narrativa contemporánea en edición corta de 192 páginas. No encaja con quien quiere infantil o poesía rimada, porque la editorial la incluye en narrativa contemporánea y no en verso.",
+      "texto": "Teodora Dímova titula Madres a su obra de narrativa contemporánea. El título lo identifica como el n.º 20 de Clásicos modernos, dato útil para situarlo en esa colección. La maternidad queda anunciada desde esa única palabra del título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda dentro de los formatos disponibles, con 192 páginas que se llevan bien en mochila y se leen en pocos ratos. Al ser tapa blanda, resulta manejable para subrayar y prestar, sin opción de tapa dura ni digital en esta ficha.",
+      "texto": "Caleidoscopio de Libros, S.l. edita Madres: 20 (Clásicos modernos) en tapa blanda, con 192 páginas en castellano. No consta otro formato para esta presentación. Fecha editorial 2026-11-13 e isbn13 9788419930279 la identifican.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amok (Clásicos), de Stefan Zweig, se acoge a Clásicos en el paréntesis de su título. Madres: 20 (Clásicos modernos), de Teodora Dímova, se acoge a Clásicos modernos y añade el número 20. Una se ordena por colección numerada y la otra se presenta solo con esa marca de clásicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387833510"
       ]
     }
   ],

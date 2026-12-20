@@ -1,29 +1,49 @@
 {
   "id": "isbn-9781506537788",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amateur Yo Soy Fútbol de Álvaro Mercado encaja con quien sigue el fútbol desde el ocio y quiere un volumen extenso sobre esa afición. Con 408 páginas, pide tiempo de lectura continuada. Quien busque manual táctico o biografía de un profesional concreto no encontrará aquí ese recorte.",
+      "texto": "Álvaro Mercado titula Amateur Yo Soy Fútbol un volumen clasificado en ocio y aficiones. Palibrio lo publica en castellano con 408 páginas. Esa extensión lo aleja de una guía breve sobre fútbol amateur.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 408 páginas se leen como libro de mesa y de consulta reposada. En Kindle, ese mismo texto de Palibrio viaja entero en el móvil y permite búsquedas rápidas dentro del volumen. Ambos formatos contienen la misma edición en castellano.",
+      "texto": "Amateur Yo Soy Fútbol, de Álvaro Mercado, convive en tapa blanda y en Kindle en Palibrio. El impreso alcanza 408 páginas en castellano, publicado el 2021-07-11, dentro de ocio y aficiones. Frente a un tomo grueso en papel, la otra vía es la edición digital.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antropología del fútbol: La cara oculta del jugador: 18, de Alberto del Campo Tejedor, aborda el fútbol desde la antropología frente al amateur de Álvaro Mercado. Steaua 86. La balada roja de Ceaucescu: Crónica de la primera Copa de Europa ganada por un equipo del bloque del Este y de la derrota más dolorosa del Barça (Fútbol) se concentra en una crónica concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387955328",
+        "isbn-9788410043275"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b1ae64287b32663",
+  "fuente_hash": "1cb6e9db3eaf028b",
   "origen": "meta-web"
 }

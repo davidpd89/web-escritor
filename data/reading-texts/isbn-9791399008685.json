@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror que buscan una obra breve de Jack Ketchum, con 256 páginas. Quienes prefieran no ficción, divulgación o relatos alejados del terror no encontrarán aquí su registro.",
+      "texto": "Progenie, de Jack Ketchum, se cataloga en terror para adultos y suma 256 páginas. La edición en castellano es de La biblioteca de Carfax, con fecha 2026-11-09. El título, sin subtítulo, no anuncia lugar ni protagonista.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible solo en tapa blanda, esta edición de 256 páginas resulta manejable para leer en casa o llevar en mochila. Al no contar con edición digital ni sonora, no atiende a quienes buscan lectura en móvil o escucha.",
+      "texto": "256 páginas en tapa blanda reúne Progenie en La biblioteca de Carfax. La edición citada es en castellano y su fecha es 2026-11-09. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Temporada baja: 36 es el afín más cercano por autor, Jack Ketchum, y por editorial. Progenie se distingue porque su título no lleva numeración añadida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412822137"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "990f091d89791226",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

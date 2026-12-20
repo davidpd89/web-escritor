@@ -1,30 +1,41 @@
 {
   "id": "isbn-9786630238624",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien necesita derecho urbanístico centrado en Colombia y asentamientos, con un texto de 76 páginas de Wilson Alonso Restrepo Florez. La Tierra Que Se Habita Y Necesita Para La Vida Digna aborda tenencia, legalización y sostenibilidad según su propio título. No es para quien busca narrativa o guía general de derecho español.",
+      "texto": "Tenencia, legalización y sostenibilidad de los asentamientos en Colombia centran el trabajo de Wilson Alonso Restrepo Florez. Quien estudia derecho urbanístico y territorio encuentra aquí ese problema delimitado, no una exposición general de derecho.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda y en la edición Tapa blanda · Editorial Academica Espanola. Con 76 páginas, es un cuadernillo manejable para consulta puntual y transporte. Es la única opción listada.",
+      "texto": "Wilson Alonso Restrepo Florez firma un volumen breve, de 76 páginas, en tapa blanda con Editorial Academica Espanola. La fecha editorial es 2026-10-20 y el idioma es es. No hay tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El agua que Puebla necesita: Hacia una nueva política hídrica: de la Ley vigente a la reforma y la seguridad hídrica también parte de una necesidad territorial y de una reforma legal. Difiere en el objeto: allí el agua y Puebla; aquí, los asentamientos en Colombia y su legalización.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786630745511"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4ddaeb50bc4025d",
+  "fuente_hash": "32f21829ac0382f0",
   "origen": "meta-web"
 }

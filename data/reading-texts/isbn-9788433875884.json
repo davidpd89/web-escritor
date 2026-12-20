@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788433875884",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Reconstruyendo la memoria: Un mural dedicado a Federico García Lorca en la Universidad de Granada: 21 (Cuadernos Técnicos de Patrimonio) como estudio sobre un mural universitario, firmado por José Ignacio Barrera Maturana. No encaja con quien busca una biografía novelada de Lorca o poesía, porque el foco es patrimonio y arte y diseño.",
+      "texto": "Un mural dedicado a Federico García Lorca en la Universidad de Granada es el objeto técnico que analiza José Ignacio Barrera Maturana como n.º 21 de Cuadernos Técnicos de Patrimonio. Encaja con especialistas y estudiantes vinculados a la conservación mural y el patrimonio universitario.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 91 páginas permiten consultar texto e imágenes del mural y llevar el cuaderno a clase o archivo. Solo está disponible en tapa blanda, por lo que no hay versión en tapa dura, Kindle ni audiolibro para este título en el catálogo.",
+      "texto": "Editorial Universidad de Granada ofrece este cuaderno de 91 páginas en Tapa blanda. Es la única encuadernación disponible en la ficha de Reconstruyendo la memoria: Un mural dedicado a Federico García Lorca en la Universidad de Granada: 21 (Cuadernos Técnicos de Patrimonio).",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Patrimonio Universitario: Gestión, Conservación e Investigación (Patrimonio UGR), de María Luisa Bellido Gant, Luis Méndez Rodríguez, este título acota el estudio a un mural concreto ligado a Federico García Lorca. Con El Relieve de la pintura: una nueva aproximación a la superficie pictórica desde la conservación (Arte y Arqueología), de Carlos Bayod Lucini comparte la atención material, aunque con menor extensión de 91 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788433875716",
+        "isbn-9788433877123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "804d3a4546095be8",
-  "origen": "meta-web"
+  "fuente_hash": "da59305144bf2774",
+  "origen": "gemini-web"
 }

@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por la alimentación vegana desde la salud, en un libro de Cristina Rodrigo de 256 páginas. Quien busque ficción o un recetario sin planteamiento de cambio alimentario encontrará otro enfoque.",
+      "texto": "Mi revolución vegana (Salud) se ocupa del veganismo desde una perspectiva relacionada con la salud y el bienestar. Cristina Rodrigo presenta este asunto en una obra vinculada también al tiempo libre, por lo que su temática corresponde a lectores adultos interesados en el veganismo y su relación con los hábitos personales.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, en la edición de RBA Integral de 256 páginas de Cristina Rodrigo sobre la alimentación vegana. El ejemplar físico facilita hojearlo por secciones, marcar apartados y consultarlo en casa mientras se organiza la comida. No consta Kindle, así que la consulta queda ligada al papel.",
+      "texto": "Mi revolución vegana (Salud) tiene 256 páginas en tapa blanda. RBA Integral publicó esta edición de Cristina Rodrigo en castellano en febrero de 2025, con ISBN 9788491183150. El volumen corresponde a la presentación impresa de la obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cultiva tu fuerza: El programa de alimentación y ejercicios que necesitas para aumentar tu masa muscular (Salud natural) comparte con Mi revolución vegana (Salud) el interés por la alimentación y su relación con la salud. Carla Zaplana centra su propuesta en aumentar la masa muscular mediante alimentación y ejercicio, mientras que Cristina Rodrigo sitúa el veganismo en el centro de su obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411191425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c1374d7f6ccfd3db",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que aceptan una lectura larga de 480 páginas de Emily Howes. Quien prefiera libros breves o ambientación contemporánea encontrará otra propuesta.",
+      "texto": "Emily Howes pone a la señora Dickens en el centro de La señora Dickens (HISTÓRICA), novela histórica de 480 páginas. La etiqueta (HISTÓRICA) y esa extensión anuncian una narración larga construida alrededor de esa figura. No es una biografía breve ni un relato suelto sobre Dickens, según la clasificación de novela histórica.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -13,11 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La señora Dickens queda como novela extensa en papel, con 480 páginas para leer en casa y marcar el avance. En Kindle, esa misma extensión se lleva en el móvil o en un lector sin cargar un volumen grueso en la bolsa. La elección depende de si se prefiere papel para una lectura larga o pantalla para transportarla.",
+      "texto": "Stefano Books publica La señora Dickens (HISTÓRICA), de Emily Howes, en tapa blanda con 480 páginas y también en Kindle. La edición impresa está en castellano y fechada el 2026-09-08. No consta audiolibro, de modo que la alternativa al volumen impreso es la digital.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa Barbary (HISTÓRICA), de Isabelle Schuler, comparte la etiqueta (HISTÓRICA) pero pone una casa en el título frente a la señora Dickens de Emily Howes. La pintora del Papa (HISTÓRICA), de Mariana Guarinoni, nombra a una pintora y al Papa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387595555",
+        "isbn-9791387595593"
       ]
     }
   ],

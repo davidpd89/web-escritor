@@ -1,32 +1,41 @@
 {
   "id": "isbn-9791370475321",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La nulidad matrimonial es el asunto central de Nulidad de Matrimonio en el Siglo XXI, de Carlos M. Morán Bustos. Sus 652 páginas y su clasificación jurídica orientan la lectura hacia adultos interesados en el estudio del derecho matrimonial. Quien busque una novela sobre relaciones de pareja encontrará aquí una obra de temática jurídica, no narrativa romántica.",
+      "texto": "Carlos M. Morán Bustos aborda la nulidad de matrimonio en el siglo XXI en una obra jurídica extensa. Sus 652 páginas la sitúan como consulta especializada sobre ese procedimiento concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nulidad de Matrimonio en el Siglo XXI se presenta en tapa blanda, con 652 páginas en castellano. Es una edición física de Editorial Dykinson que permite consultar y marcar pasajes durante el estudio de la materia jurídica. Su extensión invita a tener en cuenta el volumen del libro si se va a transportar habitualmente.",
+      "texto": "Editorial Dykinson, S.l. publica Nulidad de Matrimonio en el Siglo XXI en tapa blanda. El volumen suma 652 páginas y ese es el único formato registrado.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "editorial",
-        "categorias"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compendio de Derecho de Familia comparte el ámbito familiar, pero su título anuncia una visión de conjunto. Nulidad de Matrimonio en el Siglo XXI se concentra en una institución y en su tratamiento actual.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370475901"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1a53b23cb10f959",
-  "origen": "copilot-web"
+  "fuente_hash": "b48c3c3ad27d98df",
+  "origen": "meta-web"
 }

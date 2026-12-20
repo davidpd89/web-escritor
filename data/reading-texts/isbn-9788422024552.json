@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788422024552",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La eucaristía en el diálogo ecuménico está orientado a lectores adultos interesados en la teología cristiana y las relaciones entre distintas confesiones. Jose Rico Paves examina el papel de la eucaristía en los esfuerzos de acercamiento entre iglesias. Su enfoque especializado se aleja de una lectura devocional centrada en experiencias personales.",
+      "texto": "El diálogo ecuménico posterior al Concilio Vaticano II en torno a la eucaristía vertebra La eucaristía en el diálogo ecuménico, de Jose Rico Paves. Su extensión de 392 páginas y el rastreo del decreto Unitatis redintegratio orientan la lectura hacia estudiosos de la teología y la relación entre confesiones cristianas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La eucaristía en el diálogo ecuménico cuenta con una edición en tapa blanda de 392 páginas, publicada por Biblioteca Autores Cristianos. El volumen físico permite consultar y marcar pasajes sobre los acuerdos y las diferencias teológicas entre confesiones. Su extensión admite una lectura por apartados o una consulta continuada durante el estudio.",
+      "texto": "Biblioteca Autores Cristianos reúne el texto en tapa blanda con 392 páginas y fecha del 2026-10-12. Es la única presentación disponible en el catálogo, sin edición paralela en tapa dura ni soporte digital.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "editorial",
         "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Introducción a las fuentes patrísticas de la catequesis: 44 (Didajé), de José Alberto Hernández Ibáñez, que mira a los orígenes y la catequesis, Jose Rico Paves levanta acta del intercambio eucarístico desde 1964. Con El arzobispo Jiménez de Rada y el diálogo cultural y religioso con el islam y el judaísmo (Estudios históricos La Olmeda), de Carlos de Ayala Martínez, María José Lop Otín, Óscar López Gómez, J. Santiago Palacios Ontalva, se aparta del contacto interreligioso histórico para centrarse en las iglesias cristianas.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788428844321",
+        "isbn-9791388179754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2d6f0f964827238",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0bde5eb8a5b61fb9",
+  "origen": "gemini-web"
 }

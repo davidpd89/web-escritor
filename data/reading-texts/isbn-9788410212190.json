@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que prefieren un libro breve, de 68 páginas. No encaja con quien busque una novela o una trama continuada, porque De un dios ciego se clasifica como poesía.",
+      "texto": "68 páginas de poesía reúne De un dios ciego, de Rosa García-Gasco Villarrubia. Quien busca un poemario breve articulado por la imagen de un dios ciego tiene aquí esa extensión contenida.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Consentida Editorial lo edita en tapa blanda, con 68 páginas. Es un volumen de poesía ligero para llevar encima, leer a ratos o terminar de una sentada y volver a poemas sueltos. No hay tapa dura para regalo ni Kindle para el móvil en los formatos disponibles.",
+      "texto": "68 páginas en tapa blanda componen De un dios ciego, de Rosa García-Gasco Villarrubia, en La Consentida Editorial. Es un poemario breve en castellano, publicado el 2024-11-20. La lista de formatos disponibles se limita a esa tapa blanda.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al irse la luz (POESIA), de José Manuel García Gil, comparte la poesía declarada en el título con De un dios ciego. La imagen central difiere: la luz que se va frente a un dios ciego, en el poemario de Rosa García-Gasco Villarrubia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412885439"
       ]
     }
   ],

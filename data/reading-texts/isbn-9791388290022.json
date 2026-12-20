@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Codex Umbrarum, de Petra Bienvenido, encaja con lectores que buscan misterio con elementos de terror y aventuras. Quien prefiera una lectura sin tensión ni escenas inquietantes encontrará aquí un planteamiento distinto.",
+      "texto": "Petra Bienvenido reúne misterio, terror y aventuras en Codex Umbrarum. Esa mezcla orienta la lectura hacia quien busca intriga con componente de terror, no solo un caso por resolver.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, un formato ligero para llevar sus 288 páginas y leerlo en trayectos o en casa. Permite avanzar por capítulos sin el peso de una edición más voluminosa.",
+      "texto": "9791388290022 identifica la salida en castellano de Platero Editorial del 14 de mayo de 2026. Codex Umbrarum, de Petra Bienvenido, suma 288 páginas y consta únicamente en tapa blanda, sin Kindle ni audiolibro registrados. Quien decida leer esta mezcla de misterio, terror y aventuras tendrá que hacerlo en ese ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hotel París, de Manuel Ballagas, ofrece un título centrado en un lugar concreto frente al códice que nombra Codex Umbrarum. El acecho (Ficción), de Natasha Preston, comparte el clima de amenaza sugerido por su título, con una persecución como eje nominal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408321347",
+        "isbn-9781312430501"
       ]
     }
   ],

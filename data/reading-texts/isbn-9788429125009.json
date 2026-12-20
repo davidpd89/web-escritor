@@ -1,41 +1,44 @@
 {
   "id": "isbn-9788429125009",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la ciudad y en el diseño, que prefieren relatos breves a un ensayo extenso. Sus 84 páginas permiten una lectura en ratos cortos. No encaja con quien busque una novela larga o una guía práctica de urbanismo.",
+      "texto": "Camilla van Deurs y Jan Gehl reúnen La buena ciudad: Historias breves en 84 páginas sobre la ciudad. El subtítulo Historias breves indica piezas cortas, no un tratado extenso de urbanismo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 84 páginas resultan fáciles de llevar y de prestar. En Kindle se lleva entero en el móvil y se lee en trayectos cortos. La elección depende de si se prefiere el ejemplar en papel o la lectura en pantalla.",
+      "texto": "La buena ciudad: Historias breves, de Camilla van Deurs y Jan Gehl, se ofrece en Editorial Reverté en tapa blanda y en Kindle desde el 2026-06-10. La edición impresa tiene 84 páginas en castellano. El audiolibro no aparece, así que las historias breves se leen en papel o en Kindle.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 100 historias breves sobre diseño el formato de relatos cortos alrededor del diseño. La buena ciudad: Historias breves se centra en la ciudad, mientras el libro de Cristóbal Páez aborda el diseño en un ámbito más amplio. Quien disfrute de uno puede probar el otro por la brevedad y el tema común.",
+      "texto": "100 historias breves sobre diseño, de Cristóbal Páez, comparte la fórmula de historias breves, pero las aplica al diseño y no a la buena ciudad. El Espacio Intermedio: Arquitectura y ciudad en Latinoamérica, de Humberto Viccina Linares, acota en cambio su ámbito a Latinoamérica.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419555601"
+        "isbn-9788419555601",
+        "isbn-9786129923543"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9511c6e72d15771c",
+  "fuente_hash": "dfc945ae82d21381",
   "origen": "meta-web"
 }

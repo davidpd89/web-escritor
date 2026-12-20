@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con lectores de ensayo atraídos por el enfoque de Joan Riera y Aníbal Bueno sobre Last tribes of Angola. Quien busque una guía rápida o ficción ligera encontrará una extensión mayor de lo habitual en lecturas breves.",
+      "texto": "Joan Riera y Aníbal Bueno recogen 25 años de convivencia con grupos étnicos tradicionales, aquí centrados en Angola. Quien busca rutas y mapas encuentra una guía etnográfica visual sobre cosmovisión, cuerpo y relación con el medio.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Last tribes of Angola se comercializa en tapa blanda de Exlibric, con 374 páginas en castellano. Sus 374 páginas exigen un lomo flexible para abrir el libro con comodidad en mesa o sillón, algo útil si se consulta con frecuencia. No hay alternativa en e-book ni audio, por lo que conviene priorizar este formato si se busca conservarlo en papel.",
-      "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Last Tribes presenta tribus con formas únicas de embellecer sus cuerpos e interpretar el mundo. El enfoque es preservar esa diversidad cultural y buscar fórmulas realistas para que estos pueblos mantengan su forma de vida.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Angola centra las 374 páginas en tapa blanda de esta guía visual etnográfica de Joan Riera y Aníbal Bueno. Exlibric publica Last tribes of Angola en castellano, sin edición en Kindle ni audiolibro.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en la firma de Aníbal Bueno con 39 meses. La parte íntima de una vuelta al mundo en pareja, de Lucía Madrid, Aníbal Bueno. Se diferencia en que aquel título gira en torno a una vuelta al mundo en pareja, mientras que este se centra en Last tribes of Angola.",
+      "texto": "Atlas de islas remotas (ed. actualizada) recorre lugares como Isla de Gough y Sentinel del Norte desde la geografía insular. Aquí el centro no es el territorio aislado sino los grupos étnicos de Angola y su cosmovisión.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388079658"
+        "isbn-9791387922429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c17c7d625d6fd80a",
-  "origen": "gemini-web"
+  "fuente_hash": "7cd52cb844144566",
+  "origen": "meta-web"
 }

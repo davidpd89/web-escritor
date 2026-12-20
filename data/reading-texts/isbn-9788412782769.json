@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca una novela actual extensa de Belinda McKeon, con 472 páginas bajo el título Frágil. Quien prefiera lecturas cortas o de género muy marcado puede encontrarlo largo y menos orientado a una trama de evasión.",
+      "texto": "Belinda McKeon firma Frágil, una novela de 472 páginas publicada por Malas Tierras Editorial. La editorial la incluye en narrativa contemporánea. Su extensión exige asumir una lectura larga, con un título de una sola palabra como única pista temática nominal.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, un formato manejable para un volumen de 472 páginas que se lee en varias sesiones. El papel permite señalar pasajes y retomarlos después.",
+      "texto": "472 páginas en tapa blanda forman el volumen de Malas Tierras Editorial. Frágil está en castellano y no consta en Kindle ni en audiolibro. La salida es del 2024-10-30, con ISBN 9788412782769.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Besos, chao, de Claire-Louise Bennett, comparte una presentación narrativa breve en el título. Frágil, de Belinda McKeon, se diferencia por su extensión de 472 páginas y por condensar su título en una sola palabra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399035759"
       ]
     }
   ],

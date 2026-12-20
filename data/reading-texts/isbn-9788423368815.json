@@ -4,18 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en por qué cuesta resistirse a los malos hábitos y en cómo liberarse de ellos. Quien busque ficción o un manual breve de instrucciones paso a paso encontrará aquí un planteamiento distinto, en 296 páginas.",
+      "texto": "Nicklas Brendborg pregunta por qué no podemos resistirnos a los malos hábitos y cómo liberarnos en Imago Mundi. Sirve a quien busca esa explicación sobre superestimulación, no un manual centrado en un solo hábito nombrado en el título.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 296 páginas se prestan a subrayar y a llevar el libro en la mochila. En Kindle se lee en el móvil y se retoma en trayectos cortos sin cargar el ejemplar impreso.",
+      "texto": "296 páginas suma el impreso de Ediciones Destino en tapa blanda. Consta además en Kindle, así que hay dos vías para el mismo texto de Nicklas Brendborg.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si alguien la crea, todos moriremos: Por qué la superinteligencia artificial es una amenaza para la humanidad (Imago Mundi), de Eliezer Yudkowsky, Nate Soares, comparte Imago Mundi pero trata la superinteligencia artificial. Superestimulados: Por qué no podemos resistirnos a los malos hábitos y cómo liberarnos (Imago Mundi) se ocupa de los malos hábitos, mientras Inteligencia Artificial2027: Presente y futuro, de Ruben Fernandez Rodriguez, anuncia presente y futuro de la inteligencia artificial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788423369348",
+        "isbn-9788409942893"
       ]
     }
   ],

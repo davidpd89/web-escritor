@@ -1,29 +1,42 @@
 {
   "id": "isbn-9786316690081",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a estudiantes de medicina y profesionales sanitarios interesados en comprender la anestesia aplicada a pacientes pediátricos. Su temática especializada responde a necesidades de formación médica, distintas de las de quienes buscan consejos generales sobre salud infantil o crianza.",
+      "texto": "Comprendiendo la anestesia pediatrica aborda la anestesia pediatrica en 320 páginas. Gioconda Vielma de Lizarraga firma este manual.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 320 páginas en castellano y está destinada a una lectura de carácter formativo. El soporte físico permite subrayar terminología médica, incorporar apuntes de estudio y señalar contenidos sobre anestesia pediátrica para revisarlos posteriormente.",
+      "texto": "Corpus Editorial presenta Comprendiendo la anestesia pediatrica en tapa blanda. Son 320 páginas en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enfermería pediátrica en atención primaria: crecimiento, vacunación y educación familiar trata crecimiento, vacunación y educación familiar en atención primaria. Comprendiendo la anestesia pediatrica se limita a la anestesia pediatrica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388535437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3a90f296d45390d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b3bd3b40540da6c7",
+  "origen": "meta-web"
 }

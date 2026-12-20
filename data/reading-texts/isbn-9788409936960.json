@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela de misterio en castellano ambientada en Madrid y firmada por Óscar Revuelta, con 240 páginas de trama contenida. Quien espera un libro de tiempo libre o de arte y diseño, que es otra de las líneas del catálogo, no encontrará aquí ese enfoque. La edición en tapa blanda de Unai Goikoetxea Blanco la hace manejable para llevar en mochila.",
+      "texto": "Óscar Revuelta sitúa ya en el título Morir en Madrid la ciudad donde se anuncia el misterio. Son 240 páginas en castellano, publicadas por Unai Goikoetxea Blanco con fecha 2026-10-27. Quien elige por escenario urbano encuentra Madrid nombrada antes de abrir el libro.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
+        "numero_paginas",
         "idioma",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Morir en Madrid, de Óscar Revuelta conserva sus 240 páginas en un volumen manejable para préstamo y estantería. En Kindle se lleva completo en el móvil y permite la búsqueda rápida de nombres propios.",
+      "texto": "Tapa blanda o Kindle: esas son las dos opciones de Morir en Madrid. La impresa, de Unai Goikoetxea Blanco, tiene 240 páginas e ISBN 9788409936960. Kindle queda como vía digital frente a ese volumen fechado el 2026-10-27.",
       "evidencias": [
+        "formatos_disponibles",
         "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un verano para morir comparte con Morir en Madrid el verbo morir, pero cambia el marco: un verano frente a Madrid. También MalaEspera (Saga Inspector Ander Crespo 3) se acerca por el misterio, aunque ese título anuncia saga e inspector. Morir en Madrid, de Óscar Revuelta, se presenta sin número de saga en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387512996",
+        "isbn-9788414065921"
       ]
     }
   ],

@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memoria-biografía Del Excmo Sr General D José Manso Y Solá, Conde De Llobregat, de Honorato de Saleta Y Cruxent, encaja con quien lee biografías y memorias e historia. Sus 32 páginas no encajan con quien busque una biografía extensa o una novela histórica.",
+      "texto": "Honorato de Saleta Y Cruxent firma la memoria-biografía del general José Manso Y Solá, Conde De Llobregat, en solo 32 páginas. Quien busca un retrato breve de un militar con título nobiliario tiene aquí ese perfil acotado. La extensión impide una biografía detallada de toda una vida.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 32 páginas se leen en una sesión y se prestan a la consulta puntual. Es la única opción disponible, por lo que no hay que decidir entre tapa dura, Kindle o audiolibro.",
+      "texto": "32 páginas bastan para esta memoria en tapa blanda de Legare Street Press. Es un texto muy breve en castellano, sin formato alternativo recogido.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biografía De Don Santiago De Masarnau..., de Josep Maria Quadrado, ofrece otra vida individual en formato biográfico. Aquí el retratado es José Manso Y Solá, general y Conde De Llobregat, según Honorato de Saleta Y Cruxent. La comparación sirve para elegir entre dos protagonistas y dos trayectorias distintas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021238757"
       ]
     }
   ],

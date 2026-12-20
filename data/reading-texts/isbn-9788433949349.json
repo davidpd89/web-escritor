@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo sobre arte y filosofía firmados por William Kentridge. No encaja con quien busca ficción, porque la edición se presenta dentro de esos ámbitos y suma 216 páginas.",
+      "texto": "William Kentridge pone el estudio en el centro de Una historia natural del estudio. Quien se interese por el trabajo artístico y su espacio tiene aquí un ensayo de 216 páginas en Fuera de colección.",
       "evidencias": [
         "autores",
-        "categorias",
-        "sinopsis_editorial",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Editorial Anagrama de Una historia natural del estudio (Fuera de colección), de William Kentridge. Sus 216 páginas dan para una lectura continuada en casa y también para abrirlo por partes, subrayar y volver a pasajes concretos. Esta ficha solo recoge ese formato en papel, sin otra opción para leer en pantalla o escuchar.",
+      "texto": "216 páginas en tapa blanda de Editorial Anagrama componen la única edición disponible. No consta Kindle ni audiolibro, por lo que la lectura es en el volumen impreso en castellano.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estética y videojuegos: 4 (Materiales de Arte y Estética), de Alejandro Lozano, también piensa una práctica creativa desde la estética. La diferencia es el objeto: los videojuegos frente al estudio de William Kentridge.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410911529"
       ]
     }
   ],

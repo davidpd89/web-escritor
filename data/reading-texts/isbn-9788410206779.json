@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lewis Carroll y 352 páginas colocan Alicia (Panorama) entre fantasía, clásicos y aventuras. Quien busque realismo contemporáneo o un álbum infantil muy breve no encaja con esa propuesta.",
+      "texto": "Lewis Carroll firma Alicia (Panorama) para quien busca un clásico de fantasía y aventuras en castellano. Editorial Alma lo sitúa también entre clásicos, con una extensión de novela larga.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Alma presenta Alicia (Panorama), de Lewis Carroll, en tapa dura y con 352 páginas. La encuadernación rígida tiene sentido si se quiere guardar junto a otros clásicos, releerlo con calma o regalarlo a quien colecciona fantasía y aventuras. Para leer en el móvil o escuchar durante un desplazamiento no consta una versión equivalente.",
+      "texto": "352 páginas en tapa dura definen Alicia (Panorama), de Lewis Carroll, en Editorial Alma. Es una extensión de novela larga para un clásico en castellano, sin alternativa en tapa blanda, Kindle o audiolibro entre los formatos disponibles. Quien compare encuadernaciones debe contar, por tanto, con ese único volumen rígido de Editorial Alma.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alicia en el País de las Maravillas (VINTAGE) comparte protagonista nominal y autor, Lewis Carroll, con Alicia (Panorama). Frente a esa coincidencia directa, El señor de los ladrones (Clásicos Destino), de Cornelia Funke, cambia de autora y de título central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387788773",
+        "isbn-9788408305071"
       ]
     }
   ],

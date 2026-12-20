@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791388145025",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crochet inspiración Susimiu: Todo lo que me hubiera gustado saber cuando empecé a tejer encaja con personas adultas que tejen o quieren empezar. Quien no tenga interés en labores manuales encontrará un contenido muy específico, en 200 páginas.",
+      "texto": "Empezar a tejer es el momento al que vuelve Laura Carmona en Crochet inspiración Susimiu: Todo lo que me hubiera gustado saber cuando empecé a tejer. Larousse lo incluye en tiempo libre y lo desarrolla en 200 páginas. El nombre Susimiu identifica el proyecto desde el que se cuenta esa experiencia inicial con el crochet.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, útil para tenerlo abierto junto a la labor y volver a las páginas mientras se teje. Sus 200 páginas dan espacio a explicaciones sin convertirlo en un volumen pesado.",
+      "texto": "200 páginas en tapa blanda publica Larousse para Crochet inspiración Susimiu: Todo lo que me hubiera gustado saber cuando empecé a tejer, de Laura Carmona. La edición en castellano tiene publicación editorial 2026-10-22. No figura Kindle ni tapa dura entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuadernos de Reverse Colouring. Inspiración botánica. Dibuja, medita y experimenta sobre manchas de acuarela trabaja sobre manchas de acuarela. Crochet inspiración Susimiu: Todo lo que me hubiera gustado saber cuando empecé a tejer se centra en empezar a tejer.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410650978"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bd9782c2ae1af54",
+  "fuente_hash": "5e647d995b329377",
   "origen": "meta-web"
 }

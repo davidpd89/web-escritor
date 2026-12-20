@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la novela histórica con protagonistas ligados a un reino y a un conflicto de época. No encaja con quien busque una novela corta o de acción continua, porque Flor De Oro: (anacaona, Reina De Jaragua), de Francisco José Orellana, tiene 540 páginas.",
+      "texto": "Anacaona, Reina De Jaragua, centra Flor De Oro: (anacaona, Reina De Jaragua), de Francisco José Orellana. Sus 540 páginas piden una lectura adulta de novela histórica centrada en una figura nombrada en el propio título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 540 páginas. Esa presentación resulta cómoda para una lectura prolongada en casa y para marcar pasajes. No hay en esta ficha otra presentación entre la que elegir.",
+      "texto": "Flor De Oro: (anacaona, Reina De Jaragua), de Francisco José Orellana, se ofrece en tapa blanda con 540 páginas. Legare Street Press publicó esta edición en castellano el 2023-07-18 y no consigna Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cid Rodrigo De Vivar (el Cid Campeador): Novela Histórica Original..., de Manuel Fernández Y González, comparte el protagonismo de una figura histórica nombrada en el título. Flor De Oro: (anacaona, Reina De Jaragua) se distingue por poner a Anacaona y Jaragua en primer plano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021295750"
       ]
     }
   ],

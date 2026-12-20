@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien acaba de cumplir 18 años y necesita entender nómina, declaración de la renta, alquiler, paro e independizarse, que son los temas de Adulto en prácticas: Lo que nadie te enseñó sobre la vida adulta de Anca Martínez. Quien ya domina trámites administrativos, impuestos y vivienda no encontrará aquí materia nueva.",
+      "texto": "Nóminas, declaración de la renta, alquiler, paro y trámites centran Adulto en prácticas: Lo que nadie te enseñó sobre la vida adulta, de Anca Martínez. Sus 225 páginas en castellano, publicadas el 2026-10-26, apuntan a quienes empiezan a independizarse.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, sus 225 páginas de Adulto en prácticas: Lo que nadie te enseñó sobre la vida adulta se leen por bloques y permiten marcar ejemplos cotidianos de trabajo y dinero. Es un volumen corto que cabe en una mesa de estudio para consulta rápida.",
+      "texto": "Tapa blanda define la única edición disponible de Adulto en prácticas: Lo que nadie te enseñó sobre la vida adulta. Beatriz publica este ejemplar de 225 páginas en castellano con fecha del 2026-10-26.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Desbloquea tu dislexia: Guía práctica de confianza, estrategias y fortalezas para el trabajo y la vida, de Natalie Brooks, Adulto en prácticas: Lo que nadie te enseñó sobre la vida adulta reúne 225 páginas sobre gestiones cotidianas. A diferencia de Cómo ayudar a tus padres mayores a reducir sus pertenencias: Cómo ordenar, conservar lo que realmente importa y evitar conflictos familiares (Serie de Guías Prácticas Para Ayudar A Padres Mayores), de Bolakale Aremu, el foco de Anca Martínez está en la autonomía propia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798182997201",
+        "isbn-9791387852283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "13471e0253929138",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

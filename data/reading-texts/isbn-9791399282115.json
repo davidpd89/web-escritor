@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caza y pesca: 2 (Saturnalia), de Rodolfo Santullo, se dirige a lectores de misterio y thriller que buscan narrativa de este género en castellano. Sus 160 páginas se presentan en tapa blanda; no es una propuesta identificada como lectura infantil o como recopilación de enigmas para jóvenes lectores.",
+      "texto": "Rodolfo Santullo sitúa Caza y pesca dentro de Saturnalia y el título lo identifica como el n.º 2. Quien siga la serie tiene ahí el orden de lectura. Son 160 páginas de misterio, según la materia asignada por Pez de Plata.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Caza y pesca: 2 (Saturnalia). Sus 160 páginas quedan reunidas en un volumen físico de encuadernación flexible, adecuado para quien prefiere leer en papel y conservar el ejemplar dentro de una colección.",
+      "texto": "Pez de Plata edita las 160 páginas en tapa blanda y en castellano, con fecha 2026-10-19. Caza y pesca: 2 (Saturnalia) no se ofrece en tapa dura. Tampoco constan Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Balas de plata / Silver Bullets, de Élmer Mendoza, comparte un título con armas y un clima de misterio. Caza y pesca: 2 (Saturnalia) se diferencia porque nombra caza y pesca y porque el título lo identifica como el n.º 2. Rodolfo Santullo firma este volumen de Saturnalia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073861656"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c03c85bc9e9b1d62",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

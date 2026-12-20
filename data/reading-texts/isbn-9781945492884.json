@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que empiezan con libros breves de 32 páginas. No encaja con quien busque una novela larga o una lectura para adultos, por su extensión y su inclusión infantil.",
+      "texto": "Alfonso Ochoa sitúa a un gigante en la orilla en un libro infantil de Transit Books, fechado el 2024-05-14. Gigante En La Orilla concentra su historia en esa figura y ese borde, también recogido junto a autoayuda. Su público infantil queda marcado por esa presentación breve.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "titulo",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Transit Books es solo en tapa dura, con 32 páginas, así que la elección es entre tenerlo en papel o no tenerlo en otro formato. La cubierta rígida protege un libro infantil tan breve cuando se hojea a menudo, se deja en una estantería baja o se regala. Con esa extensión, el peso no es un problema para llevarlo de una habitación a otra.",
+      "texto": "32 páginas presenta Transit Books en tapa dura. Gigante En La Orilla queda en esa única edición infantil impresa.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aggie y el fantasma: Un álbum ilustrado sobre la convivencia y aprender a compartir (Àlbums Locomotora), de Matthew Forsythe, también parte de un personaje singular. Alfonso Ochoa cambia el fantasma por un gigante en la orilla.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387883249"
       ]
     }
   ],

@@ -1,31 +1,40 @@
 {
   "id": "isbn-9798316340576",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja con biología celular y molecular y busca un manual de 185 páginas. Quien busque ficción o una lectura de ocio encontrará en la obra de Bolakale Aremu un texto técnico de otro tipo.",
+      "texto": "Biología celular y molecular avanzada marca un lector de ciencia celular, según Bolakale Aremu. Investigación de vanguardia, técnicas moleculares y fronteras emergentes completan el subtítulo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Investigación de vanguardia, técnicas moleculares y fronteras emergentes en la ciencia celular son los tres ejes nombrados en el subtítulo. Sirve como inmersión profunda en biología celular y molecular avanzada.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 185 páginas se consultan en papel y se transportan sin el peso de una cubierta rígida. Al ser el único formato disponible, no hay opción de lectura en pantalla.",
+      "texto": "185 páginas en tapa blanda reúne Biología Celular y Molecular Avanzada de Bolakale Aremu. Independently Published la edita en castellano el 2025-04-01 y también hay Kindle entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Inteligencia artificial en biología molecular y medicina: Aplicaciones avanzadas en investigación biomédica y medicina de precisión: 2 (Serie Inteligencia Artificial en las Ciencias de la Vida) por compartir autor, Bolakale Aremu, y campo científico. Se diferencia en el foco, la célula frente a la inteligencia artificial aplicada.",
+      "texto": "Inteligencia artificial en biología molecular y medicina: Aplicaciones avanzadas en investigación biomédica y medicina de precisión: 2 (Serie Inteligencia Artificial en las Ciencias de la Vida) comparte biología molecular, añadiendo inteligencia artificial y medicina de precisión. Aquí el centro es la ciencia celular y sus técnicas moleculares.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26749f15c1ea4c76",
+  "fuente_hash": "fbe85509813591b8",
   "origen": "meta-web"
 }

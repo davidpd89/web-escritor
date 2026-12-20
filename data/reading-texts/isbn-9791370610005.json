@@ -1,38 +1,40 @@
 {
   "id": "isbn-9791370610005",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca The Transformative Power of EU Law. EU Law and Well-being (Estudios) de Juan Jorge Piernas López para estudio jurídico incluido en derecho. No encaja con quien busca ficción o lectura breve, porque consta de 300 páginas en tapa blanda dentro de Estudios.",
+      "texto": "Juan Jorge Piernas López firma un estudio sobre EU Law y well-being dentro de Estudios. Quien trabaja ese cruce entre derecho y bienestar encuentra aquí el enfoque que anuncia el título en inglés.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The Transformative Power of EU Law. EU Law and Well-being (Estudios) de Juan Jorge Piernas López circula en Tapa blanda con 300 páginas, edición de Aranzadi en castellano publicada el 2026-09-28. La tapa blanda permite llevar las 300 páginas a biblioteca o seminario y trabajar con marcadores. Al estar incluido en derecho, se presta a subrayado y notas al margen.",
+      "texto": "Aranzadi publica The Transformative Power of EU Law. EU Law and Well-being (Estudios) con 300 páginas. El formato consignado es tapa blanda, sin otra edición en la ficha.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El poder transformador del Derecho de la Unión Europea y su impacto en el Derecho Procesal Nacional (Estudios), centrado en jurisdicción, mediación, proceso civil y arbitraje, este título pone el acento en well-being. Ambos comparten autor, Juan Jorge Piernas López, y colección Estudios.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410858640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a5916eef9cf470f",
+  "fuente_hash": "5074c1eadcf85a6b",
   "origen": "meta-web"
 }

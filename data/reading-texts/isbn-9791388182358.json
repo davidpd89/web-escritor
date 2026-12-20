@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere entender armamento y conceptos para entender los conflictos modernos a partir de Las claves de la guerra: Armamento y conceptos para entender los conflictos modernos (Ensayo) de Juanjo Fernández. No encaja con quien busca ficción, porque la obra se incluye en Ensayo y Poder y política.",
+      "texto": "El análisis de armamento y conceptos bélicos de Juanjo Fernández encaja con lectores interesados en conflictos modernos y política internacional. Publicado por Arpa Editores en 2026-10-14, Las claves de la guerra: Armamento y conceptos para entender los conflictos modernos (Ensayo) se centra en el marco estratégico de las disputas actuales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 352 páginas facilitan subrayar y consultar en mesa de trabajo, con edición de Arpa Editores. En Kindle permite llevar el mismo contenido en el móvil para consultas rápidas fuera de casa.",
+      "texto": "Con 352 páginas, la edición impresa de Arpa Editores llega en tapa blanda y convive con la versión Kindle. Ambas opciones recogen el mismo volumen en castellano publicado el 2026-10-14.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Guerra, paz y periodismo: 10 (Voces 5W), de Jon Lee Anderson, Patricia Simón, este título prioriza el armamento y los conceptos bélicos sobre la crónica periodística. Con De la guerra cognitiva (La Cuestión Democrática), de Eric Calcagno comparte el foco en los conflictos, aunque desplaza el peso hacia el plano material.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789878994550",
+        "isbn-9791399087307"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1f0e3dd590a933eb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

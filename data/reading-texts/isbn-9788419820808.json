@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788419820808",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La búsqueda de sensatez que plantea Tontocracia: En busca de la sensatez perdida sitúa el libro de Santiago Ávila en el terreno del ensayo y la reflexión. Sus 288 páginas encajan con lectores adultos interesados en cuestiones sociales y económicas. No responde a la búsqueda de una novela de ficción ni de un manual técnico especializado.",
+      "texto": "Santiago Ávila busca la sensatez perdida en Tontocracia: En busca de la sensatez perdida. Quien se interesa por desarrollo personal con mirada a la economía tiene aquí esa doble clasificación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tontocracia: En busca de la sensatez perdida está disponible en tapa blanda y Kindle. Sus 288 páginas pueden leerse en el ejemplar físico de Vergara o trasladarse a un dispositivo electrónico mediante Kindle. El papel facilita conservar y consultar el volumen, mientras que la versión digital evita transportar el libro impreso.",
+      "texto": "288 páginas en tapa blanda tiene Tontocracia: En busca de la sensatez perdida, de Santiago Ávila, en Vergara. El Kindle es la alternativa digital a esa edición impresa. No figura audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Romper el código: Repensar tu vínculo con el trabajo (Emprendedores) se centra en el vínculo con el trabajo. Tontocracia: En busca de la sensatez perdida apunta en cambio a la sensatez perdida que anuncia Santiago Ávila.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370204365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a028738858908b71",
-  "origen": "copilot-web"
+  "fuente_hash": "d7bcc2240a50c63f",
+  "origen": "meta-web"
 }

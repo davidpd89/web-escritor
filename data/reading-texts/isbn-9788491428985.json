@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Agencia Dental Magica 6 - El Diente Del Yeti encaja con lectores infantiles que disfrutan de relatos breves de fantasía nevada; no es la opción indicada para quienes prefieran novelas extensas o tramas sin elementos mágicos. Nacho Golfe concentra la historia en 48 páginas alrededor de los dientes de leche y una aventura invernal.",
+      "texto": "Nacho Golfe sitúa en la nieve la recogida de dientes de leche de la Agencia Dental Mágica. El Ratoncito Pérez, junto al Hada de los Dientes, pide ayuda en la entrega que el título numera como 6.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Agencia Dental Magica 6 - El Diente Del Yeti resulta práctica para primeras lecturas o como detalle breve, gracias a sus 48 páginas editadas por Algar. No dispone de tapa dura, Kindle ni audiolibro en este catálogo.",
+      "texto": "Algar Editorial edita Agencia Dental Magica 6 - El Diente Del Yeti en tapa blanda. Tiene 48 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animal Jack 2 la montaña mágica también sitúa su aventura en una montaña, según el título. Agencia Dental Magica 6 - El Diente Del Yeti añade nieve, dientes de leche, Ratoncito Pérez y Hada de los Dientes.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387744410"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a45cb148a1cdaf2b",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

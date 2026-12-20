@@ -4,37 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Javier Pérez Alarcón y busca un ensayo sobre el oficio de traducir contado en formato de cómic y novela gráfica. No encaja con quien espera una novela o un manual técnico de traducción sin componente gráfico.",
+      "texto": "Javier Pérez Alarcón firma Yo, traductor con un cruce entre viñetas y reflexión sobre el oficio de traducir. Quienes buscan ensayo breve en formato gráfico encuentran aquí 148 páginas publicadas en 2026-09-02. Su enfoque combina el lenguaje del cómic con una mirada metalingüística.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es la de Fandogamia Editorial, C.b. en castellano, publicada el 2026-09-02 en tapa blanda. Consta de 148 páginas y se presenta como Yo, traductor de Javier Pérez Alarcón.",
+      "texto": "Fandogamia Editorial, C.b. edita Yo, traductor en castellano con encuadernación de tapa blanda e ISBN 9788410126756. El volumen reúne 148 páginas de Javier Pérez Alarcón y se cataloga en Ensayo y Cómic y novela gráfica. Su fecha de publicación es 2026-09-02.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "titulo",
+        "idioma",
+        "formato_edicion",
+        "isbn13",
         "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 148 páginas que se abren bien para la lectura de viñetas y notas al margen. Ese formato facilita subrayar y llevarlo en la mochila sin depender de pantalla.",
+      "texto": "Tapa blanda es el único formato registrado para Yo, traductor, sin alternativa digital ni audiolibro en la ficha. La edición de Fandogamia Editorial, C.b. concentra 148 páginas en castellano firmadas por Javier Pérez Alarcón. Quien busque una extensión contenida en un solo tomo impreso tiene aquí la referencia exacta.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡Taxi! Historias desde el asiento trasero, de Aimée de Jongh comparte con Yo, traductor el apoyo en la viñeta para tratar experiencias cotidianas, aunque el primero se centra en relatos de trayecto y el segundo en la traducción. Frente a Asexualidad: Una guía fácil y rápida: 69 (La pasión de Mary Read), de Molly Muldoon, Will Hernandez, la obra de Javier Pérez Alarcón prescinde del formato de guía divulgativa breve.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419323835",
+        "isbn-9791388003400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eaba54aeb941e760",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

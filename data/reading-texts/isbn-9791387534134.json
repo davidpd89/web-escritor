@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de 296 páginas de Mo Yan. Quien espere una historia romántica al uso debe fijarse en que la editorial lo sitúa en narrativa contemporánea.",
+      "texto": "Mo Yan firma La flor de algodón blanco, narrativa contemporánea de 296 páginas en Kailas Editorial. Quien busca una novela suya en castellano, en un solo volumen y con esa imagen del algodón blanco en el título, tiene aquí esa obra.",
       "evidencias": [
-        "sinopsis_editorial",
+        "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Kailas Editorial, las 296 páginas de Mo Yan se llevan bien fuera de casa y se leen en sesiones medias sin el peso de una tapa dura. Es la opción para quien quiere ejemplar físico para subrayar, prestar o guardar junto a otros títulos del autor. Su extensión permite avanzar a diario sin manejar un tomo voluminoso.",
+      "texto": "Mo Yan firma La flor de algodón blanco en Kailas Editorial, narrativa contemporánea de 296 páginas fechada el 2025-10-02. Solo consta en tapa blanda en castellano; no hay Kindle, tapa dura ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
         "editorial",
+        "categorias",
         "numero_paginas",
-        "autores"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La prostitución divina, de Mo Yan, comparte autoría y editorial, así que es la comparación más cercana. La diferencia está en la extensión y el planteamiento que anuncia cada título.",
+      "texto": "La prostitución divina, de Mo Yan, comparte autor y editorial, pero su título apunta a otro asunto frente a la flor de algodón blanco. Hábito blanco, de Pilar Cárdenes, coincide en el blanco del título y cambia de autora y de imagen, del algodón al hábito.",
       "evidencias": [
+        "titulo",
         "autores",
-        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387534325"
+        "isbn-9791387534325",
+        "isbn-9788409953943"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7cb0fa8a88fcc2f",
+  "fuente_hash": "3e19207857675636",
   "origen": "meta-web"
 }

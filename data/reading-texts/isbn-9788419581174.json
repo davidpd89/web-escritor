@@ -1,26 +1,49 @@
 {
   "id": "isbn-9788419581174",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan historia en formato gráfico y una extensión de 240 páginas. No encaja con quien quiera solo texto corrido o una lectura breve de una tarde.",
+      "texto": "Lina Itagaki y Jurga Vile firman Haiku Siberiano, cómic de 240 páginas publicado por El Chico Amarillo el 25 de septiembre de 2023. Su extensión lo aleja de una entrega seriada breve y lo sitúa como volumen gráfico amplio en castellano.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite hojear las 240 páginas y volver atrás con facilidad. Kindle reduce el peso para leer fuera de casa, aunque la consulta visual depende de la pantalla.",
+      "texto": "240 páginas en tapa blanda suma Haiku Siberiano, de Lina Itagaki y Jurga Vile, en la edición de El Chico Amarillo del 25 de septiembre de 2023. Kindle es la otra opción disponible para este cómic en castellano. No consta tapa dura, de modo que el papel es un volumen gráfico amplio en tapa blanda frente a la versión digital.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bloom nº 01 (Cómic infantil juvenil), de Kevin Panetta y Savanna Ganucheau, comparte el cómic juvenil y marca su inicio con el nº 01. AO ashi 38, de Yugo Kobayashi, llega en cambio con una numeración avanzada de serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467979046",
+        "isbn-9788413426129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50cf6136d8d61d58",
+  "fuente_hash": "70e38e5d9807d3ad",
   "origen": "meta-web"
 }

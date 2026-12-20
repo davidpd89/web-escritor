@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta apropiado para lectores atraídos por el ensayo, la reflexión filosófica y los retratos vitales, y no para quien busca ficción argumental o guías prácticas. Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, de María Belmonte, reúne 321 páginas. El cruce entre biografía y pensamiento marca el tono del volumen.",
+      "texto": "Inconformistas, rebeldes y «outsiders» reúne Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533, de María Belmonte. Biografías y memorias, ensayo y filosofía aparecen en su clasificación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única opción disponible para Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533. Sus 321 páginas admiten subrayado y consulta pausada en un volumen flexible. No dispone de tapa dura, Kindle ni audiolibro.",
+      "texto": "María Belmonte publica Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 en tapa blanda de 321 páginas de Editorial Acantilado. La salida en castellano está fechada el 2026-10-07, con ISBN 9791387964719, y clasificada en biografías y memorias, ensayo y filosofía. No figuran Kindle, tapa dura ni audiolibro entre los formatos disponibles. El 533 que cierra el título ayuda a identificar esta edición impresa concreta.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Walden: La vida en los bosques (NARRATIVA) plantea una vida apartada en los bosques, de Henry David Thoreau. María Belmonte agrupa en cambio a inconformistas, rebeldes y «outsiders» en plural.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411724524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "647de0d14d63a895",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

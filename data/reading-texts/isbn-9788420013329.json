@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788420013329",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja o estudia planificación, gestión y evaluación de proyectos pecuarios, como detalla el subtítulo Herramientas de sistemas para la planificación, gestión y evaluación de proyectos pecuarios. Sus 374 páginas y la firma de Juan Bautista Climént Bonilla lo sitúan como manual de consulta y estudio. No encaja con quien busque ficción o una lectura general sin aplicación técnica.",
+      "texto": "Planificación, gestión y evaluación de proyectos pecuarios son las tres tareas del subtítulo de PROYECTOS PECUARIOS, de Juan Bautista Climént Bonilla. Quien trabaja con herramientas de sistemas para esos proyectos tiene un manual de 374 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Acribia es en tapa blanda, con 374 páginas, un formato consultable para estudio o trabajo y más transportable que una rígida de igual grosor. Se abre bien sobre una mesa para tomar notas y llevarlo a clase o a la oficina. Si se usa a diario entre papeles, la cubierta flexible agradece una funda protectora.",
+      "texto": "374 páginas en tapa blanda suma PROYECTOS PECUARIOS: Herramientas de sistemas para la planificación, gestión y evaluación de proyectos pecuarios, de Juan Bautista Climént Bonilla. Editorial Acribia lo publicó el 21 de noviembre de 2024 en castellano. Los formatos disponibles recogen solo esa tapa blanda para un manual de esa extensión.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Evaluación de Proyectos de Construcción comparte con PROYECTOS PECUARIOS la evaluación de proyectos como objeto. El sector cambia por completo: construcción frente a proyectos pecuarios, con planificación y gestión en el subtítulo de Juan Bautista Climént Bonilla.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781304323217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "694e9d8749339708",
+  "fuente_hash": "93d3ce5f496a04d7",
   "origen": "meta-web"
 }

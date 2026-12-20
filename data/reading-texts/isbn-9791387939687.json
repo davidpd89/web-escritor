@@ -4,33 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia de la literatura argentina, las vanguardias poéticas y el análisis literario. Su naturaleza de ensayo crítico lo distingue de los libros destinados a quienes buscan una colección de poemas para leer directamente.",
+      "texto": "El Ultraísmo rioplatense de 1921-1929 sirve de eje para quienes siguen las vanguardias literarias en Buenos Aires. Néstor Ibarra firma este estudio de 208 páginas dentro de Los Cuatro Vientos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Néstor Ibarra estudia el Ultraísmo en la poesía argentina durante el periodo 1921-1929. El enfoque es crítico y delimita su objeto de estudio a un movimiento literario y una etapa histórica concretos.",
+      "texto": "El ensayo crítico revisa la nueva poesía argentina a partir de una edición fechada en Buenos Aires, 1930. Editorial Renacimiento publicó esta entrega el 30 de marzo de 2026 con el número 268.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 208 páginas. El soporte físico permite realizar anotaciones durante el análisis literario y recuperar fragmentos concretos al estudiar el movimiento poético.",
+      "texto": "Tapa blanda · Editorial Renacimiento identifica el único formato registrado para La nueva poesía argentina: Ensayo crítico sobre el Ultraísmo, 1921-1929 (Buenos Aires, 1930): 268 (Los Cuatro Vientos). Abarca 208 páginas en castellano (es) con fecha 2026-03-30 e ISBN 9791387939687. Tampoco figuran variantes en tapa dura, e-book o audio.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor y dolor en el Cancionero de Petrarca: 269 (Los Cuatro Vientos), de Francisco Martínez Cuadrado comparte la numeración contigua y la colección Los Cuatro Vientos, aunque se desplaza hacia la lírica petrarquista frente al Ultraísmo de La nueva poesía argentina: Ensayo crítico sobre el Ultraísmo, 1921-1929 (Buenos Aires, 1930): 268 (Los Cuatro Vientos). Por su parte, \"Palabra silente\": música, retórica y ritmo en la poesía de Luis Alberto de Cuenca: 185 (Iluminaciones), de Pablo Núñez Díaz, Adrián J. Sáez examina la forma poética en otro marco cronológico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387939700",
+        "isbn-9791387939724"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d889785aaa57291f",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guns N' Roses: La banda más peligrosa del planeta encaja con lectores atraídos por las biografías y memorias y por la música dentro del arte y el diseño. Quienes busquen novela o un recorrido breve quedarán fuera de su propuesta.",
+      "texto": "Jesús Casañas dedica 504 páginas a Guns N' Roses en Guns N' Roses: La banda más peligrosa del planeta. Alianza Editorial lo incluye en biografías y memorias.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 504 páginas en castellano, la tapa blanda ofrece una edición extensa y robusta para consulta en casa. La opción Kindle resulta práctica si se prefiere leer el volumen en el móvil o tablet durante desplazamientos.",
+      "texto": "Kindle acompaña a la tapa blanda de Alianza Editorial en Guns N' Roses: La banda más peligrosa del planeta. Jesús Casañas no tiene audiolibro entre los formatos disponibles para este título.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mezquita: Califas del Rock: La historia de una banda de culto en la edad de oro del Rock Andaluz (Culpables), de Irene Bueno Zorrilla, trata otra banda de rock. Guns N' Roses: La banda más peligrosa del planeta, de Jesús Casañas, se centra en Guns N' Roses.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388017131"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "998bfdc2aa3910ae",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

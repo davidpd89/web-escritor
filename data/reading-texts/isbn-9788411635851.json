@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788411635851",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Su público comprende lectores interesados en la regulación económica, la financiación pública del transporte y el derecho de la competencia. No responde a la búsqueda de una introducción general al funcionamiento de los medios de transporte, pues aborda su regulación jurídica.",
+      "modulo": "que_formato_elegir",
+      "texto": "Aranzadi publica este volumen de 260 páginas únicamente en tapa blanda. No consta una alternativa en Kindle ni en audiolibro para esta edición en castellano.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 260 páginas de la edición en tapa blanda permiten disponer del estudio completo en papel. El formato facilita el subrayado de conceptos jurídicos y la incorporación de anotaciones durante las consultas.",
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La neutralidad del Estado en el sistema constitucional español: Realidad normativa y apariencia jurisprudencial (Estudios), centrado en la laicidad y el Tribunal Constitucional, este título de Maria Jose Estrada Margareto trata las ayudas públicas y el Derecho europeo de la competencia. Ambos comparten la colección Estudios y un enfoque jurídico sobre normas públicas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410856240"
+      ]
+    },
+    {
+      "modulo": "para_quien",
+      "texto": "Maria Jose Estrada Margareto evalúa si las subvenciones destinadas a servicios esenciales de movilidad encajan con las normas comunitarias sobre libre competencia. Este estudio de 260 páginas sirve a especialistas en regulación y contratación pública.",
+      "evidencias": [
+        "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: «transporte» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
-  "fuente_hash": "2b04bb6bdbea7bff",
-  "origen": "chatgpt-web"
+  "fuente_hash": "16addbf5a49fee2d",
+  "origen": "meta-web"
 }

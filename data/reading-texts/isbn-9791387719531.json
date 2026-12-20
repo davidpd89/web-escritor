@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica que aceptan una lectura de 362 páginas. El título lo identifica como el n.º 1, así que no encaja igual con quien prefiera empezar por un tomo posterior o por una historia cerrada en menos páginas.",
+      "texto": "El pasaje de Valvanera: 1 (Narradores de nuestro tiempo), de Alejandro González Pino, pertenece a la novela histórica. Valvanera es el referente que da nombre a la obra, mientras que el título la identifica con el número 1 de Narradores de nuestro tiempo. Su clasificación sitúa la lectura dentro de la ficción de ambientación histórica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El pasaje de Valvanera: 1 (Narradores de nuestro tiempo), de Alejandro González Pino, está solo en Tapa blanda, en la edición de Bohodón Ediciones. Es una novela histórica de 362 páginas, y ese formato aligera una lectura larga pensada para avanzar en casa, en transporte o en ratos sueltos. A cambio, las tapas se marcan antes si se lleva sin funda en la mochila o se presta varias veces.",
+      "texto": "El pasaje de Valvanera: 1 (Narradores de nuestro tiempo) tiene 362 páginas y se presenta en tapa blanda. Bohodón Ediciones publica esta edición en castellano de la novela de Alejandro González Pino. El volumen está identificado con el ISBN 9791387719531.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Tres Paraísos: El legado de Alejandro Magno II (Histórica), de Robert Fabbri, comparte con El pasaje de Valvanera: 1 (Narradores de nuestro tiempo) su pertenencia a la novela histórica. La diferencia está en el referente anunciado: Robert Fabbri sitúa su historia alrededor del legado de Alejandro Magno, mientras que Alejandro González Pino utiliza Valvanera como eje del título. Las obras presentan referentes históricos distintos dentro de la ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387787547"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b81cf60721bfcda4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

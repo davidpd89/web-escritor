@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que quiere mitos y leyendas de Corea en forma de relatos, en un libro de Valentina Camerini. Quien busque una novela larga con un solo protagonista encontrará una recopilación de 192 páginas.",
+      "texto": "Mitos y leyendas de Corea está pensado para lectores infantiles interesados en relatos tradicionales de Corea. Valentina Camerini reúne una temática vinculada a los mitos, las leyendas y la fantasía, dentro de una obra publicada por Gribaudo Kids. Su planteamiento corresponde a la lectura de historias tradicionales relacionadas con esa cultura.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, la edición de Gribaudo Kids reúne 192 páginas de mitos y leyendas de Corea que aguantan mejor el uso infantil, la relectura y el préstamo entre hermanos. En Kindle el libro se lleva en el móvil o en una tableta para leer fuera de casa sin cargar el volumen. Para leer en casa con niños encaja el papel; para viajes, la pantalla ocupa menos.",
+      "texto": "Mitos y leyendas de Corea ofrece tapa dura y Kindle. La edición impresa de Gribaudo Kids tiene 192 páginas y se publicó en castellano en febrero de 2025, con ISBN 9788412901160. Kindle constituye la alternativa digital de la obra de Valentina Camerini.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mitos y leyendas de Japón comparte con Mitos y leyendas de Corea la estructura temática de una recopilación de mitos y leyendas vinculados a un país. Stefania Viti centra su obra en Japón, mientras que Valentina Camerini dedica la suya a Corea. La diferencia para el lector está en la tradición cultural que constituye el asunto de cada libro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417127497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "58564337790cd2bc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

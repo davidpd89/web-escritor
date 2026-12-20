@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las primeras lluvias de Marciano Rivero Breña encaja con lectores que buscan testimonio personal contado en 224 páginas. No encaja con quien espera novela inventada o ensayo histórico, porque es memoria vivida editada por el propio autor.",
+      "texto": "Las primeras lluvias, de Marciano Rivero Breña, pertenece al ámbito de las biografías y memorias. El título utiliza las primeras lluvias como referencia, mientras que su clasificación sitúa la obra entre los textos relacionados con experiencias vitales y recuerdos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Las primeras lluvias con 224 páginas resulta manejable para anotar y subrayar. En Kindle, esas 224 páginas se llevan completas en el móvil y permiten búsqueda de texto, dentro de los formatos disponibles Tapa blanda y Kindle.",
+      "texto": "Las primeras lluvias puede elegirse en tapa blanda o Kindle. La edición impresa de Marciano Rivero Breña tiene 224 páginas y lleva el ISBN 9788409899586; Kindle ofrece una alternativa digital para esta obra publicada en castellano.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casa de fieras: Diarios, septiembre de 2020 - diciembre de 2021: 6 comparte con Las primeras lluvias su vinculación a la escritura de experiencias personales. Luis Bravo presenta unos diarios delimitados entre septiembre de 2020 y diciembre de 2021, mientras que Marciano Rivero Breña firma una obra clasificada como biografías y memorias, identificada por el título Las primeras lluvias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412936056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a6b48c6665f390e8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

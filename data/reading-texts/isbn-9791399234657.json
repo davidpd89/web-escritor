@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Poesía que sigan la obra de Félix Poggio Fernández y busquen una entrega breve de 105 páginas; el título lo identifica como el n.º 3 de Héroes de la Edad Primera. No encaja con quien busque narrativa explicativa o novela al uso.",
+      "texto": "Amanece sobre Bélgica: 3 (Héroes de la Edad Primera) se presenta en verso con el título identificado como el n.º 3. Félix Poggio Fernández publica este título con Cartas Diferentes Ediciones el 2026-10-26.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, formato en el que las 105 páginas de Amanece sobre Bélgica: 3 (Héroes de la Edad Primera) resultan ligeras para llevar y subrayar. La edición en castellano de Cartas Diferentes Ediciones se presenta en esa encuadernación.",
+      "texto": "Cartas Diferentes Ediciones distribuye Amanece sobre Bélgica: 3 (Héroes de la Edad Primera) en tapa blanda y 105 páginas en castellano. Su ficha recoge esta única presentación bajo el ISBN 9791399234657.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 365 cartas de amor, de Antonio Garrido, este libro lleva la marca numérica 3 (Héroes de la Edad Primera) y se inscribe en una numeración seriada. Con La metafísica del verso: Cartas a safo: 621, de Mercedes Ibáñez Manjón coincide en el terreno poético, aunque aquel se articula como cartas en verso.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388356230",
+        "isbn-9791388290008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c244b0ccf0aa3698",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

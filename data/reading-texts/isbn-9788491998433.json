@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la historia de la exploración polar y los desastres asociados a las expediciones. El episodio del Karluk en el Ártico constituye su asunto central, por lo que encaja menos con quienes buscan aventuras de ficción o una guía de viajes.",
+      "texto": "Karluk en el Ártico es el centro de este libro de Javier Peláez, subtitulado El desastre del Karluk en el Ártico. Quien lea historia de expediciones y desastres en el Ártico tiene aquí ese episodio concreto dentro de la colección Drakontos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación resistente para conservar las 360 páginas de esta obra histórica en una biblioteca personal. La edición Kindle facilita continuar la lectura durante desplazamientos y ajustar el tamaño de letra sin transportar el volumen físico.",
+      "texto": "360 páginas en tapa dura de Editorial Crítica conviven con una versión Kindle. El impreso es la edición en castellano de 360 páginas; el Kindle es la alternativa digital del mismo título.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Deadwood. Oro, revólveres y whisky en el salvaje Oeste (HISTORIA DE AMERICA), de Peter Cozzens, también reconstruye un episodio histórico con un lugar como eje. Aquí el escenario es el Ártico y el desastre del Karluk, no el salvaje Oeste de Deadwood.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399078817"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a5dff6d9426038e7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

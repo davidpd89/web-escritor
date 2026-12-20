@@ -1,28 +1,44 @@
 {
   "id": "isbn-9781021292780",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lecciones De Navegación Ó Principios Necesario A La Ciencia Del Piloto..., de Dionisio Macarte Y Díaz, encaja con quien estudia la navegación y los principios necesarios a la ciencia del piloto. Sus 750 páginas indican un curso completo, pensado para avanzar lección a lección. No encaja con quien busque un relato de viajes por mar.",
+      "texto": "Dionisio Macarte Y Díaz ordena en lecciones la navegación y los principios necesarios a la ciencia del piloto, con una finalidad formativa declarada en el título. Las 750 páginas en castellano de Legare Street Press lo convierten en el curso más extenso de este conjunto de manuales. Quien busque una síntesis breve de navegación debe contar con esa amplitud antes de elegirlo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato que permite trabajar con un curso de 750 páginas abierto sobre la mesa. Se presta a seguir las lecciones en orden y a repasar los principios del piloto. Quien lo use para estudiar navegación lo consultará durante mucho tiempo.",
+      "texto": "750 páginas en tapa blanda contienen Lecciones De Navegación Ó Principios Necesario A La Ciencia Del Piloto... de Dionisio Macarte Y Díaz. La edición en castellano de Legare Street Press, de 2023-07-18, no tiene otra presentación disponible para ese curso extenso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lecciones De Geometría Y Elementos De Geometría Descriptiva... comparte la forma de lecciones técnicas extensas. Las de Dionisio Macarte Y Díaz se aplican a la navegación y a la ciencia del piloto, no a la geometría descriptiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021231963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c388586fae0fee8a",
+  "fuente_hash": "07f10081be8a59d7",
   "origen": "meta-web"
 }

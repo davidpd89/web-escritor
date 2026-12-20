@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788410859685",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita estudiar El encaje constitucional de la gestación subrogada (Monografías), de Clara Vidal Fernández, desde la perspectiva constitucional. No encaja con quien busca novela o guía práctica, porque la obra se encuadra en derecho y en poder y política y tiene 450 páginas.",
+      "texto": "El tratamiento constitucional de la gestación subrogada es el asunto central de El encaje constitucional de la gestación subrogada (Monografías). Clara Vidal Fernández sitúa esta cuestión en el ámbito del derecho y el poder político, con una perspectiva jurídica especializada para quienes estudian la relación entre reproducción y principios constitucionales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo Tapa blanda, en edición de Aranzadi en castellano. Las 450 páginas en este formato facilitan la lectura de estudio con marcadores y notas al margen.",
+      "texto": "Las 450 páginas de El encaje constitucional de la gestación subrogada (Monografías) se presentan en tapa blanda. Aranzadi publica el volumen en castellano, con el ISBN 9788410859685 y fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La construcción de la libertad sexual como derecho humano: Más allá de la protección penal internacional del cuerpo de las mujeres (Estructuras y procesos. Derecho) comparte con El encaje constitucional de la gestación subrogada (Monografías) el interés por la dimensión jurídica de cuestiones relacionadas con el cuerpo y los derechos. Rosa Ana Alija Fernández aborda la libertad sexual desde los derechos humanos y la protección penal internacional; Clara Vidal Fernández concentra su estudio en la gestación subrogada y su tratamiento constitucional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413643533"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4412ca987d3af83c",
-  "origen": "meta-web"
+  "fuente_hash": "24268978db387c6a",
+  "origen": "copilot-web"
 }

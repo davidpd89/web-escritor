@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía con romance y le interesa una novela de 384 páginas de Rebecca Thorne donde el título une traiciones y té. No encaja con quien quiera fantasía sin romance o romance sin componente fantástico.",
+      "texto": "Rebecca Thorne cruza traiciones y té en De traiciones y té, fantasía de Umbriel con romance. Sus 384 páginas sostienen esa mezcla de conflicto y té del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, una edición flexible de 384 páginas para leer en papel. No hay formato Kindle entre los disponibles, dato a tener en cuenta si se lee principalmente en pantalla.",
+      "texto": "Umbriel publica De traiciones y té en tapa blanda, con 384 páginas. No aparece Kindle entre los formatos disponibles para Rebecca Thorne.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El invernadero encantado, de Sarah Beth Durst, comparte fantasía y romance con De traiciones y té, de Rebecca Thorne. Sarah Beth Durst pone el invernadero en el título; Rebecca Thorne, las traiciones y el té.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387749194"
       ]
     }
   ],

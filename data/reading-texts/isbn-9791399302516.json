@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cartas a Pierre se orienta hacia lectores adultos interesados en la narrativa sentimental con componente histórico. Se distancia de las preferencias de quienes buscan historias centradas en la investigación criminal, la fantasía o la aventura.",
+      "texto": "Laura Redondo Sánchez firma una obra breve de 182 páginas que encaja con lectores interesados en tramas de romance y ambientación histórica. Su extensión contenida facilita una lectura seguida sin el despliegue de sagas extensas. Quienes busquen un ensayo doctrinal o un tratado técnico no hallarán aquí ese registro.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 182 páginas en castellano. Su extensión permite distribuir la lectura en pocas sesiones y la cubierta flexible facilita llevar el libro fuera de casa.",
+      "texto": "Ondina Ediciones edita Cartas a Pierre en tapa blanda, con 182 páginas y fecha de publicación del 2026-10-30. El catálogo recoge este único formato en castellano, sin edición en tapa dura ni versión digital en Kindle o audiolibro. Para quien exija encuadernación rígida o escucha, la ficha no ofrece opciones.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de Villa Carlotta (Ediciones B), de Silvia Montemurro se acerca en el cruce entre pasado y afectos, aunque Cartas a Pierre se presenta en una edición de 182 páginas de Ondina Ediciones con un arco más recogido. Frente a El tiempo que nos une, de María Ruiz, la propuesta de Laura Redondo Sánchez mantiene el vínculo con la novela histórica registrado en su ficha.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466683722",
+        "isbn-9791399202182"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8dcdb3c4155b4654",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

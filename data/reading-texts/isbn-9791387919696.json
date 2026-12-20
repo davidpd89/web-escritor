@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya sigue el romance en manga de Iwatobineko y quiere continuar la serie en este tomo de 128 páginas de Planeta Cómic. No encaja con quien busca empezar desde cero, porque el título lo identifica como el n.º 04. Tampoco encaja con quien busca una novela larga, porque es un volumen breve en tapa blanda de cómic y novela gráfica.",
+      "texto": "El título lo identifica como el n.º 04 de El hombre invisible y su futura esposa, en Manga Seinen. Iwatobineko lo firma y Planeta Cómic lo incluye en cómic y novela gráfica y novela juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "editorial",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, el formato habitual para seguir una colección de manga. Sus 128 páginas lo hacen una lectura breve y fácil de guardar junto a los tomos anteriores.",
+      "texto": "Planeta Cómic lo edita en tapa blanda, con 128 páginas. Es el único formato que consta para este n.º 04.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Maison Ikkoku nº 05/10: 5 (Manga Seinen), de Rumiko Takahashi, comparte Manga Seinen y numeración de serie. Este tomo es el n.º 04 de Iwatobineko; aquel es el 5 de Rumiko Takahashi.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387919245"
       ]
     }
   ],

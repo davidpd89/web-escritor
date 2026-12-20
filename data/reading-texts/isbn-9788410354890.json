@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La infoxicación nutricional; cómo decidir qué creer sobre alimentación y salud (Salud y bienestar), de Nitida Pastor Perez, encaja con quien se siente confuso ante mensajes contradictorios sobre ayuno, metabolismo o inflamación en redes, podcasts y medios. No encaja con quien busque un recetario o una dieta concreta, porque su propuesta es recuperar criterio ante la información nutricional.",
+      "texto": "Ayuda a evaluar afirmaciones sobre alimentación y salud frente a redes sociales, podcasts, empresas e influencers. Nitida Pastor Perez, científica y directiva del sector nutricional, examina el recorrido de los datos en 184 páginas para distinguir hallazgos, sesgos y argumentos comerciales.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 184 páginas se leen en pocas sesiones y se prestan a releer los apartados sobre sesgos, simplificaciones e intereses. En Kindle se lleva entero en el móvil y permite consultar el criterio propuesto cuando aparece una nueva promesa sobre alimentación.",
+      "texto": "Arcopress Ediciones publica este ejemplar en tapa blanda con 184 páginas en castellano, y figura igualmente en Kindle. Quien quiera el volumen de 184 páginas en papel tiene la tapa blanda; quien busque lectura en dispositivo dispone de Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Alto en mitos: Sobre medicina y alimentación. Derriba las creencias que te impiden tener una vida saludable (Bienestar, salud y vida sana), de Dr. Nico Soto, pone el acento en la cadena de mediación entre laboratorio y pantalla antes que en un catálogo de creencias. Con Cómo no tomar suplementos: Todo lo que tu cuerpo necesita está en tu alimentación (Alimentación saludable), de Josie Porter, comparte la revisión crítica de la dieta, pero aquí prima el criterio ante la desinformación.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425376542",
+        "isbn-9788425367564"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "76f1c7a81a09093e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

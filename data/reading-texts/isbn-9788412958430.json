@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que buscan terror en relatos, en un volumen de 230 páginas. No encaja con quien evite el terror o prefiera una sola novela larga en lugar de piezas reunidas.",
+      "texto": "Amparo Montejano Sampedro reúne terror y relatos en El diablo mundo, de 230 páginas. Quien busca piezas breves de terror, no una novela larga única, tiene esa combinación anunciada.",
       "evidencias": [
+        "autores",
         "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El diablo mundo, de Amparo Montejano Sampedro, reúne 230 páginas en tapa blanda en la edición de Numak Ediciones. Ese formato permite leer un relato cada vez, marcar el punto y llevar el libro sin que resulte pesado. Es el único formato disponible, por lo que la lectura es en papel y no en el móvil.",
+      "texto": "Numak Ediciones lo publica en tapa blanda con 230 páginas. Solo consta ese formato entre los disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tierra de meigas: Cuentos de miedo, muerte y otros menesteres, de Amparo Montejano, anuncia cuentos de miedo y muerte, cercanos al terror de El diablo mundo. Anda de día, que la noche es mía: Historias sobre la muerte y el más allá, de María del Roxo, se centra en la muerte y el más allá, mientras aquí el diablo da título al conjunto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412639056",
+        "isbn-9788412386684"
       ]
     }
   ],

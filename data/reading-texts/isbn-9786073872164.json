@@ -1,30 +1,43 @@
 {
   "id": "isbn-9786073872164",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para quien sigue poder y política y quiere el enfoque de no ficción sobre huachicol fiscal. Con 384 páginas en castellano, no encaja con quien busca ficción o manual breve. Huachicol fiscal: la madre de todas las estafas / Fiscal Huachicol: The Biggest Rip-Off es un título de actualidad incluido en poder y política.",
+      "texto": "Huachicol fiscal: la madre de todas las estafas / Fiscal Huachicol: The Biggest Rip-Off, de Raúl Olmos, se centra en el huachicol fiscal y su dimensión de presunta estafa. Interesa a lectores que investigan las relaciones entre prácticas económicas, fiscalidad y poder político. Su clasificación combina economía y empresa con política y actualidad.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, Kindle y Audiolibro. La tapa blanda de 384 páginas sirve para consulta y préstamo; Kindle permite búsquedas y lectura en móvil; audiolibro facilita escucharlo en desplazamientos. Los tres son de Penguin Random House Grupo Editorial.",
+      "texto": "Huachicol fiscal: la madre de todas las estafas / Fiscal Huachicol: The Biggest Rip-Off se ofrece en tapa blanda, Kindle y audiolibro. La edición impresa de Penguin Random House Grupo Editorial contiene 384 páginas y está publicada en castellano. Kindle permite acceder al formato digital y el audiolibro ofrece una versión sonora de la obra.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Así no es / That's Not Right, de Viri Ríos, comparte con Huachicol fiscal: la madre de todas las estafas / Fiscal Huachicol: The Biggest Rip-Off una orientación hacia cuestiones políticas y económicas. El primero anuncia una posición crítica mediante su título, mientras que el segundo identifica expresamente el huachicol fiscal como asunto central y lo relaciona con una estafa.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798890986726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f839b8a1d1ac755",
-  "origen": "meta-web"
+  "fuente_hash": "6f7e6b9cdb4882fe",
+  "origen": "copilot-web"
 }

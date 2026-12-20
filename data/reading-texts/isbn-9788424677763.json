@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles que disfrutan de las aventuras protagonizadas por brujas y sienten curiosidad por las plantas y los insectos. La magia sirve para abordar la paciencia y el cuidado del jardín, un enfoque alejado de las historias de terror sobrenatural o de fantasía centradas en grandes batallas.",
+      "texto": "Lily, la abuela Hierbabuena y Guisante protagonizan la historia de Alicia Teba sobre cómo nació Lily. El título lo identifica como el n.º 5 de La bruja Ring Ring, con paciencia y cuidado de las flores como lección.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de La Galera contiene 72 páginas en castellano. Las cubiertas rígidas aportan protección frente al uso repetido, mientras que su extensión permite repartir la historia entre varias sesiones de lectura autónoma o acompañada por un adulto.",
+      "texto": "72 páginas en tapa dura publica La Galera en castellano. La bruja Ring Ring #5. El secreto de las flores, de Alicia Teba, se ofrece en ese tomo infantil impreso. Lily, la abuela Hierbabuena y Guisante protagonizan una historia breve en ese formato.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Secreto de bruja 5 - El diario de los sueños (Jóvenes lectores) comparte bruja, secreto y número 5, pero gira sobre un diario de los sueños. Alicia Teba sitúa a Lily diminuta en el jardín, entre flores y abejas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388277894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "824a977061068ce1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de fantasía que buscan un volumen de 396 páginas dentro de la biblioteca de Tolkien. Quien prefiera una lectura breve o contemporánea encontrará aquí otro tipo de propuesta.",
+      "texto": "La Caída de Númenor sitúa el foco en Númenor dentro del mundo de Tolkien. Quien sigue ese universo y quiere un volumen centrado en esa caída encuentra el tema ya delimitado en el título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda en edición de bolsillo, más manejable para llevar sus 396 páginas fuera de casa. Para conservarlo junto a otros volúmenes, la cubierta flexible pide algo más de cuidado.",
+      "texto": "Booket edita La Caída de Númenor como libro de bolsillo en tapa blanda, con 396 páginas. La fecha es 2025-07-02 y el texto está en castellano dentro de la Biblioteca Tolkien. Ese bolsillo es la presentación recogida, sin tapa dura alternativa.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "edicion",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Caída de Gondolin: Editado por Christopher Tolkien. Ilustrado por Alan Lee (Biblioteca J. R. R. Tolkien) repite la estructura de una caída, pero cambia Númenor por Gondolin y anuncia edición e ilustración. El Silmarillion. Edición ilustrada por el autor (cantos tintados) (Biblioteca J. R. R. Tolkien) se diferencia por centrarse en El Silmarillion y por los cantos tintados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788445006092",
+        "isbn-9788445016794"
       ]
     }
   ],

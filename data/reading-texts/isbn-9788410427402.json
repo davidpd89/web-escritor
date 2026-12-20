@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca un libro breve sobre buen humor y calma, como indica el subtítulo de Hideki Wada. Tiene 136 páginas, así que se puede leer en pocas sesiones. No encaja con quien busca ficción o un tratado extenso de psicología.",
+      "texto": "Mantener la calma y estar de buen humor es el tema que anuncia el subtítulo de Hideki Wada. Deja de pensar en blanco o negro forma parte de GRANDES ÉXITOS DE ASIA y suma 136 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 136 páginas quedan en un volumen corto para subrayar y releer en papel. En Kindle se lleva en el móvil para consultar un capítulo suelto. La elección depende de si se prefiere papel o pantalla, porque el contenido es el mismo título.",
+      "texto": "Neko Books ofrece Deja de pensar en blanco o negro: Cómo estar siempre de buen humor y mantener la calma (GRANDES ÉXITOS DE ASIA) en Tapa blanda y Kindle. Hideki Wada suma 136 páginas en el impreso en castellano, con ISBN 9788410427402. La decisión es entre ese impreso de 136 páginas y la edición Kindle de Neko Books.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amar sin ansiedad: Cómo pasar de la inseguridad a la calma en tus relaciones (Autoayuda y superación), de Emma Iglesias, también pone la calma en el centro. Hideki Wada la vincula a dejar de pensar en blanco o negro, mientras Emma Iglesias la sitúa en las relaciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408317562"
       ]
     }
   ],

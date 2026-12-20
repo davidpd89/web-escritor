@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788411191296",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere poesía de Kahlil Gibran ligada a religión y espiritualidad, en un volumen corto de 112 páginas para leer por fragmentos y volver atrás. Sirve para quien busca textos breves de reflexión, no una historia seguida. Queda lejos de quien prefiera novela, argumento continuado o una lectura larga de una sola sentada.",
+      "texto": "El profeta, de Kahlil Gibran, se clasifica entre poesía, religión y espiritualidad y filosofía. Austral Editorial lo publica en 112 páginas, una extensión breve para ese cruce de materias.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El profeta tiene 112 páginas y se maneja como libro de mesilla o de bolso. El papel ayuda si se quiere marcar pasajes, releer páginas sueltas o regalar un ejemplar breve. Para llevarlo a diario no exige el espacio de un volumen extenso.",
+      "texto": "El profeta, de Kahlil Gibran, se edita en Austral Editorial con 112 páginas en tapa blanda y fecha del 2024-02-14. Está en castellano y no tiene Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El profeta (Best Seller | Ficción), de Khalil Gibran, reproduce el mismo título con una indicación editorial distinta. Advaita-Vedanta: Blanco y en botella., de Antonio Plana, nombra una tradición concreta, mientras El profeta se titula con la figura del profeta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388147357",
+        "isbn-9791399101379"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00ebe6399908dca2",
+  "fuente_hash": "46093ddf283a5139",
   "origen": "meta-web"
 }

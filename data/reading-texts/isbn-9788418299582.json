@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788418299582",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la obra de Pepe Cruz Novillo y quiere una aproximación breve a su trayectoria. Con 124 páginas, no es la opción para quien busque un estudio amplio o un relato de ficción.",
+      "texto": "Pepe Cruz Novillo firma Cruz Novillo, un libro de arte y diseño de 124 páginas con su apellido como título. Quien sigue esa trayectoria encuentra aquí el volumen dedicado a ese nombre.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 124 páginas. Ese formato lo hace fácil de llevar y de consultar, aunque quien prefiera un volumen de consulta más resistente tendrá que valorar esa limitación.",
+      "texto": "124 páginas en tapa blanda forman Cruz Novillo, de Pepe Cruz Novillo. Madrid Destino Cultura Turismo y Negocio consta como editorial de la edición en castellano, fechada el 2026-11-05. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juana González. Indómita pintural, de Fernanco Castro Flórez, comparte el formato de libro de arte centrado en una figura. Arquitectura de Madrid. Siglo XXI desplaza el foco a la arquitectura madrileña.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418299575",
+        "isbn-9788478128778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3eb8b645a0d71e1f",
+  "fuente_hash": "899b4892cf0a4902",
   "origen": "meta-web"
 }

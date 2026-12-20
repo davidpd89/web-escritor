@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen series y quieren empezar por el título que lo identifica como el n.º 1 de Saga Black. No encaja con quien busca un libro cerrado sin continuidad, porque la propia referencia a Saga Black apunta a una serie de Lilian De Cózar González.",
+      "texto": "Descubriendo a Axel (Saga Black nº1): 1 presenta a Axel y el título lo identifica como el n.º 1 de Saga Black. Lilian De Cózar González lo firma como narrativa juvenil de 250 páginas. Esa numeración marca el punto de entrada a la saga antes que cualquier otro volumen.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se vende en tapa blanda, con 250 páginas en un formato ligero para leer fuera de casa. Es el único formato disponible, así que no hay alternativa en Kindle ni en audiolibro para esta edición.",
+      "texto": "Lilian de Cózar González edita Descubriendo a Axel (Saga Black nº1): 1 en tapa blanda. Son 250 páginas en castellano, con fecha del 12 de diciembre de 2026. Para este n.º 1 de Saga Black no consta Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adria y la esfera en el espejo (La trilogía de las esferas) también anuncia serie, una trilogía, frente a Saga Black. Cartas con sabor Vainilla (Dulce Invierno) pone las cartas en el título, donde aquí manda Axel.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781953540522",
+        "isbn-9788409955794"
       ]
     }
   ],

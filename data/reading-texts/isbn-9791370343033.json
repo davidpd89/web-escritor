@@ -4,37 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta su propuesta a lectores infantiles atraídos por una sirena y por el componente táctil de Mi amiga, la sirena (Acaríciame y verás...), quedando fuera de lo que busca el público adulto. Sus 12 páginas en libro de cartón de Susaeta Ediciones marcan un formato corto.",
+      "texto": "Una sirena presentada como amiga protagoniza este título infantil de Susaeta Ediciones. Acaríciame y verás... marca la colección y anticipa una lectura breve, de 12 páginas, centrada en esa criatura marina. La editorial lo incluye también en aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "edicion"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se disfruta tocando y explorando las páginas de Mi amiga, la sirena (Acaríciame y verás...) durante la lectura en voz alta. El soporte de cartón de 12 páginas soporta el manoseo repetido de manos pequeñas.",
+      "texto": "Acariciar es el gesto que da nombre a Acaríciame y verás... y organiza el paso por Mi amiga, la sirena. Las 12 páginas de cartón se recorren tocando mientras se sigue a la protagonista. Susaeta Ediciones firma esta propuesta infantil en castellano.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es Tapa dura, coherente con su presentación como libro de cartón de Susaeta Ediciones. Sus 12 páginas lo hacen manejable para un obsequio infantil directo, sin versión digital ni audio.",
+      "texto": "Libro de cartón es la descripción editorial, registrada como tapa dura, para las 12 páginas de Susaeta Ediciones. Salió el 2026-04-14 en castellano y no consta en otro formato. El ISBN 9791370343033 identifica esa edición de Mi amiga, la sirena.",
       "evidencias": [
-        "formatos_disponibles",
         "edicion",
-        "autores",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pequeño narval (Acaríciame y verás...), de Susaeta Ediciones, comparte colección y gesto de acariciar. Cambia la criatura marina: un narval pequeño frente a la sirena amiga de este título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370343057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bba96376bcf02065",
-  "origen": "gemini-web"
+  "fuente_hash": "8ae288dae4967a65",
+  "origen": "meta-web"
 }

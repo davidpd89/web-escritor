@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los crímenes del sanatorio (Serie Comisario Reykdal 1) se dirige a lectores adultos de novela negra que buscan investigaciones con varios sospechosos. Su planteamiento gira alrededor de un asesinato en un sanatorio abandonado, por lo que se aleja de las historias centradas en aventuras o relaciones románticas.",
+      "texto": "Cinco sospechosos alrededor de un crimen en un sanatorio olvidado marcan el arranque de la Serie Comisario Reykdal. El título lo identifica como el n.º 1, así que permite entrar en la serie de Ragnar Jónasson desde su inicio.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela negra construida alrededor de un crimen y cinco posibles responsables. El sanatorio constituye el escenario de la investigación, mientras que el título identifica la obra como el n.º 1 de la Serie Comisario Reykdal.",
+      "texto": "Novela negra islandesa construida sobre un espacio cerrado y un grupo reducido de sospechosos. Ese planteamiento concentra la investigación en quién pudo cometer el crimen dentro del sanatorio.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 336 páginas en una edición rústica con solapas de Seix Barral, apropiada para conservarla en papel. Kindle permite leer la misma obra en un dispositivo electrónico o en el móvil, sin transportar el volumen físico.",
+      "texto": "Seix Barral lo publica en rústica con solapas con 336 páginas. También consta en Kindle, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
         "editorial",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La tormenta (Serie Inspectora Hulda, 3): La hora de la verdad (Crimen y misterio), también de Ragnar Jónasson, este volumen abre otra serie en lugar de cerrar una trilogía. El enigmático míster Quin, de Agatha Christie, se diferencia porque reúne doce relatos frente a una sola investigación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432249624",
+        "isbn-9788408331520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b23140adfc49fd2a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

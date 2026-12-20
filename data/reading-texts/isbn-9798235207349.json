@@ -1,29 +1,46 @@
 {
   "id": "isbn-9798235207349",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una exposición muy breve, de 38 páginas, sobre si Jesús es Dios desde religión y espiritualidad. No encaja con quien busca un tratado histórico amplio o una novela, porque ¿Es Jesús Dios? es un texto corto en castellano centrado en la cuestión doctrinal.",
+      "texto": "Jesús y su condición de Dios forman la pregunta de ¿Es Jesús Dios? Alfred Grasmück firma un texto de religión y espiritualidad de solo 38 páginas. Esa brevedad lo separa de un tratado extenso sobre el mismo asunto.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 38 páginas funcionan como folleto de lectura puntual y regalo corto. En Kindle se lleva entero en el móvil para consulta inmediata.",
+      "texto": "38 páginas en tapa blanda ocupa ¿Es Jesús Dios? de Alfred Grasmück. Kindle consta como alternativa para este texto breve de religión y espiritualidad. La edición en castellano está fechada el 2026-08-28.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alianza De Amor Con El Corazón De Jesús... comparte a Jesús en el título, con una alianza de amor como tema. A la mesa con Jesús | Softcover | At the Table with Jesus: 66 días para acercarte a Cristo y fortalecer tu fe propone 66 días, frente a las 38 páginas de este libro.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780829771541",
+        "isbn-9781021295101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e32dce2496bc7321",
+  "fuente_hash": "88dc50a8f01bdf0a",
   "origen": "meta-web"
 }

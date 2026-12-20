@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de terror que prefieren relatos y un volumen de 384 páginas de John Langan. Quien evite lo macabro o busque una sola novela continua puede no encajar con esta propuesta.",
+      "texto": "John Langan reúne Bocadáver y otras autobiografías: 34 en el terror de La biblioteca de Carfax, publicado el 2024-05-13. El plural autobiografías anuncia varias piezas con voz personal dentro del volumen, también situado entre relatos. Quien lee terror en piezas breves encuentra esa estructura ya en el título.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 384 páginas, un grosor ya notable para relatos de terror de John Langan. La cubierta flexible ayuda a abrirlo y leerlo por piezas en casa sin la rigidez de una tapa dura. Para llevarlo fuera conviene contar con su peso; no consta versión en Kindle ni audiolibro.",
+      "texto": "384 páginas componen el ejemplar en tapa blanda de La biblioteca de Carfax, con ISBN 9788412564099 y fecha 2024-05-13. Bocadáver y otras autobiografías: 34 se ofrece en castellano solo impreso. Kindle y audiolibro quedan fuera.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "autores"
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Perdidos en la oscuridad y otras excursiones, de John Langan, comparte autor y estructura de piezas reunidas. Bocadáver y otras autobiografías: 34 se distingue por esas autobiografías del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399008661"
       ]
     }
   ],

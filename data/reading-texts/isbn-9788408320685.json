@@ -4,19 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cocina en casa y busca recetas organizadas por temática en torno al fuego. No encaja con quien busque una novela o un manual de otra materia, porque Fuego madre (Cocina Temática), de Javier Brichetto, pertenece a cocina.",
+      "texto": "Javier Brichetto pone el fuego en el centro de Fuego madre (Cocina Temática), un volumen de 320 páginas publicado en castellano por Planeta Gastro. Cocina Temática nombra la colección y las materias recogidas son cocina y tiempo libre. La fecha de esta edición es 2026-04-29.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 320 páginas quedan protegidas en la cocina y se consultan con comodidad durante la preparación. En Kindle, el mismo contenido se lleva entero en el móvil y ocupa menos espacio en casa.",
+      "texto": "320 páginas tiene el impreso en tapa dura de Planeta Gastro para Fuego madre (Cocina Temática), de Javier Brichetto. El ISBN 9788408320685 identifica esa edición en castellano fechada el 2026-04-29. También consta en Kindle, frente a la encuadernación rígida de Cocina Temática.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "isbn13",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los hilos de la vida: Tratado de los fideos y la pasta (Cocina Temática), de Antonio Campins Chaler, comparte Cocina Temática y se especializa en fideos y pasta frente al fuego. Lugma (Cocina Temática), de Noor Murad, también comparte Cocina Temática, pero su título no nombra el fuego de Javier Brichetto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408315599",
+        "isbn-9788408305224"
       ]
     }
   ],

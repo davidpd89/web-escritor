@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791388586675",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se forma en Servicio en restaurante y bares-HOTR0023 y necesita procedimientos de sala y barra. No encaja con quien espera una guía de vinos para ocio o una novela, porque es un manual de Beatriz España Sánchez.",
+      "texto": "Restaurante y bares, con código HOTR0023, concretan el manual de Beatriz España Sánchez. El servicio en esos establecimientos es el objeto formativo, diferenciado de la cocina o de la gestión económica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 454 páginas que reúnen todo el módulo en un solo volumen. Ese formato aguanta el uso diario en clase y permite marcar protocolos y fichas de servicio.",
+      "texto": "Beatriz España Sánchez presenta Servicio en restaurante y bares-HOTR0023 en tapa blanda con Ediciones Playa Blanca. Son 454 páginas en castellano, con fecha 2026-10-15, y sin edición Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Introducción a la gestión económica-financiera del restaurante-HOTR0001 comparte el restaurante como ámbito profesional y la condición de manual formativo. Javier Sainz Sánchez aborda la gestión económica-financiera, frente al servicio en restaurante y bares que trata Beatriz España Sánchez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb440aa0a5aa8fab",
+  "fuente_hash": "15b1e8cefd6b2760",
   "origen": "meta-web"
 }

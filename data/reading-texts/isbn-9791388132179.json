@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Funciona especialmente bien para lectores infantiles y para leer en voz alta en torno a una historia breve sobre convivencia y animales. Quienes prefieran tramas extensas o fantasía oscura encontrarán aquí una propuesta distinta.",
+      "texto": "Lucía comparte cama con Nimbo y con Aurelio, Wendy, Tomi, Aris y Rita, cada uno con su especie en la historia de Raquel Díaz Reguera. Su negativa a separar a alguno del grupo sostiene Aquí cabemos todos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la única opción disponible para Aquí cabemos todos, una encuadernación rígida que soporta mejor el manoseo repetido. Sus 40 páginas en edición de Nubeocho lo hacen fácil de sujetar en la cama o leer en voz alta en grupo. Como no cuenta con edición de bolsillo ni digital, conviene pensarlo como ejemplar físico para regalar o conservar.",
+      "texto": "Nubeocho lo edita en tapa dura con 40 páginas en castellano. Aquí cabemos todos, de Raquel Díaz Reguera, no figura en otro formato.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El caos de Beca 4. ¿Y ahora qué hago? también es de Raquel Díaz Reguera, pero sigue la serie numerada de Beca. Aquí cabemos todos se centra en Lucía, su cama y sus compañeros animales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408331278"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8b11616ed37ef6bd",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

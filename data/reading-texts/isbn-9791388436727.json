@@ -4,25 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que se acercan a la poesía en un libro breve, de 40 páginas, dentro de CUENTOS PARA ALARGAR-LA-VIDA. El título, A bordo de un diario sin fin, mezcla diario y viaje como puerta de entrada. No encaja con quien busque novela juvenil larga o prosa de aventuras continuada.",
+      "texto": "Un diario sin fin da título a este libro infantil de Marcos Corzo Fernández, en CUENTOS PARA ALARGAR-LA-VIDA. Tiene 40 páginas en castellano y se clasifica también en poesía. Quien busque cuento infantil con diario como imagen central lo distingue de un álbum de aventuras con protagonista animal.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el único formato y protege un libro infantil de 40 páginas pensado para lectura compartida y relectura. También se presta mejor a regalo que una edición blanda. No consta versión en pantalla.",
+      "texto": "40 páginas en tapa dura suma A bordo de un diario sin fin (CUENTOS PARA ALARGAR-LA-VIDA), de Marcos Corzo Fernández. Babidi-bú lo publica en castellano. El formato disponible es ese volumen rígido, sin tapa blanda entre las opciones recogidas.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Al norte de los versos por el verso como centro de lectura. Se diferencia de Antonio Machado. Poemas porque aquí firma Marcos Corzo Fernández y el título habla de un diario sin fin.",
+      "texto": "Al norte de los versos anuncia versos en su título, en línea con la poesía asociada a A bordo de un diario sin fin. El Caracol Felipe y otros cuentos (Esquimal) nombra a Felipe y varios cuentos, frente al diario único del título de Marcos Corzo Fernández.",
       "evidencias": [
         "titulo",
         "autores",
@@ -31,12 +36,12 @@
       ],
       "enlaces": [
         "isbn-9781471672040",
-        "isbn-9788467760149"
+        "isbn-9788418488573"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c2acaef24a8f57c",
+  "fuente_hash": "581d9ce369ecbd67",
   "origen": "meta-web"
 }

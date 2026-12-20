@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga historia religiosa de Madrid en el siglo XX y busca un repertorio documental amplio. No es lectura ligera de divulgación general, porque Martirologio matritense del siglo XX, de Arzobispado de Madrid, tiene 760 páginas y se encuadra en Historia y Religión y espiritualidad.",
+      "texto": "Un repertorio de 760 páginas sitúa a Martirologio matritense del siglo XX, de Arzobispado de Madrid, en la memoria eclesiástica y el Siglo XX madrileño. La obra editada por Biblioteca Autores Cristianos resulta apropiada para investigadores o lectores interesados en documentación histórica y religiosa.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 760 páginas, el peso pide lectura en mesa y marcadores para consulta. Al estar disponible solo en Tapa blanda, es la opción prevista por Biblioteca Autores Cristianos para estudio y archivo.",
+      "texto": "Disponible únicamente en Tapa blanda, la edición Tapa blanda · Biblioteca Autores Cristianos reúne 760 páginas en castellano. Salió a la venta el 2026-11-18 bajo el sello de Biblioteca Autores Cristianos.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a De León XIII a León XIV: Qué ha hecho la Iglesia por el mundo desde 1878 hasta la actualidad (Biblioteca de Historia), de Onésimo Díaz, Martirologio matritense del siglo XX comparte el interés por la historia eclesiástica. A diferencia de Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin, se centra en el ámbito religioso y madrileño del siglo XX.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388032585",
+        "isbn-9791387812508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6364e62b12f22d12",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

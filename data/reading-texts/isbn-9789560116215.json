@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El divino infierno encaja con lectores adultos que disfrutan de la narrativa contemporánea y de novelas extensas. No encaja con quien busque un relato breve ni con quien prefiera la no ficción.",
+      "texto": "El divino infierno, de Luis Agoni Molina, pertenece a la narrativa contemporánea. El título contrapone dos conceptos de significado opuesto, lo divino y el infierno, como elemento distintivo de esta obra literaria.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 470 páginas piden una lectura larga y cómoda en casa. Al ser el único formato disponible, la edición de RIL Editores en castellano es la opción para esa lectura.",
+      "texto": "El divino infierno ocupa 470 páginas en la edición de tapa blanda publicada por RIL Editores. El volumen está en castellano, lleva el ISBN 9789560116215 y tiene fecha editorial de enero de 2024.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Quemarse la cabeza, de Diego Márquez Parot, comparte con El divino infierno, de Luis Agoni Molina, el uso de una imagen relacionada con el sufrimiento o la intensidad personal, aunque la primera remite a la cabeza y la segunda contrapone lo divino y lo infernal. Un resplandor ante el ocaso, de Santiago Soto Obrador, también utiliza imágenes opuestas, pero enfrenta la luz con el final del día.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789560115973",
+        "isbn-9789560116222"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "952feff2b92227b4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

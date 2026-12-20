@@ -1,30 +1,47 @@
 {
   "id": "isbn-9798890986726",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Así no es / That's Not Right, de Viri Ríos, se mueve entre la economía y la política en 216 páginas publicadas por Grijalbo. Encaja con una lectura adulta de análisis y debate, en sesiones cortas o de una sentada larga. Quien busque ficción, personajes o una trama novelada no encontrará ese tipo de lectura aquí.",
+      "texto": "Viri Ríos titula su libro Así no es / That's Not Right, con la misma negación formulada en español y en inglés. Grijalbo lo clasifica en economía y empresa y en política y actualidad. La edición suma ensayo y poder y política, de modo que el planteamiento cruza economía, ensayo y debate sobre el poder.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "editorial",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "216 páginas en tapa blanda de Grijalbo forman un volumen ligero para subrayar, doblar una esquina y consultar en papel. Sirve para leer en transporte o en casa sin cargar un libro rígido. No hay alternativa en pantalla ni en audio entre los formatos disponibles.",
+      "texto": "Grijalbo publica Así no es / That's Not Right, de Viri Ríos, en castellano, en tapa blanda y con 216 páginas. Su ISBN es 9798890986726 y la fecha de publicación indicada es 2026-02-10. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Buena economía para tiempos difíciles: En busca de mejores soluciones a nuestros mayores problemas (Pensamiento), de Esther Duflo y Abhijit Banerjee, anuncia soluciones económicas desde el subtítulo. Así no es / That's Not Right, de Viri Ríos, plantea en cambio una negación directa en dos idiomas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430619832"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0296efbb647d0341",
+  "fuente_hash": "8fcac71beaff6538",
   "origen": "meta-web"
 }

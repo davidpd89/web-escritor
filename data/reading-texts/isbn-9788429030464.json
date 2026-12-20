@@ -1,28 +1,44 @@
 {
   "id": "isbn-9788429030464",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales del Derecho que trabajan propiedad intelectual e industrial y siguen a Carlos Rogel Vide y Jorge Ortega Doménech. No encaja con quien busca ficción o divulgación general, porque Propiedad Intelectual y Propiedad Industrial: Divergencias y convergencias: 127 es un volumen jurídico especializado.",
+      "texto": "Carlos Rogel Vide y Jorge Ortega Doménech contraponen Propiedad Intelectual y Propiedad Industrial en el número 127 de esta serie de 200 páginas. Conviene a quienes buscan delimitar divergencias y convergencias entre ambos regímenes jurídicos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 200 páginas en edición de Editorial Reus S.a. Esa extensión intermedia lo hace manejable para consulta en despacho y transporte a clase, con estructura de monografía.",
+      "texto": "Dos centenas de páginas en rústica identifican el tiraje de Editorial Reus S.a. fechado el 28 de diciembre de 2026 en lengua castellana. El catálogo no registra edición en tapa dura ni alternativa digital para el número 127.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "edicion",
+        "fecha_publicacion",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El régimen jurídico de las obras fuera del circuito comercial: 126 (Propiedad Intelectual), de Brenda Andrea Mora Rodríguez, comparte numeración correlativa en la serie, pero este título contrasta dos ramas en lugar de centrarse en obras no comerciales. Frente a De las carátulas de los discos a las obras no registradas: Derecho de Autor y Diseño industrial: 125 (Propiedad Intelectual), de Alfredo Ferrante, Elena Vicente, prescinde de un caso práctico concreto para sistematizar el cruce doctrinal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788429030426",
+        "isbn-9788429030457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af8a5c443955a223",
-  "origen": "meta-web"
+  "fuente_hash": "a64d672a207df748",
+  "origen": "gemini-web"
 }

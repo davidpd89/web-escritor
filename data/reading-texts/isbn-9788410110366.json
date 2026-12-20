@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue lecturas de filosofía y ensayo y busca un texto breve de Dolores Martínez Jodar. La conquista de sí mismo, con 166 páginas y encuadre en filosofía, ensayo, pide lectura pausada; no encaja si se busca ficción narrativa o manual práctico.",
+      "texto": "Dolores Martínez Jodar titula su obra La conquista de sí mismo, con ese dominio personal como asunto central. Quien busque filosofía en castellano encuentra una propuesta breve y centrada en el yo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda. Con 166 páginas, el volumen de Ediciones Mies de Amor S.l. se lleva con facilidad y deja margen para subrayar y anotar en lectura tranquila.",
+      "texto": "9788410110366 corresponde a La conquista de sí mismo, de Dolores Martínez Jodar, fechada el 2026-10-26. Ediciones Mies de Amor S.l. la publica en castellano con 166 páginas en tapa blanda, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "isbn13",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autonomía y libertad: La persona más allá de la autonomía radical (Astrolabio Filosofía), de Ángel Rodríguez Luño, plantea autonomía y libertad desde su título. La conquista de sí mismo, de Dolores Martínez Jodar, formula el problema como conquista personal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788431341596"
       ]
     }
   ],

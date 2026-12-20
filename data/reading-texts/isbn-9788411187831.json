@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien tenga curiosidad por la ciencia y quiera acercarse al universo violento de la mano de Manel Perucho Pla. No encaja con quien busque un tratado especializado, porque el planteamiento es divulgativo y de 244 páginas.",
+      "texto": "Manel Perucho Pla escribe Ecos del universo violento: 40 (Sin Fronteras) como divulgación científica. El universo violento del título delimita el tema para quien sigue ciencia divulgativa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ecos del universo violento: 40 (Sin Fronteras), de Manel Perucho Pla, en tapa blanda, se presta a leer sus 244 páginas en sesiones largas en casa o fuera, con un ejemplar ligero y fácil de subrayar. En Kindle, el mismo texto se lleva entero en el móvil y permite retomar la lectura en desplazamientos sin cargar con el papel. Quien prefiera marcar páginas y tenerlo en la estantería elegirá la tapa blanda de Publicacions de la Universitat de València; quien priorice llevarlo siempre encima elegirá el Kindle.",
+      "texto": "Manel Perucho Pla desarrolla Ecos del universo violento: 40 (Sin Fronteras) en 244 páginas. Publicacions de la Universitat de València lo fecha el 2026-09-02, con impreso de cubierta blanda. Kindle consta como otra opción en castellano.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La relatividad y el universo cuántico, de Javier Gimeno, comparte el universo como asunto científico. Su título nombra la relatividad y lo cuántico, mientras Manel Perucho Pla nombra los ecos de un universo violento.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388319303"
       ]
     }
   ],

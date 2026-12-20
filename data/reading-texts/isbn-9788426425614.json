@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El juego favorito, de Leonard Cohen, encaja con quien busca narrativa contemporánea en castellano y acepta una lectura de 336 páginas. Quien prefiera un relato breve o una novela de género con trama muy marcada puede no encontrar aquí lo que busca.",
+      "texto": "El juego favorito (Narrativa), de Leonard Cohen, pertenece a la narrativa contemporánea y también aparece vinculado editorialmente al ensayo. Su inclusión en la colección Narrativa de Lumen lo sitúa entre las obras de ficción literaria, con una extensión que permite una lectura desarrollada.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Lumen. Sus 336 páginas la hacen manejable para leer en casa o llevar en la bolsa, sin otra opción de formato en este catálogo.",
+      "texto": "Lumen publica El juego favorito (Narrativa) en tapa blanda, con 336 páginas en castellano. Esta edición de Leonard Cohen se publicó el 2023-04-13 y pertenece a la colección Narrativa. El volumen reúne en esa encuadernación una obra de narrativa contemporánea.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A media luz (Narrativa), de Joyce Carol Oates, permite comparar El juego favorito (Narrativa) con otra obra cuyo título sugiere una situación concreta mediante una expresión breve. Leonard Cohen utiliza la idea de un juego preferido, mientras que Joyce Carol Oates recurre a una referencia lumínica. Ambas pertenecen a la línea editorial identificada como Narrativa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426433688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "24cc6a2c52104566",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

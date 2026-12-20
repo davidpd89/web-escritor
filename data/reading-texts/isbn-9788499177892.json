@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia medieval, las disidencias religiosas y los mecanismos de persecución institucional. Su tratamiento histórico y filosófico lo aleja de quienes buscan una novela medieval o una lectura exclusivamente devocional.",
+      "texto": "Occitania medieval y los cátaros, que se llamaban amigos de Dios, marcan el territorio de Fernando Saez Aldana. Quien busca persecución, cruzada y exterminio del catarismo tiene aquí ese recorrido.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina el nacimiento del catarismo, sus fundamentos doctrinales y las circunstancias históricas de su desaparición. Combina el análisis de la represión religiosa con cuestiones filosóficas sobre el dualismo, el origen del mal y la posición de las mujeres dentro del movimiento.",
+      "texto": "Doctrinas dualistas, Cruzada contra los albigenses e Inquisición ordenan el recorrido de Fernando Saez Aldana por la Occitania medieval. También entran el origen del cristianismo, el enigma del Mal y el papel de la mujer cátara. Historia, filosofía y crítica religiosa se combinan en ese planteamiento.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra el estudio histórico en 184 páginas. Su extensión facilita una lectura por sesiones y permite consultar cuestiones doctrinales e históricas en un volumen relativamente manejable.",
+      "texto": "184 páginas en tapa blanda edita Redbook para La tragedia catara, fechada el 2026-11-13. Es el único formato listado para el ensayo de Fernando Saez Aldana. Tapa dura, Kindle y audiolibro no aparecen.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Concisa historia de la Iglesia (CIENCIA Y FE) abarca la Iglesia en general, frente al foco cátaro de Occitania medieval. La tragedia catara se detiene en dualismo, albigenses e Inquisición.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788470577130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e6cc3eaf4fe3b9c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

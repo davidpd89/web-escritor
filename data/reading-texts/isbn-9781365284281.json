@@ -1,29 +1,51 @@
 {
   "id": "isbn-9781365284281",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren aplicar rituales y hechizos de magia blanca para amor, prosperidad, dinero y salud. No encaja con quien busca estudio doctrinal cristiano o análisis sobre obstáculos a la evangelización, porque el libro de Electra D. Ortiz se centra en práctica esotérica para uso personal.",
+      "texto": "Electra D. Ortiz reúne rituales y hechizos de magia blanca orientados a Amor, Prosperidad, Dinero y Salud. Es una guía práctica de 124 páginas, no un estudio histórico de la magia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Amor, Prosperidad, Dinero y Salud son los cuatro ámbitos que el subtítulo vincula a rituales y hechizos. Magia Blanca y Hechizos plantea esos hechizos como aplicación directa de secretos de la magia.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, con 124 páginas, formato manejable para tener a mano durante la lectura de rituales. Al ser una edición de Lulu.com en tapa blanda, permite subrayar y marcar hechizos sin depender de pantalla.",
+      "texto": "Magia Blanca y Hechizos, de Electra D. Ortiz, se vende en tapa blanda de Lulu.com con 124 páginas y fecha de 2021. Los formatos disponibles se limitan a ese impreso en castellano sobre rituales para Amor, Prosperidad, Dinero y Salud. Quien busque Kindle o audiolibro de esta guía no los encontrará en esta ficha.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magia Blanca y Rituales: Una guía completa de los secretos y técnicas de las brujas y nigromantes para atraer Amor, Prosperidad,Dinero y la ... tu vibración y supera las dificultades comparte magia blanca y fines de Amor, Prosperidad y Dinero. La religion de quimbanda, los secretos de la magia afro-brasilena, hechizos y rituales se desplaza a la quimbanda afro-brasileña.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781304201713",
+        "isbn-9781105770975"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2d44df197100755",
+  "fuente_hash": "15c5d9a51af40c0b",
   "origen": "meta-web"
 }

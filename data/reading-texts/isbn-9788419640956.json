@@ -1,32 +1,45 @@
 {
   "id": "isbn-9788419640956",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas adultas interesadas en la fe cristiana, los sacramentos, la pastoral y la catequesis. No responde a las expectativas de quienes buscan literatura profana, divulgación científica o narrativa de ficción.",
+      "texto": "Ciento cuarenta páginas dedican El credo (Sacramentos, pastoral, catequesis) a quienes buscan lectura sobre sacramentos, pastoral y catequesis. José Román Flecha plantea un estudio conciso dentro de la religión y la espiritualidad sin desviarse del marco doctrinal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para El credo (Sacramentos, pastoral, catequesis), de José Román Flecha, la elección se reduce a tapa blanda en castellano. Con 140 páginas editadas por Edibesa y fecha de publicación 2026-12-14, ofrece un volumen breve fácil de anotar y transportar en encuentros pastorales. No incluye alternativas en Kindle, audiolibro ni tapa dura para quien priorice escucha o resistencia de estantería.",
+      "texto": "Ciento cuarenta páginas en tapa blanda definen la edición de Edibesa para El credo (Sacramentos, pastoral, catequesis). El catálogo registra únicamente este formato en castellano, con fecha de publicación del 14 de diciembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El padrenuestro, para orar mejor. (Sacramentos, pastoral, catequesis) coincide con El credo (Sacramentos, pastoral, catequesis) en el autor, José Román Flecha, y en la perspectiva pastoral y catequética. El contraste práctico está en el eje temático y en la extensión de 140 páginas de este volumen, centrado en la profesión de fe.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "idioma",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419640949"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee6f08faa24aa22c",
+  "fuente_hash": "f2beb2c7b24df8a0",
   "origen": "gemini-web"
 }

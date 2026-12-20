@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque relatos breves de humor, escritos por Lucas Pulido y Adrián Melero. No encaja con quien prefiera una novela larga con una sola trama, porque el libro reúne relatos en 208 páginas.",
+      "texto": "Lucas Pulido y Adrián Melero firman relatos para reír por no quemar, según el subtítulo de Dos besitos: Relatos para reír por no quemar (Divulgación). La lectura es por piezas breves de humor, no una novela continua.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para sus 208 páginas y cómodo para leer un relato suelto en cualquier momento. Su estructura en relatos lo hace fácil de retomar sin perder el hilo entre sesiones.",
+      "texto": "208 páginas en tapa blanda, en castellano, reúne Aguilar para Dos besitos: Relatos para reír por no quemar (Divulgación), de Lucas Pulido y Adrián Melero, con fecha de publicación 2026-06-04. También hay Kindle para estos relatos de humor, frente a la edición impresa en tapa blanda. No hay tapa dura ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cuentos de hadas para adultos: 1 (Narrativa), de Jean Qui Rit, Dos besitos: Relatos para reír por no quemar (Divulgación) comparte el tono adulto y la forma breve. La diferencia está en el punto de partida: el libro de Lucas Pulido y Adrián Melero se anuncia como relatos para reír, mientras el de Jean Qui Rit parte de los cuentos de hadas.",
+      "texto": "Fatal, gracias comparte el tono de humor breve que sugiere Dos besitos: Relatos para reír por no quemar (Divulgación). La diferencia está en la autoría compartida de Lucas Pulido y Adrián Melero frente a Oti Corona Bonet.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411367561"
+        "isbn-9788494704390"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d4b85915e4830d9",
+  "fuente_hash": "302d42884b43bde5",
   "origen": "meta-web"
 }

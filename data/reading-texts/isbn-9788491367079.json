@@ -1,35 +1,52 @@
 {
   "id": "isbn-9788491367079",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Sebastià Taltavull Anglada y busca un texto de religión y espiritualidad en castellano de 218 páginas. La mejor denominación de origen (Savieses) no encaja con quien evita los títulos de religión y espiritualidad editados por Editorial Claret, S.l.u. en tapa blanda.",
+      "texto": "La mejor denominación de origen (Savieses) plantea una interpretación cristiana de las experiencias cotidianas. Sebastià Taltavull Anglada relaciona la búsqueda personal de sentido con el conocimiento de Jesús y la participación en la Iglesia, entendida como comunidad vinculada a su mensaje de fraternidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La fe cristiana funciona como criterio para interpretar las decisiones y experiencias habituales. Sebastià Taltavull Anglada presenta a Jesús como referencia ante las distintas respuestas que encuentra quien busca sentido a su existencia. La pertenencia a la Iglesia y la fraternidad ocupan un lugar central en esa interpretación de la vida.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La mejor denominación de origen (Savieses) presenta sus 218 páginas en castellano dentro de la edición de Editorial Claret, S.l.u. Es el único formato entre los formatos disponibles, pensado para lectura seguida y transporte sencillo.",
+      "texto": "Las 218 páginas de La mejor denominación de origen (Savieses) están encuadernadas en tapa blanda. Editorial Claret, S.l.u. publica esta edición en castellano, dentro de Savieses, con las reflexiones religiosas de Sebastià Taltavull Anglada.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
         "editorial",
-        "idioma"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comunicando el Evangelio: 33 ideas para que la gente no abandone las iglesias (Persona y Cultura) comparte con La mejor denominación de origen (Savieses) el interés por la fe cristiana y la relación de las personas con la Iglesia. Arturo Gómez Quijano estudia la comunicación como parte de la evangelización; Sebastià Taltavull Anglada se concentra en interpretar la experiencia cotidiana desde Jesús y su mensaje de fraternidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341848"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79f73a384232560a",
-  "origen": "meta-web"
+  "fuente_hash": "3a6964166a816368",
+  "origen": "copilot-web"
 }

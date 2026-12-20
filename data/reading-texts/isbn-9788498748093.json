@@ -1,31 +1,49 @@
 {
   "id": "isbn-9788498748093",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marie Suarez centra Los puntos de bordado tradicionales en una técnica manual concreta, desarrollada en 96 páginas de consulta. El libro sirve a quien ya borda o quiere practicar puntos con nombre propio, no a quien busca una historia. Tampoco encaja con quien espere un debate político o una narración continuada.",
+      "texto": "Marie Suarez se centra en Los puntos de bordado tradicionales, con el repertorio de puntos como asunto explícito del título. Editorial el Drac lo clasifica en ocio y aficiones y la edición lo sitúa en tiempo libre. El foco es el bordado tradicional, no el dibujo ni una manualidad genérica sin técnica nombrada.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los puntos de bordado tradicionales, de Marie Suarez, se consulta junto a hilos y tela gracias a sus 96 páginas en tapa blanda de Editorial el Drac. Su poco grosor permite guardarlo en una cesta de labores y sacarlo solo cuando hace falta revisar un punto concreto. No hay Kindle entre los formatos disponibles para ampliar las páginas en una pantalla.",
+      "texto": "Editorial el Drac presenta Los puntos de bordado tradicionales, de Marie Suarez, en castellano, en tapa blanda y con 96 páginas. Su ISBN es 9788498748093 y la fecha de publicación indicada es 2026-02-10. No consta Kindle ni audiolibro, de modo que este libro de ocio y aficiones solo se registra en papel.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dibujar en 10 pasos aves: Cómo dibujar más de 50 aves en solo 10 pasos., de Justine Lecouffe, trabaja el dibujo por pasos, mientras Marie Suarez se ocupa de puntos de bordado tradicionales. Dibujar en 10 pasos mariposas y otros insectos: Cómo dibujar 55 insectos en solo 10 pasos., también de Justine Lecouffe, cambia la aguja por el dibujo de insectos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789464991598",
+        "isbn-9789464991574"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6cbdf060e353e7c8",
+  "fuente_hash": "8d4e6901b8f9efac",
   "origen": "meta-web"
 }

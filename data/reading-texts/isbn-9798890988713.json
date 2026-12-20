@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gracias a Mr. Jacobs / Because of Our Student Teacher se dirige a lectores infantiles y juveniles interesados en libros relacionados con la familia. Sus 352 páginas requieren una lectura más prolongada que la de un álbum ilustrado, por lo que encaja menos con quienes buscan cuentos breves.",
+      "texto": "Rob Buyea centra Gracias a Mr. Jacobs / Because of Our Student Teacher en un profesor en prácticas, según el título en inglés. Las 352 páginas lo sitúan como novela infantil extensa, no como álbum breve.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 352 páginas en castellano. Este formato permite llevar el volumen en una mochila y consultar sus páginas sin depender de un dispositivo electrónico.",
+      "texto": "Gracias a Mr. Jacobs / Because of Our Student Teacher llega a 352 páginas en tapa blanda. Rob Buyea firma la edición de Vintage Espanol fechada el 2027-05-04. No figuran Kindle ni tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casi familia / Almost Family comparte con Gracias a Mr. Jacobs / Because of Our Student Teacher el título bilingüe y un entorno cercano como eje. Ana Romero nombra una casi familia, mientras Rob Buyea nombra a Mr. Jacobs y a un profesor en prácticas en el título inglés. Uno pone el acento en la familia y el otro, en la figura docente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073875011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ebbab69fd2d0c7a3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

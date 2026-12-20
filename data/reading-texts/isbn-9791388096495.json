@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791388096495",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales del derecho, investigadores y estudiantes interesados en los mecanismos jurídicos contra la corrupción política. Su atención a las recomendaciones del GRECO y sus consecuencias normativas responde a intereses académicos, más que a la búsqueda de una introducción general a la corrupción.",
+      "texto": "GRECO y corrupción política en España son el eje del análisis de Patrícia Carraro Rossetto. Quien estudia impacto normativo y político-criminal encuentra ese enfoque declarado en el título.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 266 páginas en castellano y presenta una encuadernación flexible de formato Shinsho. El ejemplar físico permite subrayar disposiciones normativas, incorporar anotaciones y consultar distintos apartados durante el estudio jurídico.",
+      "texto": "Patrícia Carraro Rossetto publica su análisis sobre el GRECO solo en tapa blanda de Atelier Libros, en formato shinsho según la edición. Son 266 páginas en castellano, con ISBN 9791388096495 y sin versión Kindle disponible.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "titulo"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La corrupción deportiva en el marco del Derecho penal económico: Análisis comparado España-Latinoamérica: 40 trata corrupción en deporte. El libro de Patrícia Carraro Rossetto se centra en corrupción política en España y recomendaciones del GRECO.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388409127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2095681e77db78f2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "895ad9ca8eed5ac5",
+  "origen": "meta-web"
 }

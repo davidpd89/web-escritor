@@ -1,29 +1,43 @@
 {
   "id": "isbn-9781021226914",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia homeopatía y quiere un manual de G H G Ihar en dos partes: materia médica y repertorio terapéutico y sintomatológico. Quien busque medicina actual, un diccionario médico moderno o una guía de autocuidado encontrará un texto histórico y de consulta especializada.",
+      "texto": "Materia médica en la primera parte y repertorio terapéutico y sintamatológico en la segunda: así se ordena el manual de G H G Ihar. Responde a quien necesita esas dos consultas dentro de una misma obra de medicina homeopatica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Con 854 páginas, es un volumen de consulta para dejar en la mesa de estudio y abrir por la entrada que se necesite.",
+      "texto": "854 páginas en tapa blanda contienen las dos partes del Nuevo Manual De Medicina Homeopatica de G H G Ihar. Legare Street Press lo editó en castellano el 2023-07-18. Materia médica y repertorio terapéutico quedan así en un solo tomo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nueva Farmacopea Homeopatica Ó Historia Natural Y Preparación E Los Medicamentos Homeopáticos......, de G H G Jahr, se centra en historia natural y preparación. El manual de G H G Ihar se diferencia por separar materia médica y repertorio terapéutico y sintamatológico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021232243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2333e9b43efed17",
+  "fuente_hash": "2fa5d79e2b5f4af1",
   "origen": "meta-web"
 }

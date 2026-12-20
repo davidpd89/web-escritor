@@ -4,9 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan fantasía con unicornios mágicos en una lectura de 128 páginas. Quien prefiera historias sin elementos mágicos o libros mucho más largos encontrará aquí una propuesta distinta.",
+      "texto": "Unicornios mágicos y una sociedad formada por ellos protagonizan el libro infantil de Selwyn E. Phipps. Clasificado en fantasía e infantil y juvenil, desarrolla esa sociedad en 128 páginas en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
         "sinopsis_editorial"
@@ -14,12 +15,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, La sociedad de los unicornios mágicos queda como ejemplar físico de 128 páginas para leer, releer y guardar junto a otros libros infantiles. La cubierta rígida protege mejor el volumen si va a pasar de mano en mano o se piensa regalar. No hay edición en tapa blanda ni digital entre los formatos disponibles, así que quien lo quiera en pantalla tendrá que valorar esa ausencia.",
+      "texto": "128 páginas en tapa dura tiene Susaeta - La sociedad de los unicornios mágicos, de Selwyn E. Phipps. Susaeta Ediciones lo publica en castellano, dentro de fantasía e infantil y juvenil, con fecha editorial del 9 de septiembre de 2026. La tapa dura es el único formato disponible, identificado con el ISBN 9791370345815.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historias fantásticas de unicornios (Cambiando el mundo), de María Forero Calderón, comparte unicornios y fantasía. Aquí el título habla de una sociedad de unicornios mágicos y firma Selwyn E. Phipps.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370342203"
       ]
     }
   ],

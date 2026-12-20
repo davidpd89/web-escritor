@@ -4,21 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que buscan La presa (Kilyan Kil) de Josu Puente Molledo, en castellano y con 370 páginas. No encaja con quien evita el thriller de marca propia, porque la editorial es Josu Puente Molledo y lo incluye en misterio.",
+      "texto": "Kilyan Kil aparece entre paréntesis en La presa (Kilyan Kil), de Josu Puente Molledo, incluida en misterio. Sus 370 páginas en castellano la sitúan como novela extensa de Misterio y thriller.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda deja las 370 páginas a mano para subrayar; el Kindle lleva esas mismas 370 páginas en el móvil y permite buscar nombres.",
+      "texto": "370 páginas en castellano y tapa blanda, con alternativa en Kindle, forman la oferta de Josu Puente Molledo desde el 2026-11-19. La presa (Kilyan Kil) no consta en audiolibro ni tapa dura.",
       "evidencias": [
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Presa, de Jose Abad, comparte una sola palabra con La presa (Kilyan Kil), de Josu Puente Molledo. Esta última añade Kilyan Kil entre paréntesis, suma 370 páginas, consta en misterio y también sale en Kindle.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791399274905"
       ]
     }
   ],

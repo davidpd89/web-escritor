@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La búsqueda de una casa y la referencia a tocar y sentir sitúan ¿Dónde está mi casa? (Toca y siente), de Susaeta Ediciones, entre las propuestas infantiles de exploración sensorial. Sus 10 páginas favorecen una aproximación breve al libro. No responde al mismo tipo de lectura que una narración larga destinada a lectores que buscan desarrollar una historia durante varios capítulos.",
+      "texto": "¿Dónde está mi casa? (Toca y siente) plantea en su título la búsqueda de una casa para lectores infantiles. Toca y siente indica el componente táctil que lo distingue dentro de Susaeta Ediciones. Se publica el 18 de mayo de 2026 en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato de ¿Dónde está mi casa? (Toca y siente), una edición física de 10 páginas. Esta encuadernación ofrece cubiertas rígidas para manejar el libro y guardarlo después de cada lectura. Su extensión permite recorrerlo en poco tiempo, mientras que el título señala una propuesta vinculada al tacto y la exploración.",
+      "texto": "10 páginas en tapa dura tiene ¿Dónde está mi casa? (Toca y siente), con ISBN 9791370343781. Susaeta Ediciones lo publica en castellano. No constan tapa blanda, Kindle ni audiolibro en la lista de formatos.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "isbn13",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Dónde está mi mamá? (Toca y siente) comparte Toca y siente y la pregunta inicial, pero busca a la mamá frente a la casa de ¿Dónde está mi casa? (Toca y siente). A dormir (Abrazalibro) cambia la búsqueda por el momento de dormir y pertenece a Abrazalibro. Animales reúne seis cuentos ilustrados con animales protagonistas, una estructura de cuentos distinta.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343798",
+        "isbn-9791370340629",
+        "isbn-9791370341589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b5121d2c573c2c8",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

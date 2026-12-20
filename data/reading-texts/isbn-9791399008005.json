@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores jóvenes de misterio y fantasía que quieren empezar una serie, ya que el título lo identifica como el n.º 1. Quien busque un libro autoconclusivo para adultos encontrará otro planteamiento en sus 272 páginas.",
+      "texto": "Retrato en rojo abre Lina Silk según el número que muestra su título, un dato clave para empezar la serie en orden. Está clasificado como juvenil y también en fantasía y misterio y thriller, con 272 páginas. Editorial Cetro lo publicó el 2025-03-07.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Cetro en tapa blanda sirve para llevar las 272 páginas de Retrato en rojo: 1 (Lina Silk), de Gloria T. Dauden, en la mochila y leer en papel. Es el único formato disponible, sin Kindle para seguir este inicio de serie en el móvil.",
+      "texto": "272 páginas en tapa blanda forman el volumen de Editorial Cetro que abre Lina Silk. Es el único formato disponible, sin alternativa digital indicada. La edición en castellano tiene fecha editorial 2025-03-07.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "titulo",
-        "autores"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Islas de la noche: La era de Nir, vol. 1 también es de Gloria T. Dauden, pero pertenece a La era de Nir y no a Lina Silk. Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras) añade romance y misterio sobrenatural en su propio subtítulo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412804065",
+        "isbn-9788409912780"
       ]
     }
   ],

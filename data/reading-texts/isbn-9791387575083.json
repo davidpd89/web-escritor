@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un thriller en castellano de Naomi Williams para una lectura seguida. Quien no disfrute de la tensión propia del misterio puede preferir otra lectura menos centrada en el suspense.",
+      "texto": "La paciente del ala 9 (THRILLER), de Naomi Williams, presenta un misterio asociado a una paciente y a un espacio identificado como ala 9. El título delimita una figura central y una localización concreta, dentro de la narrativa de intriga. Su clasificación corresponde al misterio y thriller.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Newton Compton Editores, con 320 páginas y publicación del 15 de junio de 2026, protege mejor el libro si se relee o se regala. En Kindle, el thriller de Naomi Williams en castellano se lleva entero en el móvil y permite avanzar en huecos cortos sin cargar peso. Quien lea en casa y quiera conservarlo en la estantería tiene en la tapa dura la opción más resistente; quien lea fuera, la digital.",
+      "texto": "Newton Compton Editores ofrece La paciente del ala 9 (THRILLER) en tapa dura y Kindle. La edición impresa tiene 320 páginas, está publicada en castellano y lleva el ISBN 9791387575083. El volumen de Naomi Williams pertenece a la línea identificada como THRILLER.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "formatos_disponibles"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crimen en la pensión de las flores (THRILLER), de R. L. Killmore, comparte con La paciente del ala 9 (THRILLER), de Naomi Williams, la presencia de un espacio delimitado como referencia del misterio. La diferencia está en el planteamiento anunciado: el primero sitúa un crimen en una pensión, mientras que el segundo identifica a una paciente vinculada al ala 9.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788698"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b248b708cdc129d1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Funciona para quien sigue comedia con fantasía y humor en cómic y ya conoce a Kenta Shinohara. El título lo identifica como el n.º 21 y tiene 184 páginas, así que quien busque una historia autoconclusiva no encontrará aquí el inicio.",
+      "texto": "Kenta Shinohara firma Witch watch, vol.21, donde el título lo identifica como el n.º 21 y la editorial lo clasifica en fantasía, juvenil, humor y cómic y novela gráfica. Responde sobre todo a quien ya sigue la numeración de la serie en castellano. Su continuidad dentro del catálogo pesa más que una entrada aislada.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 184 páginas resultan ligeras para llevar y para relectura de gags. La edición de Milky Way Ediciones en castellano mantiene ese formato único, sin alternativa en dura.",
+      "texto": "Tapa blanda de 184 páginas es la edición de Milky Way Ediciones para Witch watch, vol.21, publicada el 2026-09-29. No se ofrecen variantes digitales ni en tapa dura en el catálogo. Quien busque este tomo en español cuenta con ese único soporte.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Witch watch, vol 22, de Kenta Shinohara es el enlace inmediato por autor y paginación de 184 páginas, mientras que Bienvenidos a pandemonia, de Diego Agrimbau representa un cruce distinto dentro del catálogo. En ambos casos el vínculo con Witch watch, vol.21 se mide por su encaje en el catálogo de cómics sin asumir el mismo desarrollo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495410",
+        "isbn-9788412992472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a931cf7c8e681646",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

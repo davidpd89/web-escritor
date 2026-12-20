@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a aficionados a la Fórmula 1 interesados en conocer los acontecimientos que han marcado la competición. La selección de 75 momentos decisivos responde a un interés por su trayectoria deportiva más que a la búsqueda de formación técnica sobre automovilismo.",
+      "texto": "75 momentos decisivos de la Fórmula 1 estructuran el libro de Alex Jacques, de la parrilla a la gloria. Quien busca historia de la Fórmula 1 organizada por momentos concretos encuentra aquí esa selección numerada.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 336 páginas para conservar y consultar en papel. Kindle permite llevar la recopilación completa en un dispositivo electrónico y adaptar el tamaño de la letra durante la lectura.",
+      "texto": "Oberon publica F1. De la parrilla a la gloria en tapa blanda de 336 páginas y también en Kindle. La elección es entre ese impreso y la versión Kindle de los 75 momentos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Españoles en la Fórmula 1: Entre el talento y el quijotismo (Otros deportes) se centra en españoles en la Fórmula 1. F1. De la parrilla a la gloria amplía el foco a 75 momentos decisivos de la Fórmula 1.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387955458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a214e6ae95c9c52f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,43 +1,50 @@
 {
   "id": "isbn-9791387667849",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el esoterismo y en las perspectivas personales de figuras públicas sobre cuestiones relacionadas con lo desconocido. Su enfoque testimonial se distancia tanto de la ficción sobrenatural como de los libros orientados a explicar fenómenos mediante procedimientos científicos.",
+      "texto": "Más de 40 personalidades cuentan su vínculo con lo desconocido en conversaciones reunidas por David Cuevas. Entre los nombres citados figuran Jean Michel Jarre, Berto Romero, Mikel Lejarza y Santiago Segura.",
       "evidencias": [
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El enfoque es dialogado: cada personalidad expone una relación íntima con lo desconocido. La lista mezcla perfiles como Santi Balmes, Baltasar Garzón y Villarejo, con procedencias profesionales muy distintas.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas reúne 552 páginas en un volumen físico que permite señalar y recuperar pasajes de los distintos testimonios. Kindle reduce el peso durante los desplazamientos y facilita las búsquedas por nombres, una función útil en una obra que reúne a más de 40 personalidades.",
+      "texto": "Ediciones Luciérnaga lo publica en rústica con solapas, con 552 páginas. Diálogos sobre lo desconocido también consta en Kindle.",
       "evidencias": [
+        "editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Inexplicado (ENIGMAS Y CONSPIRACIONES) comparte con Diálogos sobre lo desconocido la autoría de David Cuevas y el interés por cuestiones enigmáticas. Pregúntale al universo, de Gemma Blat Gené, también se acerca a cuestiones esotéricas, pero desde la relación entre los astros y la identidad personal. Diálogos sobre lo desconocido reúne perspectivas de personalidades de distintas profesiones.",
+      "texto": "Inexplicado (ENIGMAS Y CONSPIRACIONES) comparte autor, David Cuevas, y el interés por enigmas. Diálogos sobre lo desconocido se diferencia por organizarse alrededor de más de 40 personalidades que hablan de su vínculo con lo desconocido.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419996596",
-        "isbn-9791388279638"
+        "isbn-9788419996596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "462756de7fd7c399",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cf6295c3e00b8380",
+  "origen": "meta-web"
 }

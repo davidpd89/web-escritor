@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patrick Süskind firma El perfume: El perfume (Singular Contemporánea), novela histórica con misterio de 272 páginas editada por Austral Editorial. No es una historia contemporánea breve ni un libro infantil. Quien busque poesía, ensayo o una trama sin componente histórico encontrará aquí otro planteamiento.",
+      "texto": "Patrick Süskind firma El perfume, novela de 272 páginas incluida en Singular Contemporánea. Austral Editorial la presenta entre historia, misterio y novela histórica. Es un volumen cerrado de esa colección, sin numeración de serie en el título.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "272 páginas en tapa dura de Austral Editorial, en castellano y con publicación editorial el 2026-04-01, forman el único formato disponible de El perfume: El perfume (Singular Contemporánea). Sin Kindle para llevarlo en el móvil ni audiolibro para escucharlo, esta novela histórica con misterio se lee y se presta en papel. La tapa dura deja un ejemplar cerrado para la estantería o para regalar, con sus 272 páginas en un solo volumen.",
+      "texto": "272 páginas en tapa dura forman El perfume de Patrick Süskind en Austral Editorial. Pertenece a Singular Contemporánea y está editado en castellano. No consta tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El misterio de las hermanas Flowers, de Michelle Collins Anderson, pone el misterio y a las hermanas Flowers en el título, frente al perfume como centro nominal de Patrick Süskind. El aliento de las llamas, de Ángela Banzas, comparte la referencia sensorial del título con otro elemento, las llamas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491298021",
+        "isbn-9788410479371"
       ]
     }
   ],

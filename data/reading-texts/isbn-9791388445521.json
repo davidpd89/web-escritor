@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un testimonio personal en primera persona como Guiada per la llum de Sònia Bravo Clarisó, incluido por la editorial en ensayo. No encaja si espera novela o un tratado académico, porque su núcleo es biográfico y ligado a religión y espiritualidad.",
+      "texto": "Guiada per la llum plantea un ensayo breve de Sònia Bravo Clarisó, con la luz del título como eje. Sus 134 páginas lo dejan en una lectura corta frente a tratados extensos sobre espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 134 páginas en edición de Exlibric; al ser corta se lee en dos ratos y se anota con facilidad. Ese formato en tapa blanda resulta cómodo para llevar y prestar.",
+      "texto": "Exlibric publica Guiada per la llum en tapa blanda, con 134 páginas. No consta otra presentación en los formatos disponibles para esta edición en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a El milagro de Sonia, de Amelia Berntsson, comparte el nombre Sonia y un marco espiritual sugerido por ambos títulos. Guiada per la llum se presenta como ensayo de Sònia Bravo Clarisó, mientras el otro título pone el acento en un milagro concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410907874"
       ]
     }
   ],

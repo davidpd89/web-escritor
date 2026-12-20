@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee misterio en novela larga, de 394 páginas. No encaja con quien quiera una lectura breve de una tarde o un libro infantil.",
+      "texto": "El juego de la justicia, de Elena Villares, convierte la justicia en juego ya en el título y alcanza 394 páginas. Mercurio Editorial lo clasifica entre clásicos, ensayo y misterio en la información recogida. La fecha de publicación es 2025-06-01, en castellano.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en Mercurio Editorial, con 394 páginas y sin alternativa en pantalla. Es un volumen grueso para casa o mochila, apto para marcar páginas y retomarlo por capítulos. Quien lea en el móvil tendrá que asumir ese grosor en papel.",
+      "texto": "Mercurio Editorial presenta El juego de la justicia en tapa blanda de 394 páginas. Salió el 2025-06-01 en castellano. Los formatos disponibles no incluyen Kindle ni audiolibro para este volumen extenso.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El misterio del Bellona Club (Serie Lord Peter Wimsey) (Narrativa) sitúa el misterio en el Bellona Club y en la serie Lord Peter Wimsey. Indetectable, de Serguéi Lébedev, reduce el título a lo que no se detecta frente al juego de la justicia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426432551",
+        "isbn-9788439745044"
       ]
     }
   ],

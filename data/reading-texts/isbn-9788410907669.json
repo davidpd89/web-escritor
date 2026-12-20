@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance con fantasía en una extensión breve, 126 páginas de Yvonne Vega. No encaja con quien quiera una novela larga de fantasía ni con quien prefiera romance sin ese componente.",
+      "texto": "Yvonne Vega reúne fantasía, poesía y romance en El Eco de un alma desatada. La Brisa que nunca volvió, según Editorial Letra Minúscula. Son 126 páginas en esa combinación de fantasía y romance.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial",
+        "titulo",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Eco de un alma desatada. La Brisa que nunca volvió, de Yvonne Vega, se ofrece solo en tapa blanda de Editorial Letra Minúscula, con 126 páginas que caben sin problema en un bolso o una mochila pequeña. Esa brevedad hace que el papel pese poco y que se pueda prestar o regalar sin el coste de espacio de una novela larga. Quien prefiera Kindle no tiene edición digital, aunque por extensión es un libro fácil de llevar encima en físico.",
+      "texto": "Editorial Letra Minúscula publica El Eco de un alma desatada. La Brisa que nunca volvió en tapa blanda, con 126 páginas. No aparece edición en Kindle entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A una traición de perdernos, de Lidia Castillo, comparte el terreno del romance con El Eco de un alma desatada. La Brisa que nunca volvió, de Yvonne Vega. Academia selentia, de Judith Camacho, desplaza el contraste hacia un escenario de academia frente al alma y la brisa del título de Yvonne Vega.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387864293",
+        "isbn-9791399059663"
       ]
     }
   ],

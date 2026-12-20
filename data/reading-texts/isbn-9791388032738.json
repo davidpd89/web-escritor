@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela extensa de Elsa Osorio. Sus 384 páginas piden una lectura continuada, por lo que no encaja con quien prefiera textos breves o literatura infantil y juvenil.",
+      "texto": "Elsa Osorio presenta A veinte años, Luz: 582 (Nuevos Tiempos) como narrativa contemporánea de 384 páginas. El número 582 sitúa el volumen dentro de Nuevos Tiempos, referencia útil para quien sigue esa colección de Ediciones Siruela.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para A veinte años, Luz: 582 (Nuevos Tiempos), de Elsa Osorio, el formato disponible es la tapa blanda de Ediciones Siruela, con publicación editorial el 25 de marzo de 2026. Sus 384 páginas se leen en papel en un solo ejemplar, útil para quien quiera prestar, regalar o conservar el libro físico. No es la opción para quien busque leerlo en el móvil o escucharlo, porque no figuran Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Ediciones Siruela publica A veinte años, Luz: 582 (Nuevos Tiempos) únicamente en tapa blanda. Son 384 páginas en castellano, sin alternativa en Kindle dentro de los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inventario de lo que queda cuando el bosque arde: 580 (Nuevos Tiempos), de Michele Ruol, queda a dos números del 582 de Elsa Osorio en la misma colección. La idea de volver: 583 (Nuevos Tiempos), de Diego del Alcázar, es el número siguiente, así que ambas comparaciones ordenan la lectura por proximidad editorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388032523",
+        "isbn-9791388032639"
       ]
     }
   ],

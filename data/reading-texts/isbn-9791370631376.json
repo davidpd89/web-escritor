@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en desarrollar su capacidad de liderazgo dentro de un equipo de trabajo. Parte de la idea de que cualquier persona posee potencial para liderar, por lo que su enfoque difiere del de los libros especializados en finanzas o contabilidad empresarial.",
+      "texto": "El liderazgo en equipos de trabajo vertebra Liderando juntos el trabajo en equipo: Todo ser humano nace siendo líder, solo hay que descubrirlo: 01 (No ficción), obra de David Muñoz. Su título indica el primer número de la serie y la editorial la sitúa en desarrollo personal y economía.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 174 páginas sobre liderazgo y trabajo en equipo. Su extensión permite distribuir la lectura entre jornadas laborales, mientras que el soporte físico facilita anotar ideas relacionadas con la experiencia profesional del lector.",
+      "texto": "Letrame S.l. edita Liderando juntos el trabajo en equipo: Todo ser humano nace siendo líder, solo hay que descubrirlo: 01 (No ficción) en Tapa blanda, con una extensión de 174 páginas. El catálogo identifica la edición como Tapa blanda · Letrame S.l. en castellano, ISBN 9791370631376.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo aparece junto a Siervos Liderando a Siervos: 15 Señales de un VERDADERO Líder Siervo, de Hermann Eben y Tu trabajo tiene valor. Tú decides cuánto: Cómo poner precio, venderte y crecer sin traicionar tu forma de ser, de Verònica Martín. Frente a Siervos Liderando a Siervos: 15 Señales de un VERDADERO Líder Siervo, de Hermann Eben, enfocado en un modelo concreto de liderazgo, y a Tu trabajo tiene valor. Tú decides cuánto: Cómo poner precio, venderte y crecer sin traicionar tu forma de ser, de Verònica Martín, centrado en la fijación de tarifas, este título se orienta a la dinámica de grupo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781312114166",
+        "isbn-9791399276008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "87852e11907a9c42",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Infantil y juvenil que quieren acercarse a las mujeres inuit y al Ártico a través de Mujeres inuit: Un viaje al ártico (Las últimas mujeres). No es para quien busque una novela juvenil o adulta extensa, es un volumen de 48 páginas de Francesc Bailón Trueba.",
+      "texto": "Mujeres inuit: Un viaje al ártico (Las últimas mujeres), de Francesc Bailón Trueba, es un volumen breve de 48 páginas pensado para público infantil. Mosquito Books Barcelona lo edita en castellano desde el 2026-10-21.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, que en Mosquito Books Barcelona sostiene bien las 48 páginas para uso en biblioteca o regalo. Al ser tapa dura, protege el contenido de Mujeres inuit: Un viaje al ártico (Las últimas mujeres) y facilita la lectura compartida.",
+      "texto": "Cuarenta y ocho páginas en tapa dura definen la edición de Mosquito Books Barcelona para Mujeres inuit: Un viaje al ártico (Las últimas mujeres). El catálogo recoge únicamente tapa dura, con ISBN 9788410417380.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
         "titulo",
-        "editorial"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), de Sandra Elmert, comparte el foco en figuras femeninas, mientras Mujeres inuit: Un viaje al ártico (Las últimas mujeres) acota el recorrido al ártico en 48 páginas. Frente a Mamá y papá sueñan con un bichito de luz: 2 (Los libros del viaje del Bichito de Luz), de Judit Franch, este título toma el nombre de Francesc Bailón Trueba y el sello Mosquito Books Barcelona.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417193010",
+        "isbn-9788427215023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ac2a6a865531bba2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

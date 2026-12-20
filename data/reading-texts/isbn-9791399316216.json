@@ -1,31 +1,52 @@
 {
   "id": "isbn-9791399316216",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual de Actuaciones Policiales: Policía Local-Procedimiento operativo y normativo aplicable. Índice alfabético A-V ( 70 actuaciones paso a paso): 1 (Biblioteca de Formación Policial), de Rafa Carvajal Muñoz, encaja con quien prepara oposición o ejerce en Policía Local y necesita 70 actuaciones paso a paso. La editorial lo incluye en Manuales y formación y Derecho, con 491 páginas. Quien busque narrativa o divulgación general no es su destinatario.",
+      "texto": "Las actuaciones operativas de la Policía Local son el objeto de este manual de Rafa Carvajal Muñoz. Su enfoque combina procedimientos de intervención y normativa aplicable dentro de Biblioteca de Formación Policial.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Las 70 actuaciones paso a paso se presentan mediante un índice alfabético que abarca de A a V. Rafa Carvajal Muñoz organiza así procedimientos policiales junto con su dimensión normativa; el título identifica el volumen como el n.º 1 de Biblioteca de Formación Policial.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda y edición, con 491 páginas. La tapa blanda facilita subrayar y llevarlo a clases o al puesto de trabajo. Al ser la única opción listada, no hay edición en tapa dura ni versión digital consignada.",
+      "texto": "Usplbe publica el ejemplar con ISBN 9791399316216 en tapa blanda, con 491 páginas en castellano. Esta presentación impresa corresponde al manual de Rafa Carvajal Muñoz dedicado a los procedimientos operativos y normativos de la Policía Local.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "isbn13",
         "formato_edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Temario Policía Local de Andalucía: Oposición de acceso-Decreto 8/2026.Anexo III, I.A.1 (Biblioteca de Formación Policial) comparte con el manual de actuaciones de Rafa Carvajal Muñoz la formación policial. El primero se centra en el temario de acceso conforme al Decreto 8/2026, mientras el segundo desarrolla 70 actuaciones operativas con su normativa correspondiente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399316209"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dde1e8656b9fd4a4",
-  "origen": "meta-web"
+  "fuente_hash": "11d787028985fa6b",
+  "origen": "copilot-web"
 }

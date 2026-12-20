@@ -1,32 +1,43 @@
 {
   "id": "isbn-9788418642784",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia psicología y quiere datos sobre adicción a videojuegos en población universitaria de Ceuta, en el trabajo de José María Romero Rodríguez. No encaja con quien busca una novela o una guía general de videojuegos, porque es un trabajo de investigación de 102 páginas.",
+      "texto": "José María Romero Rodríguez analiza la adicción a los videojuegos en la población universitaria de Ceuta. Análisis y prevención de la adicción a los videojuegos en la población universitaria de Ceuta pertenece a Trabajos de investigación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Análisis y prevención de la adicción a los videojuegos en la población universitaria de Ceuta: 0 (Trabajos de investigación) solo figura en Tapa blanda. Son 102 páginas en castellano del Instituto de Estudios Ceutíes, de 2026-09-17, que caben en una carpeta y se revisan en una tarde. Al no haber tapa dura, Kindle ni audiolibro, la blanda sirve para subrayar, fotocopiar tablas y llevar a clase.",
+      "texto": "Instituto de Estudios Ceutíes lo publica en tapa blanda con 102 páginas, en castellano y en Trabajos de investigación. Análisis y prevención de la adicción a los videojuegos en la población universitaria de Ceuta: 0 (Trabajos de investigación) tiene fecha editorial 2026-09-17. Es el único formato, con ISBN 9788418642784.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casos clínicos desde las terapias contextuales (Psicología), de Luis Valero Aguayo, Antonio Ruiz García y Davinia María Resurrección Mena, parte de casos clínicos. El estudio de José María Romero Rodríguez se centra en población universitaria de Ceuta y videojuegos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788436849967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be0d92a2a6b10181",
+  "fuente_hash": "481fc7d8f4f510fc",
   "origen": "meta-web"
 }

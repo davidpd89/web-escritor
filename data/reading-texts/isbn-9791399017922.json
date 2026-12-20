@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un volumen de 142 páginas de Bernardo De Llobet Collado. El título lo identifica como el n.º 3, dato a tener en cuenta si se prefiere empezar una colección por el primer número.",
+      "texto": "Bernardo De Llobet Collado publica Más Voz, identificado en el título como el n.º 3 de Montehano, dentro de la poesía. Sus 142 páginas dan un poemario más extenso que una plaquette breve.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única edición disponible de Más Voz: 3 (Montehano) es en tapa blanda, con 142 páginas de poesía de Bernardo De Llobet Collado. Ese grosor permite llevarlo a diario, abrirlo por cualquier poema y dejar marcas en papel para volver a páginas concretas. Para regalarlo o guardarlo con otros números de la colección, conviene proteger las esquinas, porque la cubierta flexible se dobla con más facilidad en la bolsa.",
+      "texto": "142 páginas en tapa blanda componen Más Voz: 3 (Montehano), de Bernardo De Llobet Collado, en Cinca Monterde Editor. La edición en castellano del 2025-07-08 queda como único formato disponible, sin Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
-        "categorias",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alma Libre, de Loreley J Acosta Silveira, comparte un título breve y directo dentro del mismo entorno poético. Más Voz se diferencia por su lugar en Montehano y por poner la voz, no el alma, en el centro del título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781506538235"
       ]
     }
   ],

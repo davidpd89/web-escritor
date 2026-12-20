@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788410632424",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El estudio de la enfermedad, la curación y los comportamientos en la Carta de Santiago centra La salud como integridad, de María Inmaculada Eibe Guijarro. Con 696 páginas y su pertenencia a Monografías bíblicas, se orienta a adultos interesados en el análisis religioso de textos bíblicos, no a quienes buscan consejos médicos o una lectura breve de espiritualidad.",
+      "texto": "La Carta de Santiago, la enfermedad y su curación centran el estudio de María Inmaculada Eibe Guijarro en Monografías bíblicas. Editorial Verbo Divino lo incluye en religión y espiritualidad, con 696 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 696 páginas están disponibles en tapa blanda y Kindle, dos opciones para consultar el estudio de María Inmaculada Eibe Guijarro. El papel permite trabajar con el volumen físico durante sesiones de lectura prolongadas; Kindle facilita transportar el texto completo en un dispositivo compatible y consultarlo sin cargar con el libro.",
+      "texto": "Editorial Verbo Divino publica La salud como integridad, de María Inmaculada Eibe Guijarro, en tapa blanda con 696 páginas y también en Kindle. La edición en castellano es del 2 de marzo de 2026, así que la alternativa es entre ese volumen de 696 páginas y el Kindle.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adoptados para adoptar: Hacia una teología bíblica y pastoral de la adopción comparte la teología bíblica, pero trata la adopción. Este libro se diferencia por centrarse en salud, enfermedad y Carta de Santiago.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387625535"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5065828a07e67efd",
-  "origen": "copilot-web"
+  "fuente_hash": "036cf7900ebff9d1",
+  "origen": "meta-web"
 }

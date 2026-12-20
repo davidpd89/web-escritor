@@ -4,20 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Otra vida, de Sarena Ulibarri, encaja con lectores adultos de ciencia ficción que buscan una novela de 280 páginas. Quien prefiera narrativa sin ese marco de género encontrará otra propuesta distinta.",
+      "texto": "Sarena Ulibarri firma Otra vida, ciencia ficción de 280 páginas publicada por Crononauta el 2025-03-26. El título nombra una vida distinta y no lleva numeración de serie, dato útil frente a entregas numeradas. La edición registrada es en castellano y en tapa blanda.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 280 páginas se leen en papel con un volumen manejable para llevar. En Kindle, el mismo texto se traslada al móvil o al lector electrónico sin cargar el ejemplar.",
+      "texto": "Crononauta registra Otra vida, de Sarena Ulibarri, en tapa blanda y en Kindle. El impreso suma 280 páginas en castellano, con fecha de 2025-03-26. El Kindle es la alternativa digital a ese tomo concreto, sin audiolibro registrado.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aventuras en el LitenVerso, de Nino Cipri, nombra un universo propio en el título, como Otra vida nombra una vida distinta. Prophet (Literaturas), de Helen Macdonald y Sin Blaché, se diferencia por la coautoría frente a la firma única de Sarena Ulibarri.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412571752",
+        "isbn-9788420476193"
       ]
     }
   ],

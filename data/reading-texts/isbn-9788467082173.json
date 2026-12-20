@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La balada de Soi Cowboy, de Fabián C. Barrio, encaja con lectores adultos que buscan narrativa contemporánea en castellano. Sus 328 páginas permiten situarla entre las novelas de extensión media; quien prefiera fantasía o novela histórica encontrará aquí una propuesta de otro género.",
+      "texto": "Fabián C. Barrio titula su narrativa contemporánea La balada de Soi Cowboy, con 328 páginas en Editorial Espasa. Quien busca ficción actual y una referencia tan concreta como Soi Cowboy en el título tiene aquí esa novela. La fecha editorial es el 27 de mayo de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 328 páginas de La balada de Soi Cowboy pueden leerse en tapa blanda o Kindle, mientras que el audiolibro permite escucharlas en lugar de leerlas. La tapa blanda ofrece un ejemplar físico de Editorial Espasa; Kindle facilita llevar la lectura en el móvil y el audiolibro permite seguirla sin mantener la vista en la página.",
+      "texto": "Editorial Espasa ofrece La balada de Soi Cowboy en tapa blanda, Kindle y Audiolibro. El volumen impreso de Fabián C. Barrio suma 328 páginas. Tapa dura no figura entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Barrio Venecia: Casi una historia obrera (Episodios Nacionales) comparte con La balada de Soi Cowboy un lugar en el título, Barrio Venecia frente a Soi Cowboy. Afterwork desplaza la referencia hacia el afterwork, mientras Fabián C. Barrio titula su novela como una balada.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081282",
+        "isbn-9788483812839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7f874638176b0cfb",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

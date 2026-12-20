@@ -1,28 +1,48 @@
 {
   "id": "isbn-9788493947323",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga vivienda y habitabilidad y busca un análisis concreto de un ecobarrio entre 1995 y 2025. Treinta años de innovación residencial: Análisis del desarrollo y la habitabilidad del ecobarrio de puente de vallecas (1995-2025) reúne 230 páginas con enfoque técnico, con poco interés para quien busca ficción o lectura ligera.",
+      "texto": "Habitabilidad e innovación residencial durante treinta años interesan a quien estudia vivienda y ecobarrios. Fernández Talaya examina puente de vallecas entre 1995-2025 como caso concreto de desarrollo residencial.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Treinta años de innovación residencial se examinan mediante desarrollo y habitabilidad del ecobarrio de puente de vallecas (1995-2025). Mª Teresa Fernández Talaya firma ese análisis.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Treinta años de innovación residencial: Análisis del desarrollo y la habitabilidad del ecobarrio de puente de vallecas (1995-2025) ofrece 230 páginas para consultar planos, datos y evolución de habitabilidad. Al figurar solo en Tapa blanda, ese formato sostiene la lectura de estudio y la conservación como volumen de referencia.",
+      "texto": "230 páginas componen la única versión registrada de Treinta años de innovación residencial, encuadernada en tapa blanda. No aparece Kindle ni audiolibro entre las opciones asociadas a Fernández Talaya y al ecobarrio de puente de vallecas (1995-2025).",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arquitectura de Madrid. Siglo XXI comparte Madrid y arquitectura como marco de análisis. David Delgado Baudet, Xavier Espinós Bermejo y Estefanía Fernández-Cid Fernández-Viña miran al Siglo XXI, frente al ecobarrio de puente de vallecas (1995-2025) estudiado por Fernández Talaya.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788478128778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d7164614e4ed236",
+  "fuente_hash": "a96eeec4cfcd0073",
   "origen": "meta-web"
 }

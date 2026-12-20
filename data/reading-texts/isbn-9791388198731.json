@@ -4,26 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tinta se dirige a lectores interesados en las biografías y las memorias desarrolladas mediante el lenguaje del cómic. Su naturaleza gráfica la distingue de las obras biográficas concebidas exclusivamente para la lectura en prosa.",
+      "texto": "Tinta cruza cómic y novela gráfica con biografías y memorias en la clasificación de Imprimelibros. Luiso García firma un volumen en castellano de 106 páginas, fechado el 2026-10-30. La referencia es 9791388198731.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Imprimelibros reúne 106 páginas en castellano. Su extensión permite transportar el ejemplar con facilidad y consultar nuevamente las páginas en las que texto e imagen construyen el relato biográfico.",
+      "texto": "106 páginas en castellano componen la única salida registrada de Tinta. Imprimelibros la publica en tapa blanda el 2026-10-30, bajo la referencia 9791388198731. Kindle y audiolibro no aparecen para el libro de Luiso García.",
       "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo",
         "editorial",
         "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angela Davis: 0, de Mel Zohar, lleva un nombre propio y el número 0 en el encabezamiento. Tinta, de Luiso García, se titula con una sola palabra y no nombra a ninguna persona ahí. Ambos se mueven en el terreno biográfico, pero este volumen se queda en 106 páginas de Imprimelibros.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788416763665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a5e083059a2a6f30",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,33 +1,49 @@
 {
   "id": "isbn-9791388476099",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Obra musical flor de espinoo: Vol. XVIII + el country III de Flor de Espino y busca el volumen centrado en el country III. Con 88 páginas y encuadre en arte y diseño, no encaja con quien espera una novela o una guía extensa.",
+      "texto": "La referencia al country identifica el ámbito musical de Obra musical flor de espinoo: Vol. XVIII + el country III, de Flor de Espino. El título lo señala como el n.º XVIII de la obra general y utiliza III para distinguir esta entrega dentro del conjunto relacionado con el country.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 88 páginas en castellano editadas por El Séptimo Cielo. Para Obra musical flor de espinoo: Vol. XVIII + el country III de Flor de Espino ese formato permite consulta rápida y colocación en serie con los demás volúmenes.",
+      "texto": "Esta publicación de Flor de Espino tiene 88 páginas y se presenta en tapa blanda. El Séptimo Cielo edita Obra musical flor de espinoo: Vol. XVIII + el country III en castellano, con ISBN 9791388476099 y fecha de publicación 2026-10-01.",
       "evidencias": [
-        "titulo",
         "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "idioma",
-        "editorial"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical flor de espino: Vol. XIX + el country IV comparte con Obra musical flor de espinoo: Vol. XVIII + el country III la autoría de Flor de Espino y la referencia al country. La primera se identifica mediante XIX y country IV, mientras que la segunda lleva XVIII y country III, lo que distingue sus posiciones nominales dentro del conjunto musical.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388476105",
+        "isbn-9791388476082",
+        "isbn-9791388476419",
+        "isbn-9791388476129",
+        "isbn-9791388476136"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "705259a59d5e2e2d",
-  "origen": "meta-web"
+  "fuente_hash": "5331ca49ad6c7f55",
+  "origen": "copilot-web"
 }

@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles interesados en las historias gráficas con componentes humorísticos. El título lo identifica como el n.º 12, por lo que encaja menos con quienes buscan una primera entrega o prefieren historias independientes escritas exclusivamente en prosa.",
+      "texto": "Akane banashi, vol. 12 continúa la serie de Yuki Suenaga y Takamasa Moue para público juvenil, con humor como rasgo clasificado junto al cómic. Quien ya sigue la numeración lo coloca tras el vol. 11, en un tomo de 192 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen se presenta en tapa blanda, con 192 páginas en castellano. La encuadernación flexible resulta práctica para transportar el cómic y conservarlo junto a otras entregas, mientras que la edición impresa permite recorrer las viñetas y volver a páginas anteriores durante la lectura.",
+      "texto": "Milky Way Ediciones limita Akane banashi, vol. 12 a tapa blanda en castellano, sin Kindle entre los formatos disponibles. Son 192 páginas con ISBN 9791388495113 y publicación editorial el 2026-10-29.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "categorias",
-        "titulo"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Akane banashi, vol. 11 precede en numeración a este tomo de Yuki Suenaga y Takamasa Moue, así que marca el paso previo de la misma serie. Los tranquilos días de yano, vol. 10 y TÚ y yo somos polos opuestos, vol 8 ofrecen otras series numeradas para comparar antes de seguir con Akane banashi.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055935",
+        "isbn-9791388495144",
+        "isbn-9791388495076"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5c4f75dc20e26147",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

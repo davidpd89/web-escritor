@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788409827541",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una lectura de tiempo libre alrededor de Entre el fuego y los metales, de Victor Manuel Acosta Aparicio. Encaja menos con quien espere narrativa literaria pura, porque la editorial lo incluye en tiempo libre.",
+      "texto": "Fuego y metales definen el terreno de Victor Manuel Acosta Aparicio, clasificado en Manuales y formación y en Ocio y tiempo libre. Entre el fuego y los metales suma 330 páginas en castellano con Companha Editora. Su lector natural es quien se forma o trabaja en oficios donde el metal se trabaja con fuego.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 330 páginas, permite avanzar por capítulos técnicos y llevar marcas sin miedo a estropear una edición delicada. Al estar solo en Tapa blanda, es el que corresponde al ejemplar de Companha Editora.",
+      "texto": "Companha Editora deja Entre el fuego y los metales en tapa blanda como formato único, sin Kindle ni audiolibro registrados. Son 330 páginas en castellano bajo el ISBN 9788409827541. La fecha editorial indicada es 2026-10-08.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Instrucción Para Grabar En Cobre Y Perfercìonar En El Grabade A Buril: Al Aguafuerte Y Al Humao ..., de Manuel De Rueda, comparte el trabajo sobre metal, pero se limita al grabado en cobre. Entre el fuego y los metales anuncia un campo más amplio, definido por el fuego y los metales en plural.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021288042"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3859a60a1aee60cb",
+  "fuente_hash": "63f5af61e8fde2df",
   "origen": "meta-web"
 }

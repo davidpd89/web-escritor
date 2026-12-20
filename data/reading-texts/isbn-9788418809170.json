@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de cómic y novela gráfica de fantasía que buscan Espada de Anabel Colazo con 188 páginas. Encaja con quien quiere una novela gráfica en tapa dura más extensa, menos con quien espere manual o ensayo.",
+      "texto": "Espada (Anabel Colazo) pertenece a la narrativa gráfica de fantasía de Anabel Colazo. La clasificación editorial también la relaciona con la ciencia ficción, por lo que combina una presentación fantástica con el lenguaje del cómic.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa dura, con 188 páginas de Ediciones la Cúpula en castellano, Espada (Anabel Colazo) protege el dibujo y resiste bien la relectura. Ese formato de 30 de junio de 2022 funciona bien en colección y aguanta el paso de páginas de viñeta.",
+      "texto": "Espada (Anabel Colazo) cuenta con 188 páginas en tapa dura. Ediciones la Cúpula publicó esta edición en castellano el 2022-06-30, con ISBN 9788418809170. La encuadernación reúne en un volumen la obra gráfica de Anabel Colazo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "idioma",
-        "titulo",
         "fecha_publicacion",
-        "formato_edicion"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Encuentros cercanos comparte con Espada (Anabel Colazo) la autoría de Anabel Colazo y su relación con la narrativa gráfica de componentes fantásticos. La diferencia está en el enfoque declarado: Encuentros cercanos introduce los encuentros como referencia y se vincula al misterio y la ciencia ficción, mientras que Espada se clasifica principalmente dentro de la fantasía y el cómic.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416400799"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fbbdaa6dfbd5369f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

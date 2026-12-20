@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue series shônen de fantasía y aventuras en formato cómic y novela gráfica. No encaja con quien busca novela juvenil sin ilustraciones, porque la obra de Oh! Great está catalogada como cómic y novela gráfica.",
+      "texto": "Kaijin Fugeki: Kindled Spirits, 7 (Shônen - Kaijin Fugeki) pide seguir una serie ya avanzada de Oh! Great. Su encuadre juvenil y de fantasía en cómic marca el tipo de lectura, con el 7 visible en el título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa dura, en la edición de Pika Ediciones en castellano con 192 páginas y publicación de 2026-10-15. Ese acabado de tapa dura conserva el lomo de Kaijin Fugeki: Kindled Spirits, 7 (Shônen - Kaijin Fugeki), de Oh! Great, junto al resto de la serie. Con 192 páginas, es un tomo manejable para lectura en mesa y para guardar en estantería.",
+      "texto": "Pika Ediciones presenta este tomo en tapa dura y 192 páginas. Es el único formato disponible para la entrega 7 de Kaijin Fugeki: Kindled Spirits.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kaijin Fugeki: Kindled Spirits, 5 (Shônen - Kaijin Fugeki) es el paso previo dentro de la misma serie de Oh! Great. Frente a esa entrega 5, este libro avanza hasta el 7 y mantiene la etiqueta Shônen en el título.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791043304316"
       ]
     }
   ],

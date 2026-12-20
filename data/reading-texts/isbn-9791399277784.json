@@ -1,31 +1,43 @@
 {
   "id": "isbn-9791399277784",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Comercios imaginarios (LIBROS DE ILUSTRACIONES), de Mateusz Urbanowicz, encaja con quien busca arte y diseño en libro ilustrado y disfruta de comercios dibujados. No encaja con quien busca cómic con diálogos o novela con trama seguida, porque la obra se incluye en arte y diseño.",
+      "texto": "Mateusz Urbanowicz presenta comercios imaginarios dentro de LIBROS DE ILUSTRACIONES. Quien busca ilustración y arte y diseño en 144 páginas encuentra ese tema comercial e inventado en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en tapa blanda de Tomodomo, con 144 páginas. Con esa paginación de libro de ilustraciones, la tapa blanda deja ver las láminas a doble mano y se guarda fácil en mesa de trabajo o estantería de arte.",
+      "texto": "Tomodomo edita Comercios imaginarios (LIBROS DE ILUSTRACIONES) en tapa blanda. Son 144 páginas en castellano, sin otro formato en esta referencia de Ediciones Tomodomo.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apocalipsis cine, de Peter Szendy, desplaza el foco hacia el cine frente a los comercios de Mateusz Urbanowicz. Aprender a empezar, de Berta Bardí-Milà, Anna Clivillé y Daniel García Escudero, se diferencia por su autoría compartida.",
       "evidencias": [
         "titulo",
-        "formato_edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789566439059",
+        "isbn-9791399289121"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff22ea7dfeb75c42",
+  "fuente_hash": "f88e9215ba78823a",
   "origen": "meta-web"
 }

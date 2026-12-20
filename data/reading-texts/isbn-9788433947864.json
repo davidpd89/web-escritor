@@ -4,36 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia del arte y en las figuras vinculadas a la tradición artística neerlandesa. Su combinación de perspectivas históricas y biográficas responde a intereses culturales, más que a la búsqueda de ejercicios prácticos de creación artística.",
+      "texto": "Maestros neerlandeses son el destino de quien busque encuentros con esa pintura de la mano de Benjamin Moser. El mundo del revés aparece en Fuera de colección. Editorial Anagrama publica sus 496 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Benjamin Moser aborda la tradición artística neerlandesa a través de sus maestros. El enfoque reúne historia del arte y elementos biográficos, situando a las figuras artísticas en el centro de un texto de carácter cultural.",
+      "texto": "Encuentros con los maestros neerlandeses definen el recorrido de El mundo del revés de Benjamin Moser. Fuera de colección es la ubicación editorial indicada en el título. La fecha de publicación consta el 22 de octubre de 2025.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 496 páginas en castellano. La cubierta flexible permite manejar el volumen tanto durante una lectura continuada como al regresar a determinados pasajes relacionados con los maestros neerlandeses.",
+      "texto": "496 páginas en castellano suma Editorial Anagrama para El mundo del revés. Su encuadernación es en tapa blanda y su ISBN es 9788433947864. La publicación editorial consta el 22 de octubre de 2025.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gaudí y el Park Güell. Viaje al interior de un sueño: 0 (..) comparte el interés artístico, pero se concentra en Gaudí y el Park Güell. Notre-Dame (Éxitos) cambia los maestros neerlandeses por Notre-Dame como centro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491657385",
+        "isbn-9788401040320"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "827e2817ea6cbc46",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

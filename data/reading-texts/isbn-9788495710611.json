@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paisaje (en tercera persona), de Francisco Caro, encaja con quien lee poesía en castellano y busca un libro corto para leer despacio. Con 88 páginas, se lee en pocas sesiones y sin seguir una trama. No encaja con quien quiera una novela o un libro de relatos.",
+      "texto": "Paisaje (en tercera persona), de Francisco Caro, es poesía de 88 páginas en SAN Sebastian de los Reyes. El paréntesis en tercera persona distingue su planteamiento frente a un paisaje sin más precisiones. Su fecha editorial, 2023-11-01, lo sitúa junto a otros poemarios breves de la misma editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única edición disponible es en tapa blanda, cómoda para llevar y leer en cualquier sitio. Sus 88 páginas lo convierten en un volumen ligero y fácil de manejar. Funciona bien para la lectura diaria en ratos breves.",
+      "texto": "88 páginas en tapa blanda componen Paisaje (en tercera persona), de Francisco Caro, en castellano. SAN Sebastian de los Reyes lo publicó el 2023-11-01, con ISBN 9788495710611. La ficha no recoge Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gnomon, de Jose Ivan Suarez, se sitúa junto a Paisaje (en tercera persona), de Francisco Caro, en el mismo catálogo poético. Cambia la imagen del título: gnomon frente a paisaje en tercera persona.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788495710437"
       ]
     }
   ],

@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788498756197",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La innovación empresarial desde Silicon Valley es el asunto central de Despierta: Una visión sobre la innovación desde el corazón de Silicon Valley. Fernando Domínguez Pinuaga plantea una perspectiva sobre este ámbito en 152 páginas, orientada a lectores adultos interesados en economía y empresa. No responde a quien busque una novela o un manual especializado en fiscalidad.",
+      "texto": "Silicon Valley centra Despierta: Una visión sobre la innovación desde el corazón de Silicon Valley, de Fernando Domínguez Pinuaga. Gestión 2000 lo incluye en biografías y memorias y en economía.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Despierta: Una visión sobre la innovación desde el corazón de Silicon Valley se ofrece en tapa blanda, con 152 páginas en castellano. El formato permite llevar el volumen en papel y consultar sus contenidos sin depender de un dispositivo electrónico. La edición pertenece a Gestión 2000.",
+      "texto": "Gestión 2000 publica a Fernando Domínguez Pinuaga en castellano el 29 de abril de 2026, en tapa blanda de 152 páginas, ISBN 9788498756197. Despierta: Una visión sobre la innovación desde el corazón de Silicon Valley consta en tapa blanda y en Kindle. Es un volumen breve, de 152 páginas, con Kindle como única alternativa registrada.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "isbn13",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "DISEÑO, INNOVACIÓN Y EMPRESA: La arquitectura del éxito empresarial comparte la innovación como término central. Despierta, de Fernando Domínguez Pinuaga, la vincula expresamente a Silicon Valley.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419555571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9522d1c0b00dde1",
-  "origen": "copilot-web"
+  "fuente_hash": "2ff063638d64ce5d",
+  "origen": "meta-web"
 }

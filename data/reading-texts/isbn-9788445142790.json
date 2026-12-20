@@ -1,29 +1,48 @@
 {
   "id": "isbn-9788445142790",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un camino de Romero encaja con lectores interesados en publicaciones breves relacionadas con el arte y el diseño. Sus 52 páginas responden a una preferencia por obras de extensión reducida, frente a quienes buscan tratados artísticos extensos.",
+      "texto": "Sandra Carmona firma Un camino de Romero, una obra en castellano clasificada en arte y diseño y fechada el 2026-10-30. Con ISBN 9788445142790 y 52 páginas, se lee como una pieza breve centrada en Romero, no como un tratado extenso de arte.",
       "evidencias": [
+        "autores",
         "titulo",
+        "sinopsis_editorial",
         "categorias",
+        "fecha_publicacion",
+        "isbn13",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un camino de Romero se presenta en tapa dura pese a su reducida extensión de 52 páginas. La cubierta rígida aporta protección al ejemplar y favorece su conservación como parte de una biblioteca de arte.",
+      "texto": "El ISBN 9788445142790 identifica la salida en castellano fechada el 2026-10-30, encuadernada en tapa dura. Esas 52 páginas de Sandra Carmona no tienen alternativa en tapa blanda, Kindle ni audiolibro entre los formatos citados.",
       "evidencias": [
-        "titulo",
+        "isbn13",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Camino a Tenango: El descubrimiento de un bordado, de Gimena Romero, comparte la palabra camino y el terreno artístico, pero su subtítulo señala un bordado. Instante, tan claro. Ecos del 27 en el arte último remite al 27, un marco distinto del Romero del título de Sandra Carmona.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445142721",
+        "isbn-9788425234996"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2746e7f509f9e8fe",
-  "origen": "chatgpt-web"
+  "fuente_hash": "422d90537873ca13",
+  "origen": "meta-web"
 }

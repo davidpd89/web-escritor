@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Franziska Gänsler firma narrativa contemporánea en 144 páginas, formato breve para quien lee novelas cortas. Quien espere una saga larga o mucha acción de género no encajará con esa extensión.",
+      "texto": "Franziska Gänsler condensa El verano eterno (Narrativa) en 144 páginas de narrativa contemporánea. El verano del título marca el tiempo de la historia, en un volumen breve centrado en esa estación.",
       "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El verano eterno (Narrativa), de Franziska Gänsler, tiene solo 144 páginas de narrativa contemporánea, así que ambos formatos resultan ligeros. En Kindle se termina en pocos trayectos y no ocupa sitio si se lee en el móvil entre otras cosas. La tapa blanda de Galaxia Gutenberg sirve para quien prefiere papel, subrayar o prestarlo al acabarlo sin entregar un tomo pesado.",
+      "texto": "El verano eterno (Narrativa), de Franziska Gänsler, permite elegir entre tapa blanda y Kindle en Galaxia Gutenberg desde el 2026-06-10. La edición impresa tiene 144 páginas en castellano. El audiolibro no figura, así que la decisión queda entre ese impreso breve y la versión en Kindle.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lobo (Narrativa), de Adolfo García Ortega, comparte la marca (Narrativa) con El verano eterno (Narrativa), pero su título nombra un animal. Nosotras (Narrativa), de Vicente Luis Mora, pone en cambio un pronombre colectivo como centro titular.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388019036",
+        "isbn-9791388236044"
       ]
     }
   ],

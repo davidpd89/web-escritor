@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kate Wilhelm firma La estación del crepúsculo: 126, ciencia ficción de 216 páginas. Quien lea el género en extensión media tiene esa opción; quien busque realismo contemporáneo quedará fuera.",
+      "texto": "Kate Wilhelm firma La estación del crepúsculo: 126 para Alamut en castellano. El 126 del título y las 216 páginas en tapa dura dan las señas materiales del volumen. Estación y crepúsculo componen la imagen que nombra la obra.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La estación del crepúsculo: 126, de Kate Wilhelm, viene en Tapa dura de Alamut con 216 páginas de ciencia ficción. La cubierta rígida protege un tomo de extensión media si se conserva, se relee o se regala a un lector del género; sin edición digital, no se lleva en el móvil ni se ajusta la letra en pantalla.",
+      "texto": "Alamut fechó el 2026-01-22 La estación del crepúsculo: 126, ISBN 9788498891676, en castellano. La encuadernación es en tapa dura y el volumen llega a 216 páginas. No consta Kindle ni audiolibro para Kate Wilhelm aquí.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "idioma",
+        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Relatos completos 2: 125, de Isaac Asimov, comparte numeración cercana y vecindad de ciencia ficción. La estación del crepúsculo: 126, de Kate Wilhelm, nombra una estación y el crepúsculo, frente a los relatos completos de Isaac Asimov.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498891669"
       ]
     }
   ],

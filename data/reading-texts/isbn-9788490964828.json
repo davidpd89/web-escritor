@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788490964828",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Velázquez, la pintura mitológica y las referencias a Homero y Ovidio. No encaja con quien busque una biografía narrativa o una introducción general a la pintura, porque el análisis se concentra en cuatro lienzos concretos.",
+      "texto": "Cuatro lienzos mitológicos de Velázquez —La forja de Vulcano, Marte, Venus y Las hilanderas— sostienen Velázquez: el arte alusiva: 16, de Mercedes Blanco. El estudio rastrea sus vínculos con Homero y Ovidio, la Roma barroca y las cortes monárquicas del siglo XVII, pensado para lectores de historia del arte.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Casa de Velázquez, con 260 páginas, pensada para leer el ensayo en papel y volver sobre el análisis de La forja de Vulcano, Marte, Venus y Las hilanderas. Conviene si se va a subrayar o consultar pasajes sobre Homero y Ovidio en casa; para leer en trayectos hay que cargar el volumen entero, sin alternativa en Kindle entre los formatos indicados.",
+      "texto": "Limitado a 260 páginas en tapa blanda, el ejemplar de Casa de Velázquez para Velázquez: el arte alusiva: 16 carece de variantes en cubierta rígida o e-book dentro del catálogo. Se publica en castellano con el ISBN 9788490964828 y fecha editorial del 2026-11-19. Es una extensión intermedia dentro de los ensayos de arte y diseño del catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ninfas del Nuevo Mundo: raptos, cornucopias, profecías: 33 (Parecos y Australes. Ensayos de Cultura de la Colonia) comparte el rigor filológico y cultural, pero desplaza el foco hacia el ámbito colonial. Las constantes culturales de la arquitectura vernácula: Miradas desde el noroeste ibérico (Ciencias y técnicas de la cultura) aborda el patrimonio construido, a diferencia del análisis iconográfico de Velázquez: el arte alusiva: 16.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410263536",
+        "isbn-9788491926184"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a2be2a0044f8375",
-  "origen": "meta-web"
+  "fuente_hash": "613b779a50289cf7",
+  "origen": "gemini-web"
 }

@@ -1,40 +1,43 @@
 {
   "id": "isbn-9791370275686",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales interesados en conocer recursos de inteligencia artificial aplicables al entorno empresarial. Sus 56 páginas encajan con quienes buscan una lectura breve sobre este ámbito concreto, antes que un estudio extenso sobre los fundamentos científicos de la tecnología.",
+      "texto": "Manual de 56 páginas centrado en recursos de inteligencia artificial aplicables a la empresa, firmado por Yolanda López Benítez. Encaja con quienes buscan un repaso breve de herramientas y aplicaciones en el ámbito laboral.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 56 páginas, una extensión que facilita su transporte entre el domicilio y el lugar de trabajo. El formato físico permite marcar pasajes y añadir anotaciones relacionadas con las necesidades de cada empresa.",
+      "texto": "Tapa blanda de 56 páginas es el único formato de Recursos basados en la inteligencia artificial aplicables a la empresa. IC Editorial lo edita en castellano sin variantes impresas adicionales ni edición electrónica.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y ámbito profesional con Usos de la inteligencia artificial en la empresa, aunque este último centra su título en las aplicaciones y el primero en los recursos disponibles. Algoritmos de la inteligencia artificial. Ejemplo de modelos, también de Yolanda López Benítez, desplaza el interés hacia los modelos y sus fundamentos técnicos.",
+      "texto": "Usos de la inteligencia artificial en la empresa, de Yolanda López Benítez comparte la perspectiva corporativa y la autoría de Recursos basados en la inteligencia artificial aplicables a la empresa, con un desarrollo más amplio. Con Social media marketing y gestión de la reputación online. COMM091PO, de Yolanda López Benítez cambia el objeto hacia la comunicación digital y la reputación.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370275617",
-        "isbn-9791370275624"
+        "isbn-9791370275624",
+        "isbn-9791370274948"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ef9fec7076791a2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3ea65b994627ab66",
+  "origen": "gemini-web"
 }

@@ -4,33 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la memoria sensorial, la prosa poética y las narraciones que combinan ficción y reflexión. Encaja menos con quienes buscan una trama lineal protagonizada por personajes recurrentes, ya que las historias recorren diferentes lugares y periodos históricos unidos por el olfato.",
+      "texto": "Ryoko Sekiguchi aborda el olfato tras Nagori, centrado en el gusto, y La voz sombra, centrado en el oído. Granada, Ferrara, Teherán y París aparecen como escenarios de pequeñas historias.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La llamada de los olores propone una lectura fragmentaria en la que las experiencias olfativas conectan historias ambientadas en distintas épocas. Ryoko Sekiguchi cierra cada relato con un cuaderno dedicado a los olores, donde examina su relación con la ausencia, las emociones y la recuperación de recuerdos.",
-      "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 192 páginas y permite alternar la lectura de las historias con la consulta de los cuadernos de olores que las acompañan. Kindle facilita leer por fragmentos, subrayar las reflexiones sensoriales y recuperar los pasajes guardados desde dispositivos compatibles.",
+      "modulo": "encaje_documentado",
+      "texto": "Olores que activan recuerdos engarzan relatos situados en Granada, Ferrara, Teherán y París. Ryoko Sekiguchi cierra cada relato con un cuaderno de olores de la narradora. Proust y su magdalena sirven de referencia para ese poder del olfato sobre la memoria.",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Periférica reúne 192 páginas en tapa blanda para La llamada de los olores, de Ryoko Sekiguchi. Kindle consta también entre los formatos disponibles para esos relatos sobre el olfato. Granada, Ferrara, Teherán y París figuran entre sus escenarios.",
+      "evidencias": [
+        "editorial",
         "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la sombra de las muchachas en flor (En busca del tiempo perdido 2) (Literaturas), de Marcel Proust, conecta con la referencia a Proust y su magdalena en Ryoko Sekiguchi. ¡Bronka! trata recuerdos compartidos que cambian al contarlos, cerca de la memoria activada por el olfato.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410299290",
+        "isbn-9791388215292"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a00e85afec7b2fd8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

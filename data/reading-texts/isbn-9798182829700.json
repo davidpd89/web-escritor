@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de La verdadera historia de Ah Q: Una novela china que buscan una novela breve de Xun en castellano. No encaja con quien espera un manual extenso o una historia larga, pues consta de 66 páginas.",
+      "texto": "Ah Q es la figura central de La verdadera historia de Ah Q: Una novela china, de Xun. La obra pertenece a la narrativa contemporánea y presenta una extensión de 66 páginas, por lo que se sitúa entre las novelas breves con un personaje identificado expresamente en el título.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda de Colombo Aspen, sus 66 páginas se leen en una tarde y se guardan sin ocupar sitio. Es una edición ligera para llevar en mochila y releer el texto chino en formato físico.",
+      "texto": "La verdadera historia de Ah Q: Una novela china se publica en tapa blanda y tiene 66 páginas. Colombo Aspen presenta esta edición de Xun en castellano, identificada con el ISBN 9798182829700 y fechada editorialmente el 28 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alborada: Novela Original comparte con La verdadera historia de Ah Q: Una novela china su presentación expresa como novela. José Quilis identifica su obra mediante el concepto de alborada, mientras que Xun anuncia una historia centrada en Ah Q y señala su carácter de novela china. La diferencia reconocible está en el referente narrativo que cada título destaca.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021259585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5afcc6d5239686d9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

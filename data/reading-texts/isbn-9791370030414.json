@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791370030414",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de ciencias de la salud y profesionales sanitarios que necesitan interpretar artículos científicos y valorar su aplicación en medicina. Su enfoque metodológico encaja con la formación académica y profesional, más que con quienes buscan consejos médicos para su vida cotidiana.",
+      "texto": "Trisha Greenhalgh OBE FRCP FRCGP y Paul Dijkstra enseñan a leer un artículo científico desde las bases de la medicina. El aprendizaje se centra en interpretar ese tipo de artículo, no en una especialidad clínica concreta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 352 páginas y facilita el subrayado de conceptos durante el estudio de artículos científicos. Kindle permite consultar el manual desde dispositivos electrónicos y localizar términos metodológicos mediante búsquedas dentro del texto.",
+      "texto": "Elsevier publica Como leer un artículo cientifico, de Trisha Greenhalgh OBE FRCP FRCGP y Paul Dijkstra, en tapa blanda y en Kindle. El impreso suma 352 páginas en castellano dentro de Manuales y formación, con fecha de publicación 2026-09-15. No hay audiolibro, así que la elección queda entre ese volumen impreso y la versión Kindle del mismo manual.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprendizaje basado en errores en Cardiologia: Evitando los errores medicos comparte el terreno médico, pero se centra en errores en Cardiologia. Como leer un artículo cientifico: Las bases de la Medicina Basada en la Evidencia, en cambio, enseña a leer artículos científicos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370031015"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7283ef21c38bd0d4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "df08204631895508",
+  "origen": "meta-web"
 }

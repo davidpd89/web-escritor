@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las biografías contadas mediante el lenguaje del cómic. Sus 180 páginas encajan con quienes disfrutan de la narrativa gráfica, frente a quienes prefieren acercarse a una figura literaria mediante una biografía escrita exclusivamente en prosa.",
+      "texto": "Kafka (NOVELA GRAFICA), de David Zane Mairowitz, presenta a Kafka mediante el formato de novela gráfica. La obra combina su identificación con una figura concreta y una clasificación vinculada a las biografías y memorias. El tratamiento gráfico es el rasgo que distingue esta presentación.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 180 páginas de narrativa gráfica en castellano. El soporte impreso permite apreciar la composición de las páginas, detenerse en las imágenes y volver a secuencias anteriores durante la lectura.",
+      "texto": "Kafka (NOVELA GRAFICA) tiene 180 páginas y se presenta en tapa blanda. Ediciones la Cúpula publica esta edición en castellano, identificada con el ISBN 9788410264663. El volumen de David Zane Mairowitz corresponde a una novela gráfica.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Einstein en el país de Kafka, de Ken Krimstein, comparte con Kafka (NOVELA GRAFICA) la referencia explícita a Kafka. La diferencia está en el enfoque anunciado: Einstein en el país de Kafka relaciona a Einstein con el universo de Kafka, mientras que Kafka (NOVELA GRAFICA) sitúa directamente a Kafka como figura central y especifica su formato gráfico. También figura entre sus afines Kafka; Diario de un desaparecido, de Mauro Falchetti, cuyo título introduce la forma de diario.",
+      "evidencias": [
+        "titulo",
         "categorias",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418621178",
+        "isbn-9788416763849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a41d4f0e395a4a4a",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

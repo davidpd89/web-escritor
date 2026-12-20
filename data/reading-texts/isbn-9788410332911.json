@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de la fantasía y las aventuras en cómic, en una lectura breve de 96 páginas. No encaja con quien busque una novela solo de texto o una historia pensada para adultos.",
+      "texto": "AtOLOnia AtOLOnia firma Pin, Pan y Pun para público infantil dentro de Txikiberri. Es un cómic de 96 páginas vinculado a fantasía y aventuras. Astiberri Ediciones lo publica en castellano.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Pin, Pan y Pun (Txikiberri) es en tapa blanda, de Astiberri Ediciones y en castellano. Con 96 páginas, es un cómic infantil de fantasía y aventuras fácil de llevar en la mochila, abrir sobre la mesa o leer a ratos sin cargar con un volumen pesado. Encaja mejor para lectura frecuente y transporte que para quien busca un ejemplar rígido de regalo o de conservación en estantería.",
+      "texto": "96 páginas en tapa blanda componen Pin, Pan y Pun de AtOLOnia AtOLOnia. Astiberri Ediciones lo incluye en Txikiberri y lo edita en castellano. No figura en tapa dura, Kindle o audiolibro.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La pequeña genia 1. La partida de shatranj (Txikiberri), de Álvaro Ortiz, comparte Txikiberri y abre su serie con el 1. Bruma 2. El Bosque de las Almas Perdidas (Txikiberri), de Carine Hinder, Jérôme Pelissier, es una segunda entrega situada nominalmente en ese bosque.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418909115",
+        "isbn-9791387927455"
       ]
     }
   ],

@@ -4,34 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en comprender cómo la sociedad condiciona sus decisiones, sus hábitos y su entorno. Se aleja de la autoayuda centrada exclusivamente en la responsabilidad individual, pues examina la influencia de las estructuras sociales.",
+      "texto": "Con enfoque de sociología crítica aplicada a la vida cotidiana, No eres tú, es el sistema conecta nombres como Bourdieu, Bauman o Beck con marcas y hábitos cercanos como Apple, Ikea o Pokemon Go. Miriam Jiménez Lastra dirige este recorrido hacia lectores juveniles que busquen leer su entorno desde una perspectiva colectiva.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Miriam Jiménez Lastra aborda la meritocracia, el individualismo y el capitalismo de plataformas desde la sociología crítica. Combina recursos narrativos y argumentativos con referencias a la cultura popular y al consumo cotidiano para acercar conceptos sociológicos al público juvenil.",
-      "evidencias": [
+        "titulo",
         "autores",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición impresa tiene 192 páginas y una cubierta flexible con solapas, adecuada para subrayar conceptos y consultar pasajes durante el estudio. Kindle permite acceder al ensayo desde dispositivos compatibles y ajustar el tamaño de letra.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El capitalismo de plataformas y la meritocracia individualista centran este ensayo divulgativo que cruza teoría social con referencias de cultura pop y consumo. Con un tono directo y desenfadado, plantea observar decisiones cotidianas como parte de dinámicas compartidas.",
       "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Alfaguara publica esta edición en rústica con solapas de 192 páginas, pensada para quienes prefieren anotar o pasar hojas en papel. Quienes lean en pantalla cuentan también con la opción de Kindle, con el mismo texto de Miriam Jiménez Lastra.",
+      "evidencias": [
+        "editorial",
         "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Contra la España vacía (Hispánica), centrado en el desequilibrio territorial, No eres tú, es el sistema traslada el foco a cómo operan el consumo y las plataformas en la rutina diaria. Comparte con En la escuela del capitalismo: 18 (Mecanoclastis) la mirada crítica sobre estructuras económicas, pero mantiene un registro divulgativo ligado a lo juvenil.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788420460512",
+        "isbn-9791387554538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fb9fb46ac221fdbf",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

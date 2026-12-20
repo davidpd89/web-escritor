@@ -4,25 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Macmillan Publishers firma Mi primer libro de robots, un título infantil de divulgación científica con solo 17 páginas en tapa dura de Ideaka Edelvives. Encaja con quien busca un primer contacto muy breve con los robots, para hojear y comentar en pocos minutos. No encaja con quien necesite explicaciones desarrolladas, actividades largas o un libro de lectura autónoma extensa.",
+      "texto": "Macmillan Publishers firma Mi primer libro de robots. Ideaka Edelvives lo incluye en infantil, con los robots como tema de primer libro.",
       "evidencias": [
         "autores",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ideaka Edelvives presenta Mi primer libro de robots en tapa dura y 17 páginas. La rigidez protege un volumen tan breve cuando se hojea una y otra vez en casa o en clase. Por tamaño de paginación, se lee de una sentada y se guarda junto a otros álbumes infantiles.",
+      "texto": "17 páginas en Tapa dura forman la salida de Ideaka Edelvives en castellano. La fecha recogida es el 15 de febrero de 2026. Tapa dura es la única presentación listada.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mundo bajo tierra: Descubre el mundo que vive bajo tus pies comparte el acercamiento infantil a un tema con Mi primer libro de robots. Cambia el objeto: mundo bajo tierra frente a robots.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414074114"
       ]
     }
   ],

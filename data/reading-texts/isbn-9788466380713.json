@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer diarios y cuentos de Anne Frank reunidos en 624 páginas de Penguin Bolsillo. Es una opción para quien ya conoce el diario y busca un volumen más amplio, no una primera toma de contacto breve. No encaja con quien busque solo el diario en edición corta o una lectura para terminar en pocos días.",
+      "texto": "Anne Frank aparece como autora de Diarios de la casa de atrás / Cuentos: Cuentos / Stories (Contemporánea | Narrativa). Quien busca reunir diarios y cuentos en un mismo volumen encuentra esa combinación ya anunciada en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para estas 624 páginas en libro de bolsillo de Penguin Bolsillo. Aunque el formato es de bolsillo, el grosor aconseja leerlo en casa o llevarlo en mochila, no en un bolsillo pequeño. Al no constar Kindle ni audiolibro, la consulta será en papel y por partes, marcando dónde quedan diarios y cuentos.",
+      "texto": "624 páginas hacen de este libro de bolsillo de Penguin Bolsillo la opción más extensa entre los datos de Anne Frank citados aquí. Diarios de la casa de atrás / Cuentos: Cuentos / Stories (Contemporánea | Narrativa) salió el 2025-03-19 en tapa blanda, sin otro formato disponible.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "autores",
+        "titulo",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de Anne Frank (nueva edición escolar) (Contemporánea | Narrativa) se presenta como edición escolar, frente a este volumen que suma Cuentos / Stories. El diario de Anne Frank (novela gráfica) (Best Seller | Ficción) cambia el diario a novela gráfica, mientras aquí se mantienen diarios y cuentos en texto.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466378567",
+        "isbn-9788466358460",
+        "isbn-9788410206984"
       ]
     }
   ],

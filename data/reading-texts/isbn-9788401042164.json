@@ -1,31 +1,33 @@
 {
   "id": "isbn-9788401042164",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores que disfrutan resolviendo enigmas criminales mediante la observación y la deducción. Su propuesta requiere participar en la investigación de los casos, por lo que se distancia de las novelas policiacas en las que el lector sigue una investigación narrada.",
+      "texto": "Modesto García convierte la mentira en pista central de Crímenes ilustrados - ¿Quién está mintiendo?: Resuelve este y otros once casos examinando la escena del crimen (Obras diversas). Plaza & Janés lo sitúa en Ocio y tiempo libre y Ocio y aficiones, con 200 páginas para resolver doce escenas. Encaja en una sesión de juego visual, no en una novela policial seguida.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 200 páginas en un ejemplar físico que permite detenerse a examinar las escenas ilustradas. También facilita volver sobre las páginas anteriores, contrastar detalles y utilizar marcadores durante la resolución de los casos.",
+      "texto": "200 páginas en tapa blanda componen la única opción registrada de Plaza & Janés. No figura Kindle ni tapa dura entre los formatos disponibles para este título.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crímenes ilustrados - ¿Quién es el asesino?: Resuelve este y otros once casos examinando la escena del crimen (Obras diversas) comparte autoría y mecánica de investigación visual con este libro. Ambos plantean enigmas criminales, pero sus preguntas centrales son distintas: identificar al responsable de un asesinato frente a detectar quién está mintiendo.",
+      "texto": "Frente a Crímenes ilustrados - ¿Suicidio o asesinato?: Resuelve este y otros once casos examinando la escena del crimen (Obras diversas), este volumen desplaza la pregunta hacia la mentira. Ambos comparten los once casos añadidos al primero y el examen visual de la escena.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788401042157",
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7e8a740b98d4a91",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4cfe14ecc6985c8c",
+  "origen": "meta-web"
 }

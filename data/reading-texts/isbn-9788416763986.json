@@ -1,33 +1,48 @@
 {
   "id": "isbn-9788416763986",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica interesados también en ensayo y política y actualidad, en 212 páginas. Quien busque solo texto sin dibujo encontrará en La gran negación, de Roberto Grossi, un formato distinto.",
+      "texto": "Roberto Grossi firma La gran negación, cómic y novela gráfica de 212 páginas con mención juvenil en su clasificación editorial. El título plantea una negación a gran escala como eje.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La gran negación, de Roberto Grossi, viene en tapa blanda con La Otra H y tiene 212 páginas, un formato que facilita hojear el dibujo, volver a viñetas concretas y llevarlo fuera de casa sin cubierta rígida. En un cómic y novela gráfica, el papel evita depender del tamaño de pantalla para seguir cada página. Sin otro formato entre los disponibles, la edición de 2025-04-01 se lee solo en el ejemplar físico.",
+      "texto": "La Otra H edita La gran negación, de Roberto Grossi, en tapa blanda con 212 páginas. Es un cómic y novela gráfica en castellano, con fecha de 2025-04-01. No registra Kindle ni tapa dura.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
         "formatos_disponibles",
         "numero_paginas",
+        "categorias",
+        "idioma",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Insurrección (MEMORIA GRAFICA), de Jordi Peidro, comparte el terreno gráfico con La gran negación. Nana nº 04/07: 4 (Manga Shojo), de Ai Yazawa, se diferencia por la numeración de serie y el rótulo Manga Shojo frente al título sin número de Roberto Grossi.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412835694",
+        "isbn-9791387780364"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62c2ce81e33c3833",
+  "fuente_hash": "7c869d2c4f970698",
   "origen": "meta-web"
 }

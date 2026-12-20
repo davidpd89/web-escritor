@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores atraídos por Aventuras y Ciencia ficción espacial en formato corto, como plantea Para Llegar A La Luna. No encaja con quien busca una novela juvenil extensa o un texto sin componente de viaje.",
+      "texto": "Emmanuel Taveras firma este título breve en castellano que la editorial vincula a ciencia ficción, aventuras y público infantil. Con 34 páginas, encaja con lectores iniciales que buscan una lectura corta de temática espacial.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "idioma",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 34 páginas, en Tapa dura aguanta mejor el uso infantil y el regalo; en Tapa blanda pesa menos para llevar en la mochila. Ambos formatos sirven para lectura compartida en voz alta.",
+      "texto": "Tapa dura y tapa blanda figuran entre las opciones de Para Llegar A La Luna, editado por Para Llegar a la Luna. Ambas presentaciones parten de la misma extensión de 34 páginas en castellano.",
       "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids), de Mike Maihack: Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids), de Mike Maihack. coincide en el cruce entre aventura y ciencia ficción para primeros lectores, pero se apoya en una serie numerada. Leo Luna 3 - Un Halloween flipante (Jóvenes lectores), de Maestra de pueblo: Leo Luna 3 - Un Halloween flipante (Jóvenes lectores), de Maestra de pueblo. mantiene el registro juvenil y fantástico sin centrarse en el viaje lunar de esta entrega.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427222823",
+        "isbn-9791387741341"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f8975affad3dc395",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

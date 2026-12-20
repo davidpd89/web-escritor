@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370116316",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La democracia militante feminista es el asunto central de Hacia la democracia militante feminista (biblioteca juridica de bolsillo), de Ignacio Álvarez Rodríguez. Por su orientación jurídica, encaja con adultos interesados en el estudio del derecho y sus relaciones con el feminismo y la democracia. No responde a la búsqueda de una novela ni de una guía general de desarrollo personal.",
+      "texto": "La relación entre democracia militante y feminismo es el asunto de Hacia la democracia militante feminista (biblioteca juridica de bolsillo). Ignacio Álvarez Rodríguez firma una obra jurídica para lectores adultos interesados en las conexiones entre el derecho, la democracia y las propuestas feministas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 164 páginas de Hacia la democracia militante feminista (biblioteca juridica de bolsillo) se presentan en tapa blanda. Colex publica esta edición física, cuya extensión permite incorporarla a una biblioteca jurídica sin ocupar el espacio de un tratado voluminoso. El papel facilita la consulta directa del texto durante el estudio.",
+      "texto": "Hacia la democracia militante feminista (biblioteca juridica de bolsillo) cuenta con 164 páginas en tapa blanda. Colex publicó el volumen de Ignacio Álvarez Rodríguez el 18 de febrero de 2026, en castellano y dentro de biblioteca juridica de bolsillo.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "autores",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trabajadores inmigrantes en España: guía práctica para empresas y personas trabajadoras (biblioteca juridica de bolsillo) comparte colección y ámbito jurídico con Hacia la democracia militante feminista (biblioteca juridica de bolsillo). El libro de Ricardo López Mosteiro anuncia una guía práctica sobre relaciones laborales e inmigración; el de Ignacio Álvarez Rodríguez se centra en la democracia militante feminista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370119102"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d23932ed1134f7d",
+  "fuente_hash": "2025407795e32268",
   "origen": "copilot-web"
 }

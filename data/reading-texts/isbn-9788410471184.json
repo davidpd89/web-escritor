@@ -4,19 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic de terror que siguen a Robert Kirkman y Charlie Adlard en The Walking Dead nº 05/08: 5 (Terror). El título lo identifica como el n.º 05/08, así que quien busque empezar desde el principio o evite el terror gráfico quedará fuera.",
+      "texto": "Robert Kirkman y Charlie Adlard firman el volumen 05/08 de The Walking Dead. Quien colecciona la serie en tomos gruesos de Planeta Cómic llega aquí a mitad del recorrido anunciado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 608 páginas se conservan mejor para relectura y para regalo. En Kindle, ese mismo volumen se lleva en el móvil sin cargar con un tomo grueso.",
+      "texto": "608 páginas en tapa dura componen el tomo impreso, con Kindle como otra opción. En un cómic de Charlie Adlard, la diferencia práctica es leer las viñetas en ese volumen físico o en pantalla.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Invencible nº 04/06: 4 (Superhéroes), de Robert Kirkman, Ryan Ottley, Cory Walker, comparte autor y formato de tomo seriado. The Walking Dead nº 05/08: 5 (Terror) se queda en el terror, mientras Invencible se anuncia como superhéroes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410471665",
+        "isbn-9791387921774"
       ]
     }
   ],

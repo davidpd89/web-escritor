@@ -1,31 +1,40 @@
 {
   "id": "isbn-9791388130229",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en empresa y quiere ver cómo las series anticipan el futuro del trabajo. From the office TO industry: Cómo las series anticipan el futuro del trabajo (Acción Empresarial), de Cristina Mateo, está incluido en economía, ensayo. No encaja con quien busca ficción seriada o guía técnica sin lectura cultural.",
+      "texto": "Cristina Mateo examina cómo las series anticipan el futuro del trabajo, desde la oficina hasta la industria que nombra el título en inglés. LID Editorial lo incluye en Acción Empresarial. El cruce entre ficción seriada y organización laboral define su público empresarial y cultural.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 176 páginas se llevan a reuniones y se consultan por capítulos cortos sobre series. La edición de LID Editorial en tapa blanda facilita el préstamo entre equipos. Solo consta en tapa blanda.",
+      "texto": "LID Editorial lo edita en tapa blanda con 176 páginas. Ese es el único formato que consta para el título.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La aventura del trabajo: 22 (Prismas) también pone el trabajo en el título. From the office TO industry: Cómo las series anticipan el futuro del trabajo (Acción Empresarial) lo observa a través de las series.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411188135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96d9165ba3fcf909",
+  "fuente_hash": "8439e58672b5e7cb",
   "origen": "meta-web"
 }

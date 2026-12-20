@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores adultos que buscan la poesía de Joan Margarit reunida en un volumen amplio. Con 1008 páginas, no es una entrada breve al autor ni una lectura para llevar de un tirón.",
+      "texto": "Joan Margarit queda reunido en Todos los poemas (Contemporánea), con 1008 páginas. El alcance que anuncia el título es de obra poética completa en un solo volumen de Austral Editorial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato de esta edición y protege mejor un tomo de 1008 páginas pensado para consulta repetida. Pesa más que una edición flexible, así que su uso natural está en casa.",
+      "texto": "Austral Editorial concentra las 1008 páginas de Todos los poemas (Contemporánea) en un solo tomo en tapa dura, en castellano y con ISBN 9788408314226. La fecha recogida es 2026-01-08 y no figuran tapa blanda, Kindle ni audiolibro como alternativas.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Odas elementales (Contemporánea), de Pablo Neruda, comparte colección con Todos los poemas (Contemporánea). La diferencia está en el alcance: Joan Margarit aparece con todos sus poemas, frente a un título concreto de Pablo Neruda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408285144",
+        "isbn-9788432249334",
+        "isbn-9788408317296"
       ]
     }
   ],

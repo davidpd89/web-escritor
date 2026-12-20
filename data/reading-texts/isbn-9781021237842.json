@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En El Chozo..., de Julián Sánchez-Prieto, encaja con quien lee poesía y narrativa contemporánea en un volumen breve. Sus 198 páginas no encajan con quien busque una novela larga o un poemario extenso.",
+      "texto": "Julián Sánchez-Prieto titula su libro En El Chozo..., una imagen rural que orienta la lectura poética. Quien busca poesía con ese escenario como referencia encuentra aquí su punto de partida.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 198 páginas se prestan a la lectura en varias sesiones y a la relectura de poemas. Es la única opción disponible, por lo que no hay que decidir entre tapa dura, Kindle o audiolibro.",
+      "texto": "198 páginas componen el volumen en tapa blanda de Legare Street Press. Los poemas se presentan en castellano sin otro formato recogido.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cantos Pastorales..., de Alexander Pope, comparte el horizonte pastoril que sugiere un chozo. Sonetos..., de Miguel Sánchez Pesquera, anuncia en cambio una forma cerrada, mientras Julián Sánchez-Prieto titula por un lugar, En El Chozo... La elección pasa por ambiente rural o por molde poético declarado.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021257963",
+        "isbn-9781021290861"
       ]
     }
   ],

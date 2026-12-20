@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia militar de España de 1808 a 1814. No es la opción más directa para quien busca ficción, divulgación breve o un panorama general de toda la Guerra de la Independencia en un solo tomo. La obra de José Gómez de Arteche y Moro corresponde al tomo XI.",
+      "texto": "1808 a 1814 delimitan esta historia militar de España de José Gómez de Arteche y Moro. El tomo XI de Guerra de la Independencia interesa a quien estudia ese conflicto con detalle militar, no a quien busca una síntesis general.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Ediciones Simtac reúne 416 páginas en un formato resistente para consulta reiterada o biblioteca. Conviene menos si se busca una lectura ligera en movilidad o en pantalla, ya que el catálogo solo recoge esta encuadernación.",
+      "texto": "Ediciones Simtac encuaderna en tapa dura las 416 páginas del tomo XI. Esa presentación en castellano es la única recogida para Guerra de la Independencia t. XI: Historia militar de España de 1808 a 1814.",
       "evidencias": [
         "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "España en armas: Una historia militar de la Guerra Civil española trata otro conflicto español, posterior al periodo 1808 a 1814 de José Gómez de Arteche y Moro. Ambos son historia militar de España, pero cambian la guerra y el siglo estudiados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467081961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7a64244825147281",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

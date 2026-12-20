@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la ciencia ficción contada mediante viñetas. El título lo identifica como el n.º 03, un detalle relevante para quienes prefieren comenzar una colección desde su primer volumen.",
+      "texto": "IRRA firma Perros atados vol. 03, identificado en el título como vol. 03 y clasificado en Ciencia ficción y Cómic y novela gráfica. Publicado por Mondo Cane Books el 2026-12-10 con 152 páginas, pide tener en cuenta esa numeración dentro de la serie.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda (Bunko) facilita el transporte y la lectura fuera de casa. Sus 152 páginas permiten disponer de un volumen físico de extensión moderada para incorporar a una colección de cómics.",
+      "texto": "Mondo Cane Books presenta Perros atados vol. 03, de IRRA, en tapa blanda (Bunko) de 152 páginas, fechada el 2026-12-10. Esa presentación en castellano es el único formato disponible, sin tapa dura ni digital recogidos.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gran gaea-tima 09 también se numera en el título, como 09 frente al vol. 03 de Perros atados vol. 03. Archivos dc: relatos del green lantern corps anuncia relatos de un corps, mientras la obra de IRRA se titula con unos perros atados.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370582005",
+        "isbn-9791370582340"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aa0bdc9b926d64fa",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

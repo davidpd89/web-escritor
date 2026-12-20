@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de narrativa contemporánea que acepten una novela de 264 páginas de Rafael Marín. Quien busque lectura infantil breve o un ensayo para adultos encontrará una propuesta distinta.",
+      "texto": "Rafael Marín titula Cuando nos maten mañana: 230 una novela incluida en narrativa contemporánea y novela juvenil. La amenaza de muerte anunciada para mañana marca el conflicto desde el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuando nos maten mañana: 230, de Rafael Marín, se presenta en tapa blanda en la edición de Reino de Cordelia. Sus 264 páginas dan una novela de extensión media para llevar en la mochila, leer por capítulos y retomar en el transporte o en casa. Al no figurar otro formato disponible, la elección es el ejemplar impreso en castellano frente a buscar la lectura en pantalla por otra vía.",
+      "texto": "Reino de Cordelia edita Cuando nos maten mañana: 230, de Rafael Marín, solo en tapa blanda. El libro tiene 264 páginas en castellano y lleva el 230 en el título. No aparece en Kindle ni en audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conspiración en Londres, de Felipe Pigna, localiza su intriga en Londres ya desde el título. Cuando nos maten mañana: 230, de Rafael Marín, publicado por Reino de Cordelia en 264 páginas, pone el peso en el plazo de mañana y en la amenaza colectiva de que nos maten. Ambos anuncian peligro en clave histórica y de misterio, pero uno se ancla en una ciudad y el otro en una fecha inminente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408329688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0688a1c29083a06d",
+  "fuente_hash": "33e5b933f1b4db18",
   "origen": "meta-web"
 }

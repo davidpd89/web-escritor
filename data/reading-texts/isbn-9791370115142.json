@@ -1,27 +1,40 @@
 {
   "id": "isbn-9791370115142",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales del derecho, estudiantes universitarios y lectores interesados en las particularidades jurídicas aragonesas. Su especialización en materia civil y foral lo aleja de las introducciones generales al ordenamiento jurídico.",
+      "texto": "Carmen Bayod López, Fernando Ruiz Morollón y José Luis Argudo Périz encabezan un volumen sobre derecho aragonés vivo. La colección citada es COLECCIÓN «CÁTEDRA DE DERECHO CIVIL Y FORAL ARAGÓN».",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 268 páginas de contenido jurídico especializado. El formato físico permite subrayar conceptos, incorporar anotaciones marginales y consultar pasajes concretos durante el estudio del derecho civil y foral.",
+      "texto": "268 páginas en tapa blanda y formato monografico publica Colex, con fecha 2026-01-23, para el volumen de la COLECCIÓN «CÁTEDRA DE DERECHO CIVIL Y FORAL ARAGÓN». Los formatos disponibles recogen solo tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Criptoactivos, inteligencia artificial y sistema financiero europeo (monografico) comparte el formato monografico y la autoría colectiva. Se diferencia porque El derecho aragonés, un derecho vivo: COLECCIÓN «CÁTEDRA DE DERECHO CIVIL Y FORAL ARAGÓN» (monografico) trata derecho civil y foral aragonés.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370115128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "477280c96b1f281b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2446f5244782c04a",
+  "origen": "meta-web"
 }

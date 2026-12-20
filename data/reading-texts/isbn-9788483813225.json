@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para quien sigue a Miguel Alcázar y busca una sátira política breve con referencia explícita a Pedro Sánchez en el título. No encaja con quien espera reportaje o novela histórica rigurosa, porque El hombre que mató a Pedro Sánchez (Episodios Nacionales) figura en humor y la editorial lo sitúa en misterio, narrativa contemporánea.",
+      "texto": "Pedro Sánchez aparece en el centro del conflicto anunciado por el título de esta obra de Miguel Alcázar. La referencia a una muerte y la pertenencia a Episodios Nacionales sitúan la lectura en una ficción con componentes de intriga y humor vinculados a una figura política reconocible.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda, con 178 páginas según la edición de Lengua de Trapo. Ese volumen ligero se lee en una tarde y cabe en bolsillo, sin versión en tapa dura, Kindle o audio listada.",
+      "texto": "El volumen de Lengua de Trapo tiene 178 páginas y se publica en tapa blanda. Esta edición en castellano de El hombre que mató a Pedro Sánchez (Episodios Nacionales), de Miguel Alcázar, lleva el ISBN 9788483813225.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "titulo",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "American rancio (El asesino de las Holy Cards), de Julio Muñoz Gijón, permite comparar dos títulos que incorporan la figura de un asesino a obras vinculadas al humor. El hombre que mató a Pedro Sánchez (Episodios Nacionales) introduce una referencia política concreta y se identifica con Episodios Nacionales, mientras que American rancio sitúa su referencia distintiva en las Holy Cards.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419188816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0230452ba2256fbe",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

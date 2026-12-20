@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Campeón, de Jazmín Varela, se sitúa entre el cómic y el terror, con una extensión de 352 páginas. Su combinación de narrativa gráfica y género terrorífico apunta a lectores adultos que buscan ese tipo de lectura, no a quienes prefieren relatos infantiles o historias alejadas del miedo.",
+      "texto": "Campeón, de Jazmín Varela, se sitúa entre el cómic y el terror. Su clasificación combina narración gráfica y temática terrorífica, por lo que corresponde a lectores adultos interesados en ese cruce de géneros.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 352 páginas de Campeón se publican en tapa blanda bajo el sello de Sigilo Editorial. Para una obra clasificada como cómic y novela gráfica, el papel permite recorrer las páginas y volver a secuencias concretas; esta edición está en castellano.",
+      "texto": "Campeón presenta 352 páginas en una edición de tapa blanda. Sigilo Editorial publicó esta obra de Jazmín Varela en castellano el 25 de febrero de 2026; su extensión corresponde a un volumen gráfico de considerable número de páginas.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "autores",
         "idioma",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sweet home 03: 3 comparte con Campeón la presencia del terror dentro de una selección de narrativa gráfica. El volumen de Carnby Kim y Youngchan Hwang está identificado como una entrega numerada, mientras que Campeón se presenta como una obra de Jazmín Varela sin numeración de serie en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467978070"
       ]
     }
   ],

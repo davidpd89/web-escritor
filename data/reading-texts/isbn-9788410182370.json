@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan un libro breve, de 122 páginas, como Naufragio (¿Qué nos contamos hoy?), de Vincent Delacroix. No es la opción para quien espera una novela extensa ni un texto práctico o de cocina.",
+      "texto": "Naufragio, de Vincent Delacroix, pertenece a la colección Qué nos contamos hoy de De Conatus y se clasifica en narrativa contemporánea. La editorial también lo incluye en ensayo y lo publica en castellano el 1 de abril de 2026. Sus 122 páginas lo sitúan como una narración breve dentro de esa colección.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de De Conatus. Con 122 páginas, es un volumen ligero para llevar y leer de una sentada o en trayectos cortos, sin alternativa en Kindle entre los formatos disponibles.",
+      "texto": "De Conatus publica Naufragio en tapa blanda, con 122 páginas en castellano y fecha editorial del 1 de abril de 2026. No consta Kindle ni tapa dura para el libro de Vincent Delacroix. El único formato es ese impreso breve de la colección Qué nos contamos hoy.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida al final (Panorama de narrativas), de Bernhard Schlink, comparte el terreno de la narrativa contemporánea en colección. Afterwork, de Laia Castel, cambia el naufragio del título por el afterwork.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433949356",
+        "isbn-9788467081282"
       ]
     }
   ],

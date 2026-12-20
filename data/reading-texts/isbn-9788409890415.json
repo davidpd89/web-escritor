@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de fantasía y aventuras con reinos y promesas, como propone El Reino de los Grefins: La Gran Promesa de Olfredo de Lucky Muñoz Sáez. No encaja tanto con quien busca realismo contemporáneo o ensayo, porque la editorial la incluye en aventuras, fantasía y consta de 279 páginas de mundo inventado.",
+      "texto": "Lucky Muñoz Sáez firma El Reino de los Grefins: La Gran Promesa de Olfredo, un título de fantasía y aventuras de 279 páginas. Resulta adecuado para lectores atraídos por mundos imaginarios con un conflicto de promesa y recorrido.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 279 páginas de El Reino de los Grefins: La Gran Promesa de Olfredo de Lucky Muñoz Sáez se llevan bien para lectura seguida y para anotar. Es el único formato entre los disponibles, cómodo para empezar saga y para guardar en mochila sin añadir peso.",
+      "texto": "Doscientas setenta y nueve páginas integran la edición en Tapa blanda de Hexenwort Editorial, bajo la referencia Tapa blanda · Hexenwort Editorial. Solo figura este formato en castellano, con fecha de publicación del 2026-10-25.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Arcanum, la heredera perdida, de Lucía Cervera Rodríguez, comparte el territorio fantástico, pero se diferencia en el protagonismo y la construcción del mundo respecto a Lucky Muñoz Sáez. Frente a Crónicas de los Reinos Olvidados, de Letraria Editorial, Varios autores, cambia una obra de autoría individual por un conjunto coral de 279 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388208119",
+        "isbn-9786076943298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "37d251b99d32984d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

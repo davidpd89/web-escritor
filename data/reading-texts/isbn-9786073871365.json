@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Desarrollo personal y Psicología en español firmado por Dancing Snail y quiere un libro de 248 páginas. No encaja con quien busca ficción narrativa o necesita otro idioma distinto al es de esta edición.",
+      "texto": "No es flojera, estoy en modo ahorro de energía / I'm Not Lazy. I'm On Energy Saving Mode, de Dancing Snail, plantea distinguir la flojera de un estado de ahorro de energía. Sus 248 páginas se sitúan en el ámbito del desarrollo personal y la psicología, con una formulación bilingüe en el título.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, No es flojera, estoy en modo ahorro de energía / I'm Not Lazy. I'm On Energy Saving Mode presenta 248 páginas de Penguin Random House Grupo Editorial para anotar y releer. Figura solo Tapa blanda, así que en este catálogo no hay edición Kindle ni audiolibro para este título.",
+      "texto": "Penguin Random House Grupo Editorial publica No es flojera, estoy en modo ahorro de energía / I'm Not Lazy. I'm On Energy Saving Mode en tapa blanda. La edición de Dancing Snail tiene 248 páginas, está catalogada en castellano y lleva fecha de publicación del 18 de agosto de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "formatos_disponibles",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No soy vago, estoy en modo ahorro de energía (Inspiración) comparte con No es flojera, estoy en modo ahorro de energía / I'm Not Lazy. I'm On Energy Saving Mode el planteamiento de distinguir la pereza del ahorro de energía. Dancing Snail firma ambos títulos, pero el primero pertenece a Inspiración y el segundo incorpora una formulación bilingüe que expresa la misma idea en inglés.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788403526716"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8eb0b91991499bc1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

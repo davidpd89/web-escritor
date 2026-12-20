@@ -1,44 +1,57 @@
 {
   "id": "isbn-9791388599255",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las piezas teatrales inacabadas de Federico García Lorca constituyen el contenido de La bola negra y otras obras inacabadas: Colección Amaranta - Teatro. Su interés se centra en el teatro del autor y, específicamente, en textos que quedaron sin terminar, reunidos en un volumen de 148 páginas.",
+      "texto": "Las piezas inacabadas de Federico García Lorca interesan a lectores que quieran conocer cómo desarrollaba sus proyectos teatrales. La bola negra y otras obras inacabadas: Colección Amaranta - Teatro reúne materiales sobre el deseo reprimido, la identidad y las convenciones sociales, con conflictos que incluyen la injusticia y la violencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Fragmentos, escenas, argumentos esbozados y apuntes componen La bola negra y otras obras inacabadas: Colección Amaranta - Teatro. Federico García Lorca alterna ambientes burgueses, espacios oníricos y escenarios de la Andalucía popular; La bola negra explora la represión del deseo, mientras Comedia sin título cuestiona las convenciones sociales y la propia representación teatral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La bola negra y otras obras inacabadas: Colección Amaranta - Teatro cuenta con una edición en tapa blanda de Aliar 2015 Ediciones. Tiene 148 páginas, está escrita en castellano y su publicación está fechada el 15 de diciembre de 2026. Es el formato físico recogido para este volumen de piezas teatrales inacabadas.",
+      "texto": "Aliar 2015 Ediciones publica La bola negra y otras obras inacabadas: Colección Amaranta - Teatro en tapa blanda, con 148 páginas. Esta edición en castellano, fechada el 15 de diciembre de 2026, reúne distintos proyectos dramáticos inconclusos de Federico García Lorca.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Teatro completo (Obras Completas) comparte con La bola negra y otras obras inacabadas: Colección Amaranta - Teatro el interés por la dramaturgia de Federico García Lorca. La diferencia está en el alcance anunciado: el primero se presenta como una recopilación completa, mientras que el segundo reúne obras inacabadas y destaca La bola negra en su título.",
+      "texto": "Trilogía rural (edición coleccionista): Bodas de sangre, Yerma y La casa de Bernarda Alba (Inolvidables) reúne tres obras teatrales de Federico García Lorca, mientras La bola negra y otras obras inacabadas: Colección Amaranta - Teatro permite leer proyectos que quedaron abiertos. La primera agrupa piezas identificadas por sus títulos; la segunda combina escenas incompletas, apuntes y planteamientos argumentales.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387605872"
+        "isbn-9788427257467",
+        "isbn-9791370093549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1fdb01b93592815a",
+  "fuente_hash": "11274ab8a0da296b",
   "origen": "copilot-web"
 }

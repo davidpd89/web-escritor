@@ -1,39 +1,56 @@
 {
   "id": "isbn-9781291126686",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de traducción y profesionales interesados en la finalidad de los textos traducidos dentro del ámbito de la traducción jurada. Su especialización temática lo aleja de las lecturas destinadas al aprendizaje general de idiomas.",
+      "texto": "Traducción jurada y finalidad aplicada definen el trabajo de Silvia Vidal Galiano. Quien se forma en ese ámbito específico encuentra aquí un estudio centrado, no traducción general.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Lulu.com publicó esta edición en castellano el 9 de noviembre de 2012. Presenta el trabajo de Silvia Vidal Galiano en un volumen de tapa blanda de 132 páginas, dedicado específicamente a la traducción jurada.",
+      "texto": "Lulu.com publicó esta edición el 2012-11-09 en castellano en tapa blanda. Silvia Vidal Galiano firma La finalidad aplicada a la traducción jurada. Sello, fecha y autora identifican esta presentación concreta.",
       "evidencias": [
         "editorial",
-        "sinopsis_editorial",
+        "fecha_publicacion",
+        "idioma",
+        "edicion",
         "autores",
-        "formato_edicion",
-        "numero_paginas",
         "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene un estudio de 132 páginas que puede transportarse entre sesiones de formación o trabajo. El soporte físico facilita las anotaciones al margen y la señalización de pasajes relacionados con la finalidad de la traducción jurada.",
+      "texto": "132 páginas forman La finalidad aplicada a la traducción jurada en Lulu.com, en tapa blanda desde 2012-11-09. Silvia Vidal Galiano consta únicamente en ese impreso en castellano, con ISBN 9781291126686. Kindle y audiolibro no figuran entre los formatos disponibles para este estudio.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Traducción alemán-español. Aprendizaje activo de destrezas básicas (4ª ed.): 2 (Universitas), de Silvia Gamero Pérez, comparte traducción, pero se limita al par alemán-español frente a la traducción jurada. Traducción alemán-español. Aprendizaje activo de destrezas básicas (4ª ed.). Guía didáctica: 2 (Universitas) es su guía didáctica.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387886929",
+        "isbn-9791387886912"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a2197cdc5058477",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a4fc05638be57062",
+  "origen": "meta-web"
 }

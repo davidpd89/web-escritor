@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Asha, la dragoncita de tres cabezas, de Mara Beatriz Medina Coronado, encaja con lectores infantiles que disfrutan de la fantasía y de protagonistas animales o fantásticos. Sus 32 páginas se leen en poco tiempo y se prestan a releer en voz alta. Quien busque una novela larga por capítulos o una historia extensa encontrará un formato mucho más breve.",
+      "texto": "Asha, la dragoncita de tres cabezas es una historia de fantasía infantil protagonizada por una dragoncita con tres cabezas. Mara Beatriz Medina Coronado presenta este personaje fantástico en una obra de 32 páginas, dentro de la narrativa de aventuras y relatos para niños.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Asha, la dragoncita de tres cabezas es en tapa blanda, con 32 páginas. Ese tamaño facilita sujetarlo entre dos personas, leerlo de una vez y repetir la lectura sin que pese. No hay opción de Kindle entre los formatos disponibles para llevarlo en una tableta o en el móvil.",
+      "texto": "Asha, la dragoncita de tres cabezas se publica en tapa blanda, con 32 páginas en castellano. Editorial Mcpherson edita esta obra de Mara Beatriz Medina Coronado. La encuadernación corresponde a un volumen breve de fantasía infantil centrado en el personaje de Asha.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magic Animals 1. El poder del amuleto y Asha, la dragoncita de tres cabezas comparten la presencia de elementos mágicos en relatos infantiles. Susanna Isern y Carles Dalmau presentan una historia cuyo título destaca el poder de un amuleto, mientras que Mara Beatriz Medina Coronado centra la suya en Asha, una dragoncita de tres cabezas. La diferencia principal está en el elemento fantástico que identifica cada historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408271833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b3e4643b3a33ce64",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

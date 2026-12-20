@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788487476778",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hermetismo e iniciación definen Iniciación al Hermetismo: El camino hacia el verdadero adepto (MAGIA), de Franz Bardon. Encaja con quien busca religión y espiritualidad desde esa vía; no con quien prefiere evangelización cristiana o un devocional bíblico.",
+      "texto": "Franz Bardon propone una iniciación al hermetismo como camino hacia el verdadero adepto. Quien busca espiritualidad hermética dentro de la colección MAGIA tiene aquí esa vía nombrada.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Franz Bardon plantea la iniciación al hermetismo en 272 páginas editadas por Mirach, S.l. en tapa blanda. Ese formato encaja con una lectura de estudio, con pausas, marcas y relectura de ejercicios o ideas antes de seguir avanzando. La elección queda cerrada al papel: entre los formatos disponibles no figura una versión para leer en pantalla.",
+      "texto": "Franz Bardon figura en Mirach, S.l. con ISBN 9788487476778 para Iniciación al Hermetismo: El camino hacia el verdadero adepto (MAGIA). Salió el 2026-01-15 en tapa blanda, con 272 páginas en castellano. La referencia MAGIA no tiene Kindle ni audiolibro recogidos.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
+        "autores",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Edgar Cayce: Puedes Recordar tus Vidas Pasadas (MAGIA), de Edgar Cayce, comparte MAGIA, pero se centra en vidas pasadas frente al hermetismo de Franz Bardon. Breve historia de la alquimia: El arte que unió química, magia y espíritu, de Luis Enrique Íñigo Fernández, adopta en cambio forma de historia breve.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788487476693",
+        "isbn-9791388395031"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a69b1c710000a012",
+  "fuente_hash": "1431325e02c6fad4",
   "origen": "meta-web"
 }

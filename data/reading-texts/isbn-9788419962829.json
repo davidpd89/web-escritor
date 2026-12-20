@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788419962829",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El futuro del trabajo es gris: El valor inexplotado de la edad en la fuerza de trabajo (Executive Excellence), de Dan Pontefract, encaja con quien busca economía y empresa centrada en la edad en la fuerza de trabajo. No encaja con quien busca narrativa de ficción o un manual técnico no vinculado a empresa.",
+      "texto": "Dan Pontefract plantea el valor inexplotado de la edad en la fuerza de trabajo. El futuro del trabajo es gris se dirige, por ese subtítulo, a quien examine la edad como recurso laboral.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, con 320 páginas que dan espacio para desarrollar el análisis sin hacerse pesado. Ese formato de El futuro del trabajo es gris: El valor inexplotado de la edad en la fuerza de trabajo (Executive Excellence) funciona bien para lectura de trabajo y para subrayar.",
+      "texto": "El futuro del trabajo es gris, de Dan Pontefract, se edita en Almuzara dentro de Executive Excellence. El volumen en tapa blanda suma 320 páginas sobre el valor inexplotado de la edad en la fuerza de trabajo. Su publicación consta con fecha 2026-08-25.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "From the office TO industry: Cómo las series anticipan el futuro del trabajo (Acción Empresarial) mira el futuro del trabajo desde las series. El futuro del trabajo es gris lo mira desde la edad en la fuerza de trabajo, como indica su subtítulo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388130229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "115caf6176bd64ce",
+  "fuente_hash": "376a4757a99f066b",
   "origen": "meta-web"
 }

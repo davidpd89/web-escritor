@@ -4,34 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que disfrutan de las reinterpretaciones de figuras religiosas y las reflexiones sobre la condición humana. Se aleja de las historias centradas en combates mágicos o enfrentamientos convencionales entre héroes y villanos, pues su protagonista cuestiona el origen del mal desde su propia experiencia.",
+      "texto": "Lucifer narra en forma de diario su recorrido siglo a siglo tras ser expulsado del Paraíso. Asier Pitillas Pascual le da una voz sarcástica y melancólica que dialoga con personajes conocidos de la humanidad.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Diario del Ángel Caído combina fantasía y reflexión filosófica mediante las anotaciones de Lucifer a lo largo de la historia humana. La perspectiva del protagonista introduce cuestiones relacionadas con la responsabilidad moral y las consecuencias de adquirir conocimiento, con una voz marcada por el sarcasmo y la melancolía.",
+      "texto": "Diario es la forma elegida para que Lucifer anote la capacidad de crear y los horrores que observa. Libertad, precio del conocimiento y origen del mal son las preguntas que plantea esa voz antigua.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 152 páginas en castellano. Su extensión permite distribuir la lectura en sesiones breves y recuperar posteriormente pasajes relacionados con las cuestiones filosóficas que plantea el protagonista.",
+      "texto": "152 páginas en tapa blanda publica Editorial Cuadranta como único formato. El diario de Lucifer se presenta así en un volumen breve.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "editorial",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blue exorcist 01 (Nuevo pvp): 1 también parte de la sangre de demonio, con Rin Okumura negándose a ir al mundo de los demonios. Aquí quien habla es Lucifer y el recorrido atraviesa siglos de humanidad en forma de diario.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467984712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f4a61be64c69b12a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

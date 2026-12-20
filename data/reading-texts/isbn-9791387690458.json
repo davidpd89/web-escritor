@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A ciegas: 51 (Noches Negras) encaja con lectores interesados en la combinación de misterio y terror. Por su orientación hacia ambos géneros, resulta menos acorde con quienes buscan una lectura tranquila o prefieren evitar situaciones inquietantes.",
+      "texto": "A ciegas: 51 (Noches Negras), de Josh Malerman, pertenece al terror y al misterio, con un título que remite a la ausencia de visión. La obra forma parte de Noches Negras y lleva el número 51 de esa colección, una referencia que permite identificarla entre sus publicaciones.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 280 páginas, la edición en tapa blanda permite distribuir la lectura en sesiones relativamente cortas. Su encuadernación flexible favorece el transporte y el uso cotidiano durante desplazamientos o periodos de descanso.",
+      "texto": "Nocturna Ediciones presenta A ciegas: 51 (Noches Negras) en tapa blanda, con 280 páginas en castellano. Esta edición lleva el ISBN 9791387690458 y tiene fecha de publicación editorial del 2026-06-29.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Días oscuros: 52 (Noches Negras) comparte con A ciegas: 51 (Noches Negras) su pertenencia a Noches Negras y el uso de imágenes relacionadas con la falta de luz. Thomas Olde Heuvelt presenta la oscuridad desde una referencia temporal, mientras que Josh Malerman la relaciona con la ausencia de visión; los títulos llevan los números 52 y 51 de la colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387690397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ac31934e25107087",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

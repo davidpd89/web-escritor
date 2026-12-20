@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles interesados en el manga romántico y las relaciones amorosas entre personajes femeninos, propias del género yuri. Su formato de narración gráfica encaja menos con quienes prefieren las historias sentimentales desarrolladas exclusivamente mediante prosa.",
+      "texto": "Donde florecen los cerezos (Manga Yuri), de Tokuwotsumo, es un manga juvenil vinculado al romance yuri. La obra pertenece a la narrativa gráfica, por lo que desarrolla su propuesta mediante el lenguaje del cómic, con el componente romántico identificado en su clasificación.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 376 páginas de manga en castellano. El soporte impreso permite apreciar la composición de las viñetas y detenerse en las expresiones de los personajes, mientras que la cubierta flexible facilita su transporte pese a la extensión del volumen.",
+      "texto": "Planeta Cómic publica Donde florecen los cerezos (Manga Yuri) en tapa blanda, con 376 páginas en castellano. El volumen de Tokuwotsumo tiene fecha de publicación del 25 de junio de 2026 y corresponde a la edición impresa recogida para este manga.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escápate conmigo nº 01/02: 1 (Manga Yuri), de Shouichi Taguchi, comparte con Donde florecen los cerezos (Manga Yuri) el formato narrativo del manga y el enfoque romántico yuri. La diferencia visible está en su presentación: Escápate conmigo nº 01/02: 1 (Manga Yuri) se identifica como una entrega numerada, mientras que el título de Tokuwotsumo utiliza la floración de los cerezos como referencia central y reúne 376 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387918958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "67cf8416dc7eccd9",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

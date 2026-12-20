@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Armando Rosselot C. firma Extinción: 47 (Las puertas de lo posible), un volumen de 106 páginas entre terror, ciencia ficción y relatos. Quien prefiera una novela larga y cerrada encontrará aquí una extensión breve y otro tipo de lectura.",
+      "texto": "Extinción: 47 (Las puertas de lo posible), de Armando Rosselot C., combina relatos, terror y ciencia ficción. El título lo identifica como el n.º 47 de Las puertas de lo posible, una referencia para lectores adultos interesados en narraciones breves de temática especulativa y en esta línea editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Eolas Ediciones lo vende en tapa blanda, con 106 páginas en castellano. Al ser breve, cabe en una mochila para trayectos cortos y se puede terminar sin dedicarle varias semanas. Quien prefiera leer en pantalla tendrá que valorar que aquí la opción es el papel.",
+      "texto": "Extinción: 47 (Las puertas de lo posible) tiene 106 páginas y encuadernación de tapa blanda. Eolas Ediciones publica este volumen de Armando Rosselot C. en castellano, con fecha editorial de marzo de 2026 y dentro de Las puertas de lo posible.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de Ciencia Ficción: 2 comparte con Extinción: 47 (Las puertas de lo posible) la combinación de relatos y temática especulativa. Howard Phillips Lovecraft presenta una recopilación identificada expresamente con la ciencia ficción, mientras que Armando Rosselot C. reúne en Extinción una propuesta clasificada también dentro del terror.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412917857"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9616a35ebdb5da7a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

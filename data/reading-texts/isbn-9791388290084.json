@@ -4,32 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un volumen corto; La madeja de ariadna, de Prudencio Tercero Nieto, consta de 92 páginas y la editorial la incluye en poesía. No encaja con quien espera una novela larga o una historia con trama narrativa tradicional.",
+      "texto": "La madeja de ariadna, de Prudencio Tercero Nieto, se sitúa en el ámbito de la poesía. Su clasificación editorial también la relaciona con la novela juvenil, de modo que reúne referencias a la escritura poética y a la literatura dirigida a lectores jóvenes.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible solo en Tapa blanda; La madeja de ariadna, de Prudencio Tercero Nieto, consta de 92 páginas en edición de Platero CoolBooks en tapa blanda publicada el 2026-09-24. El formato blando aligera el volumen para llevarlo y subrayar poemas, y al ser la única opción no hay que elegir entre dura, Kindle o audiolibro.",
+      "texto": "La madeja de ariadna se publica en un volumen de 92 páginas encuadernado en tapa blanda. Platero CoolBooks presenta esta edición en castellano de la obra de Prudencio Tercero Nieto, identificada con el ISBN 9791388290084.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
+        "formatos_disponibles",
         "editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De puño, letra y corazón comparte con La madeja de ariadna su vinculación con la expresión literaria personal. El título de Ana Montes remite a la escritura y los sentimientos, mientras que la obra de Prudencio Tercero Nieto se identifica como poesía y utiliza la imagen de una madeja asociada a ariadna.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388290657"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "959ae11991dae1bc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

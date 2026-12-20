@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea en formato de relatos que buscan una lectura de 336 páginas de Mónica Drake. No encaja con quien busca una novela juvenil o infantil, porque la edición se presenta dentro de la narrativa contemporánea.",
+      "texto": "Mónica Drake reúne La locura de amar la vida en el terreno de los relatos, con 336 páginas. Quien prefiere piezas breves frente a una sola novela larga encuentra esa estructura anunciada por su clasificación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Bunker Books sirve para leer sus 336 páginas en papel y prestarlo o guardarlo en casa. El Kindle conviene a quien prefiere llevar La locura de amar la vida en el móvil o en un lector electrónico.",
+      "texto": "336 páginas en tapa blanda o lectura en Kindle son las dos vías para La locura de amar la vida, de Mónica Drake, en Bunker Books. Al tratarse de relatos, el impreso permite hojear piezas sueltas y el Kindle mantiene esas 336 páginas en pantalla. La edición en castellano es del 25 de marzo de 2026.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animal print, de Irene Cuevas, figura entre las lecturas afines de La locura de amar la vida. Frente a ese título en inglés, Mónica Drake pone en primer plano amar la vida y su locura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410352346"
       ]
     }
   ],

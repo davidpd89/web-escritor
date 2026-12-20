@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la memoria familiar y las historias personales vinculadas a cambios sociales. Se aleja de quienes buscan una biografía de personajes célebres o una aventura de ficción.",
+      "texto": "Teresa y Jose, padres de Teresa Ferreiro, protagonizan dos vidas en paralelo contadas en novela gráfica. Sueños de juventud, incorporación al mundo laboral y una España en transición forman su recorrido.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la evolución personal, las aspiraciones juveniles, la vida profesional y las pérdidas familiares durante una etapa de transformación social en España. Teresa Ferreiro reconstruye las trayectorias de sus padres mediante sus testimonios, relacionando las experiencias domésticas con los acontecimientos de su época.",
+      "texto": "Recuerdos, sensaciones, acontecimientos sociales y tragedias íntimas se cruzan en el interrogatorio que Teresa Ferreiro hace a sus padres. El árbol genealógico aparece como lugar donde se esconden historias corrientes y únicas en sus pormenores.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 160 páginas de narrativa gráfica. Su extensión permite distribuir la lectura en varias sesiones y el soporte físico facilita volver sobre las viñetas para observar detalles o recuperar episodios familiares.",
+      "texto": "Ciento sesenta páginas en tapa blanda componen la edición de Ediciones la Cúpula de Dos personas. No se ofrecen Kindle ni audiolibro, así que las vidas paralelas de Teresa y Jose se leen en ese único volumen gráfico impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lengua materna (Sillón Orejero) también mira al pasado familiar y migratorio, con europeos que cruzaron el océano hacia Argentina a comienzos del siglo XX. La espía de Hitler. El doble juego de Larissa Swirsky: 1 (Novela gráfica) se centra en una espía, frente a Teresa y Jose en la España en transición.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387927424",
+        "isbn-9791387919528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6e43c8090260ac2a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vudú: (3318) Blixen: 60 (Libros robados), de Angélica Liddell, encaja con lectores de teatro que buscan piezas recientes de Angélica Liddell. Quien espere novela juvenil ligera encontrará 144 páginas con registro dramático.",
+      "texto": "Angélica Liddell presenta Vudú: (3318) Blixen: 60 (Libros robados) como pieza teatral de 144 páginas. Quien sigue la colección Libros robados de Ediciones la Uña Rota lo ubica por ese número 60 del título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 144 páginas, formato corto para leer en una tarde. La tapa blanda facilita llevarlo a función o ensayo.",
+      "texto": "Con 144 páginas, el número 60 de Libros robados se lee como entrega breve dentro de la colección de Ediciones la Uña Rota. Solo consta en tapa blanda, fechado el 2024-02-20 y con código 9788418782435, sin Kindle ni audiolibro que ofrezcan otra vía para Vudú: (3318) Blixen: 60 (Libros robados).",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caridad: 63 (Libros robados), de Angélica Liddell, comparte colección y autoría con Vudú: (3318) Blixen: 60 (Libros robados). La diferencia visible está en la numeración, 63 frente a 60, y en las 144 páginas de este volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788418782503"
       ]
     }
   ],

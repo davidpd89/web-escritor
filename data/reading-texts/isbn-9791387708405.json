@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Discos de vinilo se orienta hacia aficionados a la música interesados en el soporte físico de las grabaciones y su dimensión artística. Su objeto de estudio es el vinilo, frente a las preferencias de quienes buscan una novela musical o una biografía centrada en un intérprete.",
+      "texto": "Discos de vinilo responde a quienes buscan una obra centrada en el formato físico del vinilo dentro del ámbito artístico. Bendinelli Negrone Jos firma este volumen publicado el 2026-10-08 por LU Ediciones en castellano.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en tapa dura proporciona protección exterior a un volumen de 384 páginas. Es un formato físico que permite conservar la obra junto a otros libros de temática musical y destinarla tanto a consultas domésticas como a regalo.",
+      "texto": "LU Ediciones publica Discos de vinilo únicamente en Tapa dura, con 384 páginas en castellano. El registro de edición figura como Tapa dura · LU Ediciones bajo el ISBN 9791387708405.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El catálogo vincula Discos de vinilo con 99, Noir Street: 99 películas de cine negro, criminal o judicial, de Gonzalo González Laiz y con A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos), de Richard Wagner, Miguel Ángel González Barrio. Frente al cine negro de 99, Noir Street: 99 películas de cine negro, criminal o judicial, de Gonzalo González Laiz, este título se centra en el vinilo, y frente a las reflexiones musicales de A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos), de Richard Wagner, Miguel Ángel González Barrio, toma el soporte discográfico como eje.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753733",
+        "isbn-9788419969323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1a07edabf6362e42",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

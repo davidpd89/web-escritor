@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer El rugido de la máquina de Zheng Xiaoqiong en castellano en tapa blanda de 180 páginas incluida en poesía; no encaja con quien busca narrativa larga o un manual práctico.",
+      "texto": "El rugido de la máquina, de Zheng Xiaoqiong, pertenece a la poesía y sitúa una máquina y su rugido como referencias centrales. Interesa a lectores que buscan expresión poética relacionada con imágenes mecánicas y sonoras. RIL Editores publica la obra en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "idioma",
-        "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El rugido de la máquina está solo en tapa blanda, con 180 páginas de RIL Editores en castellano que caben en bolso y permiten anotar al margen. El formato ligero acompaña la lectura de poemas de Zheng Xiaoqiong en papel y facilita llevarlo a recitales o a biblioteca.",
+      "texto": "El rugido de la máquina tiene 180 páginas en tapa blanda. RIL Editores publica esta edición en castellano, fechada el 2026-09-01. El volumen de Zheng Xiaoqiong lleva el ISBN 9791388353123.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
         "idioma",
-        "categorias"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al irse la luz (POESIA), de José Manuel García Gil, comparte con El rugido de la máquina su vinculación con la poesía y el empleo de imágenes relacionadas con fenómenos físicos. El primero toma la desaparición de la luz como referencia, mientras que el segundo utiliza el sonido de una máquina. Ambos títulos permiten distinguir dos imágenes sensoriales diferentes dentro de la expresión poética.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412885439"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "465f83e5875a1f84",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

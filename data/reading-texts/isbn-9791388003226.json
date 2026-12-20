@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción y fantasía en viñetas que buscan una historia contenida en 140 páginas, como Bienvenidos a C.A.S.A. (Spanish Bombs) de Tomeu Riera. No encaja con quien quiere novela larga sin imágenes, porque la edición es cómic en tapa dura.",
+      "texto": "La combinación de ciencia ficción y fantasía en formato de cómic define Bienvenidos a C.A.S.A. (Spanish Bombs), de Tomeu Riera. La obra pertenece a la narrativa gráfica y también aparece vinculada a la narrativa contemporánea, por lo que su clasificación reúne elementos especulativos y una presentación visual.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 140 páginas que protegen mejor el dibujo y sirven para regalo y estantería. Al no figurar en tapa blanda ni en digital entre los formatos disponibles, la edición de Cartem Cómics en tapa dura es la referencia.",
+      "texto": "Bienvenidos a C.A.S.A. (Spanish Bombs) se publica en tapa dura, con 140 páginas. Cartem Cómics edita este volumen de Tomeu Riera en castellano, con fecha del 17 de septiembre de 2026 e ISBN 9791388003226.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "formato_edicion"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Saga nº 01: 1 (Ciencia ficción), de Brian K. Vaughan y Fiona Staples, comparte con Bienvenidos a C.A.S.A. (Spanish Bombs) la ciencia ficción desarrollada mediante narrativa gráfica. Saga nº 01: 1 (Ciencia ficción) lleva una numeración explícita de entrega, mientras que la obra de Tomeu Riera incorpora también la fantasía y se identifica con Spanish Bombs.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788468478876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0ae3cb1f878713fa",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

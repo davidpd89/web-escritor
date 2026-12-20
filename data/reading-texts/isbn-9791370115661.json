@@ -1,30 +1,51 @@
 {
   "id": "isbn-9791370115661",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita el Estatuto Básico del Empleado Público con concordancias e índice analítico. Sus 72 páginas no encajan con quien busca un comentario extenso o una obra de estudio general.",
+      "texto": "Empleado Público es el ámbito de la Ley del Estatuto Básico del Empleado Público en esta edición de Colex. Sus 72 páginas recogen ese estatuto con concordancias y modificaciones resaltadas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Concordancias, modificaciones resaltadas e índice analítico acompañan al texto de la Ley del Estatuto Básico del Empleado Público. Esa organización permite localizar preceptos dentro de las 72 páginas del volumen.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Colex consta solo en tapa blanda, ligera por sus 72 páginas en castellano para llevar el Estatuto Básico del Empleado Público a clase o al trabajo. En papel se localizan apartados con el índice analítico, se siguen las concordancias y se anota al margen junto a las modificaciones resaltadas. Su brevedad lo hace manejable en una carpeta, sin versión Kindle entre los formatos disponibles.",
+      "texto": "Ley del Estatuto Básico del Empleado Público, de S.L. Editorial Colex, está fechada el 2025-01-01 y tiene ISBN 9791370115661. Sus 72 páginas en tapa blanda y en castellano recogen el estatuto con índice analítico, en un volumen breve de texto legal basico. No figura versión en espiral entre los formatos de esta ley.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "isbn13",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estatuto del Trabajo Autónomo y Legislación complementaria: Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico) comparte estructura y colección. La Ley del Estatuto Básico del Empleado Público se diferencia porque regula al empleado público, no al trabajo autónomo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370115685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fe587f3cf6a45e9",
+  "fuente_hash": "58fd1e91507450da",
   "origen": "meta-web"
 }

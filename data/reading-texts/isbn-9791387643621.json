@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en biografías y memorias centradas en Rocío Dúrcal. Sus 388 páginas piden una lectura continuada, por lo que no encaja con quien busque una novela o un texto breve.",
+      "texto": "José Aguilar centra Rocío Dúrcal. Una vida dorada en Rocío Dúrcal, con el calificativo dorada aplicado a su vida en el propio título. Son 388 páginas de Eride Ediciones, una extensión que permite seguir esa trayectoria con detalle y no como apunte breve. La fecha de publicación indicada es el 20 de marzo de 2026.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para leer en casa o llevar en un bolso. Con 388 páginas, conviene apoyarlo al leer durante ratos largos para no forzar el lomo.",
+      "texto": "Eride Ediciones ofrece Rocío Dúrcal. Una vida dorada solo en tapa blanda. Son 388 páginas en ese formato, sin edición en tapa dura, Kindle o audiolibro entre las opciones registradas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ernestina González, un pulso antifranquista: 58 (España en Armas) también reconstruye una vida, aunque vinculada al pulso antifranquista que anuncia su título. Rocío Dúrcal. Una vida dorada, de José Aguilar, se concentra en cambio en Rocío Dúrcal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419877741"
       ]
     }
   ],

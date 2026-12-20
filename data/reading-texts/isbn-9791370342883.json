@@ -4,35 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para aficionados y profesionales que buscan minerales desde plomo, hierro, zinc o cobre hasta litio, wolframio, niobio y tántalo. No encaja con quien quiere solo nociones breves, porque la obra describe más de 700 especies en 544 páginas.",
+      "texto": "Aficionados y profesionales interesados en la clasificación sistemática de minerales hallan en Gran enciclopedia de los minerales una obra de consulta amplia. Borja Sainz de Baranda reúne descripciones de más de 700 especies minerales repartidas en 25 clases, junto con 1300 fotografías originales.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda más de 700 especies minerales distribuidas en 25 clases, con origen, modo de formación, asociaciones y lugares. Lo hace desde guía de referencia con 1300 fotografías originales, publicada en tapa dura por Susaeta Ediciones.",
+      "texto": "El repertorio detalla el origen, la formación, las asociaciones y los yacimientos de cada especie, incluyendo materias primas como el litio, el wolframio, el coltán o las tierras raras. Sigue criterios mineralógicos actuales y prioriza el catálogo visual y taxonómico.",
       "evidencias": [
-        "sinopsis_editorial",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 544 páginas y sus 1300 fotografías aguantan consulta frecuente y se ven a buen tamaño. Es el único formato disponible y sostiene el uso como obra de referencia visual de Borja Sainz de Baranda.",
+      "texto": "Susaeta Ediciones edita Gran enciclopedia de los minerales en tapa dura con 544 páginas en castellano. Es el único formato disponible en el catálogo, pensado para soportar el peso de sus 1300 fotografías.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial",
-        "autores"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El libro de los pájaros: Una guía de campo para los amantes de la belleza, de Robert Macfarlane, el volumen de Borja Sainz de Baranda organiza más de 700 especies minerales en 25 clases con un tono enciclopédico. Con Enciclopedia del océano, de Camilla de la Bédoyère, comparte el peso del soporte fotográfico, aunque aquí el eje es la mineralogía y no el medio marino.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388324253",
+        "isbn-9788410553903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b8f623aafb784767",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

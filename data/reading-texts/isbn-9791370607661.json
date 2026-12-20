@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Molt, de Dukhas, encaja con quien lee poesía en castellano y busca un libro breve para leer despacio. Sus 136 páginas lo hacen manejable para retomar entre lecturas más largas. Quien no suele leer poesía encontrará poco asidero narrativo en un poemario.",
+      "texto": "Molt, de Dukhas, reúne poesía en un volumen breve de 136 páginas. Grupo Editorial Círculo Rojo lo publica en castellano para lectores de poemarios contemporáneos sin una trama narrativa.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 136 páginas en el bolso o la mochila. Se lee bien en papel y se presta a la relectura en sesiones cortas. También funciona como regalo sencillo para alguien que ya lee poesía.",
+      "texto": "Grupo Editorial Círculo Rojo SL edita Molt únicamente en tapa blanda. Son 136 páginas en castellano, sin versión en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "edicion",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Plétora de Cicatrices, de Will, comparte con Molt el formato de poemario breve firmado con un nombre único. Lo que aprendí del vuelo, de María Jesús Bravo Pino, también es poesía, pero su título apunta al vuelo frente a la palabra Molt como eje.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370604967",
+        "isbn-9791370671389"
       ]
     }
   ],

@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788428374033",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Administraciones Públicas y Unión Europea son el objeto de Marco organizativo y normativo de las Administraciones Públicas y de la Unión Europea (Administración y Gestión). Con 218 páginas, sirve a quien estudia ese marco y no a quien busca divulgación general.",
+      "texto": "Administraciones Públicas y Unión Europea son los dos marcos que ordena Carlos Gil de Gómez Pérez-Aradros en Administración y Gestión. El enfoque es organizativo y normativo, según el propio título.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Carlos Gil de Gómez Pérez-Aradros firma Marco organizativo y normativo de las Administraciones Públicas y de la Unión Europea (Administración y Gestión) en tapa blanda de Ediciones Paraninfo, con 218 páginas. Como manual de Administración y Gestión, se presta a subrayar, poner pestañas y consultar por apartados. Su paginación media lo hace llevable a clase sin el peso de un tomo rígido.",
+      "texto": "Marco organizativo y normativo de las Administraciones Públicas y de la Unión Europea (Administración y Gestión) suma 218 páginas en castellano en tapa blanda de Ediciones Paraninfo. No constan Kindle, tapa dura ni audiolibro entre los formatos disponibles. El ISBN es 9788428374033 y la fecha editorial, el 16 de febrero de 2026.",
       "evidencias": [
-        "autores",
         "titulo",
-        "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Módulo 10. Legislación aeronáutica comparte el carácter normativo y formativo. Cambia el sector regulado: legislación aeronáutica frente a Administraciones Públicas y Unión Europea.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428366397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c9a1fc520be1ff65",
+  "fuente_hash": "b0d0603f9b0fd50c",
   "origen": "meta-web"
 }

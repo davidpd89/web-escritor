@@ -1,32 +1,43 @@
 {
   "id": "isbn-9788422023104",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque una guía de primer anuncio firmada por San Agustin en 160 páginas. No encaja con quien quiera narrativa, memorias personales o una lectura sin marco religioso.",
+      "texto": "San Agustin presenta De catechizandis rudibus. Guía para un Primer Anuncio: 20 (BAC SELECCIONES) como guía para un Primer Anuncio. Biblioteca Autores Cristianos lo incluye en religión y espiritualidad, dentro de BAC SELECCIONES.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para De catechizandis rudibus. Guía para un Primer Anuncio: 20 (BAC SELECCIONES), de San Agustin, con 160 páginas de Biblioteca Autores Cristianos en castellano. Es un volumen breve para estudiar en papel, subrayar la guía, poner separadores y volver a pasajes concretos sin cargar un tomo grueso en una mochila de trabajo o de estudio. Al no constar Kindle ni audiolibro entre los formatos disponibles, la búsqueda en pantalla y la escucha no son opciones en esta edición, y la consulta dependerá de llevar el ejemplar encima.",
+      "texto": "160 páginas en tapa blanda forman la edición de Biblioteca Autores Cristianos en castellano. De catechizandis rudibus. Guía para un Primer Anuncio: 20 (BAC SELECCIONES) figura solo en ese formato.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Confesiones, de San Agustin, comparte autor con De catechizandis rudibus. Guía para un Primer Anuncio: 20 (BAC SELECCIONES). La diferencia se lee en los títulos: Confesiones frente a una guía para un Primer Anuncio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399300925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43845edb63fb8aa2",
+  "fuente_hash": "68e4833a43798260",
   "origen": "meta-web"
 }

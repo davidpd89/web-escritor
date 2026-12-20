@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores que disfrutan del terror en forma de relatos y buscan historias capaces de provocar inquietud. Encaja menos con quienes prefieren una novela de argumento continuo o lecturas alejadas de las atmósferas perturbadoras.",
+      "texto": "Las historias inquietantes constituyen el contenido anunciado de ¡Y he aquí que era un sueño!: Historias inquietantes. Rhoda Broughton firma una obra vinculada al terror y al relato breve, cuyo título introduce además el sueño como elemento de incertidumbre narrativa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 234 páginas y permite alternar la lectura de los relatos con otras obras. Kindle ofrece la posibilidad de leerlos en dispositivos electrónicos, ajustar el tamaño de letra y retomar la lectura en diferentes momentos del día.",
+      "texto": "¡Y he aquí que era un sueño!: Historias inquietantes puede adquirirse en tapa blanda o Kindle. El volumen impreso de Editorial Huso tiene 234 páginas y está publicado en castellano; Kindle es la alternativa digital para leer los relatos de Rhoda Broughton.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "idioma",
+        "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de Terror / Horror Stories comparte con las historias de Rhoda Broughton el formato de relatos de terror. H. P. Lovecraft presenta el género directamente en el título, mientras que la obra de Rhoda Broughton relaciona el miedo con los sueños y las situaciones inquietantes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073878524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8a84373fb850a2e3",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

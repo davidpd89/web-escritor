@@ -1,28 +1,52 @@
 {
   "id": "isbn-9781021224620",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la espiritualidad cristiana a través de la correspondencia religiosa y las reflexiones sobre la conducta moral. Queda fuera de las preferencias de quienes buscan una novela de aventuras o ejercicios prácticos de desarrollo personal.",
+      "texto": "Cartas de S. Francisco Xavier, Apostol De Las Indias, atraen a quien lee su fervoroso espiritu en sus clausulas a lo largo de 412 páginas. Francisco Javier (Santo) figura como autor en Religión y espiritualidad. El interés está en la correspondencia, no en una biografía narrada por otro.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 412 páginas en castellano. La estructura epistolar permite distribuir la lectura en sesiones dedicadas a distintas cartas y utilizar el ejemplar físico para realizar anotaciones sobre las reflexiones religiosas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Virtud y un implacable odio de los vicios respiran en las clausulas de S. Francisco Xavier, Apostol De Las Indias. Las cartas ofrecen un vivo retrato de su fervoroso espiritu, en palabras del título. Francisco Javier (Santo) es el autor atribuido.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "412 páginas en tapa blanda publica Legare Street Press para las Cartas De S. Francisco Xavier, ISBN 9781021224620, el 2023-07-18. Es el único formato disponible en castellano. No hay Kindle ni audiolibro.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas De Federico Ozanam: 23 Abril 1813 - 8 Setiembre 1853... también reúne cartas, pero de Federico Ozanam y con fechas 1813 y 1853 en el título. Aquí las cartas son de S. Francisco Xavier, Apostol De Las Indias.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021292094"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7684537c951dfc30",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0c009cf7be1eeeee",
+  "origen": "meta-web"
 }

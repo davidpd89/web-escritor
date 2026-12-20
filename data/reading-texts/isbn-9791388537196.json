@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a lectores infantiles atraídos por relatos breves de aventura; el título lo identifica como el n.º 0 de La mirada de Daniel. No encaja con quien busque una historia larga de madurez ni un manual especializado.",
+      "texto": "Renée protagoniza El viaje de Renée: 0 (La mirada de Daniel), de Renata Hernández Garza, dentro de La mirada de Daniel. Babidi-bú lo incluye en infantil y aventuras, con el viaje de Renée como eje nombrado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El viaje de Renée: 0 (La mirada de Daniel) se ofrece únicamente en tapa dura con 36 páginas bajo el sello Babidi-bú. Ese formato resiste bien el uso repetido y el regalo físico, pero no permite lectura en el móvil ni escucha.",
+      "texto": "Renata Hernández Garza aparece en Babidi-bú con un álbum de 36 páginas en tapa dura. La edición en castellano de La mirada de Daniel lleva el ISBN 9791388537196 y fecha de 14 de diciembre de 2026.",
       "evidencias": [
-        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los protectores del bosque de Sofía: 0 (La mirada de Daniel) comparte colección La mirada de Daniel, pero su título sitúa a Sofía y un bosque. El viaje de Renée: 0 (La mirada de Daniel) pone el desplazamiento de Renée en primer plano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388537325"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4fdc42b8a53fde00",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

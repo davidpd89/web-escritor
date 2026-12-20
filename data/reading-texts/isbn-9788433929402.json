@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía de Ignacio Vleming en sesiones cortas y busca un volumen de 80 páginas para abrir por cualquier parte. La edición de La Bella Varsovia se presenta solo como poesía, sin trama seguida. No encaja con quien quiera una novela, personajes continuos o un libro extenso para varias semanas.",
+      "texto": "Rincones de ambigua geometría, de Ignacio Vleming, ocupa 80 páginas en La Bella Varsovia y se clasifica como poesía. El título junta espacios, rincones, con una geometría calificada de ambigua. Su publicación recogida es el 2025-05-28, en castellano.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "categorias",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de La Bella Varsovia reúne 80 páginas de poesía de Ignacio Vleming en un ejemplar ligero para llevar, hojear y marcar un poema concreto. En Kindle, ese mismo volumen se lee en el móvil, se guarda junto a otros títulos y sirve para abrir un poema suelto fuera de casa. Para anotar a mano o regalar, papel; para llevarlo siempre encima sin ocupar bolso, pantalla.",
+      "texto": "Dos vías quedan abiertas para Rincones de ambigua geometría: tapa blanda de 80 páginas o Kindle. La Bella Varsovia fecha la presentación el 2025-05-28. El papel conserva la paginación de 80 páginas; el Kindle es la alternativa recogida sin audiolibro.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "autores",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amarilla, de Marta Sanz, reduce el título a un color frente a los rincones geométricos de Rincones de ambigua geometría. De las cosas pálidas, de Alberto Santamaría, comparte la atención a lo visual, pero la desplaza a las cosas pálidas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433947727",
+        "isbn-9788433947116"
       ]
     }
   ],

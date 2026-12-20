@@ -4,35 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen a Ramón González Sánchez y quieren entender la era de la IA generativa que plantea Inteligencia artificial: ¿Más listos o más tontos?: Comprender y aprovechar la era de la IA generativa. No encaja con quien busque un manual de programación o prompts listos. Pide interés por el impacto y el uso, no por el código.",
+      "texto": "Ramón González Sánchez plantea una pregunta directa sobre el impacto cognitivo de la IA generativa en el trabajo y el aprendizaje. Sirve a quienes buscan una panorámica divulgativa antes de profundizar en documentación técnica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la inteligencia artificial generativa desde la pregunta de si nos hace más listos o más tontos, con voluntad de comprender y aprovechar su era. El encuadre editorial es ciencia y el registro de divulgación científica.",
+      "texto": "Inteligencia artificial: ¿Más listos o más tontos?: Comprender y aprovechar la era de la IA generativa centra su debate en cómo usar estos sistemas sin perder criterio. El enfoque es de divulgación científica aplicada a la práctica cotidiana.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 383 páginas, Inteligencia artificial: ¿Más listos o más tontos?: Comprender y aprovechar la era de la IA generativa se deja anotar y releer por capítulos. Al estar solo en ese formato entre los formatos disponibles, es la opción para estudio tranquilo.",
+      "texto": "Ediciones Díaz de Santos publica este título en tapa blanda con 383 páginas en castellano. No constan alternativas digitales ni en rústica distinta dentro de los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia artificial generativa (QUE SABEMOS DE?), de Lara Lloret Iglesias: Inteligencia artificial generativa (QUE SABEMOS DE?), de Lara Lloret Iglesias. coincide en el foco en la IA generativa, con un formato de síntesis breve. PASADO SINTÉTICO: El desafío de la inteligencia artificial a la historia y la memoria (Obras singulares), de Alberto Venegas Ramos: PASADO SINTÉTICO: El desafío de la inteligencia artificial a la historia y la memoria (Obras singulares), de Alberto Venegas Ramos. desplaza el eje hacia la memoria y la historiografía.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410677593",
+        "isbn-9788419892775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a0e81957878e109c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

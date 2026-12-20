@@ -1,30 +1,49 @@
 {
   "id": "isbn-9788413204512",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este Senderos de luz y sombra: 21 (LicenciadoVidriera) de Luis Nieto encaja con quien busca arte y diseño publicado por Ediciones Universidad de Valladolid. No es para quien quiere novela o busca relato con trama y personajes.",
+      "texto": "Quienes siguen el catálogo universitario de Arte y diseño hallan en Senderos de luz y sombra: 21 (LicenciadoVidriera) una entrega de 194 páginas. Luis Nieto firma este volumen publicado por Ediciones Universidad de Valladolid.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda y tiene 194 páginas, formato habitual para consulta y para subrayar. La edición de Ediciones Universidad de Valladolid en tapa blanda facilita tenerlo a mano en mesa de trabajo.",
+      "texto": "Con 194 páginas en tapa blanda, Senderos de luz y sombra: 21 (LicenciadoVidriera) se edita en castellano por Ediciones Universidad de Valladolid sin alternativa digital ni audiolibro en el catálogo. El registro bajo ISBN 9788413204512 conserva la encuadernación indicada como Tapa blanda · Ediciones Universidad de Valladolid y fecha 2026-11-15. Quien busque esta entrega de Luis Nieto debe optar por el ejemplar físico en esa tirada.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "formato_edicion",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cartografías de la educación artística, vinculada a la enseñanza del arte, Senderos de luz y sombra: 21 (LicenciadoVidriera) figura como entrega numerada dentro de su propia serie. Con Ilustradoras científicas en la sombra: \"dibujantas\" en la Universidad Central: 8 (Hemisferios de Igualdad) comparte el interés por el patrimonio visual, sin coincidir en el enfoque institucional.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466940313",
+        "isbn-9789563573374"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e5b7ec47ec3a921",
-  "origen": "meta-web"
+  "fuente_hash": "4c37a5bf12210f6c",
+  "origen": "gemini-web"
 }

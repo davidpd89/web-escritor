@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que aceptan una novela larga de Kirsy Aebischer, con Marina y el cielo de ámsterdam en el título. Sus 430 páginas piden varias sesiones y gusto por historias desarrolladas con calma. No encaja con quien busque un texto breve, lectura infantil o una trama cerrada en pocas páginas.",
+      "texto": "Marina y el cielo de ámsterdam dan título a la novela de Kirsy Aebischer, incluida por la editorial en ciencia ficción. Quien busca ese registro con una protagonista nombrada en el título tiene aquí 430 páginas.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Grupo Editorial Círculo Rojo SL, con 430 páginas en castellano. En papel permite marcar, doblar esquinas y releer, pero el volumen resulta grueso para llevar a diario. No consta formato digital entre los disponibles para aligerar la lectura fuera de casa.",
+      "texto": "Marina bajo el cielo de ámsterdam, de Kirsy Aebischer, consta en tapa blanda. Grupo Editorial Círculo Rojo publica 430 páginas en castellano, una extensión larga frente a otros títulos del lote. No aparece Kindle para seguir a Marina en otro soporte.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "edicion",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Rosa manchada, de Yuliani Valentina Gómez Cuero, comparte un título centrado en una imagen o nombre propio. Marina bajo el cielo de ámsterdam se diferencia por situar a Marina bajo un cielo concreto, el de ámsterdam.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370674632"
       ]
     }
   ],

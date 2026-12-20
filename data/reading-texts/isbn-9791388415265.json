@@ -4,32 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic fantástico interesados en mundos donde la magia está prohibida y los enfrentamientos tienen consecuencias sobrenaturales. El peligro que amenaza al protagonista lo distancia de las historias de fantasía centradas en la convivencia cotidiana o el humor.",
+      "texto": "Odel Dragulson, cazador de hombres en una ciudad donde la magia está prohibida, sostiene el atractivo de este cómic de José A. Fideu. Sus 80 páginas en formato breve resultan accesibles para lectores de fantasía urbana oscura y narración secuencial.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es un cómic de fantasía oscura que combina una persecución urbana con un conflicto sobrenatural. Odel Dragulson debe enfrentarse a un adversario vinculado con las sombras dentro de una sociedad que prohíbe la magia, con su propia alma en juego.",
+      "texto": "Un enfrentamiento contra un cazador de sombras en las calles de Umbrania Nova, arriesgando el alma, estructura el relato de UMBRA NOVA: El ladrón de sombras. Serendipia Editorial edita este título en castellano dentro de fantasía y cómic y novela gráfica.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 80 páginas de narrativa gráfica. Su encuadernación rígida protege el volumen durante las consultas y relecturas, mientras que su extensión permite abordar la obra en sesiones más breves que las de una novela larga.",
+      "texto": "Tapa dura es la única opción registrada en el catálogo para UMBRA NOVA: El ladrón de sombras, de José A. Fideu. Serendipia Editorial fija su publicación en 2026-11-05 con 80 páginas en castellano (ISBN 9791388415265), sin alternativa en tapa blanda ni edición digital en este listado. Quien busque esta entrega de fantasía y cómic y novela gráfica debe contar con ese volumen encuadernado de extensión breve.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Kiyoshi, el exorcista 4 (Shônen), de Shoichi Usui, este título comparte el enfrentamiento sobrenatural pero se concentra en un único cazador en Umbrania Nova. Con Roger rojas y el secreto del orbe oscuro, de Jesús del Viso, Salva del Viso, coincide en el motivo mágico, aunque evita el tono de caza de sombras en una urbe con magia prohibida.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387962678",
+        "isbn-9791387661793"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b4243f740b67255c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

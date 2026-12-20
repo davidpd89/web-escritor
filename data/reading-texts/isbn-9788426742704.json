@@ -1,26 +1,40 @@
 {
   "id": "isbn-9788426742704",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a responsables tecnológicos, directivos, consultores y profesionales que necesitan incorporar inteligencia artificial a la gestión del conocimiento empresarial. Encaja menos con quienes buscan una introducción al uso recreativo de estas herramientas o una reflexión exclusivamente teórica.",
+      "texto": "Directivos, responsables de tecnología y equipos de operaciones que pierden conocimiento interno tienen aquí una guía sobre bibliotecas documentales, metadatos y retrieval. Iván Rodríguez la orienta a asistentes conversacionales y agentes empresariales con datos de la organización.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 378 páginas y permite utilizar el manual como material de consulta profesional. El soporte físico facilita marcar apartados y volver a los contenidos sobre documentación, metadatos y diseño de asistentes durante su aplicación práctica.",
+      "texto": "378 páginas en tapa blanda componen Asistentes y agentes empresariales con IA en Marcombo. No constan Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dirección de proyectos: Integrando modelos ágiles e inteligencia artificial (Libros profesionales de empresa) aplica la IA a dirigir proyectos con modelos ágiles. Asistentes y agentes empresariales con IA se centra en recuperar conocimiento corporativo disperso y preservar conocimiento institucional.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411922364"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "249145ff7b4250d1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f7d13072f7540612",
+  "origen": "meta-web"
 }

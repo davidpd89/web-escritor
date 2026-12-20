@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores pequeños que disfrutan de los cuentos de Navidad con un elfo travieso como protagonista. La editorial lo sitúa en infantil, así que no encaja con quien busque una novela larga o una lectura autónoma extensa.",
+      "texto": "Un elfo muy travieso busca familia en esta historia de Navidad de Martina Caterino. Sus 48 páginas y la colección Cuentos que cuentan lo orientan a lectura infantil navideña.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 48 páginas resisten bien la lectura compartida y el uso repetido en Navidad. Es un formato pensado para leer en casa y conservar, no para llevar una lectura larga en el móvil.",
+      "texto": "Penguin Kids publica Elfo muy travieso busca familia: Una historia de Navidad protagonizada por un elfo muy travieso (Cuentos que cuentan) en tapa dura. Son 48 páginas en castellano, sin edición en Kindle registrada.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Billy, el monstruo comecalcetines / Billy, the Sock-Eating Monster, de Arely Oliva, también pone a una criatura fantástica en el centro para niños. Aquí el protagonista es un elfo y el marco es la Navidad, no un monstruo comecalcetines.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073865128"
       ]
     }
   ],

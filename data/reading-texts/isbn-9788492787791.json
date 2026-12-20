@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788492787791",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el pensamiento eclesial y la figura de Guillermo Rovirosa. No es la lectura más indicada para quien busca una obra de ficción o un tratado extenso de historia general. El texto procede de Comisión Permanente HOAC y figura como el número 15.",
+      "texto": "Guillermo Rovirosa y su visión de una Iglesia sinodal ocupan este cuaderno de Comisión Permanente HOAC. Interesa a quien sigue debates eclesiales sobre sinodalidad, con un enfoque ligado a Guillermo Rovirosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Su edición grapada de 43 páginas funciona como cuaderno breve y fácil de llevar para estudio puntual o reunión. Al contar solo con tapa blanda en el catálogo, no ofrece opción en tapa dura para estantería ni formato de audio.",
+      "texto": "Ediciones Hoac lo grapa en 43 páginas, recogido como tapa blanda entre los formatos disponibles. La Iglesia sinodal que vislumbró Guillermo Rovirosa: 15 es, por extensión, un cuaderno breve.",
       "evidencias": [
-        "edicion",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las mujeres en la misión apostólica de san Pablo: Ministerios de una Iglesia sinodal (Mujeres bíblicas) comparte la Iglesia sinodal, pero desde las mujeres y san Pablo. La Iglesia sinodal que vislumbró Guillermo Rovirosa: 15, en cambio, parte de la visión de Guillermo Rovirosa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788428576048"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb943bc0342de36a",
-  "origen": "gemini-web"
+  "fuente_hash": "0f30a0aa8065ad85",
+  "origen": "meta-web"
 }

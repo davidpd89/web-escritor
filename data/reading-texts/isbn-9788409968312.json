@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensada para quienes buscan romance en una novela extensa en castellano, firmada por Sra Almudena Cienfuegos. No encaja con lectores que rehúyan las historias sentimentales o prefieran obras técnicas o de divulgación. Llegó a las librerías el 16 de diciembre de 2026 con 454 páginas.",
+      "texto": "Sevilla y Nueva York se reparten el título ¿Tú a Sevilla y yo a Nueva York?, romance de Sra Almudena Cienfuegos. Sus 454 páginas desarrollan esa distancia entre ambas ciudades.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda, ofrece un manejo equilibrado para sus 454 páginas en sesiones largas de lectura. Carece de tapa dura para regalo reforzado, así como de Kindle o audiolibro para leer en el móvil o escuchar.",
+      "texto": "454 páginas en tapa blanda componen ¿Tú a Sevilla y yo a Nueva York?, de Sra Almudena Cienfuegos. Almudena Pérez Gómez lo publica en castellano el 2026-12-16 como único formato disponible. No consta tapa dura entre las opciones.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas con sabor Vainilla (Dulce Invierno), de Irene DLF, pone las cartas en primer plano frente al reparto Sevilla y Nueva York. Branding para un corazón traslada el corazón al terreno del branding.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789560967381",
+        "isbn-9788409955794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b309403c57869977",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

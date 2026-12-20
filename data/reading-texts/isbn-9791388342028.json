@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta apropiado para lectores que buscan historia y clásicos narrados en formato gráfico. No encaja con quien prefiera prosa tradicional o manuales técnicos, ya que su extensión es de 232 páginas en edición de Editorial Ledoria.",
+      "texto": "Dirigido a quienes buscan una historieta que cruce la memoria histórica con el lenguaje del cómic. Santiago SASTRE ARIZA publica La hormiga y el socorrista en Editorial Ledoria con 232 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
         "editorial",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la única edición disponible para La hormiga y el socorrista, firmada por Santiago SASTRE ARIZA y editada por Editorial Ledoria. Sus 232 páginas en castellano permiten revisar viñetas con soltura en mano o llevarlas en mochila sin el volumen de una cubierta rígida. Al no contar con versión digital ni audiolibro en el catálogo, conviene para quien prefiere el papel en desplazamientos diarios.",
+      "texto": "Editorial Ledoria edita este cómic de 232 páginas en castellano (ISBN 9791388342028) exclusivamente en tapa blanda. Su publicación editorial figura el 23 de noviembre de 2026 y no dispone de tapa dura, Kindle ni audiolibro. Quien quiera leerlo en el catálogo contará únicamente con esa edición impresa.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
-        "autores",
+        "edicion",
         "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Gorazde (Novela gráfica), La hormiga y el socorrista mantiene la relación entre viñeta y crónica histórica, aunque con otro recorrido autoral. Con Insurrección (MEMORIA GRAFICA) comparte el trabajo sobre memoria en formato gráfico, sin coincidir en el planteamiento del mismo autor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410492783",
+        "isbn-9788412835694"
       ]
     }
   ],

@@ -1,27 +1,34 @@
 {
   "id": "isbn-9791370275433",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue una formación identificada como ADG_C_004_5B y necesita estudiar las administraciones públicas en una unidad concreta, la ADG_A_0647_01. No encaja con quien busca un ensayo político general, porque sus 106 páginas responden a ese programa de estudio.",
+      "texto": "ADG_A_0647_01. Estudio y análisis de las administraciones públicas. ADG_C_004_5B, firmado por Rebeca García Haro, sirve a quien necesita un repaso breve del aparato administrativo. Con 106 páginas editadas por IC Editorial el 4 de diciembre de 2026, encaja con perfiles que estudian la relación entre economía y sector público. Queda más lejos de quien busque un tratado extenso de teoría política.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de IC Editorial. Sus 106 páginas forman un cuaderno breve de estudio, fácil de transportar y de repasar por apartados, sin versión en Kindle ni en audiolibro entre los formatos disponibles.",
+      "texto": "IC Editorial reúne ADG_A_0647_01. Estudio y análisis de las administraciones públicas. ADG_C_004_5B en una edición de tapa blanda de 106 páginas. Está en castellano, identificada con el ISBN 9791370275433. No constan otras modalidades.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su comparación más directa es ADG_A_0647_02. Actualización jurídica de la empresa. ADG_C_004_5B, de la misma autora, Rebeca García Haro, y dentro del mismo código formativo. Cambia el contenido: administraciones públicas en un caso y actualización jurídica de la empresa en el otro.",
+      "texto": "Junto a ADG_A_0647_02. Actualización jurídica de la empresa. ADG_C_004_5B, de Rebeca García Haro, mantiene el mismo código de referencia y la misma autora. Ambos se articulan como módulos formativos breves. Difieren en el foco operativo: este analiza las administraciones públicas, y el otro se concentra en la actualización jurídica empresarial.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1f86e593d0e6105",
-  "origen": "meta-web"
+  "fuente_hash": "a547384425d9a36d",
+  "origen": "gemini-web"
 }

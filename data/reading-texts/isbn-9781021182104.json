@@ -1,29 +1,42 @@
 {
   "id": "isbn-9781021182104",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia arquitectura o le interesa el pensamiento clásico sobre el arte de construir. Quien busque un manual de dibujo actual, normativa vigente o proyectos contemporáneos no encontrará ese enfoque en este tratado de Leon Battista Alberti.",
+      "texto": "Diez libros de arquitectura firma Leon Battista Alberti en Los Diez Libros De Arquitectura. Interesa a quien busca ese tratado concreto, organizado en diez libros y no en un método de grabado o de guitarra. Las 204 páginas reúnen esa estructura en un solo volumen en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 204 páginas permiten una lectura seguida y la consulta por libros, sin el peso de una edición de gran formato.",
+      "texto": "204 páginas en tapa blanda publica Legare Street Press en castellano. Es el único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Instrucción Para Grabar En Cobre Y Perfercìonar En El Grabade A Buril: Al Aguafuerte Y Al Humao ... trata grabado en cobre, no arquitectura. Alberti ordena su materia en diez libros de arquitectura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021288042"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "873705f0cf763a05",
+  "fuente_hash": "e81f833b54b58efd",
   "origen": "meta-web"
 }

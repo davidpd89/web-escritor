@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la narrativa breve que explora la memoria, las casualidades y el destino. Se aleja de lo que busca quien prefiere seguir una única historia a lo largo de una novela extensa.",
+      "texto": "La memoria, el azar y el destino son los temas que articulan El coleccionista de posibilidades: Relatos de memoria, azar y destino. Sr Carlos Buhigas Schubert presenta una obra de narrativa breve centrada en esas cuestiones, con una estructura identificada expresamente como relatos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 140 páginas en un volumen de extensión reducida. Su estructura de relatos permite repartir la lectura en sesiones independientes y retomarla entre otras ocupaciones.",
+      "texto": "El coleccionista de posibilidades: Relatos de memoria, azar y destino se publica en tapa blanda, con 140 páginas en castellano. La edición de Carlos Buhigas Schubert lleva el ISBN 9788409948093 y está fechada el 2026-11-24.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "43 Relatos cortos e incomodos comparte con El coleccionista de posibilidades: Relatos de memoria, azar y destino la estructura de narrativa breve. Gerardo Cosp Oliva identifica expresamente una colección de 43 textos caracterizados como incómodos, mientras Sr Carlos Buhigas Schubert organiza su propuesta alrededor de la memoria, el azar y el destino.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388391033"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dc182ae84dad9a93",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca en Visiones desde mi ventana, de Eliseo Vives Roig, un relato de memoria personal contado en primera persona. Puede no encajar con quien espera una novela de ficción, porque el libro se presenta desde biografías y memorias.",
+      "texto": "Visiones desde mi ventana reúne la mirada personal de Eliseo Vives Roig en clave de biografías y memorias. Sus 346 páginas dan espacio a un recorrido vital contado desde esa ventana del título, sin reducirlo a una nota breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 346 páginas de L'eixam Edicions. Ese volumen en papel sostiene bien una lectura larga y un subrayado cómodo, sin alternativa en Kindle o audiolibro que comparar.",
+      "texto": "346 páginas componen el volumen de L'eixam Edicions en tapa blanda. Es el único formato recogido para Visiones desde mi ventana, así que la elección queda fijada en ese impreso en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andrea. Memorias con nombre de mujer también pone una vida en el centro, como Visiones desde mi ventana. La diferencia está en el foco: Maria Rosa Pérez Pérez nombra a Andrea en el título, mientras Eliseo Vives Roig parte de su propia ventana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388580529"
       ]
     }
   ],

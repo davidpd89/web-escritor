@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la poesía contemporánea y los libros de extensión reducida. Sus 82 páginas encajan con quienes prefieren una lectura literaria breve antes que una novela extensa centrada en el desarrollo argumental.",
+      "texto": "Poesía y narrativa contemporánea clasifican Enero en Ucrania de Juan A. Jiménez. Editorial Letra Minúscula lo publica en castellano el 2026-08-27, con Ucrania y enero como coordenadas del título. Sus 82 páginas lo dejan en un libro breve frente a una novela extensa.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 82 páginas que permite marcar versos y volver a determinados pasajes. Kindle facilita la lectura desde el móvil o un dispositivo electrónico, con posibilidad de ajustar el tamaño de letra.",
+      "texto": "82 páginas reúne el impreso de Editorial Letra Minúscula en tapa blanda. Enero en Ucrania también consta en Kindle.",
       "evidencias": [
-        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La pregunta olvidada: Diálogos sin voz comparte autor, Juan A. Jiménez, y cambia Ucrania por diálogos sin voz. Campos de Castilla (Letras Hispánicas) sitúa su título en Castilla frente al enero ucraniano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409950416",
+        "isbn-9788437608662"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "423ecb0d57a7930c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

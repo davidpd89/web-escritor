@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791388205422",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soundtrack: Fotografías de Juan Pérez-Fajardo pone el acento en la imagen a lo largo de 230 páginas de arte y diseño. Encaja con quien hojea libros de fotografía por gusto visual y se detiene en cada página sin buscar una trama. Quien espere una novela, un ensayo solo de texto o instrucciones paso a paso no encontrará ese planteamiento.",
+      "texto": "Las fotografías de Juan Pérez-Fajardo constituyen el contenido central de Soundtrack: Fotografías de Juan Pérez-Fajardo. La obra se presenta como una publicación artística centrada en la fotografía, con un título que introduce una referencia musical. Su interés principal reside en el trabajo visual firmado por Juan Pérez-Fajardo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "230 páginas en tapa blanda de Sílex Ediciones permiten abrir y hojear las fotografías en papel sin un álbum rígido de gran tamaño. Es el único formato disponible, de modo que las imágenes se miran en el ejemplar y no en pantalla. Para consultarlo sobre una mesa y volver a páginas concretas, el papel facilita ese ir y venir.",
+      "texto": "Sílex Ediciones publica Soundtrack: Fotografías de Juan Pérez-Fajardo en tapa blanda, con 230 páginas. La edición en castellano lleva el ISBN 9791388205422. El volumen está dedicado a las fotografías de Juan Pérez-Fajardo y corresponde a la publicación del 2026-06-10.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Transicion (es): Fotografías 1972-1980: 1, de Manel Armengol, comparte con Soundtrack: Fotografías de Juan Pérez-Fajardo el uso de la fotografía como contenido principal. La diferencia está en la delimitación anunciada: Manel Armengol identifica un periodo comprendido entre 1972 y 1980, mientras que Juan Pérez-Fajardo presenta su trabajo fotográfico bajo el título Soundtrack.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b61433c7454296ae",
-  "origen": "meta-web"
+  "fuente_hash": "205de6e828b5c3f1",
+  "origen": "copilot-web"
 }

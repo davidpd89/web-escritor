@@ -4,36 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita consultar etimologías latinas y castellanas en un solo volumen de referencia de Pascual Martinez Calvo. Sus 889 páginas lo sitúan como obra de mesa para búsquedas puntuales, no como lectura seguida ni como diccionario escolar breve. Quien solo quiera significados corrientes encontrará aquí un enfoque etimológico más específico.",
+      "texto": "Etimologías entre el latín y el castellano estructuran Diccionario latino-castellano etimológico: diccionario castellano etimológico, diccionario castellano-europeo, de Pascual Martinez Calvo. Conviene a quienes consultan obras de referencia de 889 páginas centradas en el léxico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Reúne tres piezas anunciadas en el título: diccionario latino-castellano etimológico, diccionario castellano etimológico y diccionario castellano-europeo. El eje común es el origen de las palabras, con el latín y el castellano como centro del trabajo de Pascual Martinez Calvo. Esa triple estructura explica las 889 páginas y su uso por consultas separadas.",
+      "texto": "Pascual Martinez Calvo reúne un repertorio etimológico latino-castellano y castellano-europeo editado por Martínez Calvo, Pascual. El registro indica 889 páginas en castellano y fecha 2009-09-01.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Martínez Calvo, Pascual, con 889 páginas. Ese tamaño lo hace práctico abierto sobre una mesa de estudio, pero incómodo para llevarlo en un bolso o consultarlo de pie. Además, una tapa blanda en un volumen tan grueso sufre más en el lomo con aperturas repetidas.",
+      "texto": "Martínez Calvo, Pascual edita Diccionario latino-castellano etimológico: diccionario castellano etimológico, diccionario castellano-europeo únicamente en Tapa blanda. La ficha recoge 889 páginas en idioma es y publicación el 2009-09-01.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario europeo de símbolos políticos y sociales (Política), de Juan Francisco Fuentes, Marie Angèle Orobon, José Carlos Rueda Laffond, se aproxima a Diccionario latino-castellano etimológico: diccionario castellano etimológico, diccionario castellano-europeo por su formato de consulta. En comparación con Diccionario Básico de Español-Francés e Francés-Español: 3, de Equipo Editorial, este volumen prioriza la etimología latina y europea.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788430628650",
+        "isbn-9788466242899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "873c0ac5437a1b27",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica de Juan Francisco Ferrándiz con fondo de aventuras y lectura larga. El juicio del agua (Novela histórica) suma 672 páginas, así que no es para quien quiere una historia breve o contemporánea.",
+      "texto": "Juan Francisco Ferrándiz firma El juicio del agua (Novela histórica), novela de ambientación histórica y aventuras publicada por Grijalbo. Sus 672 páginas exigen una lectura adulta de largo recorrido. La fecha editorial es el 22 de julio de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 672 páginas se prestan a lectura en casa y a subrayado cómodo. En Kindle, El juicio del agua (Novela histórica) se lleva completo en el móvil y ocupa menos en la maleta.",
+      "texto": "Grijalbo ofrece El juicio del agua (Novela histórica) en tapa blanda y en Kindle. La edición impresa de Juan Francisco Ferrándiz suma 672 páginas en castellano. Audiolibro no figura junto a esos dos formatos del 22 de julio de 2026.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Lonja de la Seda (Novela histórica), también de Juan Francisco Ferrándiz, traslada el foco a la Lonja de la Seda. El elefante de marfil (Novela histórica), de Nerea Riesco, cambia de autoría manteniendo la novela histórica.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425371684",
+        "isbn-9788425374593"
       ]
     }
   ],

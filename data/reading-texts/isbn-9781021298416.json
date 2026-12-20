@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y en Bélgica y Holanda con una obra extensa. Sus 664 páginas pueden no encajar con quien busca una introducción breve, ficción o lectura juvenil.",
+      "texto": "Bélgica y Holanda comparten el título de Historia De Bélgica Y De Holanda..., de Van Kasselt. Quien quiere seguir ambos territorios en un mismo volumen tiene 664 páginas de recorrido.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para Historia De Bélgica Y De Holanda..., de Van Kasselt, en la edición de Legare Street Press. Sus 664 páginas forman un bloque grueso que se lee mejor por partes en casa, con marcas para retomar periodos y nombres. Llevarlo a diario carga la mochila, mientras que en papel resulta cómodo para subrayar y consultar el índice con las manos libres.",
+      "texto": "664 páginas en tapa blanda forman Historia De Bélgica Y De Holanda..., de Van Kasselt, editado por Legare Street Press el 2023-07-18. La edición en castellano es la única disponible, de modo que los dos territorios del título se leen en un solo volumen grueso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al lado de Antiguedades Celticas De La Isla De Menorca Desde Los Tiempos Mas Remotos Hasta El Siglo Iv De La Era Cristiana, el contraste es geográfico: Bélgica y Holanda frente a la Isla De Menorca. Uno ordena su materia por dos países y el otro por una isla y un límite en el Siglo Iv.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021286918"
       ]
     }
   ],

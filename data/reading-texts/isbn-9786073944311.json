@@ -4,52 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las recetas inspiradas en Orgullo Y Prejuicio y otras obras de Jane Austen son el principal atractivo del libro de Autumn Rosewood. Su enfoque combina cocina y referencias literarias, por lo que se dirige a lectores adultos interesados en preparar platos relacionados con el universo de Jane Austen. El contenido pertenece al ámbito culinario y no al análisis de sus novelas.",
+      "texto": "Los aficionados a la literatura de Jane Austen y a la gastronomía encuentran aquí una conexión entre ambos intereses. Autumn Rosewood toma como referencia culinaria las obras de la novelista.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "La Cocina de Jane Austen reúne recetas inspiradas en Orgullo Y Prejuicio y otras obras de la autora. Autumn Rosewood plantea un recetario de 136 páginas que utiliza esas referencias literarias como punto de partida para su contenido culinario. Su finalidad es ofrecer preparaciones relacionadas con las obras mencionadas en el título.",
+      "texto": "El contenido reúne preparaciones culinarias vinculadas a Orgullo Y Prejuicio. La selección de recetas amplía sus referencias a otras obras de Jane Austen, estableciendo una conexión entre gastronomía y literatura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Disfruta de la repostería: Recetas dulces que siempre salen bien (No Ficción), de Alma Obregón, comparte con el recetario de Autumn Rosewood su orientación hacia la preparación de recetas. La diferencia está en el criterio temático: Alma Obregón se centra en la repostería, mientras que Autumn Rosewood organiza su propuesta alrededor de Orgullo Y Prejuicio y otras obras de Jane Austen. Ambos pertenecen al ámbito de la cocina, pero sus títulos anuncian enfoques distintos.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788408284635"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Combina disponibilidad en rústica y edición digital Kindle para elegir soporte. La tirada impresa alcanza 136 páginas en español con fecha del 26 de enero de 2027.",
+      "texto": "El recetario de inspiración literaria de Autumn Rosewood ofrece dos presentaciones: tapa blanda y Kindle. La versión impresa reúne las preparaciones inspiradas en Jane Austen en 136 páginas, mientras que Kindle proporciona la alternativa electrónica. La extensión indicada corresponde al volumen físico publicado en castellano.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Planeta pizza: Recetas, técnicas y trucos para hacer las mejores pizzas en casa (Gastronomía y Nutrición) comparte el planteamiento de un recetario centrado en una temática concreta. Edu Lavandeira se especializa en la preparación de pizzas, mientras Autumn Rosewood vincula sus recetas con el universo literario de Jane Austen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387775230"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "1e7d2792446187f6",
-  "origen": "copilot-web"
+  "origen": "chatgpt-web"
 }

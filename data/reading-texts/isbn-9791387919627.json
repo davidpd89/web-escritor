@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que leen manga y disfrutan de las historias en viñetas. No encaja con quien busque una novela en prosa, porque Belles Ruelles nº 01 (Manga Josei) se presenta como cómic y novela gráfica.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Planeta Cómic, en castellano, es el formato habitual del manga y permite leer Belles Ruelles nº 01 (Manga Josei) en casa, en transporte o en cualquier pausa. Sus 152 páginas hacen que esta primera entrega de Kotteri, Hiromi Matsuo y Varios autores se lea de una sentada y no ocupe mucho en la estantería. Para empezar la serie, la tapa blanda resulta más práctica que esperar a una edición de coleccionista.",
+      "texto": "Kotteri, Hiromi Matsuo y Varios autores firman Belles Ruelles nº 01 (Manga Josei), publicado por Planeta Cómic el 13 de mayo de 2026. Son 152 páginas en castellano de cómic y novela gráfica, con el título que lo identifica como el n.º 01 de manga josei. Al abrir Belles Ruelles por ese primer número, la entrada no exige un tomo anterior de la serie.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Belles Ruelles nº 01 (Manga Josei) sale en tapa blanda con 152 páginas en Planeta Cómic, en castellano. Kotteri, Hiromi Matsuo y Varios autores aparecen en esta edición, sin Kindle ni audiolibro entre los formatos disponibles. El tomo impreso de 152 páginas es la única opción para el n.º 01.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Belles Ruelles nº 02: 2 (Manga Josei), de Varios autores, continúa directamente la serie tras Belles Ruelles nº 01 (Manga Josei). Veil nº 07: 7 (Manga Josei), de Kotteri, comparte a Kotteri y el manga josei en otro título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388101922",
+        "isbn-9791388101953"
       ]
     }
   ],

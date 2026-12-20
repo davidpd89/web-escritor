@@ -1,27 +1,40 @@
 {
   "id": "isbn-9791388084492",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ana Martínez Casado dirige esta guía práctica a docentes y padres que tratan el bullying y la convivencia escolar en 242 páginas. Quien busque ficción o un texto solo teórico sin orientación práctica quedará fuera.",
+      "texto": "Ana Martínez Casado dirige Bullying y convivencia escolar: Guía práctica para docentes y padres a docentes y padres, como precisa el subtítulo. El eje es el bullying unido a la convivencia escolar, tratado como guía práctica.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "242 páginas en tapa blanda se consultan bien en un despacho o en casa, con posibilidad de marcar apartados. Al ser el único formato disponible, no se puede llevar como Kindle en el móvil.",
+      "texto": "J.m. Bosch Editor publica Bullying y convivencia escolar: Guía práctica para docentes y padres solo en tapa blanda. La guía suma 242 páginas en ese formato, sin tapa dura, Kindle ni audiolibro registrados.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Prevención del bullying escolar: Guía práctica para docentes y familias coincide en el bullying escolar y en dirigirse a docentes. Bullying y convivencia escolar: Guía práctica para docentes y padres, de Ana Martínez Casado, añade la convivencia escolar y nombra a padres en lugar de familias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798241368041"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47d9f076a19b53e7",
+  "fuente_hash": "5d5b1226ed9afa73",
   "origen": "meta-web"
 }

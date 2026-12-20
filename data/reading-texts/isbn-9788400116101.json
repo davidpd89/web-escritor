@@ -1,31 +1,44 @@
 {
   "id": "isbn-9788400116101",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga la transcripción fonética en los atlas regionales del español de España y trabaja con materiales de Consejo Superior de Investigaciones Científicas. No encaja con quien busca narrativa o entretenimiento infantil, porque La transcripción fonética en los atlas regionales del español de España: 113 (Anejos de la Revista de Filología Española) es un trabajo de 234 páginas incluido en ensayo y en Manuales y formación.",
+      "texto": "La transcripción fonética empleada en los atlas regionales del español de España es el objeto de La transcripción fonética en los atlas regionales del español de España: 113 (Anejos de la Revista de Filología Española), de Carolina Julià Luna, Carmen Quijada Van den Berghe y Assumpció Rost Bagudanch. Su materia corresponde al estudio especializado de la fonética y la variación geográfica del español, dentro de una colección de filología.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo aparece solo en Tapa blanda, con 234 páginas en castellano de Consejo Superior de Investigaciones Científicas. Ese soporte permite subrayar y consultar con calma las 234 páginas, sin versión Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "Las 234 páginas de La transcripción fonética en los atlas regionales del español de España: 113 (Anejos de la Revista de Filología Española) se publican en tapa blanda. El Consejo Superior de Investigaciones Científicas edita este volumen en castellano, con fecha del 25 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "idioma",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conservar las naturalezas: perspectivas antropológicas: 70 (Biblíoteca de Antropología), de Judit Gil-Farrero, Teresa Vicente Rabanaque y Beatriz Santamarina Campos, comparte con La transcripción fonética en los atlas regionales del español de España: 113 (Anejos de la Revista de Filología Española) su carácter de estudio especializado integrado en una colección académica. El primero adopta perspectivas antropológicas sobre la conservación de las naturalezas; el segundo se concentra en la transcripción fonética y los atlas regionales del español de España.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788400114404"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2dbbf86fa66ff003",
-  "origen": "meta-web"
+  "fuente_hash": "8005b68ecd0a7ea1",
+  "origen": "copilot-web"
 }

@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una aventura en castellano sobre el seguimiento de fauna, como la que narra Aventura transahariana tras las cigüeñas negras de Jose Antonio Roman Alvarez. No encaja con quien quiere manual técnico o ensayo académico, porque la obra se presenta como relato de viaje.",
+      "texto": "Centrada en el seguimiento de cigüeñas negras a través del espacio transahariano, Aventura transahariana tras las cigüeñas negras conecta con quien busca relatos de desplazamiento y observación en 146 páginas. Jose Antonio Roman Alvarez construye una pieza breve que prioriza el itinerario sobre el desarrollo extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Aventura transahariana tras las cigüeñas negras tiene 146 páginas, un tamaño ligero para llevar en mochila y leer en ruta. Al figurar solo en ese soporte, no existe versión en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Tapa blanda · Tundra reúne las 146 páginas de Aventura transahariana tras las cigüeñas negras en su única opción de catálogo. La publicación de Tundra vio la luz el 2026-10-15 en castellano.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Memorias grulleras, de Jose Antonio Roman Alvarez comparte autoría y el vínculo con aves migratorias, aunque el enfoque cambia del trayecto transahariano a la memoria. Respecto a La aventura equinoccial de Lope de Aguirre, de Ramón J. Sender, la expedición histórica cede aquí el protagonismo a una ruta centrada en fauna.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387759452",
+        "isbn-9788412856774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3635d8c668c01130",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788413964782",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos curiosos por los gabinetes de curiosidades que propone Microcosmos. Un gabinete de curiosidades, de María Carmen Lorenzo Hernández, Enrique Millán Almenar. No encaja con quien busque una novela con trama, porque la editorial lo sitúa en arte y diseño.",
+      "texto": "María Carmen Lorenzo Hernández y Enrique Millán Almenar firman Microcosmos. Un gabinete de curiosidades. Quien busque arte y diseño en un volumen breve de gabinete tiene esa propuesta identificada por título y autoría.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Microcosmos. Un gabinete de curiosidades, de María Carmen Lorenzo Hernández, Enrique Millán Almenar, se ofrece en tapa blanda, con 52 páginas en castellano. Se hojea en una sentada y cabe en cualquier bolsa, así que funciona para consultar en casa o fuera. También se presta a regalar y a volver a piezas concretas cuando apetezca.",
+      "texto": "Microcosmos. Un gabinete de curiosidades, de María Carmen Lorenzo Hernández y Enrique Millán Almenar, sale en tapa blanda. Universitat Politècnica de València lo presenta con 52 páginas en castellano, fechado el 19 de octubre de 2026, sin otra opción disponible.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fallas de cartón. Materiales, procesos y técnicas tradicionales (ARTEfactum), de Antoni Colomina Subiela, concreta materiales y técnicas en su título. Microcosmos. Un gabinete de curiosidades, en cambio, se presenta desde la idea de gabinete.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413963716"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b281c63034001127",
+  "fuente_hash": "dc09e512c4bb3240",
   "origen": "meta-web"
 }

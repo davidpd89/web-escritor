@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido al público infantil atraído por relatos breves vinculados a fábulas, leyendas y mitos. Quien busque una obra extensa o desarrollo narrativo complejo no lo hallará en sus 12 páginas.",
+      "texto": "Carolina Lesa Brown firma Fábulas, leyendas y mitos: La contadora de historias, un relato infantil de 12 páginas. Quien busca una contadora de historias como centro del cuadernillo tiene aquí ese personaje en el título.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con Tapa blanda como opción disponible, la edición de Editorial Luis Vives figura en grapado y reúne 12 páginas. Resulta práctica para una lectura rápida o para guardar sin ocupar espacio, aunque menos robusta ante un uso intensivo.",
+      "texto": "Carolina Lesa Brown firma un grapado de Editorial Luis Vives fechado el 15 de marzo de 2026, con 12 páginas en castellano. Fábulas, leyendas y mitos: La contadora de historias se recoge como tapa blanda en los formatos disponibles. No constan Kindle ni audiolibro para este cuadernillo infantil.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "autores",
         "edicion",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fábulas, leyendas y mitos: Las aventuras de Robin Hood comparte la cabecera Fábulas, leyendas y mitos, con Robin Hood como centro. Fábulas, leyendas y mitos: La contadora de historias pone en el título a la contadora de historias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414073612",
+        "isbn-9788414073629",
+        "isbn-9788414073599",
+        "isbn-9788414073643",
+        "isbn-9788414073605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af8efed4a3c97f73",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

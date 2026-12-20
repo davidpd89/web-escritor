@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere cruzar arte y ciencia a través de Las miradas del pintor Edgar Degas, un estudio médico artístico (Ciencias Experimentales y de la Salud) de Carmen Fernández Jacob. No encaja con quien busca biografía completa del pintor o manual de técnica pictórica, porque el foco son las miradas desde un estudio médico artístico.",
+      "texto": "Edgar Degas centra la elección de quien quiera cruzar pintura y mirada médica en 126 páginas. Carmen Fernández Jacob firma Las miradas del pintor Edgar Degas. Ciencias Experimentales y de la Salud indica el marco de ese cruce.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la mirada en la obra de Edgar Degas desde una perspectiva que cruza medicina y arte, encuadrada en Ciencias Experimentales y de la Salud. Lo edita UJA Editorial en castellano y se centra en el análisis visual del pintor, no en una biografía al uso.",
+      "texto": "Un estudio médico artístico define el enfoque sobre las miradas de Edgar Degas. La colección Ciencias Experimentales y de la Salud refuerza el componente sanitario del análisis. UJA Editorial lo publicó el 30 de diciembre de 2025.",
       "evidencias": [
         "titulo",
         "editorial",
-        "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición en tapa blanda de UJA Editorial tiene 126 páginas y está en castellano. Con 126 páginas resulta manejable para consulta puntual y para llevar a museo, clase o biblioteca. Al ser un estudio breve sobre Las miradas del pintor Edgar Degas, el blanda facilita subrayado y transporte frente a un volumen pesado.",
+      "texto": "126 páginas en castellano suma UJA Editorial para Las miradas del pintor Edgar Degas, de Carmen Fernández Jacob. El ejemplar viene encuadernado en tapa blanda dentro de Ciencias Experimentales y de la Salud. Su ISBN es 9788491597070 y la fecha editorial consta el 30 de diciembre de 2025.",
       "evidencias": [
-        "formato_edicion",
         "numero_paginas",
+        "sinopsis_editorial",
         "editorial",
-        "idioma",
-        "titulo"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De Saturno a la locura: Ciencia en el Museo del Prado: 23 (Arca de Darwin) también cruza ciencia y arte, aunque parte del Museo del Prado. Cerebro en equipo: Neurociencia para el desempeño y la motivación en Música (y otras Artes) traslada ese cruce a la música.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399083019",
+        "isbn-9788419964472"
       ]
     }
   ],

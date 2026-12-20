@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de cómic, fantasía y aventuras. Digimon Adventure v-tamer 01: 1, de Tenya Yabuno, Hiroshi Izawa, Akiyoshi Hongo, tiene 144 páginas y el título lo identifica como el n.º 1, así que no encaja con quien busca una historia cerrada en un solo tomo.",
+      "texto": "Digimon Adventure v-tamer 01: 1 abre la numeración citada de esta serie en cómic, con Tenya Yabuno, Hiroshi Izawa y Akiyoshi Hongo. Su clasificación juvenil y de aventuras orienta la elección dentro del manga de Norma Editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta únicamente en tapa blanda. Con 144 páginas, es un tomo ligero para llevar y guardar junto a los siguientes de la serie.",
+      "texto": "144 páginas en castellano reúne Digimon Adventure v-tamer 01: 1 en tapa blanda de Norma Editorial. Tenya Yabuno, Hiroshi Izawa y Akiyoshi Hongo firman este tomo publicado el 2025-09-05. Los formatos disponibles se limitan a esa tapa blanda, sin Kindle ni audiolibro para este volumen numerado.",
       "evidencias": [
+        "numero_paginas",
+        "idioma",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Digimon Adventure v-tamer 02: 2, de Tenya Yabuno, Hiroshi Izawa y Akiyoshi Hongo, continúa la numeración tras el 01: 1. Fire force 08, de Atsushi Ohkubo, cambia de serie y de autor frente al universo Digimon Adventure.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467967289",
+        "isbn-9788467932645"
       ]
     }
   ],

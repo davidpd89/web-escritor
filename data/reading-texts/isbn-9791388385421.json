@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores habituales de poesía en castellano que prefieren volúmenes breves; no convencerá a quien busque tramas extensas o tratados doctrinales. Tiene 120 páginas y aparece bajo Mandala Ediciones.",
+      "texto": "Quienes busquen un poemario breve de 120 páginas en castellano tienen en Un día cualquiera... una entrega de María José Domínguez Díaz. Mandala Ediciones publica este volumen con un título centrado en lo cotidiano.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Su único formato registrado es Tapa blanda, adecuado para hojear despacio o incluir en un detalle literario sencillo. Las 120 páginas favorecen la lectura en papel sin depender de alternativas digitales o de audio.",
+      "texto": "Tapa blanda resume la edición registrada de Un día cualquiera..., con 120 páginas y publicación de Mandala Ediciones. Figura en castellano bajo el ISBN 9791388385421.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Luz de la Nada es Presencia, de Miguel Angel Cervantes Almodóvar comparte sello de Mandala Ediciones con Un día cualquiera.... Se separan en extensión y voz autoral, con 120 páginas en el poemario de María José Domínguez Díaz.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388385018"
       ]
     }
   ],

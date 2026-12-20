@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que siguen la colección Náufragos en la que se inscribe Tristeza sobre un caballo blanco: 10 (Náufragos), de Alfonso García-Ramos. No encaja con quien busca fantasía o romance central; es un texto en castellano de 300 páginas editado por Fundación Canaria Tamaimos.",
+      "texto": "La ficción de Alfonso García-Ramos encaja con quienes siguen la narrativa contemporánea de tono reflexivo; el título lo identifica como el n.º 10 dentro de Náufragos. Fundación Canaria Tamaimos la publicó el 2026-11-21 en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Tristeza sobre un caballo blanco: 10 (Náufragos) es Tapa blanda, con 300 páginas. Ese formato facilita la lectura continuada y el transporte en mochila frente a ediciones más voluminosas.",
+      "texto": "Con 300 páginas en castellano, Tristeza sobre un caballo blanco: 10 (Náufragos) figura exclusivamente en Tapa blanda. La tirada corresponde a Fundación Canaria Tamaimos con fecha 2026-11-21.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Estación Saturno: 104, de Fernanda García Lao, Tristeza sobre un caballo blanco: 10 (Náufragos) lleva numeración 10 frente al 104 de esa referencia. Con Memorias de la chusma, de Rafael Ramos comparte el encuadre en narrativa contemporánea, sin numeración de entrega en ese título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418504846",
+        "isbn-9788410906310"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "07ce468758e8a6a9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

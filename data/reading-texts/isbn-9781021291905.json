@@ -1,28 +1,53 @@
 {
   "id": "isbn-9781021291905",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de salmos penitenciales que quieren el texto en latín y en castellano, con letanias y preces. No encaja con quien busca solo castellano o una lectura sin glosa de afectos morales.",
+      "texto": "Fra Anselmo Petite reúne 392 páginas pensadas para quienes trabajan con textos litúrgicos y penitenciales en latín y castellano. Encaja con lectores dispuestos a seguir letanías, preces y glosas morales de tradición clásica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los Salmos Penitenciales En Latín Y En Castellano Con Las Letanias Y Preces Y Una Glosa De Afectos Morales articula el texto bilingüe con comentario moral. La edición de Legare Street Press, fechada el 2023-07-18, conserva el formato de obra histórica y devocional.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 392 páginas de salmos penitenciales en latín y en castellano, con letanias, preces y glosa de afectos morales. El papel ayuda a comparar ambas lenguas en la misma apertura y a volver a un salmo concreto sin perder el sitio. Para uso devocional frecuente en casa es práctico; para llevarlo a diario ya es un volumen considerable.",
+      "texto": "Legare Street Press edita Los Salmos Penitenciales En Latín Y En Castellano Con Las Letanias Y Preces Y Una Glosa De Afectos Morales en tapa blanda, con 392 páginas en castellano y publicación fechada el 2023-07-18. El ISBN 9781021291905 reúne la edición bilingüe y el comentario en un único ejemplar impreso, sin otras encuadernaciones listadas. Su grosor intermedio facilita alternar entre los salmos, las letanías y las preces durante una misma sesión.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conducta De Confesores En El Tribunal De La Penitencia: Según Las Instrucciones De San Cárlos Borromeo Y La Doctrina De San Francisco De Sales ... de Anselmo Petite ((O S B )) retoma el ámbito penitencial con orientación pastoral y normativa. Sagrada Biblia: En Latin Y Español, Con Notas Literales, Críticas É Históricas, Prefacios Y Disertaciones, Sacadas, Volume 19... de Augustin Calmet comparte el cotejo entre latín y español, pero prioriza el aparato crítico y exegético.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021220387",
+        "isbn-9781021247797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d72ecb4c21b80ae",
-  "origen": "meta-web"
+  "fuente_hash": "a1fbbf3944c9e62e",
+  "origen": "gemini-web"
 }

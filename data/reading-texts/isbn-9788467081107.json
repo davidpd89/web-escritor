@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita aclarar términos jurídicos en español y consulta vocabulario especializado con frecuencia. No encaja con quien busca una explicación narrativa del derecho ni una lectura seguida de principio a fin.",
+      "texto": "Real Academia Española reúne términos jurídicos en un glosario panhispánico de 216 páginas. Quien necesita consultar vocabulario jurídico con alcance panhispánico tiene aquí esa obra de referencia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 216 páginas se manejan bien como obra de consulta en la mesa o en la mochila. En Kindle se lleva entero en el móvil para resolver una duda fuera de casa sin cargar el volumen.",
+      "texto": "Editorial Espasa publica Glosario panhispánico de términos jurídicos (NUEVAS OBRAS REAL ACADEMIA) en tapa blanda y en Kindle. El impreso suma 216 páginas frente a la consulta digital.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario Jurídico-Técnico de términos Aéreos y Espaciales (Estudios) también recoge términos jurídicos, pero limitados a lo aéreo y espacial. Glosario panhispánico de términos jurídicos (NUEVAS OBRAS REAL ACADEMIA) anuncia un alcance panhispánico y lleva el sello de Real Academia Española.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410858213"
       ]
     }
   ],

@@ -4,21 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la narrativa contemporánea con elementos de ciencia ficción y misterio, en una novela de 200 páginas. No encaja con quien busque una historia puramente realista ni con quien prefiera tramas largas y muy extensas.",
+      "texto": "Animal colonial, de Rodrigo Rey Rosa, aparece en Hispánica con una clasificación triple: Misterio y thriller, Ciencia ficción y narrativa contemporánea. Alfaguara lo publica en castellano con 200 páginas, así que la decisión pasa por ese cruce de géneros y por una extensión breve. La fecha editorial registrada es 2026-04-16.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar las 200 páginas y leerlas fuera de casa. Su extensión media lo hace manejable para una lectura seguida sin el peso de una edición de gran formato.",
+      "texto": "Alfaguara registra una sola presentación para Animal colonial (Hispánica): tapa blanda de 200 páginas en castellano. Rodrigo Rey Rosa firma esta referencia fechada el 2026-04-16. Su ISBN 9791387846251 la distingue dentro de Hispánica.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La República (Hispánica), de Jorge Volpi, comparte colección Hispánica con Animal colonial, pero cambia de autor y de título político. Prophet (Literaturas), de Helen Macdonald, Sin Blaché, se diferencia por su autoría compartida frente a Rodrigo Rey Rosa en solitario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420476193",
+        "isbn-9791387975265"
       ]
     }
   ],

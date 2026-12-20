@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca lectura infantil ilustrada y breve, porque ¿Paje?, de Amparo Quiles, tiene 32 páginas en tapa dura y la editorial la incluye en infantil. No encaja con quien quiere novela larga con capítulos.",
+      "texto": "¿Paje?, de Amparo Quiles, es una publicación infantil cuyo título plantea una pregunta sobre la figura del paje. La obra pertenece al ámbito de la literatura para niños y concentra su identificación temática en esa interrogación. Su extensión es de 32 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 32 páginas de ¿Paje? aguantan mejor el uso repetido y el regalo; el cartón resiste la manipulación infantil. Como álbum pequeño, se deja abierto a doble página sin forzar el lomo.",
+      "texto": "¿Paje? se publica en tapa dura, con una extensión de 32 páginas. Imaginaria Books edita este título de Amparo Quiles en castellano, con fecha del 19 de noviembre de 2026. La encuadernación rígida corresponde a la edición infantil identificada en el catálogo.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El soldadito de Plomo y ¿Paje? comparten una referencia a figuras identificadas por su función o condición dentro del título. Ros Cifuentes presenta a un soldadito como personaje central, mientras Amparo Quiles formula una pregunta alrededor de un paje. La diferencia visible está en que uno nombra directamente a su figura y el otro convierte esa identificación en una interrogación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387722548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7a96f000152de8e3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que siguen a la Doctora Kay Scarpetta, ya que el título lo identifica como el n.º 15 de Patricia Cornwell. Sus 448 páginas y la inclusión editorial en misterio y terror lo alejan de quien busca una lectura infantil o una novela sin crimen.",
+      "texto": "Patricia Cornwell firma esta decimoquinta entrega de Doctora Kay Scarpetta, orientada a lectores familiarizados con el ciclo de misterio y terror. Salió en Penguin Bolsillo el 2026-03-13 en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Penguin Bolsillo es la opción en papel para leer y guardar en casa o llevar en el bolso. El Kindle conviene si se prefiere transportar sus 448 páginas en el móvil o en un lector electrónico y ajustar el tamaño de letra.",
+      "texto": "Tapa blanda y Kindle conviven en esta edición de 448 páginas publicada por Penguin Bolsillo. El registro impreso corresponde a Libro de bolsillo · Penguin Bolsillo bajo el ISBN 9791388147142.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro de los muertos (Doctora Kay Scarpetta 15) (Best Seller | Ficción) comparte universo con La granja de cuerpos (Doctora Kay Scarpetta 5) (Best Seller | Ficción), de Patricia Cornwell, aunque esta última pertenece a la etapa inicial de la serie. Frente a Identidad desconocida (Doctora Kay Scarpetta 10) (Best Seller | Ficción), de Patricia Cornwell, marca cinco números más de recorrido en el ciclo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388147227",
+        "isbn-9791388147586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a48d28be59e497eb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

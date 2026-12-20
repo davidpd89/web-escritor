@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Amores de Sofía (Novela) / The Loves of Sofía (a Novel) se dirige a lectores adultos interesados en historias de amor dentro de la narrativa histórica. Guadalupe Loaeza firma una novela de 216 páginas, una extensión relativamente breve para quienes buscan una lectura de ficción concentrada. No encaja con quien espera una investigación criminal, fantasía o una obra extensa.",
+      "texto": "Sofía da nombre a Los Amores de Sofía (Novela) / The Loves of Sofía (a Novel), de Guadalupe Loaeza. La novela se anuncia también en inglés en el título, aunque el texto de esta edición está en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La novela tiene 216 páginas y está disponible en tapa blanda, Kindle y audiolibro. La tapa blanda permite leerla en papel y transportarla con facilidad; Kindle ofrece una alternativa digital para llevarla en el móvil o un lector compatible. El audiolibro permite seguir la historia mediante escucha, por ejemplo durante desplazamientos o actividades que no requieren atención visual.",
+      "texto": "Tres vías hay para leer a Sofía en la novela de Guadalupe Loaeza: tapa blanda, Kindle y Audiolibro. La impresa suma 216 páginas, salió en diciembre de 2026 y lleva el ISBN 9786073933209.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A Sir Phillip con amor pone el amor en el título como Los Amores de Sofía (Novela) / The Loves of Sofía (a Novel), pero lo dirige a Sir Phillip en vez de centrarlo en Sofía. Antes de ser tuya: Novela romántica histórica en Escocia sitúa su romance histórico en Escocia, dato de lugar que el título de Guadalupe Loaeza no incluye.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410391536",
+        "isbn-9791399339819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7e1f43ef592614f3",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

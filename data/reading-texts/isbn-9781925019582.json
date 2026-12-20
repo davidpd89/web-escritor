@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia y poder y política que quieren leer Declaraciones de La Habana, de Fidel Castro, en 73 páginas. No encaja con quien busque una novela histórica ni un estudio extenso con aparato académico.",
+      "texto": "Declaraciones de La Habana, de Fidel Castro, ocupa 73 páginas y se ubica entre historia y política. Su título anuncia declaraciones vinculadas a La Habana, no un estudio posterior sobre Fidel Castro.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Declaraciones de La Habana, de Fidel Castro, se publica solo en tapa blanda en Seven Stories Press, con 73 páginas. Con esa extensión se lee entero en una sesión corta, se subraya y se lleva en un bolso o carpeta para comentarlo después. Frente a un volumen más grueso de historia o política, aquí el papel ligero prima sobre la conservación en estantería.",
+      "texto": "Con 73 páginas, la edición de Seven Stories Press sale en tapa blanda. No aparece Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Palabras A los Intelectuales comparte autor, Fidel Castro, pero se dirige a los intelectuales según su título. La influencia de la cultura norteamericana en Cuba, de Jesús Arboleya, cambia el foco hacia la cultura norteamericana en Cuba.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781921438868",
+        "isbn-9781925317756"
       ]
     }
   ],

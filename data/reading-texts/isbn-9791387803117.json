@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791387803117",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales interesados en aplicar conocimientos estadísticos mediante jamovi. Su enfoque específico resulta menos adecuado para quienes buscan una lectura divulgativa sobre matemáticas sin centrarse en una herramienta informática concreta.",
+      "texto": "jamovi es la herramienta nombrada en Estadística aplicada con jamovi, de David Leiva Ureña, Antonio Solanas Pérez y Rumen Manolov. Sus 324 páginas se clasifican en manuales y formación.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 324 páginas en tapa blanda permiten utilizar el manual junto al ordenador durante el trabajo con jamovi. El soporte impreso facilita alternar la consulta del texto con el uso del programa sin ocupar espacio adicional en la pantalla.",
+      "texto": "Estadística aplicada con jamovi consta en tapa blanda de Ibergarceta Publicaciones, con ISBN 9791387803117 y fecha 2026-07-30. David Leiva Ureña, Antonio Solanas Pérez y Rumen Manolov firman las 324 páginas en castellano, sin Kindle ni audiolibro en la relación de formatos.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estadística aplicada con inteligencia artificial (CIENCIAS SOCIALES Y JURÍDICAS), de Alfonso García Pérez, comparte con Estadística aplicada con jamovi el arranque estadística aplicada. La diferencia está en la herramienta: jamovi frente a inteligencia artificial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788436283242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0334287f65eacb98",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a59ab72ee7432787",
+  "origen": "meta-web"
 }

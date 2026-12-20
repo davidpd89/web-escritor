@@ -4,35 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientada a lectores adultos interesados en las divinidades de la gentilidad y en obras históricas de temática religiosa. Su planteamiento como primera parte de un tratado extenso se aleja de una novela mitológica o de una introducción breve a estas materias.",
+      "texto": "Dioses de la gentilidad en su Primera Parte ocupan a quien sigue a Baltasar de Vitoria ((O F M )) y Juan de Ariztia. Es un tomo de 700 páginas clasificado en Guías y referencia y Religión y espiritualidad. La condición de Primera Parte deja la continuación fuera de este volumen.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El eje de la obra son los dioses de la gentilidad, tratados desde una perspectiva vinculada a la historia y la religión. El título la identifica como primera parte de una obra más amplia, mientras que sus 700 páginas señalan una extensión considerable para la consulta y el estudio.",
+      "texto": "Primera Parte Del Theatro De Los Dioses De La Gentilidad presenta ese panteón como objeto central de Baltasar de (O F M ) Vitoria. Juan de Ariztia figura entre los autores de un conjunto clasificado también en historia y relatos. El alcance queda limitado a esta primera parte.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 700 páginas, por lo que constituye un volumen extenso para leer o consultar en papel. Su encuadernación permite mantener reunida esta primera parte de la obra, aunque su tamaño exige más espacio para transportarla.",
+      "texto": "700 páginas en tapa blanda alcanza el tomo de Legare Street Press, ISBN 9781021245434, fechado el 2023-07-18. Es el único formato disponible en castellano para esta Primera Parte. No hay Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Segunda Parte Del Teatro De Los Dioses De La Gentilidad... continúa el mismo asunto de los dioses de la gentilidad. Frente a ella, este volumen es la Primera Parte Del Theatro De Los Dioses De La Gentilidad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021291851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "87e1f18b98e3a5cb",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

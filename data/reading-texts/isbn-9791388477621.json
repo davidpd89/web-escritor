@@ -1,27 +1,51 @@
 {
   "id": "isbn-9791388477621",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en comprender la evolución económica española y sus consecuencias sobre el empleo, la vivienda o el poder adquisitivo. Su perspectiva general se aleja de los manuales especializados en contabilidad, fiscalidad o gestión empresarial.",
+      "texto": "60 claves económicas ordenan el análisis de España entre 2022 y 2025 para quien sigue inflación, empleo y vivienda. Banca, energía, productividad y competitividad completan el periodo examinado.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Fortalezas, debilidades y retos de la economía española se revisan con datos y perspectiva internacional. El recorrido 2022-2025 va más allá de titulares y cifras coyunturales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 266 páginas de análisis económico. El soporte físico permite realizar anotaciones, marcar datos relevantes y recuperar cuestiones concretas durante consultas posteriores.",
+      "texto": "266 páginas en castellano de Editorial Numancia, en tapa blanda desde el 2026-11-07, recogen las 60 claves económicas. España: claves económicas 2022-2025 no aparece en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Deconstruyendo el problema de la vivienda: Mitos, realidades y políticas para solucionarlo se concentra en el acceso a la vivienda en España. España: claves económicas 2022-2025 amplía el foco a inflación, empleo, banca y energía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788423441556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82ddd9e1db8d2cc2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5f585cb46b0b9a20",
+  "origen": "meta-web"
 }

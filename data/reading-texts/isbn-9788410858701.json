@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410858701",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja el derecho internacional y quiere analizar la legalidad de la explotación de los recursos naturales en los territorios ocupados. No encaja con quien busca un panorama general del derecho ni con quien no está familiarizado con el debate jurídico sobre territorios ocupados.",
+      "texto": "La legalidad de la explotación de los recursos naturales en los territorios ocupados (Estudios), de Juan Soroeta Liceras, examina una cuestión jurídica vinculada al aprovechamiento de recursos en territorios ocupados. El objeto del trabajo combina la explotación de recursos naturales con la valoración de su legalidad en ese contexto territorial.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege la encuadernación en la consulta y en la estantería. Sus 250 páginas permiten una lectura seguida sin convertirlo en un volumen pesado de manejar.",
+      "texto": "Aranzadi publica La legalidad de la explotación de los recursos naturales en los territorios ocupados (Estudios) en tapa dura. El estudio de Juan Soroeta Liceras consta de 250 páginas en castellano y corresponde a la edición del 28 de junio de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Competition Policy and Environmental Sustainability (Estudios), de Jeronimo Maillo Gonzalez Orus, comparte con La legalidad de la explotación de los recursos naturales en los territorios ocupados (Estudios) el interés por las relaciones entre regulación jurídica y cuestiones ambientales. La diferencia está en el conflicto estudiado: Jeronimo Maillo Gonzalez Orus relaciona competencia y sostenibilidad ambiental, mientras que Juan Soroeta Liceras examina la legalidad de explotar recursos naturales en territorios ocupados.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410858787"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c08e7544ff341715",
-  "origen": "meta-web"
+  "fuente_hash": "b702e2d7a0b1034e",
+  "origen": "copilot-web"
 }

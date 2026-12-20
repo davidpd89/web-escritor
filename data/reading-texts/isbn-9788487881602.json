@@ -1,29 +1,33 @@
 {
   "id": "isbn-9788487881602",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Metrópolis Barcelona encaja con lectores interesados en la dimensión política y artística de los espacios metropolitanos. Su enfoque temático se aleja de las lecturas de ficción y de quienes buscan exclusivamente entretenimiento narrativo.",
+      "texto": "La dimensión metropolitana de Barcelona es el asunto de Metrópolis Barcelona, de Rosina Vinyes i Ballbé. La obra se sitúa entre la política y el diseño, con una referencia territorial concreta y una vinculación editorial con Àrea Metropolitana de Barcelona. Su enfoque corresponde al estudio de la ciudad desde una perspectiva metropolitana.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Metrópolis Barcelona contiene 208 páginas en castellano. La rigidez de las cubiertas favorece la conservación del ejemplar para consultas sucesivas, su incorporación a una biblioteca personal o su entrega como regalo.",
+      "texto": "Metrópolis Barcelona cuenta con 208 páginas en tapa dura. Àrea Metropolitana de Barcelona publica esta edición de Rosina Vinyes i Ballbé en castellano, con fecha del 17 de noviembre de 2026. El volumen está dedicado al ámbito metropolitano identificado en su título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La ciudad de los 15 minutos: Una solución para recuperar nuestro tiempo y nuestro planeta (Pensamiento) comparte con Metrópolis Barcelona el interés por el espacio urbano. Carlos Moreno plantea desde el título un modelo de organización de la ciudad, mientras Rosina Vinyes i Ballbé sitúa el foco geográfico en Barcelona y su dimensión metropolitana.",
+      "texto": "La ciudad de los 15 minutos: Una solución para recuperar nuestro tiempo y nuestro planeta (Pensamiento) comparte con Metrópolis Barcelona el interés por la organización urbana. Carlos Moreno plantea un modelo de ciudad relacionado con el tiempo cotidiano y el planeta, mientras Rosina Vinyes i Ballbé centra su obra en Barcelona como metrópolis. La primera propone una idea urbana general y la segunda delimita un territorio concreto.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -37,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9566f59513caa432",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b3a107564aabf1c0",
+  "origen": "copilot-web"
 }

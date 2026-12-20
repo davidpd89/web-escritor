@@ -1,30 +1,45 @@
 {
   "id": "isbn-9781021298669",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tratado De Las Enfermedades Epidémicas, Pútridas, Malignas, Contagiosas Y Pestilentes. [historia De La Peste..., de Antonio Lavedan, encaja con quien consulta historia de la peste y enfermedades epidémicas desde un tratado. Sus 312 páginas no encajan con quien busque un manual médico actual para la práctica clínica.",
+      "texto": "Antonio Lavedan reúne en un tratado las enfermedades epidémicas, pútridas, malignas, contagiosas y pestilentes, con historia de la peste en el título. Son 312 páginas de lectura adulta y técnica sobre ese conjunto de enfermedades.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 312 páginas sirven para la consulta ordenada y la lectura en mesa. En Kindle, el mismo tratado se lleva entero en el móvil para buscar pasajes sobre enfermedades epidémicas, pútridas, malignas, contagiosas y pestilentes.",
+      "texto": "Tratado De Las Enfermedades Epidémicas, Pútridas, Malignas, Contagiosas Y Pestilentes. [historia De La Peste..., de Antonio Lavedan, tiene 312 páginas en tapa blanda y edición en Kindle. Legare Street Press publicó el impreso el 2023-07-18 en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enfermedades Del Ganado Vacuno..., de Luis Saiz, se ocupa del ganado vacuno. Este tratado se centra en enfermedades epidémicas y pestilentes, mientras Farmacopea, de Antonio Campana, anuncia una farmacopea.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021231864",
+        "isbn-9781021293268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1894c010c4cb15cf",
+  "fuente_hash": "4707f1aab9b1237f",
   "origen": "meta-web"
 }

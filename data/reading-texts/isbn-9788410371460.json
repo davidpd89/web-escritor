@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que prefieren narraciones contemporáneas breves y escritas a dos voces. No encaja con quien busque un ensayo extenso, porque el libro se sitúa en la narrativa contemporánea.",
+      "texto": "Tres maletas, de M. Dels Àngels Sellés I Pons y Mercè Sendrós Farré, es narrativa contemporánea breve. Sus 104 páginas lo sitúan entre lecturas cortas de ficción actual en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, en castellano, con 104 páginas y edición de La Mar de Fácil. Esa extensión se termina en dos o tres sesiones cortas y el volumen cabe sin peso en una mochila o un bolso. Sirve para quien quiera probar la voz de M. Dels Àngels Sellés I Pons y Mercè Sendrós Farré sin comprometerse con una novela larga.",
+      "texto": "104 páginas y tapa blanda: así sale Tres maletas con La Mar de Fácil, sin alternativa en Kindle o audiolibro. M. Dels Àngels Sellés I Pons y Mercè Sendrós Farré firman esa edición en castellano. Su ISBN es 9788410371460 y la fecha editorial, 2026-10-08.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amado amo (Hispánica), de Rosa Montero, comparte el terreno de la narrativa contemporánea, pero Tres maletas está firmado por M. Dels Àngels Sellés I Pons y Mercè Sendrós Farré y se organiza en torno a tres maletas. Corderito (Primera persona), de Yunez Chaib, anuncia además una narración en primera persona.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387975548",
+        "isbn-9788403526372"
       ]
     }
   ],

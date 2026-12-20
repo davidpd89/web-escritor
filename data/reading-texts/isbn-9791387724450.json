@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Uñas sucias se dirige a lectores adultos interesados en el misterio criminal, la investigación periodística y los conflictos relacionados con la justicia. La desaparición de un juez vinculado a sentencias polémicas sobre agresiones sexuales introduce asuntos de violencia e impunidad, por lo que no corresponde a una lectura de misterio infantil.",
+      "texto": "Uñas sucias presenta una investigación periodística sobre la desaparición de Ricardo Solana, un juez relacionado con sentencias controvertidas en casos de agresiones sexuales. Júlia Salander sitúa a Ariadna frente a una versión mediática favorable al desaparecido y construye el conflicto alrededor de la impunidad y el silencio.",
       "evidencias": [
         "titulo",
-        "edad_recomendada",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Uñas sucias es una novela de misterio construida alrededor de una desaparición y una investigación periodística. Ariadna indaga en la vida del juez Ricardo Solana mientras cuestiona el tratamiento mediático del caso; la intervención de una forense modifica el rumbo de sus pesquisas y desplaza la atención hacia los motivos del crimen.",
+      "texto": "La desaparición de Ricardo Solana desencadena una investigación en la que Ariadna cuestiona tanto la trayectoria del juez como la protección que recibe de los medios. La intervención de una forense modifica el enfoque de sus pesquisas: la cuestión pasa de identificar al responsable a comprender los motivos de la desaparición.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Uñas sucias está disponible en tapa blanda, Kindle y audiolibro. La edición de Montena tiene solapas y 256 páginas para leer en papel; Kindle facilita continuar la investigación desde el móvil y el audiolibro permite seguir la narración mediante escucha.",
+      "texto": "Uñas sucias se publica en tapa blanda con solapas, Kindle y audiolibro. La edición física de Montena reúne 256 páginas en castellano, mientras que las otras opciones ofrecen la novela de Júlia Salander en formato digital y sonoro.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi amor no muere y Uñas sucias presentan conflictos narrativos relacionados con mujeres y situaciones de riesgo. Roberto Saviano sitúa a Rossella Casini, una joven de poco más de veinte años, en el centro de su historia; Júlia Salander sigue a Ariadna, una periodista que investiga la desaparición de un juez vinculado a sentencias polémicas sobre agresiones sexuales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387846794"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "76e5aff7a24fd075",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

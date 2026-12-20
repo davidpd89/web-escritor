@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren explicaciones claras, consejos y herramientas prácticas para cuidar su salud en el día a día. No encaja con quien busque una novela, un tratado académico o un libro infantil, porque Tu mejor medicina eres tú, de Javier Dols Juste, es una guía de salud para el día a día.",
+      "texto": "Javier Dols Juste plantea en Tu mejor medicina eres tú pautas cotidianas de autocuidado y bienestar físico a lo largo de 416 páginas. Responde a quienes buscan un desarrollo extenso sobre hábitos diarios y salud general. Quienes prefieran textos breves o centrados en una sola patología encontrarán un planteamiento más amplio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 416 páginas se prestan a tenerlo en casa y consultarlo por temas cuando surge una duda sobre bienestar. En Kindle se lleva entero en el móvil para repasar consejos y herramientas fuera de casa.",
+      "texto": "Zenith ofrece Tu mejor medicina eres tú en tapa blanda, con rústica con solapas y 416 páginas, además de en formato Kindle. La edición impresa conserva la disposición de solapas de la tirada de 2026-10-07, mientras que Kindle prescinde de la encuadernación física.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Alto en mitos: Sobre medicina y alimentación. Derriba las creencias que te impiden tener una vida saludable (Bienestar, salud y vida sana) coincide en cuestionar ideas extendidas sobre salud, pero Javier Dols Juste organiza su obra en torno al autocuidado diario de 416 páginas. Respecto a Dormir, para vivir más y mejor: La revolución del descanso (Salud y Bienestar), el alcance abarca el conjunto de rutinas cotidianas y no solo el sueño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387775544",
+        "isbn-9788425367564"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c020951a8c21e7c4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

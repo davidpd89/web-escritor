@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dugongo, de Ale Oseguera, pertenece a la narrativa contemporánea y tiene 280 páginas. Por su clasificación, se orienta a lectores que buscan literatura narrativa actual, antes que ficción histórica, fantasía o manuales divulgativos. Su extensión permite afrontar una obra de tamaño medio sin el compromiso de una novela especialmente larga.",
+      "texto": "Dugongo, de Ale Oseguera, se clasifica como narrativa contemporánea y se publica en Caballo de Troya. Sus 280 páginas lo dejan en una novela de extensión media, con un título de una sola palabra, Dugongo. La fecha editorial es 2026-03-05.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dugongo puede leerse en tapa blanda o Kindle, con una extensión de 280 páginas en su edición física. La tapa blanda permite conservar el volumen publicado por Caballo de Troya y leerlo sin dispositivos. Kindle ofrece una alternativa digital para llevar la lectura en un lector electrónico o en una aplicación compatible, sin transportar el libro de papel.",
+      "texto": "Caballo de Troya ofrece Dugongo en tapa blanda de 280 páginas y también en Kindle. Así, la novela de Ale Oseguera puede leerse en el impreso en castellano o en su versión Kindle. La fecha editorial es 2026-03-05.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Galápagos, de Fátima Vélez, comparte con Dugongo un título de una sola palabra y una presentación sin subtítulo explicativo. La diferencia visible está en la palabra elegida: Galápagos nombra un lugar, mientras Dugongo, de Ale Oseguera, no nombra un lugar en su título. Dugongo además se clasifica como narrativa contemporánea y suma 280 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788417417741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9f1b247bca428c18",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

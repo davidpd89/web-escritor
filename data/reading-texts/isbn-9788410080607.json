@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela contemporánea de Kate Storey centrada en los recuerdos y las emociones. Quien prefiera historia, ensayo o relatos de hechos reales encontrará aquí ficción actual, no un libro documental.",
+      "texto": "Kate Storey sitúa La pequeña biblioteca de los recuerdos (GRANDES EMOCIONES) en una pequeña biblioteca ligada a los recuerdos. Son 320 páginas de narrativa contemporánea en Newton Compton Editores, dentro de GRANDES EMOCIONES.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Newton Compton Editores reúne las 320 páginas de La pequeña biblioteca de los recuerdos (GRANDES EMOCIONES), de Kate Storey, en castellano. Es la opción para quien lee en papel en casa y quiere conservar el ejemplar en la estantería. En Kindle, esas mismas 320 páginas se llevan en el móvil o la tableta, sin cargar con el volumen físico, para leer en trayectos o fuera de casa.",
+      "texto": "320 páginas en tapa dura o lectura en Kindle: esas son las dos vías que Newton Compton Editores da el 27 de abril de 2026 para La pequeña biblioteca de los recuerdos (GRANDES EMOCIONES). El impreso en castellano, ISBN 9788410080607, es el volumen de GRANDES EMOCIONES de Kate Storey; el Kindle prescinde de esa encuadernación rígida.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una librera como amiga (GRANDES EMOCIONES), de Faith Hogan, comparte colección GRANDES EMOCIONES y mundo del libro, pero pone a una librera en el centro frente a la biblioteca de los recuerdos de Kate Storey. Anna Karénina (VINTAGE), de Lev Tolstói, pertenece a VINTAGE y lleva el nombre de Anna Karénina en el título, mientras La pequeña biblioteca de los recuerdos (GRANDES EMOCIONES) nombra un lugar y los recuerdos.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388259012",
+        "isbn-9791388015878"
       ]
     }
   ],

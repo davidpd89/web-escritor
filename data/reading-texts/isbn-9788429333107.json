@@ -1,28 +1,52 @@
 {
   "id": "isbn-9788429333107",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren una lectura orante de 24 textos del evangelio y detenerse en cada pasaje con calma. Quien busque una novela o un estudio histórico sobre Jesús no encontrará ese enfoque en este libro de Dolores Aleixandre.",
+      "texto": "24 textos del evangelio dan materia a Dolores Aleixandre para una lectura orante centrada en Jesús. Quien busque orar desde esos pasajes, dentro de El Pozo de Siquén, encuentra aquí el recorrido completo en 304 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Contar a Jesús trabaja 24 textos del evangelio desde la lectura orante, no desde un comentario histórico de cada pasaje. Dolores Aleixandre firma el número 503 de El Pozo de Siquén para Editorial SAL Terrae.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, adecuado para tenerlo a mano durante la oración y marcar los textos. Sus 304 páginas reparten los 24 textos del evangelio en lecturas que se pueden retomar por separado.",
+      "texto": "Editorial SAL Terrae publica Contar a Jesús en tapa blanda con 304 páginas en castellano. Dolores Aleixandre reúne los 24 textos del evangelio en ese único formato impreso, sin versión digital registrada.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respirar Salmos: Invitaciones para orar en tiempo de Cuaresma y Pascua (Materiales litúrgicos pastorales) comparte autora, Dolores Aleixandre, y la invitación a orar, pero desde los Salmos. Bailar con dios (EL POZO DE SIQUEM): 505 (El Pozo de Siquén) pertenece a la misma colección con otro autor, José María Rodríguez Olaizola.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428575065",
+        "isbn-9788429333244"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e55ae66a0ac26d97",
+  "fuente_hash": "56a7080992684d49",
   "origen": "meta-web"
 }

@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de primera infancia que quieren reconocer animales y escenas de la granja. No encaja con quien busca ficción con trama continua, porque Susaeta - La granja (Caleidoscopio) de Susaeta Ediciones se centra en el tema de la granja en formato visual.",
+      "texto": "La granja es el escenario de Susaeta - La granja (Caleidoscopio), título infantil de Susaeta Ediciones en castellano. Caleidoscopio nombra la colección que lo acoge y lo diferencia de Bienvenido a la granja. Su publicación es del 9 de septiembre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta únicamente en Tapa dura de Susaeta Ediciones con 64 páginas, como Susaeta - La granja (Caleidoscopio). La tapa dura protege las páginas de efecto visual y resiste el uso diario con manos pequeñas, además de abrirse mejor para señalar animales y escenas de la granja. Con esa extensión corta, se lee en una sentada y funciona bien para mirar y nombrar en familia.",
+      "texto": "Susaeta Ediciones edita Susaeta - La granja (Caleidoscopio) en tapa dura con 64 páginas y ISBN 9791370342722. El texto está en castellano. La lista de formatos no incluye tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
         "titulo",
-        "formato_edicion"
+        "numero_paginas",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Dragones (Caleidoscopio) comparte Caleidoscopio y cambia la granja por dragones. Bienvenido a la granja también sitúa su título en la granja, sin la referencia a Caleidoscopio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370342739",
+        "isbn-9791370341749",
+        "isbn-9791370344160"
       ]
     }
   ],

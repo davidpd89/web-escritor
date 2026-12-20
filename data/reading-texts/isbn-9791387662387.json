@@ -1,31 +1,41 @@
 {
   "id": "isbn-9791387662387",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La maternidad y la espiritualidad religiosa son los dos ejes de Mensajes de Dios para mamás (Crecimiento personal): Guiños preciosos que cambian la vida. Squire Rushnell y Louise Duart firman un libro de 264 páginas orientado a personas adultas interesadas en relacionar la experiencia de ser madre con la fe. No corresponde a quien busca un manual médico sobre embarazo o crianza.",
+      "texto": "Squire Rushnell y Louise Duart dirigen Mensajes de Dios para mamás (Crecimiento personal): Guiños preciosos que cambian la vida a madres. El eje es espiritual y se formula como guiños que cambian la vida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 264 páginas de Mensajes de Dios para mamás (Crecimiento personal): Guiños preciosos que cambian la vida están disponibles en tapa blanda. Urano publica esta edición en castellano, pensada para una lectura física que también permite consultar pasajes concretos. El formato facilita conservar el libro en casa o entregarlo como regalo relacionado con la maternidad y la espiritualidad.",
+      "texto": "Urano edita Mensajes de Dios para mamás (Crecimiento personal): Guiños preciosos que cambian la vida en tapa blanda. El volumen en castellano suma 264 páginas sin otro formato registrado.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La solución de Dios: El poder del amor puro (Crecimiento personal), de Neale Donald Walsch, comparte Dios y Crecimiento personal en el título. Mensajes de Dios para mamás (Crecimiento personal): Guiños preciosos que cambian la vida se concreta en mamás, frente al amor puro del otro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425375064"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90da7117a036bb30",
-  "origen": "copilot-web"
+  "fuente_hash": "941548c51dca194a",
+  "origen": "meta-web"
 }

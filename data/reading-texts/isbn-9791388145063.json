@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en fisioterapia aplicada en casa, como indica el subtítulo, en 216 páginas. No encaja con quien busca recetas o una novela, porque Daniel Sanjuán Sánchez firma un texto práctico de salud.",
+      "texto": "Daniel Sanjuán Sánchez presenta la fisioterapia de andar por casa bajo el título Tu cuerpo no está roto. Quien busca ese enfoque doméstico de la fisioterapia encuentra el planteamiento ya en el subtítulo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite tener el libro abierto junto a la zona de ejercicio y consultar sus 216 páginas. La edición en Kindle resulta útil para llevarlo en el móvil y revisar una parte concreta fuera de casa.",
+      "texto": "Larousse ofrece tapa blanda y Kindle para las 216 páginas de Tu cuerpo no está roto: Fisioterapia de andar por casa. La elección queda entre el ejemplar impreso de Larousse y la versión Kindle.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Volver al Cuerpo: El cuerpo es el camino, de Elsa Sánchez Ortín, pone el cuerpo como camino en su título. Tu cuerpo no está roto: Fisioterapia de andar por casa, de Daniel Sanjuán Sánchez, se distingue por nombrar la fisioterapia doméstica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409947775"
       ]
     }
   ],

@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano de 232 páginas firmada por María Antonia García de León. No encaja con quien busca romance o cómic, porque la editorial la incluye en narrativa contemporánea y la edición es de Ondina Ediciones en tapa blanda.",
+      "texto": "María Antonia García de León firma Las negritas de Antonieta dentro del catálogo de Ondina Ediciones, una propuesta centrada en la narrativa contemporánea. Sus 232 páginas mantienen el foco en una lectura breve y directa sin añadir más datos de trama o personajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
         "editorial",
-        "formato_edicion"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en el catálogo solo en Tapa blanda, con 232 páginas, un formato manejable para lectura diaria y para anotaciones a lápiz. La edición de Ondina Ediciones en tapa blanda contiene el texto completo en español.",
+      "texto": "Ondina Ediciones edita Las negritas de Antonieta en castellano con 232 páginas y encuadernación en tapa blanda, con fecha del 2026-12-09. El catálogo identifica el ejemplar bajo el ISBN 9791399302585 y dentro de Narrativa contemporánea, sin constar versiones electrónicas ni de audio.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "idioma",
         "numero_paginas",
         "formato_edicion",
-        "editorial"
+        "fecha_publicacion",
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f5fdf373af979370",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

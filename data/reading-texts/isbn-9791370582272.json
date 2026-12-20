@@ -4,26 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de las aventuras fantásticas contadas mediante narrativa gráfica. Sus 160 páginas permiten abordar una lectura de extensión moderada, distinta de las novelas juveniles de fantasía que desarrollan sus historias exclusivamente mediante texto.",
+      "texto": "Rescate de los Agentes de las cuatro estaciones articula Agentes de las cuatro estaciones. La danza de la primavera 05, de Nappa Komatsuda y Kana Akatsuki Suoh; el título lo identifica como el n.º 05. Conecta con lectores juveniles atraídos por tramas corales de rescate y fantasía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Fantasía, aventuras y cómic se cruzan en la reunión de los agentes de Primavera, Verano e Invierno tras el secuestro del Agente del Otoño. El vínculo con el pasado de Lady Hinagiku sostiene un conflicto de rescate continuo.",
       "evidencias": [
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 160 páginas en formato Bunko, con una presentación compacta que facilita llevar el cómic en la mochila. Su cubierta flexible permite guardarlo junto a otras entregas y favorece la lectura en desplazamientos.",
+      "texto": "Bunko en tapa blanda define la única opción disponible de Agentes de las cuatro estaciones. La danza de la primavera 05, con 160 páginas en castellano y sello de Panini Comics. Anotada como «Tapa blanda (Bunko) · Panini Comics» con fecha de 17 de diciembre de 2026, carece de alternativas en tapa dura, Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "edicion",
-        "categorias"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magical girl dandelion 01, de Kaeru Mizuho: Magical girl dandelion 01, de Kaeru Mizuho. comparte el pulso fantástico juvenil, pero arranca en el primer tomo frente a la quinta entrega de Agentes de las cuatro estaciones. La danza de la primavera 05. Bleach bestseller 35, de Tite Kubo: Bleach bestseller 35, de Tite Kubo. se apoya en un recorrido de acción más largo y veterano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370582326",
+        "isbn-9791370584078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b0741d1cc9deeaa",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d7e00b3ac38c452b",
+  "origen": "gemini-web"
 }

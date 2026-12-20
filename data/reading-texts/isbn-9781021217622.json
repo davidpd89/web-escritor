@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia la historia y los trajes de las órdenes religiosas a partir de la obra de Tiron. No encaja con quien busque una novela sobre conventos, porque Historia Y Trajes De Las Ordenes Religiosas... se presenta como historia y religión y espiritualidad.",
+      "texto": "La historia de las órdenes religiosas y sus trajes constituye el objeto de estudio de Historia Y Trajes De Las Ordenes Religiosas..., de Tiron. Su enfoque reúne dos aspectos concretos de estas instituciones: su trayectoria histórica y la indumentaria que las caracteriza.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Legare Street Press, con 556 páginas. Su extensión pide una lectura por capítulos y la consulta frecuente, y el formato en tapa blanda facilita tenerlo a mano.",
+      "texto": "Historia Y Trajes De Las Ordenes Religiosas... tiene 556 páginas en la edición de tapa blanda publicada por Legare Street Press. El volumen está en castellano, lleva el ISBN 9781021217622 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compendio Cronológico De La Historia Eclesiástica: Que Contiene La De Las Iglesias De Oriente Y Occidente, Los Concilios ... Los Autores ... Monasticas &c Desde El Año Sexto Antes..., de Philippe Mácquer, comparte con Historia Y Trajes De Las Ordenes Religiosas... el estudio histórico de instituciones religiosas. El primero abarca iglesias y concilios; Tiron concentra su obra en la historia de las órdenes religiosas y sus trajes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021292070"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fb17994df79040e8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

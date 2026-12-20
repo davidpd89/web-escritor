@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de infantil que conocen a Vaiana y disfrutan buscando detalles en ilustraciones. No encaja con quien busca un cuento para leer de principio a fin sin componente de actividad.",
+      "texto": "Vaiana protagoniza un busca y encuentra infantil con escenas en 3d. Princesas Disney firma un libro de actividad de 20 páginas de PI Kids.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se juega como busca y encuentra con escenas en 3d que incluye lentes, dentro de Disney vaiana - busca y encuentra - libro de actividad con escenas en 3d - incluye lentes - PI kids. Con 20 páginas, se avanza observando cada lámina y localizando elementos.",
+      "texto": "Con las lentes puestas se buscan elementos en las escenas en 3d de Disney vaiana. La actividad se reparte en 20 páginas en castellano, sin botones de sonidos: el juego es visual y de localización.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 20 páginas, en edición de PI Kids. Ese soporte mantiene planas las escenas en 3d y protege las lentes guardadas en el libro.",
+      "texto": "20 páginas en tapa dura forman la edición de PI Kids con lentes incluidas. Ese accesorio distingue esta versión de busca y encuentra.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Busca y encuentra los dinosaurios comparte la mecánica de buscar y encontrar. Disney vaiana añade escenas en 3d e incluye lentes, mientras el otro título centra la búsqueda en dinosaurios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370346270"
       ]
     }
   ],

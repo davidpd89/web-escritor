@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia interesados en el SS Berlin y en el Almirante Nakhímov, en 214 páginas. Quien busque ficción encontrará un relato histórico en la obra de Stefan Rosenburg.",
+      "texto": "Stefan Rosenburg reconstruye la historia del SS Berlin y del Almirante Nakhímov, presentada como el titanic de rusia. Quien lee historia marítima y naufragios tiene aquí dos nombres propios como eje.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El titanic de rusia La Trágica Historia del SS Berlin y del Almirante Nakhímov, de Stefan Rosenburg, viene en tapa blanda en la edición de Artia en castellano. Sus 214 páginas permiten seguir el relato histórico en papel y volver atrás para revisar nombres y datos. No aparece una edición digital para consultarla en el móvil ni tapa dura para una conservación más rígida.",
+      "texto": "El titanic de rusia La Trágica Historia del SS Berlin y del Almirante Nakhímov, de Stefan Rosenburg, sale en tapa blanda de Artia con 214 páginas. Los formatos disponibles se limitan a esa tapa blanda, sin Kindle ni audiolibro en la ficha. El ISBN 9798235707832 identifica esta edición en castellano sobre el SS Berlin y el Almirante Nakhímov.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "isbn13",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Drake. Corsario y almirante: 24 (Isla de la Tortuga), de Christopher Lloyd, también gira en torno a un almirante y al mar. Aquí el centro es el SS Berlin y el Almirante Nakhímov; allí, Drake como corsario.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387939618"
       ]
     }
   ],

@@ -1,26 +1,42 @@
 {
   "id": "isbn-9788410850101",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el derecho constitucional y en la evolución del sistema político español. Su enfoque jurídico resulta más específico que el de una introducción general a la actualidad política.",
+      "texto": "Sonia Rodriguez-Campos Gonzalez examina el alcance actual, los principios rectores y las vías o trabas para modificar la Constitución de 1978 durante el primer tercio del siglo XXI. El volumen reúne 350 páginas para juristas y analistas institucionales.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 350 páginas y permite trabajar directamente sobre el texto impreso. Su extensión admite tanto una lectura continuada como sesiones de estudio con anotaciones y subrayados.",
+      "texto": "Trescientas cincuenta páginas en tapa blanda conforman la edición de Aranzadi en castellano fechada el 28 de diciembre de 2026. No figuran variantes digitales ni de audio junto a esta encuadernación.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El sueño reformista de un constituyente: Ensayo político de una imaginaria reforma de la Constitución (Reflejos de Actualidad), de Jaime Ignacio del Burgo, coincide en el debate constitucional, pero este volumen parte de un estudio doctrinal y no de un planteamiento imaginario. Respecto a La apropiación del Estado en la Constitución española de 1978, de Ángel Sánchez Blanco, amplía el recorrido hacia los límites y vías de reforma del texto de 1978.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387812935",
+        "isbn-9788412934397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1b4b6acbd29b3f5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7cf5087c3184b6fe",
+  "origen": "gemini-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con padres y madres que conviven con peques y quieren entender por qué funcionan como lo hacen y cómo ayudarles. Verónica Siabra firma un texto incluido en Familia y crianza y Psicología. No encaja con quien busca ficción o manual escolar.",
+      "texto": "Comprender cómo funciona cada peque y cómo ayudarle es la cuestión central de Eneapeques: No es que tú no sepas hacerlo, es que tu peque funciona así (y aquí tienes cómo ayudarle), de Verónica Siabra. El libro se sitúa entre la crianza familiar y la psicología, con una orientación práctica hacia el acompañamiento infantil.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hay Tapa blanda y Kindle. La Tapa blanda, con 368 páginas, sirve para tener a mano en casa y consultar con calma. En Kindle se lleva entero en el móvil para lecturas cortas y búsquedas rápidas.",
+      "texto": "Eneapeques cuenta con una edición de 368 páginas en tapa blanda, publicada por Verónica Siabra. También aparece en Kindle, mientras que las 368 páginas identifican la extensión de la edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Criar con TDAH sin romper el vínculo, de Saioa Lanzagorta Leo, comparte con Eneapeques el interés por comprender a los niños y acompañarlos desde la crianza. La diferencia está en el alcance anunciado: el primero delimita su asunto al TDAH y al vínculo familiar, mientras que Eneapeques plantea cómo entender el funcionamiento del peque y ayudarle.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409910854"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1ce504acb04a8c99",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

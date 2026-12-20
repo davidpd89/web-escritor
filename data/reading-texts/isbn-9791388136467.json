@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un álbum ilustrado de 48 páginas sobre sueños, con protagonista mapache y mensajes breves. La editorial lo incluye en infantil y lo presenta para lectura compartida entre niños y adultos, con atención a la motivación y a las metas personales.",
+      "texto": "Pensado para lectura compartida en torno a los sueños y la confianza personal, La valentía de soñar: Cree en ti para llegar más lejos (Álbumes ilustrados) reúne textos de Kobi Yamada e ilustraciones de Charles Santoso. El planteamiento gira en torno a un mapache y a metas propias en 48 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura en Maeva Ediciones, con 48 páginas. Ese formato protege las ilustraciones llenas de ternura y funciona como regalo y lectura compartida; al ser corto, también se maneja bien como álbum de mesilla.",
+      "texto": "Con 48 páginas ilustradas y encuadernación en tapa dura, Ediciones Maeva edita La valentía de soñar: Cree en ti para llegar más lejos (Álbumes ilustrados) como único formato disponible. Consta en castellano con fecha 2026-11-11.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con ¿Qué haces con una idea? (Libros ilustrados) la autoría de Kobi Yamada y el formato de álbum ilustrado. Mientras aquel se centra en qué hacer con una idea, La valentía de soñar: Cree en ti para llegar más lejos (Álbumes ilustrados) pone el foco en confiar en uno mismo para perseguir sueños.",
+      "texto": "En diálogo con ¿Qué haces con una idea?, de Kobi Yamada, este álbum conserva la firma del autor pero adopta el marco de Álbumes ilustrados junto a Charles Santoso. Respecto a Otros: Todos somos el otro de alguien (Imprescindibles), de Kobi Yamada, se distingue por centrar su relato en un mapache y en el impulso ante los propios objetivos.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410318977"
+        "isbn-9788410318977",
+        "isbn-9788410318472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d7d201b8457e1ec",
-  "origen": "meta-web"
+  "fuente_hash": "c10170200b901c61",
+  "origen": "gemini-web"
 }

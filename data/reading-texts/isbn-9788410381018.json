@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción dispuestos a un volumen extenso de 736 páginas de Poul Anderson en torno a una patrulla del tiempo. No encaja con quien busca una lectura breve o contemporánea realista.",
+      "texto": "Poul Anderson pone el tiempo en el centro de La patrulla del tiempo (Best Seller | Ficción). Penguin Bolsillo lo presenta en Ficción y el catálogo lo clasifica en ciencia ficción y relatos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en libro de bolsillo de Penguin Bolsillo, lo que reduce el tamaño de La patrulla del tiempo pese a sus 736 páginas. Aun así sigue siendo un volumen grueso: se maneja mejor en casa, en un sillón o en la mesilla que llevándolo a diario en el bolso. Quien busque leer a Poul Anderson en trayectos cortos debe valorar ese grosor antes de elegirlo como lectura de transporte.",
+      "texto": "736 páginas alcanza La patrulla del tiempo (Best Seller | Ficción) en libro de bolsillo de Penguin Bolsillo. Consta en tapa blanda y sin otro formato registrado.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un mundo imposible (Best Seller | Ficción), de Julio Rojas, comparte con La patrulla del tiempo (Best Seller | Ficción) la misma colección de Penguin Bolsillo. Poul Anderson titula en torno a una patrulla del tiempo; Julio Rojas titula en torno a un mundo imposible.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466382632"
       ]
     }
   ],

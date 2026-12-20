@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que prefieran un libro corto de una sola autora, Arantxa Iturbe Artola, con 66 páginas en castellano. El título Estaciones del vacío sugiere un recorrido por etapas y por la idea de vacío, sin convertirlo en relato. Quien busque narrativa extensa o una antología colectiva encontrará un volumen poético breve.",
+      "texto": "Arantxa Iturbe Artola concentra Estaciones del vacío en 66 páginas de poesía. Quien compara poemarios por extensión puede situarlo por debajo de Madre de lunas y cunas: Latidos compartidos y de Mi vida en una poesía, ambos en su catálogo afín. Talón de Aquiles lo publicó el 2025-10-20.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estaciones del vacío, de Arantxa Iturbe Artola, está disponible solo en tapa blanda. La edición de Talón de Aquiles reúne 66 páginas en castellano, por lo que cabe en un bolso y se puede leer o releer por poemas en ratos cortos. No figura una edición digital entre los formatos disponibles.",
+      "texto": "Talón de Aquiles sacó el 2025-10-20 Estaciones del vacío en tapa blanda. El ejemplar de Arantxa Iturbe Artola suma 66 páginas en castellano. Esa brevedad es el dato práctico central frente a otros poemarios de Talón de Aquiles citados como afines.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "fecha_publicacion",
+        "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madre de lunas y cunas: Latidos compartidos, de Raquel Romarís, comparte Talón de Aquiles, pero su título se centra en la madre y las cunas. Algo referente al alma, de Carla Laredo, nombra el alma frente al vacío de Arantxa Iturbe Artola.",
+      "evidencias": [
+        "afines_catalogo",
+        "editorial",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388043239",
+        "isbn-9791388122132"
       ]
     }
   ],

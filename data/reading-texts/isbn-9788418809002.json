@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica de Anabel Colazo en un volumen breve de 116 páginas, Encuentros cercanos (Anabel Colazo). También se incluye en misterio y thriller y en ciencia ficción, así que no es solo álbum infantil. No encaja con quien busca una novela larga solo en texto.",
+      "texto": "Encuentros cercanos (Anabel Colazo) combina ciencia ficción y misterio mediante una narración gráfica de Anabel Colazo. Su clasificación incluye ambos géneros, de modo que se sitúa en el cruce entre los encuentros sugeridos por el título y una propuesta visual de intriga.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 116 páginas en edición de Ediciones la Cúpula. Es manejable para leer en papel de una sentada, llevarlo en una bolsa y prestarlo. No consta en Kindle, por lo que la lectura en móvil no está entre los formatos disponibles.",
+      "texto": "Las 116 páginas de Encuentros cercanos (Anabel Colazo) se publicaron en tapa blanda. Ediciones la Cúpula editó este cómic en castellano el 2021-08-12, con ISBN 9788418809002. El volumen reúne la obra gráfica de Anabel Colazo en esa encuadernación.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No mires atrás (NOVELA GRAFICA) comparte con Encuentros cercanos (Anabel Colazo) la autoría de Anabel Colazo y el uso de la narración gráfica para tratar asuntos próximos al misterio. La primera introduce a Blanca y su relación con la existencia de fantasmas; la segunda se clasifica también como ciencia ficción y plantea los encuentros como referencia de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410264816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "79b61bfcabfd43b3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

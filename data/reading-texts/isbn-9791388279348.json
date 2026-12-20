@@ -1,32 +1,32 @@
 {
   "id": "isbn-9791388279348",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a los pasatiempos de lógica y las investigaciones criminales que desean participar en la resolución de los casos. Se aleja de las preferencias de quienes buscan una novela policiaca convencional para leer de principio a fin.",
+      "texto": "Detective Lógico protagoniza los tres volúmenes que reúne este estuche Murdle de G. T. Karber. Incluye Resuelve el crimen, Más crimenes por resolver y Muchos más crimenes por resolver para seguir la serie seguida.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El estuche en tapa blanda reúne un total de 1160 páginas distribuidas entre los tres volúmenes. La separación en libros permite utilizar cada entrega por separado durante las sesiones de resolución de misterios.",
+      "texto": "1160 páginas en tapa blanda suma Temas de Hoy al juntar los tres volúmenes Murdle. Es un estuche impreso único, sin Kindle ni audiolibro para los casos del Detective Lógico.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Merry Murdle comparte autoría, protagonista y temática criminal con este estuche. La diferencia está en la ambientación festiva de sus investigaciones, mientras que el estuche reúne tres volúmenes de juegos de deducción.",
+      "texto": "Merry Murdle, de G. T. Karber, concentra un caso en fiestas tranquilas interrumpidas. Este estuche se diferencia al reunir Murdle: Resuelve el crimen, Murdle: Más crimenes por resolver y Murdle: Muchos más crimenes por resolver.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
@@ -36,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d1165af5cdb7274",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a14368d3ab4ef244",
+  "origen": "meta-web"
 }

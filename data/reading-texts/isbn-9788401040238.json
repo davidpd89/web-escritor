@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia real de migración en patera y ascenso a supermodelo, contada por Cheikh Kane y María Albarral. No encaja con quien espera un ensayo académico o un manual de autoayuda, aunque la editorial lo sitúe cerca.",
+      "texto": "Historias reales de migración y ascenso profesional marcan el encaje de Cheikh Kane y María Albarral. El subtítulo sitúa el relato en el tránsito desde viajar en patera hasta alcanzar el mundo de la moda.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido vital de Cheikh Kane se presenta en Plaza & Janés con un enfoque testimonial en primera persona o coautoría. En la ficha editorial también figura bajo autoayuda y ensayo.",
+      "evidencias": [
+        "autores",
+        "editorial",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata el recorrido de emigrar en patera a convertirse en supermodelo, con el objetivo de construir una casa para la madre. El libro de Cheikh Kane, de 288 páginas, lo expone como historia real de un sueño imposible desde la memoria personal.",
+      "modulo": "que_formato_elegir",
+      "texto": "Plaza & Janés ofrece 288 páginas en tapa blanda y también dispone de edición Kindle. Ambas opciones corresponden al mismo lanzamiento del 2026-09-17 en castellano, con la diferencia de soporte físico o electrónico.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 288 páginas de Plaza & Janés aguantan la lectura continua y el préstamo. En Kindle se lleva entero en el móvil y permite buscar fragmentos, sin audiolibro entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Con Kilómetros infinitos: Autismo, ultradistancia y la carrera más exigente del mundo (Obras diversas) coincide en el relato de superación individual ligado a una trayectoria concreta. Se aparta de Pasiones regias: De los Saboya a los Borbones, las intrigas palaciegas más desconocidas y escandalosas de la Historia (Obras diversas) por centrarse en una biografía contemporánea y no en crónica dinástica.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788401039669",
+        "isbn-9788401042102"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "41cde5f225c2d566",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

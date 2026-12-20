@@ -1,33 +1,43 @@
 {
   "id": "isbn-9788412957211",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca terror y misterio en una historia de infección, como anuncia Expediente Z 1. Infección. Con 360 páginas y cuatro autores, Fernando Lafuente, Jacobo Feijóo, Raelana Dsagan y Pedro Escudero, no encaja con quien evite el terror.",
+      "texto": "Fernando Lafuente, Jacobo Feijóo, Raelana Dsagan y Pedro Escudero firman Expediente Z 1. Infección. El título lo identifica como el n.º 1 y une terror, misterio y tiempo libre en 360 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Expediente Z 1. Infección reúne a Fernando Lafuente, Jacobo Feijóo, Raelana Dsagan y Pedro Escudero en tapa blanda de Suseya Ediciones, publicada el 2025-02-03. Con 360 páginas de terror y misterio, la cubierta flexible aligera un volumen ya grueso para leerlo en trayectos, aunque se doblará antes si va suelto en la mochila o se presta. La decisión es solo en papel: quien quiera alternar con el móvil o escucharlo tendrá que buscar otro título, porque los formatos disponibles se limitan a la tapa blanda.",
+      "texto": "360 páginas suma Expediente Z 1. Infección en tapa blanda de Suseya Ediciones. La edición en castellano está fechada el 2025-02-03 y no aparece en otro formato. El 1 del título lo identifica como primera entrega numerada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Librojuego de la Persecución anuncia expresamente su condición de librojuego. Expediente Z 1. Infección se presenta como expediente numerado y coloca la infección en el subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399246919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59061c17b7f8eab0",
+  "fuente_hash": "db431f961d1b283a",
   "origen": "meta-web"
 }

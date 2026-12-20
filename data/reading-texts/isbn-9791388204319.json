@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de fantasía y romance que aceptan un estuche extenso, de 900 páginas. Quien busque una lectura breve o sin componente romántico encontrará aquí una propuesta más exigente en tiempo.",
+      "texto": "Rachel Gillig reúne EL REY PASTOR en formato de estuche, pensado para quien sigue una historia de fantasía con un rey pastor en el centro. El romance forma parte del planteamiento, así que el interés no está solo en el mundo fantástico.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El estuche en tapa blanda reúne 900 páginas en formato físico, pensado para conservarse junto y leerse en casa. Su extensión hace menos práctico llevarlo a diario que un volumen suelto.",
+      "texto": "Editorial Hidra presenta Estuche EL REY PASTOR en tapa blanda, con 900 páginas en total. La fecha editorial es 2026-10-19. No se ofrece el estuche en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche Amor en borrador: La magia de las historias olvidadas y El cuaderno de los amores perdidos (Lit - New Adult) también se vende como estuche con dos títulos nombrados. EL REY PASTOR se diferencia porque su título remite a un rey pastor y a la fantasía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370311711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "082a2f43f57939f2",
+  "fuente_hash": "0bf43184c84719c6",
   "origen": "meta-web"
 }

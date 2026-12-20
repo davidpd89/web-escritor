@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de ciencia ficción que disfrutan de la narrativa breve y prefieren alternar historias dentro de un mismo volumen. Su estructura de relatos se aparta de las preferencias de quienes buscan una novela extensa con una única trama continuada.",
+      "texto": "Máscara (N.Ed.): Maska (Los Aerolitos), de Stanislaw Lem, se sitúa en la ciencia ficción y los relatos. La obra combina una presentación narrativa breve con una referencia a la máscara como motivo central del título. Su inclusión en Los Aerolitos permite identificar la colección editorial a la que pertenece.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 424 páginas y permite disfrutar de los relatos en papel con una encuadernación flexible. La edición Kindle facilita alternar sesiones breves de lectura en el móvil o lector electrónico sin transportar el volumen físico.",
+      "texto": "Impedimenta publica Máscara (N.Ed.): Maska (Los Aerolitos) en tapa blanda, con 424 páginas, y también ofrece Kindle. La edición impresa en castellano lleva el ISBN 9791387641481. El volumen de Stanislaw Lem conserva la identificación N.Ed. y pertenece a Los Aerolitos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La invención de Morel; El gran Serafín (Letras Hispánicas), de Adolfo Bioy Casares, comparte con Máscara (N.Ed.): Maska (Los Aerolitos), de Stanislaw Lem, una presentación vinculada a la ficción especulativa y a formas narrativas que permiten reunir distintos textos. La diferencia está en su identificación: Adolfo Bioy Casares aparece con dos títulos separados, mientras que Stanislaw Lem presenta Máscara bajo la denominación Maska dentro de Los Aerolitos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437603391"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "84278c50d946438c",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

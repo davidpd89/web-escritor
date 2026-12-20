@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea interesados en una obra de Bekim Sejranović de 244 páginas. Quien busque misterio, fantasía o no ficción encontrará una propuesta de otro género.",
-      "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "De ningún lugar a ninguna parte: 14, de Bekim Sejranović, se ofrece en tapa blanda en La Caja Books. Con 244 páginas, resulta práctica para transportar en una bolsa, leer en casa por sesiones y anotar al margen. Es el único formato disponible, así que la decisión es asumir el papel frente a la pantalla.",
+      "texto": "Bekim Sejranović titula su libro De ningún lugar a ninguna parte: 14, con ese desplazamiento entre dos negaciones como carta de presentación. La Caja Books lo publica en castellano con 244 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "De ningún lugar a ninguna parte: 14, de Bekim Sejranović, salió el 2025-04-09 en La Caja Books. El volumen en castellano suma 244 páginas y lleva el ISBN 9788417496982. Su encuadernación es en tapa blanda y no figura otra presentación en los formatos disponibles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El futuro es un lugar extraño, de Cynthia Rimsky, comparte con De ningún lugar a ninguna parte: 14 la idea de lugar en el título. Uno lo formula como extrañeza y el otro como trayecto de ningún lugar a ninguna parte.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788439745228"
       ]
     }
   ],

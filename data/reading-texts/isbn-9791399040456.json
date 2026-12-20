@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791399040456",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El conflicto de Gaza y su dimensión televisiva constituyen el asunto de Gaza: Un genocidio televisado: 16 (Encuentros), de Mohamed Safa. Sus 176 páginas se orientan a lectores adultos interesados en política internacional y conflictos contemporáneos, no a quienes buscan una novela de ficción o una lectura ajena a la violencia política.",
+      "texto": "Mohamed Safa escribe Gaza: Un genocidio televisado: 16 (Encuentros), incluido por la editorial en historia. Gaza y su representación televisada definen el asunto de este volumen de Encuentros.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gaza: Un genocidio televisado: 16 (Encuentros) reúne 176 páginas en un volumen de tapa blanda. Su extensión permite abordar el tema de Gaza y su exposición televisiva mediante una lectura continuada o regresar a pasajes concretos para consultarlos. Ediciones del Oriente y del Mediterráneo ofrece esta obra de Mohamed Safa en formato impreso.",
+      "texto": "176 páginas en tapa blanda reúne Gaza: Un genocidio televisado: 16 (Encuentros), de Mohamed Safa, en Ediciones del Oriente y del Mediterráneo. Publicado el 28 de enero de 2026 e incluido en historia, se registra únicamente en esa edición impresa en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro negro de Gaza: Testimonios de un genocidio: 9 (encuentros), de Gonzalo Delgado y Jose Elías Rodríguez, comparte Gaza y la palabra genocidio con el libro de Mohamed Safa. Se diferencian en el enfoque nombrado: testimonios frente a genocidio televisado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399040463"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c31243a6bc88dfb6",
-  "origen": "copilot-web"
+  "fuente_hash": "77c26b6535f1b991",
+  "origen": "meta-web"
 }

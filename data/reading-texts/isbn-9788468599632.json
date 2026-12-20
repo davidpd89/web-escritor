@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788468599632",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en adquirir conocimientos sobre naturopatía desde una perspectiva formativa. Su temática pertenece al ámbito de la salud, por lo que responde a necesidades de aprendizaje antes que a la búsqueda de una lectura narrativa o de entretenimiento.",
+      "texto": "Base de la Naruropatía 2ª Edición, de Marcos Vélez, se presenta como base de esa disciplina en segunda edición. Es un manual de Bubok Publishing, no un título de divulgación general de salud.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 261 páginas en un volumen flexible. Este formato permite alternar la lectura continuada con consultas puntuales y facilita el subrayado y la incorporación de anotaciones durante el estudio.",
+      "texto": "261 páginas en tapa blanda forman la edición de Bubok Publishing, en castellano y con fecha editorial 2026-11-01. Base de la Naruropatía 2ª Edición consta solo en ese formato, sin Kindle ni audiolibro. Es la 2ª Edición del manual de Marcos Vélez.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apuntes multidisciplinarios, de Román Jiménez Vera, Eloisa Mendoza Vázquez, José Adolfo Pérez De la Rosa y Arturo Magaña Contreras, reúne apuntes de varias disciplinas y firma colectiva. Base de la Naruropatía 2ª Edición, de Marcos Vélez, se concentra en una sola materia y llega en segunda edición. Uno dispersa el foco; el otro lo cierra sobre su disciplina.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788468598871"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28bfb0644054a093",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8cd7109f55ea0e1e",
+  "origen": "meta-web"
 }

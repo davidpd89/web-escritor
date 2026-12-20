@@ -1,31 +1,46 @@
 {
   "id": "isbn-9791388586354",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita Economía y empresa y Manuales y formación sobre Tacógrafo digital-TMVI0014, con 158 páginas en castellano. No encaja con quien busca ficción o divulgación general, porque es un manual técnico de Ediciones Playa Blanca.",
+      "texto": "El funcionamiento del tacógrafo digital es la materia de Tacógrafo digital-TMVI0014, de María José Jiménez García. El código TMVI0014 identifica un contenido formativo concreto, relacionado con el uso de este dispositivo y situado en el ámbito profesional.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 158 páginas, dentro de los formatos disponibles. Ese formato permite subrayar y llevar el manual a clase o al puesto de trabajo, con edición de Ediciones Playa Blanca en tapa blanda.",
+      "texto": "Tacógrafo digital-TMVI0014 se presenta en tapa blanda, con 158 páginas en castellano. Ediciones Playa Blanca publica el manual de María José Jiménez García con el ISBN 9791388586354 y fecha del 15 de octubre de 2026. El volumen corresponde específicamente al contenido identificado como TMVI0014.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "edicion"
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Normas de operación de las redes de distribución eléctrica-ELEE013PO, de Beatriz Coronado García, comparte con Tacógrafo digital-TMVI0014 el estudio de materias técnicas identificadas mediante códigos formativos. La primera trata las normas operativas de las redes de distribución eléctrica; María José Jiménez García dedica su obra al tacógrafo digital, bajo el código TMVI0014.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388586026"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b69c7aec6af0a62b",
-  "origen": "meta-web"
+  "fuente_hash": "fef727f2bede0268",
+  "origen": "copilot-web"
 }

@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómics de terror que prefieren adquirir una serie completa frente a comprar entregas independientes. Su combinación de narrativa gráfica y temática de terror se aparta de las preferencias de quienes buscan ficción exclusivamente en prosa o historias alejadas de ese género.",
+      "texto": "The weirdnauts - pack serie completa condensa en 196 páginas el trabajo conjunto de Alejandro Cruz Santana y Hugo Martín Crespo. Encaja con quien quiere reunir toda la serie de golpe bajo un registro de terror gráfico.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El pack en tapa blanda comprende 196 páginas en castellano y reúne la serie completa. Este formato permite continuar la lectura de la colección sin tener que adquirir las entregas por separado y conservar el conjunto como una unidad.",
+      "texto": "Unrated Comics reúne el pack en una edición de 196 páginas en castellano, fechada el 2026-11-30. El catálogo solo contempla Tapa blanda para este ISBN 9791399191004.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The Weirdnauts #4: Dolorum Ratio (4 de 7): 1, de Alejandro Cruz Santana, permite cotejar una entrega individual frente al pack completo. Por su parte, Black candy (Comics autores españoles), de Alejandro Cruz Santana, Antonio Sachs, mantiene al guionista en otro proyecto de viñetas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412688153",
+        "isbn-9788419949332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "457fa0d13ddb18f4",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

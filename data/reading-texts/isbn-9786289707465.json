@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luis Alfredo Clément presenta El sueño americano está en casa: Una autobiografía para leer en 308 páginas. Conviene a quien lee autobiografías con acento familiar; quien busque ficción o una biografía de un personaje público encontrará un relato personal.",
+      "texto": "Luis Alfredo Clément presenta El sueño americano está en casa: Una autobiografía para leer como autobiografía. Quien busca un relato de vida en primera persona tiene aquí esa propuesta, desarrollada en 308 páginas.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "308 páginas en tapa blanda de Editorial Proyectos Sin Límites dan un ejemplar ligero para leer por capítulos. Es el único formato disponible para El sueño americano está en casa: Una autobiografía para leer.",
+      "texto": "Editorial Proyectos Sin Límites edita El sueño americano está en casa: Una autobiografía para leer en tapa blanda. La extensión es de 308 páginas y no consta otro formato disponible.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calles que he vivido se acerca a El sueño americano está en casa: Una autobiografía para leer por el componente de experiencia vivida que anuncia su título. La diferencia es que este libro se define expresamente como autobiografía de Luis Alfredo Clément.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399211337"
       ]
     }
   ],

@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791387932589",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales que trabajan en rehabilitación hospitalaria y necesitan ordenar la demanda, el triaje fisioterapéutico y la priorización de acceso al tratamiento. No encaja con lectores que busquen una introducción general a la fisioterapia, porque el tema es organizativo y específico.",
+      "texto": "La gestión de las solicitudes de rehabilitación hospitalaria mediante triaje fisioterapéutico es el asunto de Gestion de la demanda en rehabilitación hospitalaria de triaje fisioterapeutico y priorización de acceso al tratamiento. Maria del Carmen Tormo Crespo plantea un contenido para adultos interesados en la organización de servicios de fisioterapia y los criterios de prioridad asistencial.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gestion de la demanda en rehabilitación hospitalaria de triaje fisioterapeutico y priorización de acceso al tratamiento, de Maria del Carmen Tormo Crespo, está en tapa blanda, con 50 páginas en castellano, un volumen corto que se guarda junto a los protocolos y se consulta entre pacientes. La edición es de Grupo Editor RCA, con publicación el 2026-09-24. Como el único formato disponible es la tapa blanda, la lectura es en papel y no en Kindle ni en audiolibro.",
+      "texto": "Gestion de la demanda en rehabilitación hospitalaria de triaje fisioterapeutico y priorización de acceso al tratamiento se publica en tapa blanda, con 50 páginas. Grupo Editor RCA presenta esta edición en castellano, identificada con el ISBN 9791387932589.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formato_edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Neumología y patología respiratoria pediátrica: Oposición al Servicio Murciano de Salud · Pediatría hospitalaria (Temas 33 a 41) comparte con Gestion de la demanda en rehabilitación hospitalaria de triaje fisioterapeutico y priorización de acceso al tratamiento su orientación hacia conocimientos profesionales del ámbito hospitalario. La obra de María V C Crespo, Nora A Donisanu Peñaranda y Miriam Jiménez Pérez se centra en contenidos clínicos de pediatría, mientras Maria del Carmen Tormo Crespo aborda la organización del acceso a rehabilitación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786630514155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e41ef60a104cb3e8",
-  "origen": "meta-web"
+  "fuente_hash": "1e64b764c2646a48",
+  "origen": "copilot-web"
 }

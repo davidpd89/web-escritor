@@ -4,23 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la literatura de terror que buscan una obra de extensión intermedia. Por su género, queda fuera de las preferencias de quienes evitan las historias destinadas a provocar inquietud.",
+      "texto": "Dentro de la narrativa contemporánea, Encuentro en el umbral del tiempo de Raúl Carlos Miguel Brest cuenta con 294 páginas. Se publicó en castellano el 2026-10-02 con ISBN 9798237839739.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 294 páginas y permite alternar la lectura en casa con los desplazamientos cotidianos. Su encuadernación flexible facilita llevar el ejemplar en una mochila.",
+      "texto": "Firmada y editada por Raul Carlos Miguel Brest, la edición en español de Encuentro en el umbral del tiempo reúne 294 páginas en tapa blanda con ISBN 9798237839739. Su publicación figura el 2026-10-02 y no dispone de alternativas en tapa dura, e-book ni audiolibro dentro del catálogo. Si se necesita un ejemplar físico de 294 páginas, esta referencia concentra la única opción disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de un náufrago de sí mismo y El embrujo esmeralda aparecen junto a Encuentro en el umbral del tiempo en el catálogo. A diferencia de Don Quijote de la Mancha: Puesto en castellano actual íntegra y fielmente por Andrés Trapiello (Contemporánea), esta obra no figura como revisión de un clásico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409892242",
+        "isbn-9788423355235",
+        "isbn-9791388470950"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d2883b062a156f4f",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

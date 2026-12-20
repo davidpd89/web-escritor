@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en la fantasía y los temas espirituales. Sus 40 páginas responden mejor a la búsqueda de una lectura breve que a la de una novela fantástica extensa.",
+      "texto": "Melina Fernández Moreira y Héctor Fernández Moreira firman Luna de sangre (EL EQUILIBRIO DE MORFEO), de 40 páginas para público infantil. La luna de sangre del título aporta su imagen fantástica central.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura ofrece unas cubiertas resistentes para las lecturas infantiles repetidas. Sus 40 páginas permiten plantear sesiones de lectura compartida sin dividir el libro en numerosas jornadas.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la fantasía con Narnia: El sobrino del mago (el libro de la película), cuya historia gira alrededor de un objeto mágico y el acceso a otro mundo. Luna de sangre (EL EQUILIBRIO DE MORFEO) combina su orientación fantástica con la temática espiritual en un volumen de 40 páginas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Luna de sangre llega en tapa dura con 40 páginas y la marca EL EQUILIBRIO DE MORFEO. Melina Fernández Moreira y Héctor Fernández Moreira firman esta edición de Babidi-bú en castellano. No hay alternativa en tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los cuentos de Agatha reúne cuentos bajo el nombre de Agatha, mientras Luna de sangre (EL EQUILIBRIO DE MORFEO) se ordena en EL EQUILIBRIO DE MORFEO. Ambos se leen como fantasía infantil, pero uno anuncia colección de cuentos y el otro una imagen lunar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410647329"
+        "isbn-9789801882763"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22c0796c6935be60",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a1338bda7c3f9f19",
+  "origen": "meta-web"
 }

@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El pez en la chistera, de Tomàs Camacho, encaja con lectores de poesía y ensayo que buscan un libro en castellano de 178 páginas. No encaja con quien busca narrativa infantil o juvenil, porque la editorial lo incluye en poesía.",
+      "texto": "El pez en la chistera, de Tomàs Camacho, se incluye en poesía y alcanza 178 páginas en Lulu.com. Esa extensión, fechada el 2022-10-20, da un poemario más largo que los volúmenes breves de poesía en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El pez en la chistera, de Tomàs Camacho, figura como tapa blanda, en edición de Lulu.com en castellano. Consta de 178 páginas en formato tapa blanda, con fecha de publicación 2022-10-20. Ese volumen se lleva en mochila y se guarda en estantería sin requerir funda rígida.",
+      "texto": "178 páginas en tapa blanda componen la edición de Lulu.com de El pez en la chistera, de Tomàs Camacho. Solo consta ese impreso en castellano del 2022-10-20, sin Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "titulo",
+        "autores",
         "idioma",
-        "numero_paginas",
-        "formato_edicion",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apapachar, de Andrea Bravo Camacho, comparte apellido Camacho con Tomàs Camacho, pero es otra autora y otro título. El pez en la chistera se distingue por esa imagen del pez y la chistera.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388036484"
       ]
     }
   ],

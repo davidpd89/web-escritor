@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de terror (Colección Oro) encaja con lectores que disfrutan de las historias breves destinadas a provocar miedo o inquietud. Su estructura de cuentos permite alternar distintas sesiones de lectura, frente a quienes prefieren seguir una única trama novelesca o evitan el contenido perturbador.",
+      "texto": "Cuentos de terror (Colección Oro), firmado por Benjamin Briggent, organiza su contenido en piezas breves de terror dentro de Colección Oro. Plutón Ediciones lo publica en castellano con 320 páginas el 2026-11-16.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Plutón Ediciones contiene 320 páginas en castellano. La encuadernación rígida protege el volumen durante las consultas y relecturas de los cuentos, además de resultar adecuada para conservarlo en una colección personal o entregarlo como regalo.",
+      "texto": "Plutón Ediciones entrega Cuentos de terror (Colección Oro) en la edición Tapa dura · Plutón Ediciones, con 320 páginas en castellano. El volumen de Benjamin Briggent está identificado con ISBN 9791387952891 y fecha 2026-11-16. No se registran ediciones en tapa blanda, Kindle ni audiolibro dentro de formatos disponibles.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
         "idioma",
-        "categorias"
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los crímenes de la Rue Morgue y otros cuentos (Flash Relatos): Ediciones icónicas, de Edgar Allan Poe: Los crímenes de la Rue Morgue y otros cuentos (Flash Relatos): Ediciones icónicas, de Edgar Allan Poe coincide en el formato de relato breve, pero se apoya en un corpus clásico distinto. Frente a Tierra de meigas: Cuentos de miedo, muerte y otros menesteres, de Amparo Montejano: Tierra de meigas: Cuentos de miedo, muerte y otros menesteres, de Amparo Montejano, cambia el imaginario hacia la tradición de meigas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491057949",
+        "isbn-9788412639056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9f8a46732efe294b",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque el diario de Anne Frank en 384 páginas, en tapa blanda de Newton Compton Editores y en castellano. La extensión es menor que la de volúmenes que suman cuentos, así que se centra en el diario que anuncia el título. No encaja con quien quiera un pack con otro título o una edición escolar señalada como tal.",
+      "texto": "Diario (HISTORIAS INOLVIDABLES) presenta a Anne Frank dentro de esa colección de Newton Compton Editores. Quien quiere el diario sin el añadido de cuentos de otros volúmenes tiene aquí esa presentación concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para sus 384 páginas de Newton Compton Editores. Es el formato para leer en papel, prestar el ejemplar y conservarlo junto a otras ediciones de Anne Frank. Al no constar Kindle ni audiolibro, la lectura dependerá de llevar el libro encima.",
+      "texto": "Newton Compton Editores ofrece tapa blanda y Kindle para Diario (HISTORIAS INOLVIDABLES). La edición impresa suma 384 páginas.",
       "evidencias": [
-        "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diarios de la casa de atrás / Cuentos: Cuentos / Stories (Contemporánea | Narrativa) añade cuentos al diario, a diferencia de Diario (HISTORIAS INOLVIDABLES). Diario de Anne Frank (nueva edición escolar) (Contemporánea | Narrativa) se anuncia como edición escolar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466378567",
+        "isbn-9788466380713"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a907b0f248163079",
+  "fuente_hash": "c6d3823ceab44916",
   "origen": "meta-web"
 }

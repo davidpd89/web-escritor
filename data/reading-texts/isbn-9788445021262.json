@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción dispuestos a una novela de 496 páginas de Sakyo Komatsu. Quien busque una lectura breve o realista encontrará una extensión y un género distintos.",
+      "texto": "Sakyo Komatsu firma Japan Sinks (Ciencia Ficción), con Japan y Sinks en inglés en el título. Booket lo publica en castellano con 496 páginas. Es una novela extensa de ciencia ficción, sin número de entrega en el título.",
       "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, como libro de bolsillo, se transporta mejor pese a las 496 páginas. En Kindle se evita el grosor y se lee en el móvil o en un lector.",
+      "texto": "Booket lo publica como libro de bolsillo en tapa blanda y también en Kindle. La edición impresa de Japan Sinks (Ciencia Ficción) tiene 496 páginas.",
       "evidencias": [
+        "editorial",
         "edicion",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animales difíciles: La Humanidad está en juego: 4 (Novela), de Rosa Montero, anuncia en el subtítulo que la Humanidad está en juego. Sakyo Komatsu titula en cambio Japan Sinks (Ciencia Ficción), con Japan y Sinks como referencias del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788432249280"
       ]
     }
   ],

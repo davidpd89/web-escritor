@@ -1,30 +1,35 @@
 {
   "id": "isbn-9788428378673",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a personas que se forman para diseñar y organizar acciones de formación profesional. Su contenido responde a necesidades de planificación docente y aplicación normativa, en lugar de abordar la educación desde una perspectiva exclusivamente teórica.",
+      "texto": "Diseñar y secuenciar programaciones didácticas para los grados A, B y C de Formación Profesional es el objetivo de este manual de Mónica Suárez Martínez y Mario Corrales Álvarez. Desarrolla el Certificado de Competencia SSC_B_1705, de 90 horas, y trata la aplicación de la normativa, la organización temporal de la enseñanza y la coordinación de acciones formativas.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El manual se presenta en tapa blanda y consta de 312 páginas. El soporte impreso permite marcar apartados, incorporar anotaciones y consultar contenidos concretos durante la preparación de programaciones didácticas.",
+      "texto": "Con 312 páginas, 1705 Programación didáctica de los Grados A/B/C (Servicios Socioculturales y a la Comunidad) tiene una edición en tapa blanda publicada por Ediciones Paraninfo. El volumen está escrito en castellano y su fecha de publicación es el 10 de noviembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autores y ámbito profesional con 1706 Gestión de materiales, medios y recursos didácticos (Servicios Socioculturales y a la Comunidad). Ambos desarrollan certificados de competencia diferentes: este manual aborda la planificación de las acciones formativas, mientras que el otro se ocupa de los recursos empleados en la enseñanza.",
+      "texto": "1706 Gestión de materiales, medios y recursos didácticos (Servicios Socioculturales y a la Comunidad) pertenece al mismo ámbito de formación y comparte autores con este manual. La diferencia está en el objeto de trabajo: 1705 Programación didáctica de los Grados A/B/C (Servicios Socioculturales y a la Comunidad) se ocupa de diseñar y temporalizar la programación, mientras que el título afín trata la gestión de los recursos didácticos.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -34,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c924d59ea5958bb3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "65f41f618f7a0ed7",
+  "origen": "copilot-web"
 }

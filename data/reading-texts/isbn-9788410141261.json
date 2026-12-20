@@ -4,26 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zechen Xu firma Historias del extrarradio: 83, narrativa contemporánea de 232 páginas para público adulto. Quien busque fantasía, misterio o un libro infantil no encontrará ese registro aquí.",
+      "texto": "Historias del extrarradio: 83, de Zechen Xu, se presenta como narrativa contemporánea vinculada al extrarradio. El título sitúa el interés en ese espacio y lo identifica con el número 83, mientras su edición de 232 páginas corresponde al sello Narrativa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Historias del extrarradio: 83 se puede leer en Tapa blanda o en Kindle, según se prefiera papel o pantalla. Sus 232 páginas se llevan enteras en el móvil con Kindle y en papel resultan un volumen manejable.",
+      "texto": "Historias del extrarradio: 83 ofrece dos formatos: tapa blanda y Kindle. La edición impresa de Narrativa tiene 232 páginas y está publicada en castellano; Kindle figura como alternativa digital del título de Zechen Xu.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "77338bda3c5e1eb5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

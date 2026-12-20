@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La familia Zarigüeya / The Opossum Family, de María Del Sol Peralta, encaja con niños que disfrutan de historias sobre animales y familia, para leer con un adulto o solos según su nivel lector. Con 64 páginas, resulta menos adecuado para quien busque una novela larga o un libro de actividades.",
+      "texto": "María Del Sol Peralta presenta a La familia Zarigüeya / The Opossum Family con título en castellano y en inglés. Las 64 páginas y su ubicación infantil marcan una lectura breve centrada en esa familia animal. También aparece vinculada a arte y diseño, un dato útil si se busca un álbum infantil con componente visual.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, un formato ligero para llevar las 64 páginas en la mochila o leer en casa. Su extensión corta permite terminar la historia en pocas sesiones y releerla con facilidad.",
+      "texto": "Para el ISBN 9786287659452 consta una sola presentación: rústica. Las opciones Kindle y audiolibro quedan fuera de las alternativas asociadas a este identificador.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El patio / The Playground sitúa su escena en el patio, mientras La familia Zarigüeya / The Opossum Family sigue a una familia animal. Manuel y sus amigas, las letras mágicas: 0 (La casita esdrújula) pone el acento en las letras mágicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073881975",
+        "isbn-9791388537271"
       ]
     }
   ],

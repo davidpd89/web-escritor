@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una aproximación en cómic y novela gráfica a Virginia Woolf, con Liuba Gabriele como autora. No encaja con quien prefiera una biografía solo en texto y sin viñetas.",
+      "texto": "Virginia Woolf: 0 acerca su figura en formato de cómic y novela gráfica, con Liuba Gabriele como autora. Interesa a quien busque una vida contada en viñetas, no una biografía solo en prosa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en La Otra H, con 136 páginas. Su brevedad permite leerlo de una sentada, llevarlo fuera de casa y prestarlo sin cargar un volumen grueso. La cubierta flexible pide cuidado en la mochila y no hay alternativa en Kindle para leer en pantalla.",
+      "texto": "136 páginas en tapa blanda forman Virginia Woolf: 0, de Liuba Gabriele, en La Otra H desde el 2022-10-18. Es cómic y novela gráfica en castellano y solo consta ese impreso, sin Kindle.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angela Davis: 0, de Mel Zohar, sigue un planteamiento parecido de figura histórica en cómic. Virginia Woolf: 0 cambia el foco hacia Virginia Woolf y lleva la firma de Liuba Gabriele.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788416763665"
       ]
     }
   ],

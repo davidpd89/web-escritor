@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que buscan lectura para dormir con La niña de las estrellas: Canción de cuna y cuentos para dormir de Alfonso Francés Villarroya. Con 34 páginas y encuadre en infantil, se dirige a lectores pequeños que escuchan cuentos antes de dormir. Quien busque novela juvenil o texto largo no encajará aquí.",
+      "texto": "Lectores de corta edad y adultos que leen en voz alta antes de acostarse tienen en La niña de las estrellas: Canción de cuna y cuentos para dormir una propuesta de Alfonso Francés Villarroya. El título reúne canción de cuna y relatos breves pensados para la hora del sueño dentro del ámbito infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La niña de las estrellas: Canción de cuna y cuentos para dormir está en Tapa dura con 34 páginas, resistente al uso repetido y al préstamo entre hermanos. Ese cartoné aguanta mejor la lectura en cama y el regalo que un rústico fino.",
+      "texto": "Tapa dura y 34 páginas configuran la edición en castellano de La niña de las estrellas: Canción de cuna y cuentos para dormir publicada por Alfonso Francés. La ficha registra esta única encuadernación con fecha del 22 de noviembre de 2026.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a SUEÑOS MÁGICOS: cuentos cortos con valores para dormir: 20 cuentos infantiles ilustrados en MAYÚSCULA para aprender a leer y mejorar la lectura. | Para niños y niñas a partir de 5 años., de Big Bee, este libro se apoya en una canción de cuna y cuentos para dormir sin precisar un conjunto de veinte piezas en mayúscula. Frente a Cuentos para criar con amor y respeto, de Armando Bastida, el enfoque gira hacia la narración breve nocturna más que hacia la crianza.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417605865",
+        "isbn-9781915270672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5cad7757d10fffa2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

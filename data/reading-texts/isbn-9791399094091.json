@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791399094091",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quienes desean conocer mejor la historia personal de su madre y conversar sobre su vida anterior a la maternidad. Las 60 preguntas responden a un interés por la memoria familiar, distinto del de quienes buscan una biografía convencional escrita de principio a fin.",
+      "texto": "Sesenta preguntas articulan Mamá, ¿quién eras antes de mí?: 60 preguntas para descubrir la vida que vivió antes de ti, un cuaderno de Ignacio Novo pensado para recoger recuerdos familiares. Encaja con quienes desean registrar la trayectoria vital de una madre en un formato guiado de 272 páginas.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 272 páginas y puede utilizarse como regalo familiar. El soporte físico permite consultar las preguntas durante distintas conversaciones y conservar el ejemplar junto con otros recuerdos personales.",
+      "texto": "Tapa blanda define la única edición disponible de Frases Vivas Editorial, fechada el 29 de octubre de 2026 en castellano. Sus 272 páginas funcionan como soporte impreso único sin alternativa en tapa dura ni electrónica.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Mamá y Papá, hablad de vuestra vida: 140 preguntas en el libro para que mamá y papá las rellenen, de Habla de tu vida, comparte la mecánica de cuestionario familiar pero acota el recorrido a 60 preguntas centradas en la madre. Con Atlas y Cronos: 1000 preguntas para mentes inquietas, de Abel Segura, difiere al orientar las preguntas a la memoria personal y no al trivia general.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410929654",
+        "isbn-9791388013508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "276462453f8d2dea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8fb6b13c94ad3d1b",
+  "origen": "gemini-web"
 }

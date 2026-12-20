@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo que no le cuento a mamá: El diario de Lina encaja con lectores infantiles interesados en las relaciones familiares y la expresión de la intimidad. Su planteamiento en torno a un diario personal y sus 56 páginas lo diferencian de los libros infantiles centrados en grandes aventuras o mundos imaginarios.",
+      "texto": "Con 56 páginas y el subtítulo El diario de Lina, Lo que no le cuento a mamá: El diario de Lina encaja con lectores infantiles y familias interesadas en relatos breves sobre secretos y vínculos domésticos. María R sostiene la historia en una extensión corta, pensada para sesiones de lectura rápidas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 56 páginas en castellano y presenta una encuadernación flexible. Su extensión permite organizar la lectura en sesiones breves, tanto de manera autónoma como en compañía de un adulto, según la capacidad lectora del niño.",
+      "texto": "Gorka Ruiz de Illa Abad edita Lo que no le cuento a mamá: El diario de Lina en tapa blanda, con 56 páginas en castellano y publicación fechada el 2026-10-29. No se ofrecen variantes en tapa dura ni en lectura digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario secreto de 2 hermanas magas: Magia, pifias y mucha superación. Lectura preadolescente, de Niñas del Mago toma el formato de diario, aunque incorpora fantasía mágica y un salto hacia la preadolescencia. ¿Te cuento un secreto?: El momento ha llegado., de Isabel Muñiz Ordieres, gira en torno a los secretos familiares con un planteamiento distinto al del recorrido de Lina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409924523",
+        "isbn-9788409943128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0137189dd3122fbf",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de historia interesados en el Patronato de protección a la mujer. Quien busque una biografía personal debe contar con ese enfoque institucional del título.",
+      "texto": "Consuelo García del Cid Guerra estudia el Patronato de protección a la mujer desde su origen y su pervivencia. Son 110 páginas de historia sobre esa institución concreta.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Independently Published es en tapa blanda, de 110 páginas. Para Patronato de protección a la mujer: Origen y pervivencia, ese grosor breve en papel facilita consultarlo, subrayarlo y llevarlo sin un volumen rígido.",
+      "texto": "Independently Published presenta Patronato de protección a la mujer: Origen y pervivencia en tapa blanda, con ISBN 9798304516013 y fecha 2024-12-22. Las 110 páginas en castellano forman un volumen manejable para un estudio histórico de Consuelo García del Cid Guerra. No hay tapa dura ni Kindle entre los formatos recogidos.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Isabel Zendal: La mujer que llevó la vacuna de la viruela al fin del mundo (Biblioteca de Historia) también recupera una historia vinculada a una mujer. Patronato de protección a la mujer: Origen y pervivencia se diferencia porque su centro es una institución, no una biografía individual.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387812447"
       ]
     }
   ],

@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo y filosofía y quiere seguir la escritura de Eugenio D' Ors en un segundo volumen. No encaja con quien busque una novela o una obra cerrada en sí misma, porque El Nuevo Glosario; Volume 2 se presenta como continuación y reúne 252 páginas.",
+      "texto": "Eugenio D' Ors firma El Nuevo Glosario; Volume 2, pensado para quien sigue su glosario. El título lo identifica como Volume 2, dato clave para situarlo dentro del conjunto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 252 páginas, adecuada para la lectura pausada y la relectura de fragmentos. El formato blando facilita tenerlo a mano en la mesilla o en la bolsa, aunque se desgasta antes que una tapa dura.",
+      "texto": "252 páginas en tapa blanda forman El Nuevo Glosario; Volume 2 de Eugenio D' Ors. Legare Street Press lo publica en castellano el 2023-07-18 y no hay otro formato entre los disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En Mis Ratos De Soledad: Pensamientos Filosóficos comparte el tono de pensamiento breve, pero se presenta como pensamientos filosóficos. Obras Completas De Marco Tulio Cicerón ... reúne obras completas, frente al glosario de Eugenio D' Ors en su Volume 2.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021222824",
+        "isbn-9781021167248"
       ]
     }
   ],

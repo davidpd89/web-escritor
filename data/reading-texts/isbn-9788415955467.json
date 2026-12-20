@@ -4,33 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un romance oscuro de Hanna Harp en castellano, en la edición de Sombras publicada el 7 de julio de 2026. El propio título lo identifica como DARK ROMANCE, por lo que quien prefiera un romance ligero o sin ese registro no encontrará aquí ese tono. La editorial lo incluye en romance, con 288 páginas de relato.",
+      "texto": "A la caza del cazador (DARK ROMANCE), de Hanna Harp, se presenta expresamente como dark romance, una modalidad de ficción romántica de temática oscura. La expresión «a la caza del cazador» introduce una inversión de papeles entre quien persigue y quien es perseguido, aunque el título no identifica a los personajes implicados.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Sombras tiene 288 páginas y sirve para leer en papel y subrayar o volver a pasajes concretos. En Kindle, el mismo texto de 288 páginas se lleva entero en el móvil. En audiolibro, la misma obra se escucha sin leer la página, por ejemplo al caminar o al conducir.",
+      "texto": "Sombras publica A la caza del cazador (DARK ROMANCE) en tapa blanda, Kindle y audiolibro. La edición impresa de Hanna Harp tiene 288 páginas en castellano; Kindle permite la lectura digital y el audiolibro ofrece la versión para escuchar.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al oeste de la maldad (DARK ROMANCE), de Nikki St. Crowe, comparte con A la caza del cazador (DARK ROMANCE) la identificación expresa como dark romance. La diferencia está en el conflicto sugerido por los títulos: Nikki St. Crowe introduce una referencia espacial asociada a la maldad, mientras que Hanna Harp plantea una dinámica de persecución con los papeles de cazador y presa invertidos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788415955429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "db5b9edb9e483850",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

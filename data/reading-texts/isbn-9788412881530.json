@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en ciencia ficción y relatos breves. Sus 130 páginas no encajan con quien busque una novela extensa o una lectura para adultos.",
+      "texto": "Anodino, de Dr. Dr. FINCH GAYSI SMITH, combina ciencia ficción y relatos dentro de la narrativa juvenil. Su clasificación editorial también lo relaciona con el ensayo, por lo que interesa a lectores jóvenes que buscan una obra situada entre la ficción especulativa y otras formas de escritura.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Editorial Pando, un formato flexible para mochila, bolso o mesilla. Con 130 páginas pesa poco y se presta a leer un relato, cerrarlo y retomarlo otro día. Para regalo juvenil resulta más práctico que un tomo rígido y voluminoso.",
+      "texto": "Anodino se presenta en tapa blanda, con 130 páginas. Editorial Pando publicó esta edición en castellano en enero de 2025, con Dr. Dr. FINCH GAYSI SMITH como autor y una clasificación que combina ciencia ficción, relatos y narrativa juvenil.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Noches blancas: Tres historias de amor inolvidables comparte con Anodino la vinculación con formas narrativas breves. La obra de John Green, Lauren Myracle y Maureen Johnson anuncia expresamente tres historias amorosas, mientras que Dr. Dr. FINCH GAYSI SMITH presenta una publicación juvenil relacionada con los relatos y la ciencia ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415594772"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b03f9f90a9235354",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

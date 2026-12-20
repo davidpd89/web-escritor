@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El terror y los relatos son las dos referencias para situar Perdidos en la oscuridad y otras excursiones, de John Langan. Sus 384 páginas encajan con lectores adultos que buscan ficción de este género; no responde a las expectativas de quien prefiera una lectura ajena al miedo o al contenido macabro.",
+      "texto": "Perdidos en la oscuridad y otras excursiones lleva el terror de John Langan a varias salidas narrativas en La biblioteca de Carfax. Esa editorial lo coloca entre relatos de terror, con fecha 2026-09-14. El plural excursiones marca una lectura por piezas, no una sola novela continua.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Perdidos en la oscuridad y otras excursiones tiene 384 páginas y se publica en tapa blanda. La edición de La biblioteca de Carfax está en castellano y permite reunir la lectura en un único volumen físico, una opción para quienes prefieren el papel frente a los dispositivos electrónicos.",
+      "texto": "384 páginas suma La biblioteca de Carfax en tapa blanda, con ISBN 9791399008661 y fecha 2026-09-14. Perdidos en la oscuridad y otras excursiones se ofrece en castellano solo impreso. Kindle y audiolibro no constan.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bocadáver y otras autobiografías: 34, de John Langan, comparte autor y reunión de piezas breves. Perdidos en la oscuridad y otras excursiones cambia las autobiografías por excursiones en la oscuridad.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412564099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "802673c92e89374e",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

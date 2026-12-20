@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791370031015",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a estudiantes de medicina y profesionales sanitarios interesados en aprender de los errores cometidos en cardiología. Su finalidad formativa se centra en la prevención de equivocaciones médicas, no en ofrecer pautas generales de salud cardiovascular para pacientes.",
+      "texto": "Aprender cardiología a partir de errores médicos es el enfoque de Aprendizaje basado en errores en Cardiologia: Evitando los errores medicos, de Bliss J. Chang MD. El manual relaciona la formación clínica con la identificación de equivocaciones, tomando la prevención de errores en cardiología como objetivo de aprendizaje.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 410 páginas y permite marcar contenidos relacionados con los errores médicos durante el estudio de cardiología. Kindle facilita las consultas puntuales mediante búsquedas de terminología especializada y permite transportar el manual sin añadir peso al material de trabajo.",
+      "texto": "Aprendizaje basado en errores en Cardiologia: Evitando los errores medicos se publica en tapa blanda y Kindle. La edición impresa de Elsevier reúne 410 páginas en castellano, con fecha del 15 de septiembre de 2026 e ISBN 9791370031015; Kindle constituye la alternativa digital del manual de Bliss J. Chang MD.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuidados médicos en cardiopatías congénitas y formación para el voluntariado, de Fundación Tierra de hombres - España, comparte con Aprendizaje basado en errores en Cardiologia el interés por la atención cardiológica y la formación sanitaria. El primero se centra en las cardiopatías congénitas y el voluntariado, mientras que Bliss J. Chang MD organiza su manual alrededor del aprendizaje mediante errores médicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498124385"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1b4a259d13845e8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "18fad21ea86e5ee5",
+  "origen": "copilot-web"
 }

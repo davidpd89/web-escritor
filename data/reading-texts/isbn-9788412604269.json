@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Sergi Álvarez y busca Misterio y thriller con Humor en una novela de 412 páginas como Mcguffin contra los alienígenas ancestrales: 18 (Tar). No encaja con quien quiere terror sin humor o una lectura de ciencia ficción dura sin trama de misterio.",
+      "texto": "Mcguffin contra los alienígenas ancestrales: 18 (Tar) enfrenta a Mcguffin con alienígenas ancestrales en el título de Sergi Álvarez. Orciny Press lo publica con 412 páginas, fechado el 2023-04-14. El n.º 18 dentro de Tar marca su lugar para quien sigue esa colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Mcguffin contra los alienígenas ancestrales: 18 (Tar) reúne sus 412 páginas en un volumen cómodo para lectura continuada. Para llevarlo siempre encima, la edición en tapa blanda ocupa poco en la mochila.",
+      "texto": "412 páginas en tapa blanda tiene Mcguffin contra los alienígenas ancestrales: 18 (Tar) en Orciny Press. No figuran Kindle ni audiolibro entre los formatos citados. Sergi Álvarez firma la edición fechada el 2023-04-14.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La intriga del funeral inconveniente (Biblioteca Breve), de Eduardo Mendoza, comparte la intriga como reclamo del título. Sergi Álvarez opone Mcguffin a alienígenas ancestrales, no a un funeral inconveniente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788432249747"
       ]
     }
   ],

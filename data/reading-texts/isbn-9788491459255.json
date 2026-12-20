@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores y con familias que preparan una visita al médico, como indica el título. Sus 5 páginas lo dejan fuera de quien busque un cuento largo o una historia con capítulos.",
+      "texto": "Amanda Gummer nombra a los Primeros lectores en Vamos al médico (Primeros lectores), así que la etapa lectora viene marcada desde la cubierta. El asunto es una visita al médico, planteada en solo 5 páginas. Picarona lo publica para público infantil.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vamos al médico (Primeros lectores), de Amanda Gummer, viene en tapa dura con Picarona. Solo tiene 5 páginas, así que la cubierta rígida protege un libro muy breve pensado para abrirse muchas veces con niños pequeños. Para preparar la visita al médico, el formato aguanta manipulación repetida y se guarda de pie sin deformarse con facilidad.",
+      "texto": "5 páginas en tapa dura componen la edición de Picarona, fechada el 2026-10-19. Es un volumen muy breve frente a un álbum extenso y no tiene tapa blanda. Tampoco figuran Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bob Esponja: Una aventura pirata. Primeros lectores coincide en dirigirse a primeros lectores. Se separa por el escenario anunciado: una aventura pirata frente a la visita al médico de Amanda Gummer.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408311294"
       ]
     }
   ],

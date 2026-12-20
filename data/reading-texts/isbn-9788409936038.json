@@ -4,23 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la ficción histórica que también buscan aventuras dentro de la narración. Se aleja de las preferencias de quienes quieren estudiar el pasado mediante una obra exclusivamente documental o buscan una novela centrada en las relaciones sentimentales.",
+      "texto": "Ellos no, de Raúl López Sanz, se registra en Novela histórica y Aventuras. La editorial repite ese cruce entre aventuras y novela histórica. Con 340 páginas en castellano, se sitúa como novela de extensión media dentro de ambas líneas.",
       "evidencias": [
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 340 páginas en castellano, adecuada para repartir la lectura entre varias jornadas. Kindle permite prescindir del volumen físico durante los desplazamientos y ajustar el tamaño de letra según las preferencias del lector.",
+      "texto": "Raúl López Sanz figura como editorial de Ellos no en tapa blanda de 340 páginas, con fecha 2026-11-17. Kindle acompaña al impreso en castellano. Audiolibro no aparece entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "62e7e64626ff4456",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

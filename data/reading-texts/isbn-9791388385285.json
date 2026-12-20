@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Agua se sitúa entre las publicaciones destinadas a lectores interesados en el arte y el diseño. Su enfoque editorial pertenece al ámbito artístico, por lo que responde a una búsqueda distinta de la de quienes desean estudiar el agua desde una perspectiva científica o medioambiental.",
+      "texto": "Ana Crespo García firma Agua, adscrito a arte y diseño y publicado por Mandala Ediciones. Sus 180 páginas y un título de una sola palabra, sin subtítulo, son las señas concretas de esta obra.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mandala Ediciones publica Agua en tapa blanda, con 180 páginas en castellano. El soporte físico permite consultar la obra junto a otros libros de arte y diseño, marcar páginas de interés y conservar anotaciones vinculadas a la lectura sin recurrir a una pantalla.",
+      "texto": "Mandala Ediciones lo publica en castellano, en tapa blanda y con 180 páginas, fechado el 2026-11-09. No hay Kindle ni audiolibro, por lo que Agua se lee aquí en el volumen impreso.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "sinopsis_editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El paisaje herido ante el espejo, de Paula Garra Crespo, nombra un paisaje herido y un espejo, dos imágenes concretas en el título. Agua, de Ana Crespo García, se reduce a una palabra y se adscribe a arte y diseño, sin subtítulo que acote su asunto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388385469"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "80a0f2a3ef576d26",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

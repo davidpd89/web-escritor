@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que disfrutan de los misterios y de seguir una serie con la misma protagonista. No encaja con quien busque un libro corto para primeros lectores ni con quien prefiera historias cerradas sin continuidad entre entregas.",
+      "texto": "María Umbeldini y el misterio de las siete abuelas: 3 (Narrativa Infantil) es una historia de misterio infantil; el título lo identifica como el n.º 3. Ayes Tortosa sitúa a María Umbeldini ante un enigma relacionado con siete abuelas, dentro de una narración orientada al público infantil.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Binomio Editorial es la única disponible para María Umbeldini y el misterio de las siete abuelas: 3 (Narrativa Infantil), de Ayes Tortosa. Con 204 páginas en castellano, cabe en la mochila y se puede llevar al colegio, de viaje o a la biblioteca sin que pese. La tapa blanda aguanta el uso repetido de una entrega de serie que se lee en varias sesiones.",
+      "texto": "María Umbeldini y el misterio de las siete abuelas: 3 (Narrativa Infantil) se presenta en tapa blanda, con 204 páginas. Binomio Editorial publica esta edición en castellano, fechada el 17 de junio de 2026. El volumen pertenece a Narrativa Infantil y lleva el número 3 incorporado a su título.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El robo de la Copa del Mundial. Un misterio futbolero (LITERATURA INFANTIL - Narrativa infantil), de Angela Cervantes, comparte con María Umbeldini y el misterio de las siete abuelas: 3 (Narrativa Infantil) el misterio como eje de una narración infantil. La diferencia es el asunto del enigma: Ayes Tortosa lo vincula con siete abuelas y María Umbeldini, mientras que Angela Cervantes plantea el robo de una copa futbolística.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414360002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "35491da0eaa30fd9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

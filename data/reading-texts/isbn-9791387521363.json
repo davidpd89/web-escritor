@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y arte, a partir de un retrato para el Rey según anuncia el título. Quien busque una novela o una lectura infantil encontrará otro tipo de libro en esta obra de Raúl Cebrian Aroca, de 184 páginas.",
+      "texto": "Un retrato para el Rey se inscribe en LECTURAS DE HISTORIA DEL ARTE, la colección que indica su título. Raúl Cebrian Aroca firma un texto de 184 páginas sobre historia y arte, con el retrato regio como asunto central.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, un formato manejable para un libro de 184 páginas de Abada Editores. Entre los formatos disponibles no figura una edición en Kindle ni en audiolibro, así que la lectura es en papel.",
+      "texto": "Abada Editores lo publica en tapa blanda con 184 páginas en castellano. Entre los formatos disponibles no aparece tapa dura, Kindle ni audiolibro para Un retrato para el Rey.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia y arte del jardín japonés, de Javier Vives, comparte el cruce entre historia y arte, pero su objeto es el jardín japonés. Un retrato para el Rey se limita, según su título, a un retrato destinado al Rey dentro de LECTURAS DE HISTORIA DEL ARTE.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410404236"
       ]
     }
   ],

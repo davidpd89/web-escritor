@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una vida de Plinio contada por Daisy Dunn en 344 páginas, a medio camino entre biografías y memorias e historia, publicada por Ediciones Siruela. No encaja con quien busque ficción contemporánea o un manual breve, porque el libro se centra en reconstrucción histórica y biográfica.",
+      "texto": "La vida de Plinio es el eje de Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor), de Daisy Dunn. Su planteamiento biográfico e histórico se orienta a lectores adultos interesados en conocer una figura del pasado mediante una obra centrada en su trayectoria vital.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 344 páginas de Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor) se prestan a lectura con notas al margen y a regalo. En Kindle ocupa poco en el móvil y permite llevar la obra de Daisy Dunn con búsquedas de nombres y lugares.",
+      "texto": "Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor) puede elegirse en tapa blanda o Kindle. La edición impresa de Ediciones Siruela tiene 344 páginas en castellano; Kindle ofrece la versión digital de esta biografía de Daisy Dunn.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro, comparte con Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor) el enfoque biográfico sobre una figura histórica. James Shapiro delimita su estudio a un año de William Shakespeare; Daisy Dunn plantea una biografía de Plinio vinculada en su título al Vesubio.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bbed4c94d46a9253",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

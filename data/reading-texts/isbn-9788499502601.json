@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca afirmaciones y visualizaciones para cada día, como anuncia el título de Florence Scovel. No encaja si se espera un ensayo argumentado o una guía práctica extensa, con 116 páginas.",
+      "texto": "Florence Scovel reúne visualizaciones y afirmaciones para cada día en La puerta secreta del éxito. Quien busque una práctica diaria de afirmaciones tiene ese uso diario en el subtítulo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 116 páginas de Florence Scovel se abren bien cada mañana para leer una visualización o una afirmación y dejar el libro a mano. El papel permite marcar los textos que se quieran repetir y volver a ellos sin buscar en una pantalla. Su brevedad lo convierte en un volumen de mesilla o de escritorio, más que en una lectura de una sola vez.",
+      "texto": "116 páginas en tapa blanda recogen La puerta secreta del éxito: Visualizaciones y afirmaciones para cada día.: AFIRMACIONES Y VISUALIZACIONES PARA CADA DÍA: 34 (NEW THOUGHT), de Florence Scovel. Ediciones Librería Argentina fecha esta edición el 2025-09-16, con ISBN 9788499502601. NEW THOUGHT y el n.º 34 aparecen en el propio título.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sabiduría de Florence Scovel Shinn: El juego de la vida y cómo jugarlo y El portal secreto del éxito (GROU), de Florence Scovel Shinn, reúne dos títulos y nombra El portal secreto del éxito. Afirmaciones Diarias para la Transformación Espiritual para Diabéticos, de Janice M Mann, limita las afirmaciones diarias a diabéticos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387972523",
+        "isbn-9798182753531"
       ]
     }
   ],

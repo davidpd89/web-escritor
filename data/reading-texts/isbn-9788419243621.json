@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre todas las mujeres: 16 (Otros Mares) encaja con quien lee ficción contemporánea adulta y acepta 256 páginas de John McGahern en Tres Hermanas. Es una extensión media para leer con calma durante una semana, sin la exigencia de un tomo largo. No es para quien busca manual práctico, poesía suelta o historia infantil.",
+      "texto": "John McGahern firma Entre todas las mujeres: 16 (Otros Mares), título que lo sitúa con el n.º 16 dentro de Otros Mares. Quien sigue esa colección de Tres Hermanas encuentra aquí su entrega en castellano, con 256 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
         "autores",
-        "editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo hay tapa blanda, práctica para transportar 256 páginas y leer fuera de casa sin tratar el libro como pieza delicada. Funciona para subrayar, prestar y guardar luego en la estantería ocupando poco fondo. Quien lea en pantalla o escuche en audiolibro no tiene alternativa en esta edición.",
+      "texto": "Tres Hermanas fecha el 2025-04-02 esta salida en castellano de Entre todas las mujeres: 16 (Otros Mares), de John McGahern. El ejemplar, con ISBN 9788419243621, tiene 256 páginas y encuadernación en tapa blanda. No se cataloga una versión en Kindle, en audiolibro ni en tapa dura para esta referencia.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "titulo",
+        "autores",
+        "isbn13",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La dama de Deerpark: 17 (Otros Mares), de Seumas O'Kelly, es el número siguiente de la misma colección Otros Mares. Frente a John McGahern, cambia el autor y se mantiene la numeración correlativa, 16 frente a 17.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419243386"
       ]
     }
   ],

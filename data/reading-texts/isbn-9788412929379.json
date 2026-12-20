@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "100 páginas de narrativa contemporánea, también incluida como novela juvenil, resumen la propuesta de Óscar Sotillos en Editorial Carpe Noctem. Quien busque una novela larga para semanas de lectura o un ensayo argumentativo encontrará aquí un formato mucho más breve y narrativo.",
+      "texto": "Óscar Sotillos firma En los bosques de la rabia, número 24 de Narrativa, en Editorial Carpe Noctem. La editorial lo sitúa en narrativa contemporánea y novela juvenil, con una extensión de 100 páginas.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
         "autores",
-        "editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 100 páginas en tapa blanda forman un volumen breve para leer de una sentada o llevar encima. No hay otro formato entre los disponibles para En los bosques de la rabia: 24 (Narrativa).",
+      "texto": "100 páginas en tapa blanda es la única presentación registrada de En los bosques de la rabia, con ISBN 9788412929379. La edición en castellano se publicó el 2 de marzo de 2026. No figura Kindle, audiolibro ni tapa dura entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "titulo",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Beatles. Una novela: Hubo un tiempo en que el presente tuvo la mejor banda sonora de la historia. plantea su historia desde esa banda sonora del presente. En los bosques de la rabia se identifica por el número 24 de Narrativa y por sus 100 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788419509468"
       ]
     }
   ],

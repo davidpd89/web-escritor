@@ -1,30 +1,44 @@
 {
   "id": "isbn-9789564076782",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos con interés jurídico en el derecho penal económico, la política criminal y la dogmática penal, temas que reúne Ulrich Sieber. No encaja con quien busque divulgación general o narrativa, porque el planteamiento es especializado.",
+      "texto": "Ulrich Sieber reúne en 194 páginas derecho penal económico, política criminal y dogmática penal. El planteamiento resulta propio de una lectura jurídica especializada, no de una introducción general.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única edición disponible de Derecho Penal Economico, Politica Criminal Y Dogmatica Penal es la de Ediciones Olejnik en tapa blanda (Bunko), con 194 páginas. Ese grosor permite llevarlo a clase, al despacho o a una biblioteca y abrirlo para consultar apartados concretos sin el peso de un volumen jurídico más extenso. Si se va a subrayar y releer por temas, la tapa blanda facilita doblarlo sobre la mesa, aunque exige más cuidado al guardarlo en una mochila.",
+      "texto": "Derecho Penal Economico, Politica Criminal Y Dogmatica Penal, de Ulrich Sieber, se publica en castellano con Ediciones Olejnik. La edición en tapa blanda (Bunko) suma 194 páginas y está fechada el 13 de abril de 2026. No hay Kindle ni tapa dura para este tratado jurídico.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vestigios De La Dogmatica Penal En La Jurisprudencia Alemana, de Thomas Fischer, comparte el interés por la dogmática penal, pero lo acota a la jurisprudencia alemana. Argumentacion Juridica, de Carlos Parma, se aparta hacia el razonamiento jurídico general.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564077987",
+        "isbn-9789564078014"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90897e27737d2bd8",
+  "fuente_hash": "025f84618cee93f6",
   "origen": "meta-web"
 }

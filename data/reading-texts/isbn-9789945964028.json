@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias interesados en migración, vivienda y resistencia, eje de Una mujer valiente: Memorias de migración, vivienda y resistencia de Luisa A. Pinales. No encaja con quien busca ficción histórica o manual práctico. Son 98 páginas en tapa blanda de La Portela Editorial.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Una mujer valiente: Memorias de migración, vivienda y resistencia de Luisa A. Pinales solo figura en tapa blanda, con 98 páginas de La Portela Editorial. Ese tamaño corto se lee en una tarde, se subraya rápido y se guarda como testimonio de bolsillo. Al ser biografías y memorias en castellano, el papel facilita prestar y retomar citas.",
+      "texto": "Relato testimonial de Luisa A. Pinales centrado en experiencias de migración, vivienda y resistencia. Se dirige a quienes buscan memorias breves en primera persona dentro de La Portela Editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Una mujer valiente: Memorias de migración, vivienda y resistencia presenta 98 páginas en tapa blanda y castellano. La edición fechada el 2026-10-31 no contempla otros formatos en la ficha.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "idioma",
-        "categorias",
-        "formato_edicion"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el eje de memoria y resistencia con Una mujer nunca deja de luchar: Mi lucha por la libertad, la democracia y los derechos humanos en Irán: 01 (Causa Abierta), de Narges Mohammadi, aunque acota el testimonio a la vivienda y la migración. Frente a Andrea. Memorias con nombre de mujer, de Maria Rosa Pérez Pérez, mantiene un recorrido compacto de 98 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388442001",
+        "isbn-9791388580529"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8dd6d16028acb035",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

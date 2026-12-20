@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee teatro clásico y quiere una tragedia en cinco actos de Jean Racine en una edición breve, de 42 páginas. No encaja con quien busque una novela extensa, porque Fedra: Tragédia En Cinco Actos... se presenta como texto dramático.",
+      "texto": "Fedra: Tragédia En Cinco Actos..., de Jean Racine, está concebida como una tragedia teatral dividida en cinco actos. Su estructura dramática permite seguir la obra mediante una sucesión de actos, en lugar de la organización por capítulos propia de una novela.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Legare Street Press, con 42 páginas. Ese formato ligero se lee en una sesión y sirve para preparar una lectura en voz alta o un trabajo sobre la obra.",
+      "texto": "Las 42 páginas de Fedra: Tragédia En Cinco Actos... corresponden a la edición en tapa blanda de Legare Street Press. Se publicó en castellano el 18 de julio de 2023 y lleva el ISBN 9781021225580.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Judith: Tragedia En Cinco Actos, de Friedrich Hebbel y Jacinto Grau, comparte con Fedra: Tragédia En Cinco Actos... tanto la condición de tragedia como la división en cinco actos, aunque presenta una protagonista distinta. El caballero del antifaz: Melodrama en cinco actos y seis cuadros, de Jean Manoussi y Sinibaldo Gutiérrez, mantiene los cinco actos, pero cambia la tragedia por el melodrama y añade una organización en seis cuadros.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021299772",
+        "isbn-9781021299918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f986c0e7b6c1d5b3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

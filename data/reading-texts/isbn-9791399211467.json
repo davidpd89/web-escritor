@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que ya conocen la serie y buscan la continuación. El título lo identifica como el n.º 2 y consta de 272 páginas en tapa blanda. Quien prefiera historias autoconclusivas o no siga romances por entregas puede perderse sin el volumen previo.",
+      "texto": "Nerea Franco firma Hasta que no queden más fantasmas: 2, una novela de romance cuyo título lo identifica como el n.º 2. Los fantasmas del título conviven con el planteamiento romántico.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre los formatos disponibles está Tapa blanda y Kindle. La Tapa blanda, con 272 páginas, funciona para anotar y prestar. En Kindle, de Romantic Ediciones, se lleva entero en el móvil y permite ajustar letra.",
+      "texto": "Romantic Ediciones ofrece Hasta que no queden más fantasmas: 2, de Nerea Franco, en tapa blanda y en Kindle. La edición impresa tiene 272 páginas en castellano de romance. No hay audiolibro para este título identificado como el n.º 2.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 citas y un café (ACTUAL), de Laura Alonso, organiza el romance en torno a citas y un café. Hasta que no queden más fantasmas: 2, de Nerea Franco, se diferencia por los fantasmas del título y por ser el n.º 2. Uno cuenta encuentros; el otro anuncia fantasmas por agotar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399120578"
       ]
     }
   ],

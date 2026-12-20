@@ -1,41 +1,44 @@
 {
   "id": "isbn-9788415448747",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos aficionados al baloncesto y a la NBA que aceptan un libro extenso de 704 páginas de Gonzalo Vázquez Serrano. No encaja con quien busque una guía breve o una novela deportiva corta.",
+      "texto": "Gonzalo Vázquez Serrano recorre la NBA en Viaje al centro de la NBA (Baloncesto para leer), de 704 páginas. Quien sigue el baloncesto y acepta un volumen extenso tiene aquí esa escala.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 704 páginas en papel, un ejemplar grueso para leer en casa. No figura en Kindle entre los formatos disponibles, así que no hay opción ligera en pantalla.",
+      "texto": "Viaje al centro de la NBA (Baloncesto para leer), de Gonzalo Vázquez Serrano, se publica solo en tapa blanda de Ediciones JC. Son 704 páginas en castellano dentro de Baloncesto para leer, con fecha 2024-04-01.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y colección con Retrato de un outsider: Cerca de las estrellas y lejos de la profesión (Baloncesto para leer), de Gonzalo Vázquez Serrano. Viaje al centro de la NBA (Baloncesto para leer) se diferencia por centrarse en la NBA, como indica su título, y por sus 704 páginas.",
+      "texto": "La NBA de los setenta (Baloncesto para leer) acota la NBA a los setenta frente al centro que anuncia Viaje al centro de la NBA (Baloncesto para leer). Historias de la NBA (para niños) (Baloncesto para leer) se dirige a niños según su propio título.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788415448860"
+        "isbn-9788415448785",
+        "isbn-9788415448907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "273f2750ada45e9e",
+  "fuente_hash": "046630b4079718f6",
   "origen": "meta-web"
 }

@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pola Jankowska defiende que una vida tradicional puede hacer más feliz que una moderna, en 264 páginas. Quien busque consejos neutros sin tesis de fondo encontrará una postura marcada desde el título.",
+      "texto": "Pola Jankowska contrapone una vida tradicional y una vida moderna en La estafa de la modernidad, con la felicidad como eje del subtítulo. El planteamiento interesa a quien quiere cuestionar hábitos actuales desde esa comparación.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "264 páginas se ofrecen en tapa blanda, Kindle y audiolibro. El papel y el digital sirven para subrayar argumentos; la escucha encaja para seguir la tesis mientras se hace otra cosa.",
+      "texto": "Deusto publica La estafa de la modernidad en tapa blanda con 264 páginas, además de Kindle y audiolibro. Con tres formatos, el impreso conserva la paginación de 264 páginas y el audiolibro permite escucharlo.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ruido: Cómo resistir el dominio digital y recuperar tu vida (Ciencia y Tecnología), de Esther Paniagua, aborda la distracción digital, un frente concreto dentro del malestar moderno que La estafa de la modernidad plantea en términos de vida tradicional. Dueña de mi amor: Mujeres contra la gran estafa romántica: 794 (Mayor), de Coral Herrera, usa estafa para el amor romántico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387904319",
+        "isbn-9788413520513"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "830b3046d5117685",
+  "fuente_hash": "687fe273ea0fc828",
   "origen": "meta-web"
 }

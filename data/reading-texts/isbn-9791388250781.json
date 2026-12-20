@@ -1,27 +1,40 @@
 {
   "id": "isbn-9791388250781",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a juristas, investigadores y estudiantes interesados en el constitucionalismo y las particularidades del derecho autonómico canario. Su especialización jurídica encaja menos con lectores que buscan una introducción general al derecho o una biografía personal del profesor al que homenajea la obra.",
+      "texto": "Constitucionalismo y Derecho Autonómico Canario son los dos ejes del homenaje al profesor Antonio Domínguez Vila. Vicente J. Navarro Marchante, Daniel López Rubio y Gerardo Pérez Sánchez firman un volumen jurídico sobre esos nuevos retos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 256 páginas sobre constitucionalismo y derecho autonómico canario. El soporte impreso permite marcar pasajes, incorporar anotaciones marginales y consultar cuestiones jurídicas concretas durante el estudio o la actividad profesional.",
+      "texto": "Atelier Libros publica Nuevos retos para el constitucionalismo y el Derecho Autonómico Canario. Homenaje al profesor Antonio Domínguez Vila en tapa blanda. El volumen tiene 256 páginas en castellano y no figura en Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La obra científica de Alfredo Montoya Melgar: Libro homenaje de la URJC comparte la condición de libro homenaje a un jurista. Este volumen se distingue por vincular el homenaje a Antonio Domínguez Vila con el Derecho Autonómico Canario.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388025860"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8fd513f1bd0e27c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ccf8454427b0a1a1",
+  "origen": "meta-web"
 }

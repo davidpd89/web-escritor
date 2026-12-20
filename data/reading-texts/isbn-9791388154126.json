@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791388154126",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en aproximarse a la psicología mediante una presentación visual de la disciplina. Sus 304 páginas ofrecen una extensión propia de una guía general, frente a las necesidades de quienes buscan documentación especializada sobre un trastorno concreto.",
+      "texto": "La psicología explicada mediante recursos visuales es el enfoque de Gran Guía Visual de la Psicología / A Comprehensive Visual Guide to Psychology. Masat Tanaka, Isamu Saito y Mayuko Tamai presentan una obra de carácter general para lectores adultos interesados en comprender esta disciplina a través de una guía visual.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 304 páginas y permite consultar directamente los contenidos visuales de la guía. El formato físico facilita alternar la lectura continuada con la revisión de apartados concretos y la incorporación de anotaciones.",
+      "texto": "Gran Guía Visual de la Psicología / A Comprehensive Visual Guide to Psychology se publica en tapa blanda, con 304 páginas en castellano. Blackie Books presenta esta edición de Masat Tanaka, Isamu Saito y Mayuko Tamai con el ISBN 9791388154126.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Psicología autóctona mexicana / Indigenous Mexican Psychology, de Jacobo Grinberg-Zylberbaum, comparte con Gran Guía Visual de la Psicología / A Comprehensive Visual Guide to Psychology el estudio de la psicología. La primera delimita su asunto a la psicología autóctona mexicana; la obra de Masat Tanaka, Isamu Saito y Mayuko Tamai plantea una visión general de la disciplina mediante un formato visual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798890987495"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6dbb8de63872d47b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c2fdeb4ea91b9a76",
+  "origen": "copilot-web"
 }

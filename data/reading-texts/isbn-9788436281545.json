@@ -1,39 +1,44 @@
 {
   "id": "isbn-9788436281545",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes universitarios de antropología que necesitan abordar la geografía humana desde una perspectiva teórica y práctica. Su orientación académica lo aleja de las lecturas destinadas al entretenimiento o a la divulgación geográfica general.",
+      "texto": "Orientado al grado de antropología, Geografía humana. Teoría y práctica para el grado de antropología expone contenidos teóricos y prácticos firmados por Francisco José Morales Yago y María Luisa De Lázaro Torres. La editorial lo sitúa dentro del ámbito de la ciencia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite trabajar directamente sobre las 438 páginas del manual mediante subrayados y anotaciones. Su formato físico facilita la consulta durante las sesiones de estudio y la preparación de contenidos universitarios.",
+      "texto": "Uned publica Geografía humana. Teoría y práctica para el grado de antropología en tapa blanda como único formato registrado en el catálogo. Cuenta con 438 páginas en castellano e ISBN 9788436281545.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y orientación académica con Geografía de la percepción y el comportamiento. Teoría y práctica para la didáctica de la geografía. Ambos títulos relacionan teoría y práctica, aunque uno se dirige a la enseñanza de la geografía y el otro a la formación universitaria en antropología.",
+      "texto": "Frente a Geografía de la percepción y el comportamiento. Teoría y práctica para la didáctica de la geografía., de Francisco José Morales Yago, enfocada en la didáctica geográfica, este volumen orienta su parte práctica hacia la antropología. También se separa de El cambio de jornada escolar en los centros educativos: evaluación de las razones que los motivan y los efectos que provoca, del mismo autor, centrado en la evaluación de centros.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788479916961"
+        "isbn-9788479916961",
+        "isbn-9788479917067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa4b83582dac92af",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3e0c14e4b9890cfd",
+  "origen": "gemini-web"
 }

@@ -1,32 +1,50 @@
 {
   "id": "isbn-9791370606947",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere acercarse a Salvador Dalí, Joan Miro, Pablo Picasso y Vincent Van Gogh en un libro corto de 140 páginas. No encaja con quien busca una monografía extensa sobre un solo artista.",
+      "texto": "Vicente Martinez Ruiz reúne a cuatro figuras centrales del arte moderno para quienes buscan un panorama breve. Pinceladas de Eternidad Cuatro genios que transformaron el arte Salvador Dalí, Joan Miro, Pablo Picasso,- Vincent Van Gogh se ajusta a lectores que prefieren síntesis de 140 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para consultar las 140 páginas de Pinceladas de Eternidad Cuatro genios que transformaron el arte Salvador Dalí, Joan Miro, Pablo Picasso,- Vincent Van Gogh. Permite ir directamente al artista que interese sin recorrer todo el libro. La edición es de Grupo Editorial Círculo Rojo, en castellano, y salió el 2026-09-16.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido por Salvador Dalí, Joan Miro, Pablo Picasso y Vincent Van Gogh se plantea desde la creación artística y el ensayo. Grupo Editorial Círculo Rojo publica la obra en castellano con fecha de 2026-09-16.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
         "editorial",
         "idioma",
         "fecha_publicacion"
       ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda · Grupo Editorial Círculo Rojo SL edita este ejemplar de 140 páginas sin otras variantes listadas. Quien busque el título en este catálogo solo dispone de esa edición impresa.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Vicente Larrea, centrado en un único creador, Pinceladas de Eternidad Cuatro genios que transformaron el arte Salvador Dalí, Joan Miro, Pablo Picasso,- Vincent Van Gogh reparte el espacio entre cuatro nombres canónicos. Frente a Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), prioriza el perfil biográfico-artístico antes que la especulación teórica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419555434",
+        "isbn-9791399263213"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4b90301cae69628",
-  "origen": "meta-web"
+  "fuente_hash": "f52388bab29c08b7",
+  "origen": "gemini-web"
 }

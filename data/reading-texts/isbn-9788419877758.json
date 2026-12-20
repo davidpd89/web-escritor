@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ángel Antonio Herrera presenta Oler a loco: Antología: 151 como antología de poesía de 192 páginas. Quien busque una novela con personajes continuos encontrará otro tipo de lectura.",
+      "texto": "Oler a loco se anuncia como Antología y lleva el número 151 junto al nombre de Ángel Antonio Herrera. Editorial Renacimiento reúne 192 páginas de poesía, una extensión amplia para recorrer esa selección antológica. Su publicación editorial es el 2 de marzo de 2026.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Renacimiento encuaderna en tapa blanda las 192 páginas de Oler a loco: Antología: 151. El formato permite abrirlo por poemas, marcar favoritos y llevarlo sin el peso de una antología mayor. Para regalar poesía, el papel facilita además dedicarlo.",
+      "texto": "192 páginas, tapa blanda y castellano definen la presentación de Oler a loco: Antología: 151 en Editorial Renacimiento. Ángel Antonio Herrera no tiene aquí alternativa en Kindle ni en tapa dura entre los formatos disponibles. El ISBN que identifica esta edición es 9788419877758.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología Personal (Para Oreste Macrí), de Ángel Crespo, también se presenta como antología y lleva una dedicatoria en el título. Ángel Antonio Herrera titula la suya Oler a loco y la numera como 151.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399217889"
       ]
     }
   ],

@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una guía para alcanzar la excelencia personal y profesional convirtiéndose en la mejor versión de sí mismo, como plantea El camino de la excelencia: Alcanza la grandeza y la plenitud en un mundo caótico (Divulgación). No encaja con quien quiere una novela o un manual técnico de economía, aunque la editorial lo incluye también en economía.",
+      "texto": "Revisa qué significa la excelencia personal y profesional más allá de acumular tareas, con citas de Steve Kerr, Charles Duhigg, Arianna Huffington, Derek Thompson y Chelsea Sodaro. Brad Stulberg plantea en 296 páginas un enfoque de hábitos y rendimiento sostenido.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 296 páginas de Aguilar sirven para lectura pausada y para regalo. En Kindle se lleva entero en el móvil y en Audiolibro permite avanzar mientras se camina o conduce, sin cambiar el contenido de 296 páginas.",
+      "texto": "Aguilar edita El camino de la excelencia: Alcanza la grandeza y la plenitud en un mundo caótico (Divulgación) en tapa blanda de 296 páginas, además de en Kindle y audiolibro. El formato en audio encaja con la lectura seguida de testimonios deportivos, mientras la edición impresa facilita subrayar ideas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El poder de los hábitos (Crecimiento personal), centrado en el mecanismo del hábito, esta obra reúne referencias de entrenadores y atletas como Steve Kerr y Chelsea Sodaro. Con El hombre más rico de Babilonia (Best Seller | Ediciones Conmemorativas) coincide en la búsqueda de disciplina a largo plazo, pero aquí el eje no son las finanzas personales.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788479538163",
+        "isbn-9788466393935"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "73f6c1c3eb817224",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

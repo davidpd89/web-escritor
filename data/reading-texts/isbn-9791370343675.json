@@ -4,32 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que disfrutan explorando libros mediante el tacto y la escucha, especialmente con motivos navideños. Su propuesta interactiva encaja menos con quienes buscan un cuento extenso para leer de principio a fin.",
+      "texto": "Mercadillo navideño, taller de Papá Noel y solapas con sonidos definen Vamos a celebrar la Navidad (Descubre sonidos), de Lisa Koesterke. La visita infantil ocupa 10 páginas en tapa dura. Susaeta Ediciones lo fecha el 2026-11-10.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El juego consiste en abrir las solapas de las páginas para activar los sonidos asociados a diferentes escenarios navideños. El mercadillo y el taller de Papá Noel permiten relacionar lo que se escucha con los lugares representados.",
+      "texto": "Desplegar solapas activa los sonidos mientras se recorren el mercadillo navideño y el taller de Papá Noel. Cada despliegue acompaña una visita distinta.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de 10 páginas está concebida para el juego y la exploración sensorial. Las cubiertas rígidas ofrecen apoyo al manipular las solapas que permiten escuchar los sonidos del mercadillo navideño y del taller de Papá Noel. Su breve extensión permite completar la actividad en una sesión compartida con un adulto o repetirla durante las fiestas.",
+      "texto": "Tapa dura de 10 páginas es la edición de Susaeta Ediciones para Vamos a celebrar la Navidad (Descubre sonidos). No hay Kindle ni audiolibro entre los formatos disponibles. Su ISBN es 9791370343675.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estrellita, ¿dónde estás? también combina Navidad y sonido, con amigos del bosque esperando la estrellita. Vamos a celebrar la Navidad (Descubre sonidos) usa solapas para escuchar sonidos en el mercadillo y el taller de Papá Noel.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370344153",
+        "isbn-9791370344184",
+        "isbn-9791370344092"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1a97702e4cc29011",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

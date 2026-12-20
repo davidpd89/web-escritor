@@ -1,41 +1,43 @@
 {
   "id": "isbn-9781916839854",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ocio y aficiones interesados en los estudios favoritos de un campeón mundial seleccionados por Sergei Tkachenko. Quien no practique con estudios ni busque ese tipo de ejercicios puede encontrarlo ajeno.",
-      "evidencias": [
-        "categorias",
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La Dama Salva el Día: Los Estudios Favoritos De Un Campeón Mundial está en tapa blanda y Kindle, con 206 páginas. El papel se deja abierto con facilidad; el Kindle concentra el volumen en una pantalla.",
+      "texto": "La dama protagoniza los estudios que Sergei Tkachenko selecciona en La Dama Salva el Día: Los Estudios Favoritos De Un Campeón Mundial. Quien busca posiciones donde esa pieza decide, en lugar de un repertorio general, tiene 206 páginas dedicadas a ello.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El Rey Salva El Día: Los Estudios Favoritos De Un Campeón Mundial, de Sergei Tkachenko, comparte autor y subtítulo con este volumen. Una Torre Salva El Día: Los Estudios Favoritos De Un Campeón Mundial cambia la pieza protagonista del título.",
+      "modulo": "que_formato_elegir",
+      "texto": "La Dama Salva el Día: Los Estudios Favoritos De Un Campeón Mundial, de Sergei Tkachenko, salió el 2025-08-03 en Elk And Ruby con 206 páginas. Se puede elegir tapa blanda o Kindle en castellano, sin opción de tapa dura ni de audiolibro.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "fecha_publicacion",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Rey Salva El Día: Los Estudios Favoritos De Un Campeón Mundial sigue el mismo esquema de Sergei Tkachenko cambiando la dama por el rey. Un Alfil Salva El Día: Los Estudios Favoritos De Un Campeón Mundial traslada ese esquema al alfil.",
+      "evidencias": [
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781916839847",
-        "isbn-9781916839816"
+        "isbn-9781916839809"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0a630af84254e65",
+  "fuente_hash": "ea49c675efeb6559",
   "origen": "meta-web"
 }

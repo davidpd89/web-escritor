@@ -4,31 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales que trabajan con normativa civil y necesitan concordancias y modificaciones resaltadas. No encaja con quien busque narrativa, divulgación general o un libro infantil.",
+      "texto": "Código civil (ENCUADERNACIÓN CON ESPIRAL), de S.L. Editorial Colex, suma 426 páginas fechadas el 2025-01-01. Quien necesite el Código civil con concordancias, modificaciones resaltadas e índice analítico en texto legal basico tiene aquí ese conjunto en un solo volumen. La espiral del título lo distingue de una encuadernación ordinaria en tapa blanda.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Código civil (ENCUADERNACIÓN CON ESPIRAL): Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico), de S.L. Editorial Colex, reúne el texto legal básico con concordancias e índice analítico. La edición en tapa blanda de Colex consta de 426 páginas y se incluye en derecho.",
+      "texto": "Civil es el código que S.L. Editorial Colex reproduce en 426 páginas, sin convertirlo en comentario. Concordancias, modificaciones resaltadas e índice analítico ordenan la consulta de sus preceptos dentro de texto legal basico. El enfoque es, por tanto, localizar y relacionar artículos del Código civil.",
       "evidencias": [
         "titulo",
         "autores",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con encuadernación con espiral. Con 426 páginas, facilita la consulta y la apertura plana sobre la mesa; no hay tapa dura para archivo ni audiolibro.",
+      "texto": "426 páginas en tapa blanda con encuadernación en espiral componen Código civil en Colex, ISBN 9791370116071 y fecha 2025-01-01. En castellano y dentro de texto legal basico, es un volumen grueso pensado para abrirse y mantenerse plano en la consulta. No se recoge formato digital para esta versión en espiral.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "titulo",
-        "numero_paginas"
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ley de Enjuiciamiento Civil - ENCUADERNACIÓN CON ESPIRAL: Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico) comparte espiral y aparato de concordancias. Código civil se diferencia porque contiene el código sustantivo, no la ley procesal civil.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370116033"
       ]
     }
   ],

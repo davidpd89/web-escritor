@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños y niñas de 4 a 7 años que leen cuentos ilustrados, como indica el título de Giuditta Campello. Tiene 32 páginas y trata la igualdad y el respeto a la diversidad. No encaja con lectores mayores que busquen una novela por capítulos.",
+      "texto": "De 4 a 7 años es la edad que anuncia Valentina. La alfombra voladora, de Giuditta Campello. Son cuentos ilustrados sobre igualdad y respeto a la diversidad, según el propio título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, en la edición de Shackleton Kids. Con 32 páginas ilustradas, la tapa dura protege el álbum en lecturas repetidas y al guardarlo en la estantería. Es el único formato entre los disponibles para este título.",
+      "texto": "Valentina. La alfombra voladora, de Giuditta Campello, sale en tapa dura con Shackleton Kids. Son 32 páginas de cuentos ilustrados para niños y niñas de 4 a 7 años, según anuncia el título completo. Kindle y audiolibro no figuran entre los formatos disponibles de esta edición en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Valentina. La fiesta de las brujas: Divertidos cuentos ilustrados para niños y niñas de 4 a 7 años / Libros que fomentan los valores de la igualdad y el respeto a la diversidad, de Giuditta Campello, mantiene protagonista, edad y valores, y cambia la alfombra voladora por una fiesta de brujas. Espaguetis (ESP), de Pablo Albo, se aparta de Valentina ya desde el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788413617299",
+        "isbn-9791387718220"
       ]
     }
   ],

@@ -4,31 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Historia y Política y actualidad que quieren leer alegatos originales firmados por José María Calatrava. No es para quien espera una introducción divulgativa actual, porque el volumen recoge la continuación y conclusión de una respuesta a un libelo publicado contra él.",
+      "texto": "Un libelo publicado contra Don José María Calatrava motiva esta continuación y conclusión de su respuesta. Quien sigue esa polémica firmada por el propio José María Calatrava encuentra aquí el cierre.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la defensa de José María Calatrava frente a un libelo publicado contra él, en su continuación y conclusión. El texto se presenta como documento de época editado por Legare Street Press en castellano.",
+      "texto": "Don José María Calatrava responde a un libelo publicado contra él en una continuación que también es conclusión, según anuncia el título. José María Calatrava firma su propia defensa, de modo que autor y persona atacada coinciden. Catalogada en Historia y en Política y actualidad, la réplica se lee como polémica pública de época en 128 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "idioma"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 128 páginas según la edición de Legare Street Press. Ese tamaño permite leer el alegato completo en una sentada y subrayarlo sin la rigidez de la tapa dura.",
+      "texto": "128 páginas tiene la respuesta de José María Calatrava en tapa blanda de Legare Street Press, en castellano desde el 2023-07-18. El ISBN 9781021294791 identifica esta continuación y conclusión frente al libelo que la motivó. Kindle y audiolibro no figuran entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contestación De Don Lorenzo Montúfar Á Don Antonio José De Irisarri: Publicada En Londres El Año De 1863 también es una contestación entre nombres propios. José María Calatrava responde aquí a un libelo contra él, mientras Don Lorenzo Montúfar contesta a Don Antonio José De Irisarri.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021259202"
       ]
     }
   ],

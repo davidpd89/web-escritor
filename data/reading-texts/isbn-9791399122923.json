@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de aventuras y ciencia ficción que buscan una entrega breve, de 188 páginas. El título lo identifica como el n.º 2, así que quien quiera empezar por el principio deberá tenerlo en cuenta.",
+      "texto": "Horus 9: 2 (Narrativa), de Anabel Queen, lleva en el título el n.º 2 y se clasifica en aventuras y ciencia ficción. Con 188 páginas, conviene situarlo como entrega numerada antes de empezar por este volumen de Con Pluma y Píxel.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de Con Pluma y Píxel. Con 188 páginas es un ejemplar ligero para llevar, aunque no hay opción de lectura en el móvil ni de escucha entre los formatos disponibles.",
+      "texto": "Con Pluma y Píxel edita Horus 9: 2 (Narrativa) en castellano y en tapa blanda, con 188 páginas. Es el único formato disponible, así que la entrega numerada de Anabel Queen queda en esa edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ciudad de metal: 3 (Narrativa), de Gemma Swan, también se presenta como entrega numerada dentro de Narrativa, en su caso con el 3. Horus 9: 2 (Narrativa), de Anabel Queen, lleva el 2 y se clasifica en aventuras y ciencia ficción, un dato que ayuda a comparar el punto de entrada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399122947"
       ]
     }
   ],

@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Majo Delgadillo firma una narrativa contemporánea breve, de 112 páginas, para adultos que leen ficción actual en formato corto. Quien busque una novela extensa o de género marcado encontrará una propuesta mucho más concentrada.",
+      "texto": "Majo Delgadillo firma Cómo no ser vista: 35 (El Kilómetro Nueve), una obra breve de narrativa contemporánea. Quien busca una lectura de 112 páginas dentro de El Kilómetro Nueve encuentra aquí el n.º 35 de la colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cómo no ser vista: 35 (El Kilómetro Nueve), de Majo Delgadillo, se queda en 112 páginas de Los Aciertos. Su tapa blanda, única disponible, da un ejemplar ligero para terminar en pocas sesiones y prestar después; quien lea habitualmente en Kindle no encontrará esa vía para este título.",
+      "texto": "Los Aciertos publica Cómo no ser vista: 35 (El Kilómetro Nueve) en tapa blanda. Son 112 páginas en castellano, sin otro formato entre los disponibles.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De trigo y musgo: 36 (El Kilómetro Nueve) sigue a Cómo no ser vista: 35 (El Kilómetro Nueve) dentro de El Kilómetro Nueve, con los números 36 y 35. Comparten colección y brevedad de planteamiento, con títulos que apuntan a no ser vista en uno y al trigo y el musgo en el otro.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419689399"
       ]
     }
   ],

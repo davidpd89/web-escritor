@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano firmada por Jesús Coria; La periferia del olvido tiene 172 páginas y la editorial la sitúa entre novela juvenil y poesía. No encaja con quien espera novela larga o ensayo temático.",
+      "texto": "Platero CoolBooks publica La periferia del olvido, de Jesús Coria, como libro de poesía de 172 páginas. El título cruza periferia y olvido, dos términos que marcan el eje que anuncia esta colección de Jesús Coria frente a un poemario centrado en un lugar concreto.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda de Platero CoolBooks, con 172 páginas que se subrayan y se llevan en la mochila. Para este libro concreto no hay otras opciones, así que la elección es entre llevarlo o no.",
+      "texto": "172 páginas tiene la tapa blanda de Platero CoolBooks. No consta otro formato entre los disponibles para La periferia del olvido.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De puño, letra y corazón, de Ana Montes, comparte el tono íntimo que sugiere su título. La periferia del olvido desplaza ese foco hacia el olvido y su periferia, en la formulación de Jesús Coria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388290657"
       ]
     }
   ],

@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y sigue la Colección de poesía pie de página. Dioses imperfectos: 7 (Colección de poesía pie de página), de David Calzado, tiene 92 páginas y la editorial la incluye en poesía, no es una novela larga; quien busque trama continuada no lo encontrará aquí.",
+      "texto": "Poemas breves de David Calzado articulan esta entrega, donde el título lo identifica como el n.º 7 dentro de la Colección de poesía pie de página. Conviene a lectores habituales de poesía en castellano que sigan la numeración de esa serie editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, que es la edición de Libros Canto y Cuento publicada el 2026-11-16. Sus 92 páginas se llevan con facilidad en bolsa y permiten subrayar y doblar esquina, útil en un poemario breve.",
+      "texto": "Esta entrega de Libros Canto y Cuento consta de 92 páginas en tapa blanda, el único formato disponible en el catálogo. La ficha la identifica como Tapa blanda · Libros Canto y Cuento en castellano.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "edicion",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Canto de silencio (Poesía), de Paz Martín-Pozuelo, esta obra de David Calzado se presenta como el séptimo número de su colección, con una extensión cerrada de 92 páginas. Con Canto a mi tierra, de Juan Pérez García, coincide en el cultivo del verso en castellano, pero cada título responde a un proyecto de autor distinto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388532344",
+        "isbn-9791387838461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c2f73338dd290d28",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,45 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia política, económica y cultural del periodo 1918-1933. Encaja menos con quienes buscan una narración de ficción o una lectura centrada exclusivamente en acontecimientos históricos.",
+      "texto": "Thomas Mann, Robert Walser, Bertolt Brecht, Sándor Márai, Else Lasker-Schüller y Serguéi Eisenstein firman textos reunidos en torno a Die Weltbühne. Quien siga la política, el arte y la economía entre 1918 y 1933 encuentra aquí ese semanario como eje.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda las relaciones entre política, arte y economía a través de un semanario correspondiente al periodo 1918-1933. Su autoría colectiva reúne a figuras como Thomas Mann, Bertolt Brecht y Sándor Márai, dentro de un marco histórico y ensayístico.",
+      "texto": "Política, arte y economía articulan el subtítulo Semanario de política, arte y economía (1918-1933). El número 529 identifica este volumen dentro de la referencia editorial de Editorial Acantilado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 480 páginas. Su encuadernación flexible resulta práctica para alternar la lectura continuada con la consulta de textos concretos y reduce la rigidez propia de una cubierta dura.",
+      "texto": "Die Weltbühne llega en un solo tomo en tapa blanda de 480 páginas, sin versión Kindle ni audiolibro en la ficha de Editorial Acantilado. El ISBN 9791387964689 identifica esa edición en castellano. Está fechada el 2026-09-16 y recoge el semanario de 1918-1933.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En defensa de la democracia: Escritos políticos (Edhasa Literaria) comparte la autoría de Thomas Mann y el interés por la política, aunque concentra su atención en el pensamiento democrático. Escritos sobre teatro (Artes escénicas) permite acercarse a la faceta artística de Bertolt Brecht desde un ámbito más específico que el del semanario.",
+      "texto": "En defensa de la democracia: Escritos políticos (Edhasa Literaria), de Thomas Mann, comparte firma y materia política con parte de este volumen. Die Weltbühne amplía el foco a Robert Walser, Bertolt Brecht, Sándor Márai, Else Lasker-Schüller y Serguéi Eisenstein entre 1918 y 1933.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788435011907",
-        "isbn-9788484282129"
+        "isbn-9788435011907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6b1b8b62b77675e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aae2e0fa2b11a64f",
+  "origen": "meta-web"
 }

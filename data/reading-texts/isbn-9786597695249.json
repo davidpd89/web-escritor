@@ -4,21 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Epoptes: A-1 - Libro -1: 2 se dirige a lectores interesados en obras extensas de ciencia ficción con espacio para el ensayo y los relatos. No encaja con quien busca lecturas breves, novela romántica o narrativa infantil.",
+      "texto": "Con 632 páginas en castellano, Epoptes: A-1 - Libro -1: 2 de Anderson MacArthur responde a quien busca una lectura extensa que mezcla ensayo, relatos y ciencia ficción. El título lo identifica como el libro 2 de A-1, dentro de la edición de Bertoli Editorial publicada el 29 de octubre de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda ofrece 632 páginas en papel, una opción pensada para lectura reposada en casa o para regalar el volumen físico. En Kindle permite llevar las 632 páginas en el móvil o en el lector electrónico sin cargar con el peso del libro de Bertoli Editorial.",
+      "texto": "Entre tapa blanda y Kindle, la diferencia está en si quieres leer las 632 páginas de Bertoli Editorial en papel o en pantalla digital. Ambas opciones recogen la misma obra en castellano de Anderson MacArthur.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a ANCESTROS CÓSMICOS Libro 1: El llamado de Borikén, de Luis S. Romero Trinidad, Epoptes: A-1 - Libro -1: 2 también parte de una numeración de serie, aunque el volumen de Anderson MacArthur suma ensayo y relatos al marco de ciencia ficción. También puede cotejarse con Warhammer Día de la Ascensión (Warhammer 40.000), de Adrian Tchaikovsky, que pertenece a una franquicia concreta mientras Bertoli Editorial presenta una propuesta propia en 632 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798908729697",
+        "isbn-9788445019900"
       ]
     }
   ],

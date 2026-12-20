@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en un ensayo sobre educación frente a escuela, como plantea el título de Carlos Calvo Muñoz. No encaja con quien busca un manual práctico de aula.",
+      "texto": "Carlos Calvo Muñoz distingue educación y escuela ya desde el título La perfecta imperfección de la educación, no de la escuela. Son 302 páginas de ensayo para discutir esa diferencia, no un manual de aula.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 302 páginas de Carlos Calvo Muñoz se pueden subrayar, anotar y llevar a clase, al trabajo o a un grupo de lectura. En Kindle se gana búsqueda de texto y lectura en el móvil, útil si se quiere consultar pasajes sobre educación sin cargar el ejemplar. Para estudiar con notas al margen, papel; para consultar y transportar, Kindle.",
+      "texto": "La perfecta imperfección de la educación, no de la escuela, de Carlos Calvo Muñoz, está en tapa blanda y en Kindle con Nueva Mirada Ediciones. La edición impresa suma 302 páginas de ensayo y salió el 2025-07-14.",
       "evidencias": [
         "titulo",
         "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El fuego de Prometeo. El alma del maestro. Educación y mito en clave humanista: 1 (Areté), de Pablo Jesús Díaz Tenza, mira la educación desde el maestro y el mito. El tutor cultural: Todo lo que quisieras haber aprendido en la escuela en 49 lecciones (Imago Mundi), de Sheehan Quirke, ordena su propuesta en lecciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387860714",
+        "isbn-9788423368419"
       ]
     }
   ],

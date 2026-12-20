@@ -4,21 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La perfecta Casada. Reimpresión de la tercera edición, de Wallace Elizabeth, encaja con quien lee ensayo y religión y espiritualidad con interés por familia y crianza en clave histórica. Sus 150 páginas no encajan con quien busque una guía actual de crianza o de vida matrimonial.",
+      "texto": "Wallace Elizabeth firma esta reimpresión de la tercera edición de La perfecta Casada. Su interés está en ese texto sobre la casada y en recuperar una edición anterior, no en una obra nueva.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 150 páginas se leen en pocas sesiones y se prestan a la relectura. Es la única opción disponible, por lo que no hay que decidir entre tapa dura, Kindle o audiolibro.",
+      "texto": "150 páginas suma el ejemplar en tapa blanda de Legare Street Press. La reimpresión se ofrece en castellano y sin alternativa de formato recogida.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Religion Al Alcance De Todos... comparte el fondo religioso de la época, pero se anuncia para todos. La perfecta Casada. Reimpresión de la tercera edición concentra su asunto en la casada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021172686"
       ]
     }
   ],

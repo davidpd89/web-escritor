@@ -1,31 +1,52 @@
 {
   "id": "isbn-9781021244130",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los actos de gobierno de Porfirio Díaz constituyen el asunto de este informe dirigido a sus compatriotas al término de un periodo constitucional. Con 60 páginas, interesa a quienes investigan la política mexicana y los documentos de gobierno; no es una biografía completa del presidente ni una novela histórica.",
+      "texto": "Porfirio Díaz rindiendo cuentas a sus compatriotas al final de su periodo constitucional atrae a quien estudia su administración. El informe procede del Presidente De Los Estados-unidos Mexicanos.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Actos de su administracion en el último dia de su periodo constitucional rinde Porfirio Diaz como Presidente De Los Estados-unidos Mexicanos. El informe se dirige a sus compatriotas y se clasifica en Poder y política y Política y actualidad. Su asunto es el balance de gobierno, no una memoria personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 60 páginas hacen de este informe presidencial un volumen breve para consultar y anotar en papel. La edición de Legare Street Press está disponible en tapa blanda y en castellano, una combinación práctica para trabajar directamente con el documento político sin manejar un libro extenso.",
+      "texto": "60 páginas en tapa blanda publica Legare Street Press para Porfirio Díaz, ISBN 9781021244130, el 2023-07-18. Es el único formato disponible en castellano. Su brevedad corresponde a un informe, frente a volúmenes históricos de cientos de páginas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Política Deducida De Las Propias Palabras De La Sgda.escritura deriva la política de la escritura sagrada, frente al balance administrativo de Porfirio Diaz. Comparten materia política antigua con fuentes muy distintas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021194442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cabd0cfe5d49f041",
-  "origen": "copilot-web"
+  "fuente_hash": "8be5a3148391fd3d",
+  "origen": "meta-web"
 }

@@ -4,34 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela policial británica que disfrutan de investigaciones criminales vinculadas al folclore y a sucesos inquietantes. La presencia de mutilaciones y el duelo dentro del equipo investigador lo alejan de los misterios ligeros destinados a quienes prefieren evitar la violencia.",
+      "texto": "El título lo identifica como el n.º 5 de La Inspectora Stephanie Broadbent, así que el orden dentro de la serie pesa antes de empezar. Stephanie Broadbent recompone su equipo tras perder a un colega mientras investiga en Surrey.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina una investigación criminal en Surrey con elementos de folclore y tensión psicológica dentro del equipo policial. El título lo identifica como el n.º 5 de la serie protagonizada por Stephanie Broadbent, cuya situación profesional está condicionada por la muerte de un compañero.",
+      "texto": "Un hombre mutilado llega de noche al Hospital de Haslemere tras surgir de un bosque de Surrey. El caso mezcla esa aparición con avistamientos extraños y susurros de folclore en las colinas.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 350 páginas y permite distribuir la investigación policial en varias sesiones de lectura. El ejemplar físico facilita volver a pasajes anteriores para contrastar pistas, revisar los acontecimientos del bosque y seguir las relaciones entre los investigadores.",
+      "texto": "Palos y Piedras se identifica en el título como la entrega 5 de Stephanie Broadbent y Cliff Edge Press Limited la publica en castellano con 350 páginas. Jack Probyn consta únicamente en tapa blanda para el caso del hombre hallado tras salir del bosque de Surrey, sin Kindle ni audiolibro entre las opciones.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "autores",
         "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tres en Raya: Un trepidante thriller policíaco británico con un giro impactante: 4 (La Inspectora Stephanie Broadbent: Serie de Thrillers Policíacos) precede a este caso de Stephanie Broadbent. Piedra, Papel, Tijera: Un trepidante thriller policíaco británico con un giro impactante: 6 (La Inspectora Stephanie Broadbent: Serie de Thrillers Policíacos) continúa después con un cuerpo semienterrado en Surrey.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781805203902",
+        "isbn-9781805206194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "11422763d4929669",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

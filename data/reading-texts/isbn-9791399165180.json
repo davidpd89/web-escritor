@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo corto de Pablo Soler Frost que entrelaza Historia, Ensayo y Filosofía. No encaja con quien espera una novela larga o un manual técnico, porque Viaje alrededor del jardín (La otra ladera) se mueve en 112 páginas.",
+      "texto": "Un jardín como centro da título al ensayo de Pablo Soler Frost en La otra ladera, con solo 112 páginas. Viaje alrededor del jardín (La otra ladera) se clasifica entre ensayo, filosofía e historia, un cruce que marca su lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, edición de Ladera Norte con 112 páginas. Ese tamaño ligero facilita subrayar y llevarlo en el bolso sin recurrir a otro soporte.",
+      "texto": "112 páginas hacen de Viaje alrededor del jardín (La otra ladera), de Pablo Soler Frost, un impreso breve en tapa blanda de Ladera Norte, fechado el 2026-09-16 y en castellano. La colección La otra ladera queda unida a esa edición en papel. No aparece Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Auge y caída de imperios I: Consideraciones filosóficas (Pensamiento) comparte el terreno filosófico, aunque su objeto son los imperios. Viaje alrededor del jardín (La otra ladera) parte, en cambio, del jardín que nombra su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399179316"
       ]
     }
   ],

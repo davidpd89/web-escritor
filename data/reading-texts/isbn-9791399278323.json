@@ -4,23 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las memorias personales y las relaciones afectivas. Por su planteamiento autobiográfico, responde a intereses distintos de quienes buscan una novela romántica de ficción.",
+      "texto": "Loli Nardi reúne en Papi unas memorias de un amor imperfecto, dentro de Travesías. Editorial Alfa lo clasifica en Biografías y memorias y le da 168 páginas en castellano. Quien busca un relato memorialístico breve, no una novela, tiene ahí su encaje concreto.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 168 páginas en un volumen con cubiertas rígidas, adecuado como ejemplar de biblioteca personal o regalo. La versión Kindle permite leer la obra en dispositivos compatibles y ajustar el tamaño de letra.",
+      "texto": "Tapa dura con 168 páginas o Kindle: esas son las dos opciones de Editorial Alfa para Loli Nardi. El ISBN 9791399278323 identifica la presentación en castellano fechada el 2026-11-24. Audiolibro no aparece entre los formatos de Papi.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "autores",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carta de amor a mi perro muerto, de Juan M. Pradas, adopta la forma de carta dirigida a un perro muerto. Loli Nardi adopta en cambio la forma de memorias de un amor imperfecto, dentro de Travesías y en 168 páginas. Ambos títulos nombran un vínculo afectivo, pero uno lo hace desde la carta y otro desde la memoria.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370671952"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "279c18bcf8dc7124",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

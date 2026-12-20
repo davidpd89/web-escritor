@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack Una detective con intuición encaja con lectores de misterio y novela histórica que quieren un volumen largo para leer durante varias semanas. No resulta práctico para quien busca relatos breves o libros de fantasía y ciencia ficción.",
+      "texto": "Lectoras y lectores de misterio e intriga histórica encuentran en este pack de Jacqueline Winspear una recopilación extensa de 1072 páginas. La ficha editorial sitúa la obra dentro del misterio, agrupada en un único volumen.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 1072 páginas constituyen una edición voluminosa pensada sobre todo para leer en casa o regalar a lectores habituales de misterio. Es el único formato disponible en este catálogo para la obra de Jacqueline Winspear en Maeva Ediciones.",
+      "texto": "Maeva Ediciones presenta este título únicamente en tapa blanda, con una extensión de 1072 páginas en castellano. El formato físico reúne el contenido completo del pack en un solo tomo.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "autores",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jane Austen y el incómodo incidente en Scargrave Manor (NEFELIBATA), de Stephanie Barron, comparte la combinación de época y pesquisa, aunque en un volumen individual. Por su parte, La encuadernadora de Oxford (NEFELIBATA), de A. D. Bell, mantiene ese mismo sello editorial y un tono de misterio histórico.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387574833",
+        "isbn-9791387574086"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c577a7921dec62e",
+  "fuente_hash": "35ba7e99576099df",
   "origen": "gemini-web"
 }

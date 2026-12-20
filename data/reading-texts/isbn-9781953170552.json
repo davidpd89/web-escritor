@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781953170552",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan religión y espiritualidad en un texto muy breve de Enrique M Escribano, de solo 32 páginas. Via Matris se plantea como lectura corta para un momento concreto, no como estudio amplio ni manual de consulta. No encaja con quien espera un tratado extenso, con desarrollo largo y muchas páginas de argumentación.",
+      "texto": "Via Matris, de Enrique M Escribano, se sitúa en religión y espiritualidad y se lee como una pieza breve de 32 páginas. Su extensión lo separa de tratados extensos sobre el mismo ámbito.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Shoreless Lake Press, con 32 páginas, sin tapa dura ni Kindle. Es casi un cuadernillo: fácil de llevar en un bolsillo amplio, guardar entre otros libros o regalar como lectura breve. Quien prefiera pantalla tendrá que asumir el papel, porque no consta edición digital.",
+      "texto": "Via Matris, de Enrique M Escribano, corresponde al ISBN 9781953170552 en la edición en tapa blanda de Shoreless Lake Press fechada el 2025-07-15. Son 32 páginas en castellano dentro de religión y espiritualidad, sin versión en tapa dura, Kindle o audiolibro. Al ser un volumen tan breve, la decisión se reduce a aceptar ese único impreso de 32 páginas.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "autores",
+        "isbn13",
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Teología del Amor en el pensamiento de Alfonso Gálvez, centrado en el pensamiento de Alfonso Gálvez, Via Matris presenta su propuesta desde el título latino y en solo 32 páginas. Alianza De Amor Con El Corazón De Jesús... comparte el terreno espiritual, pero nombra expresamente el Corazón De Jesús.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9781953170620",
+        "isbn-9781021295101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87e5813cab4be7e5",
+  "fuente_hash": "949bf9a92a287a84",
   "origen": "meta-web"
 }

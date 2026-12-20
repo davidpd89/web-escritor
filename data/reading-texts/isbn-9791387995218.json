@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los monstruos gigantes del cine japonés son el asunto central de Monstruos Gigantes del cine japones. Guia de Kaijû, de Octavio Lopez San Juan. Sus 320 páginas se orientan a quienes buscan una obra de consulta sobre esta temática cinematográfica, más que una novela de monstruos o una introducción general a todas las modalidades del cine.",
+      "texto": "Octavio Lopez San Juan firma Monstruos Gigantes del cine japones. Guia de Kaijû, clasificado en guías y referencia y en arte y diseño. Kaijû y cine japones delimitan una guía temática, no una obra de ficción sobre monstruos. Diabolo Ediciones lo publica en castellano con fecha 2026-03-27.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 320 páginas de Monstruos Gigantes del cine japones. Guia de Kaijû en un volumen físico publicado por Diabolo Ediciones. Esta encuadernación resulta práctica para conservar una guía y volver a consultar sus contenidos, aunque el tamaño de la obra exige más espacio que una lectura breve.",
+      "texto": "320 páginas en tapa dura de Diabolo Ediciones forman Monstruos Gigantes del cine japones. Guia de Kaijû. La edición en castellano es de 2026-03-27 y corresponde a Octavio Lopez San Juan. Tapa dura es el formato que consta para esta guía.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche cultura manga + anime se presenta como estuche de cultura manga y anime, frente a la Guia de Kaijû de Octavio Lopez San Juan. Detective Conan | Mundo Manganime nombra a Detective Conan en su título, mientras Monstruos Gigantes del cine japones. Guia de Kaijû se centra en monstruos gigantes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370482183",
+        "isbn-9788410459311"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0e38b82ec91e05a2",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

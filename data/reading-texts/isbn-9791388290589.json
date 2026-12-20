@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller en castellano con referencia a Bécquer y lectura juvenil. Y juré mi venganza. La sombra de Bécquer tiene 276 páginas y no encaja con quien busque un libro de otro género o de no ficción.",
+      "texto": "Y juré mi venganza. La sombra de Bécquer, de David Alfonso González, combina misterio juvenil con una referencia literaria a Bécquer. El título introduce la venganza como conflicto y la sombra de Bécquer como elemento central de la intriga. Interesa a lectores juveniles que buscan misterios vinculados a referencias literarias.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Y juré mi venganza. La sombra de Bécquer es en tapa blanda, con 276 páginas según Platero CoolBooks. Ese formato sirve para lectura en papel y para guardar el ejemplar en la estantería.",
+      "texto": "Y juré mi venganza. La sombra de Bécquer tiene 276 páginas en tapa blanda. Platero CoolBooks publica esta edición en castellano, fechada el 31 de agosto de 2026. El volumen de David Alfonso González está identificado con el ISBN 9791388290589.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alarcón y el caso protestante, de Adrián Fonseca, comparte con Y juré mi venganza. La sombra de Bécquer el interés por un misterio relacionado con una figura identificada mediante un nombre propio. El primero presenta expresamente un caso protestante, mientras que el segundo sitúa la venganza y la sombra de Bécquer como referencias de su intriga juvenil.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388290671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b66f460a8ead4588",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,34 +1,44 @@
 {
   "id": "isbn-9786630397277",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un estudio jurídico sobre proporcionalidad y tráfico ilícito de combustibles desde Ecuador hacia Latinoamérica. No encaja con quien busca ficción o divulgación general, porque El Principio de Proporcionalidad y el tráfico ilícito de combustibles: Un análisis desde el Ecuador hacia Latinoamérica, de Fabián Ramiro Rojas Briceño, Iván Kennedy Bastidas Ordoñez, Kleber Wilson Navarrete Manzo, es un trabajo de Derecho de 272 páginas.",
+      "texto": "El Principio de Proporcionalidad y el tráfico ilícito de combustibles: Un análisis desde el Ecuador hacia Latinoamérica se centra en la aplicación de un principio jurídico al tráfico ilegal de combustibles. Fabián Ramiro Rojas Briceño, Iván Kennedy Bastidas Ordoñez y Kleber Wilson Navarrete Manzo delimitan el estudio desde Ecuador hacia Latinoamérica. Su materia corresponde al análisis jurídico de esta actividad ilícita.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 272 páginas de Editorial Academica Espanola en castellano, publicado el 2026-08-20. La tapa blanda deja subrayar y anotar el análisis de Fabián Ramiro Rojas Briceño, Iván Kennedy Bastidas Ordoñez y Kleber Wilson Navarrete Manzo sobre tráfico ilícito de combustibles desde Ecuador hacia Latinoamérica. Al no haber Kindle ni audiolibro entre los formatos disponibles, quien necesite lectura en móvil o escucha tendrá que usar la edición física.",
+      "texto": "El estudio jurídico sobre proporcionalidad y tráfico ilícito de combustibles tiene 272 páginas en tapa blanda. Editorial Academica Espanola publica esta edición en castellano. El volumen corresponde al ISBN 9786630397277 y está fechado el 20 de agosto de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "idioma",
-        "fecha_publicacion",
-        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Principio de Juridicidad en la Administración Pública Ecuatoriana: Fundamentos Constitucionales, Análisis Doctrinario y Desarrollo Jurisprudencial en la Administración, de Vanessa Lizeth Londoño-Choez, comparte con El Principio de Proporcionalidad y el tráfico ilícito de combustibles: Un análisis desde el Ecuador hacia Latinoamérica el estudio de principios jurídicos vinculados a Ecuador. La diferencia está en su objeto: el primero examina la juridicidad administrativa, mientras que el segundo aplica la proporcionalidad al tráfico ilícito de combustibles.",
+      "evidencias": [
         "titulo",
-        "formato_edicion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789999349543"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1130d60fba50cad8",
-  "origen": "meta-web"
+  "fuente_hash": "aae9f0bc3e131a1e",
+  "origen": "copilot-web"
 }

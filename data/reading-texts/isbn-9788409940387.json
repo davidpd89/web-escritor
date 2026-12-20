@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Astronomía al alcance de todos, de Robert Vidal Calvís, encaja con lectores curiosos por la ciencia que quieren una introducción sin tecnicismos. No encaja con quien busque ficción o un tratado universitario especializado.",
+      "texto": "Robert Vidal Calvís reúne 179 páginas en Astronomía al alcance de todos para introducir conceptos astronómicos sin exigir base técnica previa. Encaja con quien prefiere un panorama accesible antes que un manual especializado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura sus 179 páginas resisten mejor el uso continuado y luce como regalo. En Tapa blanda pesa menos para lectura diaria, y en Kindle, de los formatos disponibles Tapa dura, Tapa blanda y Kindle, se consulta en el móvil.",
+      "texto": "Tapa dura, Tapa blanda y Kindle figuran para Astronomía al alcance de todos, con 179 páginas en su edición en castellano de Robert Vidal Calvís. Salió el 2026-11-11 con encuadernación base en tapa blanda.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "formato_edicion",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Astronomía en gráficos: Una guía visual para estudiantes y aficionados, de Giles Sparrow comparte materia con Astronomía al alcance de todos, pero prioriza el apoyo gráfico. El tiempo y el clima de Aragón al alcance de todos, de Eduardo Lolumo García, Eva Camacho Berlanga, David Fernández Cubero replica el enfoque divulgativo, aunque acotado a la meteorología regional.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428218016",
+        "isbn-9788484654810"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3302816566e03e63",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

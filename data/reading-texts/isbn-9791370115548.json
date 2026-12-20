@@ -1,41 +1,58 @@
 {
   "id": "isbn-9791370115548",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien consulta el Estatuto de los Trabajadores y la Ley de la Jurisdicción Social en 292 páginas. No encaja con quien busca un manual de nóminas o una explicación divulgativa.",
+      "texto": "Quien necesita Estatuto de los Trabajadores y Ley de la Jurisdicción Social en un mismo volumen encuentra aquí 292 páginas de S.L. Editorial Colex. Es un texto legal basico en castellano, fechado el 2025-01-01 y clasificado en Derecho. Su ISBN es 9791370115548.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Estatuto de los Trabajadores abre el conjunto y Ley de la Jurisdicción Social lo completa, según el orden del título. Concordancias, modificaciones resaltadas e índices analíticos, en plural, articulan este texto legal basico de 292 páginas. Colex lo edita en castellano con ISBN 9791370115548.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Colex consta solo en tapa blanda, con 292 páginas en castellano para consultar el Estatuto de los Trabajadores y la Ley de la Jurisdicción Social en papel. Permite seguir concordancias, revisar modificaciones resaltadas y localizar artículos con los índices analíticos durante el estudio. Es un volumen de despacho, clase o preparación de oposiciones, sin Kindle entre los formatos disponibles.",
+      "texto": "292 páginas componen esta tapa blanda de Colex para Estatuto de los Trabajadores y Ley de la Jurisdicción Social. S.L. Editorial Colex la fecha el 2025-01-01 y la identifica con el ISBN 9791370115548. Tapa dura, Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Constitución Española y Ley Orgánica del Tribunal Constitucional: Contiene concordancias, modificaciones resaltadas e índices analíticos (texto legal basico), de S.L. Editorial Colex. Comparten formato básico, pero este es laboral y social.",
+      "texto": "Constitución Española y Ley Orgánica del Tribunal Constitucional: Contiene concordancias, modificaciones resaltadas e índices analíticos (texto legal basico) comparte índices en plural, pero su materia es constitucional. Estatuto del Trabajo Autónomo y Legislación complementaria: Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico) se acerca por lo laboral y se diferencia al tratar el trabajo autónomo.",
       "evidencias": [
-        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370115425"
+        "isbn-9791370115425",
+        "isbn-9791370115685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0021b72723368501",
+  "fuente_hash": "cceaf9b872b05a9b",
   "origen": "meta-web"
 }

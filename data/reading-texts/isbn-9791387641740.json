@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que busquen una obra de 272 páginas de Steve Sem-Sandberg. Quien prefiera narrativa ambientada en el presente o una lectura muy breve no encontrará aquí ese perfil.",
+      "texto": "Steve Sem-Sandberg titula El Océano una novela histórica incluida también en narrativa contemporánea. El océano del título actúa como espacio central anunciado, sin otro protagonista nombrado en la portada. Sus 272 páginas sitúan esa historia en una extensión media.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Océano, de Steve Sem-Sandberg, se puede elegir en tapa blanda de Impedimenta, con 272 páginas, o en Kindle. En papel encaja para leer en casa por capítulos, marcar pasajes, dejarlo en la mesilla y prestarlo después; en Kindle se lleva en el móvil o en un lector electrónico para avanzar en trayectos sin sumar peso a la mochila. La elección depende de si se quiere conservar el ejemplar físico en castellano o priorizar leer en pantalla en cualquier sitio.",
+      "texto": "Impedimenta ofrece El Océano, de Steve Sem-Sandberg, en tapa blanda y en Kindle. La edición impresa suma 272 páginas en castellano. No hay audiolibro entre los formatos de esta novela.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la sombra de un árbol muerto, de Mónica Rojas, pone un árbol muerto como imagen central. El Océano, de Steve Sem-Sandberg, se diferencia por situar el océano en el título como espacio dominante. Ambos títulos parten de un elemento natural, pero uno es terrestre y cerrado y el otro es marítimo y abierto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387596439"
       ]
     }
   ],

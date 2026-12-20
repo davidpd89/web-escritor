@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fragmentos (Sin coleccion), de Mara Mahía, encaja con lectores de narrativa contemporánea que disfrutan de textos de estructura fragmentaria. Quien busque una novela con trama lineal encontrará aquí otra forma de lectura, repartida en 416 páginas.",
+      "texto": "Fragmentos, de Mara Mahía, anuncia desde el título una construcción por piezas dentro de la narrativa contemporánea. Sus 416 páginas indican que esa fragmentación se desarrolla en una novela extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para sus 416 páginas y para leerlo por fragmentos. Su extensión permite avanzar en sesiones cortas sin perder el hilo general.",
+      "texto": "416 páginas en tapa blanda presenta Editorial Dieciséis para Fragmentos (Sin coleccion), de Mara Mahía, publicado en 2023. La edición en castellano se cita solo en esa encuadernación, sin Kindle entre los formatos citados.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El vuelo de los tántalos (Sin coleccion) comparte el Sin coleccion del título, pero pone el acento en los tántalos y no en fragmentos. Broma, de Lucía Marín, se diferencia por un título que anuncia una broma frente a la estructura fragmentada de Mara Mahía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412837995",
+        "isbn-9788412573862"
       ]
     }
   ],

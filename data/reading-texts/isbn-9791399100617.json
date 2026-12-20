@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El castillo y la fortaleza pertenece al ámbito de la lectura infantil y cuenta con 36 páginas. Por su extensión, permite abordar la lectura en sesiones breves o compartirla con un adulto. No responde a quien busca una novela juvenil extensa o una lectura de varios cientos de páginas.",
+      "texto": "Un castillo y una fortaleza dan título a este libro infantil de Rocío López de la Chica y Miguel Ángel Corrales. Sus 36 páginas marcan una lectura breve dentro de infantil, familia y crianza.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 36 páginas se presentan en tapa dura, publicada por Kairat. Es un formato físico que permite conservar el volumen en una estantería y manipularlo durante las lecturas compartidas. La encuadernación rígida también resulta práctica cuando el libro pasa por distintas manos.",
+      "texto": "Kairat edita El castillo y la fortaleza en castellano, con 36 páginas, tapa dura e ISBN 9791399100617. La fecha de publicación editorial es 1 de abril de 2026 y los formatos disponibles se limitan a esa tapa dura.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formato_edicion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El castillo fantasma: Cuento infantil sobre valentía, identidad y memoria, de Antonia Carolina López López, comparte el castillo como elemento del título. Ese cuento nombra valentía, identidad y memoria; El castillo y la fortaleza añade una fortaleza y no enumera esos temas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399091823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "29300774009ec79f",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

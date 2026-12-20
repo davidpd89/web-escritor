@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa de acogida de Choco encaja con lectores infantiles y con familias que leen en voz alta. Sus 60 páginas lo hacen breve frente a novelas infantiles largas, y no encaja igual con quien busque una historia extensa por capítulos.",
+      "texto": "Lorena Delgado firma La casa de acogida de Choco dentro de la franja infantil de Editorial Letra Minúscula. El volumen reúne 60 páginas publicadas el 2026-10-22. Sus vínculos con familia y crianza orientan la lectura hacia hogares que buscan relatos breves sobre cuidados.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La casa de acogida de Choco, de Lorena Delgado, consta en tapa blanda y en Kindle, con 60 páginas. En papel resulta más natural para leerlo con un niño, señalar la página y dejarlo a su alcance en casa. Kindle sirve como copia de viaje en el móvil o la tableta, aunque para lectura compartida y manipulación frecuente la tapa blanda de Editorial Letra Minúscula es la opción más directa.",
+      "texto": "Entre Tapa blanda y Kindle, la edición impresa de Editorial Letra Minúscula fija el recorrido en 60 páginas. El registro digital en Kindle comparte el mismo título y fecha del 2026-10-22 sin añadir páginas declaradas en la ficha.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Las rabietas reales: Un cuento tierno para aprender a gestionar la frustración, de Sandra Alonso, La casa de acogida de Choco prescinde de la letra mayúscula de palo indicada en ese título. Con Leo y el Reino Sin Tiempo: Un cuento infantil sobre las pantallas, de Matías Núñez, comparte el registro breve sin centrarse en el uso de pantallas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419898180",
+        "isbn-9788409944309"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f33c98bdc02ccae4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

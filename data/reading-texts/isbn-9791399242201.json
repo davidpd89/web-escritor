@@ -1,32 +1,46 @@
 {
   "id": "isbn-9791399242201",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue el arte contemporáneo y quiere una lectura breve centrada en el agua como materia. Agua y todo lo que fluye (Arte Contemporáneo), de Blanca Blanco, no encaja con quien busque novela, ensayo extenso o manual técnico.",
+      "texto": "Agua y todo lo que fluye (Arte Contemporáneo), de Blanca Blanco, se centra en el agua y la idea de fluidez dentro del ámbito artístico. El título vincula expresamente ambos conceptos y sitúa la obra en Arte Contemporáneo. Su clasificación corresponde al arte y el diseño.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda, con 44 páginas en castellano y edición de BGR. Al ser breve, se lleva sin peso, se hojea entero en una sentada y funciona como pieza de consulta visual junto a otros libros de arte y diseño.",
+      "texto": "Agua y todo lo que fluye (Arte Contemporáneo) reúne 44 páginas en tapa blanda. BGR publica esta obra de Blanca Blanco en castellano, con fecha editorial de 2026-09-30. El volumen está identificado mediante el ISBN 9791399242201.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
+        "autores",
         "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo entender el arte contemporáneo (ENSAYO Y BIOGRAFIAS) comparte con Agua y todo lo que fluye (Arte Contemporáneo) el interés por el arte contemporáneo. Rafael López Borrego presenta un enfoque general de comprensión de esta materia, mientras que Blanca Blanco delimita su obra mediante el agua y la fluidez. La diferencia está entre una aproximación general al arte contemporáneo y una publicación identificada por esos conceptos.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412562002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7567569129f7ee4c",
-  "origen": "meta-web"
+  "fuente_hash": "bb22dc91d95d8acc",
+  "origen": "copilot-web"
 }

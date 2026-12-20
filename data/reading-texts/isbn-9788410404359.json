@@ -4,23 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en el haiku y en la dimensión ensayística de la poesía. Su enfoque literario se aleja de los intereses de quienes buscan una novela articulada alrededor de una trama.",
+      "texto": "Carlos Rubio firma El camino del haiku (Literatura), una aproximación a esta forma poética en 216 páginas. Encaja con quienes leen poesía breve y buscan una referencia en castellano vinculada a la tradición del haiku.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 216 páginas en tapa blanda permiten alternar la lectura pausada con la consulta de pasajes concretos. El soporte impreso también facilita señalar fragmentos y volver a ellos durante la relectura.",
+      "texto": "Satori Ediciones presenta esta edición en tapa blanda, en castellano, con 216 páginas y fecha del 2026-10-12. La ficha solo contempla este formato impreso, sin opción en tapa dura ni audiolibro.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La belleza del haiku: 36, de José María García López, comparte con El camino del haiku (Literatura) el asunto del haiku en una edición numerada. Con El alma poética sin límites: Poesía y ensayos, de Kôtarô Takamura, coincide en el cruce entre verso y reflexión, pero Carlos Rubio sitúa su volumen en castellano con Satori Ediciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410404335",
+        "isbn-9791387753801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "21be982410a40557",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

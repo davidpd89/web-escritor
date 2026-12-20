@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un ensayo breve de Juan Francisco Aceña Caballero, de 96 páginas, para una lectura concentrada. No encaja con quien quiere una novela larga o una guía práctica con pasos.",
+      "texto": "Juan Francisco Aceña Caballero concentra Dimensión rompecabezas en 96 páginas de ensayo editadas por Puerta Granada. Conviene a quien busque un texto breve en castellano sin el desarrollo extenso de un tratado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Con 96 páginas, Dimensión rompecabezas resulta cómodo para llevar y para anotar al margen en esa edición de Puerta Granada.",
+      "texto": "Tapa blanda es el único formato recogido para Dimensión rompecabezas, correspondiente a Tapa blanda · Puerta Granada con 96 páginas. La publicación consta en castellano con fecha 2026-10-20.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En relación con Abordajes: sobre comunicación y crítica de la cultura (Fuera de Colección), de Antonio Méndez Rubio: Abordajes: sobre comunicación y crítica de la cultura (Fuera de Colección), de Antonio Méndez Rubio., se sitúa dentro de la reflexión cultural del catálogo, pero con firma y título distintos. Respecto a Antropoliteratura y cubanía (Antropología y estudios culturales), de Miguel Barnet Lanza: Antropoliteratura y cubanía (Antropología y estudios culturales), de Miguel Barnet Lanza., no comparte el foco geográfico cubano ni el planteamiento de Puerta Granada.",
+      "evidencias": [
+        "afines_catalogo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788433878045",
+        "isbn-9788433876492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6e24bf8cf9c009e8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,32 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la narrativa contemporánea y busca una novela en castellano de Pedro Mairal de 448 páginas; quien evita el libro de bolsillo extenso o prefiere otro género encontrará menos encaje. Los nuevos (Novela) se mueve en narrativa contemporánea, por lo que no cuadra con quien busca ensayo, memorias o divulgación.",
+      "texto": "Pedro Mairal firma esta novela contemporánea orientada a quienes buscan ficción actual de largo aliento. Publicada por Booket el 2026-10-14, Los nuevos (Novela) se presenta como obra unitaria sin numeración de saga.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "edicion"
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 448 páginas corresponden a la edición de bolsillo de Booket y aguantan el transporte diario; en Kindle se lleva entero en el móvil para lectura fragmentada. El audiolibro de Los nuevos (Novela) permite alternar sin pasar página. Los tres formatos mantienen el texto en castellano de Pedro Mairal publicado por Booket.",
+      "texto": "Booket edita este título de 448 páginas en tapa blanda de bolsillo, con opciones paralelas en Kindle y Audiolibro. Las tres modalidades corresponden a la publicación en castellano de 2026-10-14.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Peligro de derrumbe (Novela), de Pedro Simón, el recorrido narrativo parte de la voz de Pedro Mairal en el sello Booket. Con Coto privado de infancia (Novela), de Paco Tomás coincide en el marco de la narrativa contemporánea, aunque con otro planteamiento de memoria.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467081183",
+        "isbn-9788408283843"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "597ec7360437e6f9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

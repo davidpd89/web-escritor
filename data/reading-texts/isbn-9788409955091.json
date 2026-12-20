@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La teoría del andén encaja con lectores que buscan narrativa romántica en un volumen de 234 páginas. Su orientación amorosa responde a intereses distintos de los de quienes prefieren lecturas centradas en la investigación histórica o la divulgación científica.",
+      "texto": "Adriana Soria firma La teoría del andén, una novela romántica de 234 páginas. El andén del título marca el espacio central que identifica la historia frente a otros romances del catálogo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 234 páginas de la edición en tapa blanda permiten disponer de un ejemplar físico para lectura personal, préstamo o regalo. Kindle ofrece una alternativa digital para leer la obra de Adriana Soria desde el móvil o un lector electrónico compatible.",
+      "texto": "Adriana Soria Talaya pone La teoría del andén, de Adriana Soria, en tapa blanda y en Kindle. El impreso en castellano suma 234 páginas; Kindle es la alternativa digital para esa misma novela romántica publicada el 22 de noviembre de 2026.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "autores"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 citas a ciegas (Ficción), de Ashley Elston, pone las citas en el centro desde el título. La teoría del andén se diferencia por organizar su romance en torno al andén y por ser obra de Adriana Soria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "81b35298ae79799c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

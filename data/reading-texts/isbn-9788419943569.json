@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía interesados en la experimentación verbal y las posibilidades sonoras del lenguaje. Se aleja de las preferencias de quienes buscan versos de significado inmediato y estructuras gramaticales convencionales.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Miguel Ángel Gara propone una lectura poética centrada en la creación de palabras y la transformación de la sintaxis. La sonoridad del lenguaje adquiere protagonismo frente a la interpretación literal de los versos.",
+      "texto": "Neologismos, quiebres sintácticos y resonancias fónicas definen la propuesta de Miguel Ángel Gara para lectores habituados a la poesía experimental. Quienes busquen versos narrativos o métrica convencional encontrarán una apuesta de ruptura formal.",
       "evidencias": [
         "autores",
         "categorias",
@@ -20,19 +12,46 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 76 páginas de poesía experimental en castellano. Su extensión permite transportar el volumen y volver sobre determinados poemas durante distintas sesiones de lectura.",
+      "modulo": "encaje_documentado",
+      "texto": "Arruma: 71 (ποίησις [poíesis]) trabaja la acumulación verbal y la escucha sonora como procedimiento de desarme de certezas. Se inscribe en la serie poética de Libros de la Resistencia con un registro marcadamente metalingüístico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias",
+        "titulo",
+        "editorial",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Libros de la Resistencia edita Arruma: 71 (ποίησις [poíesis]), de Miguel Ángel Gara, en una edición de tapa blanda en castellano con 76 páginas y fecha de 2026-10-26 (ISBN 9788419943569). Tapa blanda es la única opción del catálogo, sin versión en tapa dura, Kindle ni audiolibro. El formato breve encaja con un poemario de sintaxis y fonética experimentales pensado para revisar pasajes concretos en la página.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acaso el grito comparte el marco de la poesía contemporánea en castellano, pero se aleja del desborde neológico y sintáctico que caracteriza a Arruma: 71 (ποίησις [poíesis]). Frente a Cuadernos de Vorónezh: 1322, anclada en el destierro histórico de Ósip Mandelstam, este libro prioriza la experimentación sonora.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399121735",
+        "isbn-9791387745226"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "53b4a2572e1c59b0",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

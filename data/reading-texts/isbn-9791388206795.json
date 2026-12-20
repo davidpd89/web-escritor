@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción y aventuras que buscan una extensión de 278 páginas. Quien prefiera realismo o un texto breve encontrará en Eleusis, de Stephen Maldon, un género y una medida distintos.",
+      "texto": "Eleusis lleva la firma de Stephen Maldon y fecha 2026-09-14 en Avant Editorial. Quien busca otro título de una sola palabra de ese autor, posterior en fecha a otros registros suyos del catálogo, encuentra aquí esa pista.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 278 páginas se leen en papel y se llevan sin depender de batería. En Kindle, el libro se guarda en el móvil o en un lector y resulta más cómodo para viajar ligero.",
+      "texto": "Avant Editorial ofrece tapa blanda y Kindle para Eleusis. La edición impresa tiene 278 páginas.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tundra comparte autoría con Eleusis, porque Stephen Maldon firma ambos títulos de una sola palabra. Ardora, de Carla Costa, también se presenta con una sola palabra, pero cambia la autora y, con ello, la referencia para quien sigue a Stephen Maldon.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387532581",
+        "isbn-9788412792393"
       ]
     }
   ],

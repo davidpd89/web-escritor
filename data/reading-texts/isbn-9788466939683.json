@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788466939683",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jugando con el azar: 4 (Docencia), de María Ángeles Medina Sánchez, se orienta a quien trabaja el azar en un contexto de docencia. Quien espere una novela de juego o azar narrativo no encontrará ese planteamiento.",
+      "texto": "Jugando con el azar: 4 (Docencia), de María Ángeles Medina Sánchez, se sitúa en la colección Docencia. El azar es el tema que anuncia el título, con el número 4 incorporado.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,18 +12,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jugando con el azar: 4 (Docencia), de María Ángeles Medina Sánchez, suma 205 páginas en tapa blanda para preparar sesiones, llevarlo a clase y consultar un apartado sin abrir un tomo rígido. Como Ediciones Complutense lo ofrece solo así, conviene pensarlo como material de trabajo en papel: subrayar, marcar páginas y transportarlo junto a apuntes.",
+      "texto": "205 páginas en tapa blanda forman Jugando con el azar: 4 (Docencia), de María Ángeles Medina Sánchez. Ediciones Complutense ofrece solo esa presentación en castellano para su título sobre el azar.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cata de alimentos en hostelería (Hostelería y Turismo), de Rafael Medina Moreno, también lleva una colección entre paréntesis. Cambia el campo por completo: hostelería y turismo frente al azar de María Ángeles Medina Sánchez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428363297"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f97196d771a56a6",
+  "fuente_hash": "f5db23fb131f6bf1",
   "origen": "meta-web"
 }

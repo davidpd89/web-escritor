@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca El atentado de Francisco Cassinello Martínez como narrativa en castellano de largo aliento. No encaja con quien quiere poesía o manual, porque el libro se incluye en Clásicos y Narrativa contemporánea.",
+      "texto": "El atentado anuncia un atentado como hecho central y suma 424 páginas. Francisco Cassinello Martínez lo firma dentro de narrativa contemporánea, también vinculado a clásicos por la editorial. Editorial Tirano Banderas lo publica en castellano.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 424 páginas se sostienen bien para una lectura seguida y para anotaciones; es el formato que figura como Tapa blanda en la edición de Editorial Tirano Banderas.",
+      "texto": "424 páginas en tapa blanda es la única presentación de Editorial Tirano Banderas. No hay Kindle de El atentado.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amok (Clásicos), de Stefan Zweig, lleva la marca Clásicos entre paréntesis. El buscon (Serie roja(+14)), de Francisco de Quevedo, indica Serie roja(+14) en el título. El atentado no lleva serie ni colección en su título y anuncia un atentado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788420470269",
+        "isbn-9791387833510"
       ]
     }
   ],

@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee desarrollo personal y economía y empresa sobre talento e IA en formato corto de 200 páginas de Áurea Rodríguez. No encaja con quien busca novela histórica o narrativa contemporánea, porque es un práctico de Tibidabo Ediciones en tapa blanda sobre 12 talentos.",
+      "texto": "Áurea Rodríguez plantea identificar 12 talentos cuando la IA lo cambia todo, como indica el subtítulo. Talento Interior Bruto: Descubre tus 12 talentos cuando la IA lo cambia todo (Actualidad) se sitúa entre autoayuda y economía según la editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 200 páginas, la tapa blanda facilita subrayar y llevarlo al trabajo. Al ser un libro de 12 talentos para aplicar, ese formato permite consultas rápidas sin necesidad de tapa dura.",
+      "texto": "Tibidabo Ediciones lo publica únicamente en Tapa blanda. Son 200 páginas en castellano en esa única edición registrada.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Talento De Lider: Lo que haces, te hace, de Luis Huete, también pone el talento en el centro del título. Aquí el foco se desplaza a los 12 talentos y a la IA, mientras aquel lo vincula a lo que se hace.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388251061"
       ]
     }
   ],

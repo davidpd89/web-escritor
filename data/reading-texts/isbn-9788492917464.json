@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de ensayo y actualidad dispuestos a abordar cuestiones ligadas a la ciencia y la extinción, y no responde a quienes buscan evasión novelada. Francesc Gascó concentra el argumento en 192 páginas editadas por Tendencias. Queda lejos de manuales prácticos sin componente reflexivo.",
+      "texto": "Extinguiéndonos, de Francesc Gascó, se anuncia como ensayo y divulgación científica para adultos. Quien busca ese registro ensayístico, y no el libro infantil ilustrado del mismo autor, tiene aquí la opción adulta.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un formato compacto de 192 páginas, cómodo para subrayar o guardar en la edición de Tendencias en castellano. Kindle resulta práctico para llevar el ensayo en el móvil y buscar términos con rapidez. No figura audiolibro entre los formatos disponibles.",
+      "texto": "Extinguiéndonos, de Francesc Gascó, se ofrece en Tendencias en tapa blanda, Kindle y audiolibro. El impreso es breve, 192 páginas, frente a las dos opciones sin papel para el mismo título en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Eurekamente - La paleontología: Descubre los dinosaurios, fósiles y mucho más (No ficción ilustrados), de Francesc Gascó, aunque se aparta del formato ilustrado infantil. Frente a El fondo del pozo: De la transición energética fallida a las guerras por el petróleo (Imago Mundi), de Antonio Turiel, amplía el foco más allá del conflicto energético.",
+      "texto": "Eurekamente - La paleontología: Descubre los dinosaurios, fósiles y mucho más (No ficción ilustrados), de Francesc Gascó, es el título ilustrado sobre dinosaurios y fósiles. El fondo del pozo: De la transición energética fallida a las guerras por el petróleo (Imago Mundi), de Antonio Turiel, se centra en energía y petróleo, frente al título breve Extinguiéndonos.",
       "evidencias": [
+        "titulo",
         "autores",
         "afines_catalogo"
       ],
@@ -38,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82fa13d68d1ed918",
-  "origen": "gemini-web"
+  "fuente_hash": "7e9c4ec5975201d1",
+  "origen": "meta-web"
 }

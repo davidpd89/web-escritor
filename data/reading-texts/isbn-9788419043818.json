@@ -4,35 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos que buscan recetas de pasta rápidas, sencillas y pensadas para repetirse en la cocina cotidiana. Su especialización en este alimento lo diferencia de los recetarios generales y de los libros centrados en otras familias de ingredientes.",
+      "texto": "Pasta rápida y sencilla es la propuesta de Mateo Zielonka, Pasta Man, en Pasta, pronto. Cinco Tintas lo incluye en cocina y tiempo libre.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El libro reúne recetas de pasta de Mateo Zielonka, con énfasis en preparaciones rápidas y sencillas para cocinar en distintas ocasiones. Sus 160 páginas en castellano ofrecen un repertorio culinario centrado en repetir elaboraciones domésticas.",
+      "texto": "Recetas rápidas y sencillas para cocinar una y otra vez componen Pasta, pronto: Recetas rápidas y sencillas de Pasta Man. El contenido se limita a la pasta, según el título.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Cinco Tintas está encuadernada en tapa dura y reúne 160 páginas de recetas de pasta. Su presentación física permite consultar las preparaciones sobre papel y conservar el recetario para volver a utilizarlo en la cocina.",
+      "texto": "160 páginas en tapa dura es la edición de Cinco Tintas de Pasta, pronto. No hay otro formato disponible.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kapusta: Recetas con verduras de Europa del Este (GASTRONOMIA), de Alissa Timoshkina, comparte recetas, pero con verduras de Europa del Este frente a la pasta. Umai: Recetas de la cocina casera japonesa (GASTRONOMIA), de Millie Tsukagoshi Lagares, se centra en cocina casera japonesa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387934040",
+        "isbn-9788419043894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0eb8e1dee08c5af9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

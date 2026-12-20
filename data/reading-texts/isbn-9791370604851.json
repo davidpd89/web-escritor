@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Artemis, de CAMÍ, encaja con quien busca una lectura breve sobre arte y diseño, en un formato manejable de 42 páginas. No encaja con quien busca un tratado extenso o un manual técnico, porque su extensión apunta a una aproximación concisa.",
+      "texto": "CAMÍ firma Artemis, incluido en Arte y diseño y resuelto en 42 páginas. Quien busque una pieza breve bajo ese título tiene aquí esa escala corta, muy distinta de una monografía extensa sobre un artista o un movimiento.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Artemis se ofrece en tapa blanda, con 42 páginas que se leen en una sentada y se guardan sin ocupar mucho sitio. Esa edición resulta práctica para llevarla encima y consultarla, sin necesidad de otro formato.",
+      "texto": "Artemis sale en tapa blanda de Grupo Editorial Círculo Rojo, con 42 páginas firmadas por CAMÍ. La brevedad y la clasificación en Arte y diseño definen esta única presentación registrada.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pinceladas de Eternidad Cuatro genios que transformaron el arte Salvador Dalí, Joan Miro, Pablo Picasso,- Vincent Van Gogh nombra a cuatro artistas concretos. Artemis, de CAMÍ, se presenta solo con ese título y 42 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370606947"
       ]
     }
   ],

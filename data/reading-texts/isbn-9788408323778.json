@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las memorias personales y en la dimensión emocional de las experiencias vitales. Su orientación hacia la autoayuda lo distancia de las biografías centradas exclusivamente en documentar acontecimientos históricos.",
+      "texto": "Mara Torres aparece como autora de Recuérdame bailando (Biografías y Memorias), clasificado también en autoayuda. Sus 176 páginas plantean una lectura memorialística breve, no una novela.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda de Booket reúne 176 páginas en castellano. Su extensión contenida y su formato permiten llevar el libro durante los desplazamientos o repartir la lectura en sesiones breves.",
+      "texto": "Recuérdame bailando (Biografías y Memorias) aparece como libro de bolsillo de Booket, en tapa blanda y con ISBN 9788408323778. Mara Torres firma esta edición en castellano de 176 páginas, fechada el 2026-07-22, sin Kindle ni audiolibro en la relación de formatos.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "edicion",
+        "editorial",
+        "formatos_disponibles",
+        "isbn13",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuanta más gente se muere, más ganas de vivir tengo (Biografías y Memorias), de Maruja Torres, comparte con Recuérdame bailando (Biografías y Memorias) el marco memorialístico. El de Mara Torres se distingue por su clasificación añadida en autoayuda y por sus 176 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388279140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0a3825b3d0c943a8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

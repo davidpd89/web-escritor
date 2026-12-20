@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un libro de autoayuda centrado, según su título, en el minimalismo mental. Minimalismo Mental (VR), de Magda Kinsley, tiene 320 páginas, una extensión considerable para este tipo de lectura. Quien prefiera ficción o un manual técnico encontrará aquí un planteamiento de desarrollo personal.",
+      "texto": "Magda Kinsley centra Minimalismo Mental (VR) en lo mental, con 320 páginas incluidas en autoayuda. VR lo sitúa en desarrollo personal. Quien busca autoayuda sobre minimalismo aplicado a la mente, y no a objetos, tiene aquí ese foco anunciado.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir entre Tapa blanda y Kindle. En papel, sus 320 páginas permiten marcar pasajes y volver a ellos sin pantalla. En Kindle, el mismo contenido se lleva en el móvil o en un lector electrónico sin cargar el volumen.",
+      "texto": "320 páginas en tapa blanda edita VR de Minimalismo Mental (VR), de Magda Kinsley. Hay además Kindle, con publicación en castellano el 9 de marzo de 2026. Tapa blanda de 320 páginas y Kindle son los dos formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agotada / Drained: Reduce Your Mental Load to Do Less and Be More comparte la carga mental como problema, aunque lo formula en inglés. Cuando la vida nos duele: Construir la salud mental y recuperar la felicidad (Crecimiento personal) se centra en cambio en salud mental y felicidad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073874502",
+        "isbn-9788425364341"
       ]
     }
   ],

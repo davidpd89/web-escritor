@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El humor en formato cómic define Li´l abner vol. 6, de Al Capp, un volumen de 248 páginas. Se orienta a lectores interesados en la narración gráfica humorística y en colecciones por volúmenes, pero no a quienes buscan una novela convencional escrita únicamente en prosa. El título lo identifica como el volumen 6.",
+      "texto": "Al Capp llega al vol. 6 de Li´l abner, dentro de cómic y novela gráfica y también de humor. Diabolo Ediciones lo publica en castellano con fecha editorial de 2026-04-09. Las 248 páginas corresponden a un tomo numerado, no a una entrega inicial de la serie.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato de Li´l abner vol. 6, publicado por Diabolo Ediciones con 248 páginas. La encuadernación rígida favorece su conservación y la consulta repetida de las páginas, algo relevante en un cómic. También permite incorporarlo a una colección física de volúmenes, aunque ocupa más espacio que una edición flexible.",
+      "texto": "Diabolo Ediciones limita Li´l abner vol. 6 a la tapa dura entre los formatos disponibles. No figura Kindle para esta referencia de Al Capp fechada el 2026-04-09. El tomo en castellano reúne 248 páginas.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Akane banashi, vol. 11, de Yuki Suenaga y Takamasa Moue, también es un volumen numerado, aunque llega al 11 frente al vol. 6 de Al Capp. Lluvias de caracter débil, de Mauro Entrialgo, no anuncia número de tomo en su título.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387995195",
+        "isbn-9791388055935"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "044bbe85b6e178e6",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

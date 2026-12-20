@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este título de Pedro García Martín encaja con lectores que busquen ensayo y viajes en un recorrido compacto de 82 páginas; el título lo identifica como el n.º 1. No resulta adecuado para quien desee novelas largas, manuales prácticos o guías de consulta exhaustivas.",
+      "texto": "Río Cuerpo de Hombre: 1 (Autor) une río, cuerpo y hombre en el título de Pedro García Martín. El título lo identifica como el n.º 1 y se clasifica en ensayo y viajes. Son solo 82 páginas, publicadas por Bohodón Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa dura de Bohodón Ediciones S.l. en castellano, con 82 páginas que favorecen la conservación en estantería y el regalo. No contempla en este catálogo edición en rústica económica, e-book ni audiolibro.",
+      "texto": "82 páginas en tapa dura componen Río Cuerpo de Hombre: 1 (Autor), de Pedro García Martín, en Bohodón Ediciones. Su fecha de publicación es 2026-09-14. Solo figura tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Panorámicas, de Pedro García Martín, comparte autor, aunque su título apunta a vistas panorámicas frente al río de este libro. Geografía escrita: 18, de Álex Chico, acerca geografía y escritura con otra numeración.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413203850",
+        "isbn-9788418504839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4f493fbc73d164d1",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

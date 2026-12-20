@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El manuscrito de Belisario Belesar, de David López Vizcaíno, encaja con quien busca narrativa contemporánea en castellano y una lectura breve de 140 páginas. Quien espere un manual o un ensayo no lo encontrará aquí, porque la editorial lo incluye en narrativa contemporánea.",
+      "texto": "Un manuscrito y el nombre de Belisario Belesar articulan la propuesta de David López Vizcaíno en El manuscrito de Belisario Belesar. Exlibric lo sitúa en narrativa contemporánea, con 140 páginas en castellano. Es una lectura breve de ficción actual para quien busca un volumen corto centrado en ese manuscrito.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El manuscrito de Belisario Belesar conserva sus 140 páginas en un volumen ligero de Exlibric, fácil de llevar y de anotar. Es el único formato disponible, útil para una lectura seguida sin peso.",
+      "texto": "Exlibric imprime El manuscrito de Belisario Belesar en tapa blanda y no registra Kindle ni audiolibro. David López Vizcaíno firma 140 páginas en castellano bajo el ISBN 9791388445453. La fecha editorial es 2026-10-08.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "David y el hombre que no existe, de Braulio Calle, juega con un hombre inexistente, mientras El manuscrito de Belisario Belesar gira en torno a un manuscrito. El campo se despierta, de Víctor David López Díez, sitúa en cambio su título en el campo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412245592",
+        "isbn-9788410909168"
       ]
     }
   ],

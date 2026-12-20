@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía breve en castellano y una lectura que se completa en una sentada. No encaja con quien busque una novela larga o una obra con trama desarrollada en capítulos extensos.",
+      "texto": "En silencio, un cuerpo en guerra pertenece a la poesía y utiliza el cuerpo, el silencio y la guerra como referencias centrales de su título. Sheila Calonge firma una obra poética cuya formulación contrapone el silencio con una situación de conflicto corporal.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para sus 63 páginas y para releer poemas concretos. Su brevedad lo hace manejable para llevarlo en el bolso o tenerlo a mano junto a otros libros de Sheila Calonge.",
+      "texto": "Las 63 páginas de En silencio, un cuerpo en guerra corresponden a una edición en tapa blanda. Postdata Ediciones publica este volumen de Sheila Calonge en castellano, con fecha de junio de 2026 y una extensión breve dentro de la poesía.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "autores"
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuerpo y alma: 12 (Poesía y Pensamiento) comparte con En silencio, un cuerpo en guerra el interés poético por el cuerpo y su dimensión interior. José Balaguer relaciona cuerpo y alma desde el título, mientras Sheila Calonge contrapone el silencio y la guerra corporal. La diferencia reside en las relaciones que plantea cada obra: cuerpo y alma en una, silencio y conflicto en la otra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498956269",
+        "isbn-9791399231694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fdd881cfb0faaa0a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

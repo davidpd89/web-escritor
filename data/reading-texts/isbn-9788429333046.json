@@ -1,33 +1,52 @@
 {
   "id": "isbn-9788429333046",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores adultos atraídos por la reflexión teológica y espiritual de Amadeo Cencini dentro de la serie El Pozo de Siquén. Quien prefiera narrativa de entretenimiento o divulgación ajena a la tradición cristiana no hallará aquí lo que busca.",
+      "texto": "Amadeo Cencini parte de Adán, ¿dónde estás? dentro de El Pozo de Siquén. Quien sigue esa colección de espiritualidad tiene el número 501 con el paso del cor inquietum Dei al cor inquietum hominis.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Del cor inquietum Dei al cor inquietum hominis marca el desplazamiento temático anunciado. Adán y su pregunta abren ese recorrido de Amadeo Cencini.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 192 páginas en castellano bajo el sello de Editorial SAL Terrae, la tapa blanda resulta ligera para anotar márgenes, llevar en mochila o consultar en grupos de estudio. Quien prefiera lectura en pantalla, escucha en audio o encuadernación rígida no encontrará aquí tapa dura, Kindle ni audiolibro. Como volumen de la colección El Pozo de Siquén (501), mantiene una extensión contenida que facilita leerlo de un tirón o por capítulos breves.",
+      "texto": "192 páginas en castellano forman la edición en tapa blanda de Editorial SAL Terrae, fechada el 2026-04-01. No constan Kindle ni audiolibro para Adán, ¿dónde estás? El ISBN 9788429333046 identifica ese volumen de Amadeo Cencini.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contar a Jesús (EL POZO DE SIQUEM): Lectura orante de 24 textos del evangelio: 503 (El Pozo de Siquén), de Dolores Aleixandre, comparte colección y cercanía numérica. Amadeo Cencini parte de Adán, frente a los 24 textos del evangelio de Dolores Aleixandre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788429333107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd94f226ce987b75",
-  "origen": "gemini-web"
+  "fuente_hash": "2eaf709c78c79b8a",
+  "origen": "meta-web"
 }

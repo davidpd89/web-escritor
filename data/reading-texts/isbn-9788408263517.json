@@ -1,30 +1,56 @@
 {
   "id": "isbn-9788408263517",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Ángeles de cerca 5, de Cristian Bonetto, Andrew Bender, encaja con quien prepara una escapada y quiere rutas a pie, mapas y los mejores lugares. Con 192 páginas, sirve para planificar antes del viaje y consultar sobre la marcha, así que no encaja con quien busque una novela sobre la ciudad.",
+      "texto": "Cristian Bonetto y Andrew Bender plantean este volumen para quienes organizan una estancia corta en Los Ángeles con recorridos a pie y selección de paradas clave. Sus 192 páginas resultan manejables para consultas rápidas durante el viaje.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los Ángeles de cerca 5: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet) prioriza paseos urbanos, planos y puntos esenciales. Geoplaneta publica la edición en castellano fechada el 16 de noviembre de 2022.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los Ángeles de cerca 5 solo consta en tapa blanda entre los formatos disponibles. Con 192 páginas, es un ejemplar manejable para llevar en la mochila y consultar rutas y mapas durante la escapada.",
+      "texto": "Tapa blanda · Geoplaneta concentra las 192 páginas de Los Ángeles de cerca 5: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet) en la única edición disponible según el catálogo. No figuran variantes en tapa dura, Kindle ni audiolibro asociadas al ISBN 9788408263517. Firmada por Cristian Bonetto y Andrew Bender y publicada en español el 2022-11-16, la encuadernación fija el volumen de referencia para la escapada.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "edicion",
+        "formato_edicion",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "California 4 (Guías de País Lonely Planet) abarca todo el estado, y Japón 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) cambia por completo de país. Este ejemplar concentra la atención en la escapada urbana a Los Ángeles.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408285885",
+        "isbn-9788408181798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "767a0717e6b89b8c",
-  "origen": "meta-web"
+  "fuente_hash": "1f08b19bfbd9d130",
+  "origen": "gemini-web"
 }

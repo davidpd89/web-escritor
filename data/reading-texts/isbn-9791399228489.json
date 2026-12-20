@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y prefiere un libro breve para leer despacio. No encaja con quien busque una novela extensa, porque Las hijas del maíz, de Ana Pula Tigar, tiene 108 páginas y la editorial la incluye en poesía.",
+      "texto": "Las hijas y el maíz nombran el poemario de Ana Pula Tigar, Las hijas del maíz, publicado por Editorial Ultramarina C&d. Sus 108 páginas en castellano sitúan la lectura en poesía con esas dos imágenes del título como punto de partida.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Ultramarina C & D, en castellano, pensada para leer Las hijas del maíz, de Ana Pula Tigar, sin pantallas ni auriculares. Con 108 páginas, el volumen queda ligero en el bolso y se abre bien para leer un poema y dejarlo, sin perder el hilo. Quien quiera un libro para llevar a clase, al parque o de viaje lo tendrá a mano, y quien prefiera releer pasajes concretos lo localizará pronto por su corta extensión.",
+      "texto": "108 páginas encuaderna Ultramarina C & D en tapa blanda para Las hijas del maíz. Sin otro formato disponible, el libro de Ana Pula Tigar queda en ese volumen impreso con fecha editorial del 2026-11-01.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra Aurora Revólver/Las espigas y la espigadora: 6 (Saltamontes) comparte un mundo vegetal en las espigas, frente al maíz de Las hijas del maíz. Cancionero: 28 remite a canciones, sin las hijas que nombra Ana Pula Tigar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412861679",
+        "isbn-9788412861693"
       ]
     }
   ],

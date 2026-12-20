@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la historia militar, el desarrollo de armamento nuclear y las decisiones políticas relacionadas con su utilización. Su enfoque histórico queda fuera de las preferencias de quienes buscan una novela de ficción bélica.",
+      "texto": "Iain MacGregor reconstruye la carrera por construir la bomba atómica y la decisión de usarla en Los hombres de Hiroshima: La carrera por construir la bomba atómica y la fatídica decisión de usarla: 113. Sus 480 páginas apuntan a una lectura histórica detallada sobre ese proceso.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 480 páginas en un volumen físico destinado a la lectura prolongada. La rigidez de las cubiertas aporta protección durante su conservación en una biblioteca personal o su uso en sucesivas consultas.",
+      "texto": "480 páginas encuadernadas en tapa dura distinguen la referencia 9791387592752 de Atico de los Libros. La publicación editorial data del 2026-05-04, en castellano. Quien busque Kindle o tapa blanda no encontrará esas opciones asociadas a este ISBN.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yo viví la bomba atómica - Nueva edición, de Pedro Arrupe SJ, aborda la bomba atómica desde la experiencia que anuncia su título. Los hombres de Hiroshima: La carrera por construir la bomba atómica y la fatídica decisión de usarla: 113 se centra, en cambio, en quienes la construyeron y decidieron usarla.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427152144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2b5765518f49e19a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

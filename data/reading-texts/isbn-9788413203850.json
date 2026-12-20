@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores atraídos por el ensayo y la ciencia en 142 páginas, bajo la firma de Pedro García Martín. Queda fuera de lo que busca quien prefiera relatos de entretenimiento, manuales paso a paso o crónicas de gran volumen.",
+      "texto": "Panorámicas, de Pedro García Martín, se clasifica en historia, ensayo y arte y diseño. Sus 142 páginas salen en Ediciones Universidad de Valladolid, un dato que lo acerca a un ensayo universitario. La fecha de publicación es 2026-02-23.",
       "evidencias": [
+        "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Llega en tapa blanda de Ediciones Universidad de Valladolid en castellano con 142 páginas, un formato manejable para lectura continuada o anotaciones. No dispone aquí de edición en tapa dura, Kindle ni audiolibro.",
+      "texto": "142 páginas en tapa blanda forman Panorámicas, de Pedro García Martín. Ediciones Universidad de Valladolid lo edita con fecha 2026-02-23. No aparece Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Río Cuerpo de Hombre: 1 (Autor), también de Pedro García Martín, comparte autoría, pero su título une río, cuerpo y hombre. La música indie: Una historia cultural, de Chris Deville, acota la historia cultural a la música indie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387719784",
+        "isbn-9788411004862"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bf27dd89cdf6ec56",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

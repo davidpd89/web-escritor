@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novelas intimistas sobre la independencia personal, la maternidad y las relaciones entre mujeres adultas. El interés recae en los conflictos emocionales y familiares, por lo que se distancia de las lecturas centradas en la acción constante o el suspense.",
+      "texto": "Los retratos íntimos de Claire, Nuala y Anna en Donegal sitúan a Nada es negro (El Pasaje de los Panoramas) cerca de quienes buscan una narrativa centrada en la familia, la amistad, la maternidad y la pérdida. Deirdre Madden construye el relato a partir de las tensiones entre la vida aislada, el duelo y la búsqueda de independencia.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura introspectiva en la que las relaciones personales tienen más peso que la acción externa. Las experiencias de Claire, Nuala y Anna permiten examinar distintas formas de afrontar la soledad, las responsabilidades familiares y la necesidad de construir una identidad propia.",
+      "texto": "El recorrido por la costa de Donegal sitúa esta obra de 184 páginas en una crónica doméstica sobre el reencuentro de Claire, Nuala y Anna. La trama sigue la estancia de unas semanas tras la llegada en autobús y el distanciamiento familiar de la vecina holandesa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 184 páginas, una extensión que permite distribuir la lectura en pocas sesiones. Su tamaño contenido facilita llevar consigo una novela centrada en los personajes y sus relaciones personales.",
+      "texto": "Errata naturae publica esta edición de 184 páginas en Tapa blanda dentro de El Pasaje de los Panoramas. Es la única opción recogida en el catálogo para Nada es negro (El Pasaje de los Panoramas).",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Mientras pueda recordarte, de Rosa Sánchez de la Vega, comparte el peso emocional de los vínculos familiares, el perdón y las secuelas del pasado. A diferencia de ese título, Nada es negro (El Pasaje de los Panoramas) reparte el foco entre una estancia costera en Donegal y el distanciamiento de una hija en la vecindad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408330387"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1a9f980dfef720c7",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791370274412",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un manual de formación dentro de economía y empresa sobre Data mining: principios y aplicaciones. IFCD012PO, con 370 páginas de contenido técnico. No encaja con quien busca novela, divulgación ligera o un repaso sin estructura formativa.",
+      "texto": "Concebido para alumnos y técnicos que preparan o aplican el programa IFCD012PO centrado en minería de datos. José Antonio Castillo Romero y Elsa Rubio Duce articulan Data mining: principios y aplicaciones. IFCD012PO en 370 páginas para IC Editorial.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en Tapa blanda, de IC Editorial. Con 370 páginas, da para trabajar principios y aplicaciones de Data mining: principios y aplicaciones. IFCD012PO con subrayados y notas al margen, y aguanta el uso en aula. Al ser tapa blanda, pesa menos que la dura para llevarlo a formación.",
+      "texto": "IC Editorial publica Data mining: principios y aplicaciones. IFCD012PO en tapa blanda, en castellano y con 370 páginas. La edición registrada el 2026-10-05 figura únicamente en este formato impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Inteligencia artificial en el marketing digital, de Elsa Rubio Duce, pero aquí el temario responde al código IFCD012PO y a los principios de minería de datos. Frente a Organización de caterings y eventos-HOTR0040, de Elsa Rubio Duce, cambia por completo el ámbito operativo hacia el tratamiento de datos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411354653",
+        "isbn-9791388586057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ff840064a2fb92f",
-  "origen": "meta-web"
+  "fuente_hash": "0841c609f45b19e4",
+  "origen": "gemini-web"
 }

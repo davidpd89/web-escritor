@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Federico Cacciapaglia firma El oso bipolar, cómic y novela gráfica de 112 páginas con humor y aventuras. Encaja con público infantil que lea cómic; no encaja con quien busque solo texto.",
+      "texto": "Un oso da título a El oso bipolar, de Federico Cacciapaglia, dentro del cómic infantil con humor y aventuras. Sus 112 páginas lo alejan del álbum de pocas hojas y lo acercan a una lectura por entregas o capítulos.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato disponible para El oso bipolar, de Federico Cacciapaglia. Las 112 páginas de cómic y novela gráfica en papel permiten seguir las viñetas a página completa y compartirlo con lectores infantiles. Quien prefiera pantalla tendrá que asumir el ejemplar físico.",
+      "texto": "Con fecha 2026-09-01, Cómic pone en circulación 112 páginas en tapa blanda y en castellano. Para El oso bipolar no aparecen tapa dura, Kindle ni audiolibro como formatos alternativos.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "autores",
+        "fecha_publicacion",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Max Miau 1 - El superhéroe gatuno comparte el protagonismo animal y el tono de cómic infantil. El oso bipolar se diferencia por su oso protagonista y por no presentarse como superhéroe.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788427232488"
       ]
     }
   ],

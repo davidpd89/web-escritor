@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan la novela oficial de Las chicas Gilmore y nuevas ilusiones, escrita por Catherine Clark y Helen Pai. No encaja con quien espera un ensayo sobre la serie o una historia sin relación con ese universo.",
+      "texto": "Las chicas Gilmore. Nuevas ilusiones. Novela oficial. (FICCIÓN), de Catherine Clark y Helen Pai, se clasifica en narrativa juvenil. Su condición de novela oficial queda escrita en el propio título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,12 +13,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Magazzini Salani deja un ejemplar físico de 304 páginas para guardar, prestar o regalar a otro lector de Las chicas Gilmore. En Kindle, la novela oficial se lleva en el móvil o en el lector electrónico, ocupa menos en la mochila y permite seguir leyendo fuera de casa sin cargar el libro. La tapa blanda encaja mejor si se quiere conservarlo en la estantería; el Kindle, si prima leerlo en ratos sueltos.",
+      "texto": "Las chicas Gilmore. Nuevas ilusiones. Novela oficial. (FICCIÓN), de Catherine Clark y Helen Pai, está en tapa blanda y en Kindle. Magazzini Salani registra 304 páginas en castellano para el impreso, fechado el 2026-04-06.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 citas a ciegas (Ficción), de Ashley Elston, comparte el terreno de ficción juvenil, pero su título se organiza en torno a 10 citas. Las chicas Gilmore. Nuevas ilusiones. Novela oficial. (FICCIÓN) se reconoce por las chicas Gilmore y por llamarse novela oficial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408234401"
       ]
     }
   ],

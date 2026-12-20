@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores de narrativa contemporánea que prefieren obras de extensión moderada. Con 208 páginas, encaja en hábitos de lectura repartidos en sesiones breves y se aleja de las preferencias de quienes buscan grandes sagas fantásticas.",
+      "texto": "Domenico Starnone sitúa El error (Narrativa) en la narrativa contemporánea editada por Lumen. El volumen alcanza 208 páginas y vio la luz el 2026-10-22. Conviene a lectores de prosa literaria breve que prefieren tramas concentradas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda proporciona un ejemplar de 208 páginas fácil de transportar y consultar en papel. Kindle permite continuar la lectura desde un dispositivo compatible, ajustar la tipografía y evitar ocupar espacio físico en la biblioteca.",
+      "texto": "Quien dude entre Tapa blanda y Kindle tiene en la edición de Lumen 208 páginas en papel fechadas el 2026-10-22. El formato Kindle mantiene la misma referencia de El error (Narrativa) sin desglose adicional de pliegos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Crónicas del gato viajero (Narrativa), de Hiro Arikawa, El error (Narrativa) prescinde del componente animal como hilo conductor. En contraste con Ama de casa (Narrativa), de Maria Roig, se apoya en otro eje de ficción dentro del mismo sello Lumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426424785",
+        "isbn-9788426430601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bd5122fe346b71d1",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

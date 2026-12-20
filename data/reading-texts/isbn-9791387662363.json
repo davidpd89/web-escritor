@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en cómo reeducar el cerebro para ser más feliz y vivir con plenitud, como plantea el subtítulo de David del Rosario. Quien busque una novela o un tratado clínico de 240 páginas no encontrará ese enfoque en este título de Crecimiento personal.",
+      "texto": "David del Rosario propone reeducar el cerebro para ser más feliz y vivir con plenitud, como dice el subtítulo. El libro se presenta dentro de Crecimiento personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle. La tapa blanda de Urano reúne las 240 páginas en un volumen para subrayar y consultar en casa; el Kindle permite llevarlo en el móvil o en un lector y retomarlo en ratos cortos.",
+      "texto": "Urano publica El libro que tu cerebro no quiere leer en tapa blanda y en Kindle. La edición impresa citada tiene 240 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Neurohábitos edición ampliada: Por qué tu cerebro repite lo mismo y cómo cambiarlo (Autoconocimiento), de Nicole Vignola, también parte del cerebro y de cambiar hábitos. El libro que tu cerebro no quiere leer, de David del Rosario, formula su propuesta como reeducar el cerebro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411193702"
       ]
     }
   ],

@@ -1,41 +1,53 @@
 {
   "id": "isbn-9788467083729",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la actualidad y quiere claves para entender el cambio de época y el nuevo orden global. No encaja con quien busque una crónica de un solo país o un relato de personajes.",
+      "texto": "Florentino Portero escribe para quien sigue el cambio de orden global y quiere claves de actualidad. Nada es lo que era suma 328 páginas sobre un tiempo que queda atrás.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las nuevas ingenierías aparecen como motor que altera lo dado por normal durante décadas en Nada es lo que era. Florentino Portero mezcla atracción e impresión ante la novedad con desconcierto o temor ante algunos efectos. Ese vaivén sostiene su lectura del fin de una era y del nuevo orden global.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 328 páginas resultan manejables para leer por capítulos y subrayar ideas. En Kindle se lleva entero en el móvil y permite consultar los pasajes clave en cualquier momento.",
+      "texto": "Editorial Espasa ofrece Nada es lo que era en rústica con solapas, 328 páginas, y en Kindle. El impreso con solapas y el digital recogen el análisis de Florentino Portero.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El estado del Estado, de Enrique López López, comparte la reflexión sobre el momento político actual y la incertidumbre. El libro de Florentino Portero mira al cambio de era y al nuevo orden global, mientras el otro se centra en una reflexión sobre el Estado.",
+      "texto": "Un mundo dislocado parte del orden internacional posterior a la Segunda Guerra Mundial y de un mundo imprevisible. Florentino Portero pone el acento en nuevas ingenierías y en lo normal durante décadas que se cuestiona.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788423441013"
+        "isbn-9788423440801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "311cba48ff694fbb",
+  "fuente_hash": "92394273ee609dc4",
   "origen": "meta-web"
 }

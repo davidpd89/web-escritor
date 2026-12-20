@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela de 256 páginas de Victoria Martín. Quien prefiera otro género o una lectura breve puede no encontrar aquí lo que busca.",
+      "texto": "Se tiene que morir mucha gente (Best Seller | Ficción), de Victoria Martín, se clasifica como narrativa contemporánea. Penguin Bolsillo lo reedita en libro de bolsillo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 256 páginas se llevan con facilidad y se prestan bien a la lectura fuera de casa. En Kindle, el mismo texto se lee entero en el móvil sin cargar con el ejemplar.",
+      "texto": "256 páginas en tapa blanda o edición en Kindle ofrece Se tiene que morir mucha gente (Best Seller | Ficción). Penguin Bolsillo firma el impreso en castellano.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cuarto de atrás (edición limitada) (Best Seller | Ficción), de Carmen Martín Gaite, comparte la marca Best Seller | Ficción con Se tiene que morir mucha gente (Best Seller | Ficción). Ay, William (Best Seller | Ficción), de Elizabeth Strout, también la lleva, con autoría distinta de Victoria Martín.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466381819",
+        "isbn-9788466364133"
       ]
     }
   ],

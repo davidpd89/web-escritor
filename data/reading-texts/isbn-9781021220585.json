@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gíbaro, de Manuel a (Manuel Antonio) 1 Alonso, se sitúa entre las lecturas de interés literario relacionadas con la poesía y el ensayo. Sus 218 páginas en castellano permiten dedicarle una lectura de extensión media. No responde a la búsqueda de un manual práctico ni de una obra centrada en conocimientos técnicos.",
+      "texto": "El gíbaro, de Manuel a (Manuel Antonio) 1 Alonso, pertenece al ámbito de la poesía y el ensayo. Su clasificación reúne creación literaria y escritura ensayística, por lo que corresponde a lectores interesados en ambas formas dentro de una misma obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 218 páginas de El gíbaro se ofrecen en tapa blanda, en una edición de Legare Street Press. El formato impreso permite consultar y releer pasajes directamente sobre el papel. Por su extensión, puede dividirse en varias sesiones de lectura y conservarse como volumen físico de consulta literaria.",
+      "texto": "El gíbaro tiene 218 páginas en la edición de tapa blanda de Legare Street Press. Esta publicación en castellano lleva el ISBN 9781021220585 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion",
         "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Soy mi libertad y mis palabras: Lecturas de poemas de José Manuel Caballero Bonald (FUERA DE COLECCIÓN), de Antonio Lafarque García, comparte con El gíbaro su vinculación con la poesía y la reflexión literaria. El primero se presenta como una lectura de poemas de un autor identificado, mientras que El gíbaro, de Manuel a (Manuel Antonio) 1 Alonso, reúne las clasificaciones de poesía y ensayo bajo un título propio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788413515014"
       ]
     }
   ],

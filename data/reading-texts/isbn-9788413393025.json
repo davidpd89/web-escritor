@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788413393025",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la persecución de los cristianos en nuestros días y en lo que esa realidad plantea. Quien busque ficción o una historia general de las religiones no encontrará aquí ese enfoque.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Encuentro, con 118 páginas, deja margen para subrayar y volver a pasajes sobre la persecución de los cristianos en nuestros días. En Kindle, ese mismo texto de Robert Barron se lleva en el móvil y permite retomar la lectura en trayectos cortos. Quien lea en casa y anote elegirá el papel; quien lea fuera y prefiera llevarlo encima elegirá la versión digital.",
+      "texto": "La persecución actual de los cristianos centra este volumen de Robert Barron publicado por Ediciones Encuentro. Su extensión de 118 páginas y el cruce entre política y religión orientan la lectura hacia quien sigue debates contemporáneos sobre libertad religiosa.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda y Kindle son las dos opciones registradas para esta obra de Robert Barron. Ediciones Encuentro publica la edición impresa en castellano con 118 páginas y fecha 2026-10-30.",
+      "evidencias": [
+        "autores",
         "formatos_disponibles",
-        "idioma"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La democracia necesita la religión con urgencia: Sobre la necesidad de detenerse y ser receptivos: 101 (Fragmentos), de Hartmut Rosa comparte el enfoque sobre el lugar público de la fe, aunque aquí el eje recae en la persecución de los cristianos. Frente a Evangelio de la Libertad: Poner fin a la trata de personas en nuestro tiempo, de Anthony T Vento, el texto de Robert Barron concentra su argumento en las muertes y el testimonio en el presente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798869233448",
+        "isbn-9791387548179"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58b1b9e23a5478e1",
-  "origen": "meta-web"
+  "fuente_hash": "07b2a41cd1c425c8",
+  "origen": "gemini-web"
 }

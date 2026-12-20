@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788413686349",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el futuro de la Iglesia y en la reflexión religiosa con una perspectiva temporal amplia. Su planteamiento responde a intereses distintos de los de quienes buscan oraciones para la práctica devocional cotidiana.",
+      "texto": "Cardenal Robert Sarah proyecta en 2050: Perspectivas para la Iglesia una reflexión sobre el futuro eclesial con horizonte en 2050. Publicado por Ediciones Palabra el 2026-10-21, el volumen reúne 256 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 256 páginas en castellano. El formato físico permite alternar la lectura continuada con la relectura y la anotación personal de los pasajes de interés.",
+      "texto": "Ediciones Palabra dispone de 2050: Perspectivas para la Iglesia en Tapa blanda como única opción registrada. La edición en castellano consta de 256 páginas bajo Ediciones Palabra, S.a.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Concisa historia de la Iglesia (CIENCIA Y FE), de Pedro Xavier Solís Cuadra, que recorre el pasado histórico, 2050: Perspectivas para la Iglesia mira hacia adelante en el calendario. Con La divinidad de Cristo (Mundo y cristianismo), de Brant Pitre, el contraste está en el foco cristológico frente a la prospectiva institucional.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788470577130",
+        "isbn-9788413685601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47db9e0015f5dd6a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c7a141d9e92ea372",
+  "origen": "gemini-web"
 }

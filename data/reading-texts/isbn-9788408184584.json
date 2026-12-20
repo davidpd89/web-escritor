@@ -1,40 +1,53 @@
 {
   "id": "isbn-9788408184584",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con viajeros interesados en preparar un recorrido por el Transiberiano mediante itinerarios, mapas y orientación práctica. Está menos orientado a quienes buscan una novela ambientada en el ferrocarril o un relato autobiográfico de aventuras.",
+      "texto": "El Transiberiano 1 se centra en esa ruta ferroviaria dentro de Guías de País Lonely Planet, con Simon Richmond y Mark Baker en el equipo. Sus 432 páginas de Geoplaneta anuncian rutas detalladas, mapas y consejos de expertos. Es para preparar el trayecto transiberiano etapa a etapa, no una guía general de un país.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas detalladas, las mejores experiencias, mapas y consejos de expertos es el programa que declara el subtítulo de El Transiberiano 1. Simon Richmond encabeza a Stuart Butler, Trent Holden y Adam Karlin en la edición de Geoplaneta. La colección Guías de País Lonely Planet enmarca así una ruta concreta como objeto de la guía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 432 páginas y permite consultar los mapas sin depender de un dispositivo electrónico. La edición se publicó en 2018, por lo que conviene contrastar los datos sujetos a cambios antes de utilizarla para organizar desplazamientos.",
+      "texto": "Geoplaneta publicó El Transiberiano 1 en tapa blanda con 432 páginas en 2018. Kindle es el formato digital alternativo de esta guía de Guías de País Lonely Planet. Simon Richmond y Mark Baker no tienen tapa dura ni audiolibro asociados a este volumen.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "fecha_publicacion",
-        "titulo"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y enfoque práctico con Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet). Ambas guías cuentan con la participación de Leonid Ragozin, pero se diferencian en su ámbito geográfico y en los recorridos que ayudan a preparar.",
+      "texto": "Japón 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte estructura de rutas y mapas, pero cambia el tren por Japón. Argentina y Uruguay 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) desplaza el destino a Argentina y Uruguay.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408288367"
+        "isbn-9788408285885",
+        "isbn-9788408266532"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4aa94dc14b6e66c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b3235e30951e2dd3",
+  "origen": "meta-web"
 }

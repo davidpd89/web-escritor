@@ -1,28 +1,40 @@
 {
   "id": "isbn-9788430995264",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a docentes, profesionales de la mediación y personas interesadas en gestionar conflictos mediante el diálogo. Encaja menos con quienes buscan ficción de entretenimiento, puesto que los relatos sirven para introducir reflexiones y procedimientos aplicables a situaciones reales.",
+      "texto": "Quienes imparten docencia o trabajan la resolución pacífica de disputas encuentran en Historias de vida y mediación: El secreto para resolver conflictos (Ventana Abierta) relatos inspirados en casos reales. Carmen Gil Orozco enlaza cada historia con reflexiones, claves de mediación y paralelos con el sistema judicial.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Tecnos reúne 176 páginas en un volumen manejable para trabajar con los relatos durante sesiones formativas y realizar anotaciones. La edición Kindle permite consultar el contenido desde un dispositivo electrónico sin transportar el ejemplar físico.",
+      "texto": "Tecnos distribuye este ejemplar en tapa blanda con 176 páginas y también en Kindle. La edición impresa sostiene la lectura secuencial de los casos, mientras la versión Kindle ofrece acceso electrónico a la misma obra de 176 páginas.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Cómo se gana un caso: relato, credibilidad y estrategia: Retórica, narrativa y persuasión en el ejercicio del derecho, aquí el relato se orienta a la mediación y al diálogo previo al litigio. Frente a Delitos contra el patrimonio y el orden público: 01 (Derecho), prescinde del manual policial operativo para apoyarse en historias de vida y sensibilización.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388078729",
+        "isbn-9791370633738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b1e2ddb77cf5e88",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f3df5640245580b0",
+  "origen": "gemini-web"
 }

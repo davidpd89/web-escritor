@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un libro breve para leer despacio. Alguna perla para un rosario, de María Goñi, tiene 88 páginas, así que se presta a una lectura en pocas sesiones y no a una novela larga.",
+      "texto": "Poesía breve en castellano firma María Goñi con Alguna perla para un rosario, un volumen pensado para quienes siguen la línea poética de Diversidad Literaria. Su extensión contenida favorece una lectura seguida o pausada dentro de ese registro lírico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, que hace manejables sus 88 páginas. Alguna perla para un rosario, de María Goñi, resulta cómodo para llevar y para leer en ratos cortos, sin la rigidez de un volumen mayor.",
+      "texto": "Ochenta y ocho páginas reúne la tirada en tapa blanda de Diversidad Literaria SL, fechada el 2026-10-22. El catálogo no recoge variante en tapa dura ni edición electrónica para este poemario.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Las lindes del tiempo, de Ana María Romero Yebra, comparte el terreno lírico en español, pero cada obra delimita su propio corpus de poemas. En comparación con En ruta sin cobertura, de María del Rosario Martín Muñoz, la diferencia radica en el impulso de desplazamiento del título ajeno frente a la composición de María Goñi.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388226267",
+        "isbn-9791399039962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2bc5097deed03bc4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

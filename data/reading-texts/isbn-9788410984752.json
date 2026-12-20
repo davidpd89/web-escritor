@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de las novelas de terror en las que también interviene el misterio. La combinación de ambos géneros la aleja de las preferencias de quienes buscan lecturas tranquilas o historias de intriga sin elementos destinados a provocar miedo.",
+      "texto": "Novelas de Terror es la colección que enmarca La casa de al lado (Novelas de Terror), de Anne Rivers Sidons. Son 360 páginas de terror con una casa vecina como foco del título. RBA Libros la publica en castellano en 2026 dentro de esa colección.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 360 páginas en castellano. La cubierta flexible permite transportar el libro con mayor comodidad que un volumen equivalente de tapa dura, especialmente cuando se alternan las sesiones de lectura en casa y fuera de ella.",
+      "texto": "RBA Libros edita La casa de al lado en tapa blanda, con 360 páginas en castellano. No aparece versión en Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No estés sola en Navidad (Novelas de Terror), de Kristin Mulligan, comparte la misma colección Novelas de Terror. La casa de al lado, de Anne Rivers Sidons, traslada la amenaza a la casa vecina en lugar de situarla en Navidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370311100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cf629711d9db5f05",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

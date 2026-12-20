@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El feminismo vinculado al socialismo define el tema de Feminismo socialista, de María Cambrils. Es una lectura de ensayo político para adultos interesados en ambas corrientes de pensamiento; quien busque una novela sobre relaciones personales o una introducción general a todos los feminismos encontrará aquí un enfoque más delimitado.",
+      "texto": "Feminismo socialista, de María Cambrils, se publica en Pablo Iglesias Editorial dentro de ensayo y política y actualidad. Son 155 páginas en castellano, con el socialismo calificando al feminismo del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Feminismo socialista tiene 155 páginas y se publica en tapa blanda, en una edición identificada como Bunko por Pablo Iglesias Editorial. Su extensión permite abordar el texto en varias sesiones y volver a pasajes concretos durante el estudio de sus planteamientos políticos.",
+      "texto": "Pablo Iglesias Editorial publica Feminismo socialista, de María Cambrils, en tapa blanda (Bunko) con 155 páginas. La edición en castellano es del 2 de marzo de 2026 y no tiene tapa dura, Kindle ni audiolibro.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Feminismo irreverente: Un manifiesto liberal contra el victimismo y el dogma comparte el feminismo, pero se anuncia liberal y como manifiesto. Algo de feminismo (Serie Great Ideas), de Emilia Pardo Bazán, también trata feminismo, con otra autora y otra colección.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410942523",
+        "isbn-9788430629152"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "66bd48fa8365b0fa",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

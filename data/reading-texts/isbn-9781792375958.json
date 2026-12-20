@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo breve, con solo 70 páginas, interesados también en arte y diseño. Quien busque una novela o un tratado extenso encontrará aquí un texto corto de César Colón Montijo.",
+      "texto": "Doña Margot da nombre al centro de este texto de César Colón Montijo, entre ensayo y arte. Se llamaba doña Margot procede de Editora Educación Emergente y plantea una lectura concentrada en una figura nombrada en el título.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 70 páginas, la tapa blanda de Editora Educación Emergente es un ensayo breve de César Colón Montijo que se puede leer de una sentada y llevar sin apenas peso. Ese formato basta para hojear, marcar una página y volver sobre un pasaje de arte y diseño sin cargar un tomo grueso. No hay edición digital entre los formatos disponibles.",
+      "texto": "70 páginas forman el ejemplar en tapa blanda de Editora Educación Emergente. Se llamaba doña Margot no suma Kindle ni audiolibro a esa única presentación.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "categorias",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte Sonoro: Ser y sonido en el proceso creativo, de Jorge Gómez Aponte, acerca el arte desde el sonido y la creación. Se llamaba doña Margot, de César Colón Montijo, parte en cambio de un nombre propio concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781304798510"
       ]
     }
   ],

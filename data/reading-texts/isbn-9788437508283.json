@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la poesía en castellano de Rafael Cadenas y busca una edición breve en un solo volumen. No encaja si busca novela o relato, porque Florecemos en un abismo: Poemas (Biblioteca Premios Cervantes) es poesía y la editorial lo incluye en poesía.",
+      "texto": "Florecemos en un abismo: Poemas (Biblioteca Premios Cervantes), de Rafael Cadenas, anuncia poemas en el subtítulo. Fondo de Cultura Económica de España lo publica con 208 páginas, fechado el 2023-04-17. Biblioteca Premios Cervantes identifica la colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Florecemos en un abismo: Poemas (Biblioteca Premios Cervantes) solo está en tapa dura, con 208 páginas, publicado por Fondo de Cultura Económica de España el 2023-04-17. Esa encuadernación dura aguanta la relectura de poemas sueltos y el uso en biblioteca. Al ser una edición en castellano de 208 páginas, se maneja bien para lecturas breves y para regalo dentro de Biblioteca Premios Cervantes.",
+      "texto": "208 páginas en tapa dura tiene Florecemos en un abismo: Poemas en Fondo de Cultura Económica de España. No constan tapa blanda, Kindle ni audiolibro para Rafael Cadenas en este título. Biblioteca Premios Cervantes consta en el título completo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "formato_edicion"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología personal (Poesía), de Luis García Montero, comparte la poesía como forma citada. Rafael Cadenas titula su libro Florecemos en un abismo: Poemas frente a la antología personal del afín.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788437508535"
       ]
     }
   ],

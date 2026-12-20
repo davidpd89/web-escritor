@@ -1,26 +1,38 @@
 {
   "id": "isbn-9786208827434",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita proyectar o valorar instalaciones para granjas porcinas a pequeña escala y quiere comparar opciones convencionales y alternativas. No encaja con quien busca narrativa, divulgación general o un manual de manejo diario de animales.",
+      "texto": "Granjas porcinas a pequeña escala es el terreno de José Alberto Pérez Pineda, Marco Antonio Herradora Lozano y Roberto Gustavo Martinez Gamba. El interés está en el diseño estructural y en el coste, comparando soluciones convencionales y alternativas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 156 páginas se consultan bien en nave, despacho o aula, con espacio para anotaciones y cálculos. Ese formato único facilita llevarlo a obra y usarlo como material de apoyo.",
+      "texto": "Editorial Académica Española lo presenta en tapa blanda, con 156 páginas. Esa única opción impresa concentra el estudio de diseño y costo sin versión Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estadística aplicada con jamovi comparte el perfil técnico y aplicado, aunque su objeto es el análisis estadístico con jamovi. Instalaciones Porcinas se diferencia porque calcula estructuras y costes para granjas porcinas pequeñas, no procedimientos de datos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387803117"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4fb206261cf757aa",
+  "fuente_hash": "777ad3f73f8fe0da",
   "origen": "meta-web"
 }

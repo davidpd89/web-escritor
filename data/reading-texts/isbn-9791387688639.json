@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a público juvenil con interés en la historia y el diseño, Azul: Historia ilustrada de un color: 77 (Las Tres Edades / Nos Gusta Saber) de Cristiana Valentini encaja en lecturas breves de 48 páginas. Quien busque una novela extensa o un tratado técnico complejo encontrará una propuesta más acotada. Publicado por Ediciones Siruela, funciona como puerta de entrada visual.",
+      "texto": "Azul: Historia ilustrada de un color: 77 (Las Tres Edades / Nos Gusta Saber), de Cristiana Valentini, está orientado al público juvenil interesado en la historia y la representación visual del color azul. Su planteamiento ilustrado combina el estudio histórico de un color específico con el enfoque divulgativo de Las Tres Edades / Nos Gusta Saber.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 48 páginas, la edición en tapa dura de Ediciones Siruela sostiene el componente ilustrado de Azul: Historia ilustrada de un color: 77 (Las Tres Edades / Nos Gusta Saber) en estantería y como regalo. Al ser el único formato disponible en el catálogo, no ofrece alternativa digital ni de audio.",
+      "texto": "Azul: Historia ilustrada de un color: 77 (Las Tres Edades / Nos Gusta Saber) tiene 48 páginas y encuadernación en tapa dura. Ediciones Siruela publica esta obra de Cristiana Valentini en castellano, dentro de Las Tres Edades / Nos Gusta Saber, con ilustraciones vinculadas a la historia del color azul y fecha editorial de julio de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rojo: Historia ilustrada de un color: 78 (Las Tres Edades / Nos Gusta Saber), de Cristiana Valentini, es la comparación más directa con Azul: Historia ilustrada de un color: 77 (Las Tres Edades / Nos Gusta Saber). Ambos títulos presentan la historia ilustrada de un color para lectores juveniles, pero Rojo estudia el rojo y aparece numerado como 78, mientras que Azul aborda el azul y lleva el número 77.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387688875"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fd35e6d932de7b92",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

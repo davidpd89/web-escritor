@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia de fantasía con romance de Lauren Palphreyman y quiere empezar una saga por su primer volumen. No encaja con quien prefiera una historia cerrada en un solo libro, porque el título lo identifica como el n.º 1.",
+      "texto": "La combinación de fantasía y romance define El rey de los lobos: 1 (Éxitos), de Lauren Palphreyman. El título lo identifica como el n.º 1, por lo que permite reconocer la entrega inicial numerada de esta propuesta de romantasy, publicada dentro de Éxitos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,28 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 408 páginas aguantan bien la relectura y el regalo, y la encuadernación protege el libro si se lee en distintos lugares. Es una edición en papel pensada para conservar en la estantería y retomar la saga desde el principio.",
+      "texto": "Plaza & Janés presenta El rey de los lobos: 1 (Éxitos) en tapa dura, con 408 páginas y el ISBN 9788401038495. También figuran como opciones la tapa blanda, Kindle y el audiolibro. La primera corresponde a la encuadernación de esta edición concreta; las demás ofrecen otra presentación impresa, lectura digital o contenido narrado.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "isbn13",
+        "formato_edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Quien termine este libro puede seguir con El príncipe de la noche (El Rey de los Lobos 2) (edición especial limitada) (Éxitos), de la misma autora, que continúa la historia en lugar de repetir su punto de partida. Frente a El rey de los lobos / The Wolf King: 1, que presenta el mismo inicio, el segundo volumen avanza en la trama.",
+      "texto": "El rey de los lobos / The Wolf King: 1 y El rey de los lobos: 1 (Éxitos) presentan la misma obra de Lauren Palphreyman, identificada en ambos títulos con el número 1. La diferencia está en la denominación: el primero incorpora el título en inglés, mientras el segundo incluye la referencia Éxitos. Ambos mantienen la combinación de fantasía y romance.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788401038587",
         "isbn-9786073874762"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "edbf3dcd8a690f51",
-  "origen": "meta-web"
+  "fuente_hash": "875181aa34c62e9d",
+  "origen": "copilot-web"
 }

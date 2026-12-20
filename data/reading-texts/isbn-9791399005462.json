@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791399005462",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de San Manuel González García interesados en Religión y espiritualidad y en textos de 394 páginas sobre el ministerio sacerdotal. No encaja con quien busca narrativa de ficción o manual práctico, porque Lo que puede un cura hoy se mueve en reflexión religiosa.",
+      "texto": "San Manuel González García plantea en Lo que puede un cura hoy una reflexión centrada en la figura del cura. Sus 394 páginas lo sitúan como lectura extensa dentro de religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Circula en Tapa blanda y, con 394 páginas, ofrece cuerpo suficiente para lectura pausada y anotaciones. La edición de El Granito de Arena de 2026-10-18 sostiene bien el uso continuado en casa o en parroquia.",
+      "texto": "El Granito de Arena fecha esta salida el 2026-10-18 y la deja en tapa blanda, sin Kindle ni audiolibro asociados. Son 394 páginas en castellano de San Manuel González García, un volumen extenso para una reflexión sobre lo que puede un cura hoy.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un sueño pastoral comparte autor, San Manuel González García, y también gira en torno a lo pastoral, mientras Lo que puede un cura hoy se centra en el cura de hoy según su título. Frente a Judíos, lindos, alboraicos: Teología política en la génesis de la cultura moderna hispánica (Biblioteca de Ciencias de las Religiones), de Rica Amrán, José Luis Egío García y Juan Manuel Forte Monge, el enfoque aquí es pastoral y no de teología política.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399005479",
+        "isbn-9791387789381"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2e601283892be79",
+  "fuente_hash": "05af7febcc6d2901",
   "origen": "meta-web"
 }

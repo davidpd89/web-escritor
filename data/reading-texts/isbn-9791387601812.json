@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 448 páginas entre romance, narrativa contemporánea y aventuras, Desafiando la tormenta: 2 encaja con quien busca historias largas con componente aventurero; el título lo identifica como el n.º 2. La obra de Elliot Rose encaja menos con lectores de relatos breves o sin interés en el romance.",
+      "texto": "El título lo identifica como el n.º 2: Desafiando la tormenta: 2, de Elliot Rose, pertenece al romance adulto. Sus 448 páginas piden haber valorado antes el orden de lectura dentro de su serie.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,29 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Vera respalda las 448 páginas para quien prefiere papel y biblioteca física, mientras que Kindle permite llevar la novela entera en el móvil o lector electrónico. No figura edición en tapa dura ni audiolibro entre los formatos disponibles.",
+      "texto": "Vera anuncia Desafiando la tormenta: 2 para el 14 de septiembre de 2026 con 448 páginas en tapa blanda. Elliot Rose también consta en Kindle para esta entrega, así que el mismo texto en castellano puede leerse impreso o en digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
+        "edicion",
+        "autores",
         "formatos_disponibles",
-        "edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Persiguiendo lo salvaje, de Elliot Rose, comparte autoría y cercanía en el catálogo, aunque varía el título y la numeración del libro. Frente a Eres el brillo en una noche de estrellas, de Sara Andaluz, se mantiene el cruce con el romance con un enfoque y una firma diferentes.",
+      "texto": "Persiguiendo lo salvaje, de Elliot Rose, comparte autor y el vocabulario de lo salvaje frente a la tormenta. Desafiando la tormenta: 2 se diferencia por llevar el número 2 en el título y por sus 448 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791387601652",
-        "isbn-9788409934027"
+        "isbn-9791387601652"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c34996118b8104a5",
-  "origen": "gemini-web"
+  "fuente_hash": "278228bbdec4e7a9",
+  "origen": "meta-web"
 }

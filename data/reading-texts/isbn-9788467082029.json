@@ -1,31 +1,55 @@
 {
   "id": "isbn-9788467082029",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trae, que ya lo hago yo, idiota: Cómo ser un buen líder, trabajar en equipo y crear un ambiente laboral exitoso (Empresa y Talento), de Julio Liarte, encaja con lectores adultos interesados en liderazgo y trabajo en equipo. No encaja como lectura de ficción: son 272 páginas sobre ambiente laboral.",
+      "texto": "Quienes dirigen equipos y buscan pautas de liderazgo tienen en Trae, que ya lo hago yo, idiota: Cómo ser un buen líder, trabajar en equipo y crear un ambiente laboral exitoso (Empresa y Talento) una propuesta firmada por Julio Liarte. El título conecta con la gestión cotidiana dentro de organizaciones y con el trabajo colaborativo.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El liderazgo, la coordinación interna y la cultura de oficina articulan este volumen de Empresa y Talento. Su enfoque se apoya en la economía aplicada a la dinámica de grupos, con fecha de publicación del 2026-05-13.",
+      "evidencias": [
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Trae, que ya lo hago yo, idiota: Cómo ser un buen líder, trabajar en equipo y crear un ambiente laboral exitoso (Empresa y Talento), de Julio Liarte, solo consta en tapa blanda. Sus 272 páginas se llevan al trabajo con menos rigidez que una edición dura y permiten subrayar ideas sobre liderazgo y equipo para consultarlas después. Para lectura en transporte, sigue siendo un libro físico que ocupa sitio en la mochila.",
+      "texto": "Booket publica Trae, que ya lo hago yo, idiota: Cómo ser un buen líder, trabajar en equipo y crear un ambiente laboral exitoso (Empresa y Talento) como libro de bolsillo en castellano, con 272 páginas y encuadernación en tapa blanda. Esa edición de 2026-05-13 es la única presentación recogida bajo el ISBN 9788467082029, sin variante en tapa dura, Kindle ni audiolibro en esta ficha.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
+        "edicion",
+        "idioma",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Pienso, luego me agobio heavy: Cómo bajar tu ruido mental en 24h, de Julio Liarte, este título comparte autor pero desplaza el foco desde la calma individual hacia la dirección de equipos. En cambio, con Los trucos de los ricos 2ª parte: 92 trucos para comprar inmuebles, crear tu propio patrimonio y vivir de las rentas (Empresa y Talento), de Juan Haro, coincide en la colección Empresa y Talento aunque cambia la gestión de personas por la inversión inmobiliaria.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467083156",
+        "isbn-9788423440658",
+        "isbn-9788423439218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "710f17f6513ab3fe",
-  "origen": "meta-web"
+  "fuente_hash": "78cc6f1a1ae2ea98",
+  "origen": "gemini-web"
 }

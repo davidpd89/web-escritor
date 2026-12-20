@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de novela histórica interesados en las figuras del cine y su contexto artístico. Su planteamiento como obra de ficción la diferencia de las biografías documentales destinadas a conocer exclusivamente hechos históricos.",
+      "texto": "Marilyn Monroe y las estrellas de Hollywood sitúa a Marilyn Monroe en el centro, dentro de Mujeres que nos inspiran 2. Nadja Beinert y Claudia Beinert lo firman como ficción, según Best Seller | Ficción del título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda contiene 464 páginas y permite transportar el volumen durante los desplazamientos. Kindle ofrece una alternativa para quienes prefieren leer una novela extensa en dispositivos electrónicos y ajustar el tamaño de letra.",
+      "texto": "Penguin Bolsillo reúne 464 páginas en libro de bolsillo, con Kindle como alternativa citada. Entre tapa blanda y Kindle cambia el soporte, no la extensión de 464 páginas de la edición impresa.",
       "evidencias": [
-        "edicion",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que el viento se llevó: Nueva Edición: 173, de Margaret Mitchell, es otra novela extensa de época distinta a Hollywood. Este título se diferencia por Marilyn Monroe y por formar parte de Mujeres que nos inspiran 2.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387599553"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "67c545c8637616a2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

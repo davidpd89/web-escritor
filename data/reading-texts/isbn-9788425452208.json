@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que sigan debates sobre inteligencia artificial, arte y filosofía en un ensayo de Catrin Misselhorn. No encaja con quien busque un manual técnico de herramientas, porque el título plantea el fin del arte como problema.",
+      "texto": "Catrin Misselhorn plantea en La inteligencia artificial y el fin del arte (Salto de Fondo) una pregunta sobre creación artística e inteligencia artificial. Quien busca filosofía del arte contemporánea encuentra aquí ese cruce como eje, no una guía técnica sobre herramientas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La inteligencia artificial y el fin del arte (Salto de Fondo), de Catrin Misselhorn, consta solo en tapa blanda en Herder Editorial. Sus 176 páginas se prestan a leer con notas al margen, marcar referencias al arte y a la inteligencia artificial y volver a un capítulo concreto. Al no figurar Kindle, quien lea en desplazamientos tendrá que cargar el volumen físico o reservarlo para casa y biblioteca.",
+      "texto": "Herder Editorial publica esta obra en tapa blanda con 176 páginas. No consta otra encuadernación en los formatos disponibles, así que la elección se reduce a ese volumen impreso en castellano.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Estética y videojuegos: 4 (Materiales de Arte y Estética), centrado por su título en videojuegos, este libro pone el foco en la inteligencia artificial y el fin del arte. Ambos comparten la estética como terreno, pero cambia el objeto examinado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410911529"
       ]
     }
   ],

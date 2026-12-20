@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791399284423",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en religión y espiritualidad con disposición para un volumen extenso de 400 páginas. Queda fuera del radar de quienes buscan ficción profana, humor o divulgación científica.",
+      "texto": "Daniel Villavicencio y Valeria De León firman a dos manos un libro de religión y espiritualidad de 400 páginas. El título une una canción, el nombre david y la imagen del cielo, tres pistas del tono espiritual de la obra. Editorial Letra Eterna S.l lo publica en castellano.",
       "evidencias": [
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La canción de david: Decidiste que mi coración fuera tu cielo figura en Tapa blanda y reúne 400 páginas de lectura continuada. La edición impresa permite subrayar o retomar capítulos en casa, sin alternativa Kindle ni audiolibro registrada.",
+      "texto": "Editorial Letra Eterna S.l publica 400 páginas en tapa blanda. No constan Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Camino Recto Y Seguro Para Llegar Al Cielo... comparte la palabra cielo, pero lo plantea como destino de un camino. La canción de david: Decidiste que mi coración fuera tu cielo lo vincula a una canción y a david.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021164742"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35ffe016b3403163",
-  "origen": "gemini-web"
+  "fuente_hash": "3bc6d0d9986bec13",
+  "origen": "meta-web"
 }

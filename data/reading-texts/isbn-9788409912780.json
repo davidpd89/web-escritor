@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fantasía oscura con romance y misterio sobrenatural define la novela de Anaís Serrada para lectores adultos del género. Quien evite lo sobrenatural o busque una historia cerrada debe saber que el título lo identifica como el n.º 1 de Saga en las sombras.",
+      "texto": "El título lo identifica como el n.º 1 de Saga en las sombras, de Anaís Serrada, con fantasía, romance y misterio sobrenatural. Quien empieza la saga tiene aquí el arranque, en una historia calificada de oscura.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "449 páginas en tapa blanda suponen un tomo grueso para leer en casa o transportar en bolso amplio. No hay Kindle ni audiolibro en las opciones, así que no se puede seguir en el móvil.",
+      "texto": "Cuando nadie mira, el título identificado como el n.º 1 de Saga en las sombras, se publica en tapa blanda con Anaís Serrada como editorial. Son 449 páginas en castellano, con fecha 2026-02-24, y no hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando nadie decide: 2 (Saga en las sombras) continúa la misma saga de Anaís Serrada, mientras que Cuando nadie mira abre la serie. Una marea oscura y letal, de Allison Saft, comparte el tono oscuro que anuncia el subtítulo, pero es de otra autora y no forma parte de Saga en las sombras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409960958",
+        "isbn-9788410085428"
       ]
     }
   ],

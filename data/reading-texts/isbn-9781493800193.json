@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que empiezan a leer aventuras cortas: 30 páginas con Kingii, un lagarto con collar, como protagonista del título. La extensión permite terminarlo en una sesión de lectura compartida. No encaja con quien busque una novela larga, lectura juvenil extensa o un libro para adultos.",
+      "texto": "Kingii, el lagarto con collar, protagoniza una lectura infantil de aventuras firmada por Janeen Brian. Sus 30 páginas y la colección Literary Texts lo sitúan como texto breve con un animal como eje.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, suficiente para sus 30 páginas y fácil de manejar en manos pequeñas. Sirve para lectura compartida y para llevarlo en la mochila.",
+      "texto": "Teacher Created Materials, Inc publica los 30 folios en tapa blanda. No hay otra encuadernación citada para esta edición en castellano de Las aventuras de Kingii el lagarto con collar (Literary Texts).",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cazatesoros 1 - El cromo de oro comparte la aventura infantil, pero su gancho es un cromo de oro y no un lagarto con collar. Castigados en la Edad Media. Castigados en la historia traslada el conflicto a la Edad Media, lejos del protagonista animal de Janeen Brian.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491226215",
+        "isbn-9791387809126"
       ]
     }
   ],

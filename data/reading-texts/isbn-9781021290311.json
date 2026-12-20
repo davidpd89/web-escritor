@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde al interés de lectores que estudian los antecedentes históricos de la nobleza y las distinciones dentro de este grupo social. Se aparta de las lecturas de ficción histórica y de los panoramas generales sobre acontecimientos políticos o militares.",
+      "texto": "Quien estudia el origen de la nobleza en España encuentra aquí el Tomo Primero de José Manuel Trelles Villademoros. Asturias Ilustrada se centra en la antigüedad de esa nobleza y en sus diferencias, con Asturias como punto de partida.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El estudio aborda la formación histórica de la nobleza, sus antecedentes y las diferencias existentes dentro de ella. El título identifica este volumen como el tomo primero de una obra distribuida en tres tomos.",
+      "texto": "La antigüedad nobiliaria española ordena el contenido de este primer tomo. José Manuel Trelles Villademoros plantea también las diferencias dentro de la nobleza, dentro de una obra dividida en tres tomos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Este tomo cuenta con 536 páginas encuadernadas en tapa blanda. La cubierta flexible permite disponer de un ejemplar físico para alternar la lectura continuada con consultas puntuales sobre la historia de la nobleza.",
+      "texto": "536 páginas en tapa blanda forman el Tomo Primero publicado por Legare Street Press el 2023-07-18. El ISBN 9781021290311 corresponde a esa presentación en castellano de Asturias Ilustrada, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El Blasón Español Ó La Ciencia Heráldica: Escudos De Armas De Los Diferentes Reinos... [de] España..., centrado en escudos de armas, Asturias Ilustrada trata el origen y la antigüedad de la nobleza. Ambos miran a los signos y linajes españoles, pero uno parte de la heráldica y el otro de Asturias.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021207289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c3c286777690e302",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

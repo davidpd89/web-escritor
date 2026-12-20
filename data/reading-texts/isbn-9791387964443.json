@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores atraídos por la narrativa en castellano firmada por Stefan Zweig en el sello Editorial Acantilado. No encaja con quien busque fantasía, ciencia ficción o manuales técnicos.",
+      "texto": "Veinticuatro horas en la vida de una mujer acota su relato a un día concreto en la vida de la protagonista. Stefan Zweig firma el título y Editorial Acantilado lo fecha en 2026-12-20, con ese plazo como eje ya visible antes de abrirlo. Apunta a quien busca una narración concentrada en un lapso breve, no una vida entera recorrida por años.",
       "evidencias": [
+        "titulo",
         "autores",
-        "idioma",
         "editorial",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y tapa blanda cubren la lectura física, con la tapa dura más indicada para conservar o regalar y la blanda para el uso diario. Kindle permite llevarlo en lector o móvil, y el audiolibro sirve para escuchar en desplazamientos.",
+      "texto": "Cuatro vías conviven para Editorial Acantilado: tapa dura, tapa blanda, Kindle y audiolibro. La elección aquí sí cambia el soporte, porque el audiolibro permite escuchar el mismo título de Stefan Zweig.",
       "evidencias": [
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Carta de una desconocida, de Stefan Zweig, y con Novela de ajedrez (Clásicos), de Stefan Zweig, por lo que mantiene el mismo pulso literario del autor. La diferencia para quien lee radica en el enfoque concreto de cada pieza frente a Veinticuatro horas en la vida de una mujer.",
+      "texto": "Carta de una desconocida: 21 pone el acento en una carta y una remitente desconocida, no en veinticuatro horas. Miedo: 85 (Cuadernos) nombra una emoción, mientras que este título ordena la lectura por un plazo concreto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408331704",
-        "isbn-9791387833527"
+        "isbn-9788495359476",
+        "isbn-9788416748969"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2ae3f1b9dd5facf1",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

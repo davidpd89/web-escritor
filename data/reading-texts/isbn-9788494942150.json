@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una noche como punto de inflexión ordena La noche que lo cambió todo en 136 páginas. Quien busque un panorama de siglos encontrará en cambio un foco concentrado en esa noche, de Varios autores.",
+      "texto": "Navidad y Museo del Prado se cruzan en La noche que lo cambió todo, de Varios autores. Codex reúne doce miradas de escritores, filósofos, diplomáticos, científicos y personas cercanas a la Fundación.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Doce obras del Museo del Prado vinculadas al relato del Nacimiento de Jesús estructuran el recorrido. Cada obra lleva asociada una palabra como esperar, encontrarse, ver, confiar, nacer o asombrarse, y una reflexión contemporánea.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "136 páginas en tapa blanda de Codex hacen de La noche que lo cambió todo un volumen cómodo para llevar y leer fuera de casa. No consta Kindle entre los formatos, por lo que no se puede leer en pantalla.",
+      "texto": "136 páginas tiene La noche que lo cambió todo en tapa blanda de Codex. Es el único formato registrado para esta edición promovida por FUNDACIÓN TATIANA.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
         "titulo",
-        "formatos_disponibles"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al lado de Las vidas de los objetos, de Varios autores, comparte autoría colectiva. La noche que lo cambió todo se centra en una noche decisiva; el otro se centra en las vidas de los objetos.",
+      "texto": "Díalogos de escultura ibérica: El Musée du Louvre en el Museo Arqueológico Nacional también parte de piezas museísticas, pero de escultura ibérica entre el Musée du Louvre y el Museo Arqueológico Nacional. Las vidas de los objetos desplaza el foco a los objetos, frente a las doce obras del Museo del Prado sobre el Nacimiento de Jesús.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788480036818",
         "isbn-9788481819380"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6509003952edc025",
+  "fuente_hash": "37645e67d49ce0b5",
   "origen": "meta-web"
 }

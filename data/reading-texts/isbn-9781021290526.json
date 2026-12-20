@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia de Inglaterra firmada por Antonio Gil de Zárate. Tiene 292 páginas, extensión media para lectura seguida; quien prefiera ficción o un resumen muy breve no encontrará ese formato.",
+      "texto": "Inglaterra es el territorio de Historia De Inglaterra... y Antonio Gil de Zárate firma esta obra histórica en castellano. Quien busca un recorrido centrado en ese país, con ese autor y ese título concreto, encuentra aquí ese enfoque.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es la tapa blanda de Legare Street Press, en castellano, con 292 páginas de Historia De Inglaterra... de Antonio Gil de Zárate. Resulta manejable para leer en casa, consultar por capítulos y transportarlo ocasionalmente sin el peso de una cubierta rígida. A cambio, una obra de historia de esta extensión pide guardarla en vertical y con cuidado para que la cubierta flexible no se doble.",
+      "texto": "292 páginas componen el volumen de Legare Street Press fechado el 2023-07-18. El catálogo lo ofrece en Tapa blanda, sin otra encuadernación ni versión digital entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia Constitucional De Inglaterra: Desde La Dominacion Romana Hasta Nuestros Dias..., de Patricio de la Escosura, comparte Inglaterra como centro, pero anuncia un eje constitucional y un arranque en la dominación romana. Historia De Inglaterra... de Antonio Gil de Zárate no delimita en su título ese arco ni ese enfoque institucional.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021253903"
       ]
     }
   ],

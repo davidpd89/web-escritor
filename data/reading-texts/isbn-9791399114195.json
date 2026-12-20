@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía con aventuras y tiene tiempo para una lectura larga, de 434 páginas. El volumen invita a seguir un mundo de ficción con calma, sin prisas por terminarlo en una tarde. Quien prefiera relatos cortos o historias realistas encontrará aquí otro tipo de lectura.",
+      "texto": "La canción del hijo de la lluvia, de Jorge Rivadulla, combina fantasía y aventuras en una obra de ficción. Su título introduce la figura del hijo de la lluvia y una canción como referencias centrales, dentro de una propuesta narrativa vinculada a elementos fantásticos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para una lectura larga de 434 páginas en casa. El peso se reparte bien para leer por capítulos y retomar la historia al día siguiente. Para regalo, la tapa blanda resulta manejable y fácil de envolver.",
+      "texto": "La canción del hijo de la lluvia se publica en tapa blanda, con 434 páginas en castellano. Editorial Kaunan edita esta obra de fantasía y aventuras de Jorge Rivadulla. El volumen presenta la novela en una encuadernación flexible y tiene fecha editorial de 2026-08-09.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Canción De Shannara (OZ MAXI) y La canción del hijo de la lluvia comparten la combinación de fantasía y una referencia musical en sus títulos. Terry Brooks sitúa esa canción dentro de Shannara, mientras que Jorge Rivadulla la relaciona con la figura del hijo de la lluvia. La comparación parte de sus respectivos elementos fantásticos y de la importancia que ambos títulos conceden a la canción.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788417525583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "65e92828c5f854a4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,34 +1,45 @@
 {
   "id": "isbn-9791399084863",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en arte y diseño y, en concreto, en el graffiti y el rap como estilo de vida. No encaja con quien busque una novela o un manual técnico, porque es un libro de 144 páginas de Gorka Veuthey centrado en esa cultura.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda en castellano de Ediciones Fatcap, así que la decisión no es entre papel y pantalla, sino si se quiere ese ejemplar físico de Graffiti y rap como estilo de vida. Con 144 páginas, el volumen de Gorka Veuthey se transporta sin cargar mucho y se puede abrir para consultar pasajes concretos o prestarlo. Para regalarlo o dejarlo a mano junto a otros libros de arte y diseño, esa misma edición en tapa blanda es la que consta.",
+      "texto": "Gorka Veuthey une graffiti y rap bajo la idea de estilo de vida en Graffiti y rap como estilo de vida, dentro de arte y diseño. Sus 144 páginas en Ediciones Fatcap se dirigen a quien sigue ambas escenas juntas, no solo la técnica del graffiti.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "144 páginas en tapa blanda forman Graffiti y rap como estilo de vida, de Gorka Veuthey, en Ediciones Fatcap. Publicado el 12 de marzo de 2026 en castellano, no tiene Kindle ni tapa dura entre los formatos disponibles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias",
+        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El juego del graffiti en la ciudad: 1 (Pocketfatcap), de Remebe, se centra en la ciudad, mientras Graffiti y rap como estilo de vida suma el rap al graffiti. Comparten escena, con alcance distinto en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399084818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4aa4749ac71cf832",
+  "fuente_hash": "1c1386fd1809e799",
   "origen": "meta-web"
 }

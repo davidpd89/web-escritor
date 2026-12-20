@@ -4,35 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños pequeños que disfrutan de los álbumes ilustrados relacionados con experiencias cotidianas, como salir a la calle. Su extensión de 24 páginas responde a un tipo de lectura diferente del que buscan quienes ya prefieren historias largas.",
+      "texto": "¿Vamos a la calle? convierte una salida cotidiana en pregunta infantil ilustrada de Javier Carilla Pros. A Buen Paso Editorial lo publica en castellano dentro de ILUSTRADOS, con 24 páginas de cartón. La calle, y no un escenario fantástico, es el espacio anunciado.",
       "evidencias": [
         "titulo",
-        "edicion",
+        "autores",
+        "editorial",
+        "idioma",
         "numero_paginas",
+        "edicion",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede utilizarse para acompañar una conversación antes o después de salir de casa. Durante la lectura, el adulto puede invitar al niño a observar las ilustraciones y relacionarlas con sus propias experiencias en la calle.",
+      "texto": "ILUSTRADOS y libro de cartón indican una lectura apoyada en imágenes y páginas gruesas. Las 24 páginas de Javier Carilla Pros se pasan siguiendo la salida a la calle que plantea el título. A Buen Paso Editorial S.l. firma esa edición en castellano.",
       "evidencias": [
         "titulo",
         "edicion",
-        "categorias"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con páginas de cartón permite que los niños manipulen el libro durante la lectura. Sus 24 páginas facilitan sesiones breves y una encuadernación resistente resulta práctica cuando el álbum se consulta con frecuencia.",
+      "texto": "24 páginas en libro de cartón, registrado como tapa dura, publica A Buen Paso Editorial. La edición en castellano, fechada el 2026-04-13, no consta en tapa blanda ni en digital. El ISBN 9788410016507 identifica ese volumen de Javier Carilla Pros.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La granja de Fran (Álbumes ilustrados), de Townhouse Publishing, comparte el álbum ilustrado infantil y un entorno reconocible. Javier Carilla Pros desplaza la escena a la calle en 24 páginas de cartón, frente al espacio rural de Fran. Ambos títulos se apoyan en la imagen como vía de lectura.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "edicion"
+      ],
+      "enlaces": [
+        "isbn-9788414065891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "19b82d063b5212b1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

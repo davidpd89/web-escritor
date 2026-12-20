@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las palabras que embellecen, de Juan Antonio Fajardo Fernández, encaja con quien lee narrativa contemporánea breve. Quien busque una novela larga o no conecte con la prosa de Juan Antonio Fajardo Fernández puede quedar fuera.",
+      "texto": "Juan Antonio Fajardo Fernández firma Las palabras que embellecen, narrativa contemporánea de 84 páginas. La extensión corta marca una lectura narrativa breve centrada, según el título, en las palabras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las palabras que embellecen, de Juan Antonio Fajardo Fernández, se presenta en tapa blanda con 84 páginas y edición de Editorial Numancia. Con 84 páginas, la tapa blanda se lee en una sentada y se transporta en bolsillo, manteniendo el texto de Juan Antonio Fajardo Fernández en papel.",
+      "texto": "Editorial Numancia publica Las palabras que embellecen en tapa blanda. El volumen suma 84 páginas.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La pregunta olvidada: Diálogos sin voz pone el acento en diálogos sin voz, como anuncia su subtítulo. Las palabras que embellecen desplaza ese interés hacia palabras que embellecen, en 84 páginas de Juan Antonio Fajardo Fernández.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409950416"
       ]
     }
   ],

@@ -1,26 +1,54 @@
 {
   "id": "isbn-9788408181798",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara rutas, mapas y consejos prácticos para moverse por California y quiere todo en un solo volumen. No encaja con quien busca narrativa o ficción, porque California 4 (Guías de País Lonely Planet) es una guía encuadrada en viajes.",
+      "texto": "California concentra 820 páginas en Guías de País Lonely Planet, con Brett Atkinson y Andrew Bender entre un equipo amplio. Geoplaneta lo editó en 2018 como guía estatal extensa, no como selección breve de ciudades. Sirve para preparar una ruta larga por California apoyándose en un solo volumen.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El título lo identifica como el n.º 4 dentro de Guías de País Lonely Planet. Geoplaneta lo publicó el 26 de junio de 2018 con California como único territorio.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 820 páginas se consultan bien sobre mesa y aguantan el uso como libro de viaje. En Kindle se lleva entero en el móvil y permite buscar direcciones o capítulos sin cargar peso.",
+      "texto": "820 páginas en tapa blanda de Geoplaneta componen California 4, de Guías de País Lonely Planet. Kindle acompaña a ese impreso de 2018 firmado por Brett Atkinson y Andrew Bender. No figura tapa dura ni audiolibro para esta guía de California.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Costa oeste de EE UU 1 (Guías de Región Lonely Planet) amplía California a toda la costa oeste. Las mejores rutas en coche y cámper por California 1 mantiene California, pero ordena el viaje por rutas en coche y cámper.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408182351",
+        "isbn-9788408282792"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bef2e090503f05e8",
+  "fuente_hash": "ce2bde3e249500bc",
   "origen": "meta-web"
 }

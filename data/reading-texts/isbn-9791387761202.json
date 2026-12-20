@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una historia visual de la legendaria tira cómica Peanuts, contada en 200 páginas por Simon Beecroft y editada por Lunwerg Editores. Con enfoque en Cómic y novela gráfica y Arte y diseño, no encaja con quien busca solo texto sin imágenes o una novela gráfica de ficción actual.",
+      "texto": "Simon Beecroft recorre Peanuts como historia visual de una tira cómica legendaria, con Lunwerg Editores. El interés está en mirar la evolución gráfica de Peanuts, más que en seguir una aventura nueva.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "autores",
-        "editorial",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 200 páginas en edición de Lunwerg Editores, pensado para hojear y ver imágenes a doble página. Ese formato sirve para consulta visual y para regalo sin necesidad de lector electrónico.",
+      "texto": "Lunwerg Editores ofrece únicamente tapa blanda para estas 200 páginas. El libro de Peanuts: Una historia visual de la legendaria tira cómica (Vintage y nostalgia) no aparece en Kindle ni en audiolibro.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gaudí. La Sagrada Familia y el éxtasis, de Salva Rubio y Agustin Comotto, también mira una obra visual desde el cómic. Simon Beecroft, en cambio, ordena una historia visual de Peanuts y de su tira cómica.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387969332"
       ]
     }
   ],

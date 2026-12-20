@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clarice y el espejo encantado encaja con quien busca fantasía breve para leer en una tarde. Es obra de Josefa Igualada Sánchez con 104 páginas en tapa blanda y marca de fantasía e infantil. Quien busque ensayo o narrativa de largo aliento encontrará otro tipo de propuesta.",
+      "texto": "Clarice y el espejo encantado, escrito por Josefa Igualada Sánchez, se sitúa en el cruce de fantasía y lectura infantil con 104 páginas. La obra reúne elementos mágicos sugeridos por el título sin detallar conflicto ni edades concretas más allá de su adscripción editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aquí aparece solo en Tapa blanda. Con 104 páginas, resulta ligero para mochila y lectura en voz alta. Clarice y el espejo encantado en tapa blanda permite pasar páginas con facilidad y guardarlo en cualquier estante infantil.",
+      "texto": "Tapa blanda y 104 páginas definen la edición en castellano de Clarice y el espejo encantado, firmada por Josefa Igualada Sánchez el 25 de noviembre de 2026. No figuran ediciones alternativas en tapa dura, formato digital ni audiolibro dentro de las opciones recogidas.",
       "evidencias": [
-        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "idioma",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El castillo fantasma: Cuento infantil sobre valentía, identidad y memoria, de Antonia Carolina López López, se aproxima a Clarice y el espejo encantado por su condición de relato infantil de corte fantástico. Se separa de Arbol muy muy lejano 2. Arbol magico, el (Inolvidables), de Enid Blyton, al no constar aquí como entrega de una serie numerada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427259898",
+        "isbn-9791399091823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f7a3deb6ab9399e9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

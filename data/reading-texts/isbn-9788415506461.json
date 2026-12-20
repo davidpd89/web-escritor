@@ -4,28 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen el cómic de Bossier y quieren continuar la serie. El título lo identifica como el n.º 2, así que se sitúa entre el primer volumen y el tercero. No encaja con quien busque empezar la serie, porque parte de una historia ya en marcha.",
+      "texto": "Robert Alexander firma Bossier 02, jugar para ganar: 2, cuyo título lo identifica como el n.º 2. Su ubicación juvenil y en cómic y novela gráfica marca el orden de lectura dentro de Bossier.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 180 páginas. Ese formato resulta manejable para leer en casa o llevarlo en la mochila. Al ser la única opción, la elección es entre leerlo ahora o esperar a otra edición.",
+      "texto": "Bossier 02, jugar para ganar: 2 llega en castellano con Lateo Media, en 180 páginas y tapa blanda. Robert Alexander firma esta entrega identificada por el título como la número 2. Tapa blanda figura como único formato disponible.",
       "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y serie con Bossier 01, que empiecen los juegos: 1 y con Bossier 03, basta de juegos: 3, de Robert Alexander. Los tres pertenecen a la misma continuidad, así que el orden importa para seguir los juegos. Este segundo volumen continúa la partida iniciada en el primero en lugar de abrir una historia nueva.",
+      "texto": "Bossier 01, que empiecen los juegos: 1, de Robert Alexander, precede a jugar para ganar por su numeración. Bossier 03, basta de juegos: 3 continúa después, de modo que los tres títulos ordenan la secuencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788415506454",
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e17b83147019dd0d",
+  "fuente_hash": "3667203563ba798c",
   "origen": "meta-web"
 }

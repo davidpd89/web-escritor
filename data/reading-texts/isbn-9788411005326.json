@@ -1,31 +1,40 @@
 {
   "id": "isbn-9788411005326",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien quiere entender por qué no mueve su dinero y por dónde empezar a invertir. Invertir te renta: Guía para gente que no mueve su dinero (y sabe que debería) (IMPULSA), de Clarisa Sekulits Fernández, tiene 264 páginas y está en economía y empresa; no encaja con quien busca novela o un texto de otro ámbito.",
+      "texto": "Gente que no mueve su dinero y sabe que debería: a ese lector se dirige Clarisa Sekulits Fernández en IMPULSA. Quien parte de cero en inversión y busca una guía de arranque encuentra aquí ese destinatario explícito.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La tapa blanda de Ediciones Península con 264 páginas sirve para anotar y consultar; en Kindle se lleva entero en el móvil y permite buscar términos de economía sobre la marcha.",
+      "texto": "Invertir te renta, de Clarisa Sekulits Fernández, tiene 264 páginas en tapa blanda de Ediciones Península dentro de IMPULSA. Ediciones Península añade Kindle para esta guía dirigida a gente que no mueve su dinero. No hay audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chicas, hablemos de dinero: Haz que tus ahorros trabajen para ti también parte de ahorros que deben rendir, con un destinatario femenino en el título. Invertir te renta: Guía para gente que no mueve su dinero (y sabe que debería) (IMPULSA) interpela a quien todavía no ha empezado a moverlo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387520847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bcd9b41a8379451c",
+  "fuente_hash": "8c44a0b0f2b9978f",
   "origen": "meta-web"
 }

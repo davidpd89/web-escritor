@@ -4,33 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la IA, la automatización y su efecto sobre el trabajo y lo humano. Quien busque una novela o una guía técnica de programación encontrará otro planteamiento, centrado en recuperar lo que nos hace únicos.",
+      "texto": "Tomas Chamorro-Premuzic escribe sobre IA y automatización desde la pregunta por lo que hace únicos a los humanos. Su ubicación en Management lo orienta a lectores del ámbito laboral y empresarial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la relación entre IA, automatización y búsqueda de lo que nos hace únicos. El enfoque, marcado por Tomas Chamorro-Premuzic en el título, conecta esa cuestión con la filosofía, la economía y la ciencia.",
+      "texto": "Yo, humano cruza IA y automatización con la búsqueda de lo que hace únicos a los humanos, como formula Tomas Chamorro-Premuzic en el subtítulo. Ediciones Granica lo coloca en Management y lo vincula a psicología y economía y empresa.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato ligero para leer y transportar sus 200 páginas. Para subrayar, prestar o llevarlo a diario, esa edición de Ediciones Granica es la opción disponible.",
+      "texto": "200 páginas tiene Yo, humano de Tomas Chamorro-Premuzic en tapa blanda de Ediciones Granica. La edición en castellano, dentro de Management, no registra Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia emocional, 4ª Edición ampliada: Cómo las emociones intervienen en nuestra vida personal y profesional pone el foco en las emociones en el trabajo. La unión hace la fuerza: Descubre el poder secreto de trabajar en equipo (Contextos) trata en cambio el trabajo en equipo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410121607",
+        "isbn-9788449345012"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec3889a81ddd13a7",
+  "fuente_hash": "02e0af04d1d3f8f9",
   "origen": "meta-web"
 }

@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la vertiente fantástica de Louis-Ferdinand Céline y en las narraciones de carácter legendario. Su atractivo temático difiere del de las obras centradas exclusivamente en conflictos cotidianos o situaciones realistas.",
+      "texto": "Louis-Ferdinand Céline reúne La voluntad del rey Krogold seguido de La leyenda del rey René (Panorama de narrativas). Son dos textos con reyes en el título dentro de Panorama de narrativas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 312 páginas y reúne las dos narraciones anunciadas en el título. Permite conservar ambas obras en un único volumen físico y alternar su lectura sin cambiar de libro.",
+      "texto": "312 páginas suma el volumen impreso en tapa blanda de Editorial Anagrama con La voluntad del rey Krogold y La leyenda del rey René. También consta Kindle, de modo que los dos textos de Louis-Ferdinand Céline pueden leerse en papel o en pantalla. La fecha editorial es 2026-09-16.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Muerte a crédito (Edhasa Literaria) comparte la autoría de Louis-Ferdinand Céline, pero presenta a un médico que atiende a pacientes con escasos recursos. Frente a ese contexto social, La voluntad del rey Krogold seguido de La leyenda del rey René (Panorama de narrativas) se sitúa en el terreno de la fantasía y la leyenda.",
+      "texto": "Muerte a crédito (Edhasa Literaria) tiene a Ferdinand Bardamu como alter ego de Céline. La voluntad del rey Krogold seguido de La leyenda del rey René (Panorama de narrativas) se organiza en torno a Krogold y René.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eba9b0730813946e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "28ab048c2f441d32",
+  "origen": "meta-web"
 }

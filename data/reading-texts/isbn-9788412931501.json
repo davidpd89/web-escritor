@@ -1,32 +1,43 @@
 {
   "id": "isbn-9788412931501",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poste restante: 3 (MR. LIVINGSTON), de Cynthia Rimsky, encaja con quien lee libros de viajes y memorias en formato breve. Sus 205 páginas no encajan con quien busca una novela larga o una guía práctica.",
+      "texto": "Cynthia Rimsky firma Poste restante: 3 (MR. LIVINGSTON), un título que lo identifica como el n.º 3. Quien siga esa serie y busque un texto entre biografías y memorias y ensayo tiene aquí su entrega correspondiente.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Poste restante: 3 (MR. LIVINGSTON), de Cynthia Rimsky, se ofrece en tapa blanda, adecuada para llevar sus 205 páginas en una maleta o mochila sin sumar mucho peso. El ejemplar ligero facilita leer este libro de viajes fuera de casa y guardarlo después junto a otros títulos de la autora. Quien lo quiera como recuerdo de viaje tendrá en el papel un objeto que conservar; no hay opción de pantalla entre los formatos citados.",
+      "texto": "Poste restante: 3 (MR. LIVINGSTON) salió el 2024-10-15 con Ediciones Lastarria y de Mora SL. Son 205 páginas en tapa blanda y en castellano. Esa presentación es la única recogida entre los formatos disponibles, sin alternativa en otro soporte.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
+        "fecha_publicacion",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los perplejos, también de Cynthia Rimsky, parte de una narradora que recibe la Guía de perplejos de Maimónides. Poste restante: 3 (MR. LIVINGSTON) se diferencia por presentarse como entrega numerada dentro de MR. LIVINGSTON.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433951182"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c224835ab6c8f85",
+  "fuente_hash": "f483511545f17e1a",
   "origen": "meta-web"
 }

@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los acróbatas: 32 pertenece al ámbito de la poesía y está firmado por Rafael Sánchez Montojo. Sus 104 páginas permiten acercarse a una obra poética de extensión reducida, orientada a lectores que buscan este género y no una narración extensa con una trama novelesca.",
+      "texto": "Los acróbatas: 32 es una obra de poesía firmada por Rafael Sánchez Montojo. El título identifica a los acróbatas como motivo central y lleva el número 32, por lo que se sitúa entre las publicaciones poéticas numeradas de Editorial Ultramarina C&d.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 104 páginas en tapa blanda, Los acróbatas: 32 ofrece una edición física manejable para leer y conservar. Editorial Ultramarina C&d publica este volumen en castellano, cuyo tamaño textual permite organizar la lectura en sesiones breves o volver sobre sus páginas sin afrontar un libro extenso.",
+      "texto": "Los acróbatas: 32 presenta 104 páginas en tapa blanda. Editorial Ultramarina C&d publicó esta edición de Rafael Sánchez Montojo en castellano el 19 de febrero de 2026, con una extensión propia de un volumen poético breve.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma"
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antes y después, budapest: 6 (Alsur) comparte con Los acróbatas: 32 el uso de un título breve acompañado de una identificación numérica. Marta Sánchez Jiménez-Valiente introduce una ciudad y una relación temporal mediante «antes y después», mientras que Rafael Sánchez Montojo centra su título en la figura de los acróbatas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410279667"
       ]
     }
   ],

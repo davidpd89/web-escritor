@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788410477285",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Pilar Jiménez Amat y en una recopilación ligada a Esas tardes de dibujo. 2018-2026. Quien busque una novela o un manual práctico de dibujo encontrará una propuesta centrada en esa recopilación.",
+      "texto": "Quienes siguen el dibujo de Pilar Jiménez Amat entre 2018 y 2026 disponen en Pilar Jiménez Amat, RECOPILACIÓN: (Esas tardes de dibujo. 2018-2026) de una reunión firmada por Alfonso de la Torre y Tomás Paredes. El volumen se concentra en esa recopilación gráfica sin extenderse en desarrollos extensos, con un recorrido breve de 80 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de la Fundación Provincial de Cultura Antonio Pérez, con 80 páginas dedicadas a Pilar Jiménez Amat y a Esas tardes de dibujo. 2018-2026. El papel facilita hojear la recopilación de Alfonso de la Torre y Tomás Paredes de principio a fin, detenerse en una parte concreta y llevarla sin cargar un volumen extenso. También funciona como ejemplar para regalar a quien siga su trabajo, porque no existe alternativa para el móvil.",
+      "texto": "Tapa blanda es la única edición registrada para este catálogo de 80 páginas editado por Fundación Provincial de Cultura Antonio Pérez. Publicada el 2026-11-13 en castellano, mantiene la encuadernación tapa blanda indicada en la ficha.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dibujos fechados entre 2018 y 2026 sostienen esta recopilación de Alfonso de la Torre y Tomás Paredes, mientras que Coruña brutalista: Una década de arquitecturas radicales (1965-1975) revisa una etapa arquitectónica. También se separa de Francisco salzillo a través del fuego, centrada en escultura. Coinciden en el interés visual, pero este volumen prioriza el cuaderno reciente.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412922950",
+        "isbn-9791388431357"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "311e2e105e8ab1bf",
-  "origen": "meta-web"
+  "fuente_hash": "a99b81e9f9311947",
+  "origen": "gemini-web"
 }

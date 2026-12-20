@@ -1,27 +1,44 @@
 {
   "id": "isbn-9789689743361",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales interesados en el crecimiento empresarial y la cultura de las organizaciones. Su planteamiento se aleja de las necesidades de quienes buscan formación especializada en fiscalidad o contabilidad.",
+      "texto": "AFIRE contrapone dos crecimientos en su subtítulo: las empresas con estrategia y las culturas con fuego, según Janan Knust. Con 202 páginas de Epicbook, se orienta a quien trabaja estrategia y cultura de empresa a la vez.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar sobre las 202 páginas con anotaciones manuscritas y marcas de consulta. La edición Kindle facilita la lectura durante desplazamientos profesionales y permite guardar subrayados digitales sin transportar el ejemplar físico.",
+      "texto": "Epicbook edita AFIRE, de Janan Knust, en tapa blanda con 202 páginas y también en Kindle. El texto sobre estrategia y culturas de empresa se elige entre ese volumen impreso y la versión Kindle.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El líder sistémico: Domina las presiones cruzadas que determinan el éxito o el fracaso de las empresas de hoy (Liderazgo y gestión), de Robert E. Siegel, mira las presiones sobre la empresa. Janan Knust pone el acento en que las culturas crecen con fuego.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387513054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0bd798458444518",
-  "origen": "chatgpt-web"
+  "fuente_hash": "abc55607f3762d81",
+  "origen": "meta-web"
 }

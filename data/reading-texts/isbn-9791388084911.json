@@ -1,42 +1,44 @@
 {
   "id": "isbn-9791388084911",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Derecho y de Manuales y formación interesados en el derecho fundamental global a un medio ambiente sano desde un análisis interdisciplinar contemporáneo. No encaja con quien busca una narrativa de ficción, porque la obra reúne a múltiples autores como Jorge Isaac Torres Manrique y Rubén Miranda Gonçalves.",
+      "texto": "Un medio ambiente sano como derecho fundamental global es el objeto de Análisis interdisciplinar contemporáneo del derecho fundamental global a un medio ambiente sano. La autoría colectiva encabezada por Jorge Isaac Torres Manrique y las 380 páginas marcan un trabajo jurídico interdisciplinar.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En los formatos disponibles solo figura Tapa blanda, con 380 páginas. Ese soporte sostiene la consulta continuada y el subrayado de un texto colectivo editado por J.m. Bosch Editor.",
+      "texto": "J.m. Bosch Editor fecha el 24 de junio de 2026 el ISBN 9791388084911, en castellano y en rústica. El volumen colectivo alcanza 380 páginas sobre el derecho fundamental global a un medio ambiente sano. No hay presentación alternativa en tapa dura, Kindle o audiolibro asociada a este identificador.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Inteligencia Artificial, administración de justicia, crisis energética global y derechos fundamentales, comparte autores como Jorge Isaac Torres Manrique y el foco en derechos fundamentales, pero este se centra en medio ambiente sano. Respecto a La autonomía del sufragio en la democracia digital (Estudios), ambos son de derecho, con este último centrado en democracia digital y este en análisis interdisciplinar ambiental.",
+      "texto": "Nuevos escenarios de los derechos fundamentales amplía el marco a los derechos fundamentales en general, frente al medio ambiente sano concreto. La autonomía del sufragio en la democracia digital (Estudios) cambia el tema al sufragio en la democracia digital.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388409608",
+        "isbn-9791388084195",
         "isbn-9788411635875"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a5ee0035d1cff77",
+  "fuente_hash": "65c649539a920b4c",
   "origen": "meta-web"
 }

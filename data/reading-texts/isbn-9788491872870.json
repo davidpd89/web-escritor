@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en salud y en los antibióticos naturales que anuncia el título. Quien busque recetas o ejercicio encontrará otro enfoque en sus 144 páginas.",
+      "texto": "Antibióticos naturales (Salud), de Jürgen Schneider, se centra en los antibióticos naturales dentro del ámbito de la salud. Sus 144 páginas lo sitúan como una lectura breve sobre ese tema concreto.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Antibióticos naturales (Salud), de Jürgen Schneider, se ofrece en tapa blanda y en Kindle. En papel, sus 144 páginas se consultan en casa con marcas y vueltas a un apartado concreto. En Kindle se lleva en el móvil, práctico si se quiere revisar un punto fuera de casa sin cargar el ejemplar.",
+      "texto": "RBA Integral lo ofrece en tapa blanda y en Kindle. El impreso de Antibióticos naturales (Salud) tiene 144 páginas, mientras que el Kindle es la alternativa digital de esa misma edición.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El lenguaje de las plantas (Salud), de Jordi Cañellas Puiggròs, comparte el interés por recursos naturales vinculados a la salud. Antibióticos naturales (Salud) se diferencia porque su título acota el asunto a los antibióticos, frente al enfoque en las plantas del otro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491183013"
       ]
     }
   ],

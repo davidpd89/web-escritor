@@ -1,35 +1,30 @@
 {
   "id": "isbn-9788419555656",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el diseño gráfico iberoamericano y sus figuras de referencia. Su enfoque centrado en Joao Machado responde a un interés por autores concretos del diseño, más que a la búsqueda de una introducción general a las artes plásticas.",
+      "texto": "Joao Machado protagoniza el volumen 7 de Iberoamérica Gráfica. Maestros, firmado por Sonia Díaz, Felipe Taborda y Gabriel Martínez. Quien colecciona diseño gráfico iberoamericano puede situarlo junto a los demás maestros de la serie.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Experimenta reúne 88 páginas en castellano. Su extensión permite incorporarla a una biblioteca especializada en diseño gráfico sin ocupar demasiado espacio, especialmente si se coleccionan otros volúmenes de Iberoamérica Gráfica. Maestros.",
+      "texto": "Experimenta lo publica en tapa blanda con 88 páginas. No hay otro formato disponible, de modo que este tomo breve se lee en esa edición impresa.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "titulo",
-        "afines_catalogo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y equipo de autores con Gustavo Pedroza: 6 (Iberoamérica Gráfica. Maestros) y Waleska Belisario: 5 (Iberoamérica Gráfica. Maestros). Los tres libros permiten acercarse al diseño gráfico iberoamericano desde figuras diferentes, con Joao Machado como protagonista de este volumen.",
+      "texto": "Gustavo Pedroza: 6 (Iberoamérica Gráfica. Maestros) es el volumen anterior de la misma serie y con los mismos autores. Waleska Belisario: 5 (Iberoamérica Gráfica. Maestros) sigue ese esquema, cambiando el maestro gráfico retratado en cada tomo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788419555632",
@@ -39,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0f1d342bb38c0d2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c67862e51282cc5f",
+  "origen": "meta-web"
 }

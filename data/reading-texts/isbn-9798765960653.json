@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que empiezan a interesarse por la ingeniería mecánica en un texto informativo breve. Sus 32 páginas no encajan con quien busque cuentos o una novela infantil larga.",
+      "texto": "Don Herweck dedica Todo sobre la ingeniería mecánica (Science: Informational Text) a explicar esa rama de la ingeniería en 32 páginas. Su encaje está en la lectura informativa infantil en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Todo sobre la ingeniería mecánica (Science: Informational Text), de Don Herweck, tiene 32 páginas y consta en tapa blanda y en Kindle. En papel un niño puede pasar las páginas y señalar lo que lee junto a un adulto; en Kindle se lleva en pantalla para consultarlo fuera de casa sin cargar el ejemplar infantil.",
+      "texto": "Don Herweck tiene Todo sobre la ingeniería mecánica (Science: Informational Text) en tapa blanda y en Kindle, según Teacher Created Materials, Inc. El impreso, fechado el 2024-04-02, consta de 32 páginas en castellano. La referencia impresa es 9798765960653.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diseñar parques nacionales (Smithsonian®: Informational Text) comparte el planteamiento informativo, pero se centra en parques nacionales y no en ingeniería mecánica. Agricultura orgánica (Smithsonian®: Informational Text) desplaza el tema hacia la agricultura, lejos del objeto técnico de Don Herweck.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781087644486",
+        "isbn-9781087625270"
       ]
     }
   ],

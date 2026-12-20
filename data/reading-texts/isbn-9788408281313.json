@@ -1,28 +1,49 @@
 {
   "id": "isbn-9788408281313",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con viajeros adultos que necesitan rutas detalladas, mapas y consejos de expertos sobre Panamá. No es para quien busque un relato literario, porque funciona como guía práctica de país.",
+      "texto": "Panamá es el destino único de esta guía de Alex Egerton, Mark Johanson, Ryan Ver Berkmoes, Harmony Difo y Rosie Bell. Sus 256 páginas se ordenan como Guías de País Lonely Planet.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas detalladas, experiencias, mapas y consejos de expertos articulan Panamá 3. El subtítulo marca ese reparto entre itinerarios y recomendaciones prácticas para recorrer Panamá.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Geoplaneta, con 256 páginas para consultar rutas y mapas sin depender de batería. En papel se puede marcar una página, abrir la guía sobre una mesa y pasar de una zona a otra con los dedos. Para usarla durante el desplazamiento, esa consulta directa es su ventaja práctica.",
+      "texto": "256 páginas en tapa blanda forman Panamá 3 en la edición de Geoplaneta. El volumen en castellano de Alex Egerton y sus coautores salió el 2024-04-10 y no figura en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colombia 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) usa la misma estructura de rutas y mapas. La diferencia está en el país cubierto, Colombia frente a Panamá, y en el equipo firmante.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408311751"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d75d83e7642d84e1",
+  "fuente_hash": "474b2a4d3070ed89",
   "origen": "meta-web"
 }

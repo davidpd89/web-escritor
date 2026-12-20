@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gil Ribeiro reúne en Pack Crímenes en El Algarve un conjunto de 688 páginas pensado para seguidores del misterio y el thriller; no encaja con quien prefiere relatos breves aislados ni con tramas ajenas a la investigación. Maeva Ediciones publica esta reunión en castellano. Conviene a quien busca un bloque largo de lectura continuada.",
+      "texto": "Los crímenes situados en El Algarve constituyen el eje de Pack Crímenes en El Algarve, de Gil Ribeiro. La denominación Pack identifica una presentación conjunta vinculada al misterio, con una localización geográfica concreta que distingue esta propuesta de otras obras del género.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra 688 páginas en un único tomo de Maeva Ediciones, adecuado para vacaciones o maratones en casa. Su grosor hace que convenga cuidarlo al transportarlo. No hay opciones en tapa dura, Kindle o audiolibro.",
+      "texto": "Pack Crímenes en El Algarve se publica en tapa blanda, con una extensión total de 688 páginas. La edición de Maeva Ediciones está escrita en castellano y lleva fecha del 17 de junio de 2026. La denominación Pack identifica esta presentación conjunta de los crímenes ambientados en El Algarve.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agua pasada: En Beresteira, nadie muere por azar, de Rodrigo Carretero, comparte con Pack Crímenes en El Algarve el interés por los crímenes asociados a una localización concreta. La diferencia está en el escenario y la presentación: Gil Ribeiro sitúa su pack en El Algarve, mientras que Rodrigo Carretero identifica Beresteira como lugar de una historia en la que las muertes se relacionan con la ausencia de azar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387664978"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd9f26399540921e",
-  "origen": "gemini-web"
+  "fuente_hash": "f620ca42d04cd8ff",
+  "origen": "copilot-web"
 }

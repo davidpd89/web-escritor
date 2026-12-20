@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que leen poesía y ensayo con fondo filosófico en castellano y en sesiones cortas. Vivero, de Guerra M.victor Guerra Sanchez Oswaldo, tiene 68 páginas y se presta a releer poemas sueltos y a detenerse en cada texto. No encaja con quien busque una novela con trama seguida, personajes y capítulos encadenados.",
+      "texto": "Vivero, de Guerra M.victor Guerra Sanchez Oswaldo, es un libro breve de 68 páginas publicado por Mercurio Editorial. La editorial lo sitúa también junto a filosofía y ensayo, además de poesía. El título remite a un lugar de cultivo de plantas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Mercurio Editorial en castellano. Sus 68 páginas lo convierten en un volumen ligero para llevar en el bolso y leer en papel. Sirve para leerlo entero en pocas sesiones o para abrirlo por un poema concreto.",
+      "texto": "Mercurio Editorial publica Vivero en tapa blanda y en castellano, con 68 páginas. Es el único formato disponible, sin Kindle ni tapa dura. La publicación editorial es el 20 de mayo de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma",
-        "edicion"
+        "titulo",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Javier Sánchez Aguilar: Antología poética, de Javier Sánchez Aguilar, se presenta como antología. Vivero es un título único de 68 páginas, sin esa condición antológica en su nombre.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781470909178"
       ]
     }
   ],

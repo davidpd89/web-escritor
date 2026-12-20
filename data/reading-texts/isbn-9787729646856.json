@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El 4% se orienta hacia lectores interesados en ampliar sus conocimientos mediante publicaciones de temática científica. Su ámbito de lectura es distinto del que buscan quienes prefieren una historia de ficción o una obra centrada en el entretenimiento narrativo.",
+      "texto": "El 4%, de Roger Sangenis Bermejo, pertenece al ámbito de la divulgación científica. Su título utiliza un porcentaje concreto como elemento central, mientras su clasificación editorial lo sitúa dentro de la ciencia. Se trata de una publicación destinada a lectores interesados en contenidos científicos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 260 páginas en castellano. Su extensión permite organizar la lectura en varias sesiones, mientras que el soporte físico facilita subrayar conceptos, incorporar anotaciones y regresar a pasajes concretos.",
+      "texto": "El 4% tiene 260 páginas y se presenta en tapa blanda. Punto Rojo Libros S.l. publica la edición en castellano, con fecha del 19 de noviembre de 2026. El volumen reúne bajo ese título el contenido científico atribuido a Roger Sangenis Bermejo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "edicion",
+        "idioma",
+        "fecha_publicacion",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo) y El 4% se sitúan en el ámbito de las publicaciones relacionadas con la ciencia. Roger Bartra identifica expresamente el cerebro, la conciencia y el libre albedrío como asuntos de su ensayo, mientras Roger Sangenis Bermejo presenta su obra mediante una cifra porcentual. La diferencia comprobable reside en la delimitación temática de sus títulos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388054129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "91c927c36b11da2c",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

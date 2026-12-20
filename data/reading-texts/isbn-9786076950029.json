@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo e historia interesados en el lugar del extranjero, en un volumen de 174 páginas de Michel Agier. No encaja con quien busque ficción o un manual práctico con instrucciones.",
+      "texto": "El sitio del extranjero, de Michel Agier, plantea la figura del extranjero como asunto de reflexión política e histórica. Su clasificación combina ensayo y política actual, mientras que la editorial también lo vincula con la historia. Interesa a lectores que estudian la posición del extranjero desde estas perspectivas.",
       "evidencias": [
-        "sinopsis_editorial",
         "titulo",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El sitio del extranjero solo consta en tapa blanda, así que la decisión es leerlo en papel o no leer esta edición de Michel Agier. Sus 174 páginas forman un volumen ligero para llevar en una bolsa, anotar al margen y releer pasajes de ensayo e historia sin depender de una pantalla. Quien suela leer en el móvil en trayectos cortos no tiene aquí una edición digital entre los formatos disponibles.",
+      "texto": "El sitio del extranjero, de Michel Agier, cuenta con 174 páginas en tapa blanda. Canta Mares publica esta edición en castellano, fechada el 2026-09-01 e identificada con el ISBN 9786076950029. El volumen pertenece al ámbito del ensayo y la política, con una vinculación editorial adicional a la historia.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "categorias",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Centroamérica: Rendir cuentas para que la gente cuente, de Luis Guillermo Solís, comparte con El sitio del extranjero el interés por cuestiones políticas relacionadas con la posición de las personas en la sociedad. El primero delimita su ámbito geográfico a Centroamérica y destaca la rendición de cuentas, mientras que el segundo toma la figura del extranjero como eje de reflexión.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786072647015"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "09e84d593dce9fcd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

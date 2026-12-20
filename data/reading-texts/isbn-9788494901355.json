@@ -4,23 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se acerca a un libro visual de 173 páginas firmado por Spen73 y prefiere hojearlo con calma. No encaja con quien espera una historia con trama o instrucciones paso a paso, porque el atractivo está en mirar y recorrer sus páginas.",
+      "texto": "Desde el uno de enero: 6, de Spen73, se sitúa en arte y diseño y lleva el 6 en el título. Son 173 páginas de Ediciones Fatcap, dentro de una serie de volúmenes numerados con títulos que empiezan por Desde.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 173 páginas se hojean en papel, algo útil si se quiere mirar el libro con calma en casa. No consta Kindle, así que no es la opción para consultar en el móvil fuera de casa.",
+      "texto": "Desde el uno de enero: 6, de Spen73, lo edita Ediciones Fatcap en tapa blanda con 173 páginas. La edición en castellano tiene fecha de 2025-05-22 y mantiene el 6 en el título. Solo figura esa tapa blanda entre los formatos disponibles, sin alternativa digital registrada.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde el barrio: 7, de Anteno, continúa la numeración inmediata tras el 6 de Spen73 y mantiene el arranque Desde. Desde los bloques: 1, de Zoan, remite al inicio de esa serie numerada, con otro autor y otro espacio nombrado en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788494901362",
+        "isbn-9788412070187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74d644593fa58a5f",
+  "fuente_hash": "82cc332e5b1b223a",
   "origen": "meta-web"
 }

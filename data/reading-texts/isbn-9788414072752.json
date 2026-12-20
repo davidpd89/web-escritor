@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No es un juego: 191 (Alandar), de Rosa Huertas Gómez, pertenece a la narrativa juvenil y se relaciona editorialmente con el romance y la narrativa contemporánea. Se orienta a lectores de ficción juvenil interesados en esos ámbitos, no a quienes buscan un ensayo o una historia documental.",
+      "texto": "Rosa Huertas Gómez firma No es un juego: 191 (Alandar), novela juvenil de 220 páginas en la colección Alandar. El número 191 lo sitúa dentro de esa colección de Editorial Luis Vives. Su extensión lo separa de los cuadernillos infantiles y lo acerca a una novela juvenil completa.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 220 páginas de No es un juego: 191 (Alandar) se publican en tapa blanda, en castellano. Este formato permite llevar el ejemplar físico y leerlo sin dispositivos, con una extensión delimitada para organizar la lectura por sesiones.",
+      "texto": "220 páginas en tapa blanda y en castellano forman No es un juego: 191 (Alandar), de Rosa Huertas Gómez, en Editorial Luis Vives. No consta Kindle ni audiolibro entre los formatos disponibles. La elección queda reducida a ese volumen impreso de la colección Alandar.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nara: 189 (Alandar), de Mónica Rodríguez, comparte colección y público juvenil con No es un juego: 191 (Alandar). La diferencia inmediata está en la autoría y en el título que encabeza cada novela dentro de Alandar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414072745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5dbe2fee65db93b4",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de arte y diseño y de ensayo, en una obra de 318 páginas de Adrián Esbilla. Quien busque una novela negra por la palabra Noir del título encontrará una clasificación distinta.",
+      "texto": "Adrián Esbilla reúne en Noir 80 un trabajo clasificado en arte y diseño y ensayo. Quien se acerca por el noir y por ese 80 del título tiene aquí 318 páginas de Desfiladero Ediciones. La fecha editorial es el 2025-10-20.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Noir 80, de Adrián Esbilla, se ofrece solo en tapa blanda en la edición de Desfiladero Ediciones. Sus 318 páginas en castellano permiten consultar el ensayo sobre arte y diseño en papel, con separadores en los capítulos que se quieran revisar. No hay opción digital para leerlo en el móvil o en una tableta.",
+      "texto": "Desfiladero Ediciones publicó el 2025-10-20 Noir 80 en tapa blanda. Adrián Esbilla suma 318 páginas en castellano. Quien decide por volumen tiene un ensayo impreso de 318 páginas, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "fecha_publicacion",
+        "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "NOIR 80. Cine negro 1980-1989: De entre los muertos: 4 (Moviola), de Carlos Aguilar, comparte el 80 y explicita el cine negro de 1980-1989 en su título. American western en españa (Moviola), de Carlos Aguilar, comparte Moviola, pero nombra el western y españa frente al noir de Adrián Esbilla.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412514599",
+        "isbn-9788412835656"
       ]
     }
   ],

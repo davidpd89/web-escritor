@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las memorias políticas y en la dimensión histórica del poder. Su naturaleza testimonial responde a intereses distintos de los de quienes buscan una novela de ficción política o un manual académico sobre instituciones.",
+      "texto": "Rafael Pérez Gay escribe en primera persona editorial sus memorias políticas en Los Años Oscuros, con el subtítulo en inglés The Dark Years (a Political Memoir). El texto está en castellano, así que el título bilingüe no implica una edición en inglés.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 352 páginas en castellano y ofrece una encuadernación flexible para una lectura prolongada. El soporte impreso permite marcar pasajes y recuperar fragmentos de las memorias durante consultas posteriores.",
+      "texto": "352 páginas en tapa blanda forman la única presentación de las memorias de Rafael Pérez Gay. Salió en diciembre de 2026, en castellano, con ISBN 9786073942416.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De la paz al olvido / From Peace to Oblivion comparte el título bilingüe y un arco temporal en los sustantivos, paz y olvido frente a años oscuros. Adolfo Suárez: La opción más difícil (Biografías) se centra en Adolfo Suárez, mientras Rafael Pérez Gay escribe sus propias memorias políticas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798890987365",
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f3a5b7744c7a0ea6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

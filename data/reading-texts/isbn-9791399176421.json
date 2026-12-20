@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Ensayo y Filosofía sobre el lenguaje hoy de Carmen Amores en formato breve de 138 páginas. Es un texto de Editorial Manos de Pan pensado para lectura pausada de ideas, no para trama. No encaja con quien espere novela juvenil, aunque la editorial lo incluya en esa etiqueta.",
+      "texto": "Reflexiones breves sobre el lenguaje articulan este volumen de Carmen Amores, concebido para lectores interesados en el pensamiento contemporáneo sobre la palabra. La obra se sitúa en la intersección entre el ensayo y la filosofía sin desarrollar una trama narrativa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 138 páginas de Editorial Manos de Pan publicadas el 25 de noviembre de 2026. Ese formato corto se guarda y presta con facilidad y aguanta el subrayado.",
+      "texto": "Ciento treinta y ocho páginas en tapa blanda definen el ejemplar de Editorial Manos de Pan en castellano, fechado el 25 de noviembre de 2026. No figuran alternativas digitales ni de audio para Una patria pequeña en la garganta: Pensamientos sobre el lenguaje hoy.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "fecha_publicacion"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cantos de sirena: Cómo el lenguaje nos crea trampas filosóficas, de Alejandro Villamor Iglesias examina el vínculo entre lengua y problemas filosóficos de forma más sistemática que las notas de Carmen Amores. En Mis Ratos De Soledad: Pensamientos Filosóficos, de Manuel Márquez de León comparte el tono fragmentario, aunque sin centrarse específicamente en el lenguaje.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399206203",
+        "isbn-9781021222824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4d5f68e0e4f88331",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oriol Garcia Molsosa reduce San Jorge y el dragón a 12 páginas de fantasía infantil, en el volumen que el título identifica como Volume 2. Sirve para una primera aproximación muy breve al dragón y a San Jorge, leída de una sentada o repetida. Quien busque desarrollo, capítulos o una aventura larga encontrará una propuesta demasiado corta.",
+      "texto": "Oriol Garcia Molsosa pone a San Jorge y el dragón en el título, con Un gran día: Volume 2 como segunda parte del rótulo. Fantasía e infantil marcan la clasificación editorial de una historia ya reconocible por sus dos protagonistas nombrados. Con 12 páginas en castellano, es una lectura mínima incluso dentro del infantil.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Oriol Garcia Molsosa deja San Jorge y el dragón. Un gran día: Volume 2 en 12 páginas en tapa dura de Combel Editorial, un librito breve que se abre muchas veces sin doblarse como uno flexible. La relación de formatos disponibles incluye solo esa edición física rígida, sin Kindle ni tapa blanda para quien prefiera pantalla o un ejemplar más ligero. Para manos pequeñas, regalo infantil o rincón de cuentos, la cubierta ayuda a que aguante; para llevar varios títulos encima, ocupará algo más.",
+      "texto": "Combel Editorial edita en tapa dura San Jorge y el dragón. Un gran día: Volume 2, fechado el 2026-02-01. Tiene 12 páginas en castellano y es el único formato disponible, sin tapa blanda ni Kindle. Ese Volume 2 en tapa dura es la referencia física para Oriol Garcia Molsosa.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "edicion",
+        "titulo",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Ilíada: Volume 8 (Tiempo de clásicos), de Pau Sabaté Marqués, comparte editorial Combel Editorial y numeración de volumen con San Jorge y el dragón. Un gran día: Volume 2. Ticniks 3 Vampi: Volume 3, de Meritxell Martí Orriols, cambia a San Jorge y el dragón por Vampi en el título.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411582759",
+        "isbn-9788411583251"
       ]
     }
   ],

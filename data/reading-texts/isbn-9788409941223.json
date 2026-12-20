@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela de 356 páginas encuadrada en misterio con cruce hacia narrativa contemporánea y psicología. No encaja con quien quiere un ensayo histórico o un libro infantil breve.",
+      "texto": "Daniel Ruiz Cano firma Whispers OF a life: Susurros de una vida dentro del misterio con cruce psicológico. Quien busca una novela contemporánea de 356 páginas, sin serie indicada, encuentra aquí ese planteamiento en castellano.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Whispers OF a life: Susurros de una vida, de Daniel Ruiz Cano solo figura en tapa blanda, con 356 páginas que piden marcapáginas y lectura continuada. Al ser la única edición listada, es la opción para regalo y para subrayado.",
+      "texto": "356 páginas componen el volumen en tapa blanda editado por Daniel Ruiz Cano. No figuran Kindle ni audiolibro entre los formatos, así que la elección queda limitada a ese impreso.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Simetría, de Daniel Ramos Moreno, comparte vecindad de catálogo con Whispers OF a life: Susurros de una vida. Frente a Alta tensión (Serie Negra), de Harlan Coben, el libro de Daniel Ruiz Cano se presenta también ligado a la psicología, no solo al misterio.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399114119",
+        "isbn-9788410989931"
       ]
     }
   ],

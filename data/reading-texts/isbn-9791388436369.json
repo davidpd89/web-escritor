@@ -4,31 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de Pablo Paz (GINKGO) de Ana Francisco encaja con quien busca narrativa juvenil de ocio y tiempo libre en castellano y de extensión media. No encaja con quien busca álbum ilustrado o ensayo técnico, porque es novela juvenil de 182 páginas.",
+      "texto": "Pablo Paz protagoniza Las aventuras de Pablo Paz dentro de GINKGO. Ana Francisco firma una narrativa juvenil de 182 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Babidi-bú publica Las aventuras de Pablo Paz (GINKGO) en Tapa blanda. 182 páginas componen la única edición recogida.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta), ambas son narrativa juvenil, pero Las aventuras de Pablo Paz (GINKGO) se presenta desde ocio y tiempo libre y la otra desde relato de aprendizaje personal. Con Gasolina en las venas (Alandar) comparte sello juvenil y tapa blanda, aunque una se centra en aventuras de Pablo Paz y la otra en motor y carretera.",
+      "texto": "Gasolina en las venas (Alandar) comparte impulso juvenil con Las aventuras de Pablo Paz (GINKGO). Ana Francisco centra el título en Pablo Paz y Arturo Padilla y Jordi Sierra i Fabra firman Gasolina en las venas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408246176",
         "isbn-9788414073452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99155f5eec254e73",
+  "fuente_hash": "05675cc042aebbfc",
   "origen": "meta-web"
 }

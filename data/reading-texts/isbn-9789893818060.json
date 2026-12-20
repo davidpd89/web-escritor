@@ -1,30 +1,42 @@
 {
   "id": "isbn-9789893818060",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apunta a lectores de religión y espiritualidad que buscan Slebev II - La memoria del destino, de María Antonia Margarit Espuñes. Con 138 páginas en castellano y edición de Ibera, propone una lectura breve dentro de esa temática. No encaja con quien busca narrativa contemporánea o autoayuda.",
+      "texto": "María Antonia Margarit Espuñes continúa con Slebev II - La memoria del destino, segunda parte señalada por el II del título. Son 138 páginas de religión y espiritualidad en Ibera, centradas en la memoria y el destino que nombra el subtítulo. Conviene llegar a este tomo conociendo que no es el inicio de Slebev.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Slebev II - La memoria del destino está en Tapa blanda y Kindle. Con 138 páginas, la tapa blanda resulta ligera de transportar; el Kindle deja tener esas 138 páginas en el móvil para consulta inmediata.",
+      "texto": "Ibera da a elegir entre tapa blanda y Kindle para 138 páginas. Ambas opciones corresponden a Slebev II - La memoria del destino.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amo ergo sum: Mi visión del mundo: el sentido de la vida, los estados expandidos de la consciencia y el contacto con lo trascendente (Ensayo) comparte el interés por lo trascendente. Slebev II - La memoria del destino, en cambio, se anuncia como segunda parte y no como ensayo en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388182365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b7c2d9fb3273739",
+  "fuente_hash": "d2171fc817bd465a",
   "origen": "meta-web"
 }

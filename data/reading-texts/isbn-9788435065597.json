@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dragón: La frontera de piedra quedó atrás..., pero la historia continúa (Narrativas Históricas), de José Zoilo, encaja con lectores adultos que siguen una historia larga y quieren continuar una trama ya empezada. No encaja con quien busca empezar desde cero sin antecedentes, porque el propio título avisa de que la historia continúa.",
+      "texto": "José Zoilo sitúa Dragón después de la frontera de piedra y anuncia que la historia continúa. Pertenece a Narrativas Históricas y suma 576 páginas en tapa dura. Esa continuación declarada en el subtítulo importa para situarlo frente a un inicio independiente.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 576 páginas se sostienen mejor para una lectura larga y para guardar el libro en la estantería. En Kindle, el mismo texto se lleva entero en el móvil o en el lector y resulta más cómodo para leer fuera de casa.",
+      "texto": "Dragón de José Zoilo sale en tapa dura con 576 páginas en castellano. También consta en Kindle dentro de Narrativas Históricas. El impreso es un volumen extenso en tapa dura frente a la edición digital de la misma novela.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amazonas: Las reinas guereras (Narrativas Históricas) pone a las amazonas en el título, mientras Dragón anuncia que la historia continúa tras la frontera de piedra. Comparten la colección Narrativas Históricas, con protagonistas y punto de partida distintos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788435065429"
       ]
     }
   ],

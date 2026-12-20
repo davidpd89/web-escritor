@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Aroma del tacto, de Jose Luis Morales, encaja con quien lee poesía en castellano y prefiere un libro breve. Sus 88 páginas se leen en pocas sesiones y sin seguir una trama. Quien busque novela o ensayo no encontrará esa estructura.",
+      "texto": "Jose Luis Morales pone el tacto en el centro de El Aroma del tacto, clasificado en poesía por SAN Sebastian de los Reyes. El título cruza aroma y tacto para un lector de poemarios breves.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, un formato práctico para leer en casa o fuera. Con 88 páginas, es un volumen ligero que se lleva con facilidad. Sirve para la lectura en ratos cortos y para la relectura.",
+      "texto": "El Aroma del tacto, de Jose Luis Morales, tiene 88 páginas en tapa blanda en SAN Sebastian de los Reyes. Es una edición en castellano fechada el 2023-11-01, con ISBN 9788493065072. No aparece versión Kindle para este poemario.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gnomon, de Jose Ivan Suarez, comparte vecindad poética con El Aroma del tacto, de Jose Luis Morales. El contraste está en los títulos: una sola palabra frente al cruce de aroma y tacto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788495710437"
       ]
     }
   ],

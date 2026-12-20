@@ -4,22 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en sesiones cortas y busca un poemario de 86 páginas, Amor*tiguando lo que siento, de Josuchrist, para avanzar poema a poema. El título pone el foco en lo que siente quien escribe, así que el interés está en esa voz personal más que en una trama. No encaja con quien espera narrativa, personajes y capítulos, ni con quien busca un ensayo que explique las emociones.",
+      "texto": "Josuchrist pone el sentimiento en el centro de Amor*tiguando lo que siento, poemario de 86 páginas. Talón de Aquiles lo publicó el 2025-08-18 dentro de poesía en castellano. La grafía con asterisco ya marca un juego verbal desde la cubierta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda deja Amor*tiguando lo que siento en un volumen de 86 páginas fácil de llevar, abrir por cualquier poema y marcar con notas breves. No consta Kindle ni audiolibro, por lo que no sirve para quien prefiere escuchar poesía o leerla en el móvil. Para regalar un poemario corto en papel, en cambio, el formato resulta directo y no exige entregar un libro voluminoso.",
+      "texto": "86 páginas en tapa blanda componen Amor*tiguando lo que siento en Talón de Aquiles. Josuchrist consta con ISBN 9791387999261 y fecha 2025-08-18. No aparece Kindle ni audiolibro para este poemario.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando habla mi corazón, de Ricardo Arroyo Alberto, también pone el corazón en el título. Amor*tiguando lo que siento, de Josuchrist, juega en cambio con la grafía de amortiguando y llega a 86 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387999254"
       ]
     }
   ],

@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía y narrativa juvenil protagonizada por brujas y firmada por Ángel Hache con Brujas de Aerthea: El secreto de Violet. Quien no disfrute de novelas largas de formación mágica encontrará otras opciones más ajustadas.",
+      "texto": "Juvenil y fantasía definen Brujas de Aerthea: El secreto de Violet, escrito por Ángel Hache y publicado por Angel Piñar Trenado el 2026-10-26. Con 710 páginas en castellano, responde a quienes buscan un desarrollo extenso centrado en el secreto de Violet.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 710 páginas permiten subrayar y volver atrás en una lectura extensa de Brujas de Aerthea: El secreto de Violet. En Kindle, el mismo texto se lleva en el móvil y facilita la búsqueda de nombres y capítulos.",
+      "texto": "Tapa blanda y Kindle componen la oferta de Brujas de Aerthea: El secreto de Violet. La edición impresa de Angel Piñar Trenado suma 710 páginas fechadas el 2026-10-26, mientras que Kindle aporta la versión electrónica.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Las brujas de su majestad: Más te vale no confrontar a este departamento del gobierno (Ficción crossover), de Juno Dawson, Brujas de Aerthea: El secreto de Violet trata sobre brujas desde una extensión de 710 páginas. Frente a El retorno: Las crónicas del ángel III (Las Crónicas del Ángel / The Angel Chron), de Marisol Sales Giménez, el libro de Ángel Hache se centra en Aerthea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412955354",
+        "isbn-9788427224834"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d586c1658e27bfb6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Seguro que nos vemos pronto: Una novela romántica lésbica de segundas oportunidades en Andalucía, de David Caigüelas, y quiere romance contemporáneo ambientado en Andalucía. Con 310 páginas, no encaja con quien busca ensayo o una historia sin foco romántico.",
+      "texto": "Seguro que nos vemos pronto: Una novela romántica lésbica de segundas oportunidades en Andalucía está planteada como romance lésbico ambientado en Andalucía por David Caigüelas. Con 310 páginas y edición de David Caigüelas Martínez, responde a quienes buscan segundas oportunidades dentro de la narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle, con 310 páginas en la edición de David Caigüelas Martínez. La tapa blanda sirve para regalo y relectura; en Kindle se lleva entero en el móvil y permite ajustar letra.",
+      "texto": "Entre Tapa blanda y Kindle, la primera fija el recorrido en 310 páginas bajo el sello de David Caigüelas Martínez. El formato digital añade una alternativa de lectura electrónica sin alterar el ISBN 9788409952168.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a «Match Point: El amor es un juego que nadie quiere perder (Matchstories Romántica Contemporánea)», de Katherine Reilly, la obra de David Caigüelas coincide en el terreno romántico contemporáneo. El contraste recae en el marco andaluz de segundas oportunidades de este título frente al planteamiento de Katherine Reilly.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055131"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e993d2c585181f82",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fini se come su miedo: 0 (La mirada de Daniel) se dirige a lectores infantiles interesados en historias que relacionan las aventuras con el miedo y su superación. La obra tiene 36 páginas y también se encuadra en familia y crianza y autoayuda. No está orientada a quien busque una novela juvenil extensa ni una aventura centrada exclusivamente en la exploración.",
+      "texto": "El miedo de Fini da título a Fini se come su miedo: 0 (La mirada de Daniel), de Daiana Coggiola, en la colección La mirada de Daniel. Es un cuento infantil de Babidi-bú de 36 páginas, centrado en esa emoción y no en una aventura larga. Su brevedad lo sitúa en lectura compartida o primeros lectores de álbum corto.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fini se come su miedo: 0 (La mirada de Daniel) cuenta con una edición en tapa dura de 36 páginas. Publicada por Babidi-bú en castellano, su extensión permite organizar la lectura en sesiones cortas o compartirla en voz alta. La cubierta rígida ofrece una opción física resistente para conservar el libro y volver a consultarlo.",
+      "texto": "36 páginas en tapa dura forman el volumen de Babidi-bú, en castellano y con fecha editorial 2026-11-02. Fini se come su miedo: 0 (La mirada de Daniel) no consta en tapa blanda ni en digital. La única opción registrada es ese álbum en tapa dura de La mirada de Daniel.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando tuve que decir adiós: Una historia sobre el duelo: 0 (LA MIRADA DE DANIEL) comparte colección, pero su subtítulo anuncia el duelo. Fini se come su miedo: 0 (La mirada de Daniel) pone el acento en el miedo de Fini.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388310898"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43ed41c947f70eeb",
-  "origen": "copilot-web"
+  "fuente_hash": "b064bf9c39907c40",
+  "origen": "meta-web"
 }

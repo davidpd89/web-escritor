@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa del mago encaja con lectores de narrativa contemporánea interesados también en la literatura vinculada al desarrollo personal. Sus 212 páginas permiten abordar una lectura de extensión moderada, frente a quienes buscan novelas de largo recorrido o manuales especializados.",
+      "texto": "La casa del mago, de Emanuele Trevi, anuncia casa y mago como escenario y figura en 212 páginas de narrativa contemporánea. Esa combinación da una pista concreta de lugar y personaje para quien busca ficción actual de extensión media.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 212 páginas de La casa del mago en un volumen físico de extensión moderada. Este formato facilita llevar el libro fuera de casa y alternar la lectura doméstica con la de los desplazamientos.",
+      "texto": "212 páginas en tapa blanda forman La casa del mago, de Emanuele Trevi, en la editorial Narrativa y en castellano. La novela queda en ese volumen impreso de extensión media, sin Kindle entre los formatos.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando todo acaba, de Mario Abril, pone el acento en un final anunciado desde el título, mientras La casa del mago, de Emanuele Trevi, lo pone en un lugar y un mago. Ambos títulos breves de narrativa contemporánea se diferencian en esa señal: cierre frente a escenario y personaje.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387657840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a574e6f85d26178b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

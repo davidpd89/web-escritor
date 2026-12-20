@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por la escalada natural y busca una lectura de 240 páginas de Eduard Sallent Vilanova. No encaja con quien busque ficción o una guía breve de ejercicios.",
+      "texto": "Eduard Sallent Vilanova escribe sobre alpinismo de secano y la esencia de la escalada natural. Son 240 páginas de Ediciones Desnivel dedicadas a esa práctica y a su esencia, según el subtítulo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda, un formato flexible para llevar las 240 páginas en la mochila. Para regalo conviene tener en cuenta que no consta tapa dura entre los formatos disponibles.",
+      "texto": "Ediciones Desnivel publica Alpinismo de secano: La esencia de la escalada natural en tapa blanda. El volumen tiene 240 páginas y es el formato registrado para la obra de Eduard Sallent Vilanova.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Soledad: Mi cita con los Drus (Literatura no ficción), de Benjamin Védrines, también se mueve en la montaña, con los Drus como destino nombrado. Eduard Sallent Vilanova, en cambio, pone el acento en la esencia de la escalada natural.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788498297454"
       ]
     }
   ],

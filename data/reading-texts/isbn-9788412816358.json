@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuerpo blanco: 39, de L. T., reúne versos en un volumen de 100 páginas de Ultramarinos Editorial. Pide una lectura pausada, por poemas sueltos o en orden, más que seguir una historia. Quien busque una trama continuada o prosa narrativa no encontrará ese desarrollo en un poemario.",
+      "texto": "Cuerpo blanco: 39 es un libro de poesía donde una imagen corporal y el número 39 componen el título. Ultramarinos Editorial lo clasifica en poesía, sin anunciar antología ni selección de varios autores en la cubierta. La firma aparece reducida a unas iniciales en la ficha de autoría.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "editorial",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "100 páginas en tapa blanda permiten abrir Cuerpo blanco: 39 por cualquier punto, llevarlo encima y volver a un poema concreto. El papel facilita anotar al margen y releer sin pantalla. Es el único formato disponible.",
+      "texto": "Ultramarinos Editorial ofrece Cuerpo blanco: 39 en castellano, en tapa blanda y con 100 páginas. Su ISBN es 9788412816358 y la fecha de publicación indicada es 2026-02-11. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "37, de Alicia Savaxe, reduce el título a un número, mientras Cuerpo blanco: 39 combina una imagen corporal con el 39. A la deriva (Eria), de Bartolomé Ferrando, usa en cambio la expresión a la deriva como centro del título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399166828",
+        "isbn-9791387753757"
       ]
     }
   ],

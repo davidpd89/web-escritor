@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias y de arte y diseño que aceptan seguir a Carlo Vecce durante 688 páginas. El subtítulo anuncia al chico de Vinci, el hombre universal y el errante, con narrativa basada en hechos reales. No encaja con quien busque una biografía breve, ficción sin base real o lectura infantil.",
+      "texto": "Vida de Leonardo: El chico de Vinci, el hombre universal, el errante (Narrativa basada en hechos reales) se centra en la trayectoria de Leonardo desde una perspectiva biográfica. Carlo Vecce presenta distintas dimensiones de su vida mediante las referencias a Vinci, su condición de hombre universal y su carácter errante. Su temática corresponde a lectores adultos interesados en la vida de Leonardo y su relación con el arte.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vida de Leonardo: El chico de Vinci, el hombre universal, el errante (Narrativa basada en hechos reales) está en tapa blanda con Alfaguara. Sus 688 páginas pesan menos con cubierta flexible, pero sigue siendo un volumen de lectura doméstica y consulta por secciones. Para transportarlo a diario, el grosor es el límite principal.",
+      "texto": "Vida de Leonardo: El chico de Vinci, el hombre universal, el errante (Narrativa basada en hechos reales) cuenta con 688 páginas en tapa blanda. Alfaguara publicó esta edición de Carlo Vecce en castellano en febrero de 2025, con ISBN 9788420477503.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Leonardo Da Vinci (Arte) comparte con Vida de Leonardo: El chico de Vinci, el hombre universal, el errante (Narrativa basada en hechos reales) el interés por Leonardo y su vinculación con el arte. Lucrecia Persico Lamas presenta su obra bajo la denominación Arte, mientras que Carlo Vecce anuncia una narración biográfica basada en hechos reales. La diferencia está en el enfoque artístico frente al recorrido vital identificado en el segundo título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466233026"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1e6155279c50c5ca",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

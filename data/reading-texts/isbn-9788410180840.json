@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo y quiere un texto breve sobre Charles Dickens desde la mirada de Philippe Delerm. Quien busque una biografía extensa o una novela del propio Dickens encontrará aquí otro tipo de lectura.",
+      "texto": "El suicidio exaltado de Charles Dickens, de Philippe Delerm, se orienta a lectores de ensayo interesados en una reflexión sobre el suicidio vinculada a Charles Dickens. El título relaciona expresamente al escritor con ese asunto y utiliza el término «exaltado» para caracterizarlo. Su planteamiento corresponde a una aproximación ensayística.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 120 páginas se leen en pocas sesiones y se prestan a llevarlo encima. En Kindle se lleva entero en el móvil para leerlo en trayectos cortos.",
+      "texto": "El suicidio exaltado de Charles Dickens puede elegirse en tapa blanda o Kindle. La edición impresa de Navona Editorial tiene 120 páginas y está publicada en castellano. Kindle ofrece la alternativa digital del ensayo de Philippe Delerm, mientras que la extensión indicada corresponde al volumen en papel.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sobre el suicidio (Ensayo), de Giacomo Casanova, comparte con El suicidio exaltado de Charles Dickens el tratamiento del suicidio desde la escritura ensayística. La diferencia está en el enfoque anunciado: Giacomo Casanova presenta el asunto de forma general, mientras que Philippe Delerm lo vincula expresamente con Charles Dickens y utiliza la idea de exaltación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419874788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f2b3cf79e3772b8c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

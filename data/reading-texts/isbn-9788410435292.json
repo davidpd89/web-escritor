@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca en castellano la historia de un himno popular escrita por Marcello Flores, dentro de historia y ensayo. No encaja con quien espera un cancionero o partituras, porque el libro se presenta como estudio histórico.",
+      "texto": "Marcello Flores traza el recorrido de un himno popular en una entrega breve de 88 páginas. Encaja con quien busca un estudio acotado sobre el origen y la trayectoria de una canción concreta. El número 32 de Tascabili mantiene un enfoque monográfico sin extenderse en desarrollos enciclopédicos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda y son 88 páginas, por lo que es un volumen corto que se lee de una sentada y se guarda sin ocupar. Al ser breve, el formato físico facilita llevarlo y prestarlo.",
+      "texto": "Altamarea Ediciones edita Bella ciao: Historia de un himno popular: 32 (Tascabili) en Tapa blanda con 88 páginas en castellano. El registro figura con fecha 2026-09-23 bajo la colección Tascabili. No se enumeran variantes digitales ni de audio en el catálogo para este título.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de La música indie: Una historia cultural, de Chris Deville, centrada en una escena musical amplia, aquí el foco se reduce a un único himno. Con España en viñetas: La creación del estado de las Autonomías a través del humor gráfico (1977 - 1983): 3 (Comunicación), de Itziar Reguero Sanz coincide en el cruce entre memoria y expresión pública, pero cambia el humor gráfico por el canto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413203812",
+        "isbn-9788411004862"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9bcb7c9f5600d22b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

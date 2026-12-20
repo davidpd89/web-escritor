@@ -1,39 +1,53 @@
 {
   "id": "isbn-9791399309638",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las relaciones internacionales, la seguridad europea y las repercusiones económicas de los conflictos armados. Su enfoque político se aleja de quienes buscan una narración de ficción bélica o testimonios personales del frente.",
+      "texto": "Luis Fraga plantea si la guerra de Ucrania acabará en guerra nuclear, quién ganará y si pudo evitarse, en 172 páginas de El Manifiesto Ediciones. Alemania, Reino Unido y Europa aparecen en sus preguntas sobre belicismo, recesión y consecuencias geopolíticas y económicas.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Causas, consecuencias geopolíticas y económicas y la posibilidad de haber evitado la guerra son las cuestiones enumeradas por Luis Fraga. También pregunta si vamos camino de la III Guerra Mundial, si Europa entrará en recesión y si se detendrá el belicismo de Alemania y Reino Unido.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 172 páginas dedicadas al análisis del conflicto y sus repercusiones internacionales. La cubierta flexible facilita transportar el volumen y alternar su lectura con la consulta de otros textos sobre actualidad política.",
+      "texto": "El Manifiesto Ediciones publica 172 páginas en tapa blanda como único formato, sin Kindle ni audiolibro. Rusia y Ucrania en guerra, de Luis Fraga, queda así como volumen impreso breve en castellano, publicado el 2026-11-05.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con A la sombra del imperio: Rusia, Occidente y el camino hacia el abismo, de Ricardo Marquina, el interés por las relaciones internacionales de Rusia. Ricardo Marquina aborda las aspiraciones imperiales rusas, mientras Luis Fraga centra sus preguntas en las causas de la guerra y sus posibles consecuencias militares y económicas.",
+      "texto": "Mundo Multipolar. La guerra de Ucrania y la crisis de Europa (Plural) comparte guerra de Ucrania y crisis de Europa como marco. Rusia y Ucrania en guerra, de Luis Fraga, lo formula como preguntas sobre guerra nuclear, causas y consecuencias.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410648043"
+        "isbn-9791370382704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "639a581a616eb811",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a1096187f97edeb1",
+  "origen": "meta-web"
 }

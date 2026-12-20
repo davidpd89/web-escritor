@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller en una novela extensa de 552 páginas. Quien prefiera lecturas breves o sin tensión de intriga encontrará aquí un compromiso mayor de tiempo.",
+      "texto": "Tras las huellas de Greene: 50 se sitúa en el ámbito del misterio y el thriller, con una búsqueda sugerida por su título. Carlos Villar Flor firma una obra de 552 páginas cuya referencia a Greene constituye el elemento identificador de esa búsqueda. Su clasificación corresponde a lectores adultos de narrativa de misterio.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tras las huellas de Greene: 50, de Carlos Villar Flor, viene en tapa blanda de Menoscuarto Ediciones, algo que se nota en un libro de misterio y thriller de 552 páginas. La cubierta flexible reduce peso y permite doblarlo un poco al leer en el sofá, aunque sigue siendo un volumen grueso para un bolso pequeño. Encaja mejor para leer en casa, en vacaciones con mochila amplia o dejando el ejemplar en la mesilla entre sesiones largas.",
+      "texto": "Tras las huellas de Greene: 50 cuenta con 552 páginas en tapa blanda. Menoscuarto Ediciones publica esta edición en castellano de la obra de Carlos Villar Flor, fechada el 10 de noviembre de 2025. El título incorpora el número 50, que permite identificar este volumen concreto.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La pista: 56 comparte con Tras las huellas de Greene: 50 el interés por la búsqueda y el seguimiento de indicios que sugieren sus títulos. Carolyn Wells sitúa la pista como elemento central de su obra, mientras que Carlos Villar Flor identifica expresamente a Greene como referencia de la búsqueda. Ambos pertenecen al entorno del misterio, pero sus títulos anuncian puntos de partida distintos.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419964526"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8b9d28bccccd9172",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

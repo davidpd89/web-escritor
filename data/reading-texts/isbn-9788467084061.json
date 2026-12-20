@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ansiedad, la atención y el exceso de estímulos son los ejes para quien reconoce esos problemas en su día a día. Quien busque una novela o pautas solo de alimentación no encontrará ese planteamiento en Marian Rojas Estapé.",
+      "texto": "Cultura de la inmediatez, recompensas instantáneas y exceso de estímulos son el punto de partida de Marian Rojas Estapé. Ansiedad, aburrimiento, malestar y concentración aparecen como problemas a gestionar.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
@@ -12,23 +12,36 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cantos tintados y tapa dura distinguen esta edición especial de Editorial Espasa. Mantiene 384 páginas y se presenta también como opción para regalar en Navidades.",
+      "texto": "Cantos tintados y tapa dura distinguen esta edición especial de Recupera tu mente, reconquista tu vida. Editorial Espasa la presenta como nueva edición, con 384 páginas.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "384 páginas en tapa dura con cantos tintados encajan con quien lo dejará en casa, lo releerá por capítulos o lo regalará. El audiolibro sirve para escuchar las herramientas sobre ansiedad y concentración durante trayectos, sin llevar el volumen.",
+      "texto": "Marian Rojas Estapé consta en tapa dura con cantos tintados, 384 páginas de Editorial Espasa, y en audiolibro. Esas dos vías sirven para el mismo contenido sobre inmediatez, ansiedad y concentración de Recupera tu mente, reconquista tu vida. Kindle no figura entre los formatos listados.",
       "evidencias": [
-        "numero_paginas",
+        "autores",
         "titulo",
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Parar para vivir mejor: Guía definitiva para liberarte de la ansiedad y del ruido mental también aborda ansiedad y ruido mental. Recupera tu mente, reconquista tu vida (Edición especial con cantos tintados) añade el foco en inmediatez, recompensas instantáneas y exceso de estímulos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419809223"
       ]
     }
   ],

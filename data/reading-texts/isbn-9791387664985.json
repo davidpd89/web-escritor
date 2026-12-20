@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan del romance en cómic y de las historias que reinterpretan un relato conocido. La obra de Victoria Grace Elliott se publica con 240 páginas, por lo que se lee en pocas sesiones. Quien busque una historia completamente original, sin referencia a un relato anterior, no encontrará aquí ese planteamiento.",
+      "texto": "Victoria Grace Elliott firma Conviértete en mi estrella: Un retelling del Fantasma de la Ópera (MAEVARed), una relectura juvenil del Fantasma de la Ópera. Quien busca romance contado en viñetas y una historia cerrada en 240 páginas tiene aquí esa combinación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Maeva Ediciones en castellano. Sus 240 páginas hacen que el volumen resulte ligero para llevarlo en la mochila y leerlo fuera de casa. Al no figurar edición digital ni audiolibro, la lectura pasa por el ejemplar en papel.",
+      "texto": "Ediciones Maeva publica Conviértete en mi estrella: Un retelling del Fantasma de la Ópera (MAEVARed) en tapa blanda. Son 240 páginas en ese formato, sin alternativa en tapa dura, Kindle o audiolibro entre los disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nana nº 04/07: 4 (Manga Shojo), de Ai Yazawa, forma parte de una serie numerada, mientras Conviértete en mi estrella: Un retelling del Fantasma de la Ópera (MAEVARed) se presenta como retelling unitario. La nobleza de las flores, vol. 21 también remite a una entrega avanzada, frente al arranque sin numeración de Victoria Grace Elliott.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387780364",
+        "isbn-9791388495380"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6bed9727428784e4",
+  "fuente_hash": "f9fcf61925998db2",
   "origen": "meta-web"
 }

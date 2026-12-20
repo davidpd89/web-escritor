@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viene del Este, de Antonio J. Jiménez, pertenece al ámbito del cómic y la novela gráfica, con una extensión de 144 páginas. Se orienta a lectores de narrativa gráfica que buscan una obra relativamente breve en formato físico. No responde a quien prefiere una novela convencional construida únicamente mediante prosa.",
+      "texto": "Antonio J. Jiménez publica Viene del Este en Blackie Books como cómic y novela gráfica. Quien lea novela gráfica encuentra aquí 144 páginas con ese título direccional.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 144 páginas llegan en tapa dura, dentro de la edición en castellano de Blackie Books. Viene del Este ofrece así un volumen físico con cubierta rígida, una característica relevante para conservarlo en una biblioteca o regalarlo. Su extensión es menor que la de muchas novelas largas, aunque el formato ocupa espacio al transportarlo.",
+      "texto": "Blackie Books edita Viene del Este en tapa dura. Son 144 páginas en castellano, único formato disponible.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Moheeb en el aparcamiento, de Clara Lodewick, sitúa a Moheeb en un aparcamiento ya en el título. Viene del Este, de Antonio J. Jiménez, marca procedencia desde el Este sin nombrar protagonista en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419393760"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7ba51587e3846654",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

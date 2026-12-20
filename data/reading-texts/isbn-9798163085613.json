@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan reflexiones breves de Solié Cresl para dejar de dudar y reencontrarse, en formato de 101 textos. No encaja con quien busca manual académico extenso, porque Todo Va a Estar Bien... No Estás Sola. tiene 124 páginas y enfoque de desarrollo personal.",
+      "texto": "101 Reflexiones para Dejar de Dudar de Ti, Reencontrarte y Aprender a Quererte Más. estructura el planteamiento de Solié Cresl en un formato fragmentario. Quien busque lecturas breves sobre autoestima, familia y crianza o psicología encuentra aquí un repertorio numerado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, edición tapa blanda de Independently Published. Con 124 páginas es cómodo para mesilla y bolso, y permite subrayar reflexiones sueltas y releerlas.",
+      "texto": "Independently Published edita este volumen de 124 páginas únicamente en Tapa blanda. No figuran variantes digitales ni de cubierta rígida asociadas a este ISBN en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Desde hoy me elijo: 100 lecciones para recuperar tu valor y ponerte en primer lugar, de Camille M., este libro reúne 101 reflexiones en 124 páginas con un enfoque similar de afirmación personal. Con Parejas conscientes: Un manual para el amor soberano, de Gema Aguilar se distancia al no centrarse en la dinámica de pareja.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9798245542300",
+        "isbn-9798249166991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "13a493c9f7f1e753",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

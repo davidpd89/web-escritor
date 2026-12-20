@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tex: ¡Doc!: 4, de Claudio Nizzi, encaja con quien sigue el cómic y novela gráfica de aventuras en entregas numeradas. Sus 232 páginas en tapa blanda plantean una lectura episódica; quien busque novela de aventuras en prosa sin viñetas no lo encontrará aquí.",
+      "texto": "Claudio Nizzi firma esta cuarta entrega de Tex: ¡Doc!: 4, el título lo identifica como el n.º 4 de la serie. Quienes siguen el wéstern en viñetas encuentran aquí una publicación de Laramie Ediciones en castellano fechada el 17 de septiembre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Tex: ¡Doc!: 4 presenta 232 páginas de Laramie Ediciones fáciles de transportar y de almacenar junto a otros números. El título lo identifica como el n.º 4, por lo que el formato flexible ayuda a mantener la colección ordenada.",
+      "texto": "Laramie Ediciones publica Tex: ¡Doc!: 4 únicamente en tapa blanda, con 232 páginas en castellano. No figura edición en tapa dura, Kindle ni audiolibro entre los formatos disponibles de esta ficha.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Tex. Infierno en Red Junction: 5, de Tito Faraci, Horacio Altuna, el volumen comparte el universo del personaje, aunque cambia de equipo creativo y de numeración. Con Buck Jones: 1 (GRAN OESTE), de Alberto Breccia: Buck Jones: 1 (GRAN OESTE), de Alberto Breccia coincide en la ambientación de frontera, pero pertenece a otra cabecera y otro autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412858471",
+        "isbn-9791399321814"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1afb4645f21d3bc6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

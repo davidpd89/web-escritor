@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen a Spirou y Fantasio y disfrutan de las aventuras en cómic. No encaja con quien busque una novela sin dibujos, porque Memorias del futuro (Spirou & Fantasio) pertenece al cómic y la novela gráfica.",
+      "texto": "Memorias del futuro (Spirou & Fantasio) es una aventura gráfica juvenil vinculada a Spirou & Fantasio. Olivier Schwartz, Sophie Guerrive y Benjamin Abitan firman esta obra para lectores jóvenes interesados en seguir las aventuras de estos personajes mediante cómic.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Memorias del futuro (Spirou & Fantasio), de Olivier Schwartz, Sophie Guerrive y Benjamin Abitan, está en tapa dura, con 128 páginas en castellano, un álbum que se lee con las dos manos y se conserva bien en la estantería de cómics. La edición es de Nuevo Nueve Editores, con publicación el 2026-09-23. Como el único formato disponible es la tapa dura, quien lo quiera para coleccionar o regalar lo encuentra así y no en tapa blanda ni en digital.",
+      "texto": "Memorias del futuro (Spirou & Fantasio) se publica en tapa dura, con 128 páginas. Nuevo Nueve Editores presenta esta edición en castellano, identificada con el ISBN 9788410287822, correspondiente al volumen de Olivier Schwartz, Sophie Guerrive y Benjamin Abitan.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formato_edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lincoln, integral 1 (Novela Gráfica) comparte con Memorias del futuro (Spirou & Fantasio) la narración de aventuras mediante lenguaje gráfico. La obra de Olivier Jouvray se presenta como un integral identificado con el número 1, mientras la de Olivier Schwartz, Sophie Guerrive y Benjamin Abitan pertenece a Spirou & Fantasio y tiene una orientación juvenil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410287617"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e44533f1ac664361",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

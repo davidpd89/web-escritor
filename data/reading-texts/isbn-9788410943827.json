@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788410943827",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue temas de Economía y empresa y quiere ver el liderazgo contado entre fogones, a partir de El liderazgo se cocina: Diez lecciones de vida entre fogones de Adela Balderas. No encaja con quien busca una novela de cocina o una historia sin vínculo con gestión y trabajo.",
+      "texto": "Diez lecciones articuladas en torno a los fogones estructuran El liderazgo se cocina: Diez lecciones de vida entre fogones, obra de Adela Balderas en La Esfera de los Libros. Responde a lectores interesados en gestión y economía con un cruce explícito hacia la cocina y el tiempo libre a lo largo de 220 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De momento está en Tapa blanda, con 220 páginas de La Esfera de los Libros. Ese formato sirve para subrayar y llevar a reuniones; al ser de 220 páginas, se maneja bien fuera de casa.",
+      "texto": "Un único ejemplar impreso de 220 páginas define El liderazgo se cocina: Diez lecciones de vida entre fogones en Tapa blanda · La Esfera de los Libros. No figura alternativa digital ni en audiolibro bajo el ISBN 9788410943827.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cómo crear y gestionar tu proyecto craft. Guía de negocios para makers y artesanos (GGDIY), de Mònica Rodríguez Limia: Cómo crear y gestionar tu proyecto craft., El liderazgo se cocina: Diez lecciones de vida entre fogones comparte el puente entre oficio y empresa, pero prioriza el enfoque narrativo de diez lecciones. Respecto a Cómo crear y consolidar tu propia marca de joyería, de Jose Luis Fettolini: Cómo crear y consolidar tu propia marca de joyería, de Jose Luis Fettolini., se aleja de un manual sectorial único al anclarse en el ámbito culinario.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410650534",
+        "isbn-9788425229626"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bce63a286e8efbb",
-  "origen": "meta-web"
+  "fuente_hash": "3f8a2c3da07ed79a",
+  "origen": "gemini-web"
 }

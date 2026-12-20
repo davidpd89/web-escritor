@@ -4,35 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en poesía y en religión y espiritualidad, con tiempo para 496 páginas. No encaja con quien busque una lectura breve o una novela actual, porque el título lo presenta como traducción del antiguo idioma scandinavo.",
+      "texto": "Quienes consultan traducciones antiguas del ámbito escandinavo encuentran en Los Eddas: Traducción Del Antiguo Idioma Scandinavo, Premiada Por El Rey De Suecia Con La Medalla De Oro, Y Al Español, Con Vista De Otras Versiones... una vía directa a su vertiente poética y religiosa. El trabajo de Angel de Los Ríos Y Ríos reúne un corpus extenso pensado para lectores con interés filológico o devocional. No requiere recorrido previo por el catálogo para acercarse a este volumen.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Legare Street Press, del 2023-07-18, lleva la firma de Angel de Los Ríos Y Ríos y se presenta en tapa blanda. El título destaca la traducción al español con vista de otras versiones y la medalla de oro del Rey De Suecia.",
+      "texto": "Legare Street Press publicó este ejemplar en castellano el 2023-07-18 bajo el ISBN 9781021171894. Reúne 496 páginas en tapa blanda y toma como base la versión de Angel de Los Ríos Y Ríos. Mantiene el título extenso con la mención a la medalla de oro del rey de Suecia y el cotejo con otras versiones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "fecha_publicacion",
-        "edicion"
+        "isbn13",
+        "numero_paginas",
+        "formato_edicion",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda para un volumen de 496 páginas, más manejable en precio y peso que una tapa dura equivalente. Para leer en el móvil o escuchar no consta Kindle ni audiolibro en esta ficha.",
+      "texto": "Tapa blanda es la única encuadernación registrada en esta ficha para Los Eddas: Traducción Del Antiguo Idioma Scandinavo, Premiada Por El Rey De Suecia Con La Medalla De Oro, Y Al Español, Con Vista De Otras Versiones.... El tomo alcanza las 496 páginas editadas por Legare Street Press en 2023-07-18. Sin alternativas digitales ni de cubierta rígida listadas, la decisión se limita a ese volumen impreso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Eddas, Traducción Del Antiguo Idioma Escandinavo...y Al Español Con Vista De Otras Versiones..., de A de Los Rios: Los Eddas, Traducción Del Antiguo Idioma Escandinavo...y Al Español Con Vista De Otras Versiones..., de A de Los Rios. comparte el origen nórdico y el cotejo traductológico con esta obra. Frente a La Christiada, de Diego De Hojeda: La Christiada, de Diego De Hojeda., el contraste reside en la procedencia escandinava de Angel de Los Ríos Y Ríos frente a la épica cristiana.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021258069",
+        "isbn-9781021283986"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5a9785f79f0bc704",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

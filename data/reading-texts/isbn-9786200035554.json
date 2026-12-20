@@ -1,30 +1,47 @@
 {
   "id": "isbn-9786200035554",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia el enriquecimiento ambiental en zoológicos y las interacciones entre depredador y presa ante muestras fecales como estímulo sensorial. Con 52 páginas, de Andrea Peralta Álvarez, no encaja con la lectura general ni con la ficción.",
+      "texto": "Andrea Peralta Álvarez evalúa interacciones depredador y presa tras usar muestras fecales como estímulo sensorial en zoológicos. Editorial Académica Española lo incluye en ciencia y lo publicó el 2025-02-25. Sus 52 páginas indican un estudio breve y muy especializado en enriquecimiento ambiental.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Enriquecimiento ambiental en zoológicos: Evaluación de las interacciones depredador y presa tras el uso de muestras fecales como estímulo sensorial, de Andrea Peralta Álvarez, está en tapa blanda de Editorial Académica Española. Con 52 páginas, es un estudio breve para consultar en papel, marcar pasajes y llevarlo a clase o al trabajo sin cargar un manual grueso. Quien necesite buscar términos en pantalla o consultarlo en el móvil no tiene formato digital entre las opciones disponibles.",
+      "texto": "Editorial Académica Española publica 52 páginas en Tapa blanda, en castellano. El estudio de Andrea Peralta Álvarez sobre zoológicos data de 2025-02-25. No consta Kindle ni otro formato digital entre los disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Herbicidas de la familia de las sulfonilureas: Presencia ambiental y determinación analítica comparte el interés ambiental, aplicado a herbicidas y no a zoológicos. Agricultura Urbana En La Ciudad de Matanzas, Cuba: COMPORTAMIENTO ENTRE LOS AÑOS 2020-2025 se centra en Matanzas, Cuba.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786630254358",
+        "isbn-9786630318593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58349548451525ae",
+  "fuente_hash": "cf1435db913df5ef",
   "origen": "meta-web"
 }

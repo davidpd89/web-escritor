@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción que prefieren una novela breve, de 168 páginas. Quien busque una saga extensa o narrativa realista encontrará aquí otra escala de lectura.",
+      "texto": "R. Curiaqui firma La muerte huele a violetas dentro de la ciencia ficción. Quien busque una novela breve de ese género, sin serie indicada en el título, tiene aquí esa referencia concreta.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La muerte huele a violetas, de R. Curiaqui, está solo en tapa blanda. Sus 168 páginas de ciencia ficción caben en un bolso y se leen en papel sin el peso de una cubierta rígida. Quien prefiera pantalla deberá tener en cuenta que entre los formatos recogidos no aparece edición digital.",
+      "texto": "La muerte huele a violetas, de R. Curiaqui, llega en tapa blanda con Grupo Editorial Círculo Rojo. Son 168 páginas en castellano, con fecha editorial del 19 de octubre de 2026, y no consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Camino de Espejos, de Juan José Fernández-Santiago, permite comparar otra propuesta narrativa del catálogo frente a La muerte huele a violetas. El contraste inmediato está en la autoría y en un título centrado en espejos, mientras R. Curiaqui pone la muerte y las violetas en primer plano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370609481"
       ]
     }
   ],

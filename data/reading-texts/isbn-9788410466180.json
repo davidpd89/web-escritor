@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción y aventuras dispuestos a empezar una trilogía, como indica el título. No encaja con quien busque una lectura breve, porque tiene 448 páginas.",
+      "texto": "Brandon Sanderson y Janci Patterson firman Infortunio (Trilogía de la Brecha 1), cuyo título lo identifica como el n.º 1 de la Trilogía de la Brecha. Quien empieza esa trilogía tiene aquí su primera entrega anunciada.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee en papel el inicio de la trilogía que anuncia el título, con sus 448 páginas en un tomo flexible. En Kindle se evita cargar ese grosor y se puede retomar la lectura en el móvil. El audiolibro sirve para avanzar escuchando durante paseos o desplazamientos sin mirar una pantalla.",
+      "texto": "Nova ofrece Infortunio (Trilogía de la Brecha 1) en tapa blanda, Kindle y audiolibro. El volumen impreso suma 448 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El camino de los reyes (El Archivo de las Tormentas 1) también abre una serie de Brandon Sanderson. Infortunio (Trilogía de la Brecha 1) suma además la firma de Janci Patterson y pertenece a la Trilogía de la Brecha.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466657662"
       ]
     }
   ],

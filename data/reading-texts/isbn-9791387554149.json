@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hambre: La prueba de Gu: 115 (Sensibles a las Letras), de Choi Jin-young, se sitúa en la narrativa contemporánea, con una orientación editorial que también contempla la novela juvenil. Encaja con quien busca ficción narrativa de extensión moderada; quien prefiera una lectura centrada expresamente en el terror o el misterio encontrará aquí una clasificación diferente.",
+      "texto": "Choi Jin-young titula Hambre: La prueba de Gu: 115 (Sensibles a las Letras) su novela. Gu y su prueba quedan en el centro del título, con el número 115 de la colección.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 192 páginas de Hambre: La prueba de Gu: 115 (Sensibles a las Letras) se presentan en tapa blanda, publicada por Hoja de Lata. Es una edición física que permite llevar el libro en papel y conservarlo en la biblioteca personal. Su extensión es relativamente contenida frente a novelas de varios centenares de páginas.",
+      "texto": "192 páginas en tapa blanda componen Hambre: La prueba de Gu: 115 (Sensibles a las Letras). Hoja de Lata ofrece en castellano a Choi Jin-young solo en esa presentación.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
-        "edicion"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al norte: 118 (Sensibles a las Letras), de Unai Sordo Calvo, comparte colección y numeración cercana, 118 frente a 115. Choi Jin-young pone el hambre y la prueba de Gu donde aquel título pone el norte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387554286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "de6227c0976c353c",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el queso artesano español, sus productores y las transformaciones del oficio. Su atención a las queserías, las técnicas y las experiencias profesionales lo distingue de un recetario doméstico centrado en preparar platos paso a paso.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "contenido_y_uso",
-      "texto": "Artesanos del queso recorre 23 queserías de la península y presenta a las personas que trabajan en ellas. Ignacio Medina aborda sus trayectorias, los cambios en las elaboraciones, la recuperación de métodos y la relación entre el producto y el territorio a lo largo de 288 páginas.",
+      "texto": "Ignacio Medina recorre 23 queserías repartidas por la península y a sus artesanas y artesanos. Quien sigue el queso artesano en España, de las lácticas a los azules, tiene ese panorama en 288 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,19 +13,41 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Col&col Ediciones se ofrece en tapa dura, con 288 páginas en castellano. Es un volumen físico para consultar los perfiles de las queserías y sus procesos de elaboración, así como para conservarlo como lectura de referencia sobre el queso artesano español.",
+      "modulo": "contenido_y_uso",
+      "texto": "23 queserías estructuran el recorrido por la riqueza del queso en España. Aparecen elaboraciones lácticas, experimentos con el humo, fórmulas recuperadas y quesos azules ligados a la leche y al paisaje.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Col&col Ediciones publica Artesanos del queso en tapa dura el 2026-09-23. Ignacio Medina recorre 23 queserías en 288 páginas en castellano y no consta otro formato, así que las lácticas, el humo y los azules quedan en ese volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "España a mi manera: Comer, beber y cocinar (Grandes chefs), de José Andrés, comparte España como territorio culinario. Ignacio Medina se concentra en 23 queserías y en sus protagonistas, frente a las recetas tradicionales españolas versionadas por José Andrés.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408329473"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7818a19e9ae3be46",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

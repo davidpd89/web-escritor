@@ -1,28 +1,44 @@
 {
   "id": "isbn-9791399163421",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "System. Arquitecturas para la industria encaja con lectores interesados en el diseño arquitectónico y su relación con la actividad industrial. Su enfoque temático se aleja de las preferencias de quienes buscan narrativa de ficción o publicaciones dedicadas exclusivamente a otras disciplinas artísticas.",
+      "texto": "System. Arquitecturas para la industria delimita su asunto a la arquitectura industrial, no a la vivienda ni a la ciudad en general. Rafael Urquiza Sanchez lo desarrolla en 128 páginas de arte y diseño publicadas por Arquitectura Viva Ediciones.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 128 páginas facilita la consulta del libro en espacios de estudio o trabajo. Su extensión permite transportarlo junto con otros materiales relacionados con la arquitectura y el diseño sin añadir un volumen demasiado extenso.",
+      "texto": "Arquitectura Viva Ediciones lo fecha el 1 de noviembre de 2026 y lo limita a tapa blanda en castellano. Son 128 páginas de Rafael Urquiza Sanchez sin alternativa Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alejandro Muñoz Miranda: Arquitectura 2004-2026: 14 (Prospectiva) recorre la arquitectura de Alejandro Muñoz Miranda entre 2004-2026, mientras System. Arquitecturas para la industria se centra en la industria. Bloque cebra: La nueva especie invasora en tuciudad (Arquitectura) apunta a la ciudad, no a lo industrial.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417753856",
+        "isbn-9791387634735"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41b24771cd9c8b2b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bdcd7beda2afe736",
+  "origen": "meta-web"
 }

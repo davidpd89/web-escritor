@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la guerra de Vietnam desde un ángulo histórico, como indica Eso no estaba en mi libro de la guerra de Vietnam (Historia). No encaja con quien busca ficción bélica ni un resumen de pocas páginas, porque suma 304 páginas.",
+      "texto": "Guerra de Vietnam es el tema que Álvaro García de Luján anuncia con Eso no estaba en mi libro. El título contrapone ese conflicto a lo aprendido en un libro anterior, dentro de Historia.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Eso no estaba en mi libro de la guerra de Vietnam (Historia), de Álvaro García de Luján, se puede leer en tapa blanda o en Kindle. El papel, con 304 páginas, conviene para anotar al margen, marcar pasajes y hojear hacia atrás cuando aparece un nombre o una fecha. El Kindle conviene para llevarlo de viaje, ajustar el tamaño de letra y seguir en el móvil sin cargar el volumen.",
+      "texto": "304 páginas tiene la tapa blanda de Almuzara, con Kindle como alternativa. Ambos formatos corresponden al mismo título sobre Vietnam.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Batallas desconocidas de la Segunda Guerra Mundial: Combates olvidados que cambiaron el rumbo de la contienda (Historia), de Jesús Hernández, comparte el interés por episodios bélicos poco conocidos. Cambia la guerra, Segunda Guerra Mundial frente a Vietnam. Aquí nació españa (Historia), de Manuel Garcia Parody, se centra en un origen distinto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370204662",
+        "isbn-9791370204686"
       ]
     }
   ],

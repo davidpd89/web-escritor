@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387913625",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miguel Ayuso Torres aborda las tribulaciones actuales del Derecho público en Las tribulaciones actuales del Derecho público (Prudentia Iuris). Su lector natural estudia Derecho público; quien busque actualidad política narrada sin marco jurídico puede quedarse fuera.",
+      "texto": "Miguel Ayuso Torres aborda las tribulaciones actuales del Derecho público. El volumen pertenece a Prudentia Iuris, dato que lo sitúa entre títulos jurídicos de esa serie.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,15 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "168 páginas en tapa blanda dan un volumen manejable para leer y volver sobre pasajes concretos. Para conservarlo junto a otros títulos jurídicos, no hay alternativa de presentación.",
+      "texto": "Miguel Ayuso Torres concentra su análisis del Derecho público actual en 168 páginas encuadernadas en tapa blanda. Marcial Pons Ediciones Jurídicas y Sociales publica así el volumen de Prudentia Iuris, sin otro formato disponible.",
       "evidencias": [
+        "autores",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curso de Derecho de la Unión Europea (Manuales Universitarios), de Daniel Sarmiento, se presenta como curso universitario. Miguel Ayuso Torres, en Prudentia Iuris, pone el foco en las tribulaciones actuales del Derecho público.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387913151"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6f2af9f058844e9",
+  "fuente_hash": "f1ceffb56da6b3e2",
   "origen": "meta-web"
 }

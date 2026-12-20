@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una biografía breve sobre José Clavijo y Fajardo y sigue a Víctor Manuel Bello Jiménez y Alfonso Navas Sánchez. No encaja con quien espera ficción o un ensayo general, porque el libro está incluido en Biografías y memorias e Historia.",
+      "texto": "José Clavijo y fajardo ocupa el centro de esta aproximación biográfica pensada para quienes buscan perfiles históricos en formato breve. Víctor Manuel Bello Jiménez y Alfonso Navas Sánchez inscriben el volumen en el número 4 de la colección Paradigmas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,26 +13,42 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la vida del pensador José Clavijo y Fajardo como figura por descubrir, dentro de la colección Paradigmas. El enfoque es biográfico, en 132 páginas y con edición de Caballos Azules Editorial.",
+      "texto": "El pensador José Clavijo y fajardo.: Una vida por descubrir: 4 (Paradigmas) reconstruye la figura del título desde una perspectiva biográfica e histórica. Caballos Azules Editorial publica en castellano este estudio centrado en la trayectoria del personaje.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro figura solo en Tapa blanda dentro de formatos disponibles, en edición de Caballos Azules Editorial. Con 132 páginas sobre El pensador José Clavijo y fajardo, es un volumen ligero que se lee seguido y deja margen para subrayar y anotar a lápiz, además de guardarse bien como biografía de referencia.",
+      "texto": "132 páginas reúne la edición de Caballos Azules Editorial, disponible únicamente en tapa blanda. El registro corresponde a la publicación del 2026-10-30 identificada con el ISBN 9791399112955.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "titulo"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al-Mutamid de Sevilla: Un rey de leyenda (Otras narrativas), de José Pedro Gil Román se acerca en el interés por figuras históricas, pero adopta un registro más próximo a la leyenda y la narrativa. Por su parte, Blas de lezo. Monumento a un héroe (Memorias de una ayudante de taller), de Amanda González Jiménez construye el retrato desde una voz memorialística distinta a la ficha biográfica de Clavijo y fajardo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410286511",
+        "isbn-9788412472370"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aad2dc9018bfd0be",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

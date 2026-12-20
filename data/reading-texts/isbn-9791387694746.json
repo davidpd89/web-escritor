@@ -4,33 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan historia vinculada a Cádiz y su entorno, con atención a la ciudad, la imagen y el patrimonio. No encaja con quien busca una guía breve de visita ni una narración de ficción.",
+      "texto": "Quienes estudian o siguen la evolución urbana de Cádiz y su entorno cuentan con Ciudad, imagen y Patrimonio: Consideraciones sobre Cádiz y su entorno, obra de José Ramón Ramón Barros Caneda y María del Castillo García Romero. El estudio se dirige a lectores interesados en la memoria visual y material de la ciudad.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la relación entre ciudad, imagen y patrimonio a partir de Cádiz y su entorno. José Ramón Ramón Barros Caneda y María del Castillo García Romero desarrollan esas consideraciones en 308 páginas.",
+      "texto": "Cádiz y su entorno actúan como eje espacial de Ciudad, imagen y Patrimonio: Consideraciones sobre Cádiz y su entorno, un trabajo firmado por José Ramón Ramón Barros Caneda y María del Castillo García Romero. El volumen examina el vínculo entre configuración urbana, representación visual y herencia patrimonial desde el cruce de la historia con el arte y el diseño, en una publicación en castellano fechada el 13 de mayo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es Tapa blanda, de Sílex Ediciones. Para 308 páginas, resulta más manejable para leer y subrayar en estudio que una edición rígida pensada sobre todo para conservar.",
+      "texto": "Sílex Ediciones presenta Ciudad, imagen y Patrimonio: Consideraciones sobre Cádiz y su entorno en tapa blanda en castellano, con una extensión de 308 páginas. Bajo el ISBN 9791387694746 y fecha de 2026-05-13, no figura edición en tapa dura ni versión Kindle en esta ficha.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El arte modernista y la arquitectura de Julio Galán Carvajal (1875–1939) (Estudios históricos La Olmeda), de José Fernando González Romero, comparte la atención a la forma construida pero acota menos a una figura concreta. Con Cine en Canarias: Actividad fílmica y transformaciones sociales en el último cuarto del siglo XX, de Domingo Sola Antequera, coincide en el marco regional español aunque cambia el patrimonio urbano por el audiovisual.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388205118",
+        "isbn-9791387790950"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af0f66d155a44b11",
-  "origen": "meta-web"
+  "fuente_hash": "1ec04eb55ce70f8e",
+  "origen": "gemini-web"
 }

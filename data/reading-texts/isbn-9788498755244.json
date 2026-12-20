@@ -1,32 +1,42 @@
 {
   "id": "isbn-9788498755244",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Criptomonedas: Qué son, cómo utilizarlas y por qué van a cambiar el mundo (Empresa y Talento), de José Manuel Torres, encaja con quien quiere entender qué son las criptomonedas y cómo se utilizan. Quien ya opera con ellas o busca un manual técnico avanzado puede necesitar otro enfoque.",
+      "texto": "José Manuel Torres explica qué son las criptomonedas, cómo utilizarlas y por qué van a cambiar el mundo. Dentro de Empresa y Talento, apunta a adultos que parten de cero en ese tema.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Criptomonedas: Qué son, cómo utilizarlas y por qué van a cambiar el mundo (Empresa y Talento), de José Manuel Torres, solo se ofrece en Tapa blanda. La edición es un libro de bolsillo de Booket, con 192 páginas, fácil de llevar y de consultar por apartados. Su extensión corta permite leerlo en pocas sesiones y volver a los pasajes sobre qué son las criptomonedas y cómo utilizarlas.",
+      "texto": "Booket lo publica como libro de bolsillo en tapa blanda, con 192 páginas. No consta Kindle para Criptomonedas: Qué son, cómo utilizarlas y por qué van a cambiar el mundo (Empresa y Talento).",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
         "formatos_disponibles"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El patrón Bitcoin: La alternativa descentralizada a los bancos centrales (Empresa y Talento) se concentra en Bitcoin y los bancos centrales, mientras que José Manuel Torres abarca las criptomonedas en general. El arte de invertir: De 0 a 300: cómo pasé de invertir por afición a gestionar más de 300 millones de euros (Empresa y Talento) se centra en invertir y gestionar millones, otro ángulo dentro de Empresa y Talento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423439539",
+        "isbn-9788423439706"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ded52df16a9d5ab0",
+  "fuente_hash": "ad85583922360287",
   "origen": "meta-web"
 }

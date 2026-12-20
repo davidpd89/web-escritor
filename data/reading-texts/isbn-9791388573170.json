@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bioingeniería para cambiar el mundo encaja con lectores interesados en las aplicaciones de la ingeniería al ámbito biológico y su repercusión fuera del laboratorio. Su orientación científica responde a una curiosidad diferente de la de quienes buscan ficción tecnológica o lecturas de entretenimiento narrativo.",
+      "texto": "Bioingeniería para cambiar el mundo plantea la bioingeniería con una ambición explícita en el título. Xavier Pardell Peña lo desarrolla en 262 páginas de divulgación científica. Ra-ma S.a. Editorial y Publicaciones lo clasifica en ciencia.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 262 páginas en castellano y facilita las anotaciones durante la lectura de contenidos científicos. La edición Kindle permite consultar la obra desde dispositivos compatibles, ajustar el tamaño de letra y localizar términos relacionados con la bioingeniería mediante el buscador del lector electrónico.",
+      "texto": "Ra-ma S.a. Editorial y Publicaciones lo ofrece en tapa blanda de 262 páginas y en Kindle. La alternativa digital acompaña a esa única edición impresa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mirada al milímetro. Un ensayo sobre moléculas, células y montaje de muebles baja a moléculas y células. Bioingeniería para cambiar el mundo, en cambio, nombra la bioingeniería como campo completo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388207327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3d4d7c901b1e1c21",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

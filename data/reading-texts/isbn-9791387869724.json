@@ -1,31 +1,48 @@
 {
   "id": "isbn-9791387869724",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados adultos al fútbol que prefieren leerlo en historias breves, 80 (+20) según el título de Iker Ruiz del Barco. Quien busque un análisis táctico o la crónica de un solo equipo encontrará un enfoque más amplio.",
+      "texto": "Iker Ruiz del Barco reúne 80 (+20) historias de fútbol en La vuelta al fútbol en 80 (+20) historias (Divulgación). Booket lo sitúa entre ensayo, relatos y tiempo libre. Son 384 páginas en castellano, fechadas el 2026-03-18.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vuelta al fútbol en 80 (+20) historias (Divulgación), de Iker Ruiz del Barco, viene en tapa blanda y edición de bolsillo de Booket, con 384 páginas. Ese tamaño encaja con la lectura por historias sueltas en el transporte o en esperas, sin cargar con un volumen de tapa dura; a cambio, la cubierta se marca con más facilidad en una mochila.",
+      "texto": "La vuelta al fútbol en 80 (+20) historias (Divulgación), de Iker Ruiz del Barco, se presenta como libro de bolsillo en tapa blanda. Booket registra 384 páginas en castellano y un solo formato disponible. Su ISBN es 9791387869724, con fecha 2026-03-18.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "edicion",
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "366 historias del fútbol mundial que deberías conocer (Divulgación), de Alfredo Relaño, también agrupa historias de fútbol. La vuelta al fútbol en 80 (+20) historias (Divulgación) marca otra cifra en su título y lo firma Iker Ruiz del Barco.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467076899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c385fff00ac6f11a",
+  "fuente_hash": "9fa7fe16d145563b",
   "origen": "meta-web"
 }

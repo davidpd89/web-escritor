@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de terror que prefieren la narración gráfica y disfrutan de publicaciones con participación de varios autores. Encaja menos con quienes buscan una novela de terror escrita íntegramente en prosa.",
+      "texto": "The EC archives identifica en el título este volumen de The haunt OF fear como el 05. Quien sigue esa colección y busca a Johnny Craig, Graham Ingels, Jack Kamen y Jack Davis puede situarlo por ese número.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 160 páginas de cómic en castellano. La encuadernación rígida favorece su conservación en una colección de narrativa gráfica y protege el volumen durante las sucesivas relecturas.",
+      "texto": "Diabolo Ediciones publica The haunt OF fear 05 en tapa dura, con 160 páginas. No figura tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cthulhu 33 y Cthulhu 34 son entregas numeradas con otros autores, mientras que este volumen pertenece a The EC archives. Carne desgarrada, de Taro Bonten, se presenta como título único frente a este tomo 05 de archivo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387995416",
+        "isbn-9791387995270",
+        "isbn-9791387995454"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fd5ab2da3a4d1fe7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

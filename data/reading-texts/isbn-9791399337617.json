@@ -4,26 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mare Nostrum se dirige a lectores que disfrutan de los clásicos de aventuras y buscan una obra extensa de Vicente Blasco Ibáñez. Sus 538 páginas encajan menos con quienes prefieren lecturas breves que puedan terminar en pocas sesiones.",
+      "texto": "Mare Nostrum desarrolla una aventura marítima ambientada en la Primera Guerra Mundial, con un protagonista que intenta mantenerse neutral. Vicente Blasco Ibáñez sigue a Ulises Ferragut, cuya relación con Freya termina comprometiendo su posición frente al conflicto bélico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ulises Ferragut puede continuar navegando por el Mediterráneo gracias a la neutralidad española durante la Primera Guerra Mundial. En Nápoles conoce a Freya y acepta prestarle ayuda mediante un barco neutral. Esa decisión transforma una relación sentimental en un problema político y militar del que el protagonista había intentado mantenerse apartado.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de Mare Nostrum en papel sin añadir la rigidez de una cubierta dura. Con 538 páginas, es un volumen pensado para distribuir la lectura en distintas sesiones y conservarlo en la biblioteca personal.",
+      "texto": "Mare Nostrum se ofrece en tapa dura y tapa blanda. La edición de Editorial Balduque con ISBN 9791399337617 reúne 538 páginas en tapa blanda y está publicada en castellano. Este volumen de Vicente Blasco Ibáñez tiene como fecha editorial enero de 2027.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los enemigos de la mujer comparte con Mare Nostrum la ambientación durante la Primera Guerra Mundial y la autoría de Vicente Blasco Ibáñez. En Mare Nostrum, Ulises Ferragut se ve arrastrado al conflicto mediante sus viajes por el Mediterráneo; en Los enemigos de la mujer, el príncipe Miguel Lubimoff permanece en el ambiente de lujo y juego de Montecarlo mientras la guerra continúa fuera de ese círculo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412882797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4246d123d1e0090f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "947366aa43a202ef",
+  "origen": "copilot-web"
 }

@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan del misterio y el thriller con secretos del pasado y recuerdos incompletos. No encaja con quien busque una lectura ligera o una historia sin tensión, porque el libro se mueve en torno a lo que se calló durante años.",
+      "texto": "Arri Martín, modelo para las grandes marcas, despierta sin recordar la noche anterior. Emilia Landaluce y Rosa Belmonte cruzan ese presente con mujeres que muchos años antes callaron lo que les pasó.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Corazón de sílex, de Emilia Landaluce, Rosa Belmonte, propone un misterio contemporáneo con dos planos temporales. La trama arranca con una protagonista que no recuerda la víspera y enlaza ese vacío con silencios guardados por otras mujeres tiempo atrás.",
+      "texto": "Arri Martín amanece sin recuerdos de la noche previa pese a su éxito como modelo para grandes marcas. Emilia Landaluce y Rosa Belmonte enlazan su caso con mujeres que callaron años atrás, hasta que la verdad busca salir.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 296 páginas se leen cómodas en casa y se prestan bien. En Kindle se lleva entero en el móvil y resulta práctico para avanzar en la investigación entre ratos libres.",
+      "texto": "296 páginas en rústica con solapas publica Editorial Espasa. Kindle aparece como segunda opción para leer la misma novela sin el volumen impreso.",
       "evidencias": [
         "numero_paginas",
+        "edicion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La memoria velada, de Luis García Jambrina, también trabaja con secretos enterrados. Corazón de sílex sitúa el secreto en Arri Martín y en mujeres que callaron, frente al homenaje a Barcelona de Francisco González Ledesma que anuncia aquel título.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467084986"
       ]
     }
   ],

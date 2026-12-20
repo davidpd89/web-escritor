@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788410856578",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jurisdicción civil en su vertiente procesal orienta este tratado firmado por 68 hacia profesionales y estudiantes del ámbito jurídico. Queda lejos de quienes buscan narrativa, ensayos breves o un primer acercamiento sin tecnicismos procesales.",
+      "texto": "Principios, tiempo, forma, eficacia y costas delimitan el contenido de Actuaciones & Comunicaciones procesales dentro del Tratado de Jurisdicción Civil. Aranzadi lo publica en castellano con fecha editorial de 28 de marzo de 2026.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solamente en tapa blanda figura Actuaciones & Comunicaciones procesales: Principios, tiempo, forma, eficacia y costas (Tratado de Jurisdicción Civil), con 476 páginas de Aranzadi. Su extensión pide mesa de trabajo o biblioteca técnica y no dispone de tapa dura, Kindle ni audiolibro.",
+      "texto": "Aranzadi publica Actuaciones & Comunicaciones procesales: Principios, tiempo, forma, eficacia y costas (Tratado de Jurisdicción Civil) el 28 de marzo de 2026 en tapa blanda de 476 páginas. Ese volumen en castellano es la única presentación registrada de esta entrega del tratado. No figuran Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Prueba (Tratado de Jurisdicción Civil) comparte tratado y ámbito procesal civil, aunque su título desplaza el foco hacia la prueba. Actuaciones & Comunicaciones procesales se centra, en cambio, en principios, tiempo, forma, eficacia y costas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410856592"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e6f25690e7e609a",
-  "origen": "gemini-web"
+  "fuente_hash": "23bba92af5ff1506",
+  "origen": "meta-web"
 }

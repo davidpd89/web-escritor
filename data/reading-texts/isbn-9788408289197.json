@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción de H.G. Wells en 224 páginas y en edición cuidada en papel. Quien prefiera empezar por otra obra del autor puede valorar antes los títulos afines del mismo nombre.",
+      "texto": "H.G. Wells sitúa La isla del doctor Moreau en una isla ligada al doctor Moreau, entre terror y ciencia ficción. Quien lee clásicos de H.G. Wells con ese cruce de géneros tiene aquí su título.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 224 páginas quedan protegidas para relectura y regalo. En Kindle se lleva en el móvil o en un lector sin cargar el tomo impreso.",
+      "texto": "H.G. Wells tiene La isla del doctor Moreau en tapa dura con Austral Editorial, en castellano y con 224 páginas, entre terror, clásicos y ciencia ficción. La edición consta como Tapa dura · Austral Editorial, de 2024-06-26. Además de ese impreso, los formatos disponibles incluyen Kindle, así que hay papel en tapa dura y lectura digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "categorias",
+        "edicion",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es El hombre invisible, de H.G. Wells, por compartir autoría. Este volumen, en cambio, es La isla del doctor Moreau, otra novela distinta del mismo autor.",
+      "texto": "El hombre invisible, también de H.G. Wells, comparte autor con La isla del doctor Moreau y un título centrado en una figura singular, el hombre invisible frente al doctor Moreau. Se diferencian en el escenario nombrado: la isla de La isla del doctor Moreau no aparece en El hombre invisible.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788491055419"
@@ -33,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5cfcc7edee6df7b3",
+  "fuente_hash": "91047e9beb96bd79",
   "origen": "meta-web"
 }

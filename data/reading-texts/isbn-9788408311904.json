@@ -1,27 +1,49 @@
 {
   "id": "isbn-9788408311904",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara un viaje largo a Nueva Zelanda y quiere rutas detalladas, las mejores experiencias, mapas y consejos de expertos. No encaja con quien busca una novela ambientada en Nueva Zelanda, porque Nueva Zelanda 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) es una guía práctica incluida en viajes.",
+      "texto": "Nueva Zelanda 8 se dirige a quien prepara rutas por Nueva Zelanda con mapas y consejos de expertos. Brett Atkinson, Peter Dragicevich y Craig Mclachlan figuran entre sus autores en Guías de País Lonely Planet.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas detalladas, experiencias, mapas y consejos de expertos componen el contenido anunciado para Nueva Zelanda 8. Guías de País Lonely Planet enmarca esa combinación práctica sobre Nueva Zelanda.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 680 páginas pensadas para subrayar, doblar esquinas y llevar en mochila. Al ser una guía extensa, la tapa blanda aligera el peso frente a una tapa dura y facilita consultarla sobre la marcha.",
+      "texto": "Geoplaneta publica Nueva Zelanda 8 en tapa blanda como único formato disponible, sin Kindle ni audiolibro. Son 680 páginas en castellano con rutas detalladas, experiencias, mapas y consejos de expertos de Guías de País Lonely Planet. La fecha editorial, 2026-05-20, ayuda a distinguirlo de Nueva Zelanda 7.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nueva Zelanda 7 (Guías de País Lonely Planet) es la referencia anterior del mismo país, frente al 8 de esta edición. Japón 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) mantiene la fórmula y cambia el destino a Japón.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408285885",
+        "isbn-9788408277675"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a00acec11b0a493",
+  "fuente_hash": "df3756115649b1a0",
   "origen": "meta-web"
 }

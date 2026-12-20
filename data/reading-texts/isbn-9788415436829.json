@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia interesados en indias, mestizas y criollas en un nuevo mundo, como anuncia el título de María del Carmen Saavedra Inaraja. No encaja con quien busca ficción o una historia general sin foco en mujeres, porque el subtítulo marca ese centro.",
+      "texto": "Indias, mestizas y criollas ocupan el centro de América es nombre de mujer. Indias, mestizas y criollas en un nuevo mundo, de María del Carmen Saavedra Inaraja. Ciudadela Libros lo publica con 208 páginas sobre ese nuevo mundo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 208 páginas se leen en papel y permiten subrayar y volver a pasajes concretos. No consta Kindle, así que la consulta en el móvil no forma parte de los formatos disponibles.",
+      "texto": "Ciudadela Libros reúne las 208 páginas de América es nombre de mujer. Indias, mestizas y criollas en un nuevo mundo en tapa blanda. La fecha recogida es 2025-05-26 y el texto está en castellano. María del Carmen Saavedra Inaraja no tiene aquí versión Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La conquista de la erótica: Cuerpo, sexualidad y dominación colonial sobre la mujer indígena (GEBARA) coincide en mirar a la mujer indígena bajo dominación colonial. Trayectorias de poder con nombres de mujer: Familia y perpetuación social en el linaje Carrasco (Albacete, ss. XVI-XIX) (Estudios históricos La Olmeda) cambia América por el linaje Carrasco en Albacete.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388215018",
+        "isbn-9791387790929"
       ]
     }
   ],

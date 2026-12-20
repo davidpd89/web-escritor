@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788419461520",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un texto muy breve, de 28 páginas, titulado 10 razones para recomendar Donna Plus Menocífuga y firmado por Alejandra Herrera Muñoz. No encaja con quien necesite un manual extenso o una lectura narrativa.",
+      "texto": "Recomendación profesional de Donna Plus Menocífuga resume el propósito de este texto breve de Alejandra Herrera Muñoz. Con 28 páginas, funciona como síntesis directa para consultas rápidas sobre el producto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y consta de 28 páginas, por lo que resulta fácil de transportar y consultar en papel. Es la opción indicada para una lectura corta que se quiera tener a mano.",
+      "texto": "International Marketing & Communication, S.a. (im&c) edita 10 razones para recomendar Donna Plus Menocífuga en grapado de 28 páginas en castellano, catalogado en tapa blanda. Publicado el 2026-11-23, no cuenta con otras ediciones listadas.",
       "evidencias": [
+        "titulo",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Guía de recomendaciones prácticas en Enfermería. Disfagia, 10 razones para recomendar Donna Plus Menocífuga se concentra en un único preparado con 28 páginas en grapado. Frente a Monografía Dalbavancina, su extensión es más reducida y gira en torno a argumentos de recomendación de Donna Plus Menocífuga.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas",
+        "edicion"
+      ],
+      "enlaces": [
+        "isbn-9788419461391",
+        "isbn-9788419461360"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7311c59f865f6458",
-  "origen": "meta-web"
+  "fuente_hash": "9145a0d738d47341",
+  "origen": "gemini-web"
 }

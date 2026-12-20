@@ -1,31 +1,45 @@
 {
   "id": "isbn-9788419408679",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ermes Ronchi publica El equilibrio del surco: 77 (Candil encendido) dentro de religión y espiritualidad. Conviene a quien busca lectura espiritual breve; no encaja con quien espera ensayo político o narrativa.",
+      "texto": "Ermes Ronchi ocupa el número 77 de Candil encendido con El equilibrio del surco: 77 (Candil encendido), dentro de religión y espiritualidad. Quien lee esa colección de Editorial Paulinas y busca un volumen breve, de 168 páginas, sobre el equilibrio que anuncia el título tiene aquí esa entrega concreta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "168 páginas en tapa blanda de Editorial Paulinas dan a El equilibrio del surco: 77 (Candil encendido), de Ermes Ronchi, un formato ligero para lectura espiritual por partes. Se lleva bien en el bolso diario y se abre con facilidad para releer pasajes breves. Para quien lo use como libro de acompañamiento, ese tamaño resulta más útil que un volumen rígido.",
+      "texto": "168 páginas en tapa blanda tiene El equilibrio del surco: 77 (Candil encendido), de Ermes Ronchi, publicado por Editorial Paulinas el 29 de enero de 2026. La edición en castellano se limita a esa encuadernación, sin tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las razones de la esperanza: Comentario a los Evangelios dominicales Ciclo C: 86 (Candil encendido) comparte colección y a Ermes Ronchi, junto a Marina Marcolini. Aquel título se anuncia como comentario a los Evangelios dominicales Ciclo C, frente al surco de este volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419408822"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cdc1c81ec448f78",
+  "fuente_hash": "3634b03abdee9da2",
   "origen": "meta-web"
 }

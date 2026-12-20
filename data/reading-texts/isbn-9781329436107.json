@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Poeta y Su Luna, de Alonso Ayala, es un libro de poesía en castellano publicado el 2015-08-05 por Lulu Press. Sus 168 páginas y la imagen de la luna junto al poeta lo sitúan en una lectura poética extensa, no en una plaquette breve.",
+      "texto": "El Poeta y Su Luna, de Alonso Ayala, pertenece al ámbito de la poesía y vincula desde su título la figura del poeta con la luna. Esta asociación temática orienta la obra hacia lectores interesados en la expresión poética y en el uso de imágenes relacionadas con el mundo nocturno.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma",
-        "fecha_publicacion",
-        "editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lulu Press lo publica en tapa blanda con 168 páginas. Esa es la única opción entre los formatos disponibles.",
+      "texto": "El Poeta y Su Luna se publica en un volumen de 168 páginas con encuadernación en tapa blanda. Lulu Press firma esta edición en castellano de la obra de Alonso Ayala, fechada en agosto de 2015.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Del amor y las lejanías, de Mario José Varela, nombra amor y distancia, mientras que El Poeta y Su Luna nombra al poeta y la luna. Tres Perlas Caribeñas, de Cecilia Calderon, usa perlas caribeñas como imagen frente a la luna de Alonso Ayala.",
+      "texto": "Del amor y las lejanías comparte con El Poeta y Su Luna una aproximación poética construida alrededor de imágenes evocadoras. Mario José Varela introduce el amor y la distancia como referencias expresas de su título, mientras que Alonso Ayala relaciona la figura del poeta con la luna. La comparación distingue una formulación centrada en sentimientos y separación de otra basada en una imagen nocturna.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781304328601",
-        "isbn-9780557094257"
+        "isbn-9781304328601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8b2b6015e6aa7c32",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

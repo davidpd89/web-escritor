@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la reflexión filosófica sobre el asombro y su relación con el mundo. Por su naturaleza ensayística, queda fuera de las preferencias de quienes buscan una novela o un manual práctico de botánica.",
+      "texto": "Andrea Colamedici y Maura Gancitano proponen cultivar el asombro en el fin del mundo. Botánica de la maravilla encaja con lectores de ensayo y filosofía atraídos por esa metáfora vegetal.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 192 páginas en un volumen manejable para alternar la lectura en casa con los desplazamientos. Su extensión permite distribuir la lectura en sesiones breves y reservar tiempo para reflexionar sobre el contenido.",
+      "texto": "Editorial Rosamerón lo edita solo en tapa blanda, con 192 páginas. No aparece Kindle entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cantos de sirena: Cómo el lenguaje nos crea trampas filosóficas comparte la reflexión filosófica. Botánica de la maravilla se diferencia al organizarla en torno al asombro y la botánica de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399206203"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9cc10c3f56175a7e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

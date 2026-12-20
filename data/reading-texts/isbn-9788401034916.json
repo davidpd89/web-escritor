@@ -1,29 +1,49 @@
 {
   "id": "isbn-9788401034916",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido principalmente a adultos de la generación millennial interesados en recordar los juguetes de su infancia y en el coleccionismo. Puede interesar menos a quienes busquen propuestas actuales de juegos infantiles, instrucciones para fabricar juguetes o actividades educativas.",
+      "texto": "Centrado en la nostalgia de la generación millennial, El gran libro de los juguetes (Obras diversas) apela a lectores que recuerdan juguetes como Beyblade o Gogos Aliens. Petter OKKA reúne en 216 páginas un repaso ligado al coleccionismo y a la memoria de infancia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 216 páginas en una edición física para consultar y conservar como recuerdo de infancia. Kindle permite acceder al contenido desde dispositivos electrónicos y llevarlo sin ocupar espacio en la estantería.",
+      "texto": "Con 216 páginas en su edición impresa, El gran libro de los juguetes (Obras diversas) se ofrece en Tapa blanda y Kindle bajo el sello Plaza & Janés. La edición de Tapa blanda · Plaza & Janés corresponde al ISBN 9788401034916 y está registrada en castellano con fecha del 2026-11-26. Quien busque hojear el catálogo de juguetes de Petter OKKA en papel cuenta con esa encuadernación física, mientras que Kindle reúne el mismo título en formato electrónico.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "isbn13",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gran libro de los juguetes (Obras diversas) coincide en el formato de miscelánea temática con Crímenes ilustrados - ¿Quién es el asesino?: Resuelve este y otros once casos examinando la escena del crimen (Obras diversas), de Modesto García. Frente a Fórmula 1. Las mejores carreras. La historia oficial de las batallas más legendarias de los Grandes Premios de la F1 (NO FICCIÓN), de Giles Richards, se centra en objetos de infancia y no en automovilismo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788401042157",
+        "isbn-9788401042164",
+        "isbn-9788401042140",
+        "isbn-9791259578556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b58a465ff90f793c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "93ed9854c4fffa69",
+  "origen": "gemini-web"
 }

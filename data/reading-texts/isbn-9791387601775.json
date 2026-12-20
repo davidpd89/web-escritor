@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguidores del romance y la narrativa contemporánea extensa encuentran en Mi oscuro príncipe, de Parker S Huntington y L J Shen, una lectura acorde a sus gustos. Queda fuera del interés de quienes buscan manuales técnicos o divulgación científica.",
+      "texto": "Mi oscuro príncipe se presenta como una novela de romance contemporáneo para lectores adultos interesados en historias centradas en relaciones sentimentales. Parker S Huntington y L J Shen firman conjuntamente esta obra, cuya clasificación editorial combina romance y narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son las opciones registradas para Mi oscuro príncipe, con 608 páginas en Vera. El papel responde a quien prefiere volumen físico y Kindle permite llevar la extensión completa en lectura digital, sin audiolibro indicado.",
+      "texto": "Vera ofrece dos formatos de Mi oscuro príncipe: tapa blanda y Kindle. El volumen impreso reúne 608 páginas en castellano, mientras que Kindle corresponde a la versión digital de la misma obra.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El chico nuevo, de Sarina Bowen, figura entre las lecturas relacionadas con Mi oscuro príncipe por su vinculación con la narrativa romántica. La diferencia identificable está en la autoría: Sarina Bowen firma su obra individualmente, mientras que Mi oscuro príncipe es una colaboración entre Parker S Huntington y L J Shen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410391512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "181d78bd91014671",
-  "origen": "gemini-web"
+  "fuente_hash": "7b524f40e8f437cf",
+  "origen": "copilot-web"
 }

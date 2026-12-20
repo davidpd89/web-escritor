@@ -4,31 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Poesía en castellano que buscan Hojas del Estío III de Loly Armas Donate. No encaja con quien espera novela extensa, porque son 132 páginas en verso.",
+      "texto": "Hojas del Estío III, de Loly Armas Donate, pertenece al género poético y utiliza el estío como referencia de su título. La numeración romana III identifica esta publicación dentro de una secuencia titulada Hojas del Estío, dirigida a lectores de poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hojas del Estío III de Loly Armas Donate está solo en Tapa blanda, con 132 páginas en castellano editado por Rubric. Esa extensión entra en bolso, permite lectura en tiradas cortas y conservar los poemas marcados en papel.",
+      "texto": "Hojas del Estío III se presenta en un volumen de poesía de 132 páginas, encuadernado en tapa blanda. Rubric publica esta edición en castellano de Loly Armas Donate, cuyo título incorpora la numeración romana III. El ISBN 9791399259483 identifica esta publicación concreta, fechada el 16 de octubre de 2026, y permite distinguirla de otros volúmenes de Hojas del Estío.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "formato_edicion",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calma desinquieta, de Carmen María Berjano Rodríguez, comparte con Hojas del Estío III su pertenencia al ámbito poético. La primera construye su título mediante una tensión entre calma e inquietud, mientras que Loly Armas Donate utiliza una referencia estacional y una numeración romana para identificar su obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388036637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e5b6e33d7a28cfc6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

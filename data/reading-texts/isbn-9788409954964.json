@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca intriga y narrativa contemporánea en una novela de 290 páginas firmada por Susana Hernández del Mazo. Resulta menos afín para lectores que prefieren la no ficción, el ensayo técnico o la fantasía épica.",
+      "texto": "Susana Hernández del Mazo firma Luz que agoniza, incluida en narrativa contemporánea, familia y crianza y misterio. Esa triple clasificación editorial separa el título de una narrativa sin componente de misterio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Luz que agoniza es en tapa blanda, con 290 páginas pensadas para una lectura de sobremesa o transporte diario. Quien busque una encuadernación rígida para biblioteca o una lectura en pantalla no encontrará aquí esa alternativa.",
+      "texto": "Luz que agoniza, de Susana Hernández del Mazo, suma 290 páginas en tapa blanda. La edición en castellano se clasifica en narrativa contemporánea y también aparece vinculada a familia y crianza y misterio. Su ISBN es 9788409954964, con fecha editorial de 13 de diciembre de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "categorias",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sol de diciembre, de Teresa Álvarez Olías, comparte una imagen de luz en el título, el sol frente a la luz que agoniza. Luz que agoniza, de Susana Hernández del Mazo, añade agoniza como término distintivo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399267518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4fdb4ea8180f26a",
-  "origen": "gemini-web"
+  "fuente_hash": "72dabff53f0380b7",
+  "origen": "meta-web"
 }

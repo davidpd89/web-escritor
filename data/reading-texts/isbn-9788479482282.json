@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en Historia y Derecho que quieren un texto breve en castellano. No encaja con quien busca narrativa larga, porque La ciudadanía adoptiva de Josep Conangla Fontanilles consta de 60 páginas.",
+      "texto": "Con 60 páginas, La ciudadanía adoptiva está pensado para quienes buscan un texto breve de Josep Conangla Fontanilles centrado en cuestiones jurídicas e históricas. Ediciones de la Tempestad lo publica en castellano con fecha 2026-12-04.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 60 páginas en la edición de Ediciones de la Tempestad. Ese formato corto facilita la consulta y el transporte, y se lee en una tarde.",
+      "texto": "Rústica de 60 páginas es la única presentación registrada para La ciudadanía adoptiva, de Josep Conangla Fontanilles, dentro del catálogo. Ediciones de la Tempestad publica esta tirada en castellano con ISBN 9788479482282 y fecha 2026-12-04, sin edición digital ni tapa dura asociadas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Constitución de La Gran Colombia de 1821: 36 (Leyes) y Bizkaia (1526-2026). Foru-Testuak Euskaraz se sitúan en el mismo ámbito documental y jurídico, pero responden a compilaciones legales o forales concretas. La obra de Josep Conangla Fontanilles se presenta como un título unitario de extensión reducida frente a esos corpus normativos.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370476625",
+        "isbn-9788498161342"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a33e030d5593af6e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

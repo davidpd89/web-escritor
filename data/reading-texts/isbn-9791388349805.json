@@ -1,28 +1,39 @@
 {
   "id": "isbn-9791388349805",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes de Derecho, profesionales jurídicos y lectores interesados en el funcionamiento institucional de México. Su especialización en materia jurisdiccional y administrativa lo aleja de las introducciones generales a la política o la organización social.",
+      "texto": "México es el ámbito de Estado de derecho, función jurisdiccional y administración pública en México, firmado por Andrea Sánchez Ibarra y otros autores. Sus 318 páginas se reparten entre esos tres ejes jurídicos y administrativos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 318 páginas de contenido jurídico en un volumen físico. Su formato permite utilizarlo como material de estudio, incorporar anotaciones marginales y señalar pasajes relacionados con la actividad jurisdiccional o administrativa para consultas posteriores.",
+      "texto": "Liberlibro.com A.c. publica 318 páginas en tapa blanda. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho Parlamentario y Técnicas Legislativas (Monografías Maior -México-) también se sitúa en México, pero se centra en parlamento y técnicas legislativas. Este libro abarca estado de derecho, función jurisdiccional y administración pública.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370598907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e62f5f65bb1609a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b1accbff16c4f83c",
+  "origen": "meta-web"
 }

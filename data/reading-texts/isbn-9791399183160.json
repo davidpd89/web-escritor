@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que buscan relatos en castellano de Mariantúa Correa y siguen la línea de narrativa contemporánea que indica la editorial. No encaja con quien espera una novela larga o un ensayo estructurado con desarrollo argumental extenso.",
+      "texto": "Encuentros con el suelo, de Mariantúa Correa, se sitúa en el ámbito de los relatos. Su clasificación editorial también lo relaciona con la narrativa contemporánea, el ensayo y la autoayuda. Es una obra para lectores adultos interesados en una propuesta narrativa vinculada a esos campos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 160 páginas que facilitan llevar Encuentros con el suelo en la mochila y leerlo en trayectos cortos. Ese acabado en papel resulta cómodo para subrayar y prestar.",
+      "texto": "Las 160 páginas de Encuentros con el suelo se presentan en tapa blanda. Almadia Aljosan S.r.l.u. publica esta edición en castellano de Mariantúa Correa, identificada mediante el ISBN 9791399183160. El volumen corresponde a la publicación fechada el 2026-10-06.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Y mientras tanto la vida (Relatos), de Enric Sánchez, comparte con Encuentros con el suelo su identificación dentro de la narrativa breve. Ambos títulos utilizan expresiones relacionadas con experiencias cotidianas, aunque el de Mariantúa Correa introduce la imagen del suelo y el de Enric Sánchez hace referencia al transcurso de la vida. La comparación se apoya en su forma narrativa y en los asuntos sugeridos por sus títulos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411193207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e9b2f9ad23ffc6ab",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

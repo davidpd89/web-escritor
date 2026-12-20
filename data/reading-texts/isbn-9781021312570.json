@@ -1,26 +1,51 @@
 {
   "id": "isbn-9781021312570",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en entender las Santas Escrituras y, en concreto, el Libro Del Apocalipsis. No encaja con quien busca una narración o una lectura devocional breve, porque se plantea como reglas y observaciones de estudio.",
+      "texto": "Manuel Rosell reúne en 224 páginas criterios de lectura bíblica centrados en el Apocalipsis atribuido a San Juan. Orienta a quienes buscan exégesis y pautas doctrinales dentro de la tradición cristiana.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "titulo",
         "categorias"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Reglas Y Observaciones Para Entender Las Santas Escrituras Especialmente El Libro Del Apocalipsis Escrito Por San Juan... aborda la interpretación de las Escrituras desde un enfoque teológico y devocional. El volumen privilegia normas hermenéuticas sobre el comentario histórico general.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, un formato manejable para consultar sus 224 páginas y subrayar pasajes. Es la opción a elegir si se quiere leer en papel y volver sobre apartados concretos.",
+      "texto": "Tapa blanda define la edición de Legare Street Press fechada el 18 de julio de 2023. Sus 224 páginas ofrecen el tratado completo en un único soporte físico sin variantes alternativas.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Consuelo De Pusilánimes: Sacado De Las Sagradas Escrituras Y De Lo Que Dexaron Escrito Los Santos..., de Ludovico Blosio comparte el apoyo en las Escrituras, pero prioriza el consuelo espiritual frente a las reglas de interpretación de Manuel Rosell. Alianza De Amor Con El Corazón De Jesús..., de Henri Ramière se centra en la devoción afectiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021295392",
+        "isbn-9781021295101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1161edc171cb5c6c",
-  "origen": "meta-web"
+  "fuente_hash": "b0006dd72807cd07",
+  "origen": "gemini-web"
 }

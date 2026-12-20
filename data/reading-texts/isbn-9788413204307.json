@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer microrrelato hispánico actual en castellano, reunido por Xaquín Núñez Sabarís en Antología del microrrelato hispánico del siglo XXI en cuatro lenguas: 7 (Fractales). No encaja con quien busca una novela continua, porque es una selección breve de 284 páginas incluida en Relatos.",
+      "texto": "El microrrelato hispánico del siglo XXI, reunido en cuatro lenguas, define la propuesta de Antología del microrrelato hispánico del siglo XXI en cuatro lenguas: 7 (Fractales). Xaquín Núñez Sabarís firma una obra centrada en la narrativa breve y en la variedad lingüística, con una estructura de antología en lugar de una narración continuada.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Antología del microrrelato hispánico del siglo XXI en cuatro lenguas: 7 (Fractales) está disponible en Tapa blanda. Con 284 páginas, ese formato permite llevarlo en la mochila, abrirlo en cualquier relato y subrayar sin miedo.",
+      "texto": "Antología del microrrelato hispánico del siglo XXI en cuatro lenguas: 7 (Fractales) se publica en tapa blanda, con 284 páginas. Ediciones Universidad de Valladolid firma esta edición en castellano, cuyo título identifica una selección de microrrelatos hispánicos del siglo XXI en cuatro lenguas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología de cuentos taiwaneses contemporáneos (Ediciones Especiales), de Luisa Shu-Ying Chang y Luisa Cheng-Fan Chen, comparte con Antología del microrrelato hispánico del siglo XXI en cuatro lenguas: 7 (Fractales) la estructura de recopilación de narrativa breve. La primera delimita su selección por la procedencia taiwanesa y el cuento contemporáneo; la obra de Xaquín Núñez Sabarís se centra en el microrrelato hispánico del siglo XXI y reúne cuatro lenguas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387745622"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "415c894b4fd8d516",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

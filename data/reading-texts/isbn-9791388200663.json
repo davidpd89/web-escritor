@@ -1,30 +1,32 @@
 {
   "id": "isbn-9791388200663",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Eme Moragues que quieren la entrega de Obra musical eme moragues: Vol. XXII + glenn Miller y siguen la línea de arte y diseño. No encaja con quien busca una monografía amplia sobre la era del swing, porque son 71 páginas dentro de una colección por volúmenes.",
+      "texto": "glenn Miller encabeza el Vol. XXII de Obra musical eme moragues, firmado por Eme Moragues y clasificado en Arte y diseño. Quien recorre la serie buscando ese nombre lo encuentra en la veintena, en la edición de El Séptimo Cielo fechada el 2026-10-01. El título completo evita confundirlo con otros volúmenes de nombres propios.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Obra musical eme moragues: Vol. XXII + glenn Miller se ofrece en tapa blanda, con 71 páginas fáciles de transportar y de guardar junto al resto de la serie. La edición de El Séptimo Cielo en castellano resulta práctica para lectura directa y consulta puntual.",
+      "texto": "71 páginas reúne El Séptimo Cielo en tapa blanda para glenn Miller. Es una edición en castellano y sin alternativa de formato registrada.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "formatos_disponibles",
+        "titulo",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Obra musical eme moragues: Vol VIII + Franz Schubert, comparte autora y colección pero cambia de figura y época al centrarse en glenn Miller. Con Obra musical eme moragues: Vol. I + ludwig van Beethoven coincide en estructura breve de tapa blanda y difiere en que este es el Vol. XXII de la serie.",
+      "texto": "Junto a Obra musical eme moragues: Vol. IV + Georg Friedrich Händel, este tomo mantiene autor y numeración romana. Cambia el nombre central, de Georg Friedrich Händel a glenn Miller, y el volumen, del IV al XXII.",
       "evidencias": [
         "titulo",
         "autores",
@@ -41,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "911ed4571e038f87",
+  "fuente_hash": "5629e5b786e90267",
   "origen": "meta-web"
 }

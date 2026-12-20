@@ -1,44 +1,47 @@
 {
   "id": "isbn-9786073880336",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Construye un negocio atómico / Build an Atomic Business está dirigido a lectores adultos interesados en la creación de negocios y la economía desde una perspectiva de desarrollo personal. Sus 296 páginas se orientan a ese ámbito, no a quien busca una obra de ficción o un manual sobre una disciplina técnica concreta.",
+      "texto": "Oso Trava plantea en Construye un negocio atómico / Build an Atomic Business un recorrido de 296 páginas en Economía y empresa. La editorial lo vincula también a la autoayuda, por lo que encaja con quien busque enfoque empresarial con componente práctico.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Construye un negocio atómico / Build an Atomic Business se publica en tapa blanda y tiene 296 páginas. El formato permite consultar apartados en papel y volver a ellos durante la lectura, algo pertinente en un libro relacionado con los negocios y la autoayuda.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Construye un negocio atómico / Build an Atomic Business comparte autor con Tácticas de cracks: Domina tu salud, dinero y amor como lo hacen los expertos (Crecimiento personal). Ambos títulos de Oso Trava se relacionan con el desarrollo personal, pero el primero centra su propuesta en construir un negocio y el segundo abarca salud, dinero y amor. La diferencia principal está en la amplitud de los asuntos tratados.",
+      "modulo": "que_formato_elegir",
+      "texto": "Kindle, audiolibro y tapa blanda integran la oferta de Construye un negocio atómico / Build an Atomic Business. Penguin Random House Grupo Editorial edita la versión impresa en castellano con 296 páginas.",
       "evidencias": [
+        "formatos_disponibles",
         "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Tácticas de cracks: Domina tu salud, dinero y amor como lo hacen los expertos (Crecimiento personal) repite autor, Oso Trava, y el cruce con el crecimiento personal. Frente a Control, este título se ancla de forma explícita en Economía y empresa y en un volumen de 296 páginas.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788425374500"
+        "isbn-9788425374500",
+        "isbn-9786073872492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e65b4484cd0fa511",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c93ae0dbd24dfd87",
+  "origen": "gemini-web"
 }

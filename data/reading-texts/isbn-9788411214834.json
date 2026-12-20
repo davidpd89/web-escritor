@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Secretos del ayurveda: Que cambiarán tu vida (Biblioteca de la salud), de Isabel Bautista, encaja con quien quiere incorporar pequeños cambios cotidianos de alimentación y hábitos desde el ayurveda. No encaja con quien busque un tratado teórico o una lectura centrada solo en recetas, porque propone un recorrido práctico y progresivo durante treinta días.",
+      "texto": "Basado en el ayurveda y en ajustes progresivos de alimentación y descanso, el volumen de Isabel Bautista responde a quien busca revisar señales corporales y errores habituales. Cada capítulo plantea cambios cotidianos, como cuestionar si conviene añadir fruta o avena al yogur.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 396 páginas, un formato cómodo para subrayar, consultar los capítulos y seguir el cambio de cada día. Su extensión lo hace más adecuado para tenerlo a mano en casa que para una lectura de un solo tirón.",
+      "texto": "Registrado con 396 páginas en castellano, el sello Editorial Kairós SA comercializa este título en tapa blanda. Dentro de la colección Biblioteca de la salud no se ofrecen otras modalidades en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Dime qué como ahora: Mejora tu microbiota, tus digestiones y tu energía (Bienestar, salud y vida sana), comparte el interés por digestiones y energía diaria. Se distingue por articular el recorrido desde el ayurveda y los hábitos generales en lugar de centrarse en la microbiota y los nutrientes de los alimentos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425374340"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f3d46e991be36b7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

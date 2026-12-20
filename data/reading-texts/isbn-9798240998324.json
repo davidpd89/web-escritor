@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "John Lennon es la figura que centra Mi Amigo John Lennon, de Henry Ballate, un libro situado entre las biografías, las memorias y el ámbito artístico. Sus 118 páginas lo distinguen de las biografías extensas. Está orientado a lectores adultos interesados en figuras culturales y relatos personales, no a quienes buscan una novela de ficción o un manual de aprendizaje musical.",
+      "texto": "John Lennon es la figura central de Mi Amigo John Lennon, de Henry Ballate, una obra vinculada a las biografías y memorias. El título plantea una perspectiva personal sobre Lennon mediante la palabra «Amigo», mientras que su clasificación también relaciona el contenido con el arte.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mi Amigo John Lennon se presenta en tapa blanda, con 118 páginas y edición de Art Sôlido. Es un volumen físico de extensión breve que puede transportarse sin el peso de una biografía larga y conservarse en una biblioteca personal. Su formato permite consultar directamente los pasajes que interesen al lector.",
+      "texto": "Mi Amigo John Lennon se presenta en un volumen de 118 páginas con encuadernación en tapa blanda. Art Sôlido publica esta edición en castellano, fechada el 16 de junio de 2026. Se trata de una presentación impresa de extensión breve para una obra situada entre las memorias y el ámbito artístico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algún tiempo atrás. La vida de Gustavo Cerati / Some Time Ago. The Life of Gusta vo Cerati: La vida de Gustavo Cerati/ the Life of Gustavo Cerati, de Sergio Marchi, comparte con Mi Amigo John Lennon el interés por una figura vinculada a la música. La diferencia está en la perspectiva anunciada: Henry Ballate presenta a John Lennon desde una relación personal, mientras que Sergio Marchi identifica su obra como un relato de la vida de Gustavo Cerati.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073836142"
       ]
     }
   ],

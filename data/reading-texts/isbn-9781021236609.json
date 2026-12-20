@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer la memoria de Manuel José Arce sobre su conducta pública y administrativa durante su presidencia. Suma 228 páginas; quien busque una biografía escrita por otra persona encontrará aquí una voz distinta.",
+      "texto": "La actuación pública y administrativa de Manuel José Arce durante su presidencia constituye el asunto de Memoria De Las Conducta Pública Y Administrativa De Manuel José Arce, Durante El Período De Su Presidencia ... La obra se presenta como una memoria centrada en la gestión y la conducta de una figura política durante el ejercicio de su cargo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en tapa blanda, edición de Legare Street Press en castellano, con 228 páginas de Memoria De Las Conducta Pública Y Administrativa De Manuel José Arce, Durante El Período De Su Presidencia ... de Manuel José Arce. Es un volumen manejable para leer por sesiones, marcar pasajes sobre su presidencia y volver sobre ellos sin cargar un tomo pesado. La cubierta flexible facilita transportarlo ocasionalmente, aunque pide cuidado si se consulta mucho.",
+      "texto": "Memoria De Las Conducta Pública Y Administrativa De Manuel José Arce, Durante El Período De Su Presidencia ... ocupa 228 páginas en tapa blanda. Legare Street Press publicó esta edición en castellano el 18 de julio de 2023, con el ISBN 9781021236609.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "idioma",
-        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas De Napoleón A Josefina Durante La Primera Campaña De Italia, El Consulado Y El Imperio, Y Cartas De Josefina A Napoleón Y A Su Hija..., de Anónimo, comparte con Memoria De Las Conducta Pública Y Administrativa De Manuel José Arce, Durante El Período De Su Presidencia ... el interés por documentos vinculados a figuras políticas. La primera reúne correspondencia de Napoleón y Josefina; Manuel José Arce centra su memoria en su conducta pública y administrativa durante la presidencia.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021184467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "51105c644cb4b21d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

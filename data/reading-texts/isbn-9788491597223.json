@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788491597223",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la formación económica y en el análisis de los problemas que afectan a distintos sectores de actividad. Su planteamiento académico y colectivo responde a necesidades de estudio antes que a la búsqueda de consejos sobre ahorro doméstico o finanzas personales.",
+      "texto": "Una perspectiva sectorial organiza Desafíos de la economía: una perspectiva sectorial (Sociedad y Ciencias Sociales). Pablo Juan Cárdenas García y el resto de autores firman un trabajo colectivo de economía aplicada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 222 páginas de contenido económico en castellano. El formato permite trabajar con anotaciones, señalar conceptos y recuperar argumentos durante sesiones de estudio o consultas relacionadas con el análisis sectorial.",
+      "texto": "Sociedad y Ciencias Sociales enmarca el tomo en rústica de 222 páginas publicado por UJA Editorial el 2026-02-06. Lleva ISBN 9788491597223 y carece de versión en Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Migración y agricultura en el sistema-mundo (Estudios de economía y sociología), de Yoan Molinero Gerbeau y otros autores citados en el catálogo, comparte economía, pero la cruza con migración y agricultura. La influencia del enoturismo en el sector vitivinícola alicantino (Monografías), de Javier Martínez Falco, Bartolomé Marco Lajara, Eduardo Sánchez García y Carmen Fernández Aguado, se concentra en un sector concreto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370382568",
+        "isbn-9788497179454"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec8ed1e910dff4f3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "76acdb3c23761047",
+  "origen": "meta-web"
 }

@@ -1,39 +1,43 @@
 {
   "id": "isbn-9788429333091",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes, profesionales y lectores interesados en iniciarse en el counselling desde la perspectiva de la relación de ayuda. Su orientación introductoria responde menos a las necesidades de quienes buscan formación avanzada o lecturas de entretenimiento.",
+      "texto": "José Carlos Bermejo Higuera firma una introducción al counselling como relación de ayuda, en Cuadernos del Centro De Humanización de la Salud. El número 20 de esa colección marca un uso formativo, pensado para estudiar el counselling desde su base.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición actualizada en tapa blanda contiene 216 páginas dedicadas a la introducción al counselling. El ejemplar en papel permite subrayar conceptos, incorporar anotaciones personales y recuperar contenidos durante sesiones de estudio sobre la relación de ayuda.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "titulo"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Introducción al counselling. Nueva edición actualizada: (Relación de ayuda): 20 (Cuadernos del Centro De Humanización de la Salud), de José Carlos Bermejo Higuera, aparece en Editorial SAL Terrae en tapa blanda. Son 216 páginas en castellano para esta nueva edición actualizada, sin Kindle ni audiolibro entre los formatos disponibles. La decisión se reduce a ese impreso numerado como 20 en Cuadernos del Centro De Humanización de la Salud.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Belleza y humanización de la salud (Fuera de colección - ST) comparte autoría con este libro introductorio sobre la relación de ayuda. Ambas obras de José Carlos Bermejo Higuera se aproximan a cuestiones relacionadas con la atención a las personas, aunque una se centra en el counselling y la otra vincula la belleza con la humanización sanitaria.",
+      "texto": "Duelo e inteligencia artificial (A los cuatro vientos): 123, también de José Carlos Bermejo Higuera, aborda un tema concreto frente a la introducción general al counselling. Belleza y humanización de la salud (Fuera de colección - ST) desplaza el foco hacia la salud, mientras este volumen se ordena como relación de ayuda.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
+        "isbn-9788433039545",
         "isbn-9788429333084"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7196c420fac4abb1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "83af4b359b5bea84",
+  "origen": "meta-web"
 }

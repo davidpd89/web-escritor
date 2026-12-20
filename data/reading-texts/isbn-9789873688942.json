@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en economía y empresa con la firma de Francisco Marco en edición en castellano. Queda fuera de lo que buscan aficionados a la fantasía, la poesía o la divulgación infantil.",
+      "texto": "Predice, de Francisco Marco, interesa a quien busca un título de economía publicado por Empresa Activa en castellano. La fecha editorial es 2026-10-01 y la extensión llega a 320 páginas, así que no es una lectura breve de empresa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 320 páginas en tapa blanda ofrecen un formato cómodo para desplazamientos y anotaciones en el margen. La edición en Kindle facilita revisar capítulos en el móvil o en lector electrónico sin cargar con el ejemplar impreso.",
+      "texto": "320 páginas componen la versión en tapa blanda de Empresa Activa, identificada con el ISBN 9789873688942. También consta en Kindle; entre ambos formatos no aparece audiolibro para Predice.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "editorial",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Finanzas conscientes, de Elizabeth Wakefield, comparte el terreno económico con Predice, pero su título apunta a las finanzas y no a la predicción. Inversiones conscientes, también de Elizabeth Wakefield, se centra por su título en inversiones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418308369",
+        "isbn-9788418308406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9d31f57e588f3a0c",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

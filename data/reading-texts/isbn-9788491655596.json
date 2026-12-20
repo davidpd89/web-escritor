@@ -1,28 +1,44 @@
 {
   "id": "isbn-9788491655596",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad y en ministerios litúrgicos para unidades pastorales. Sus 168 páginas pueden no encajar con quien busca ficción, un devocional personal o lectura juvenil.",
+      "texto": "Ministerios litúrgicos para las unidades Pastorales centra el trabajo de Antonio Muerza Chocarro en 168 páginas. El título lo sitúa como número 56 de CPL Libri, dentro de Centre de Pastoral Litúrgica. Quien busca cómo se organizan esos ministerios en unidades Pastorales tiene aquí ese objeto concreto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, formato en papel de 168 páginas para consultar y anotar. Resulta práctico para llevar a reuniones pastorales y revisar apartados sin depender de una pantalla.",
+      "texto": "Centre de Pastoral Litúrgica editó el 2023-07-18 este número 56 de CPL Libri en tapa blanda. Son 168 páginas en castellano de Antonio Muerza Chocarro sobre ministerios litúrgicos. Los formatos disponibles no incluyen Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Palabra de Dios se ha hecho carne: 67 (CPL Libri) comparte colección CPL Libri, pero su centro es la Palabra de Dios. Ministerios litúrgicos para las unidades Pastorales: 56 (CPL Libri) se centra en ministerios y unidades Pastorales.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491657354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "825ed35d71298425",
+  "fuente_hash": "fe6af9d77040d0c0",
   "origen": "meta-web"
 }

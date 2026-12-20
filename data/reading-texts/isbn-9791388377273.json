@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791388377273",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la diversidad sexual, las desigualdades territoriales y el estudio sociológico del medio rural. Su planteamiento teórico lo aleja de las novelas de temática queer y de los manuales prácticos sobre convivencia.",
+      "texto": "Los espacios rurales y su impacto en las trayectorias vitales LGTBIAQ+ articulan Ruralidades queer: Sexo, vida y muerte en el rural español. Abel P. Pazos examina la despoblación y la organización territorial desde la filosofía y las ciencias sociales.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 322 páginas que pueden trabajarse mediante subrayados y notas al margen. Kindle permite trasladar la lectura del ensayo a dispositivos compatibles y utilizar herramientas digitales de anotación.",
+      "texto": "Kindle y tapa blanda conviven para Ruralidades queer: Sexo, vida y muerte en el rural español en el catálogo. El sello Aula Magna Proyecto Clave Mcgraw Hill firma una edición de 322 páginas en castellano con fecha del 2026-10-27.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El deporte en disputa. Estudios sobre actividad físico-deportiva, personas LGTBI+ y queer (Educación multidisciplinar para la igualdad de género) coincide con Ruralidades queer: Sexo, vida y muerte en el rural español en el estudio académico de identidades queer, aunque se centra en la práctica físico-deportiva. Co-crear desde los márgenes: Saberes, cuidados y resistencias urbanas: 207 (Akademeia) analiza resistencias y cuidados, pero sitúa el foco en los márgenes urbanos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413964966",
+        "isbn-9791387991500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e80d6e7d90a89dc6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b250cdcd3bfcf9d8",
+  "origen": "gemini-web"
 }

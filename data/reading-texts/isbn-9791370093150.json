@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Realidad y el Deseo (1924-1962): 26 (Urgentes) encaja con lectores interesados en la poesía de Luis Cernuda y en su lectura a lo largo del periodo señalado en el título. Sus 512 páginas responden a un interés literario distinto del de quien busca una novela con una trama continua o un poemario breve.",
+      "texto": "La Realidad y el Deseo (1924-1962): 26 (Urgentes), de Luis Cernuda, corresponde a lectores interesados en poesía y en la obra del autor. El título delimita el periodo 1924-1962 y vincula la realidad y el deseo como conceptos centrales. La publicación pertenece a la colección Urgentes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 512 páginas de poesía en un volumen de encuadernación rígida. Este formato facilita conservar el ejemplar en la biblioteca personal y consultarlo de manera recurrente, tanto para releer poemas como para trabajar con el texto.",
+      "texto": "La Realidad y el Deseo (1924-1962): 26 (Urgentes) reúne 512 páginas en tapa dura. Alianza Editorial publica esta edición de Luis Cernuda en castellano, con fecha editorial de 2026-10-01. El ISBN correspondiente es 9791370093150.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología poética (El libro de bolsillo - Literatura) comparte con La Realidad y el Deseo (1924-1962): 26 (Urgentes) su pertenencia al ámbito de la poesía. La obra de José Emilio Pacheco se identifica expresamente como antología, mientras que la de Luis Cernuda delimita su contenido mediante el periodo 1924-1962. También pertenecen a colecciones editoriales distintas: El libro de bolsillo - Literatura y Urgentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5904b81ccfcc0d84",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

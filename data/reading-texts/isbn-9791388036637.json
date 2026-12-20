@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de poesía en castellano que buscan una obra breve. Calma desinquieta, de Carmen María Berjano Rodríguez, se edita en tapa blanda y, por su planteamiento, se aparta de antologías extensas o de libros prácticos.",
+      "texto": "Carmen María Berjano Rodríguez firma Calma desinquieta como poemario de Cuatro Hojas. Quien lee poesía breve, sin trama continuada, encuentra aquí 116 páginas en ese registro.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
         "editorial",
-        "formato_edicion"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en Tapa blanda. La edición de Cuatro Hojas en castellano consta de 116 páginas y, como libro de poesía en tapa blanda, entra en un bolso y se lee en ratos cortos sin necesidad de Kindle.",
+      "texto": "Calma desinquieta se vende en tapa blanda de Cuatro Hojas, con 116 páginas e ISBN 9791388036637. Los formatos disponibles se limitan a esa tapa blanda, sin Kindle ni audiolibro en la ficha. Esas 116 páginas fijan el tamaño del poemario de Carmen María Berjano Rodríguez en papel.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "idioma",
-        "categorias",
-        "formato_edicion"
+        "numero_paginas",
+        "isbn13",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apapachar, de Andrea Bravo Camacho, comparte editorial Cuatro Hojas y forma de poemario. Calma desinquieta opone calma y desasosiego en el título; Apapachar nombra un gesto de cercanía.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388036484"
       ]
     }
   ],

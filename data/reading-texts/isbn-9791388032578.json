@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guardaré tu última sangre: 584 (Nuevos Tiempos / Policiaca) de Natalia Guerra encaja con quien sigue colecciones policiacas y quiere misterio en edición manejable. No encaja con quien busque infantil o un ensayo, porque su inclusión editorial es misterio y aventuras.",
+      "texto": "Guardaré tu última sangre: 584 (Nuevos Tiempos / Policiaca), de Natalia Guerra, pertenece a la narrativa policiaca y de misterio. Se orienta a lectores adultos interesados en este tipo de intriga; el título identifica el volumen con el número 584 de Nuevos Tiempos / Policiaca.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 312 páginas de Ediciones Siruela. Ese grosor da para una lectura de varios días sin ser un volumen de estantería pesado.",
+      "texto": "Guardaré tu última sangre: 584 (Nuevos Tiempos / Policiaca) se presenta en tapa blanda, con 312 páginas. Ediciones Siruela publica esta edición en castellano de Natalia Guerra, identificada con el ISBN 9791388032578.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los malos muertos: 572 (Nuevos Tiempos / Policiaca) comparte con Guardaré tu última sangre: 584 (Nuevos Tiempos / Policiaca) su pertenencia a la colección policiaca Nuevos Tiempos. La obra de Elisabeth Anglarill lleva el número 572 y la de Natalia Guerra el 584; ambas utilizan títulos relacionados con la muerte, aunque corresponden a obras distintas dentro de la colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388032035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d6d26ac0fc305e12",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

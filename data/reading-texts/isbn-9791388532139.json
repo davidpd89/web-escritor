@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Por el bien de todos, de Moisés Sánchez, encaja con quien busca misterio y thriller en castellano. Quien no quiera clásicos o una novela de 328 páginas en tapa blanda puede dejarlo pasar.",
+      "texto": "Moisés Sánchez titula Por el bien de todos una obra incluida por Editorial Autografía en misterio y también en clásicos. El título desplaza el conflicto hacia un beneficio colectivo, sin nombrar protagonista ni lugar. Son 328 páginas en castellano, con fecha editorial de 2026-11-18.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Por el bien de todos solo está en Tapa blanda, con 328 páginas en la edición de Editorial Autografía. Ese formato permite subrayar y guardar la lectura sin depender de batería.",
+      "texto": "328 páginas en tapa blanda forman Por el bien de todos. Editorial Autografía no suma Kindle ni audiolibro a esta edición de Moisés Sánchez.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinato en canfranc, de SR. Juan José Sánchez Milla, nombra un asesinato y un lugar en el título. Por el bien de todos, de Moisés Sánchez, deja el conflicto en una fórmula colectiva sin lugar señalado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409933426"
       ]
     }
   ],

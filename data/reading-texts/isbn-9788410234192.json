@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan narrativa contemporánea de Concha Alós en una novela de 273 páginas. No encaja con quien busque un libro de actividades o un ensayo, porque La madama se presenta como narrativa contemporánea.",
+      "texto": "Concha Alós firma La madama dentro de la narrativa contemporánea que recoge La Navaja Suiza Editores. Sus 273 páginas sitúan la lectura en una extensión media para quien sigue esa línea editorial.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para leer en casa o llevar en el bolso. Sus 273 páginas permiten una lectura seguida sin un volumen pesado.",
+      "texto": "ISBN 9788410234192 identifica el impreso en castellano de La madama: tapa blanda, 273 páginas y sello La Navaja Suiza Editores. Concha Alós queda así en narrativa contemporánea solo en papel, con fecha editorial 2026-06-10. Kindle y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
+        "isbn13",
+        "sinopsis_editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "autores",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuántas noches son esta noche, de Juan Domingo Aguilar, aparece junto a La madama en el catálogo afín. Frente a ese título nocturno, el de Concha Alós se presenta con un nombre propio femenino como centro del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410234086"
       ]
     }
   ],

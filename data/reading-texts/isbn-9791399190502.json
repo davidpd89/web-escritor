@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca Lo que se debe a Menéndez Pelayo, de Javier Garcia Gibert, ensayo en castellano. Con 198 páginas en tapa blanda de Bookman Premium, encaja con lectores interesados en pensamiento y literatura española; no encaja con quien espera ficción o manual práctico.",
+      "texto": "Javier Garcia Gibert examina en Lo que se debe a Menéndez Pelayo el legado intelectual de esta figura en clave de ensayo. Las 198 páginas de esta publicación de Bookman Premium responden a lectores interesados en la revisión crítica de Menéndez Pelayo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 198 páginas editadas por Bookman Premium. Ese formato resulta manejable para anotar y subrayar durante la lectura. La publicación es del 2026-10-22.",
+      "texto": "Bookman Premium publica Lo que se debe a Menéndez Pelayo en una edición de tapa blanda (Tapa blanda · Bookman Premium) de 198 páginas en castellano. El registro de formatos disponibles se limita a Tapa blanda y fecha de publicación 2026-10-22, sin edición en tapa dura, Kindle ni audiolibro. Con ISBN 9791399190502, quien busque lectura digital o encuadernación rígida no encontrará alternativa en este catálogo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "edicion",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Utopías anticoloniales: Memorias del antiimperialismo en el Estado español (GEBARA), de Javier García Fernández, centrada en memorias del antiimperialismo, este volumen se concentra en la figura de Menéndez Pelayo. Frente a Aquí me paro (Hispánica), de Javier Marías, el eje recae en el estudio ensayístico de un autor concreto más que en la prosa de memorias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410246881",
+        "isbn-9791387975449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7766c34a1a5fd8b3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

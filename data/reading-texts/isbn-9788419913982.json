@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con público infantil y familiar que busca una fantasía breve sobre la aceptación y la neurodivergencia. Quien espere una novela extensa o un drama adulto con tramas complejas quedará fuera de su registro.",
+      "texto": "Un príncipe que busca silencio y un dragón azul que ni ruge ni vuela protagonizan el relato de Rafa Soler. Nacho intenta ayudarle sin convertirlo en otra persona, con la neurodivergencia como tema.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Andana Editorial, con 48 páginas, facilita la lectura compartida y encaja como detalle de regalo. Al no figurar en digital ni audio, no ofrece lectura en el móvil ni escucha.",
+      "texto": "Andana Editorial presenta El caballero Nacho y el príncipe feliz (Fora de col·lecció) en tapa blanda, con 48 páginas en castellano. Es el único formato registrado para el relato de Rafa Soler. Fecha editorial 2026-11-13 e isbn13 9788419913982 identifican esta presentación.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cascanueces y el rey de los ratones presenta a Marie Stahlbaum en Nochebuena. El caballero Nacho y el príncipe feliz presenta a un príncipe refugiado en una habitación azul y a un dragón que no lanza fuego.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388472138"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f212a155f0e759df",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

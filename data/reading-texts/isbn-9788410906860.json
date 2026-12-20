@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eugenio Gil Arandia llega al episodio 3 con el origen de los invasores, en 764 páginas. Quien busque una lectura breve o empezar por el principio tendrá aquí un tomo muy extenso y avanzado en su serie.",
+      "texto": "Mondo genétiko. Episodio 3, el origen de los invasores, de Eugenio Gil Arandia, es una obra de ciencia ficción cuyo título anuncia una explicación sobre el origen de unos invasores. La denominación Episodio 3 la identifica como una entrega numerada y sitúa ese origen como asunto central. Su planteamiento corresponde a una narración de ciencia ficción vinculada a una secuencia de episodios.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mondo genétiko. Episodio 3, el origen de los invasores alcanza 764 páginas en tapa blanda, un grosor que pide leer apoyado y reservar sitio en la estantería junto a los episodios anteriores. Para llevarlo a diario pesa y abulta, así que su uso más cómodo es en casa, por sesiones largas de ciencia ficción.",
+      "texto": "Mondo genétiko. Episodio 3, el origen de los invasores tiene 764 páginas en tapa blanda. Editorial Letra Minúscula publica esta edición de Eugenio Gil Arandia en castellano. El ISBN 9788410906860 identifica el volumen impreso correspondiente al episodio anunciado en el título.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mundo después del mundo, de Antonio Rubio Hernández, comparte con Mondo genétiko. Episodio 3, el origen de los invasores el interés por escenarios de ciencia ficción relacionados con cambios de alcance general. Antonio Rubio Hernández utiliza la idea de un mundo posterior a otro, mientras que Eugenio Gil Arandia centra su título en el origen de unos invasores. La diferencia está entre una transformación del mundo y una explicación sobre la procedencia de una amenaza.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410908642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "395ba2a025aa2ba4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

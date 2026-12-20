@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788410632974",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Religión y espiritualidad interesados en la misión en el seguimiento de Jesús que propone Carlos del Valle García. No encaja con quien busca ficción o un ensayo breve, porque son 306 páginas editadas por Editorial Verbo Divino.",
+      "texto": "Para ser más humanos: Misión en el seguimiento de Jesús (Surcos), de Carlos del Valle García, trata el seguimiento de Jesús desde una perspectiva de misión y crecimiento humano. Su contenido pertenece al ámbito de la espiritualidad cristiana. La obra forma parte de Surcos y relaciona expresamente la dimensión religiosa con la condición humana.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle, con 306 páginas. La tapa blanda sirve para subrayar y regalo; el Kindle permite llevar las 306 páginas en el móvil y consultar en desplazamientos.",
+      "texto": "Para ser más humanos: Misión en el seguimiento de Jesús (Surcos) tiene 306 páginas en tapa blanda y también figura en Kindle. Editorial Verbo Divino publica la edición impresa en castellano. La extensión corresponde al volumen de Carlos del Valle García integrado en Surcos.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los otros doce: Seguir a Jesús con los personajes secundarios (Surcos), de Carlos Gil Arbiol, comparte con Para ser más humanos: Misión en el seguimiento de Jesús (Surcos) el interés por el seguimiento de Jesús. La diferencia está en la perspectiva: Carlos Gil Arbiol se centra en personajes secundarios, mientras que Carlos del Valle García relaciona ese seguimiento con la misión y el desarrollo de una humanidad más plena.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410633292"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50e97432b1842c8d",
-  "origen": "meta-web"
+  "fuente_hash": "972cf63aa1daaa2e",
+  "origen": "copilot-web"
 }

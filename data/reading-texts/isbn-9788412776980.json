@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de cómic y novela gráfica que siguen series cortas de fantasía y aventuras. El Manco 2, de Daniel Pariente, con 36 páginas, no encaja con quien busque una novela larga o una obra de no ficción ensayística.",
+      "texto": "Quienes siguen series de aventuras en viñetas tienen en El Manco 2 una entrega breve de Daniel Pariente, donde el título lo identifica como el n.º 2. Weird Comix edita este volumen en castellano con un recorrido ágil de 36 páginas. Su extensión compacta lo sitúa lejos de una novela gráfica extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda. Con 36 páginas, El Manco 2 se lee de una sentada y se guarda sin ocupar sitio, sin edición en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "Publicada por Weird Comix en 2026-10-19, esta entrega cuenta con 36 páginas en tapa blanda. Solo figura este formato disponible en la ficha, sin edición en tapa dura ni versión electrónica.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de La luna nos persigue 2, de Daniel Warren Johnson, Riley Rossmo, Mike Spicer: La luna nos persigue 2, de Daniel Warren Johnson, Riley Rossmo, Mike Spicer., El Manco 2 se presenta como una entrega corta de 36 páginas de un único autor. Tampoco comparte el desarrollo seriado de Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids), de Tui T. Sutherland: Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids), de Tui T., centrada en una trama de profecía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467984033",
+        "isbn-9788427223516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "503067b8db741c7b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

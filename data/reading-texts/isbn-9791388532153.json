@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Raízes da minha história encaja con quien busca biografías y memorias contadas por Dr. Militrino Barbosa Pires Filho. La edición de Editorial Autografía lo presenta en castellano en tapa blanda, un testimonio personal. No encaja con quien espera ficción o un ensayo sobre poder y política.",
+      "texto": "Dr. Militrino Barbosa Pires Filho firma Raízes da minha história, publicado por Editorial Autografía. Con 104 páginas, plantea una historia personal breve en castellano. Las raíces del título orientan ese recorrido.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "editorial",
-        "idioma",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Raízes da minha história está en Tapa blanda con 104 páginas, un volumen breve que se lee en una tarde y se guarda sin ocupar. Al figurar solo esa opción, no hay versión en tapa dura, Kindle o audiolibro.",
+      "texto": "Editorial Autografía lo edita en encuadernación blanda con 104 páginas. Es el único formato disponible en castellano.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Renacer desde dentro II, de Fernando Santana, también sugiere un recorrido interior en el título. Raízes da minha história se ancla en las raíces de Dr. Militrino Barbosa Pires Filho.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388532832"
       ]
     }
   ],

@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano y sigue a Ismael Rojas Pozo. No encaja con quien busca fantasía, romance o lecturas infantiles, porque la editorial lo incluye en narrativa contemporánea.",
+      "texto": "El peso de la abulia pone la abulia en el centro ya desde el título de Ismael Rojas Pozo. Anantes lo sitúa en narrativa contemporánea, dato que orienta a quien busca ficción actual en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El peso de la abulia, de Ismael Rojas Pozo, solo está en tapa blanda en castellano, edición de Anantes con 254 páginas. Ese volumen medio permite subrayar, prestar y conservar sin batería ni app. Al no estar en Kindle ni audiolibro, no hay versión de texto ajustable para móvil.",
+      "texto": "254 páginas suma la edición de Anantes en tapa blanda. No hay Kindle ni audiolibro entre los formatos disponibles para El peso de la abulia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "4 Pecados capitales, de Manuel Amores Torrijos, nombra pecados capitales mientras El peso de la abulia nombra un estado, la abulia. Ambos títulos señalan su asunto sin personaje en portada, aunque uno lo cuenta como 4 y el otro lo presenta como peso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388477720"
       ]
     }
   ],

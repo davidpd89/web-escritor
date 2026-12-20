@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen el ensayo literario centrado en Lezama Lima; La luz del fondo: Ensayos sobre Lezama Lima: 13 (Crítica y pensamiento), de Armando López Castro, propone lectura analítica dentro de ensayo. No encaja con quien busque ficción, manual práctico o una aproximación general sin autor concreto.",
+      "texto": "La luz del fondo: Ensayos sobre Lezama Lima: 13 (Crítica y pensamiento), obra de Armando López Castro, encaja con lectores habituados a la exégesis literaria centrada en un autor. Del Centro Editores reúne en 380 páginas una serie de estudios publicados el 2026-10-20.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 380 páginas se manejan con facilidad para subrayar y llevar en mochila; el formato de Del Centro Editores mantiene el texto corrido sin añadidos de otros soportes. Para este título solo consta esa presentación en esta edición.",
+      "texto": "Edición en tapa blanda de 380 páginas es la opción registrada para La luz del fondo: Ensayos sobre Lezama Lima: 13 (Crítica y pensamiento). Sale en castellano bajo Del Centro Editores sin variantes electrónicas ni de cubierta dura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "titulo",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crítica, docencia y universidad: Ensayos en homenaje a Antonio Miguel López Molina (Análisis y crítica), de Ana Isabel Rábade Obradó, Mariana Urquijo Reguera, Laura Herrero Olivera, comparte con La luz del fondo: Ensayos sobre Lezama Lima: 13 (Crítica y pensamiento) el formato de ensayo crítico. A diferencia de ese volumen colectivo, Concord 1845: Un paseo con Emerson y Thoreau: 61 (Historia y pensamiento), de Diego Cobo, ancla la reflexión en un lugar y una fecha precisos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387789756",
+        "isbn-9791387624446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "03b1f75f88d5df78",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

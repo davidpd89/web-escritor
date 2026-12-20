@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas que desean comprender cómo la necesidad de controlar las circunstancias condiciona su comportamiento y limita su autonomía. Su orientación hacia la modificación de patrones personales responde a intereses de superación individual, más que a los de quienes buscan formación académica en psicología o una lectura exclusivamente teórica.",
+      "texto": "Quien reconoce que el control le sabotea tiene en Kati Morton una propuesta sobre soltar y transformar patrones. La meta declarada es vivir con más libertad.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 248 páginas y permite anotar reflexiones personales, señalar fragmentos sobre la necesidad de control y recuperarlos durante posteriores lecturas. La edición Kindle ofrece una alternativa para quienes prefieren leer en el móvil, ajustar el tamaño de letra o repartir la lectura en distintos momentos del día.",
+      "texto": "Zenith firma una edición en tapa blanda de 248 páginas. Hay además versión Kindle.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amar sin ansiedad: Cómo pasar de la inseguridad a la calma en tus relaciones se concentra en los vínculos, mientras Aprende a soltar trata el control y los patrones personales. Los dos buscan un cambio interior, pero uno parte de las relaciones y el otro de la necesidad de controlar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408317562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d970c77292a55046",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

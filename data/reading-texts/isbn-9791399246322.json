@@ -4,15 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la música, las profesiones artísticas y las relaciones humanas dentro de los equipos de trabajo. Queda fuera de las expectativas de quien busca un manual de interpretación musical o de dirección orquestal.",
+      "texto": "Roberto Álvarez cuenta la vida dentro de una orquesta: ensayos, silencio antes del escenario y compañeros de atril. Miedo escénico, perfeccionismo y humor negro forman parte de ese retrato.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro examina la presión profesional, el miedo a actuar en público, las supersticiones y las relaciones jerárquicas entre músicos. Roberto Álvarez combina recuerdos personales y observaciones del trabajo cotidiano con reflexiones sobre la práctica musical colectiva.",
+      "texto": "Roberto Álvarez observa ensayos interminables, supersticiones, frac y jerarquías que no se ven desde la platea. Su memoria personal se mezcla con el cansancio de los cuerpos y con obras y compositores que dan sentido al oficio.",
       "evidencias": [
         "autores",
         "sinopsis_editorial"
@@ -20,15 +20,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 240 páginas y permite conservar un ejemplar físico para realizar anotaciones. Kindle ofrece el mismo título en formato digital, accesible desde dispositivos compatibles sin necesidad de transportar el volumen impreso.",
+      "texto": "Editorial Rosamerón ofrece tapa blanda de 240 páginas y Kindle, ambas en castellano y fechadas el 2026-11-11. Roberto Álvarez cuenta en las dos versiones ensayos, atriles, frac, supersticiones y miedo escénico dentro de una orquesta.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La banda sonora de nuestras vidas: Cómo y por qué la música clásica se coló en lo que somos (El árbol del silencio) pregunta por la presencia social de la música clásica. El placer de sonar juntos entra en ensayos, atriles y miedo escénico dentro de la orquesta.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388017551"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b789ce2f2b3a1792",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

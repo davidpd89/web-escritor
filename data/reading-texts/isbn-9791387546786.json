@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791387546786",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes y estudiantes que trabajan evaluación formativa y compartida en Educación física y deporte en la escuela en la era de la inteligencia artificial. No encaja con quien busca un manual de ocio y tiempo libre sin enfoque educativo, aunque la obra de Miriam Molina Soria aparece en esa área.",
+      "texto": "Miriam Molina Soria replantea la evaluación formativa y compartida en la era de la inteligencia artificial. El subtítulo sitúa el trabajo en Educación física y deporte en la escuela, en 184 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 184 páginas se manejan bien para subrayar y llevar a clase. En Kindle, el mismo texto de Repensar la evaluación formativa y compartida en la era de la inteligencia artificial (Educación física y deporte en la escuela) queda disponible en el móvil sin peso extra.",
+      "texto": "Miño y Dávila Editores lo ofrece en tapa blanda y Kindle. La edición impresa de Repensar la evaluación formativa y compartida en la era de la inteligencia artificial tiene 184 páginas.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Deporte, educación y sociedad: perspectivas, investigaciones y desafíos contemporáneos amplía el foco a deporte, educación y sociedad. Miriam Molina Soria se concentra en un punto más concreto: la evaluación formativa y compartida con inteligencia artificial en la escuela.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788479917029"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14069d2a650408a2",
+  "fuente_hash": "53183a04452ddf42",
   "origen": "meta-web"
 }

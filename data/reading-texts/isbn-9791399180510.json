@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un volumen breve de Adriana Rocha. Sus 106 páginas piden una lectura pausada, poema a poema; no encaja con quien espera una novela o un relato con trama continuada.",
+      "texto": "La violencia de los verbos, de Adriana Rocha, se clasifica en poesía y salió en In-verso Ediciones de Poesía el 2026-04-05. Sus 106 páginas en castellano se presentan bajo un título centrado en los verbos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, un formato ligero para llevar y leer fuera de casa. Con 106 páginas, el ejemplar resulta manejable para consultas breves y relecturas sin cargar un tomo voluminoso.",
+      "texto": "In-verso Ediciones de Poesía lo publica en tapa blanda, con 106 páginas. La violencia de los verbos no aparece en otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Criptofanía (Eria), de Jorge Fernández Gonzalo, comparte el ámbito poético, pero su título es una palabra opaca frente a los verbos de Adriana Rocha. La violencia de los verbos anuncia de forma más directa su materia lingüística.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388299469"
       ]
     }
   ],

@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucas y el reloj de cuco (Infantil) de Joaquin Marza Mercé encaja con quien busca una aventura navideña con misterio y un reloj de cuco con muchas historias. Con 62 páginas y edición de Erizo Blanco en tapa blanda, sigue a unos niños de vacaciones en casa de sus abuelos; puede no encajar con quien busca ensayo o novela histórica.",
+      "texto": "Lucas protagoniza unas Navidades junto a Susana, su hermana, y Leo. En casa de Clotilde y Tomás aparecen un reloj de cuco vinculado al colegio Campo Verde, un «Arreglador» y el gato Trigles.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 62 páginas facilitan la lectura autónoma y el transporte en la mochila del colegio. Es el único formato entre los formatos disponibles de esta edición de Erizo Blanco, por lo que reúne la historia completa en ese acabado.",
+      "texto": "62 páginas en tapa blanda componen Lucas y el reloj de cuco (Infantil). Erizo Blanco registra esa única vía en castellano, sin Kindle. El ISBN es 9791399191806 y la fecha editorial, 2026-11-23.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Onin 1 - Onin y la isla del tesoro, de Ibon Martín, anuncia misterios, aventuras y magia con Onin y sus amigos, frente a Lucas, Susana y Leo en Navidades. Abre el misterio 1 - El robo de las croquetas, de Carlos G. Gurpegui, centra el misterio en unas croquetas desaparecidas, no en un reloj de cuco.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387994549",
+        "isbn-9788427256644"
       ]
     }
   ],

@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Planeta Manga: Aten encaja con lectores juveniles interesados en las aventuras fantásticas, los héroes de la antigüedad y los conflictos inspirados en la mitología egipcia. Su tratamiento ficticio de estos elementos responde a gustos distintos de los de quienes buscan una explicación histórica rigurosa sobre los faraones.",
+      "texto": "Con mitología egipcia y antiguos héroes en un tomo recopilatorio, Planeta Manga: Aten presenta la propuesta de Drawill dentro de la línea Planeta Manga. El relato parte de Rhim-Vul-Sil y sus compañeros frente a faraones tiranos y encaja con lectores atraídos por la fantasía y las aventuras de corte shonen.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una aventura fantástica narrada mediante las convenciones del manga shonen. La mitología egipcia sirve de marco para explorar la resistencia frente a la tiranía y la repetición de conflictos a través de distintas generaciones, dentro de una serie recopilada en un único volumen.",
+      "texto": "Como cómic de aventuras y fantasía, retoma el eco de Rhim-Vul-Sil y sus compañeros para mostrar cómo un conflicto tiránico reaparece siglos después. Incorpora páginas extras y a color dentro de la línea Planeta Manga.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -21,16 +22,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne la serie en un volumen de 216 páginas que incorpora contenido adicional y páginas en color. Kindle permite leer el manga sin transportar el ejemplar físico, aunque una pantalla amplia y con reproducción cromática facilita apreciar las ilustraciones y las páginas coloreadas.",
+      "texto": "Planeta Cómic edita este volumen en rústica sin solapas con sobrecubierta y 216 páginas, una presentación habitual del manga en tomo único. También figura en Kindle para quienes opten por lectura digital sin volumen físico.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En contraste con Dragon Ball Super nº 01: 1 (Manga Shonen), apoyado en una serialización de artes marciales, Planeta Manga: Aten reúne su trama de mitología egipcia en un solo volumen. Se aproxima a Dragon Ball Color Origen nº 2/8 (Manga Shonen) por el formato de viñetas de fantasía y aventuras, aunque con otro elenco y escenario.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788416889884",
+        "isbn-9788491460008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0ff5215bbb2847ad",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

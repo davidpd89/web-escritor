@@ -1,39 +1,43 @@
 {
   "id": "isbn-9791370632786",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el derecho y en el poder y la política en Colombia, en especial en la responsabilidad del Estado ante atentados terroristas. No encaja con quien busque una novela sobre el conflicto ni una introducción divulgativa al derecho.",
+      "texto": "Colombia y los atentados terroristas delimitan el régimen de responsabilidad objetiva del Estado que estudia Erlin Abad Palacios Moreno. Es lectura jurídica especializada, con 534 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 534 páginas sirven para consultar el texto con calma y subrayar los apartados que interesan. En Kindle, ese mismo contenido se lleva entero en el móvil para consultarlo fuera de casa.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Delitos contra el patrimonio y el orden público: 01 (Derecho) comparte el enfoque jurídico práctico, aunque se centra en la intervención policial y no en la responsabilidad del Estado. Derecho, justicia y sostenibilidad económica (Estudios) también aborda la justicia, pero desde la eficiencia y la sostenibilidad, no desde los atentados terroristas en Colombia.",
+      "modulo": "que_formato_elegir",
+      "texto": "Erlin Abad Palacios Moreno aparece en tapa blanda y Kindle con su estudio sobre responsabilidad del Estado en Colombia. El impreso de Letrame alcanza 534 páginas en castellano e ISBN 9791370632786, una extensión que pesa en la decisión frente a Kindle.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La implantación de la Mediación en España aborda mediación en España. Régimen de responsabilidad objetiva del Estado en atentados terroristas en Colombia: 01 (Derecho) cambia país y problema: responsabilidad estatal ante atentados en Colombia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370633738",
-        "isbn-9791370610616"
+        "isbn-9791388243035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "530cb1f466f904ff",
+  "fuente_hash": "38d13974107beefa",
   "origen": "meta-web"
 }

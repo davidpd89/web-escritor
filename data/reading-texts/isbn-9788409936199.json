@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Padre Salou encaja con lectores interesados en la literatura de misterio que buscan una obra de extensión intermedia. Sus 271 páginas permiten abordar una lectura más extensa que un relato breve y se alejan de las preferencias de quienes buscan exclusivamente otros géneros.",
+      "texto": "Corresponde a una novela de intriga breve de 271 páginas firmada por A. Rodríguez y editada por Amazon en castellano. Encaja con quien busca un relato de misterio en torno a Padre Salou, con un tono de intriga y sin tramas paralelas de ensayo o divulgación.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 271 páginas para leer en casa o llevar durante los desplazamientos. Kindle permite acceder al libro desde dispositivos compatibles sin ocupar espacio en la estantería.",
+      "texto": "Amazon distribuye esta edición en tapa blanda con 271 páginas en castellano y también la ofrece en Kindle. La copia impresa mantiene las 271 páginas en rústica; la alternativa Kindle corresponde a la versión digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de La noche de la tormenta (Trilogía de la Noche 3) (Novela de intriga), de Adolfo Rodríguez, no figura vinculada a una trilogía numerada en los datos de la ficha. Respecto a Asesinato en canfranc, de SR. Juan José Sánchez Milla, se presenta como un título independiente de 271 páginas editado por Amazon.",
+      "evidencias": [
+        "afines_catalogo",
+        "editorial",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788409933426",
+        "isbn-9788425374227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9b2933dfb1a91c6d",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

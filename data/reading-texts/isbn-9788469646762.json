@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 3 años, En el país de los cuentos pide buscar, encontrar y aprender a contar en castellano. Editorial Bruño lo sitúa entre los libros didácticos, con 24 páginas pensadas para esa edad y esa actividad de búsqueda.",
+      "texto": "Desde los 3 años, En el país de los cuentos invita a localizar personajes de relatos tradicionales. Entre los objetivos figuran la abuela de Caperucita, los tres cerditos y un zapatito de Cenicienta para contar.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Diez escenas organizan el juego: en cada una hay elementos propuestos para encontrar y después contar. Las ilustraciones y los colores llamativos sostienen la observación en esas 10 escenas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "24 páginas en tapa dura componen En el país de los cuentos en Editorial Bruño, en castellano y con fecha 2027-01-14. Esa tapa dura es el único formato disponible para este libro didáctico a partir de 3 años.",
+      "texto": "En el país de los cuentos: Busca, encuentra ¡y aprende a contar! consta en Editorial Bruño con ISBN 9788469646762 y salida el 14 de enero de 2027. Su único formato es tapa dura, con 24 páginas para recorrer 10 escenas buscando y contando elementos.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
         "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "isbn13",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un paseo por la naturaleza: Busca, encuentra ¡y aprende a contar! (Castellano - A PARTIR DE 3 AÑOS - LIBROS DIDÁCTICOS - Otros libros) repite la mecánica de buscar y contar en la naturaleza. En el país de los cuentos traslada esa búsqueda al país de los cuentos.",
+      "texto": "Un paseo por la naturaleza: Busca, encuentra ¡y aprende a contar! (Castellano - A PARTIR DE 3 AÑOS - LIBROS DIDÁCTICOS - Otros libros) comparte el busca y encuentra con conteo, pero cambia los cuentos por la naturaleza. Busca y encuentra: Monstruos mantiene las diez escenas y sustituye a Caperucita y Cenicienta por fantasmas, brujas y duendes.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788469646755"
+        "isbn-9788469646755",
+        "isbn-9788410333963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c24bf02297f5a72c",
+  "fuente_hash": "92f2f349e9d5206c",
   "origen": "meta-web"
 }

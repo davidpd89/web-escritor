@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan en castellano Volver al Cuerpo: El cuerpo es el camino de Elsa Sánchez Ortín para trabajar la relación con el cuerpo desde Desarrollo personal. No encaja con quien espere un recetario, un programa de entrenamiento o un tratado clínico, porque la editorial lo ubica en autoayuda y salud.",
+      "texto": "Volver al Cuerpo: El cuerpo es el camino plantea una revisión corporal de la mano de Elsa Sánchez Ortín. Sus 166 páginas en castellano se orientan a quienes buscan un recorrido de bienestar y desarrollo personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle, con 166 páginas en la edición de Elsa Sánchez Ortín. La tapa blanda sirve si quiere subrayar y tenerlo a mano; el Kindle permite llevar las 166 páginas en el móvil y retomar la lectura en cualquier momento.",
+      "texto": "Tapa blanda y Kindle figuran entre los formatos disponibles de Volver al Cuerpo: El cuerpo es el camino. La edición impresa de Elsa Sánchez Ortín suma 166 páginas en castellano, fechada el 2026-11-11.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el cuerpo pide calma: 10 hábitos naturales para reducir el estrés y recuperar tu equilibrio, de Diana Bora se apoya en pautas numeradas frente al recorrido de Volver al Cuerpo: El cuerpo es el camino. A la mierda la dieta: Una guía sobre cómo sanar tu relación con la comida y tu cuerpo (Sin límites), de Julia Fernández-Renau concentra el conflicto en la alimentación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387949624",
+        "isbn-9788402431097"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6bcecd98ce2855ab",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

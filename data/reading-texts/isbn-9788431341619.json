@@ -1,29 +1,33 @@
 {
   "id": "isbn-9788431341619",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Museo de memorias inconstantes (Arte) encaja con lectores interesados en el ámbito museístico, el arte y su relación con la historia. Sus 88 páginas ofrecen una lectura de extensión reducida, alejada de las preferencias de quienes buscan una novela de ficción.",
+      "texto": "La relación entre museo y memoria constituye el asunto de Museo de memorias inconstantes (Arte), de MUN. Su planteamiento dentro del ámbito artístico interesa a lectores adultos que buscan publicaciones sobre memoria y arte, con una dimensión histórica asociada al tema.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 88 páginas en tapa blanda, el volumen resulta manejable para transportarlo y consultarlo fuera de casa. Su formato impreso permite marcar páginas y recuperar fragmentos durante posteriores consultas relacionadas con el arte.",
+      "texto": "Museo de memorias inconstantes (Arte) se publica en tapa blanda, con una extensión de 88 páginas. Ediciones Universidad de Navarra, S.a. presenta esta edición en castellano de MUN, identificada con el ISBN 9788431341619.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5cce5a818443da9c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0498a32c90504a50",
+  "origen": "copilot-web"
 }

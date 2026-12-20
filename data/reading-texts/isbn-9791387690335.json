@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de terror que buscan una novela de 368 páginas de William Peter Blatty. Quien evite el género de terror o prefiera relatos breves encontrará aquí una obra extensa clasificada en terror y narrativa contemporánea.",
+      "texto": "William Peter Blatty es el autor de El exorcista: 47 (Noches Negras), clasificado como terror. El título lo identifica como el n.º 47 de Noches Negras, dentro de Nocturna Ediciones.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda de Nocturna Ediciones, una edición en castellano de 368 páginas de William Peter Blatty. Es el formato para leer El exorcista: 47 (Noches Negras) en papel, prestarlo o guardarlo junto a otros títulos de terror. No hay Kindle para llevarlo en el móvil ni audiolibro para escucharlo entre los formatos disponibles.",
+      "texto": "El exorcista: 47 (Noches Negras), de William Peter Blatty, sale en tapa blanda con Nocturna Ediciones. Son 368 páginas en castellano y el título lo identifica como el n.º 47 de Noches Negras. La edición de 2026 no suma Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "autores",
-        "titulo",
         "sinopsis_editorial",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Días oscuros: 52 (Noches Negras), de Thomas Olde Heuvelt, comparte la colección Noches Negras con El exorcista: 47 (Noches Negras). A ciegas: 51 (Noches Negras), de Josh Malerman, también pertenece a Noches Negras y cambia el exorcista por la ceguera del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387690397",
+        "isbn-9791387690458"
       ]
     }
   ],

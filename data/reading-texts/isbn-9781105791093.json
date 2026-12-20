@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que leen poesía en castellano y prefieren libros breves de Juan Martínez. No encaja con quien busque una novela, un relato con trama o un libro de autoayuda.",
+      "texto": "La brevedad marca Primera temporada, un libro de poesía de Juan Martínez pensado para quien lee composiciones líricas en castellano. Su extensión contenida lo sitúa lejos de tratados extensos o narraciones de largo aliento.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 72 páginas hacen de Primera temporada un libro ligero, fácil de llevar y de leer en una sentada. Es la única presentación disponible, así que conviene pensar en él como lectura breve y de sobremesa.",
+      "texto": "Lulu.com publica Primera temporada con 72 páginas en tapa blanda y en castellano, identificada con el ISBN 9781105791093. No existe edición en tapa dura, Kindle ni audiolibro en la ficha. Consta como fecha de publicación el 2026-07-13.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Tu órgano más obediente: Por qué la fuerza de voluntad no funciona y qué hacer en su lugar, de Juan Martínez, comparte autor pero invierte el enfoque al pasar de la poesía a un planteamiento sobre la voluntad. Respecto a A solas, de María Jesús Martínez Ramos, mantiene la proximidad de registro poético en castellano con otra voz autoral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399322378",
+        "isbn-9788410907539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "43eacee708c44630",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

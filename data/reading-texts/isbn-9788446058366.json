@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La actualidad de Marx encaja con quien sigue a César Ruiz Sanjuán y Clara Ramas San Miguel y busca ensayo de filosofía y poder y política; sus 416 páginas piden lectura atenta y no de corrido. No encaja con quien espera ficción o un manual de aplicación inmediata.",
+      "texto": "La vigencia del pensamiento de Marx es el asunto de La actualidad de Marx, de César Ruiz Sanjuán y Clara Ramas San Miguel. El libro se sitúa entre la filosofía, el ensayo y el pensamiento político, con un enfoque centrado en la actualidad de una figura concreta de la tradición intelectual.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 416 páginas en edición de Ediciones Akal; el papel permite subrayar y volver atrás para revisar argumentos. No hay en esta ficha alternativa en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Ediciones Akal publica La actualidad de Marx en tapa blanda, con 416 páginas en castellano. La edición de César Ruiz Sanjuán y Clara Ramas San Miguel lleva fecha del 22 de octubre de 2026 y presenta una extensión amplia para el tratamiento de su materia filosófica.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aperturas al pensamiento político posfundacional (fuera de colección), de Laura Llevadot, comparte con La actualidad de Marx el interés por las bases filosóficas del pensamiento político. Laura Llevadot identifica expresamente el pensamiento posfundacional como objeto de estudio; César Ruiz Sanjuán y Clara Ramas San Miguel centran su obra en la vigencia de Marx.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425454059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e08201aa0a478b0b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

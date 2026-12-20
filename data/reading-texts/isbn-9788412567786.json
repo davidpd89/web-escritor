@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guía Proensa de los mejores vinos de España 2027 está dirigida a lectores adultos interesados en consultar referencias sobre vinos españoles. Su enfoque en una selección correspondiente a 2027 la diferencia de los libros de cocina general y de las obras dedicadas a explicar técnicas culinarias.",
+      "texto": "De Andrés Proensa, Guía Proensa de los mejores vinos de España 2027 responde a quien consulta referencias vitivinícolas anuales vinculadas a la mesa. Sus 390 páginas priorizan el repertorio de etiquetas sobre el relato gastronómico continuo. No encaja con quien espere recetas paso a paso ni una historia novelada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Guía Proensa de los mejores vinos de España 2027 se presenta en tapa dura, con 390 páginas en castellano. Este formato permite conservar la guía de Andrés Proensa como volumen de consulta física y volver a sus páginas al buscar referencias de vinos.",
+      "texto": "Publicada por Guía Proensa con 390 páginas, la edición de Guía Proensa de los mejores vinos de España 2027 figura en tapa dura. El catálogo no incluye variantes en rústica ni versión digital para este volumen.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparada con Supervinos 2022: Mejor Guía de Vinos de España, de Nuria Poveda, la propuesta de Andrés Proensa actualiza el corte temporal a 2027 y mantiene el formato de repertorio. Con Los supervinos 2019: La guía de vinos del supermercado, de Joan C. Martin, se separa por no acotar el recorrido al lineal de supermercado.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418546075",
+        "isbn-9788417302214"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dbf472ac741bb09c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

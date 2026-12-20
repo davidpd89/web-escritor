@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de suspense que buscan conflictos relacionados con la confianza, los secretos personales y la superación de una pérdida. Se aleja del misterio centrado exclusivamente en resolver un enigma, pues la recuperación emocional de la protagonista ocupa también un lugar central.",
+      "texto": "Julia trabaja en una pequeña librería, se apoya en Emma y arrastra un accidente que le arrebató a la persona que amaba. Quien busca intriga con vigilancia, mensajes ocultos y una segunda oportunidad emocional tiene ese cruce en Entre vidas y sombras.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela de suspense con un componente emocional y sentimental. La vigilancia, los mensajes enigmáticos y las intenciones ocultas de otros personajes generan una incertidumbre que afecta tanto a la seguridad de la protagonista como a su capacidad para establecer nuevas relaciones.",
+      "texto": "Un desconocido, apariciones extrañas y la palabra Medusa empujan a Julia fuera de su rutina segura. La amenaza convive con secretos de personas cercanas y con emociones que creía enterradas.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 228 páginas, una extensión que permite distribuir la novela en varias sesiones de lectura. El ejemplar físico facilita regresar a los mensajes ocultos y a los encuentros entre personajes para reconsiderar posibles pistas conforme avanza la intriga.",
+      "texto": "228 páginas en tapa blanda tiene Entre vidas y sombras, de Elena Corbella Sombría, en El Club de la Niebla. La novela de Julia, Emma y la palabra Medusa consta únicamente en ese formato en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al colgar la toga: 240 (Narrativa) plantea crímenes que continúan tras la jubilación de la justicia, un punto de partida institucional distinto al de Julia. Entre vidas y sombras arranca en una librería y gira en torno a Medusa, la vigilancia y la confianza en el entorno cercano.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388263989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6307f884fd8627e1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

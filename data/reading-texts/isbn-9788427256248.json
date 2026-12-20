@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores infantiles que disfrutan de los casos detectivescos y las aventuras con elementos inquietantes, como las momias del título. Sus 288 páginas se alejan de las primeras lecturas y de los cuentos infantiles de corta extensión.",
+      "texto": "Lauren Magaziner lleva ¡Resuelve el misterio! al caso de las momias gritonas, identificado en el título como el n.º 10. Son 288 páginas de misterio infantil para quien ya sigue la colección o entra por un caso concreto de momias.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura protege mejor las 288 páginas durante las consultas y relecturas. Kindle permite transportar el libro sin añadir peso físico y adaptar el tamaño de la letra a las preferencias del lector.",
+      "texto": "¡Resuelve el misterio! 10 - El caso de las momias gritonas (Colección Resuelve el misterio), de Lauren Magaziner, salió en Molino el 2026-05-28. Hay tapa dura de 288 páginas y Kindle, sin audiolibro, para resolver el caso de las momias gritonas en papel o en digital.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡Resuelve el misterio! 11 - La escritora fantasma (Colección Resuelve el misterio), de Lauren Magaziner, es el tomo siguiente al de las momias gritonas. Comparten colección y autora; cambia el caso, de momias a escritora fantasma.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427255999"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2bcc7efc30ac868f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

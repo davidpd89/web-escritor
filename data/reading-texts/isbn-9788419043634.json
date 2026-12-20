@@ -1,34 +1,47 @@
 {
   "id": "isbn-9788419043634",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que preparan viajes y se interesan por bares de vinos, como anuncia el título de Jurgen Lijcops. No encaja con quien busca una novela o una guía de un solo destino, porque reúne 150 bares de vinos en 256 páginas.",
+      "texto": "Jurgen Lijcops selecciona 150 bares de vinos en 150 bares de vinos imprescindibles (VIAJES), clasificado en Viajes y Ocio y tiempo libre. El número del título indica una lista de lugares para visitar, no un tratado de elaboración. Cinco Tintas lo publicó el 2025-03-03.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura de Cinco Tintas, en castellano y con fecha de publicación 2025-03-03, así que no hay opción Kindle para llevarla en el móvil. Sus 256 páginas reúnen 150 bares de vinos de Jurgen Lijcops, un formato de consulta para hojear en casa, marcar destinos y comparar entradas antes de viajar. La cubierta rígida protege el volumen si se regala o se guarda junto a otras guías, pero en la mochila ocupa como un libro grueso de viajes.",
+      "texto": "Jurgen Lijcops y sus 150 bares de vinos se editan en Cinco Tintas el 2025-03-03, en castellano y dentro de VIAJES. La única presentación registrada es tapa dura de 256 páginas, con ISBN 9788419043634. Kindle, tapa blanda y audiolibro no figuran para esta selección.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "150 campos de golf imprescindibles: Esta Es Una Selección de Los 150 Campos de Golf Más Espectaculares del Mundo. (VIAJES), de Stefanie Waldek, comparte la selección de 150 lugares en VIAJES. Jurgen Lijcops selecciona bares de vinos; Stefanie Waldek, campos de golf.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419043467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8db81234f3509d29",
+  "fuente_hash": "d82bc4aa9ba6f344",
   "origen": "meta-web"
 }

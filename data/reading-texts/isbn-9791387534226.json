@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y en poder y política que asumen una obra de 560 páginas de Michael H. Kater. No encaja con quien busca ficción o una introducción breve al tema de Las Juventudes Hitlerianas.",
+      "texto": "Michael H. Kater estudia Las Juventudes Hitlerianas desde historia y poder y política. Las 560 páginas marcan un trabajo histórico extenso sobre esa organización nombrada en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como ejemplar físico de 560 páginas, más manejable para subrayar y consultar. En Kindle, el mismo contenido se lleva en el móvil o en un lector sin cargar con el volumen impreso.",
+      "texto": "Las Juventudes Hitlerianas, de Michael H. Kater, se puede comprar en tapa blanda o en Kindle con Kailas Editorial. La edición impresa, fechada el 2026-04-09, suma 560 páginas en castellano. No figura tapa dura entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AZAÑA Y ALCALÁ-ZAMORA, DOS HOMBRES Y UNA REPUBLICA: Anatomía de un desencuentro (Historia de las dinámicas sociales, culturales y políticas), de Javier Arjona García-Borreguero, centra la historia en dos hombres y una república. Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, se organiza alrededor de una sola figura biografiada.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430628537",
+        "isbn-9791370203047"
       ]
     }
   ],

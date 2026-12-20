@@ -1,28 +1,40 @@
 {
   "id": "isbn-9791388573149",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Excel + Power BI + IA. Casos prácticos de administración, contabilidad y ventas (Informática) es para quien necesita casos prácticos en castellano sobre administración, contabilidad y ventas. No encaja con quien busque narrativa o desarrollo personal, porque es un manual de informática.",
+      "texto": "Administración, contabilidad y ventas son los tres ámbitos de los casos prácticos de Isaac García con Excel + Power BI + IA. El título lo sitúa en Informática y lo presenta como trabajo aplicado, no como teoría general.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 346 páginas. Ese formato permite tener Excel + Power BI + IA. Casos prácticos de administración, contabilidad y ventas (Informática) abierto junto al ordenador mientras se practica con los casos.",
+      "texto": "Ra-ma S.a. Editorial y Publicaciones ofrece 346 páginas en tapa blanda. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Big data e inteligencia artificial. Fundamentos, tecnologías y aplicaciones reales parte de fundamentos y tecnologías, mientras Excel + Power BI + IA. Casos prácticos de administración, contabilidad y ventas (Informática) baja a casos de administración, contabilidad y ventas. (IFCD0099) Inteligencia artificial generativa y mejora de la productividad (CERTIFICADOS DE PROFESIONALIDAD) se vincula a un certificado concreto, distinto del enfoque por áreas de empresa de Isaac García.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410360860",
+        "isbn-9791387764111"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61fd663a5ce6a029",
+  "fuente_hash": "7f8a73c3bcb40f60",
   "origen": "meta-web"
 }

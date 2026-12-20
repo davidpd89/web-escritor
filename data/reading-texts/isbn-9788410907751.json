@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un texto de Desarrollo personal firmado por Fco. Javier Clavero Champsaur. No encaja con quien busca ficción o un manual infantil, porque Forja tu propio destino se incluye en autoayuda y tiene 230 páginas de no ficción.",
+      "texto": "Quienes buscan lecturas breves de autoayuda firmadas por Fco. Javier Clavero Champsaur disponen aquí de un volumen de 230 páginas. Su extensión es más contenida que la de otros títulos del catálogo centrados en trayectorias vitales o productividad. Encaja con quien prefiere un enfoque directo de desarrollo personal sin ramificaciones hacia la economía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 230 páginas se prestan a anotaciones y al préstamo; en Kindle, la edición de Editorial Letra Minúscula se lee entera en el móvil y permite buscar fragmentos. Ambos son el mismo texto de Forja tu propio destino, sin audiolibro en los formatos disponibles.",
+      "texto": "Tapa blanda y Kindle son las dos ediciones disponibles para este libro de Editorial Letra Minúscula, con 230 páginas en castellano. La opción física mantiene la edición de septiembre de 2026 en papel, mientras que Kindle ofrece la alternativa digital.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "editorial",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Haz que la vida suceda: ¿Abandonas? ¡Jamás abandones!, de Fco. Javier Clavero Champsaur mantiene la firma del mismo autor y amplía el recorrido hacia la economía, frente a las 230 páginas de este volumen. Frente a El índice de felicidad personal, de Javier Rodríguez Merino, este libro prescinde de un planteamiento formulado como índice para centrarse en la iniciativa propia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410908758",
+        "isbn-9788410908048"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b04bed7ad1716005",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

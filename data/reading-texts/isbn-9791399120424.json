@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Secuestros americanos (Narrativa) encaja con lectores interesados en la ciencia ficción y en propuestas literarias próximas al relato y al ensayo. Se aleja de las preferencias de quienes buscan exclusivamente narrativa realista o una lectura romántica.",
+      "texto": "Mauro Javier Cárdenas titula su obra Secuestros americanos (Narrativa), ubicada en ciencia ficción. Quien busca ese género con secuestros como elemento central tiene aquí esa propuesta de Gólem.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 224 páginas se presentan en una edición en tapa blanda. La extensión y el tipo de encuadernación permiten llevar el ejemplar durante desplazamientos y distribuir la lectura en varias sesiones.",
+      "texto": "224 páginas en tapa blanda reúne Secuestros americanos (Narrativa), de Mauro Javier Cárdenas. Gólem lo publica en castellano, ubicado en ciencia ficción. La presentación disponible es ese volumen impreso de 224 páginas.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ANCESTROS CÓSMICOS Libro 1: El llamado de Borikén también sugiere un marco cósmico, pero se presenta como Libro 1. Secuestros americanos (Narrativa) no anuncia numeración de serie y pone los secuestros en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798908729697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bb5f7094e9448a92",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

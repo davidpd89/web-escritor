@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Filatelista (Best Seller | Ficción) encaja con lectores que buscan narrativa de misterio en una obra de 320 páginas. Se aleja de los intereses de quienes prefieren historias románticas o lecturas centradas en la reflexión filosófica.",
+      "texto": "Nicolas Feuz construye un misterio alrededor de la figura del filatelista que nombra el título. El coleccionismo de sellos da el rasgo distintivo a El Filatelista (Best Seller | Ficción).",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo reúne 320 páginas en un formato físico pensado para transportar. Kindle permite leer con un tamaño de letra ajustable, mientras que el audiolibro ofrece la posibilidad de seguir la narración durante paseos o desplazamientos.",
+      "texto": "Penguin Bolsillo publica 320 páginas en libro de bolsillo, con Kindle y audiolibro también disponibles. Tres vías conviven para El Filatelista (Best Seller | Ficción): impreso, pantalla y escucha.",
       "evidencias": [
-        "edicion",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agatha Raisin y la quiche letal (Agatha Raisin 1) (Best Seller | Ficción) comparte colección y abre una serie con protagonista nombrada. Nicolas Feuz, en cambio, titula desde el oficio del filatelista sin numeración de serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466376211"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e3e5965d7545caee",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

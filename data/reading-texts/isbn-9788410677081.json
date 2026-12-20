@@ -4,32 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la memoria histórica del conflicto en Euskadi y en las relaciones entre poder y política. Su planteamiento corresponde a una obra de análisis histórico, no a una lectura de ficción sobre el terrorismo.",
+      "texto": "ETA y los abusos de la historia centran el número 14 de Memoria e historia del conflicto y la violencia en Euskadi. Raúl López Romo firma el volumen junto a Izaskun Sáez, en una colección dedicada al conflicto y la violencia en Euskadi.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La cuestión central es cómo se construyen argumentos para legitimar la violencia de ETA mediante determinadas interpretaciones del pasado. El planteamiento vincula la justificación política de la violencia con la utilización de la historia.",
+      "texto": "La pregunta central es cómo se justifica la violencia, aplicada a ETA. El enfoque une esa justificación con los abusos de la historia dentro de la colección Memoria e historia del conflicto y la violencia en Euskadi.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne el estudio en 136 páginas. Su extensión permite abordar la cuestión histórica en un volumen breve y facilita su consulta durante otras lecturas sobre el mismo periodo.",
+      "texto": "136 páginas en tapa blanda forman el volumen 14 de Memoria e historia del conflicto y la violencia en Euskadi, publicado por Los Libros de la Catarata. El ISBN 9788410677081 identifica esa edición en castellano de Raúl López Romo e Izaskun Sáez. Su fecha editorial es 2026-09-21.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "isbn13",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ETA: La memoria de los detalles, de Joseba Eceolaza, también se centra en ETA, pero pone el acento en la memoria de los detalles. ¿Una buena samaritana? La Iglesia vasca y las víctimas del terrorismo: 12 (Memoria e historia del conflicto y la violencia en Euskadi) comparte colección y desplaza el foco hacia la Iglesia vasca y las víctimas.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410675391",
+        "isbn-9788477685456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6a98eef107cfa7dc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

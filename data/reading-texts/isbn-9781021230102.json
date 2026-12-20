@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida y el martirio de San Juan Nepomuceno centran esta obra de Gavino Romelini, que también trata sus virtudes y milagros. Sus 242 páginas responden al interés por las biografías de santos y la tradición religiosa; no encajan con quien busca una novela de ficción o un manual de doctrina cristiana organizado por materias.",
+      "texto": "La vida y el martirio de San Juan Nepomuceno constituyen el asunto de Vida, Martirio, Virtudes, Y Milagros De San Juan Nepomuceno ..., de Gavino Romelini. La obra combina el relato biográfico de una figura religiosa con la exposición de sus virtudes y los milagros que se le atribuyen.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vida, Martirio, Virtudes, Y Milagros De San Juan Nepomuceno ... reúne 242 páginas en una edición de tapa blanda publicada por Legare Street Press. El texto está en castellano y puede leerse de forma continuada o consultarse por los aspectos biográficos y religiosos anunciados en el título, con posibilidad de marcar pasajes directamente sobre papel.",
+      "texto": "Vida, Martirio, Virtudes, Y Milagros De San Juan Nepomuceno ... tiene 242 páginas en la edición de tapa blanda de Legare Street Press. El volumen está publicado en castellano, lleva el ISBN 9781021230102 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vida Y Virtudes, favores Del Cielo, milagros Y Prodigios De La V.m.sor Maria Angela Astorch Capuchina, de Luis Ignacio Zevallos, comparte con Vida, Martirio, Virtudes, Y Milagros De San Juan Nepomuceno ... la estructura biográfica centrada en virtudes y milagros de una figura religiosa. La primera trata a Maria Angela Astorch Capuchina; Gavino Romelini dedica su obra a San Juan Nepomuceno e incorpora expresamente su martirio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781021302038"
       ]
     }
   ],

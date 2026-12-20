@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en la mitología y el imaginario lunar, los dos ejes temáticos anunciados en el título. Sus 86 páginas permiten una lectura pausada, más cercana a la interpretación poética que al seguimiento de una trama novelesca.",
+      "texto": "Poemario mitológico lunar, de Javier Alonso Carvalho Betancur, reúne 86 páginas en Universo de Letras. Mitología y luna dan el motivo declarado del conjunto, un poemario breve en castellano frente a recopilaciones poéticas extensas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite recorrer las 86 páginas del poemario conservando la disposición impresa de los versos y realizar anotaciones junto al texto. Kindle facilita la lectura en distintos dispositivos y el ajuste tipográfico según las preferencias del lector.",
+      "texto": "Universo de Letras ofrece Poemario mitológico lunar en tapa blanda y Kindle, con 86 páginas en la edición citada. Javier Alonso Carvalho Betancur queda así entre el impreso en castellano y la opción Kindle, sin tapa dura ni audiolibro.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "categorias",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde mi universo: Poemas y poemínimos del alma, de Omar Estrella Escudero, comparte el poemario breve y el imaginario cósmico del título. Poemario mitológico lunar precisa mitología y luna, mientras aquel anuncia poemas y poemínimos del alma.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781637656228"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "355fde3fa33fd044",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

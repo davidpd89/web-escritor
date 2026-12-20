@@ -4,24 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía dispuestos a empezar una serie larga, ya que el título lo identifica como el n.º 1 del Imperio del Otoño. Sus 592 páginas no encajan con quien busca una historia breve o autoconclusiva en pocas sesiones.",
+      "texto": "Primer libro del Imperio del Otoño es como se presenta El libro de las hojas caídas, de A. S. Tamaki. Son 592 páginas de fantasía en Runas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa dura, que sostiene mejor un volumen de 592 páginas en la estantería y en relecturas. Para leer fuera de casa habrá que cargar con el libro físico, porque no figura formato digital ni audiolibro.",
+      "texto": "Alianza Editorial ofrece El libro de las hojas caídas en tapa dura y en Kindle. A. S. Tamaki suma 592 páginas en el impreso en castellano, así que la elección queda entre tapa dura y Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9d84f7e12f8da94",
+  "fuente_hash": "fa85b12e754b0953",
   "origen": "meta-web"
 }

@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La curiosidad mató al gato de Schrödinger: Origen: 17 (Biblioteca Estudios), de Roman Abadias, encaja con quien disfruta de la divulgación científica y de la ciencia en castellano. Sus 172 páginas permiten una lectura pausada, con tiempo para cada tema. Quien busque ficción o un manual de ejercicios encontrará aquí otro tipo de libro.",
+      "texto": "Origen abre el recorrido de Roman Abadias en La curiosidad mató al gato de Schrödinger: Origen: 17 (Biblioteca Estudios). Mira Editores lo clasifica en divulgación científica y lo numera como 17. El volumen suma 172 páginas y salió el 2021-04-12.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, la edición de Mira Editores. Con 172 páginas resulta manejable para leer en casa y llevar en el bolso. También sirve como ejemplar para quien colecciona la serie Biblioteca Estudios.",
+      "texto": "172 páginas suma este tapa blanda de Mira Editores, S.a. fechado el 2021-04-12. Audiolibro y Kindle no aparecen entre sus formatos.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aporía: La curiosidad mató al gato de Schrödinger: 18 (Biblioteca Estudios), de Roman Abadias, continúa como 18 tras este Origen: 17. El tercer chimpancé: Origen y futuro del animal humano (Ciencia y Tecnología), de Jared Diamond, desplaza el origen hacia el animal humano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484655602",
+        "isbn-9791388387678"
       ]
     }
   ],

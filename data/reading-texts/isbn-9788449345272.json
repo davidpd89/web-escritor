@@ -1,29 +1,49 @@
 {
   "id": "isbn-9788449345272",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con lectores adultos interesados en cruzar ciencia, filosofía y reflexión vital, sin encajar con quienes buscan ficción o manuales paso a paso. Jo Marchant aborda el presente y el lugar en el universo en Ediciones Paidós. Quien espere un texto técnico de física pura o una guía breve de hábitos encontrará otro tono.",
+      "texto": "Jo Marchant escribe para quien se pregunta por el presente desde una exploración científica. El subtítulo añade nuestro lugar en el universo, así que la escala va del ahora a ese marco mayor. Son 368 páginas en la colección Contextos.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El ahora y el universo forman los dos polos de En busca del ahora. Jo Marchant los une como exploración científica, no como tratado de una sola disciplina nombrada en el título. Contextos es la colección que lo acoge en Ediciones Paidós.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda ofrece 368 páginas de Ediciones Paidós, pensadas para una lectura continuada en casa o de sobremesa. El formato Kindle resulta práctico para consultar pasajes en cualquier dispositivo y viajar ligero. No hay constancia de tapa dura ni de audiolibro en los formatos disponibles.",
+      "texto": "Ediciones Paidós ofrece tapa blanda y Kindle para estos 368 páginas. No consta audiolibro entre los formatos recogidos.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "HIPERCOMPLEJIDAD: Inteligencia artificial, ciencia y filosofía ante los límites del conocimiento (Divulgación Científica) también cruza ciencia y filosofía, aunque pone el foco en la inteligencia artificial. Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo) se desplaza hacia la conciencia y el libre albedrío.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388054129",
+        "isbn-9791387941130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d719866f25fccbcc",
-  "origen": "gemini-web"
+  "fuente_hash": "c4a565b9fda01a06",
+  "origen": "meta-web"
 }

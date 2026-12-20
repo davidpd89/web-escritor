@@ -1,32 +1,42 @@
 {
   "id": "isbn-9791388502040",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Protocolos más frecuentes de tomografía axial en el hospital, de Francisco José Cordones Hernández y Mihaela Narcisa Alergus, encaja con personal sanitario que trabaja con tomografía axial en el hospital. Reúne los protocolos más frecuentes, así que sirve para consulta y repaso. Quien busque divulgación general sobre imagen médica encontrará otro enfoque.",
+      "texto": "Los protocolos hospitalarios de tomografía axial reúnen en 64 páginas una referencia técnica firmada por Francisco José Cordones Hernández y Mihaela Narcisa Alergus. Su enfoque práctico responde a consultas de rutina en el entorno asistencial donde el procedimiento exige pautas directas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Protocolos más frecuentes de tomografía axial en el hospital, de Francisco José Cordones Hernández y Mihaela Narcisa Alergus, solo se publica en tapa blanda de Palmito Books. Con 64 páginas se consulta en el turno sin cargar con un manual extenso y se localiza rápido el protocolo necesario. Está en castellano y su publicación es de 2026-10-23.",
+      "texto": "Publicada por Palmito Books en tapa blanda, esta edición de 64 páginas reúne en un solo volumen el texto en castellano de Protocolos más frecuentes de tomografía axial en el hospital. Sin variantes digitales ni de cubierta rígida, el ejemplar físico concentra toda la referencia del manual.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Atención enfermera al paciente con enfermedad de Parkinson: movilidad, seguridad y calidad de vida, Protocolos más frecuentes de tomografía axial en el hospital acota su alcance a pruebas de imagen en el hospital. Ambos comparten el registro técnico sanitario, pero el primero se centra en cuidados continuados y el segundo en pautas de tomografía axial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388402180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "554dfcfa98e2c156",
-  "origen": "meta-web"
+  "fuente_hash": "0764d42044488a88",
+  "origen": "gemini-web"
 }

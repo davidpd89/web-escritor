@@ -4,31 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia interesados en Fuerteventura y en el Antiguo Régimen. Sus 216 páginas y el subtítulo Un granero de señores y pobres sitúan el foco en esa isla y en ese periodo; quien busque una historia de alcance general encontrará aquí un tema más acotado.",
+      "texto": "Fuerteventura en el Antiguo Régimen: Un granero de señores y pobres: 5 (Manuel Velázquez Cabrera), escrito por Manuel Lobo Cabrera, está pensado para quien busca historia centrada en la isla de Fuerteventura. El título lo identifica como el n.º 5 dentro de ese marco temático vinculado a Manuel Velázquez Cabrera.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda Fuerteventura durante el Antiguo Régimen desde la imagen de un granero de señores y pobres. El título lo identifica como el n.º 5 de Manuel Velázquez Cabrera, por lo que se presenta dentro de esa serie.",
+      "texto": "El Antiguo Régimen en Fuerteventura vertebra este estudio de 216 páginas editado por Universidad de las Palmas de Gran Canaria. Su enfoque se ciñe a la historia insular en castellano, publicado el 2025-05-20.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en una edición de 216 páginas. Es el formato para leerlo en papel y llevarlo fuera de casa sin el peso añadido de una cubierta rígida.",
+      "texto": "Tapa blanda es la única encuadernación registrada para este volumen de Manuel Lobo Cabrera. Universidad de las Palmas de Gran Canaria fija su extensión en 216 páginas bajo el ISBN 9788490425619.",
       "evidencias": [
         "formatos_disponibles",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los majos: Una aproximación a la arqueología de los antiguos habitantes de Fuerteventura: 6 (Manuel Velázquez Cabrera), de Jonathan Santana Cabrera retoma la misma serie numerada vinculada a Manuel Velázquez Cabrera, y Labras y molduras heráldicas de edificios históricos de Las Palmas de Gran Canaria aporta otro registro canario. En contraste con ese foco arqueológico o patrimonial, Manuel Lobo Cabrera concentra 216 páginas en el Antiguo Régimen de Fuerteventura.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788490425985",
+        "isbn-9798176788280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ec5e9d2d0a37fac7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

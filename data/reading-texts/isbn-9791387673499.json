@@ -1,27 +1,39 @@
 {
   "id": "isbn-9791387673499",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la arquitectura y el patrimonio cultural de Euskal Herria. Su temática responde a un interés por el entorno construido, frente a quienes buscan una novela ambientada en ese territorio.",
+      "texto": "Arquitectura y patrimonio de Euskal Herria es el asunto que anuncia Iñigo Onandia Zarrabe en el título bilingüe. Interesa a quien busca ese territorio concreto, no un panorama general de arquitectura.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 112 páginas, una extensión que facilita llevar el libro durante desplazamientos. El formato impreso permite señalar referencias arquitectónicas y patrimoniales para consultarlas posteriormente.",
+      "texto": "112 páginas en tapa blanda forman la edición de Ediciones Beta III Milenio. No aparece Kindle ni audiolibro entre los formatos de Euskal Herria - arkitektura eta ondarea = arquitectura y patrimonio.",
       "evidencias": [
         "numero_paginas",
+        "editorial",
         "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bloque cebra: La nueva especie invasora en tuciudad (Arquitectura) coincide en mirar la arquitectura como problema presente. Euskal Herria - arkitektura eta ondarea = arquitectura y patrimonio se delimita por un territorio y su patrimonio, frente al fenómeno urbano que nombra el otro título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387634735"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "988ef2df06938076",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b1be2f8d5094dd9f",
+  "origen": "meta-web"
 }

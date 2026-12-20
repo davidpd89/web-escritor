@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien sigue cómic de ciencia ficción y conoce a Kasumi Yasuda encontrará aquí continuidad. El título lo identifica como el n.º 10 y consta de 192 páginas, por lo que no funciona como entrada para quien no conozca los volúmenes anteriores.",
+      "texto": "Kasumi Yasuda coloca Fool night, vol. 10 justo antes del vol 11, en plena continuidad de Fool night. Quien viene siguiendo la serie desde entregas anteriores encuentra aquí el paso previo a ese siguiente volumen.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 192 páginas se manejan como tomo manga estándar y ocupan poco en estantería. Milky Way Ediciones lo publica en castellano en ese formato, pensado para lectura seguida y transporte.",
+      "texto": "El 29 de septiembre de 2026 Milky Way Ediciones publica Fool night, vol. 10 en tapa blanda de 192 páginas. Kasumi Yasuda no aparece en Kindle ni audiolibro entre los formatos disponibles; el ISBN 9791388495021 señala esta edición en castellano.",
       "evidencias": [
+        "fecha_publicacion",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fool night, vol 11 continúa directamente tras este vol. 10 de Kasumi Yasuda. Atom the beginning 19, de Masami Yuki y Tetsuro Kasahara, es otra serie larga, sin continuidad con Fool night.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388495526",
+        "isbn-9791388055874"
       ]
     }
   ],

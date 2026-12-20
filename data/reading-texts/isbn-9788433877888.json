@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788433877888",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la musicología, la cultura del metal y el estudio de las identidades musicales. Su perspectiva académica encaja menos con quienes buscan una biografía del grupo o un repertorio de canciones.",
+      "texto": "Mägo de Oz centra el estudio de Diego García-Peinazo sobre intertextualidad, imaginarios e identidades en la música metal. El marco de Musicología y sus 220 páginas lo dirigen a quien busca análisis musical, no una biografía del grupo.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 220 páginas de estudio musicológico en un volumen destinado a la lectura y la consulta. El papel facilita señalar pasajes y tomar anotaciones durante el análisis de los conceptos musicales y culturales.",
+      "texto": "Editorial Universidad de Granada lo publica únicamente en tapa blanda. Esa edición en castellano reúne 220 páginas sobre Mägo de Oz y la música metal.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El universo temático de los villancicos de la Catedral de Toledo: 22 (INVESTIGACIÓN Y PATRIMONIO MUSICAL) comparte la investigación musical, centrada en villancicos y patrimonio. Mägo de Oz: Intertextualidad, imaginarios e identidades en la música metal (Musicología) estudia en cambio un grupo de metal y sus imaginarios.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490447789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8165f9c0bca40f8d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "946eb6b137d53c60",
+  "origen": "meta-web"
 }

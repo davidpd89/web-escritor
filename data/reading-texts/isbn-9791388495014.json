@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance en formato cómic y novela gráfica de Mayo Tsurukame, en castellano y con 210 páginas en tapa blanda. No encaja con quien evita el cómic y novela gráfica o no quiere leer romance en este formato.",
+      "texto": "Perfect propose, de Mayo Tsurukame, es un cómic de temática romántica. Su clasificación sitúa las relaciones afectivas en el centro de la lectura, dentro de una obra publicada por Milky Way Ediciones. El interés principal está en el romance contado mediante el lenguaje del cómic.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 210 páginas en edición de Milky Way Ediciones. Ese formato permite guardar Perfect propose de Mayo Tsurukame en la estantería y llevarlo como tomo único.",
+      "texto": "Las 210 páginas de Perfect propose se publican en tapa blanda bajo el sello Milky Way Ediciones. El volumen está editado en castellano, lleva el ISBN 9791388495014 y tiene fecha de publicación del 29 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La boda de las luciérnagas, vol.11, de Oreco Tachibana, comparte con Perfect propose, de Mayo Tsurukame, el interés por las relaciones románticas dentro del cómic. La diferencia visible está en la presentación: Perfect propose aparece con un título sin numeración, mientras que La boda de las luciérnagas, vol.11 identifica una entrega numerada y hace referencia a una boda.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495182"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "73d3c6ac7e160ce5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

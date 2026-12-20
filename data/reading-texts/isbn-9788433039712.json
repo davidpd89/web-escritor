@@ -1,31 +1,45 @@
 {
   "id": "isbn-9788433039712",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro sobre liderazgo dentro del ámbito de la empresa, en 224 páginas. No encaja con quien busque ficción o un manual fiscal, porque el tema anunciado es el liderazgo.",
+      "texto": "El liderazgo empresarial es el asunto central de Este no es un libro de liderazgo (Liderazgo y empresa): 0, pese a la negación que aparece en su título. Emmanuel Gobillot firma una obra situada en el ámbito de la economía y la empresa, destinada por su temática a lectores interesados en la dirección y el liderazgo dentro de las organizaciones.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Este no es un libro de liderazgo (Liderazgo y empresa): 0, de Emmanuel Gobillot, consta solo en tapa blanda, en la edición de Desclée de Brouwer de 224 páginas. Es un volumen de empresa para leer con lápiz, doblar una esquina y llevarlo a una reunión sin el peso de una encuadernación rígida. No consta edición para móvil ni audio, así que la lectura queda ligada al ejemplar impreso.",
+      "texto": "Este no es un libro de liderazgo (Liderazgo y empresa): 0 tiene 224 páginas y se publica en tapa blanda. Desclée de Brouwer edita en castellano esta obra de Emmanuel Gobillot, fechada en octubre de 2025. El título incorpora la identificación Liderazgo y empresa y el número 0.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprender de lideres neurodivergentes (Liderazgo y empresa): 0 comparte con Este no es un libro de liderazgo (Liderazgo y empresa): 0 el interés por el liderazgo empresarial y la identificación Liderazgo y empresa. Nancy Doyle centra su título en el aprendizaje a partir de líderes neurodivergentes, mientras que Emmanuel Gobillot plantea una aproximación al liderazgo mediante una negación explícita en el título. Ambos anuncian enfoques diferentes sobre la misma materia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433039781"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "652922dadfde273d",
-  "origen": "meta-web"
+  "fuente_hash": "bb4b54bf75a9ac9e",
+  "origen": "copilot-web"
 }

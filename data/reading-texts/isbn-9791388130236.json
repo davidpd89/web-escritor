@@ -4,33 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Por que china esta ganando al resto del mundo plantea una comparación global desde el título, con Varios autores en LID Editorial. La editorial lo incluye en economía y sus 294 páginas en castellano desarrollan esa pregunta sobre china frente al resto del mundo.",
+      "texto": "China desde las reformas económicas de 1978 es el eje de Por que china esta ganando al resto del mundo. Quien sigue su crecimiento cercano al 10 % anual y su disputa por el liderazgo mundial encuentra ese análisis en 294 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Japón y Corea del Sur sirven de contraste por sus procesos de desarrollo, sin la dimensión de China. El enfoque revisa decisiones, políticas, evolución del modelo y consecuencias dentro y fuera de sus fronteras.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Por que china esta ganando al resto del mundo consta en LID Editorial con ISBN 9791388130236 y fecha 26 de enero de 2027. Se ofrece solo en tapa blanda, con 294 páginas en castellano sobre China desde las reformas de 1978.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "isbn13",
+        "sinopsis_editorial",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "294 páginas en tapa blanda forman Por que china esta ganando al resto del mundo en LID Editorial, en castellano y con fecha 2027-01-26. No figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El algoritmo es el mercado pone el algoritmo en el centro. Por que china esta ganando al resto del mundo compara a china con el resto del mundo, y Empoderar a las personas en las organizaciones se centra en las organizaciones.",
+      "texto": "El algoritmo es el mercado comparte firma de Varios autores, pero su título apunta al mercado y no a un país. Empoderar a las personas en las organizaciones se centra en organizaciones, frente al ascenso económico de China desde 1978 de este libro.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -41,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c579e5e821eb150",
+  "fuente_hash": "c36206e2845dab08",
   "origen": "meta-web"
 }

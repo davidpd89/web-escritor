@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791370116293",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien estudia derecho laboral y economía social y necesita un monográfico sobre sostenibilidad y empleo territorial. No encaja con quien busca novela o divulgación ligera, es un texto académico con trece autores.",
+      "texto": "Sostenibilidad social y territorial: oportunidades de empleo desde la economía social (monografico) aborda empleo y economía social desde la sostenibilidad. Firman Henar Álvarez Cuesta y otros doce autores, con un planteamiento colectivo de 450 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 450 páginas, pensado para consulta prolongada y trabajo con notas al margen. El formato físico facilita el estudio por capítulos y la referencia en biblioteca.",
+      "texto": "450 páginas en tapa blanda tiene Sostenibilidad social y territorial: oportunidades de empleo desde la economía social (monografico), publicado por Colex. Firman Henar Álvarez Cuesta, Susana Rodríguez Escanciano y Beatriz Agra Viforcos, entre otros autores. Su fecha es 2026-02-20 y no consta Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Criptoactivos, inteligencia artificial y sistema financiero europeo (monografico) comparte el carácter monográfico y colectivo, pero se ocupa de criptoactivos e inteligencia artificial. Crisis financieras, cambio social y derecho de sociedades acerca el cambio social, aunque desde las crisis financieras.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370115128",
+        "isbn-9791388366109"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bbfe4053f69d5a9",
+  "fuente_hash": "d1b27cdf494364ed",
   "origen": "meta-web"
 }

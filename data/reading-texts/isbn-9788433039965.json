@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788433039965",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos que trabajan o se forman en psicoterapia y drogodependencias, con una intervención basada en la libertad de la persona. No encaja con quien busca autoayuda general o una lectura narrativa, porque el planteamiento es técnico y aplicado a grupos abiertos.",
+      "texto": "José Miguel Martínez González se ocupa de grupos abiertos en drogodependencias y de la libertad de la persona. Es el número 301 de Biblioteca de Psicología, con una extensión de 368 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda de Desclée de Brouwer, en castellano, con 368 páginas y el número 301 de Biblioteca de Psicología en el título. Para un texto de José Miguel Martínez González sobre psicoterapia de grupos abiertos en drogodependencias, el papel facilita subrayar criterios de intervención y localizarlos durante la preparación de sesiones. Su extensión lo hace menos cómodo para llevar a diario que un manual breve, pero más práctico para consulta repetida en mesa de trabajo.",
+      "texto": "José Miguel Martínez González reúne 368 páginas en tapa blanda sobre grupos abiertos en drogodependencias. Desclée de Brouwer lo sitúa como 301 de Biblioteca de Psicología, con fecha 2026-03-25. El subtítulo Una intervención basada en la libertad de la persona identifica esta edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "autores"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Principios y estrategias DBT para el tratamiento multidisciplinar de los trastornos de la alimentación.: 300 (Biblioteca de Psicología) comparte colección y cercanía numérica, pero cambia drogodependencias por trastornos de la alimentación. La confianza en psicoterapia: 282 (Biblioteca de Psicología) pone el acento en la confianza, no en grupos abiertos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433032775",
+        "isbn-9788433039958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27474196d4147cd9",
+  "fuente_hash": "2e80a0410ec1a785",
   "origen": "meta-web"
 }

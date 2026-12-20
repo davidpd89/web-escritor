@@ -1,28 +1,54 @@
 {
   "id": "isbn-9788409919987",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores interesados en comprender sus finanzas personales sin recurrir a un manual económico convencional. Su planteamiento distingue entre la imagen externa de prosperidad y la riqueza, por lo que responde a intereses distintos de los de quien busca formación financiera especializada.",
+      "texto": "Finanzas personales es la materia que Ignacio Fernández-Sancho Rivas plantea para lectores reacios a los libros de finanzas, según el subtítulo. El contraste entre parecer rico y ser rico ordena sus 150 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Parecer rico frente a ser rico ordena unas finanzas personales dirigidas, según el subtítulo, a quien no quiere leer un libro de finanzas. Ignacio Fernández-Sancho Rivas desarrolla ese contraste en 150 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 150 páginas y permite abordar el contenido en sesiones de lectura relativamente breves. El papel facilita subrayar conceptos financieros y añadir observaciones relacionadas con la situación económica personal del lector.",
+      "texto": "Parecer rico vs. ser rico, de Ignacio Fernández-Sancho Rivas, consta solo en tapa blanda de Ignacio Fernández-sancho, con 150 páginas en castellano. No hay Kindle ni audiolibro registrados. Su planteamiento de finanzas personales para quien no quiere leer un libro de finanzas queda en ese volumen impreso.",
       "evidencias": [
         "titulo",
+        "autores",
+        "edicion",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Finanzas personales y educación financiera, de Ivo javier Checa Fernández, nombra directamente educación financiera, frente al contraste parecer-ser de Ignacio Fernández-Sancho Rivas. Invertir te renta: Guía para gente que no mueve su dinero (y sabe que debería) (IMPULSA), de Clarisa Sekulits Fernández, se centra en invertir.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370671525",
+        "isbn-9788411005326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c555eb0e960ca19",
-  "origen": "chatgpt-web"
+  "fuente_hash": "35321860e6a5a2fe",
+  "origen": "meta-web"
 }

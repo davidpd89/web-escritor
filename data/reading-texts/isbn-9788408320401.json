@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Noemí Muñiz se dirige a lectores de narrativa romántica ambientada en la época contemporánea. Sus 496 páginas responden a la búsqueda de una lectura romántica extensa, frente a quienes prefieren relatos sentimentales breves.",
+      "texto": "Noemí Muñiz escribe romance contemporáneo en Si tú supieras (Romántica Contemporánea), con 496 páginas en Esencia. Quien busca una novela romántica larga y actual tiene aquí esa extensión y esa etiqueta de colección. La fecha editorial es el 27 de mayo de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 496 páginas, mientras que Kindle permite leer la obra con un tamaño de letra ajustable desde dispositivos compatibles. El audiolibro proporciona una alternativa para escuchar la narración durante desplazamientos o mientras se realizan otras actividades.",
+      "texto": "Esencia reparte Si tú supieras (Romántica Contemporánea) entre tapa blanda, Kindle y Audiolibro. El volumen impreso de Noemí Muñiz suma 496 páginas. Tapa dura es la encuadernación que no figura entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contigo ni en el ascensor (Romántica Contemporánea) comparte la etiqueta Romántica Contemporánea con Si tú supieras (Romántica Contemporánea). Dime que me quede (Romántica Contemporánea) también la lleva, aunque su título formula una petición directa frente al condicional de Noemí Muñiz.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408322016",
+        "isbn-9788408318262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "14a774b274649451",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

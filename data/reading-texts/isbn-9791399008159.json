@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El auge del castigo como cuestión política es el eje de Políticas del castigo: Una anatomía del auge punitivo, de Alberto Cordero. Sus 234 páginas se orientan a lectores adultos interesados en el poder y las políticas punitivas, más que a quienes buscan una novela o una guía práctica de derecho penal.",
+      "texto": "El castigo y su auge punitivo son el eje de Alberto Cordero en Políticas del castigo: Una anatomía del auge punitivo. Levanta Fuego lo sitúa en poder y política, con 234 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 234 páginas de Políticas del castigo: Una anatomía del auge punitivo se presentan en tapa blanda, publicada por Levanta Fuego. Es una edición física que permite consultar y releer apartados sobre el auge punitivo sin depender de un dispositivo electrónico.",
+      "texto": "234 páginas componen la edición en tapa blanda de Levanta Fuego. No aparecen otros formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El nuevo cuerpo fascista, de Dagmar Herzog, comparte el análisis político, pero su título apunta al cuerpo fascista. Políticas del castigo: Una anatomía del auge punitivo se centra en el castigo y su auge.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399008180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d8ad588348c949d7",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

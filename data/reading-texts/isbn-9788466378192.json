@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee Ensayo de Adolfo Bioy Casares y busca 376 páginas de escritos breves de Penguin Bolsillo. No encaja con quien quiera solo ficción, porque la editorial lo incluye en guías y referencia, ensayo, filosofía.",
+      "texto": "La otra aventura y otros escritos (Contemporánea | Narrativa) reúne textos de Adolfo Bioy Casares dentro del ámbito del ensayo. El título identifica La otra aventura junto a otros escritos, por lo que anuncia una recopilación en lugar de una única obra con ese nombre. Su orientación corresponde a lectores adultos interesados en la escritura ensayística del autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda y Kindle, con 376 páginas. La tapa blanda sostiene la lectura fragmentaria; el Kindle ayuda a transportar el volumen y a localizar textos concretos.",
+      "texto": "La otra aventura y otros escritos (Contemporánea | Narrativa) ofrece tapa blanda y Kindle. La edición de Penguin Bolsillo tiene 376 páginas y se presenta como libro de bolsillo en castellano. Publicada en febrero de 2025, lleva el ISBN 9788466378192.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La invención de Morel; El gran Serafín (Letras Hispánicas) comparte con La otra aventura y otros escritos (Contemporánea | Narrativa) la reunión de textos identificados por separado dentro de un mismo título. Adolfo Bioy Casares firma ambos volúmenes, pero el primero anuncia dos obras concretas, mientras que el segundo identifica La otra aventura y añade otros escritos. La diferencia está en la composición anunciada de cada recopilación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466360272",
+        "isbn-9788437603391"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1198d87b64d2299f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

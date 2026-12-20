@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un oráculo titulado Dime que me amas. Oráculo, firmado por Sandytatoo.2.0, en un volumen de 120 páginas. Quien prefiera un ensayo argumentado o una novela con personajes encontrará una propuesta distinta, planteada como oráculo.",
+      "texto": "Dime que me amas. Oráculo, de Sandytatoo.2.0, se presenta expresamente como oráculo y no como novela ni ensayo sobre relaciones. Editorial Sirio lo incluye en arte y diseño, autoayuda y familia y crianza, una mezcla que ayuda a ubicar su uso antes de comprarlo. Sus 120 páginas marcan un volumen corto centrado en el amor que anuncia el título.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo hay tapa blanda de Editorial Sirio, así que la lectura es en papel y en castellano, sin llevarlo en el móvil ni escucharlo. Sus 120 páginas permiten abrir Dime que me amas. Oráculo por cualquier punto, dejarlo sobre la mesa y retomarlo en consultas breves sin cargar un volumen grueso. Para regalarlo, se entrega como objeto físico firmado por Sandytatoo.2.0, no como archivo vinculado a una cuenta.",
+      "texto": "Dime que me amas. Oráculo, de Sandytatoo.2.0, sale en Editorial Sirio en tapa blanda con 120 páginas en castellano. Lleva fecha editorial del 6 de abril de 2026 e ISBN 9791387974107, datos que identifican esta edición frente a otros oráculos del catálogo. No consta en Kindle ni en audiolibro, así que la única presentación disponible es ese impreso de 120 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vivir en gratitud, de Mar Alcalá, orienta su título hacia la gratitud como actitud. Dime que me amas. Oráculo, en cambio, se formula como oráculo y pone el amor en el centro de la consulta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781972541173"
       ]
     }
   ],

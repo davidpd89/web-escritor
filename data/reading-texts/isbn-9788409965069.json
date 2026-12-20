@@ -4,25 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio en una extensión contenida: El silencio de la sombra, de Meda Herrera, tiene 184 páginas. Quien busque ciencia ficción, fantasía o una novela muy larga no encontrará ese planteamiento en esta ficha.",
+      "texto": "Con 184 páginas y adscripción al misterio, El silencio de la sombra de Meda Herrera apunta a quienes buscan una intriga breve de publicación reciente, fechada el 17 de diciembre de 2026. Su extensión contenida facilita una lectura seguida sin el peso de un volumen extenso.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, adecuada para una lectura seguida y para transportarla sin mucho peso. Sus 184 páginas hacen que resulte más práctica para trayectos que un volumen extenso.",
+      "texto": "Autor Independiente publica El silencio de la sombra en tapa blanda, con 184 páginas en castellano y código ISBN 9788409965069. No figuran alternativas en tapa dura, Kindle ni audiolibro en el catálogo actual.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "45f83d6ce559ddf3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

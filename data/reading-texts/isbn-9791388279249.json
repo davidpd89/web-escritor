@@ -1,34 +1,45 @@
 {
   "id": "isbn-9791388279249",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca resolver un crimen con lógica y deducción en formato de investigación participativa, no una novela al uso. Si tú no lo hiciste, ¿quién mató a Cristina?: Una investigación nupcial de lógica y deducción (Voces de hoy), de Tranjis Games, plantea ese tipo de reto, alejado de la narrativa lineal.",
+      "texto": "Tranjis Games plantea una investigación nupcial de lógica y deducción en torno a Cristina, dentro de Voces de hoy. Es un libro para resolver en 304 páginas, con la boda como marco del enigma y no como simple fondo romántico. Temas de Hoy lo publica en castellano el 2026-09-30.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Si tú no lo hiciste, ¿quién mató a Cristina?: Una investigación nupcial de lógica y deducción (Voces de hoy), de Tranjis Games, solo figura en Tapa blanda en esta ficha, con 304 páginas en edición de Temas de Hoy en castellano. La Tapa blanda permite tener el material a mano para subrayar pistas y resolver en grupo, y por su encuadernación resiste el uso repetido propio de ocio y tiempo libre.",
+      "texto": "304 páginas tiene Temas de Hoy en tapa blanda para Si tú no lo hiciste, ¿quién mató a Cristina?, en Voces de hoy. Al tratarse de una investigación de lógica y deducción de Tranjis Games, el formato impreso es el único recogido en castellano. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma",
-        "categorias",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Murdle: Muchos más crímenes por resolver: 100 acertijos nuevos para agudizar tu lógica y desenmascarar al asesino (Voces de hoy) comparte colección y deducción, con 100 acertijos anunciados. Si tú no lo hiciste, ¿quién mató a Cristina? concentra el caso en Cristina y en el contexto nupcial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387869953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79f3da0a0c82cd1d",
+  "fuente_hash": "0d90b9a2537ce781",
   "origen": "meta-web"
 }

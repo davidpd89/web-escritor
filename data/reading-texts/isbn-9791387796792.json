@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791387796792",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Economía y empresa que trabajan la dirección con la metáfora del golf del tee al green. No encaja con quien busque un manual técnico de swing, porque la editorial lo incluye en economía.",
+      "texto": "Del Tee Al Green marca el recorrido que Sisu Lagares Gamero traslada a dirigir en Mira La Bola! - Dirigir Del Tee Al Green. La clasificación en Economía y empresa sitúa esa metáfora en el terreno de la dirección.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 132 páginas de lectura breve para llevar a reuniones o al campo de prácticas. El volumen de Profit Editorial resulta manejable para consultas rápidas entre capítulos.",
+      "texto": "132 páginas en tapa blanda son la única presentación de Mira La Bola! - Dirigir Del Tee Al Green en Profit Editorial. El recorrido Del Tee Al Green de Sisu Lagares Gamero no figura en Kindle ni audiolibro dentro de los formatos recogidos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dirigir agentes de IA: Cómo delegar trabajo real, medir resultados y no perder el control, de Jesús Gil Ruiz, centra la dirección en agentes de IA, frente al Tee y el Green del título de Sisu Lagares Gamero. Empresarios Que Cambiaron Las Reglas Del Juego: 20 casos de éxito, de Francesc Casanovas Garcia, se organiza en 20 casos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409965458",
+        "isbn-9791387796778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96ac5985c58d0d06",
+  "fuente_hash": "0a2bb65fda434577",
   "origen": "meta-web"
 }

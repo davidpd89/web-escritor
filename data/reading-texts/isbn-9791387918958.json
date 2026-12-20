@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de manga yuri y romance que buscan el inicio de una serie corta, ya que el título lo identifica como el n.º 01/02. Tiene 296 páginas, más extensión que un tomo breve. Quien no lea cómic o prefiera novela en prosa quedará fuera de este formato.",
+      "texto": "Shouichi Taguchi abre Escápate conmigo nº 01/02: 1 (Manga Yuri), el título lo identifica como el n.º 01/02. Quien empieza este manga Yuri juvenil de Planeta Cómic tiene aquí la primera parte, de 296 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Planeta Cómic en castellano. Sus 296 páginas forman un tomo con peso para leer en casa o llevar en la mochila, y permite guardar la serie completa de dos números en papel.",
+      "texto": "Planeta Cómic publica Escápate conmigo nº 01/02: 1 (Manga Yuri) en tapa blanda. Son 296 páginas y no consta otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escápate conmigo nº 02/02: 2 (Manga Yuri), de Shouichi Taguchi, es la segunda parte frente a Escápate conmigo nº 01/02: 1 (Manga Yuri). Comparten autor y Manga Yuri; cambia el orden de lectura, 02/02 después de 01/02.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388100406"
       ]
     }
   ],

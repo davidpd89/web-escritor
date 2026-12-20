@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sorolla y la crítica de su tiempo: 1 (Serie Fuentes) se dirige a lectores adultos interesados en el estudio del arte y su recepción crítica. La obra de Consuelo Luca de Tena tiene 424 páginas y se clasifica como ensayo sobre arte, por lo que responde a un interés documental más que a la búsqueda de una novela o un manual de dibujo.",
+      "texto": "Sorolla y la crítica de su tiempo interesa a quien busca cómo se leyó su obra en su época, dentro de Serie Fuentes. Consuelo Luca de Tena firma el volumen identificado con el número 1.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sorolla y la crítica de su tiempo: 1 (Serie Fuentes) se presenta en tapa dura, con 424 páginas en castellano. La encuadernación rígida resulta apropiada para conservar un volumen de consulta sobre arte y volver a sus páginas, mientras que su extensión requiere más espacio que una edición breve de bolsillo.",
+      "texto": "Sorolla y la crítica de su tiempo llega en 424 páginas en tapa dura de Editorial Palacios y Museos, dentro de Serie Fuentes. No consta tapa blanda ni Kindle para este volumen 1 de Consuelo Luca de Tena.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Museología: Una mirada a la historia de los museos: 118, de Adalgisa Lugli, mira a los museos y su historia. Consuelo Luca de Tena se concentra en Sorolla y en la crítica de su tiempo, un foco de autor y recepción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387592707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "33d9aa8990da68a7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

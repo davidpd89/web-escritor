@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "366 latidos: 366 poemas para amarte ayer, hoy y siempre es para quien quiere en castellano un poemario diario de Gustavo Hernandez para leer a lo largo del año. No es narrativa ni ensayo, así que quien busque trama o argumentación sostenida no encaja con esta propuesta.",
+      "texto": "Trescientos sesenta y seis poemas amorosos estructuran 366 latidos: 366 poemas para amarte ayer, hoy y siempre, obra de Gustavo Hernandez. Encaja con quien busque poesía en español de tono afectivo y lectura continuada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 412 páginas permiten abrir el libro por cualquier fecha y marcar poemas con notas. Esa edición de Gustavo Hernández en tapa blanda sostiene bien la relectura fragmentada y el regalo.",
+      "texto": "Cuatrocientas doce páginas en tapa blanda conforman la edición de 366 latidos: 366 poemas para amarte ayer, hoy y siempre. Gustavo Hernández figura como editorial de este ejemplar publicado el 2026-11-15 sin versión electrónica en la ficha.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprendiendo a respirar: Un refugio en forma de poemas, de Thais Hernández Pumarega comparte con 366 latidos: 366 poemas para amarte ayer, hoy y siempre la apuesta por el verso como espacio íntimo. Sus límites cambian con la extensión de 412 páginas y el planteamiento diario de Gustavo Hernandez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409953974"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2eb80258769b28c9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

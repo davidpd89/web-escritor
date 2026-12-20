@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Poesía que buscan una reunida amplia; Hábito. Poesía reunida (1995-2025), de Maurizio Medo, recoge obra de 1995 a 2025 en 558 páginas. No encaja con quien espera novela romántica o manual, porque su género y estructura son de poemario recopilatorio.",
+      "texto": "La poesía de Maurizio Medo reunida entre 1995 y 2025 constituye el contenido de Hábito. Poesía reunida (1995-2025). Su planteamiento corresponde a una recopilación de obra poética de distintas fechas, con un recorrido temporal amplio dentro de la producción del autor.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 558 páginas de Hábito. Poesía reunida (1995-2025) pesan como volumen de consulta y relectura por etapas. Al estar solo en ese formato, no hay opción Kindle para llevarlo entero en el móvil ni audiolibro para escucha.",
+      "texto": "Hábito. Poesía reunida (1995-2025) cuenta con una edición de 558 páginas en tapa blanda. Editorial Dilema publica este volumen en castellano, con fecha editorial del 20 de noviembre de 2026; la extensión corresponde a una recopilación poética que abarca el periodo indicado en el título.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La hermosa nada. Poesía reunida (1994-2026) comparte con Hábito. Poesía reunida (1995-2025) la estructura de recopilación poética extendida a lo largo de varias décadas. Rosa Lentini reúne obra correspondiente a 1994-2026, mientras Maurizio Medo delimita su volumen al periodo 1995-2025. La diferencia comprobable está en la autoría y en los años que abarca cada recopilación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498277593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fde10cb1ec7f7f86",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,33 +1,35 @@
 {
   "id": "isbn-9788418308406",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en las inversiones desde una perspectiva consciente y en la reflexión sobre sus decisiones económicas. El enfoque temático resulta más específico que el de una lectura general sobre finanzas y se aleja de los asuntos propios de la gestión empresarial o la transformación digital.",
+      "texto": "Elizabeth Wakefield titula Inversiones conscientes su libro de economía publicado por Empresa Activa. Sus 288 páginas se centran en invertir, a diferencia de una gestión general del dinero.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 288 páginas en castellano y permite trabajar sobre el ejemplar físico mediante subrayados, anotaciones y separadores. Kindle facilita la consulta de conceptos económicos mediante búsquedas de texto, marcadores digitales y ajustes de tipografía, sin necesidad de transportar el volumen impreso.",
+      "texto": "Empresa Activa ofrece Inversiones conscientes en tapa blanda, Kindle y audiolibro. El volumen impreso de Elizabeth Wakefield tiene 288 páginas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Finanzas conscientes comparte autora y ámbito económico con Inversiones conscientes. Ambos títulos plantean una aproximación consciente a las cuestiones financieras, aunque el primero presenta un asunto más amplio y el segundo delimita su interés a las inversiones. La diferencia temática permite distinguir entre una lectura general sobre finanzas y otra centrada en invertir.",
+      "texto": "Finanzas conscientes, de Elizabeth Wakefield, comparte autora y el adjetivo conscientes con Inversiones conscientes. La diferencia que marcan los títulos es el ámbito: finanzas en general frente a inversiones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53324b1bef167127",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5cd0ec4b6fc8cec3",
+  "origen": "meta-web"
 }

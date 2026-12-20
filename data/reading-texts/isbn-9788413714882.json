@@ -4,23 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan cómic y novela gráfica en castellano de Miguel B. Nuñez, lectura breve de 64 páginas con la marca MAMUT 9+ en el título. No encaja si busca narrativa contemporánea extensa o derecho, porque la edición se incluye en cómic y novela gráfica dentro de infantil y juvenil.",
+      "texto": "Sam protagoniza La noche de los fiambres vivientes dentro de MAMUT 9+. Miguel B. Nuñez firma este cómic de Bang Ediciones, catalogado también en fantasía. Son 64 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "categorias",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sam la gigante: La noche de los fiambres vivientes (MAMUT 9+) solo consta en tapa blanda, con 64 páginas que facilitan la lectura de una sentada. Ese formato de Bang Ediciones sostiene bien las viñetas y el paso de página.",
+      "texto": "Bang Ediciones lo deja en tapa blanda, sin Kindle ni audiolibro. La referencia de Sam la gigante suma 64 páginas y lleva ISBN 9788413714882. Su fecha editorial registrada es 2026-11-23.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "isbn13",
+        "fecha_publicacion"
       ]
     }
   ],

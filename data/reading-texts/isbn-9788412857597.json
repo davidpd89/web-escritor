@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Aventuras e Infantil y juvenil que siguen sagas por entregas y quieren viajes con tormentas y rescates de animales. A, B, C Y La Sra.smith En Tierra De Vikingos: 11 (MiniMini), de Núria Parera Ciuró, es la segunda parte y lleva a los protagonistas por el Mar del Norte hasta la isla de Unst en busca de la hermana de la Sra. Smith; quien no haya leído la primera parte o no busque humor vikingo puede perderse.",
+      "texto": "Aventuras por el mar del Norte hasta la isla de Unst sitúan este libro en la lectura infantil con rescates de animales, tormentas y sorpresas vikingas. En la serie MiniMini figura como 11 y continúa A,B,C y la Sra. Smith tras la hermana de la Sra. Smith. Núria Parera Ciuró reúne aquí una trama directa para quienes siguen ese relato",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda con 160 páginas, un tamaño manejable para llevar al colegio y para lectura por capítulos. Al ser tapa blanda, pesa poco y se abre bien para lectores que empiezan series largas; no hay edición en tapa dura, Kindle o audiolibro en los formatos disponibles.",
+      "texto": "Babulinka Libros publica A, B, C Y La Sra.smith En Tierra De Vikingos: 11 (MiniMini) en una edición de tapa blanda de 160 páginas en castellano. Es el único formato que figura en el catálogo para esta entrega, con fecha de publicación editorial del 2026-11-23.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Superpatata 11 - El secuestro de Papá Noel, A, B, C Y La Sra.smith En Tierra De Vikingos: 11 (MiniMini) gira en torno a un viaje marítimo y rescates de animales en lugar de superhéroes con piel de patata. Con Más allá del viento del norte (edición limitada en tapa dura con cantos pintados) comparte el imaginario de vientos y travesías, aunque aquella se ancla en el Londres victoriano y esta lleva su acción hasta la isla de Unst.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387592370",
+        "isbn-9788448874940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "78b71a07f5ff5ba6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

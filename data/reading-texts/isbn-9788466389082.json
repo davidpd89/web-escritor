@@ -4,38 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el bienestar desde la relación entre la salud y el entorno natural. Su planteamiento es más amplio que el de un recetario o un programa de ejercicio centrado exclusivamente en la condición física.",
+      "texto": "Supervivir, de Carlos Stro y Ricardo Stro, se dirige a quien relaciona salud con volver al origen. Reconecta con la naturaleza y aleja la enfermedad precisa el tipo de cambio que plantea el subtítulo. No se presenta como dieta cerrada ni como tratado clínico, sino desde esa reconexión con la naturaleza.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Debolsillo publica esta edición limitada en formato de bolsillo y en castellano. Con 296 páginas y encuadernación en tapa blanda, constituye una presentación compacta de la obra de Carlos Stro y Ricardo Stro.",
+      "texto": "Edición limitada dentro de Campaña | Ahora por menos identifica esta salida de Supervivir en Debolsillo. Consta como libro de bolsillo y su fecha editorial es 2026-02-05. Carlos Stro y Ricardo Stro firman esta versión marcada por la campaña en el propio título.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion",
+        "fecha_publicacion",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite transportar sus 296 páginas con facilidad. El tamaño de bolsillo resulta práctico para alternar la lectura fuera de casa con sesiones de consulta y anotación sobre cuestiones relacionadas con el bienestar.",
+      "texto": "296 páginas en tapa blanda, presentadas por Debolsillo como libro de bolsillo, forman la única opción recogida. Corresponden a la edición limitada de Campaña | Ahora por menos, fechada el 2026-02-05. La lista de formatos no incluye Kindle ni audiolibro para Carlos Stro y Ricardo Stro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "edicion",
-        "categorias"
+        "titulo",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Quema tu dieta (edición especial limitada Verano): Pierde grasa y mejora tu rendimiento con rigor y ciencia (Campaña | Ahora por menos), de Ismael Galancho, comparte campaña. Supervivir pone el acento en naturaleza y enfermedad, no en perder grasa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466391573"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "63add6716a410b06",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

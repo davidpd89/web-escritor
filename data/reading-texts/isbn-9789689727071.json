@@ -1,13 +1,13 @@
 {
   "id": "isbn-9789689727071",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes que cursen histología y necesiten un manual de referencia como Histologia basica 14ª ED de JUNQUEIRA. No encaja con quien busque ensayo o narrativa, porque es un texto de ciencia de 606 páginas incluido en manuales por Panamericana.",
+      "texto": "JUNQUEIRA firma Histologia basica en su 14ª ED, un manual de formación de 606 páginas publicado por Panamericana. La cifra de edición y la extensión lo sitúan como texto de estudio continuado, no como introducción breve a la histologia.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
         "editorial"
@@ -15,17 +15,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, formato habitual para un manual de 606 páginas que se consulta con láminas y microscopía. Al ser de Panamericana y en tapa blanda, está pensado para estudio prolongado y para tener a mano en laboratorio o biblioteca.",
+      "texto": "Histologia basica llega en su 14ª ED como un tomo de 606 páginas en tapa blanda, publicado por Panamericana en castellano el 1 de noviembre de 2026. El ISBN 9789689727071 identifica esa presentación de JUNQUEIRA, clasificada en manuales y formación, sin alternativa en Kindle ni en audiolibro para estudiarla fuera del papel.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "sinopsis_editorial",
+        "isbn13",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fisiologia humana 9ª ED también lleva número de edición, 9ª ED, pero su materia es la fisiologia humana frente a la histologia de Histologia basica 14ª ED. Álgebra Elemental, de Ernesto Sixto Calero Llavona, cambia a álgebra, lejos del manual de JUNQUEIRA.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411065849",
+        "isbn-9781617254307"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ee37b42dc7b952f",
+  "fuente_hash": "91863580225542ce",
   "origen": "meta-web"
 }

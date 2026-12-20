@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788412635492",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un manual de Economía y empresa sobre rentabilidad y excelencia operacional como Mejorando la rentabilidad a través de la excelencia operacional de Luis Amendola; no encaja con quien espera novela, poesía o relato sin enfoque operativo.",
+      "texto": "Luis Amendola orienta Mejorando la rentabilidad a través de la excelencia operacional hacia la gestión de resultados mediante procesos operativos. Publicado por PMM Institute For Learning con 274 páginas, encaja con profesionales de economía y empresa que buscan un manual aplicado. La ficha vincula el título con manuales y formación más que con divulgación general.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda y sus 274 páginas lo hacen manejable para subrayar, llevar a reuniones y consultar en mesa de trabajo; ese mismo formato sirve para regalo y para uso continuado fuera de casa.",
+      "texto": "Tapa blanda es el único formato catalogado para esta edición de 274 páginas de PMM Institute For Learning en castellano. El registro ISBN 9788412635492 no recoge edición electrónica ni en audio. Sirve para quien busca el volumen impreso en rústica de referencia.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08 coincide en el enfoque sobre rentabilidad, aunque Mejorando la rentabilidad a través de la excelencia operacional no acota su alcance a la hostelería. Frente a Números claros, farmacia rentable: Rentabilidad, stock y ventas para decidir con datos, no por intuición., el texto de Luis Amendola prioriza la excelencia operacional frente al caso sectorial de farmacia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586446",
+        "isbn-9788409966844"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "722b4a38b289a5a5",
-  "origen": "meta-web"
+  "fuente_hash": "c5a7e49a0014014a",
+  "origen": "gemini-web"
 }

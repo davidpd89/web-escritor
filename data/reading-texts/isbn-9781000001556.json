@@ -4,30 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Revista salvaje 31 es el número 31 de la revista, incluido en ciencia y firmado por Varios autores. Revista Salvaje es a la vez el nombre de la publicación y de la editorial. Su lector sigue la revista por entregas numeradas.",
+      "texto": "Revista salvaje 31 se presenta como una publicación periódica de carácter ensayístico vinculada editorialmente a la ciencia. Su identificación mediante el número 31 permite distinguir esta entrega de otros números de Revista Salvaje, con una autoría colectiva indicada como Varios autores.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
         "autores",
-        "editorial"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "120 páginas tiene la tapa blanda en castellano de Revista Salvaje, fechada el 2026-11-26. Revista salvaje 31 consta únicamente en esa presentación. Su referencia numérica es 9781000001556.",
+      "texto": "Revista Salvaje publica Revista salvaje 31 en tapa blanda, con 120 páginas en castellano. La entrega está atribuida a Varios autores y tiene fecha de publicación 2026-11-26. Se trata de la edición impresa correspondiente al número 31 de la revista.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion",
         "titulo",
-        "isbn13"
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Revista de occidente 537: La locura del arte permite comparar Revista salvaje 31 con otra publicación colectiva organizada en entregas numeradas. La primera identifica el arte y la locura como asunto de su entrega, mientras que Revista salvaje 31 se vincula editorialmente a la ciencia y al ensayo. Ambas están atribuidas a Varios autores, pero anuncian enfoques temáticos diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409821914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "14268d8c83ecd736",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

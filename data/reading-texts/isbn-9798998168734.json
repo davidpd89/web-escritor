@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores que buscan libro en castellano de 42 páginas sobre la Navidad con protagonista infantil. Russell y Su Primera Navidad, de Javier Mayol, encaja con público infantil; no encaja con quien busca novela extensa o texto para adultos.",
+      "texto": "Russell protagoniza Russell y Su Primera Navidad, de Javier Mayol, un título infantil en castellano. La primera Navidad de Russell es el eje que anuncia el título, y sus 42 páginas lo dejan en lectura breve. Lo publica Phoenixfire Inc.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "idioma",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda. Con 42 páginas de Phoenixfire Inc. se sostiene abierto para lectura compartida y cabe en mano pequeña.",
+      "texto": "Phoenixfire Inc. edita Russell y Su Primera Navidad únicamente en tapa blanda. Son 42 páginas en castellano, una extensión breve para un cuento infantil navideño de Javier Mayol. No consta tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Navidad del bosque (Libro de adviento), de Claire Renaud, comparte Navidad como eje con Russell y Su Primera Navidad. Se diferencia porque se presenta como Libro de adviento y sitúa la Navidad en el bosque.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410555501"
       ]
     }
   ],

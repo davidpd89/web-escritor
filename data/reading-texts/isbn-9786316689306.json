@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo interesados en la intimidad de un oficio, en un volumen breve de Liliana Heker. No encaja con quien busque novela extensa, porque suma 90 páginas y se clasifica como ensayo.",
+      "texto": "Liliana Heker centra Intimidad de un oficio en el oficio que nombra el título, dentro de Ensayo. Ediciones Godot lo publica en castellano con 90 páginas, por lo que la decisión es un ensayo breve y no un volumen extenso.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Intimidad de un oficio, de Liliana Heker, está en tapa blanda y en Kindle en Ediciones Godot, con solo 90 páginas. En papel es un libro corto para leer de una sentada, anotar al margen y dejarlo junto a otros títulos breves sin que ocupe mucho. En Kindle queda en el móvil para retomarlo en trayectos y terminarlo fuera de casa, a cambio de no tener el ejemplar físico para subrayar a mano.",
+      "texto": "Intimidad de un oficio, de Liliana Heker, consta en Ediciones Godot en Tapa blanda y Kindle. La edición impresa tiene 90 páginas en castellano y fecha 2025-10-08; Kindle queda como alternativa digital a ese mismo título.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antídotos contra la ansiedad, de Federico Lorenz, pone la ansiedad en primer plano desde el título. Intimidad de un oficio, de Liliana Heker, cambia ese foco por la intimidad de un oficio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786316689054"
       ]
     }
   ],

@@ -1,43 +1,49 @@
 {
   "id": "isbn-9791388476358",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este Obra musical flor de espino: Vol. XI + los crooner XI de Flor de Espino encaja con quien sigue la colección de Arte y diseño volumen a volumen. No es punto de entrada si el lector busca una introducción general ajena a la serie de crooners.",
+      "texto": "El título Obra musical flor de espino: Vol. XI + los crooner XI identifica esta entrega de Flor de Espino como el volumen XI de su obra musical. La numeración permite distinguirla de los volúmenes anteriores de la misma autora, aunque por sí sola no establece un orden obligatorio de lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es Tapa blanda. Con 97 páginas, se hojea con facilidad y ocupa poco en la estantería junto a los demás.",
+      "texto": "El volumen XI de la obra musical de Flor de Espino tiene 97 páginas y se publica en tapa blanda. El Séptimo Cielo edita esta entrega en castellano, con el ISBN 9791388476358 y fecha de publicación 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Obra musical flor de espino: Vol. I + los crooners I, del mismo Flor de Espino, comparte colección y foco en crooners, cambiando solo el número de volumen. Con Obra musical flor de espino: Vol. II - los crooners II la continuidad es idéntica, con otro tramo de la serie.",
+      "texto": "Obra musical flor de espino: Vol. IX + los crooners IX pertenece a la misma serie musical de Flor de Espino y comparte la referencia a los crooners. La diferencia identificable está en la numeración: aquel título corresponde al volumen IX, mientras que Obra musical flor de espino: Vol. XI + los crooner XI se identifica como el XI.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388200922",
         "isbn-9791388200939",
         "isbn-9791388200946",
-        "isbn-9791388200953"
+        "isbn-9791388200953",
+        "isbn-9791388476334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3dea3ff7b4982c1e",
-  "origen": "meta-web"
+  "fuente_hash": "84d2419b9a856fa3",
+  "origen": "copilot-web"
 }

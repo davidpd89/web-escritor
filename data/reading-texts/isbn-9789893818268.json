@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano de María Isabel Teruel Tomás. No encaja con quien evita las novelas centradas en un diario personal y quiere otro tipo de historia.",
+      "texto": "El diario de gloria, de María Isabel Teruel Tomás, plantea desde su título una referencia al diario como forma de escritura. La obra pertenece a la narrativa contemporánea y presenta esa referencia personal como elemento de identificación, aunque el título por sí solo no determina la estructura completa del relato.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El diario de gloria ofrece 248 páginas para lectura seguida y para anotar. En Kindle permite llevar ese mismo texto en el móvil sin añadir peso.",
+      "texto": "El diario de gloria puede elegirse en tapa blanda o Kindle. La edición impresa de Chiado Editorial tiene 248 páginas y está publicada en castellano; ambos formatos corresponden a la obra de María Isabel Teruel Tomás.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Peregrinación De Bayoan: Diario..., de Eugenio María de Hostos, comparte con El diario de gloria, de María Isabel Teruel Tomás, la referencia explícita al diario. La primera incorpora además la peregrinación a su título, mientras la segunda concentra esa identificación en gloria, sin anunciar un desplazamiento como eje del relato.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021214720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "217a436943583965",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

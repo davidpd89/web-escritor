@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Misterios en Navidad (Elemental, querido Guauson), de Eva Grynszpan, encaja con lectores de infantil que quieren un misterio navideño de 16 páginas para leer acompañado. No encaja con quien busca una novela larga de Misterio y thriller para lectura autónoma extensa.",
+      "texto": "Eva Grynszpan combina misterio y ambientación navideña en Misterios en Navidad (Elemental, querido Guauson), un título infantil de 16 páginas. La ficha lo vincula a misterio y thriller en clave breve y accesible.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 16 páginas de Misterios en Navidad (Elemental, querido Guauson) resisten el uso repetido y se abren planas para lectura compartida. Al ser edición de Ediciones SM en tapa dura, funciona bien como regalo y para llevar en la mochila sin que se doble.",
+      "texto": "Únicamente en tapa dura aparece Misterios en Navidad (Elemental, querido Guauson) en la edición de Ediciones SM. Tiene 16 páginas, ISBN 9788410557918 y fecha de publicación 2026-10-15.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Among Us. Elige tu aventura 4: Expedición polar (Libros basados en juegos), de Eva Grynszpan, repite autora pero cambia el anclaje lúdico por un caso navideño de 16 páginas. Respecto a Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado, Bárbara Montes, se aleja del serial de intriga largo por su brevedad.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408310662",
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1b292ba45174c854",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y aventuras que quieran una historia en castellano vinculada a viajes; Cruzando fronteras, de Ricardo Valenzuela, tiene 300 páginas. No encaja con quien busque ensayo académico o guía de viaje práctica.",
+      "texto": "Ricardo Valenzuela titula su obra Cruzando fronteras, una formulación centrada en el desplazamiento. Quien busque una narración de viajes de 300 páginas encontrará aquí esa propuesta en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en Tapa blanda de Cruzando fronteras, de Ricardo Valenzuela, con 300 páginas, funciona para lectura seguida y para prestar. Solo figura Tapa blanda, sin versión en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Cruzando fronteras se adquiere en tapa blanda, en la edición de Letrame Grupo Editorial firmada por Ricardo Valenzuela. Son 300 páginas en castellano, clasificadas en viajes, con publicación editorial en diciembre de 2026. La opción recogida es, por tanto, el ejemplar impreso en tapa blanda. Su extensión lo sitúa como novela de recorrido amplio frente a un relato breve.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "edicion",
         "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sonó un violín en París (Novela) comparte la filiación de novela con trasfondo histórico, aunque desde un escenario urbano europeo. Corto Maltés. Las Etiópicas. Color pertenece al ámbito de aventuras y viajes dibujados, con estructura de cómic, frente a Cruzando fronteras, que se presenta como novela en tapa blanda.",
+      "texto": "Sonó un violín en París (Novela) sitúa su referencia en París, mientras Cruzando fronteras plantea el cruce como idea central. Endurance. La prisión blanca: El legendario viaje de Shackleton al Polo Sur (Contemporánea) concreta destino y protagonista en su título, un anclaje que no aparece en el de Ricardo Valenzuela.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467080124",
-        "isbn-9788467943221"
+        "isbn-9788411003261"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "387dd407cef0e3d9",
+  "fuente_hash": "c70c1013884e32bb",
   "origen": "meta-web"
 }

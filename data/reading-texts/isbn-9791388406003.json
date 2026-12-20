@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791388406003",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien enseña, comunica o divulga y quiere incorporar el humor como herramienta, que es el eje de Riendo aprende la gente: Una guía para enseñar, comunicar y divulgar con humor de Carles Caño. No encaja con quien busca ficción o un manual ajeno a la comunicación, pues la obra se encuadra en Manuales y formación.",
+      "texto": "Enseñar, comunicar y divulgar con humor es el trabajo que Carles Caño pone en el subtítulo de Riendo aprende la gente. Quien prepara clases, charlas o divulgación encuentra aquí una guía centrada en ese recurso, no en una materia concreta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 274 páginas de Riendo aprende la gente: Una guía para enseñar, comunicar y divulgar con humor permiten subrayar y llevar el ejemplar a clase. En Kindle, el mismo contenido de Carles Caño queda disponible en el móvil para consulta rápida.",
+      "texto": "Riendo aprende la gente, de Carles Caño, tiene 274 páginas en tapa blanda en Plataforma Editorial, en castellano. También consta en Kindle para leer la guía sobre enseñar, comunicar y divulgar con humor en pantalla. Tapa dura y audiolibro no figuran entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "autores"
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Competencia digital docente: guía práctica para enseñar en la era digital. también se plantea como guía para enseñar, aunque su eje es lo digital y no el humor. Aprende a escribir: Métodos, disciplinas y talentos de los grandes autores contemporáneos (Lengua y Comunicación) se desplaza hacia la escritura.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410214484",
+        "isbn-9791388608032"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4410ea7d4227c0b9",
+  "fuente_hash": "92b9e58f799200ca",
   "origen": "meta-web"
 }

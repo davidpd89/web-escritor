@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de arte y diseño que buscan cuentos vinculados a música, como propone El que canta su miedo espanta: Cuentos musicales: 3 de Jesús Sáez Martín. No encaja con quien espera novela larga, porque consta de 100 páginas y la editorial lo incluye en arte y diseño.",
+      "texto": "Cuentos musicales es el marco de El que canta su miedo espanta, de Jesús Sáez Martín, y el título lo identifica como el n.º 3. Quien busca cuentos infantiles con música y miedo tiene ambos elementos en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda, con 100 páginas en edición de Procompal Publicaciones. Esa encuadernación permite manejar el libro mientras se sigue la música y guardarlo junto a partituras.",
+      "texto": "El que canta su miedo espanta: Cuentos musicales: 3, de Jesús Sáez Martín, sale en tapa blanda de Procompal Publicaciones con 100 páginas. Los formatos disponibles se limitan a esa tapa blanda, sin Kindle ni audiolibro en la ficha. El ISBN 9788498816778 identifica esta edición en castellano, identificada en el título como el n.º 3 de Cuentos musicales.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cine de terror contado a los niños (Imágenes), de Manuel Mañero Domínguez, también acerca el miedo a un público infantil. Jesús Sáez Martín lo hace con cuentos musicales; Manuel Mañero Domínguez, desde el cine de terror.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415448723"
       ]
     }
   ],

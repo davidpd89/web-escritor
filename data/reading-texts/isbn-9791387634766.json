@@ -1,32 +1,43 @@
 {
   "id": "isbn-9791387634766",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de arte y diseño que buscan en castellano un volumen de 192 páginas en tapa blanda sobre arquitecturas y genealogías y manuales y formación encaja Tag. Temas. Arquitecturas. Genealogías. Vol.02 y no encaja con quien espera ficción o guía de obra paso a paso",
+      "texto": "Temas, arquitecturas y genealogías articulan el Vol.02 de Begoña de Abajo y Arantza Ozaeta Cortázar. Quien lee sobre arquitectura desde sus temas y linajes, y sigue esta serie, encuentra aquí su segunda entrega.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 192 páginas en castellano y edición en tapa blanda de 2026-11-23 pensada para mesa y estudio se presenta Tag. Temas. Arquitecturas. Genealogías. Vol.02 y permite subrayar y transportar sin ser un tomo pesado",
+      "texto": "Tag. Temas. Arquitecturas. Genealogías. Vol.02 tiene 192 páginas en tapa blanda en Ediciones Asimetricas,s.l, fechado el 23 de noviembre de 2026. Begoña de Abajo y Arantza Ozaeta Cortázar firman esa edición, ISBN 9791387634766, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "formato_edicion",
-        "fecha_publicacion"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juegos de construcción (Arquitectura), de Begoña de Abajo, comparte autora y terreno arquitectónico. Tag. Temas. Arquitecturas. Genealogías. Vol.02 lo firman también Arantza Ozaeta Cortázar y se organiza por temas y genealogías.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387634742"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38deff7b98a47a62",
+  "fuente_hash": "d657678a3fd3af60",
   "origen": "meta-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en religión y espiritualidad y en biografías y memorias, que buscan un testimonio en castellano. El susurro de una brisa suave (TRAYECTOS), de Arnau Guasch, no encaja con quien quiere ficción fantástica o manual práctico, porque se mueve en el terreno espiritual.",
+      "texto": "El susurro de una brisa suave (TRAYECTOS), de Arnau Guasch, se dirige a quienes buscan lecturas de religión y espiritualidad con un componente biográfico o testimonial. Con 276 páginas en el sello Albada, encaja mejor con quien lee recorridos reflexivos que con quien busca ficción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, edición de Albada, con 276 páginas que permiten subrayar y releer. Al aparecer solo tapa blanda entre los formatos disponibles, no hay versión Kindle ni audiolibro en esta ficha.",
+      "texto": "Tapa blanda · Albada presenta El susurro de una brisa suave (TRAYECTOS) en 276 páginas fechadas el 2026-10-30. No constan ediciones en tapa dura, Kindle ni audiolibro dentro de este catálogo.",
       "evidencias": [
+        "formatos_disponibles",
+        "edicion",
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección), de Emilia Robles acompaña el mismo terreno espiritual y biográfico que El susurro de una brisa suave (TRAYECTOS), de Arnau Guasch. Cartas De Federico Ozanam: 23 Abril 1813 - 8 Setiembre 1853..., de Federico Ozanam aporta un registro epistolar histórico, frente al recorrido en 276 páginas de Albada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425439919",
+        "isbn-9781021292094"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ae8932b7af0cdeca",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen series por entregas y disfrutan de las aventuras y la ciencia ficción, porque Leviathan. aguas profundas. vol.05 tiene 300 páginas. No encaja con quien busque una novela sin ilustraciones o una historia autoconclusiva, ya que el título lo identifica como el n.º 05.",
+      "texto": "Leviathan. Aguas profundas. Vol.05, de Lee Kyungtak y Noh Miyoung, corresponde a la quinta entrega indicada en el título. Editorial Ivrea lo edita con 300 páginas y fecha 2026-10-22. Encaja en quien sigue la serie en formato bunko con cruce de aventuras y ciencia ficción.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato habitual en las colecciones de cómic y cómodo para leer 300 páginas en varias sesiones. Su encuadernación ligera facilita guardarlo junto a otros volúmenes de la serie.",
+      "texto": "Bunko en Tapa blanda define la entrega de Leviathan. Aguas profundas. Vol.05 que publica Editorial Ivrea con 300 páginas. Registrada el 2026-10-22 en castellano para la serie de Lee Kyungtak y Noh Miyoung, prescinde de variantes en tapa dura o e-book. Quienes busquen continuidad física en Aventuras, Ciencia ficción y Cómic y novela gráfica cuentan solo con este tomo.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Biblioteca marvel 144. Los 4 fantasticos 20, de Stan Lee, Jack Kirby y John Romita Sr., Leviathan. Aguas profundas. Vol.05 no pertenece al universo de superhéroes clásico. Con 4 cobayas mutantes. La bestia de las profundidades (4 guinea pigs. The beast of the deep), de Artur Laperla, coincide en el motivo marino pero cambia el registro de la obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370582135",
+        "isbn-9788418279614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd9989d3934a494e",
-  "origen": "meta-web"
+  "fuente_hash": "da0a723f0d5b272e",
+  "origen": "gemini-web"
 }

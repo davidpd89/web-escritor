@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic romántico interesados en las relaciones afectivas entre mujeres y el matrimonio. El título lo identifica como el n.º 04, circunstancia que debe tener en cuenta quien busca comenzar una colección desde su primera entrega.",
+      "texto": "El título identifica Un matrimonio entre amigas vol.04 como el n.º 04 de una serie de Shio Usui. La obra combina romance y narración gráfica, con el matrimonio entre amigas como referencia central, y se presenta en un volumen de 164 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de formato Bunko contiene 164 páginas. El ejemplar físico permite apreciar la composición de las viñetas sobre el papel y conservar el volumen junto a otras entregas de la colección.",
+      "texto": "Un matrimonio entre amigas vol.04 se publica en tapa blanda, en una edición identificada como Bunko. Ediciones Babylon presenta el volumen de Shio Usui con 164 páginas en castellano, fecha del 15 de octubre de 2026 e ISBN 9791387593087. La numeración vol.04 permite distinguir esta entrega de otros volúmenes de la serie.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "categorias",
-        "titulo"
+        "edicion",
+        "editorial",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amistad estrecha (Sin coleccion), de Bastien Vives, comparte con Un matrimonio entre amigas vol.04 el interés por las relaciones de amistad. La diferencia está en el planteamiento anunciado: Amistad estrecha centra su título en ese vínculo, mientras que Shio Usui introduce el matrimonio entre amigas dentro de una obra de romance y cómic identificada como vol.04.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788493793364"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f6315980e9cd361c",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

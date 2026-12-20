@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781446686546",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "RUTA M-5 (Tomo I): Malt Whisky, de José Gutiérrez López, encaja con lectores adultos interesados en el tiempo libre y en los viajes por temas concretos. Quien busque una guía general de un destino o una novela no encontrará aquí ese enfoque, porque el título se centra en el malt whisky.",
+      "texto": "Malt Whisky da nombre al Tomo I de RUTA M-5, de José Gutiérrez López. Quien sigue esa ruta por tomos o busca un título de viajes centrado en Malt Whisky tiene aquí el arranque identificado como Tomo I.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,19 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 125 páginas se llevan con facilidad en un viaje o en una escapada. Es la única presentación disponible, pensada para consultar en ruta sin cargar con un volumen grueso.",
+      "texto": "José Gutiérrez López firma el Tomo I de RUTA M-5 en la edición de Lulu.com fechada el 2023-11-25. El volumen en castellano suma 125 páginas en tapa blanda. No hay otro formato registrado para Malt Whisky dentro de esta serie por tomos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "RUTA M-5 (Tomo IV): Montaigne, de José Gutiérrez López, comparte autor, José Gutiérrez López, y serie RUTA M-5, pero cambia el tema central: el primero gira en torno al malt whisky y el segundo en torno a Montaigne. Ambos se leen como entregas independientes de la misma colección.",
+      "texto": "RUTA M-5 (Tomo IV): Montaigne continúa la misma serie de José Gutiérrez López, pero cambia Malt Whisky por Montaigne como eje del tomo. RUTA M-5 (Tomo V): Mujeres mantiene la numeración y desplaza de nuevo el tema anunciado.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9781445753133",
@@ -35,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25e080f48b8c5011",
+  "fuente_hash": "a7d0d8440cc03e1b",
   "origen": "meta-web"
 }

@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las sagas familiares y en la influencia de los antepasados sobre las generaciones posteriores. Se aleja de las novelas centradas exclusivamente en la acción inmediata, pues concede especial importancia a la memoria y los secretos del pasado.",
+      "texto": "Rodrigo Yáñez, último de su estirpe, centra una saga familiar de más de un siglo. Quien busca crímenes y secretos entre generaciones, contados desde el presente, encuentra aquí ese recorrido en 21 capítulos.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los restos de la espesura propone una lectura generacional situada entre los acontecimientos reales y las leyendas de una familia. Sus 21 capítulos abarcan más de un siglo y relacionan la trayectoria de Rodrigo Yáñez con los episodios que marcaron a sus antepasados.",
+      "texto": "Entre realidad y leyenda familiar se mueve Los restos de la espesura, de Cipriano Zotes. Los antepasados de Rodrigo Yáñez aparecen a partir de él, con peripecias que resuenan en el presente.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar con comodidad una novela de 182 páginas y conservarla en la biblioteca personal. La edición Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de la letra.",
+      "texto": "Universo de Letras publica 182 páginas en tapa blanda. También hay Kindle para esta misma novela de Cipriano Zotes.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa de los espíritus, de Isabel Allende, también sigue a una familia durante generaciones. Aquí el eje es Rodrigo Yáñez como último de la estirpe y los secretos de sus antepasados en 21 capítulos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788401042751"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0f55b5b25ec37a4d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

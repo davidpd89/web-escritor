@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788418299575",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por la pintura de Juana González y por la mirada de Fernanco Castro Flórez sobre su obra. Sus 124 páginas lo hacen abordable para una lectura centrada en arte, menos para quien busque una biografía extensa o una novela.",
+      "texto": "Juana González. Indómita pintural, de Fernanco Castro Flórez, dedica 124 páginas a la figura nombrada en el título. Quien busca un libro de arte centrado en una sola creadora, con el adjetivo indómita como clave de lectura, encuentra aquí ese enfoque monográfico. Madrid Destino Cultura Turismo y Negocio consta como editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 124 páginas. Ese formato resulta manejable para llevarlo a una exposición o consultarlo junto a las obras, sin la rigidez de un volumen de gran tamaño.",
+      "texto": "Tapa blanda es el formato disponible para las 124 páginas dedicadas a Juana González. Madrid Destino Cultura Turismo y Negocio consta como editorial, sin versión en Kindle ni audiolibro.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Instante es semilla viva, de María García Marqués, comparte colección editorial de arte sin centrarse en Juana González. Laura Lio. Sobre/salto, de Nerea Ubieto, pone el foco en Laura Lio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418299568",
+        "isbn-9788418299599"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b029b9805bbcba64",
+  "fuente_hash": "e528d07ecaaed5aa",
   "origen": "meta-web"
 }

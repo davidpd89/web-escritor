@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un texto breve de 98 páginas de autoayuda, MÉTODO CCC: La decisión de convertirte en quien sabes que puedes llegar a ser, de Álex Jalón Vázquez. Al ser una propuesta centrada en la decisión de cambio, no encaja si busca una novela con personajes o un manual extenso de desarrollo personal.",
+      "texto": "Álex Jalón Vázquez plantea MÉTODO CCC como la decisión de convertirse en quien se sabe que se puede llegar a ser. El libro se adscribe a desarrollo personal y se resuelve en 98 páginas, una extensión corta para un método con nombre propio. Esa brevedad forma parte de la decisión de lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 98 páginas se leen de una sentada y pesan poco en la mochila; en Kindle ocupa poco y se consulta en el móvil. Ambas versiones listadas cubren papel y digital sin audiolibro.",
+      "texto": "MÉTODO CCC: La decisión de convertirte en quien sabes que puedes llegar a ser se ofrece en tapa blanda y Kindle. Álex Jalón Vázquez aparece como autor y como editorial de la edición impresa de 98 páginas. La alternativa digital evita el ejemplar físico de ese volumen breve.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atrévete a ser normal: Por qué ser extraordinario cuando puedes ser feliz (Crecimiento personal) cuestiona la obligación de ser extraordinario. MÉTODO CCC, en cambio, se formula como una decisión sobre la persona que se puede llegar a ser.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425375712"
       ]
     }
   ],

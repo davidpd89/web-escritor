@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica firmada por Javier Oliva. El laberinto de piedra (Novela histórica) se inscribe en Novela histórica y, con 600 páginas, no encaja con quien quiere lecturas cortas y ligeras.",
+      "texto": "Javier Oliva plantea en El laberinto de piedra (Novela histórica) una ficción de largo aliento en castellano, con 600 páginas bajo el sello de Grijalbo. Su extensión y enfoque histórico encajan con lectores habituados a tramas densas dentro de la narrativa histórica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, El laberinto de piedra (Novela histórica) ofrece sus 600 páginas en edición de Grijalbo pensada para conservar en estantería y para regalo. En Kindle permite llevar el mismo texto en el móvil y continuar la lectura fuera de casa.",
+      "texto": "Grijalbo publica esta obra en Tapa dura y Kindle, con 600 páginas en la edición impresa fechada el 2026-10-01. Quien busque el volumen físico de referencia en estantería tiene la Tapa dura; Kindle ofrece la alternativa digital del mismo título.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "fecha_publicacion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Amazonas: Las reinas guereras (Narrativas Históricas), de Javier Pellicer, El laberinto de piedra (Novela histórica) comparte el marco de ficción histórica pero concentra su ficha en la edición de Grijalbo de 600 páginas. Con Dragón: La frontera de piedra quedó atrás..., pero la historia continúa (Narrativas Históricas), de José Zoilo, coincide en el cruce entre relato histórico y continuidad, aunque cada obra parte de un foco distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788435065429",
+        "isbn-9788435065597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "593265d769ec1e42",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

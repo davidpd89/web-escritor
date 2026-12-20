@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y romance con vampiros, como indica Despertar (Crónicas Vampíricas, 1) (Novela), de L. J. Smith. El título lo identifica como el n.º 1, así que no es para quien quiere entrar en la serie por un volumen posterior.",
+      "texto": "Despertar funciona como puerta de entrada a Crónicas Vampíricas porque su título lo marca como n.º 1. L. J. Smith combina Fantasía, Romantasy, Romance y Juvenil en 256 páginas en castellano, antes de Conflicto y Furia en la numeración.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción entre los formatos disponibles es la tapa blanda, en libro de bolsillo de Booket. Con 256 páginas, Despertar (Crónicas Vampíricas, 1) (Novela) se lleva en la mochila y se relee en papel antes de seguir con el siguiente volumen, sin alternativa en Kindle para leerlo en el móvil.",
+      "texto": "Booket imprime Despertar como libro de bolsillo de 256 páginas en tapa blanda. Kindle y Audiolibro también figuran entre los formatos disponibles, mientras que la tapa dura no aparece para esta primera entrega de L. J. Smith.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación natural es Conflicto (Crónicas vampíricas, 2) (Novela), de L. J. Smith, el título siguiente de la misma serie. Furia (Crónicas vampíricas, 3) (Novela) continúa esa secuencia, mientras que este volumen abre la historia y presenta su punto de partida.",
+      "texto": "Conflicto (Crónicas vampíricas, 2) (Novela) continúa la numeración tras Despertar, identificado en su título como el n.º 1. L. J. Smith pasa del inicio vampírico de Despertar a la segunda entrega, Conflicto.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408316374",
-        "isbn-9788408317982"
+        "isbn-9788408316374"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d929207206da8a3",
+  "fuente_hash": "2f69c352ad6ca4a9",
   "origen": "meta-web"
 }

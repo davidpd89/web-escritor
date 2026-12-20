@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado al público infantil que disfruta de la lectura en verso y de la poesía compartida en voz alta. Por su naturaleza poética, encaja menos con quienes prefieren cuentos en prosa o novelas con una trama extensa.",
+      "texto": "Versos para no dormir (Alborada), de Nono Granero, pertenece a la poesía infantil y está vinculado a la colección Alborada. Su título relaciona los versos con el momento de dormir, mientras que la clasificación editorial identifica la obra como poesía para público infantil.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 48 páginas en tapa dura permiten disponer de un volumen breve para la lectura individual o acompañada. La cubierta rígida aporta protección durante el uso repetido y facilita su conservación en una biblioteca infantil.",
+      "texto": "Las 48 páginas de Versos para no dormir (Alborada) se presentan en tapa dura. Bookolia publica esta edición de Nono Granero en castellano, con el ISBN 9791387702267 como referencia bibliográfica del volumen.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Versos de buenas noches (Novísimos) comparte con Versos para no dormir (Alborada) la relación entre poesía y descanso nocturno. El título de Varios autores vincula los versos con las buenas noches, mientras que Nono Granero plantea desde el título la idea contraria, versos para no dormir; ambas obras pertenecen a colecciones diferentes, Novísimos y Alborada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408196150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9ffb0b3d6a544dc1",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

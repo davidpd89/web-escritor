@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan cómic de fantasía y aventuras protagonizado por una brujita, como indica el título Zuk 6. Una brujita con un gran corazón. No encaja con quien prefiera una novela larga sin dibujos, porque esta entrega de Serge Bloch tiene 66 páginas.",
+      "texto": "Zuk 6. Una brujita con un gran corazón, de Serge Bloch, combina fantasía y aventuras en formato de cómic infantil. El título lo identifica como el n.º 6 de Zuk y presenta a una brujita como figura central, con el corazón como rasgo destacado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato ligero para llevar el cómic de 66 páginas en la mochila o leerlo en casa. Al ser el único formato disponible, la elección se reduce a ese ejemplar en papel de Kómikids.",
+      "texto": "Zuk 6. Una brujita con un gran corazón se publica en tapa blanda, con 66 páginas. Kómikids edita este cómic infantil de Serge Bloch en castellano, con fecha de publicación de marzo de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Emilio y Margot 3 Un jaleo monstruoso, de Anne Didier y Olivier Muller, permite comparar Zuk 6. Una brujita con un gran corazón con otra propuesta infantil que incorpora personajes fantásticos. La primera anuncia un jaleo relacionado con monstruos, mientras Serge Bloch centra su obra en una brujita; los títulos las identifican como entregas numeradas de sus respectivas series.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419183262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f332dbcfc3f1b346",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

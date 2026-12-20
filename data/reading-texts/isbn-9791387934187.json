@@ -4,26 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la cocina griega actual y quiere el enfoque de Symeon Kamsizoglou en 336 páginas. No encaja con quien busca recetarios de pescado genéricos o cocina rápida sin contexto.",
+      "texto": "Symeon Kamsizoglou presenta Ypseli como la nueva cocina griega. El interés se centra en esa cocina concreta y en su actualización, según anuncia el propio título dentro de GASTRONOMIA.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ypseli: La nueva cocina griega (GASTRONOMIA) de Symeon Kamsizoglou solo está en Tapa dura, con 336 páginas de Cinco Tintas. La tapa dura aguanta el uso en cocina y queda bien como ejemplar de consulta de cocina, con páginas que resisten el apoyo sobre la encimera.",
+      "texto": "Cinco Tintas edita en castellano las 336 páginas de Ypseli: La nueva cocina griega (GASTRONOMIA), de Symeon Kamsizoglou. Su presentación es en tapa dura. Esa encuadernación es la única recogida entre los formatos de esta edición fechada el 2026-10-12.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
         "titulo",
         "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angelita: Huerta, vinos, cocina y cócteles (GASTRONOMIA) se acerca por reunir cocina con huerta, vinos y cócteles. Ypseli: La nueva cocina griega (GASTRONOMIA), en cambio, se delimita a la cocina griega y a su versión nueva.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387934293"
       ]
     }
   ],

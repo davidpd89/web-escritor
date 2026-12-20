@@ -4,25 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer una biografía de Leonor Borbón Ortiz escrita por Angie Calero, en 280 páginas. No encaja con quien busca una novela, porque el libro se presenta como biografías y memorias.",
+      "texto": "Leonor Borbón Ortiz, presentada como una reina para el futuro, centra el libro de Angie Calero. Quien sigue la monarquía española y busca un retrato orientado a ese futuro papel tiene aquí el enfoque.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en castellano y en edición de La Esfera de los Libros, con publicación el 2026-09-02. Sus 280 páginas recogen la biografía de Leonor Borbón Ortiz escrita por Angie Calero en un volumen ligero. La tapa blanda facilita llevarlo en el bolso o la mochila y leerlo en trayectos sin el peso de una edición encuadernada en tapa dura.",
+      "texto": "Leonor Borbón Ortiz: Una reina para el futuro, de Angie Calero, tiene 280 páginas en tapa blanda de La Esfera de los Libros. La colección BIOGRAFIAS Y MEMORIAS enmarca ese volumen medio sobre una futura reina. No consta Kindle en los formatos disponibles, que se reducen a la tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carlos III: Su verdadera historia (BIOGRAFIAS Y MEMORIAS) comparte colección y retrato regio, pero mira a un monarca ya reinante. Leonor Borbón Ortiz: Una reina para el futuro (BIOGRAFIAS Y MEMORIAS) proyecta a su protagonista hacia un reinado venidero.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410942073"
       ]
     }
   ],

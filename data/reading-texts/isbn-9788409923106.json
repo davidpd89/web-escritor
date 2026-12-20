@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia de vida vinculada a la búsqueda espiritual y a la familia. Camino a la felicidad, de Maria de los Angeles De Leon Mesa, con 177 páginas y encuadre en biografías y memorias, no encaja con quien busque manual práctico o ficción.",
+      "texto": "Camino a la felicidad apela a quien busca una lectura vinculada a biografías y memorias y a familia y crianza. Maria de los Angeles De Leon Mesa firma el título publicado por Asociación Alenda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 177 páginas que se prestan a la lectura pausada y al préstamo. Al ser la única edición de Asociación Alenda, no hay alternativa en Kindle o audiolibro para este título.",
+      "texto": "Camino a la felicidad se presenta en tapa blanda con 177 páginas, en la edición de Asociación Alenda fechada el 2026-11-13. Maria de los Angeles De Leon Mesa firma el volumen en castellano identificado por el ISBN 9788409923106. La editorial lo incluye en biografías y memorias y en familia y crianza. No figuran tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carmen Hernández. Notas biográficas: 134 (MAIOR) comparte el enfoque biográfico señalado para Camino a la felicidad. La diferencia está en el foco: aquel título nombra a Carmen Hernández y este plantea un camino a la felicidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788422022046"
       ]
     }
   ],

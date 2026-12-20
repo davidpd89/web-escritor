@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de novela histórica con misterio y sigue series; el título lo identifica como el n.º 2 de La hermandad del ángel caído. No encaja si busca una entrega autoconclusiva sin continuidad de hermandad ni intriga histórica.",
+      "texto": "Jaume Clotet Planas sitúa La calavera del apóstol como La hermandad del ángel caído, 2, dato visible en el propio título. La novela suma 320 páginas entre novela histórica y misterio y thriller. Entrar por este volumen implica empezar por el segundo título identificado de esa hermandad.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 320 páginas se llevan con facilidad y aguantan el uso diario en trayectos. Al ser la única presentación recogida en formatos disponibles, no hay opción en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "La calavera del apóstol (La hermandad del ángel caído, 2) (Novela) llega como libro de bolsillo de Booket en tapa blanda. La edición de Jaume Clotet Planas tiene 320 páginas en castellano. No figura Kindle entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "edicion",
+        "editorial",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cena secreta (Biblioteca Javier Sierra), de Javier Sierra, comparte el territorio de la novela histórica con enigma. La calavera del apóstol se distingue por pertenecer a La hermandad del ángel caído y llevar el 2 en el título.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408325796"
       ]
     }
   ],

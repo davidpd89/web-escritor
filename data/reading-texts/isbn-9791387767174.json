@@ -1,29 +1,55 @@
 {
   "id": "isbn-9791387767174",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca líneas guía para el ministerio del exorcismo a la luz del ritual vigente, de Asociación Internacional de Exorcistas, en 222 páginas. Está en religión y espiritualidad como texto de consulta, no como novela de terror. No encaja con quien espera una lectura devocional general o relatos de casos para entretenerse.",
+      "texto": "El ministerio del exorcismo y su relación con el ritual vigente constituyen el ámbito de Líneas guía para el ministerio del exorcismo: A la luz del ritual vigente (SIN COLECCIÓN). La Asociación Internacional de Exorcistas firma un texto orientado al conocimiento de las directrices religiosas vinculadas a esa práctica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La referencia al ritual vigente establece el marco desde el que la Asociación Internacional de Exorcistas presenta sus líneas guía para el ministerio del exorcismo. El título vincula la práctica religiosa con unas pautas formuladas a partir de ese ritual. Su enfoque es normativo y religioso, centrado en el ejercicio del ministerio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 222 páginas se consultan, se marcan y se dejan abiertas sobre la mesa durante el estudio del ritual vigente. El formato flexible facilita llevarlo a una reunión o clase sin el peso de una cubierta dura. Para uso repetido, conviene proteger las esquinas si viaja en una carpeta.",
+      "texto": "Ediciones Cor Iesu publica Líneas guía para el ministerio del exorcismo: A la luz del ritual vigente (SIN COLECCIÓN) en tapa blanda, con 222 páginas. La edición en castellano de Asociación Internacional de Exorcistas lleva el ISBN 9791387767174 y está fechada el 2026-09-28.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Logia Azul: Unidad Esencial y Diversidad Ritual, de Conrado Milanes, comparte con Líneas guía para el ministerio del exorcismo: A la luz del ritual vigente (SIN COLECCIÓN) el interés por el papel de los rituales. La obra de Conrado Milanes plantea la relación entre unidad y diversidad ritual; la Asociación Internacional de Exorcistas toma un ritual vigente como referencia para formular pautas sobre un ministerio religioso concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798993881171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f77e23df9c491de5",
-  "origen": "meta-web"
+  "fuente_hash": "ab963e759130eebf",
+  "origen": "copilot-web"
 }

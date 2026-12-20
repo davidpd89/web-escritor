@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de Manuel Moyano de 224 páginas. Quien prefiera no ficción o una obra muy extensa no encontrará ese perfil.",
+      "texto": "Manuel Moyano anuncia que El mundo acabará en viernes, con el título identificado como el n.º 48. La clasificación en fantasía y humor marca un fin del mundo tratado desde esos dos registros.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lleva con facilidad y se lee en trayectos por sus 224 páginas. Es un formato práctico para guardar sin ocupar mucho espacio.",
+      "texto": "El mundo acabará en viernes: 48, de Manuel Moyano, se presenta en tapa blanda con 224 páginas en castellano. Menoscuarto Ediciones lo publicó el 2025-09-29 y entre los formatos disponibles aparece esa edición impresa, clasificada en fantasía y humor.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tres enanos y pico: 2, de Ángel Sanchidrián, comparte numeración en el título y un tono de fantasía con enanos. Condenada: La vida es corta, la muerte es eterna (Contemporánea | Narrativa), de Chuck Palahniuk, pone el acento en la muerte eterna frente al viernes del fin del mundo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408171133",
+        "isbn-9788490622513"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e44b6c4d8155792",
+  "fuente_hash": "8fae831b7fe1367d",
   "origen": "meta-web"
 }

@@ -4,46 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lisboa durante la dictadura y un encuentro nocturno en el Lusitania Express abren la novela de Diego Doncel. António Freitas, Pessoa y un manuscrito titulado Largo das almas marcan una lectura de memoria y culpa.",
+      "texto": "Lisboa bajo la dictadura de Salazar y el eco de la Segunda Guerra Mundial atraen a lectores interesados en memoria, delación y manuscritos ocultos. Un encuentro nocturno en el Lusitania Express con António Freitas abre una pesquisa sobre identidades borradas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un escritor español sigue las huellas de António Freitas tras su desaparición, entre testimonios contradictorios. Segunda Guerra Mundial, dictadura de Salazar y presente portugués se superponen en esa investigación.",
+      "texto": "Una trama de desaparición y testimonios contradictorios articulada como investigación literaria caracteriza la obra de Diego Doncel. El manuscrito que deja António Freitas entrelaza amor, persecuciones y culpa a lo largo de varias décadas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diego Doncel aparece en Almuzara con una novela en tapa blanda de 216 páginas, fechada editorialmente el 2026-11-24. Largo das Almas: Premio Jaén de Novela 2026 no consta en Kindle ni audiolibro.",
+      "texto": "Almuzara edita este título en tapa blanda con 216 páginas y también lo ofrece en Kindle, sin modalidad de audiolibro en el catálogo. La elección se reduce así al ejemplar impreso de 216 páginas o al formato electrónico.",
       "evidencias": [
-        "autores",
+        "titulo",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El tamaño del mundo sitúa a un anciano aislado en su casa de Lisboa. Largo das Almas: Premio Jaén de Novela 2026 también vuelve a Lisboa, pero mediante António Freitas, el Lusitania Express y un manuscrito que queda tras su desaparición.",
+      "texto": "Junto a El tamaño del mundo, de António Lobo Antunes, comparte el anclaje lisboeta y la mirada crepuscular sobre la memoria, pero el libro de Diego Doncel articula la historia a partir de un manuscrito tras la desaparición de António Freitas. Frente a El canto invisible (Hispánica), de Claudia Piñeiro, conserva el peso del duelo y los silencios, aunque suma el trasfondo histórico del Portugal salazarista y el Lusitania Express.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788439747437"
+        "isbn-9788439747437",
+        "isbn-9791387975753"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39d7001f88dfc471",
-  "origen": "meta-web"
+  "fuente_hash": "f25a422d6d57269d",
+  "origen": "gemini-web"
 }

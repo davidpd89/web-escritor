@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca conocer Tarteso desde la historia y el arte, en una lectura de no ficción de 208 páginas. Quien prefiera una novela histórica o un relato novelado no encontrará aquí esa forma de narración.",
+      "texto": "Sebastián Celestino y Esther Rodríguez estudian Tarteso en Tarteso (NO FICCIÓN), publicado por Editorial Espasa. Con 208 páginas, se orienta a lectores adultos interesados en ese pasado histórico concreto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 208 páginas se manejan con comodidad para una lectura seguida y para consultar después. En Kindle se lleva entero en el móvil y permite buscar un dato concreto sin cargar con el libro.",
+      "texto": "Editorial Espasa fecha el 2026-05-13 el ejemplar de Tarteso (NO FICCIÓN), ISBN 9788467082197. Son 208 páginas en castellano y en tapa blanda. La otra opción registrada es Kindle, sin audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "isbn13",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El emir que se apellidaba Martínez: y 20 historias de castillos de España, de Vicente G. Olaya, recorre castillos de España en 20 historias. Tarteso (NO FICCIÓN) concentra en cambio su asunto en Tarteso, sin repartirlo en historias numeradas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467080766"
       ]
     }
   ],

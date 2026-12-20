@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Infantil y juvenil que buscan cómic y novela gráfica de humor y aventuras. Chiki Klub 3. Aterriza donde puedas (BOKATA BOOKS - Humor), de Steve Breen, con 96 páginas, no encaja con quien quiere solo texto sin viñetas o ensayo.",
+      "texto": "Steve Breen firma Chiki Klub 3. Aterriza donde puedas (BOKATA BOOKS - Humor), cómic infantil de humor y aventuras. El título lo identifica como el n.º 3 de Chiki Klub y lo sitúa en BOKATA BOOKS - Humor. Tiene 96 páginas en castellano y lo publica Hachette.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura y Kindle. En tapa dura, sus 96 páginas resisten mejor el uso infantil y el préstamo; en Kindle se lleva entero en el móvil para viajes.",
+      "texto": "96 páginas en tapa dura de Hachette conviven con versión en Kindle para Chiki Klub 3. Aterriza donde puedas (BOKATA BOOKS - Humor). Son los dos formatos disponibles, sin tapa blanda ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Equipo Unicuerno, 1. El ataque del kril (BOKATA BOOKS - Humor) comparte colección BOKATA BOOKS - Humor con Chiki Klub 3. Aterriza donde puedas (BOKATA BOOKS - Humor). Mortadelo y Filemón. Contra Jimmy «El Cachondo» (Magos del Humor 166) se diferencia por pertenecer a Magos del Humor y por sus protagonistas, Mortadelo y Filemón.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388034350",
+        "isbn-9788402431998"
       ]
     }
   ],

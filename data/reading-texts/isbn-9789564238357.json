@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan misterio y secretos, con una novela de 362 páginas. No encaja con quien prefiera una lectura infantil breve o una historia sin enigma central.",
+      "texto": "Cuatro Cristales Rotos: Los secretos pesan más que la nieve pertenece al misterio juvenil y sitúa los secretos en el centro de su planteamiento. Diego Molina utiliza la nieve como referencia en el subtítulo, vinculándola al peso de aquello que permanece oculto. La obra se orienta a lectores juveniles interesados en conflictos construidos alrededor de secretos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 362 páginas, un formato ligero para llevar en la mochila o leer fuera de casa. La cubierta flexible resulta práctica para una novela juvenil de esa extensión.",
+      "texto": "Cuatro Cristales Rotos: Los secretos pesan más que la nieve tiene 362 páginas en tapa blanda. Diego Molina figura tanto como autor como editorial de esta edición en castellano, fechada en diciembre de 2025. El volumen corresponde a una obra de misterio y narrativa juvenil.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mentiras y secretos (Perfectos Mentirosos 1) (Wattpad) comparte con Cuatro Cristales Rotos: Los secretos pesan más que la nieve el interés por los secretos como elemento central del misterio juvenil. Alex Mírez incorpora las mentiras al conflicto anunciado y sitúa su obra bajo la identificación Perfectos Mentirosos 1, mientras que Diego Molina relaciona los secretos con la imagen de la nieve. La diferencia está en el conflicto sugerido por cada título y en la identificación de serie del primero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418057618"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "319ebab3c3bc61c3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

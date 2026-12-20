@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela de misterio y aventuras de Jesús Boluda del Toro, con 336 páginas. No encaja con quien prefiera el relato breve o la narrativa sin intriga, porque el libro se sitúa en el misterio.",
+      "texto": "Jesús Boluda del Toro firma Fuera de plano (Novela), una novela de 336 páginas que la editorial incluye en misterio y aventuras. Roca Editorial la publicó el 11 de junio de 2026. El título sugiere un elemento que se sale del encuadre, dentro de una trama de misterio extensa.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 336 páginas resultan cómodas para leer en casa o en un viaje. En Kindle, el mismo texto de Jesús Boluda del Toro se lleva entero en el móvil y permite seguir la intriga sin cargar el libro.",
+      "texto": "Roca Editorial publica 336 páginas en tapa blanda y también en Kindle. El audiolibro no está entre los formatos de Jesús Boluda del Toro.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "As the Gods will 1 (Shônen): Universo Manga abre una serie numerada, a diferencia de esta novela suelta. Fuera de plano (Novela) se presenta como novela de misterio de Jesús Boluda del Toro, no como manga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410305717"
       ]
     }
   ],

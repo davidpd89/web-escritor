@@ -1,28 +1,38 @@
 {
   "id": "isbn-9788410856912",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la predicción del riesgo dentro de los sistemas penitenciarios, el asunto que anuncia el título. No encaja con quien busque una lectura general sobre prisiones sin ese enfoque jurídico y concreto sobre el riesgo de la predicción.",
+      "texto": "Sistemas penitenciarios y predicción del riesgo definen La predicción del riesgo y el riesgo de la predicción en los sistemas penitenciarios (Estudios). El título contrapone predecir el riesgo y el riesgo de esa predicción dentro de la colección Estudios.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, un formato manejable para consultar y subrayar sus 350 páginas. Al ser el único formato de la ficha, la elección se reduce a esa edición de Aranzadi en castellano.",
+      "texto": "350 páginas suma el tomo de Aranzadi en castellano. Su único formato disponible es la tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Retos del derecho penal y de la criminología ante los desafíos del cambio climático (Estudios) comparte Estudios y materia penal con La predicción del riesgo y el riesgo de la predicción en los sistemas penitenciarios (Estudios). Cambio climático frente a predicción del riesgo marca la diferencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410857056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c76629c957b47d90",
+  "fuente_hash": "bf62de35bd8e9d53",
   "origen": "meta-web"
 }

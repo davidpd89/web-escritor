@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca monólogos de Luis Piedrahita sobre cosas pequeñas, como el pijama que nombra el título. No encaja con quien prefiere una novela larga con una sola trama.",
+      "texto": "Luis Piedrahita reúne monólogos del rey de las cosas pequeñas en ¿Cada cuánto hay que echar a lavar el pijama? Penguin Bolsillo lo presenta en Best Seller | Ficción, con 240 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "autores"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda como libro de bolsillo, con 240 páginas para llevar en el bolso o la mochila. Es un formato cómodo para leer piezas sueltas en ratos cortos.",
+      "texto": "Penguin Bolsillo publica a Luis Piedrahita en libro de bolsillo, catalogado como tapa blanda. Son 240 páginas en castellano, sin otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "autores",
         "edicion",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La imaginación al poder (Best Seller | Cómic), de Liniers, comparte la línea Best Seller con Luis Piedrahita. La diferencia está en el rótulo: Cómic frente a Ficción y monólogos del rey de las cosas pequeñas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466342254"
       ]
     }
   ],

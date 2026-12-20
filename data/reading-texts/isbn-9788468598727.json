@@ -4,35 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos breves en castellano, con Tranqueando de Tomás Jurado y 166 páginas publicadas por Bubok Publishing el 2026-10-01, incluida por la editorial en narrativa contemporánea, familia y crianza y poesía. No encaja con quien espera novela larga, manual técnico o biografía documental.",
+      "texto": "Quienes buscan Relatos breves encuentran en Tranqueando un volumen de 166 páginas escrito por Tomás Jurado. Editado por Bubok Publishing el 2026-10-01 en castellano, mantiene una extensión contenida para lecturas por piezas.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "autores",
         "numero_paginas",
+        "autores",
         "editorial",
         "fecha_publicacion",
-        "idioma",
-        "sinopsis_editorial",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tranqueando, de Tomás Jurado, está en tapa blanda en castellano, con 166 páginas y edición de Bubok Publishing del 2026-10-01. Ese formato de tapa blanda facilita anotar al margen y llevarlo en el día a día sin añadir volumen.",
+      "texto": "Con Tapa blanda como única opción registrada en Bubok Publishing, Tranqueando ofrece 166 páginas en castellano. Su ficha de edición se identifica como Tapa blanda · Bubok Publishing con ISBN 9788468598727.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion",
+        "titulo",
+        "numero_paginas",
         "idioma",
-        "edicion"
+        "edicion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Olive Kitteridge (Literaturas), de Elizabeth Strout, que se presenta en una colección literaria traducida, Tranqueando llega desde Bubok Publishing con autoría de Tomás Jurado. Respecto a Antes de que la bruma me borre (Otras narrativas), de Alejandro Pérez Guillén, ambos figuran en el catálogo narrativo pero cambian la firma y el sello de procedencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410286672",
+        "isbn-9788420479385"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2111ac9f4c2a89c1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

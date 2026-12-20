@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Antonio Perea agrupa cuentos en Cuentos para caminantes, viejos y soñadores (Narrativa), con 108 páginas de relatos. Quien busque una novela larga y continua encontrará piezas breves y una extensión reducida.",
+      "texto": "Juan Antonio Perea reúne relatos bajo tres figuras del título, caminantes, viejos y soñadores, con la marca (Narrativa) tras el nombre. Ediciones Carena lo fecha el 10 de enero de 2026 y lo deja en 108 páginas, formato breve para leer cuento a cuento.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos para caminantes, viejos y soñadores (Narrativa), de Juan Antonio Perea, reúne relatos en 108 páginas: la tapa dura de Ediciones Carena protege un libro breve pensado para abrir por piezas, releer y regalar. Como es el único formato disponible, la decisión pasa por querer ese ejemplar impreso y resistente frente a esperar una opción digital o en tapa blanda.",
+      "texto": "Fechado el 10 de enero de 2026, se registra solo en tapa dura y en castellano. Sus 108 páginas van en esa única encuadernación de Ediciones Carena, sin tapa blanda, Kindle ni audiolibro entre los formatos.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La metamorfosis y otros cuentos: Ediciones icónicas, de Franz Kafka, también agrupa cuentos bajo un título principal. Juan Antonio Perea, en cambio, ordena los suyos en torno a caminantes, viejos y soñadores, sin una pieza que dé nombre al conjunto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491058168"
       ]
     }
   ],

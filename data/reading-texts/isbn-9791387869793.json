@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791387869793",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes están organizando su boda y quieren planificarla paso a paso con método. Quien no tenga una boda en mente encontrará poco aprovechable su enfoque tan centrado en ese proceso.",
+      "texto": "Organizar una boda paso a paso es el objetivo de Guía de supervivencia nupcial: Organiza tu boda paso a paso, planifica con método y celébralo a lo grande (Aprender hoy). La Puta Suegra (Josep Plana) plantea una guía para adultos centrada en la planificación metódica de la celebración, desde su organización hasta el propio evento.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Temas de Hoy sale en tapa blanda, con 224 páginas en castellano. Ese volumen permite consultarlo por pasos, marcar las tareas de la boda y volver a las secciones de planificación sin cargar con un libro pesado. Al ser el único formato, la decisión se reduce a si conviene tenerlo en papel para anotar y compartirlo con la pareja.",
+      "texto": "Las 224 páginas de Guía de supervivencia nupcial se presentan en tapa blanda, dentro de la colección Aprender hoy. Temas de Hoy publica esta edición en castellano, identificada con el ISBN 9791387869793 y fechada editorialmente el 2026-07-01.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con ganas de ganarte. Retos y regalos para parejas.: Libro de retos en pareja: 50 juegos y 10 vales regalo para competir, reír y salir de la rutina comparte con Guía de supervivencia nupcial su atención a actividades relacionadas con la pareja. El libro de Big Bee Bee propone juegos y vales regalo, mientras que La Puta Suegra (Josep Plana) se centra en organizar una boda mediante una planificación paso a paso.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781915270948"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03f9836437aacb06",
-  "origen": "meta-web"
+  "fuente_hash": "3af60f500da2bf33",
+  "origen": "copilot-web"
 }

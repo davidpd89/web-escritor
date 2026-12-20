@@ -4,18 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Ciento Once 1. El partido más importante de sus vidas encaja con lectores infantiles que disfrutan de las aventuras deportivas y de empezar una serie desde el principio. Al ser el primer volumen, no exige conocer entregas anteriores.",
+      "texto": "El partido más importante de sus vidas abre Los Ciento Once 1, de Roberto Santiago y Eduardo de los Santos Molina. El título lo identifica como el n.º 1 de Superhéroes Roberto Santiago, con 360 páginas para lectores infantiles de aventuras.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 360 páginas aguantan mejor la relectura y el regalo. En Kindle se lleva entero en el móvil o la tableta, una alternativa ligera para leer fuera de casa.",
+      "texto": "360 páginas en tapa dura o en Kindle es la oferta de Los Ciento Once 1. El partido más importante de sus vidas (Superhéroes Roberto Santiago). Destino Infantil & Juvenil publica en castellano a Roberto Santiago y Eduardo de los Santos Molina, con ISBN 9788408305811. La fecha 2025-07-02 y el n.º 1 lo marcan como arranque de Los Ciento Once dentro de Superhéroes Roberto Santiago. En papel es un volumen grueso de aventuras infantiles; en Kindle se lee ese mismo partido sin la tapa dura.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escuadrón K 1. Sin límites (Superhéroes Roberto Santiago) también arranca una serie dentro de Superhéroes Roberto Santiago. Los Ciento Once 1 se diferencia por el partido anunciado en su subtítulo y por la firma de Eduardo de los Santos Molina junto a Roberto Santiago.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408275541"
       ]
     }
   ],

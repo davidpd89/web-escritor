@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para público infantil que busca lecturas breves centradas en emociones, valores y hábitos, firmado por Nuria Casas y Arnau Roca Santacana. Sus 48 páginas lo alejan de quienes prefieren novelas largas o tramas complejas para adultos.",
+      "texto": "Iti, el pequeño manatí - El mar de las emociones (Emociones, valores y hábitos) está pensado para el público infantil y gira alrededor del aprendizaje emocional. El protagonista anunciado es Iti, un pequeño manatí, y el título relaciona su historia con el mar y las emociones. Nuria Casas y Arnau Roca Santacana firman esta obra vinculada a los valores y los hábitos.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Beascoa llega únicamente en tapa dura con 48 páginas, un formato resistente para la lectura compartida en casa o como regalo infantil. Quien busque edición digital o audio no dispone de esas alternativas en este catálogo.",
+      "texto": "Iti, el pequeño manatí - El mar de las emociones (Emociones, valores y hábitos) tiene 48 páginas en tapa dura. Beascoa publica esta edición en castellano, firmada por Nuria Casas y Arnau Roca Santacana. El volumen pertenece a la colección Emociones, valores y hábitos.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De mayor quiero ser... feliz. ¿Qué hago con mis emociones? (Emociones, valores y hábitos), de Anna Morató García, comparte con Iti, el pequeño manatí - El mar de las emociones (Emociones, valores y hábitos) el tratamiento de las emociones para el público infantil. La diferencia está en la presentación: Anna Morató García plantea una pregunta directa sobre la gestión emocional, mientras que Nuria Casas y Arnau Roca Santacana sitúan a Iti, un pequeño manatí, en el centro de la obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448866655",
+        "isbn-9788448850616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c15c288412997806",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

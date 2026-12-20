@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la fantasía y las aventuras que también disfrutan de obras vinculadas al ensayo. Sus 496 páginas se alejan de lo que busca quien prefiere una lectura breve o exclusivamente centrada en la acción.",
+      "texto": "Guillermo Ferrara sitúa la historia entre la Diana y el Ángel, como anuncia Entre la Diana y el Ángel / Between Diana and the Angel. Sus 496 páginas dan una novela larga de fantasía y aventuras.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 496 páginas en castellano. La cubierta flexible reduce la rigidez de un volumen de esta extensión y facilita su manejo durante sesiones prolongadas de lectura.",
+      "texto": "496 páginas componen Entre la Diana y el Ángel / Between Diana and the Angel, de Guillermo Ferrara, en tapa blanda. La fecha recogida para esta edición en castellano es 2027-05-04. Kindle y tapa dura no aparecen entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de Eva / Eve's Secret comparte autor, Guillermo Ferrara, y título bilingüe con nombre propio femenino. Aquí el eje nombrado es la Diana y el Ángel; allí, el secreto de Eva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798890986535"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "277bf82d6f1bcb35",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

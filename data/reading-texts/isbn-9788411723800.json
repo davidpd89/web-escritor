@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788411723800",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad y en la propuesta de El camino akashico (Nueva consciencia), de Ernesto Ortiz. No encaja con quien busque ficción o un manual práctico breve, porque la obra tiene 416 páginas de desarrollo temático.",
+      "texto": "El camino akashico, de Ernesto Ortiz, se inscribe en Nueva consciencia y suma 416 páginas. Lo akashico es el término que separa esta propuesta de otros libros de espiritualidad con camino en el título. Su extensión indica un recorrido largo, no un opúsculo breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en edición de Ediciones Obelisco. Sus 416 páginas piden una lectura por partes, con el libro en casa y marcas para volver a los pasajes que interesan.",
+      "texto": "Ernesto Ortiz desarrolla El camino akashico en 416 páginas en tapa blanda, dentro de Nueva consciencia. Ediciones Obelisco publica esa presentación extensa. No consta Kindle ni tapa dura como alternativa.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El camino de la consciencia: Plenitud y vida más allá de la muerte (Desarrollo personal) comparte la idea de camino y consciencia. El camino akashico (Nueva consciencia) se distingue por lo akashico, mientras aquel nombra la muerte en su subtítulo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410988873"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cff6cd8fb4cc4d1b",
+  "fuente_hash": "ab0da1f832c149b6",
   "origen": "meta-web"
 }

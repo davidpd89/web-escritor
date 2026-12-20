@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una guía de salud de Dra. Pilar Esteban de 288 páginas sobre inflamación, vitalidad y grasa. No encaja si busca poesía o novela, porque la editorial la incluye en salud y consta como Nutrición y bienestar.",
+      "texto": "Dra. Pilar Esteban pone la inflamación que envejece en el centro, con vitalidad, grasa y juventud en el subtítulo. La colección Salud y Bienestar marca el tipo de promesa práctica del libro.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas de Zenith aguantan mejor la consulta repetida y el regalo; en Kindle se lleva entero en el móvil para revisar pautas. Con Tapa blanda y Kindle, la primera prima la estantería y la segunda la portabilidad.",
+      "texto": "288 páginas tiene Zenith en tapa blanda para Adiós a la inflamación que te envejece, de Dra. Pilar Esteban, dentro de Salud y Bienestar. También consta Kindle, con fecha editorial 2026-09-30 para la edición en castellano. No aparece audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Quemar grasa no es perder grasa: Guía práctica de 4 semanas para decir adiós a la ansiedad y a los antojos (Bienestar, salud y vida sana) se organiza en 4 semanas y habla de ansiedad y antojos. Adiós a la inflamación que te envejece, en cambio, ordena su propuesta alrededor de la inflamación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425363061"
       ]
     }
   ],

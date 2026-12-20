@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791370119461",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien empieza a emprender y quiere entender cómo cumplir las obligaciones legales para elegir forma jurídica y gestionar temas fiscales, laborales y mercantiles. No encaja con quien busca teoría jurídica pura sin aplicación a la creación de empresa de Departamento de Documentación Iberley.",
+      "texto": "Emprender cumpliendo obligaciones legales y eligiendo la forma jurídica adecuada es el recorrido propuesto. Departamento de Documentación Iberley incluye vertientes fiscales, laborales y mercantiles.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aparece en Tapa blanda, con 176 páginas editadas por Colex, un formato cómodo para consultar paso a paso y llevar a gestoría o reuniones. Al ser el único disponible, concentra la consulta práctica sin depender de pantalla.",
+      "texto": "176 páginas en tapa blanda orientan sobre forma jurídica y obligaciones fiscales, laborales y mercantiles al emprender. Colex publicó la edición en castellano el 2026-08-26, con ISBN 9791370119461, como única encuadernación de formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gestión del absentismo laboral en la empresa. Paso a paso: Cómo actuar ante bajas, ausencias, retrasos y faltas de asistencia del trabajador comparte el terreno de la empresa paso a paso. Su problema es el absentismo; este título abarca forma jurídica y obligaciones fiscales, laborales y mercantiles al emprender.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370651008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f254e7f273c646d4",
+  "fuente_hash": "99893ed10ecae1dc",
   "origen": "meta-web"
 }

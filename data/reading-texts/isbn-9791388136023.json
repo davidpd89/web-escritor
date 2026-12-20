@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que prefieren memorias breves y centradas en los veranos de Stephan Schäfer. No encaja con quien busque una novela de ficción, porque la editorial lo incluye en biografías y memorias.",
+      "texto": "Stephan Schäfer titula 25 últimos veranos (Memorias) un libro breve, de 152 páginas. La referencia a los veranos y la etiqueta Memorias orientan la lectura hacia el recuerdo personal.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 152 páginas se leen en pocas sesiones y se guardan sin ocupar mucho espacio. En Kindle se lleva entero en el móvil y se puede terminar en un fin de semana.",
+      "texto": "Ediciones Maeva ofrece 25 últimos veranos (Memorias), de Stephan Schäfer, en tapa blanda con 152 páginas y también en Kindle. La edición del 2026-06-03, ISBN 9791388136023, no incluye audiolibro. Es un libro breve de memorias, según indica el título, tanto si se elige el impreso como la versión digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Ter: una biografía, de Anna Dot, se anuncia directamente como biografía de El Ter. 25 últimos veranos (Memorias), de Stephan Schäfer, usa en cambio el marco de los veranos y la palabra Memorias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788439744214"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8f727e78482f98c",
+  "fuente_hash": "6c62414268f1d1ae",
   "origen": "meta-web"
 }

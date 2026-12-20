@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791399238037",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stray Cats. Reinventando el rock and roll: 25 (Elepé) se dirige a lectores interesados en la música y, especialmente, en el rock and roll. Eduardo Izquierdo aborda un grupo musical concreto en una obra de 182 páginas, por lo que su enfoque difiere del de una guía general de arte o de una novela.",
+      "texto": "Elepé dedica su número 25 en Stray Cats. Reinventando el rock and roll: 25 (Elepé) a revisar la huella musical y estética del grupo con firma de Eduardo Izquierdo. El volumen reúne 182 páginas pensadas para quienes siguen la cultura del rock y su iconografía. Quien busque un tratado técnico ajeno a la música popular no encontrará ahí su foco.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Stray Cats. Reinventando el rock and roll: 25 (Elepé) está disponible en tapa blanda, con 182 páginas en castellano. Esta edición de Efe Eme permite consultar el volumen en papel y conservarlo junto a otros libros dedicados a la historia y los protagonistas de la música.",
+      "texto": "Efe Eme publica Stray Cats. Reinventando el rock and roll: 25 (Elepé) en tapa blanda, con 182 páginas. no aparecen tapa dura, Kindle ni audiolibro para este título de Eduardo Izquierdo. La consulta de la obra en el catálogo pasa por esa edición impresa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En diálogo con Glenn gould. Política de la música, de Marco Gatto, se acerca por el tratamiento de figuras musicales desde el ensayo, pero Stray Cats. Reinventando el rock and roll: 25 (Elepé) se centra en el rock and roll y la colección Elepé. Frente a El Arte de Gaudí: 11, de Juan Eduardo Cirlot, cambia el objeto de estudio hacia la arquitectura.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387604486",
+        "isbn-9788412837605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07f6c037f89552a4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a7e1298e6d5f7ea6",
+  "origen": "gemini-web"
 }

@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788412561951",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren acercarse a la escucha de música clásica desde un enfoque de ensayo. Quien busque ficción o una biografía de un intérprete concreto tendrá menos encaje.",
+      "texto": "298 páginas dedica Ángel Tomás Lázaro Puebla a enseñar a escuchar música clásica, bajo el rótulo Aventuras musicales. Quien quiera una guía de escucha, y no una historia de la música, tiene aquí ese planteamiento. Editorial Amarante lo publicó en 2022.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, con 298 páginas para leer en papel El arte de escuchar música clásica: (Aventuras musicales) (ENSAYO Y BIOGRAFIAS) y volver a los pasajes que interesen durante la escucha. Es un formato cómodo para consultar en casa junto al equipo de música y anotar ideas, frente a una lectura en pantalla que no consta.",
+      "texto": "El arte de escuchar música clásica aparece solo en tapa blanda, con 298 páginas. Editorial Amarante no registra Kindle ni tapa dura para esta guía de Ángel Tomás Lázaro Puebla. La edición data de 2022.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo entender el arte contemporáneo (ENSAYO Y BIOGRAFIAS), de Rafael López Borrego, comparte el gesto de explicar un arte a quien se acerca a él. El gran orden y la invención del mundo moderno: De los orígenes al Barroco (Música, Pensamiento y Sociedad), de Tomás Marco, se centra en historia musical.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412562002",
+        "isbn-9791399062243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76cc82ad99b90ae2",
+  "fuente_hash": "02563a274d5bf3f7",
   "origen": "meta-web"
 }

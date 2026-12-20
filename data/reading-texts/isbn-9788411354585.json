@@ -1,33 +1,38 @@
 {
   "id": "isbn-9788411354585",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa AGAJ002PO o trabaja en horticultura protegida y necesita bases de cultivo bajo abrigo. No encaja con quien busca jardinería doméstica sin tecnicismos, porque es un manual de 210 páginas de formación.",
+      "texto": "AGAJ002PO delimita el aprendizaje al cultivo bajo abrigo, tema único del título de Elsa Rubio Duce. Desarrolla esa materia en 210 páginas de Avanza Editorial. La publicación editorial data de 2026-10-06.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, edición de Avanza Editorial en castellano. Con 210 páginas resulta manejable para anotar en invernadero o aula y guardar junto a otros manuales del curso.",
+      "texto": "210 páginas en castellano reúne la tapa blanda de Avanza Editorial para AGAJ002PO. No figura Kindle ni audiolibro entre los formatos disponibles. Su ISBN 9788411354585 corresponde a la edición de 2026-10-06.",
       "evidencias": [
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
         "editorial",
-        "idioma",
-        "numero_paginas"
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Personal shopper-IMPE008PO, de Elsa Rubio Duce, coincide autora y editorial, pero cambia sector. Cultivo bajo abrigo-AGAJ002PO aborda horticultura protegida, mientras Personal shopper-IMPE008PO pertenece a imagen personal y comercio, así que el perfil de lector es distinto.",
+      "texto": "Personal shopper-IMPE008PO comparte autora, Elsa Rubio Duce, y código formativo con Cultivo bajo abrigo-AGAJ002PO. La cercanía termina en el formato de manual: uno trata compras personales y el otro cultivo protegido. También cambia el código, IMPE008PO frente a AGAJ002PO.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388586712"
@@ -36,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce4c04a82df2120c",
+  "fuente_hash": "3aad68db8d1a9572",
   "origen": "meta-web"
 }

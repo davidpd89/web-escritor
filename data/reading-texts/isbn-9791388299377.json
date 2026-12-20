@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nunca llegamos a Lisboa: 8 (Narraciones de un naúfrago), de Valencia Sonia, encaja con quien busca biografías y memorias con componente de viajes. Son 168 páginas en tapa blanda de Eolas Ediciones, relato contenido de una experiencia personal; no encaja con quien busca guía turística o ficción.",
+      "texto": "Valencia Sonia reúne en Nunca llegamos a Lisboa: 8 (Narraciones de un naúfrago) un relato vinculado a la memoria y al viaje. Con 168 páginas en Eolas Ediciones, resulta adecuado para quienes buscan crónicas breves de desplazamiento y testimonio personal.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro figura solo en Tapa blanda, con 168 páginas. Ese formato es ligero para llevar en mochila y leer durante un desplazamiento. La edición es de Eolas Ediciones del 2026-10-22.",
+      "texto": "Eolas Ediciones edita Nunca llegamos a Lisboa: 8 (Narraciones de un naúfrago) en tapa blanda (Tapa blanda · Eolas Ediciones) con 168 páginas en castellano. Sus formatos disponibles se reducen a Tapa blanda, con fecha de publicación 2026-10-22 y sin opciones en tapa dura, Kindle o audiolibro. Identificado con el ISBN 9791388299377, el volumen concentra su oferta en una única tirada impresa.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "edicion",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a El viaje de mi padre (Hispánica), de Julio Llamazares, este volumen comparte el cruce entre viaje y memoria, pero su título lo sitúa en el marco de Narraciones de un naúfrago. Frente a Cartas desde Estambul: 3 (Meridianos), de Lady Mary Wortley Montagu, no adopta la forma epistolar de una correspondencia de viaje.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399142549",
+        "isbn-9788420479279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "815f14fbcbb7b3dc",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

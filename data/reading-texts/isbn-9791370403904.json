@@ -1,32 +1,41 @@
 {
   "id": "isbn-9791370403904",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien sigue poder y política y política y actualidad en castellano, con interés por un Estado fragmentado como indica su título de 328 páginas. No encaja con quien busca ficción o lectura en otro idioma, porque la edición es de Editorial Tirant Lo Blanch en tapa blanda.",
+      "texto": "El Líbano como Estado fragmentado es el objeto de Francisco Salvador Barroso Cortés en El desafiante enigma del Líbano: Anatomía de un Estado fragmentado: 1 (Ciencia Política). Quien sigue ciencia política sobre el Líbano encuentra aquí 328 páginas dedicadas a esa fragmentación.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 328 páginas pensadas para consulta y subrayado de una obra de Ciencia Política. El ejemplar de Editorial Tirant Lo Blanch en castellano se maneja bien como libro de estudio.",
+      "texto": "Editorial Tirant Lo Blanch publica El desafiante enigma del Líbano: Anatomía de un Estado fragmentado: 1 (Ciencia Política) en tapa blanda. El volumen tiene 328 páginas en castellano y no figura en otro formato.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El leviatán imaginado: La simbiosis del Estado y la nación (Plural -México-), de Juan Francisco Montalvo Cantú, también piensa el Estado, pero desde la nación. El desafiante enigma del Líbano: Anatomía de un Estado fragmentado: 1 (Ciencia Política) acota en cambio un país, el Líbano, y su fragmentación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370381912"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d448f75d46a820eb",
+  "fuente_hash": "ebbf21b88aa70987",
   "origen": "meta-web"
 }

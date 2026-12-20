@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca relatos en castellano de Carlos Pardos en una edición breve de 176 páginas. Otoños dorados entra en arte y diseño, ensayo, narrativa contemporánea según su ficha editorial, por lo que encaja con lectores de formas cortas y referencias artísticas. No es para quien quiere una novela larga y continuada.",
+      "texto": "Otoños dorados, escrito por Carlos Pardos, se ajusta a quien prefiere piezas breves con sensibilidad visual y literaria. Pregunta Ediciones lo edita en 176 páginas desde el 2026-10-20.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, que es el único recogido y en la edición Tapa blanda · Pregunta Ediciones. Con 176 páginas, es manejable para llevar y para anotaciones a mano. No hay otros formatos listados para elegir.",
+      "texto": "Otoños dorados se comercializa únicamente en Tapa blanda, bajo el ISBN 9791388386053, según la ficha de Pregunta Ediciones. El volumen reúne 176 páginas en castellano con fecha de publicación 2026-10-20, de modo que no hay alternativa en cubierta rígida ni en edición electrónica.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "isbn13",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dos besitos: Relatos para reír por no quemar (Divulgación), de Lucas Pulido, Adrián Melero, coincide con Otoños dorados en el cultivo de la prosa breve, aunque con un registro humorístico marcado. Por su parte, Cuentos de hadas para adultos: 1 (Narrativa), de Jean Qui Rit, desplaza el relato hacia la reelaboración fantástica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411367561",
+        "isbn-9788403525672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8c0002d59c7427c1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

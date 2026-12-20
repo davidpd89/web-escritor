@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Natalia Trigo firma El fin del verano como narrativa contemporánea de 264 páginas. Encaja mejor con quien quiere ficción actual que con quien busca ensayo, poesía o una guía práctica.",
+      "texto": "El fin del verano, de Natalia Trigo, se adscribe a la narrativa contemporánea y lleva el cierre del verano en el propio título. Almadia Aljosan S.r.l.u. lo publica en castellano con 264 páginas, una extensión de novela frente a formatos breves de ficción.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre tapa blanda y Kindle, la elección depende del soporte: papel para leer y prestar, Kindle para llevar las 264 páginas en un dispositivo o en el móvil. Ambos formatos recogen la misma novela de Natalia Trigo.",
+      "texto": "264 páginas suma la tapa blanda de Almadia Aljosan S.r.l.u. para El fin del verano, de Natalia Trigo, con fecha de publicación del 27 de enero de 2026. Junto a ese impreso en castellano figura también Kindle, de modo que la decisión es entre papel en tapa blanda y lectura digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Papeles de un verano, de Javier Serena, comparte con El fin del verano la referencia estival en el título. Se diferencian en la formulación: papeles de un verano frente al cierre que anuncia el título de Natalia Trigo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399183108"
       ]
     }
   ],

@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer sobre la medicina y el caos de la urgencia desde la experiencia de quien trabaja en ella. No encaja con quien busca una novela de ficción sin base profesional, porque el libro de Dr Fco Javier Montero Perez se presenta desde ese terreno.",
+      "texto": "Donde duele el Mundo: Un viaje por la medicina, el alma y el caos de la urgencia, de Dr Fco Javier Montero Perez, se centra en el ámbito médico y la experiencia de la atención urgente. El título relaciona la medicina con una dimensión personal y con las situaciones de urgencia. Su orientación combina narrativa contemporánea y temática sanitaria.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para sus 348 páginas y para leer por capítulos entre turnos. Su extensión permite seguir varios episodios de urgencia sin perder el hilo.",
+      "texto": "Donde duele el Mundo: Un viaje por la medicina, el alma y el caos de la urgencia tiene 348 páginas en tapa blanda. El Autor publica esta edición de Dr Fco Javier Montero Perez en castellano, con fecha editorial de mayo de 2026. El volumen reúne el contenido dedicado a la medicina y las urgencias en esa presentación impresa.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La medicina al desnudo, de Alexios, comparte con Donde duele el Mundo: Un viaje por la medicina, el alma y el caos de la urgencia el interés por mostrar aspectos de la práctica médica. La diferencia está en el enfoque anunciado: Alexios presenta la medicina desde una formulación general, mientras que Dr Fco Javier Montero Perez destaca expresamente la urgencia, el caos y la dimensión personal de la experiencia sanitaria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468598789"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5d2ea3ff00cc0cfe",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

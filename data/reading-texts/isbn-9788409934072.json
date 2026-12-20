@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Infantil y juvenil que disfrutan de aventuras con vampiros y búsquedas, con cuatro protagonistas. No encaja con quien busca terror adulto o novela sin elementos fantásticos, porque es una historia de 170 páginas de fantasía y aventuras.",
+      "texto": "Las aventuras de Fer, Andy, María y Mimoso guían Un vampiro peculiar: En busca del médico de Drácula. Las aventuras de Fer, Andy, María y Mimoso. Claudia Ballester construye un relato de misterio y fantasía ligera alrededor de la búsqueda del médico de Drácula.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 170 páginas editadas por Claudia Ballester Carod. Ese volumen de Claudia Ballester cabe en la mochila y da margen para seguir a Fer, Andy, María y Mimoso en su búsqueda sin dividir la lectura en tomos. La tapa blanda de 2026-10-27 facilita prestar y subrayar durante el curso.",
+      "texto": "Claudia Ballester Carod edita Un vampiro peculiar: En busca del médico de Drácula. Las aventuras de Fer, Andy, María y Mimoso. en tapa blanda como único formato registrado. Cuenta con 170 páginas en castellano y fecha de publicación del 2026-10-27.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "autores",
         "titulo",
-        "fecha_publicacion"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Academia Unicornio. El templo secreto: Narrativa 1 comparte con Un vampiro peculiar: En busca del médico de Drácula. Las aventuras de Fer, Andy, María y Mimoso. el protagonismo de un grupo joven en escenarios fantásticos, pero gira en torno a una academia mágica y no a la figura de Drácula. Baby Unicorns 1 - Un mundo lleno de unicornios bebés mantiene un tono infantil similar, aunque prescinde del componente de intriga gótica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408314707",
+        "isbn-9788419868718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "09d5c4af8fa3ceb1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

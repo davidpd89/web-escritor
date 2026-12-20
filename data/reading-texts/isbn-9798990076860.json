@@ -4,21 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y con adultos que buscan un libro breve de Tracy M Dayment sobre hacer amigos para leer en voz alta o compartir. Sus 33 páginas permiten terminarlo en una sesión corta y volver a él sin que se haga largo. No encaja con quien necesita una historia extensa, capítulos largos o un libro de actividades para ocupar mucho rato.",
+      "texto": "Hacer amigos da título y tema al libro infantil de Tracy M Dayment, publicado por Dayment Legacy Books. Sus 33 páginas lo sitúan como una lectura breve para público infantil. La edición en castellano apareció el 13 de febrero de 2025.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, con 33 páginas, en la edición de Dayment Legacy Books. Es ligero para llevar en la mochila, sujetarlo entre dos personas al leer y guardarlo en una estantería infantil sin ocupar mucho. A cambio, la cubierta se dobla con más facilidad que una tapa dura si se manipula a menudo o se presta.",
+      "texto": "Dayment Legacy Books publica Haciendo Amigos en tapa blanda, con 33 páginas en castellano. Es el único formato entre los disponibles para el título de Tracy M Dayment. Su fecha editorial es el 13 de febrero de 2025.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lilly Bug y Amigos: Las Catarinas Rojas Se Vuelven Verdes, de Kevin Manly, también pone la amistad en el título. Haciendo Amigos, de Tracy M Dayment, se limita a ese asunto en 33 páginas, sin catarinas en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798993258591",
+        "isbn-9798994889619"
       ]
     }
   ],

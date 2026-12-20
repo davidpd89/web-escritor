@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La política, de Patricia Benedicto, pertenece al ámbito del teatro y cuenta con 100 páginas. Su formato literario encaja con lectores adultos interesados en textos dramáticos, mientras que quienes busquen un ensayo de actualidad política o una novela narrativa encontrarán una clase de obra diferente.",
+      "texto": "Patricia Benedicto titula La política una obra incluida en teatro y publicada por Editorial Carpe Noctem. Son 100 páginas en castellano, fechadas el 2 de marzo de 2026, para quien busca teatro con ese asunto en el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 100 páginas de La política se ofrecen en tapa blanda, en una edición de Editorial Carpe Noctem. El volumen físico permite leer el texto teatral y volver a sus pasajes durante una lectura de estudio o una preparación escénica, sin necesidad de utilizar una pantalla.",
+      "texto": "100 páginas en tapa blanda componen la edición de Editorial Carpe Noctem. No figura otro formato disponible.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología de teatro / Theater Anthology, de Hugo Hiriart, comparte el teatro, pero se presenta como antología. La política, de Patricia Benedicto, anuncia un solo asunto, la política, en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073881289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "60b88757d915fdab",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

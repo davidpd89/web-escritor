@@ -1,39 +1,44 @@
 {
   "id": "isbn-9788430995271",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes estudian la Constitución española y buscan repasar sus artículos mediante preguntas. Su planteamiento se orienta a la preparación y revisión de conocimientos jurídicos, frente a una lectura histórica o política de carácter general.",
+      "texto": "Mil cuarenta preguntas sobre la Constitución Española estructuran este manual de práctica jurídica firmado por Vicente J. Valera Gómez de la Peña, en su segunda edición. Sirve para repasar los artículos y sus detalles normativos mediante cuestionarios breves.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 232 páginas y presenta un tamaño reducido, impresión en color y goma de cierre. Estas características permiten guardarla en una mochila o un bolsillo para realizar repasos durante los desplazamientos.",
+      "texto": "Doscientas treinta y dos páginas reúne la tapa blanda de Tecnos, presentada en formato mini a todo color con goma de cierre. Su publicación figura para el 21 de enero de 2027 y no consta alternativa en ebook ni audio.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Martina mini. La Consti: La Constitución Española. Texto normativo (Derecho - Práctica Jurídica) comparte materia y autoría con este volumen. La diferencia reside en el método de estudio: aquel recoge el texto normativo, mientras que este organiza el contenido constitucional mediante preguntas.",
+      "texto": "Frente a Martina mini. La Consti: La Constitución Española. Texto normativo (Derecho - Práctica Jurídica), de Vicente J. Valera Gómez de la Peña, este ejemplar prioriza el cuestionario sobre el articulado corrido. Con Martina mini. Las 1040 preguntas \"clave\" de la LPAC: Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común (Derecho - Práctica Jurídica), de Vicente J. Valera Gómez de la Peña, comparte la mecánica de test pero cambia el foco hacia el procedimiento administrativo.",
       "evidencias": [
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788430995288",
         "isbn-9788430995158"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d798017b18a314d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ad01c7be95e7b8ef",
+  "origen": "gemini-web"
 }

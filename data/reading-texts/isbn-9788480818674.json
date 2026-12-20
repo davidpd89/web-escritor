@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788480818674",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el arte de Jesús María Lazkano y en mirar la naturaleza desde la imagen. No encaja con quien busque una novela, porque su lugar es el libro de arte.",
+      "texto": "Natura fugit interesa a quienes buscan obras relacionadas con el arte y el diseño, dentro de la producción de Jesús María Lazkano. El libro pertenece al catálogo universitario de Navarra y se inscribe en una temática artística.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 192 páginas se hojean con calma y se prestan a detenerse en las imágenes. El formato lo hace accesible para la consulta en casa sin convertirlo en un volumen de exposición.",
+      "texto": "Natura fugit tiene una presentación física de cubierta flexible y una extensión de 192 páginas. El volumen lleva el ISBN 9788480818674 y sale bajo el sello universitario navarro el 22 de abril de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juan Ruiz Soriano. Un pintor pleno del Barroco: 132 (Arte Hispalense) permite comparar dos publicaciones del ámbito artístico. El libro de Álvaro Cabezas García y Jesús Porres Benavides identifica a un pintor y el periodo barroco como objeto de estudio, mientras que Natura fugit se presenta como una obra de Jesús María Lazkano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788477985617"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2106526f61c5413",
-  "origen": "meta-web"
+  "fuente_hash": "a12bf19de9453a61",
+  "origen": "copilot-web"
 }

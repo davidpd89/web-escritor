@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desvaríos en el laberinto digital: 9 (Ucronía) se sitúa entre los relatos y la narrativa contemporánea, con una dimensión ensayística recogida en su descripción editorial. Sus 362 páginas lo acercan al lector adulto interesado en estas formas de escritura, más que a quien busca un libro infantil o una lectura muy breve.",
+      "texto": "Ucronía numera como 9 estos Desvaríos en el laberinto digital de Hernán Ruiz. Kaótica Libros lo incluye entre ensayo, narrativa contemporánea y relatos, con 362 páginas. El laberinto digital del título marca el territorio común de una lectura extensa en piezas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 362 páginas de Desvaríos en el laberinto digital: 9 (Ucronía) están disponibles en tapa blanda. Kaótica Libros publica esta edición en castellano, una opción física para leer y consultar una obra de extensión considerable. El formato permite transportarla sin la rigidez de una cubierta dura.",
+      "texto": "362 páginas en tapa blanda son la única vía impresa registrada para Desvaríos en el laberinto digital: 9 (Ucronía). Kaótica Libros lo publica en castellano y no ofrece Kindle entre los formatos disponibles. El ISBN de esta edición de Hernán Ruiz es 9791399004694.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Naturalezas muertas con minerales: 8 (Ucronía), de Lola Robles, precede inmediatamente en la colección al número 9 de Hernán Ruiz. Frente a los minerales de Lola Robles, Desvaríos en el laberinto digital apunta a un entorno digital.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399004656"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0d31297a24a0eec7",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

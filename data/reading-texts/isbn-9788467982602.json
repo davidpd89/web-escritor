@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Von Eckartsberg y Von Kummant firman una edición integral de 456 páginas de aventuras y ciencia ficción en cómic. Quien prefiera historias breves o solo texto se enfrentará a un volumen considerable.",
+      "texto": "Von Eckartsberg y Von Kummant firman Gung HO. Edición integral (Comic europeo) como volumen integral en cómic europeo. Sus 456 páginas lo sitúan entre las lecturas gráficas extensas, con un único tomo para seguir la obra.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "456 páginas en tapa dura protegen un integral pesado y lo hacen más apto para estantería que para mochila diaria. Es el único formato disponible, sin Kindle que aligere el conjunto.",
+      "texto": "Norma Editorial publica Gung HO. Edición integral (Comic europeo) únicamente en tapa dura. El volumen reúne 456 páginas en esa encuadernación, sin alternativa en tapa blanda, Kindle o audiolibro entre los formatos indicados.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Incal (Integral) comparte con Gung HO. Edición integral (Comic europeo) el planteamiento de tomo integral en cómic. Frente a ese volumen de Alejandro Jodorowsky y MOEBIUS, aquí la autoría corresponde a Von Eckartsberg y Von Kummant.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416709298"
       ]
     }
   ],

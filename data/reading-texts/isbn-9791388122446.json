@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un volumen breve, de 104 páginas, centrado en la imagen de un cuerpo cosido. No encaja con quien prefiera narrativa larga o un poemario extenso.",
+      "texto": "Retales de un cuerpo cosido es una obra poética de Alberto Pulido cuyo título utiliza la imagen de un cuerpo reconstruido mediante fragmentos. Esa metáfora corporal constituye su principal referencia temática y sitúa la propuesta en el ámbito de la poesía para lectores adultos interesados en la expresión simbólica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Retales de un cuerpo cosido, de Alberto Pulido, se ofrece en tapa blanda con 104 páginas, un poemario breve que cabe en una bolsa pequeña y se abre sin esfuerzo. La cubierta flexible facilita hojearlo, volver a un poema concreto y leerlo a ratos sueltos. Para guardarlo entre otros libros de poesía, conviene tratarlo como volumen de uso frecuente más que como pieza de estantería.",
+      "texto": "Retales de un cuerpo cosido tiene 104 páginas y se publica en tapa blanda. Talón de Aquiles edita en castellano esta obra de Alberto Pulido, fechada en diciembre de 2025. El volumen está clasificado como poesía y presenta una extensión de 104 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo referente al alma comparte con Retales de un cuerpo cosido el empleo de conceptos vinculados a la identidad personal como centro de sus títulos poéticos. Carla Laredo sitúa el alma como referencia, mientras que Alberto Pulido utiliza la imagen física de un cuerpo formado por retales. La diferencia está en la dimensión simbólica elegida: el alma en una obra y el cuerpo reconstruido en la otra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388122132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ac6472eb2a3a81e6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

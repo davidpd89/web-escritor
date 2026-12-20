@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que leen poesía en castellano y con jóvenes lectores acostumbrados a la poesía breve de Francisco José Cruz Pérez. No encaja con quien busque una novela juvenil con trama ni con quien espere un libro de prosa larga.",
+      "texto": "De esta orilla a la otra, de Francisco José Cruz Pérez, es una obra de poesía cuyo título introduce la imagen del tránsito entre dos orillas. Forma parte de ITES, identificada en el título con el número 383, y se sitúa entre las publicaciones poéticas de Olé Libros.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 80 páginas hacen de De esta orilla a la otra: 383 (ITES) un libro breve, fácil de llevar y de leer en pocas sesiones. Es la única presentación disponible, adecuada para la lectura pausada y la relectura de poemas sueltos.",
+      "texto": "Con 80 páginas, De esta orilla a la otra se publica en tapa blanda dentro de la colección ITES de Olé Libros. Esta edición en castellano está identificada con el ISBN 9791388285523 y tiene fecha de publicación editorial 2026-07-13.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diáspora de la luz: 394 (ITES), de Mamen Pérez, comparte con De esta orilla a la otra: 383 (ITES) su pertenencia a la colección ITES. Ambos títulos utilizan imágenes relacionadas con el desplazamiento, pero Francisco José Cruz Pérez plantea el paso entre orillas, mientras Mamen Pérez introduce la dispersión de la luz.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388285264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a0e6d3ac60b57e85",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

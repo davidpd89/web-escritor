@@ -1,41 +1,57 @@
 {
   "id": "isbn-9788408294085",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a familias que buscan organizar sus vacaciones teniendo en cuenta la época del año, el presupuesto y las necesidades de los menores. Su planteamiento resulta más cercano a la planificación familiar que a la consulta detallada de un único destino.",
+      "texto": "Familias con niños y adolescentes que buscan organizar rutas mes a mes encuentran en este título un planificador con 300 ideas para viajar. La propuesta reúne aportaciones de Joe Bindloss, Joanna Cooke, Sam Haddad, Patrick Kinsella, Craig Mclachlan, Mara Vorhees y Tasmin Waby para distintos presupuestos y estaciones.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Planificador de viajes mes a mes vertebra las 300 ideas para viajar en familia de este volumen, ajustadas a distintos presupuestos y estaciones. Joe Bindloss, Joanna Cooke, Sam Haddad, Patrick Kinsella, Craig Mclachlan, Mara Vorhees y Tasmin Waby firman una obra en castellano que Geoplaneta edita en libro de cartón. Su enfoque combina Viajes y Ocio y tiempo libre con fecha de publicación de 2025-10-01.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Geoplaneta contiene 256 páginas en castellano. La encuadernación rígida favorece su conservación como libro de consulta familiar al preparar las vacaciones de diferentes meses del año.",
+      "texto": "Geoplaneta publica esta edición en libro de cartón con 256 páginas en castellano. El catálogo registra únicamente Tapa dura como opción disponible para el ISBN 9788408294085.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Japón 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) la orientación hacia la planificación turística y la participación de Craig Mclachlan. La diferencia está en que este volumen organiza propuestas familiares por meses, mientras que aquel desarrolla itinerarios y recursos para un país concreto.",
+      "texto": "Frente a Japón 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), este volumen prioriza un calendario de ideas familiares en lugar de una guía centrada en un solo destino. Con Allí donde fueres... comparte la presencia de Patrick Kinsella, aunque aquí el eje es la planificación anual y no consultas puntuales de etiqueta.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788408285885"
+        "isbn-9788408285885",
+        "isbn-9788408324331"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddcc49e61c32d85d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cfa176cc7a6ff440",
+  "origen": "gemini-web"
 }

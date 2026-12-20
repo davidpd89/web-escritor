@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una propuesta breve de autoayuda de 108 páginas de Eduardo Sierra Roffe sobre la verdad sentida. No encaja con quien quiera novela o manual largo, porque Bubok Publishing lo incluye en desarrollo personal y es un volumen corto.",
+      "texto": "Eduardo Sierra Roffe firma La verdad que se siente bajo el sello de Bubok Publishing, con un enfoque de autoayuda de extensión breve. Quienes busquen un volumen de 108 páginas centrado en la reflexión personal encontrarán aquí una propuesta directa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 108 páginas que se terminan en una tarde y se guardan sin ocupar apenas. Al ser tapa blanda de Bubok Publishing, resulta fácil de llevar para releer fragmentos y anotar.",
+      "texto": "Bubok Publishing edita La verdad que se siente únicamente en tapa blanda, con fecha de publicación del 2026-11-16. Este ejemplar reúne 108 páginas en castellano sin alternativa digital listada en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El peso de quien no eres, de Eduardo Vallejo Echavarría comparte con La verdad que se siente el terreno de la autoayuda en español. Cada título plantea su recorrido con otro autor y una extensión distinta de la de las 108 páginas de Eduardo Sierra Roffe.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468597348"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "167676aa2f8b608b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

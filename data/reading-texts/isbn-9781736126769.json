@@ -1,26 +1,44 @@
 {
   "id": "isbn-9781736126769",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad y en el abuso de la fe que anuncia el título. Quien busque ficción o un texto devocional sin ese enfoque crítico tendrá menos encaje.",
+      "texto": "Alba Onofrio examina la violencia espiritual y los fenómenos religiosos que abusan de la fe. Violencia Espiritual y Fenómenos Religiosos Que Abusan de le Fe se dirige a ese debate religioso concreto, en 140 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 140 páginas en un ejemplar físico para subrayar y releer por partes. Es el formato a elegir si se quiere tenerlo en papel y consultarlo sin pantalla.",
+      "texto": "140 páginas en tapa blanda forman Violencia Espiritual y Fenómenos Religiosos Que Abusan de le Fe, de Alba Onofrio, en Lulu Press. La edición en castellano del 2022-10-28 no registra Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alquimia espiritual, de Nicomedes Zuloaga, comparte el vocabulario espiritual, pero desde la alquimia. El libro de Alba Onofrio se centra en abuso y violencia dentro de fenómenos religiosos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9780557510078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da2879e8d5be76da",
+  "fuente_hash": "c925d1d6f7e26550",
   "origen": "meta-web"
 }

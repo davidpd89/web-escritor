@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo sobre poder y política en formato colectivo: Extramuros: Corriente Cálida reúne a VVAA Varios Autores en 148 páginas de Levanta Fuego. La clasificación editorial lo acerca también a ciencia e historia, así que conviene a quien acepta varias miradas sobre un mismo campo. No encaja con quien busca una sola voz narrativa, una novela o un tratado firmado por un único especialista.",
+      "texto": "VVAA Varios Autores firman Extramuros: Corriente Cálida, ensayo breve de 148 páginas publicado por Levanta Fuego el 2025-05-12. La editorial lo incluye en ciencia, historia y poder y política, mezcla que define su lector. La autoría colectiva lo diferencia de un ensayo firmado por una sola voz.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, la edición de Levanta Fuego deja Extramuros: Corriente Cálida en un volumen breve de 148 páginas, fácil de transportar y de leer por partes. Es útil para subrayar ideas de un ensayo colectivo y volver a un texto concreto sin cargar un tomo grande. Para uso intensivo en mesa o préstamo frecuente, la cubierta flexible pide proteger los bordes.",
+      "texto": "Levanta Fuego publica Extramuros: Corriente Cálida en tapa blanda, con 148 páginas en castellano y fecha 2025-05-12. VVAA Varios Autores no constan en Kindle ni audiolibro entre los formatos disponibles. El ensayo colectivo se lee en esa edición impresa breve.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "titulo",
-        "numero_paginas",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todo nuevo bajo el sol: Corriente Cálida: 7, de VVAA Varios Autores, comparte colección y autoría colectiva con Extramuros: Corriente Cálida. Extramuros se diferencia por no llevar número en su título, frente al 7 del otro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399008142"
       ]
     }
   ],

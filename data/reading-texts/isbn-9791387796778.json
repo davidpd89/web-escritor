@@ -1,27 +1,41 @@
 {
   "id": "isbn-9791387796778",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la economía y empresa y quiere leer 20 casos de éxito reunidos por Francesc Casanovas Garcia en Empresarios Que Cambiaron Las Reglas Del Juego: 20 casos de éxito. No encaja con quien busca manuales de fiscalidad o de gestión del talento, porque aquí el foco son empresarios y no impuestos.",
+      "texto": "Veinte casos de éxito articulan Empresarios Que Cambiaron Las Reglas Del Juego: 20 casos de éxito, obra de Francesc Casanovas Garcia para lectores interesados en trayectorias empresariales. Profit Editorial reúne el volumen en 168 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 168 páginas se llevan fácil y sirven para subrayar casos concretos. En Kindle, el mismo contenido queda disponible en el móvil para consultas rápidas entre reuniones.",
+      "texto": "Profit Editorial publica este título en tapa blanda y en Kindle, con 168 páginas en la edición impresa. La versión en rústica marca el formato físico de referencia, mientras que Kindle replica el contenido en soporte electrónico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a IA. Guía práctica para pymes: Planes de acción, herramientas y casos prácticos, que desciende a herramientas operativas, este libro se apoya en perfiles de empresarios. Con Bitcoin: una nueva forma de propiedad privada (Ventana Abierta) difiere en su enfoque de casos biográficos frente al análisis de un activo concreto.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387874629",
+        "isbn-9788430994205"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a68a81b4fdffe487",
-  "origen": "meta-web"
+  "fuente_hash": "c39a848813521c07",
+  "origen": "gemini-web"
 }

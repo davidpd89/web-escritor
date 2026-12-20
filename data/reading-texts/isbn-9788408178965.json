@@ -1,40 +1,54 @@
 {
   "id": "isbn-9788408178965",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien planea un itinerario largo por Australia y quiere una guía completa para consultar por regiones. No encaja con quien busca novela o relato de viajes, porque Australia 4 (Guías de País Lonely Planet) es una guía de viajes.",
+      "texto": "Australia ocupa 1128 páginas en Guías de País Lonely Planet. Es un volumen para preparar un viaje largo por el país, con Brett Atkinson entre sus autores.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Australia 4 pertenece a Guías de País Lonely Planet y el título lo identifica como el n.º 4. Geoplaneta lo publicó en 2018 con Carolyn Bain y Cristian Bonetto entre sus autores. El enfoque es el país entero, Australia, sin recortarlo a una región o una ciudad.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 1128 páginas, sirve como volumen de referencia para anotar y comparar rutas. Al estar solo en ese formato, concentra toda la información sin necesidad de varios libros.",
+      "texto": "1128 páginas en tapa blanda de Geoplaneta componen Australia 4, de Guías de País Lonely Planet. Brett Atkinson y Kate Armstrong no cuentan con Kindle en los formatos de esta edición de 2018. El impreso voluminoso en castellano es la opción recogida.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección con California 4 (Guías de País Lonely Planet) y con Australia 5: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet). Con California 4 comparte autores como Brett Atkinson; con Australia 5, la actualización del mismo destino, mientras este es Australia 4 de 2018.",
+      "texto": "Australia 5: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) mantiene Australia y añade rutas, mapas y consejos en el subtítulo. Indonesia 5 (Guías de País Lonely Planet) cambia el país por Indonesia con la misma colección.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "fecha_publicacion"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408218746",
-        "isbn-9788408181798"
+        "isbn-9788408213765"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "539e07e3d48577f3",
+  "fuente_hash": "25d357e22c18401e",
   "origen": "meta-web"
 }

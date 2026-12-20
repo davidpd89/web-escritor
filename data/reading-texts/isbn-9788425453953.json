@@ -1,30 +1,40 @@
 {
   "id": "isbn-9788425453953",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que quieren entrar en el psicoanálisis lacaniano desde su teoría y su técnica clínica. No es una lectura ligera de divulgación general: Bruce Fink desarrolla el tema en 400 páginas.",
+      "texto": "Bruce Fink presenta una introducción clínica al psicoanálisis lacaniano, con teoría y técnica. Se dirige a quien estudia o practica clínica psicoanalítica y busca ese marco concreto.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Introducción clínica al psicoanálisis lacaniano: Teoría y técnica (Biblioteca de Psicoanálisis), de Bruce Fink, se ofrece en tapa blanda y en Kindle. La tapa blanda de Herder Editorial conviene para estudiar sus 400 páginas con subrayados, notas al margen y idas y vueltas entre teoría y técnica. El Kindle conviene para llevarlo a clase o a consulta en el móvil y localizar un término concreto sin cargar el tomo.",
+      "texto": "400 páginas alcanza la versión en tapa blanda de Herder Editorial. Kindle figura además entre los formatos disponibles de Introducción clínica al psicoanálisis lacaniano: Teoría y técnica (Biblioteca de Psicoanálisis).",
       "evidencias": [
-        "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enseñanza de 7 conceptos cruciales del psicoanálisis (Biblioteca de Psicoanálisis) comparte colección y campo psicoanalítico. Juan David Nasio ordena su propuesta en 7 conceptos, mientras Bruce Fink se centra en la clínica lacaniana, su teoría y su técnica.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425454714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d8bd19878600520",
+  "fuente_hash": "7108ef971989559e",
   "origen": "meta-web"
 }

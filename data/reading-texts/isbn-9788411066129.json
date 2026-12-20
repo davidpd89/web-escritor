@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788411066129",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia medicina y necesita diferenciar causas de linfadenopatias con Diagnostico diferencial en linfadenopatias de GONZALEZ. No encaja con quien busca divulgación general ajena a Manuales y formación.",
+      "texto": "Diagnostico diferencial en linfadenopatias se dirige al diagnóstico diferencial en linfadenopatias. GONZALEZ lo desarrolla como manual de 330 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diagnostico diferencial en linfadenopatias se ofrece en Tapa blanda y tiene 330 páginas. Ese desarrollo de 330 páginas en tapa blanda facilita consulta en rotación y subrayado.",
+      "texto": "Panamericana publica Diagnostico diferencial en linfadenopatias en tapa blanda. Son 330 páginas en castellano.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico sitúa el diagnóstico en el laboratorio clínico y en neoplasias mieloproliferativas crónicas. Este título, en cambio, se concentra en linfadenopatias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410544925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a8dd8fcc099c098",
+  "fuente_hash": "af581839928b0b0c",
   "origen": "meta-web"
 }

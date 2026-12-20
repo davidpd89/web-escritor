@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788425921452",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de derecho, juristas e investigadores interesados en la organización del poder legislativo y la representación política. Su carácter académico lo aleja de las lecturas divulgativas de iniciación a la política.",
+      "texto": "Especialistas en derecho público y estudiosos de las cámaras hallan en El parlamentarismo en el s. XXI el balance del encuentro celebrado en Sevilla en marzo de 2025 por la Asociación de Constitucionalistas de España. El volumen repasa partidos, descentralización, Unión Europea, género, jóvenes juristas y docencia.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 656 páginas en castellano. Por su extensión y la diversidad de contribuciones académicas, el ejemplar físico permite trabajar por temas, incorporar anotaciones y señalar pasajes para consultas posteriores.",
+      "texto": "Un volumen de 656 páginas en tapa blanda define la edición de El parlamentarismo en el s. XXI bajo el sello Centro de Estudios Politicos y Constitucionales. Su publicación en castellano figura fechada el 22 de noviembre de 2026 sin variantes digitales ni de cubierta rígida.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Los límites al poder del estado: Diez reglas fiscales (Derecho y Libertad), de Ricardo Manuel Rojas, centrado en reglas fiscales, este volumen reúne aportaciones colectivas sobre el funcionamiento de las cámaras y su relación con otros órganos del Estado. Con Visto para sentencia: JUECES E IDEOLOGÍA EN LA JUSTICIA ESPAÑOLA: 1 (SINGULAR), de José Antonio Martín Pallín comparte el marco institucional español, pero prioriza la función judicial frente a la dinámica parlamentaria.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786316631664",
+        "isbn-9788432321764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f9a1bfcef5c5c5c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "460677edde6d9670",
+  "origen": "gemini-web"
 }

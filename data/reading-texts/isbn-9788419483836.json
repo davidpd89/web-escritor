@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere cocinar platos chinos con apoyo visual, como anuncia el título La cocina china ilustrada (Cook&Play). No encaja con quien busque recetas de otra tradición culinaria ni con quien prefiera un recetario centrado en un solo ingrediente.",
+      "texto": "Margot Zhang presenta La cocina china ilustrada (Cook&Play) en 128 páginas. El carácter ilustrado, señalado en el propio título, acompaña a la cocina china como tema único del volumen de Col&col Ediciones. Quien compare con cocinas de otros países encuentra aquí esa delimitación geográfica desde la portada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda y tiene 128 páginas. La cubierta flexible facilita transportarlo y abrirlo en la cocina, aunque conviene apoyarlo sobre una superficie plana para consultar una receta mientras se cocina.",
+      "texto": "Col&col Ediciones publica La cocina china ilustrada (Cook&Play), de Margot Zhang, en tapa blanda. Son 128 páginas en castellano, con ISBN 9788419483836. La fecha editorial consignada es 2026-03-25, sin versión en Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cocina india ilustrada (Cook&Play), de Pankaj Sharma y Sandra Salmandjee, comparte colección y formato ilustrado. La cocina china ilustrada (Cook&Play), de Margot Zhang, cambia la cocina india por la china y se resuelve en 128 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788419483652"
       ]
     }
   ],

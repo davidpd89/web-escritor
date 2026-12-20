@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una preciosa vaquilla centra el título de Ariol 4, cómic infantil de Emmanuel Guibert con humor. Quien prefiera texto continuo o temas de adultos no encontrará aquí su tipo de lectura.",
+      "texto": "Una preciosa vaquilla da título al tomo que el propio nombre identifica como Ariol 4, cómic infantil de humor y aventuras de Emmanuel Guibert. Quien ya sigue a Ariol entra por el cuarto volumen; quien empieza, sabe que hay entregas anteriores.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "128 páginas flexibles se manejan bien para leer en casa o llevar el tomo sin añadir mucho peso. Para conservarlo tras muchas relecturas infantiles, la tapa blanda pide más cuidado que una encuadernación rígida.",
+      "texto": "128 páginas en rústica, en castellano y con ISBN 9791387744199: así presenta Kómikids Ariol 4. Una preciosa vaquilla desde el 2026-03-11. Los formatos disponibles se limitan a ese tomo impreso de Emmanuel Guibert, sin Kindle ni audiolibro en la ficha de formatos.",
       "evidencias": [
         "numero_paginas",
+        "idioma",
+        "isbn13",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ariol 10. Bailarines por un día, de Emmanuel Guibert, sigue al mismo personaje en un tomo posterior de la serie. Anatol Lapifia Vol.3 ¡Nadie A La Vista!, de Anne Didier, Olivier Muller, cambia de protagonista y de autores dentro del cómic infantil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387744236",
+        "isbn-9788412399721"
       ]
     }
   ],

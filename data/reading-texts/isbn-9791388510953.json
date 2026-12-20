@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791388510953",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en impuestos e incentivos tributarios con finalidad ambiental en Cataluña. Rodolfo Salassa Boix propone un test de calificación ambiental, un planteamiento técnico para juristas y fiscalistas. No encaja con quien busque consejos prácticos de ahorro fiscal o una lectura ambiental divulgativa.",
+      "texto": "Cataluña y sus impuestos e incentivos tributarios ambientales son el objeto de La tributación ambiental en Cataluña. Rodolfo Salassa Boix aplica un test de calificación ambiental en 284 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Atelier Libros es en tapa blanda y suma 284 páginas. Es manejable para consulta y anotación durante el estudio de impuestos e incentivos. Entre los formatos disponibles no consta Kindle ni audiolibro para leerlo en el móvil o escucharlo.",
+      "texto": "284 páginas en tapa blanda publica Atelier Libros para Rodolfo Salassa Boix. La tributación ambiental en Cataluña: un test de calificación ambiental de impuestos e incentivos tributarios queda en papel y en castellano. No se lista Kindle ni audiolibro.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adjudicación estratégica de las actividades extractivas: los concursos mineros sostenibles comparte sostenibilidad en clave jurídica, desde la minería. La tributación ambiental en Cataluña: un test de calificación ambiental de impuestos e incentivos tributarios se queda en tributación catalana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388510854"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d3f6a792299d0e9",
+  "fuente_hash": "33c520a4c75969da",
   "origen": "meta-web"
 }

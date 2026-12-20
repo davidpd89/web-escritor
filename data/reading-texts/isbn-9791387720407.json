@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de narrativa contemporánea que prefieren libros cortos, de 100 páginas. Quien busque una novela larga o de género marcado encontrará una propuesta breve titulada El eco de lo que fui.",
+      "texto": "El eco de lo que fui anuncia una mirada hacia lo que se fue, en narrativa contemporánea y también vinculada a familia y crianza. Sus 100 páginas de Ediciones Whitby, publicadas el 13 de noviembre de 2025, lo dejan en una lectura breve. Quien busca esa brevedad con un título en primera persona tiene aquí su referencia.",
       "evidencias": [
+        "titulo",
         "categorias",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Ediciones Whitby, en castellano, para una narrativa contemporánea de solo 100 páginas. Es un volumen ligero para transportarlo a diario, leerlo en sesiones cortas y terminarlo sin dedicarle muchas jornadas ni ocupar apenas en la estantería. No hay Kindle entre los formatos disponibles, así que quien lea sobre todo en el móvil deberá pasar al papel.",
+      "texto": "100 páginas en tapa blanda componen El eco de lo que fui en Ediciones Whitby, en castellano. La fecha editorial es el 13 de noviembre de 2025 para esta narrativa contemporánea. No hay otro formato entre los disponibles, ni Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "idioma",
+        "numero_paginas",
+        "formatos_disponibles",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la sombra de las muchachas en flor (En busca del tiempo perdido 2) (Literaturas) comparte el tiempo perdido como horizonte, pero se identifica como el n.º 2 de su serie. Lo que no era ruido (Matchstories) cambia el eco por el ruido negado en su título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055520",
+        "isbn-9788410299290"
       ]
     }
   ],

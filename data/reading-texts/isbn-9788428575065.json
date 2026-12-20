@@ -1,42 +1,57 @@
 {
   "id": "isbn-9788428575065",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La oración con salmos durante Cuaresma y Pascua es el centro de Respirar Salmos: Invitaciones para orar en tiempo de Cuaresma y Pascua (Materiales litúrgicos pastorales). Dolores Aleixandre y María Dolores López Guzmán firman una obra de orientación religiosa y pastoral. Se ajusta a lectores adultos interesados en la oración cristiana, no a quienes buscan una novela o un estudio histórico general.",
+      "texto": "Dolores Aleixandre y María Dolores López Guzmán reúnen invitaciones de oración pensadas para la Cuaresma y la Pascua. Con 114 páginas en Editorial San Pablo, encaja con quienes buscan materiales litúrgicos pastorales para esos tiempos del calendario.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 114 páginas en tapa blanda, Respirar Salmos: Invitaciones para orar en tiempo de Cuaresma y Pascua (Materiales litúrgicos pastorales) puede mantenerse a mano durante los periodos litúrgicos que indica su título. La edición en castellano de Editorial San Pablo permite consultar en papel sus propuestas de oración sin utilizar dispositivos electrónicos.",
-      "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
         "editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Contar a Jesús (EL POZO DE SIQUEM): Lectura orante de 24 textos del evangelio: 503 (El Pozo de Siquén) comparte con Respirar Salmos: Invitaciones para orar en tiempo de Cuaresma y Pascua (Materiales litúrgicos pastorales) la autoría de Dolores Aleixandre y el enfoque de oración. El primero trabaja textos evangélicos; el segundo, firmado también por María Dolores López Guzmán, se centra en los salmos durante Cuaresma y Pascua.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La oración a partir de los salmos organiza este cuaderno de trabajo litúrgico-pastoral. Su propuesta se ciñe a los ciclos de Cuaresma y Pascua dentro del catálogo de Religión y espiritualidad.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial San Pablo dispone Respirar Salmos: Invitaciones para orar en tiempo de Cuaresma y Pascua (Materiales litúrgicos pastorales) exclusivamente en tapa blanda, con 114 páginas en castellano. Consta bajo la edición Tapa blanda · Editorial San Pablo, fechada el 2026-02-11, con el ISBN 9788428575065. Para quien busque estos materiales litúrgicos pastorales, la ficha no registra alternativa en Kindle ni en audiolibro.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contar a Jesús (EL POZO DE SIQUEM): Lectura orante de 24 textos del evangelio: 503 (El Pozo de Siquén), de Dolores Aleixandre, mantiene la misma vocación de lectura orante, mientras que Viacrucis para acompañar a Jesús (Materiales litúrgico-pastorales), de Juan Antonio Carrera, propone otro recorrido devocional. A diferencia del seguimiento de escenas evangélicas o del viacrucis, este libro se apoya en los salmos para Cuaresma y Pascua.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788429333107"
+        "isbn-9788429333107",
+        "isbn-9788428575010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "851e6a9da9ed4291",
-  "origen": "copilot-web"
+  "fuente_hash": "ec272342addb6a4f",
+  "origen": "gemini-web"
 }

@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de arte y diseño interesados en una antología de filias artísticas panamericanas. Sus 376 páginas y el número del título indican lectura pausada y de consulta, no una biografía única. No encaja con quien busque la vida lineal de un solo artista o un libro breve de imágenes.",
+      "texto": "Filias artísticas panamericanas es el asunto que anuncia American Friends: Una antología de filias artísticas panamericanas: 1, de Alberto Casal González. Su forma de antología lo separa de una biografía centrada en una sola trayectoria.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el único formato para 376 páginas de antología, más cómoda en mesa que en transporte diario. Permite anotar y volver a textos concretos de la selección. Al no haber Kindle, no se puede llevar en el móvil.",
+      "texto": "Bandini Editora ofrece American Friends: Una antología de filias artísticas panamericanas: 1 en tapa blanda, con 376 páginas en castellano. Alberto Casal González firma este volumen identificado con el número 1. Su fecha de publicación es 2026-11-02 y el formato recogido es únicamente el impreso en tapa blanda.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Leonardo. El Genio Universal: 3 (Arte) se organiza alrededor de una figura nombrada en el título. American Friends: Una antología de filias artísticas panamericanas: 1 anuncia, en cambio, una antología de vínculos artísticos panamericanos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466239028"
       ]
     }
   ],

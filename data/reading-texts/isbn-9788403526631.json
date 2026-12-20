@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia y en la crónica de un olvido en torno a la fosa de Lorca, contada por Ian Gibson. No encaja con quien busque ficción ligera, porque sus 336 páginas se centran en un tema histórico y documental.",
+      "texto": "La fosa de Lorca y el olvido que la rodea constituyen el objeto de No me encontraron, de Ian Gibson. Es una crónica histórica que toma como centro una cuestión concreta relacionada con Federico García Lorca, dentro de una obra de divulgación de 336 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, No me encontraron: La fosa de Lorca: crónica de un olvido (Divulgación) tiene 336 páginas. Esa extensión cabe en un bolso o en una estantería junto a otros volúmenes de Aguilar. La tapa blanda deja abrir el libro y marcar páginas durante la lectura.",
+      "texto": "No me encontraron: La fosa de Lorca: crónica de un olvido (Divulgación) se publica en tapa blanda, con 336 páginas. Aguilar edita esta obra de Ian Gibson en castellano, con fecha de publicación del 21 de mayo de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Federico García Lorca (Serie Mayor) comparte con No me encontraron: La fosa de Lorca: crónica de un olvido (Divulgación) el interés por Federico García Lorca. Ian Gibson firma ambas obras, pero la primera toma al escritor como objeto biográfico, mientras que la segunda delimita su investigación a la fosa y al olvido que la rodea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491998815"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "defc4ecdac3973f8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Confesión en la Piedra del Sol, de Antonio Peláez Martos, figura en Narrativa contemporánea con 360 páginas. Quien busque un libro breve o infantil encontrará una extensión y un registro distintos.",
+      "texto": "Antonio Peláez Martos sitúa Confesión en la Piedra del Sol en torno a una confesión y a la Piedra del Sol nombrada en el título. Aliar 2015 Ediciones lo clasifica en narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "360 páginas en tapa blanda de Aliar 2015 Ediciones se transportan mejor que en tapa dura. Kindle no figura entre los formatos disponibles.",
+      "texto": "Aliar 2015 Ediciones publica Confesión en la Piedra del Sol, de Antonio Peláez Martos, en castellano y tapa blanda con 360 páginas. Su ISBN es 9791388058400 y la fecha de publicación indicada es 2026-02-10. Kindle y audiolibro no aparecen entre los formatos disponibles para esta narrativa contemporánea.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fe, de José Garzón Moreta, resume su asunto en una sola palabra, mientras Confesión en la Piedra del Sol combina confesión y un referente concreto. La desaparición de Andrea, de Jim Ballarin, centra el título en Andrea y su desaparición.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388282058",
+        "isbn-9791388264092"
       ]
     }
   ],

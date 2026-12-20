@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diarios de 2001 a 2006 articulan La persistencia de la memoria: Diarios I (2001-2006) (Biografías), de José María Lassalle, apta para quien sigue diarios y ensayo memorialístico. No encaja con quien prefiera manuales técnicos o relatos de ficción pura.",
+      "texto": "Los diarios personales de José María Lassalle correspondientes al periodo 2001-2006 constituyen el contenido de La persistencia de la memoria: Diarios I (2001-2006) (Biografías). La obra pertenece a la escritura autobiográfica y presenta un marco temporal delimitado para quienes buscan testimonios personales organizados en forma de diario.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle permiten abordar sus 472 páginas en Taurus según el hábito de cada lector. El volumen físico conviene para conservar la serie completa, mientras Kindle aligera el traslado de una obra extensa.",
+      "texto": "La persistencia de la memoria: Diarios I (2001-2006) (Biografías) puede adquirirse en tapa blanda o Kindle. La edición impresa de Taurus tiene 472 páginas y corresponde al ISBN 9788430628612; Kindle ofrece la alternativa digital para leer los diarios de José María Lassalle.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El desorden de cumplir años (Obras diversas), de María Fernández-Miranda, comparte con La persistencia de la memoria el interés por el paso del tiempo y la experiencia personal. José María Lassalle delimita su escritura mediante unos diarios fechados entre 2001 y 2006, mientras que el título de María Fernández-Miranda sitúa el cumplimiento de años como asunto central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788401040252"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5ec863d3163a9e1e",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

@@ -1,43 +1,46 @@
 {
   "id": "isbn-9791388586286",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que preparan la cualificación AGAU27 y buscan base agraria con Félix Sánchez Paredes. No encaja con quien quiere novela o historia general, porque Formación integral para agricultores-AGAU27 está en manuales y formación.",
+      "texto": "Formación integral para agricultores-AGAU27 enseña contenidos formativos orientados a la actividad agraria bajo la firma de Félix Sánchez Paredes. La editorial vincula este manual con ensayo y ciencia en su catálogo de 2026-10-15.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 180 páginas de Formación integral para agricultores-AGAU27 facilitan el estudio continuado y el transporte a cursos. Es el único formato disponible en Ediciones Playa Blanca.",
+      "texto": "Ediciones Playa Blanca publica esta obra únicamente en tapa blanda con 180 páginas. El registro de la ficha identifica el ejemplar como Tapa blanda · Ediciones Playa Blanca en castellano.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Prácticas y métodos de producción ecológica, integrada y biodinámica-AGAU41 por compartir autor, Félix Sánchez Paredes, y enfoque agrario formativo, pero aquel se centra en métodos de producción y este en formación integral AGAU27. Frente a Distribución, reparto y recogida de productos alimenticios a domicilio-COML0010, ambos son manuales del mismo autor, aunque uno trata logística alimentaria y el otro agricultura.",
+      "texto": "Frente a Logística de flotas y sistemas telemáticos-COML009PO, de Félix Sánchez Paredes, este volumen se centra en la capacitación agrícola en lugar de los sistemas telemáticos de flota. Con Prácticas y métodos de producción ecológica, integrada y biodinámica-AGAU41, de Félix Sánchez Paredes comparte la materia de producción en el campo, aunque aquí el enfoque abarca la formación integral del agricultor.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388586545",
+        "isbn-9791388586323",
         "isbn-9791388586095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "468dc42f88e57a43",
-  "origen": "meta-web"
+  "fuente_hash": "2091d43c3b658170",
+  "origen": "gemini-web"
 }

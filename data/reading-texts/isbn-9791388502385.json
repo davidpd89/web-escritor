@@ -1,30 +1,41 @@
 {
   "id": "isbn-9791388502385",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien enseña en Educación Primaria y quiere trabajar la experimentación y la tecnología en el taller. No encaja con quien busque un relato o una introducción general a la tecnología, porque el libro de Ángel Javier Lozano Núñez se centra en comprender a través de construir en el aula.",
+      "texto": "Ángel Javier Lozano Núñez lleva la experimentación y la tecnología al taller de Educación Primaria. Construir para comprender resume en el título el gesto de construir como vía de aprendizaje.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, así que la decisión es si conviene tenerlo en papel para el trabajo en el taller. Construir para comprender: experimentación y tecnología en el taller de Educación Primaria tiene 56 páginas en castellano, una extensión breve que permite localizar una actividad, consultarla entre sesiones y llevar el ejemplar de un aula a otra. Su publicación es de 2026-10-23 y su uso es de consulta, no de lectura seguida, por lo que el papel facilita marcar páginas y volver a un apartado concreto.",
+      "texto": "Palmito Books lo edita en tapa blanda, con 56 páginas en castellano. Es el único formato disponible para Construir para comprender: experimentación y tecnología en el taller de Educación Primaria.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "titulo",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Propuesta didáctica para el área de Educación Física en 5º curso de Educación Primaria: deportes alternativos, de Daniel Monterde Martín, se acota a Educación Física y a 5º curso. Este título se acota en cambio al taller, la experimentación y la tecnología.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388535277"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d7cf3eea6543c76",
+  "fuente_hash": "049a75b39fc1b721",
   "origen": "meta-web"
 }

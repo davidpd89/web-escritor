@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marion Fayolle presenta La atracción en 128 páginas de cómic y novela gráfica con romance juvenil. Quien busque solo texto narrativo o una historia larga encontrará una lectura visual y breve.",
+      "texto": "Marion Fayolle firma La atracción como cómic y novela gráfica de orientación juvenil y romántica. Sus 128 páginas lo sitúan en una lectura gráfica breve frente a una novela en prosa.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "128 páginas de La atracción, de Marion Fayolle, están en tapa blanda de Nórdica Libros y en Kindle. Al tratarse de cómic y novela gráfica, el papel mantiene el tamaño de página pensado para el dibujo; Kindle gana en portabilidad, pero obliga a ampliar viñetas si la pantalla es pequeña.",
+      "texto": "128 páginas tiene La atracción en tapa blanda, publicada por Nórdica Libros el 23 de febrero de 2026. Marion Fayolle también consta en Kindle, de modo que cabe elegir entre el volumen impreso en castellano y la versión digital de la misma obra gráfica.",
       "evidencias": [
         "numero_paginas",
         "titulo",
+        "edicion",
+        "editorial",
+        "sinopsis_editorial",
         "autores",
         "formatos_disponibles",
-        "editorial",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nana nº 01/21: 1 (Manga Shojo), de Ai Yazawa, comparte el terreno gráfico juvenil y sentimental. La atracción, de Marion Fayolle, se distingue porque no se presenta como entrega numerada de una serie larga, sino como título único de 128 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788491460084"
       ]
     }
   ],

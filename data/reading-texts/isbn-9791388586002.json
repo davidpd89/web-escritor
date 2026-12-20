@@ -1,43 +1,46 @@
 {
   "id": "isbn-9791388586002",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita formación breve en negociación y resolución de conflictos con Negociación y resolución de conflictos-ADGD236PO, de Tamara Cerrillo Paneque. Con 84 páginas, no encaja con quien busca novela o recetario.",
+      "texto": "Tamara Cerrillo Paneque firma Negociación y resolución de conflictos-ADGD236PO, un volumen breve de 84 páginas. Su código ADGD236PO y su publicación por Ediciones Playa Blanca el 2026-10-15 lo sitúan en formación aplicada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 84 páginas que se leen en una tarde y se subrayan con facilidad. El volumen de Ediciones Playa Blanca cabe en carpeta de trabajo y sirve para repaso rápido.",
+      "texto": "Tapa blanda es la única opción disponible para Negociación y resolución de conflictos-ADGD236PO en Ediciones Playa Blanca. Reúne 84 páginas en castellano bajo el ISBN 9791388586002.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se aproxima por temática laboral a Adicciones en el trabajo: Guía práctica. Alcohol, fármacos, drogas, juego y pantallas: prevenir, detectar y actuar en la empresa sin estigmatizar, de José Luis Efraín Zeballos: Adicciones en el trabajo: Guía práctica., pero Negociación y resolución de conflictos-ADGD236PO se centra en negociación con 84 páginas. Frente a Manual Práctico del IVA - 3ª Edición actualización legislativa 2019, de Carlos María Cabrerizo Clavero: Manual Práctico del IVA - 3ª Edición actualización legislativa 2019, de Carlos María Cabrerizo Clavero., el enfoque pasa de fiscal a habilidades de acuerdo.",
+      "texto": "La función del secretario en el gobierno corporativo y familiar coincide con Negociación y resolución de conflictos-ADGD236PO en el cruce entre empresa y marco jurídico, pero se centra en órganos societarios. Adicciones en el trabajo: Guía práctica aborda gestión laboral concreta frente a la negociación de Tamara Cerrillo Paneque.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399320756",
-        "isbn-9788494975295"
+        "isbn-9788446058335"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a306ce86dc495148",
-  "origen": "meta-web"
+  "fuente_hash": "6ee8541ca750bf32",
+  "origen": "gemini-web"
 }

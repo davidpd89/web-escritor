@@ -1,32 +1,45 @@
 {
   "id": "isbn-9798182774031",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca una lectura breve de religión y espiritualidad centrada en La Lengua de Luz de Dios, de Paul of Venus. Con 84 páginas y enfoque devocional, encaja menos con quien espera novela o ensayo académico.",
+      "texto": "La relación entre Dios y una lengua de luz es el concepto que identifica La Lengua de Luz de Dios, de Paul of Venus. El libro pertenece al ámbito religioso y espiritual, con un enfoque anunciado desde el título sobre la dimensión divina del lenguaje.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en castellano de La Lengua de Luz de Dios, de Paul of Venus, consta de 84 páginas en Sacred Rays Of God. En tapa dura resiste mejor la relectura y el préstamo en casa. En tapa blanda pesa menos para llevar y en Kindle se lee completo en el móvil con búsqueda de términos.",
+      "texto": "La Lengua de Luz de Dios cuenta con tres formatos: tapa dura, tapa blanda y Kindle. Sacred Rays Of God publica la edición de Paul of Venus en castellano; la versión de tapa blanda tiene 84 páginas y está fechada el 24 de octubre de 2026.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "editorial",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
         "idioma",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arameo en sus labios: Saborear los cuatro Evangelios en la lengua de Jesús: 17 (Fragmentos), de Vicente Haya, comparte con La Lengua de Luz de Dios el interés por relacionar lenguaje y espiritualidad. Vicente Haya se centra en el arameo y los cuatro Evangelios, mientras que Paul of Venus plantea desde el título una lengua de luz vinculada a Dios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387548308"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "561bb70ad7435b5b",
-  "origen": "meta-web"
+  "fuente_hash": "ae6a5ee656097c6e",
+  "origen": "copilot-web"
 }

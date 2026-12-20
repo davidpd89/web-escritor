@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791387991456",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el orden mundial y en el riesgo que la sociedad individualista plantea para la democracia. Quien busque una novela o una lectura breve tiene aquí 470 páginas de análisis político.",
+      "texto": "Por qué la sociedad individualista pone en riesgo la democracia es la pregunta de Pasado y futuro del orden mundial: Por qué la sociedad individualista pone en riesgo la democracia, de Amitav Acharya. Sus 470 páginas se ubican en poder y política.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El Viejo Topo es en tapa blanda y reúne 470 páginas sobre el orden mundial y la democracia. Esa cubierta flexible reduce el peso frente a una rígida y facilita subrayar, doblar el lomo al consultar y llevarlo en una mochila. Para una lectura de estudio en casa o en transporte, el papel permite anotar al margen sin depender de pantalla.",
+      "texto": "El Viejo Topo publica Pasado y futuro del orden mundial: Por qué la sociedad individualista pone en riesgo la democracia en tapa blanda. Son 470 páginas en castellano, sin otro formato registrado.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La democracia ausente / The Absent Democracy, de Roger Bartra, comparte con Pasado y futuro del orden mundial: Por qué la sociedad individualista pone en riesgo la democracia la preocupación por la democracia. Amitav Acharya la vincula en el subtítulo a la sociedad individualista y al orden mundial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073878500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ff2d0a8ef71e1a7",
+  "fuente_hash": "c4dc08fdc1759c36",
   "origen": "meta-web"
 }

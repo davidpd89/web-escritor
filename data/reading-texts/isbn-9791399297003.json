@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector de terror con ambientación histórica que busca La Masacre de Yellow Hill, de C.S.HUMBLE, en torno a Yellow Hill tras la Guerra de Secesión. No encaja con quien espera poesía, arte y diseño o infantil, porque la trama gira en la mina, la muerte de George Miller, Tabitha y la caza de un vampiro por Gilbert Ptolemy y Carson.",
+      "texto": "La Masacre de Yellow Hill, de C.S.HUMBLE, encaja con lectores que buscan terror sobrenatural ambientado en el Texas posterior a la Guerra de Secesión. La trama sigue a la viuda Tabitha tras la muerte de George Miller y al cazador de recompensas Gilbert Ptolemy junto a su hijo adoptivo Carson. Dilatando Mentes Editorial publica esta obra en castellano con fecha editorial 2026-11-01.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone terror con base de novela histórica y misterio, con pueblo minero, secretos enterrados y criaturas de pesadilla más allá del revólver. La Masacre de Yellow Hill, de C.S.HUMBLE, cruza la investigación de Tabitha sobre George Miller en Yellow Hill con el recorrido de Gilbert Ptolemy, antiguo esclavo ahora cazador de lo sobrenatural, y su hijo adoptivo Carson tras un vampiro.",
+      "texto": "Terror y misterio se entrelazan con un trasfondo histórico en Yellow Hill, enclave minero donde la violencia cotidiana y las criaturas sobrenaturales condicionan el conflicto. La trama articula la pesquisa sobre la muerte en la mina con el rastreo de un vampiro asesino por parte de Gilbert Ptolemy y Carson. Se edita en castellano por Dilatando Mentes Editorial.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cosamala comparte el peso de lo sobrenatural ligado a conflictos bélicos pasados, aunque La Masacre de Yellow Hill sitúa el conflicto en la frontera minera de Texas tras la Guerra de Secesión. Gideon Falls. Edición integral. Libro 1. La leyenda del granero negro (Sillón Orejero) trabaja el horror rural vinculado a un enclave maldito, frente al seguimiento de cazadores de recompensas que plantea C.S.HUMBLE.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432251436",
+        "isbn-9791387927714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3207719d1a1c0cff",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

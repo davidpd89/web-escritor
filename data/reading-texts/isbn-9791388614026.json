@@ -4,23 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra de extensión reducida. Sus 48 páginas se ajustan menos a las preferencias de quienes disfrutan de lecturas extensas que pueden prolongarse durante varias semanas.",
+      "texto": "Rosa Ángela Fajardo Heras escribe Teatro de la memoria para Diversidad Literaria. Con 48 páginas, es narrativa adulta muy breve en castellano. Teatro y memoria, unidos en el título, marcan su planteamiento.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y las 48 páginas conforman un volumen ligero, fácil de transportar. Su extensión permite plantear la lectura en una sola sesión y conservar el ejemplar físico sin ocupar demasiado espacio.",
+      "texto": "Diversidad Literaria edita Teatro de la memoria, de Rosa Ángela Fajardo Heras, en encuadernación blanda con 48 páginas. La edición en castellano lleva ISBN 9791388614026 y fecha 2026-11-11. No consta Kindle ni encuadernación dura para este volumen breve.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desplegarás la memoria, de Marek Torčík, pone la memoria en futuro en su título. Teatro de la memoria, de Rosa Ángela Fajardo Heras, la vincula al teatro y la condensa en 48 páginas. Esa brevedad diferencia esta edición de Diversidad Literaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412965001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b4f1883b1c4ce1a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

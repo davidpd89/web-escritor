@@ -4,39 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa clásica que disfrutan de las aventuras, la ciencia ficción y el humor vinculados a cuestiones de poder y política. Su combinación de intereses literarios resulta menos próxima a quienes buscan una historia estrictamente realista o una lectura dedicada exclusivamente al análisis político.",
+      "texto": "El paraíso de las mujeres combina una aventura fantástica con una sátira sobre el reparto del poder entre hombres y mujeres. Vicente Blasco Ibáñez sitúa a Edwin Gillespie en Liliput, donde su tamaño lo convierte en una posible herramienta para alterar el gobierno de la isla.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un naufragio lleva a Edwin Gillespie hasta una isla cuyos habitantes apenas alcanzan sus tobillos. Los hombres de Liliput pretenden aprovechar su llegada para recuperar el mando, mientras las gobernantes disponen del rayo negro, un arma decisiva para conservar su posición. El conflicto convierte la diferencia de tamaño y la tecnología fantástica en instrumentos de una disputa política.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Balduque contiene 354 páginas en castellano. Su extensión permite organizar la lectura de la novela en varias sesiones, mientras que la encuadernación flexible facilita transportarla durante desplazamientos o periodos de vacaciones.",
+      "texto": "El paraíso de las mujeres figura en tapa dura y tapa blanda. La edición de Editorial Balduque identificada con el ISBN 9791399337600 tiene 354 páginas en tapa blanda y está publicada en castellano. Esta versión de la novela de Vicente Blasco Ibáñez corresponde a enero de 2027.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "edicion",
         "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mare Nostrum y Los enemigos de la mujer permiten continuar explorando la producción literaria de Vicente Blasco Ibáñez. El paraíso de las mujeres ofrece un punto de partida concreto dentro de su obra para quienes buscan una combinación de aventuras, ciencia ficción, humor y reflexión sobre el poder, más allá del interés por su autoría.",
+      "texto": "Mare Nostrum comparte con El paraíso de las mujeres la autoría de Vicente Blasco Ibáñez y una aventura marcada por conflictos de poder. Sin embargo, Mare Nostrum transcurre durante la Primera Guerra Mundial y sigue a Ulises Ferragut por el Mediterráneo, mientras que El paraíso de las mujeres utiliza la sociedad fantástica de Liliput para satirizar la lucha entre hombres y mujeres por el gobierno.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399337617",
-        "isbn-9788412882797"
+        "isbn-9791399337617"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f881e2551e680df",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c72d6cdaf3dd4b7b",
+  "origen": "copilot-web"
 }

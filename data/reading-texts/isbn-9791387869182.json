@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791387869182",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere aprender ajedrez con método, porque Jaque mate: Las ocho estrategias definitivas para dominar el ajedrez (Aprender hoy), de José Carlos Ibarra Jerez, sistematiza el juego en ocho estrategias. No encaja con quien busca una novela o una crónica competitiva, ya que se encuadra en ocio y tiempo libre.",
+      "texto": "Ocho estrategias para dominar el ajedrez articulan Jaque mate: Las ocho estrategias definitivas para dominar el ajedrez (Aprender hoy), de José Carlos Ibarra Jerez. Con 320 páginas, atiende a aficionados que quieren profundizar en el juego desde la colección Aprender hoy.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jaque mate: Las ocho estrategias definitivas para dominar el ajedrez (Aprender hoy) circula en Tapa blanda y, con 320 páginas, permite tener los diagramas a mano sobre el tablero. Es el formato previsto en la edición de Temas de Hoy.",
+      "texto": "Temas de Hoy publica este manual de 320 páginas en castellano únicamente en tapa blanda, con fecha editorial 2026-09-23. No cuenta con edición Kindle ni audiolibro en los formatos listados, por lo que la única opción es el ejemplar impreso de Temas de Hoy.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte temática ajedrecística con Ajedrez para niños y niñas: Superpoderes del pequeño ajedrecista. Entrena tu creatividad y concentración jugando al ajedrez (No ficción ilustrados), de Eva Zamarreño, Àlex López, aunque el libro de José Carlos Ibarra Jerez prescinde del enfoque infantil ilustrado. Por colección, coincide en Aprender hoy con Guía de supervivencia nupcial: Organiza tu boda paso a paso, planifica con método y celébralo a lo grande (Aprender hoy), de La Puta Suegra (Josep Plana), centrada en la organización de bodas en lugar del tablero.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387869793",
+        "isbn-9788418594113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c5b6ac9839b558f",
-  "origen": "meta-web"
+  "fuente_hash": "3109a9ba982f1c65",
+  "origen": "gemini-web"
 }

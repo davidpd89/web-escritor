@@ -1,31 +1,36 @@
 {
   "id": "isbn-9791388311000",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se forma o trabaja en la limpieza de domicilios particulares, edificios, oficinas y locales. Sus 260 páginas siguen el código SSC_B_3104, por lo que sirven para preparar esa ocupación. No encaja con quien busque limpieza doméstica ocasional sin contenido profesional.",
+      "texto": "La formación en limpieza de domicilios particulares, edificios, oficinas y locales es el objetivo de Limpieza de domicilios particulares, edificios, oficinas y locales: SSC_B_3104. José Miguel Guinea Castellví reúne bajo ese título distintos espacios de trabajo y los vincula al código formativo SSC_B_3104.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para consultar sus 260 páginas durante la formación o en el puesto de trabajo. Permite marcar procedimientos y volver a ellos con rapidez. También sirve como material de apoyo en cursos.",
+      "texto": "Las 260 páginas de Limpieza de domicilios particulares, edificios, oficinas y locales: SSC_B_3104 se presentan en tapa blanda. Cano Pina publica esta edición en castellano, identificada con el ISBN 9791388311000 y con fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Limpieza con máquinas: SSC_B_3116 el autor, José Miguel Guinea Castellví, y la formación para la limpieza profesional. Se diferencia porque este libro trata domicilios particulares, edificios, oficinas y locales. Limpieza con máquinas: SSC_B_3116 se centra en el trabajo con máquinas.",
+      "texto": "Limpieza con máquinas: SSC_B_3116 comparte con Limpieza de domicilios particulares, edificios, oficinas y locales: SSC_B_3104 la formación profesional en tareas de limpieza. José Miguel Guinea Castellví distingue ambos contenidos mediante sus títulos y códigos: SSC_B_3116 se centra en el uso de máquinas, mientras que SSC_B_3104 organiza la materia según los espacios que deben limpiarse.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b10c6b4a2b9de81",
-  "origen": "meta-web"
+  "fuente_hash": "15abdcddad1051a6",
+  "origen": "copilot-web"
 }

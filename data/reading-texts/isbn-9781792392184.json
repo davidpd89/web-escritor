@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan narrativa contemporánea breve, de 38 páginas, con cercanía al arte según su clasificación editorial. No encaja con quien quiere una novela extensa.",
+      "texto": "Rafael Trelles titula su obra Los ojos de Juan Pantaleón y la sitúa entre narrativa contemporánea y arte y diseño. Esa doble adscripción marca una lectura breve centrada en Juan Pantaleón, no una novela extensa de trama continuada.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Editora Educación Emergente de 38 páginas. Es un volumen breve de Rafael Trelles que se lee de una sentada y se lleva en una carpeta o bolso sin apenas bulto. No hay tapa dura ni formato digital entre los indicados, así que la lectura es en papel y en formato ligero.",
+      "texto": "Rafael Trelles queda en tapa blanda con Los ojos de Juan Pantaleón, publicado por Editora Educación Emergente en castellano con 38 páginas. La edición se identifica como Tapa blanda · Editora Educación Emergente, de 2024-05-31, entre narrativa contemporánea y arte y diseño. Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
         "autores",
+        "titulo",
         "editorial",
+        "idioma",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "edicion",
+        "fecha_publicacion",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo se filma un unicornio (Las Hespérides), de Emilio Belmonte, comparte con Los ojos de Juan Pantaleón el interés por una figura nombrada en el título. Se diferencian en el foco: un unicornio que se filma frente a los ojos de Juan Pantaleón, y en la autoría, Emilio Belmonte frente a Rafael Trelles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418657863"
       ]
     }
   ],

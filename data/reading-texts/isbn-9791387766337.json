@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca la voz de Eduardo López Feoli en formato breve. No encaja con quien quiere novela extensa, porque son 64 páginas en tapa blanda dentro de poesía.",
+      "texto": "Lo que siguió sirviendo (Un pájaro de niebla) reúne una entrega poética breve de 64 páginas escrita por Eduardo López Feoli. La mención entre paréntesis vincula el poemario con Un pájaro de niebla como marco de lectura. Encaja con quienes leen poesía contemporánea en castellano de extensión contenida.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda de Ya Lo Dijo Casimiro Parker, con 64 páginas. Esa extensión corta cabe en bolsillo y se lee de una sentada sin marcapáginas.",
+      "texto": "Ya Lo Dijo Casimiro Parker publica este poemario únicamente en Tapa blanda con 64 páginas. La edición figura fechada el 2026-10-22 en castellano como Tapa blanda · Ya Lo Dijo Casimiro Parker.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
         "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gálata moribundo (Un pájaro de niebla), de Ekaitz Ruiz de Vergara Olmos comparte el mismo sello de serie Un pájaro de niebla, aunque cambia la voz autoral y el motivo del título. Resonancia del pájaro, de Luis Baeza Andreu retoma la imagen del pájaro en verso, pero se desvincula de ese marco compartido con Lo que siguió sirviendo (Un pájaro de niebla).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387766269",
+        "isbn-9788412907766"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "61c43eb0de614d89",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

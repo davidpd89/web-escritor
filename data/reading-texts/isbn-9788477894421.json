@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensada para lectores de poesía en castellano que busquen una selección reunida de Ignacio Castellanos González. Quienes esperen prosa argumental, trama de suspense o manuales prácticos no encontrarán aquí su formato habitual. Forma parte de Colección Literaria Ojo de Pez, publicada por Diputación Provincial de Ciudad Real.",
+      "texto": "Ignacio Castellanos González firma esta Antología poética como número 120 de Colección Literaria Ojo de Pez. Quien quiera una selección poética de un solo autor encontrará ese formato antológico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 174 páginas que permiten una lectura pausada o por tramos. El formato impreso flexible facilita guardarlo en estantería o entregarlo como detalle literario sin el peso de una encuadernación rígida. Carece de variantes digitales o en audio en este catálogo.",
+      "texto": "174 páginas en tapa blanda componen la edición de Diputación Provincial de Ciudad Real. No consta Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vivir es este instante: (Haikus abortados): 118 (Colección Literaria Ojo de Pez) comparte colección, pero se define por los haikus abortados. Esta Antología poética ocupa el número 120 y se presenta como selección.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788477894407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2d042a62bd18a374",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

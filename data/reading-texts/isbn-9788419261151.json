@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca entrar en la mente de una familia americana a través de los chicos de Hidden Valley Road. No encaja con quien prefiera una lectura breve, porque tiene 530 páginas.",
+      "texto": "Una familia americana y su mente forman el eje del relato de Robert Kolker sobre Hidden Valley Road. El subtítulo sitúa la historia dentro de esa familia, no en un tratado general.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Realidades, de 2022, es solo en tapa blanda y tiene 530 páginas. Los chicos de Hidden Valley Road: En la mente de una familia americana pide lectura continuada en casa, con sitio para apoyarlo, marcar pasajes y retomar donde se dejó sin perder el hilo familiar. Para llevarlo a diario resulta grueso, y la cubierta flexible puede resentirse si viaja apretado en una bolsa junto a otros objetos.",
+      "texto": "Realidades publica en tapa blanda las 530 páginas de Los chicos de Hidden Valley Road, de Robert Kolker. La edición en castellano es de 29 de agosto de 2022 y el subtítulo la centra en la mente de una familia americana. Es un volumen extenso, clasificado en biografías y memorias, psicología y divulgación científica.",
       "evidencias": [
         "editorial",
-        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Por Qué Mi Hermana?: Una científica en busca de sentido ante la lucha de su familia contra la esquizofrenia también mira una familia desde dentro. Aquí Robert Kolker se centra en los chicos de Hidden Valley Road y en una familia americana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798950232404"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08a4e959c1e52dd3",
+  "fuente_hash": "36e4d741c4543526",
   "origen": "meta-web"
 }

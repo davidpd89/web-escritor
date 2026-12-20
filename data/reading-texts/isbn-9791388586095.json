@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388586095",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se forma en agricultura ecológica, integrada y biodinámica y necesita el código AGAU41. No encaja con quien busca recetas o jardinería doméstica, porque Prácticas y métodos de producción ecológica, integrada y biodinámica-AGAU41 es un manual de 90 páginas incluido en ensayo, ciencia.",
+      "texto": "Las técnicas de producción ecológica, integrada y biodinámica articulan Prácticas y métodos de producción ecológica, integrada y biodinámica-AGAU41. Félix Sánchez Paredes condensa el temario en 90 páginas pensadas para quienes necesitan una síntesis formativa del código AGAU41. Su brevedad lo sitúa como material acotado frente a manuales extensos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,30 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Prácticas y métodos de producción ecológica, integrada y biodinámica-AGAU41 se presenta en tapa blanda con 90 páginas, fácil de llevar al campo y subrayar. Es el único formato entre los formatos disponibles, pensado para consulta rápida.",
+      "texto": "Ediciones Playa Blanca ofrece Prácticas y métodos de producción ecológica, integrada y biodinámica-AGAU41 únicamente en tapa blanda, con 90 páginas en castellano. Esta edición en rústica reúne todo el contenido del código AGAU41 sin alternativas digitales ni en audio. Sus 90 páginas delimitan un cuaderno de consulta breve.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Formación integral para agricultores-AGAU27, de Félix Sánchez Paredes coincide en autor y en público agrícola, pero plantea formación integral y no prácticas de producción ecológica, integrada y biodinámica. Distribución, reparto y recogida de productos alimenticios a domicilio-COML0010, de Félix Sánchez Paredes también es de Félix Sánchez Paredes y versa sobre logística alimentaria, frente al enfoque agronómico de este manual.",
+      "texto": "Frente a Formación integral para agricultores-AGAU27, comparte autoría de Félix Sánchez Paredes y orientación agraria, pero reduce el alcance a 90 páginas centradas en métodos ecológicos, integrados y biodinámicos. Con Trazabilidad y codificación-COML002PO se separa en el objeto de estudio, ya que este volumen atiende al manejo productivo del cultivo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388586545",
-        "isbn-9791388586286"
+        "isbn-9791388586286",
+        "isbn-9791388586231"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc8665b58d25f3cd",
-  "origen": "meta-web"
+  "fuente_hash": "971dc9b58c51da91",
+  "origen": "gemini-web"
 }

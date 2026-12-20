@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan aventuras y novela histórica en una narración de 400 páginas. Puede no encajar con quien prefiere relatos breves, lectura infantil o historias situadas en el presente.",
+      "texto": "Assassin's Creed. Renaissance, de Oliver Bowden, une el nombre Assassin's Creed al término Renaissance en 400 páginas. Minotauro lo publicó el 2023-05-31 dentro de novela histórica y aventuras.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 400 páginas en papel, práctica para leer por capítulos y guardar en la estantería. Kindle permite llevar Assassin's Creed. Renaissance en el móvil y retomar la lectura en trayectos cortos.",
+      "texto": "400 páginas de Oliver Bowden se ofrecen en tapa blanda y en Kindle en la edición de Minotauro de 2023-05-31. Assassin's Creed. Renaissance queda así entre el impreso en castellano y la edición Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Assassin's creed. Forgotten temple 01: 1 comparte el nombre Assassin's creed en el título. Assassin's Creed. Renaissance, de Oliver Bowden, se diferencia por el término Renaissance y por su inclusión en novela histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467975109"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "747e4f629897bb6b",
+  "fuente_hash": "4e789b50789454a0",
   "origen": "meta-web"
 }

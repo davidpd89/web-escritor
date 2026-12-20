@@ -4,50 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elegir un cuaderno por el cubismo distingue Cuaderno cubismo, firmado por Varios autores. Boncahier lo incluye en Ocio y tiempo libre y Ocio y aficiones, con publicación editorial 2026-10-01. Tiene 144 páginas en tapa blanda e idioma es. Su ISBN es 9788417350994.",
+      "texto": "El cubismo es la referencia temática de Cuaderno cubismo, un título de Boncahier incluido en ocio y aficiones. La obra, atribuida a Varios autores, se sitúa dentro de los cuadernos relacionados con movimientos artísticos y se distingue por su vinculación específica con el cubismo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Cuaderno cubismo cuenta con una edición de Boncahier en tapa blanda y castellano. El volumen contiene 144 páginas, está firmado por Varios autores y tiene fecha de publicación 2026-10-01. Esta presentación corresponde al cuaderno dedicado al cubismo dentro de la oferta de ocio de Boncahier.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuaderno arte abstracto es una referencia cercana a Cuaderno cubismo por su formato de cuaderno y su vinculación con el arte. El primero utiliza una denominación artística amplia, arte abstracto, mientras que Cuaderno cubismo identifica una corriente concreta. Ambos aparecen bajo la autoría de Varios autores y pertenecen a la línea de Boncahier.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "categorias",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Cuaderno impresionismo también empieza por Cuaderno, pero su referencia es impresionismo y no cubismo, frente a las 144 páginas de este. Cuaderno arte abstracto cambia cubismo por arte abstracto. Cuaderno surrealismo se distingue por surrealismo.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417350987",
-        "isbn-9791387947002",
-        "isbn-9788417350970"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Boncahier lo edita solo en tapa blanda, con 144 páginas. Cuaderno cubismo aparece en castellano en esa edición.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "idioma"
+        "isbn-9788417350987"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "b930805cff91b9bf",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

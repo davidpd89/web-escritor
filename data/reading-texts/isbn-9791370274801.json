@@ -1,38 +1,43 @@
 {
   "id": "isbn-9791370274801",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a personas interesadas en adquirir conocimientos profesionales sobre limpieza industrial y tratamiento de suelos. Su enfoque técnico responde a necesidades formativas, más que a la búsqueda de consejos generales sobre limpieza doméstica.",
+      "texto": "Limpieza industrial y tratamiento de suelos requieren identificar procedimientos en este SSC_A_3116_01. Elsa Rubio Duce lo plantea dentro de SSC_C_003_3B para quien empieza por reconocer métodos antes de aplicarlos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 74 páginas y permite realizar anotaciones durante el estudio. El formato Kindle facilita la consulta del contenido desde dispositivos electrónicos sin transportar el manual impreso.",
+      "texto": "74 páginas tiene la tapa blanda de IC Editorial, publicada el 2026-10-19, y existe además Kindle. Elsa Rubio Duce firma SSC_A_3116_01 dentro de SSC_C_003_3B, en castellano. La elección es entre ese impreso breve y la versión digital del mismo código.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y ámbito profesional con SSC_A_3104_04. Realización de operaciones de limpieza de superficies acristaladas. SSC_C_003_3B. Mientras ese manual se centra en el tratamiento de superficies de vidrio, este aborda la identificación de procedimientos de limpieza industrial y el tratamiento de suelos.",
+      "texto": "SSC_A_3104_03. Realización de operaciones de limpieza de paredes, ventanas, puertas, suelos y alfombras. SSC_C_003_3B comparte marco SSC_C_003_3B y autora. Aquel enumera superficies concretas; este identifica procedimientos de limpieza industrial y tratamiento de suelos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370273910"
+        "isbn-9791370274023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "551a17f48d5daf4f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "83e0f55bcd83a913",
+  "origen": "meta-web"
 }

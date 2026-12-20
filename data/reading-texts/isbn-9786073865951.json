@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Combina dos intereses de lectura: las biografías de figuras históricas y el conocimiento de las antiguas civilizaciones mexicanas. Sus 544 páginas encajan menos con quienes buscan una introducción breve a estas culturas o una biografía de lectura rápida.",
+      "texto": "Zelia Nuttall protagoniza el recorrido que firma Merilee Grindle bajo la sombra de Quetzalcóatl. Quien busca seguir a una investigadora tras civilizaciones antiguas tiene esa búsqueda anunciada en el subtítulo en inglés.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La búsqueda de las antiguas civilizaciones mexicanas constituye el eje histórico de la obra. Merilee Grindle aborda esta materia a través de Zelia Nuttall, vinculando la dimensión biográfica con el estudio del pasado cultural.",
+      "texto": "Zelia Nuttall y la búsqueda de Mexico's Ancient Civilizations centran A la sombra de Quetzalcóatl, de Merilee Grindle. El título bilingüe une biografía e historia, con Quetzalcóatl como referencia del pasado que ella rastrea.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,17 +21,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 544 páginas de esta edición en tapa blanda permiten disponer de la obra completa en castellano en un volumen físico. Su extensión favorece una lectura distribuida en varias sesiones, con posibilidad de señalar los pasajes históricos de interés.",
+      "texto": "A la sombra de Quetzalcóatl, de Merilee Grindle, sale en 2026 en tapa blanda de Penguin Random House Grupo Editorial. Son 544 páginas en castellano sobre Zelia Nuttall y la búsqueda de Mexico's Ancient Civilizations. No hay Kindle ni audiolibro para el ISBN 9786073865951.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nosotras también contamos. Mujeres célebres del México Antiguo / We Matter Too: Famous Women of Ancient Mexico reúne a varias mujeres del México Antiguo. Merilee Grindle se centra en una sola figura, Zelia Nuttall.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073879088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "20ca45c4d086cf9b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

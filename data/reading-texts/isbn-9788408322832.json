@@ -4,34 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue sagas de fantasía con romance y lee narrativa juvenil; el título lo identifica como el n.º 2 y pide conocer la entrega anterior. No encaja con quien busca novela autoconclusiva o evita los libros de 560 páginas con trama romántica central.",
+      "texto": "Rachel Schneider continúa Fuego y metal con Light Wielder, identificado en el título con el número 2. Conviene llegar con la primera parte leída para seguir la serie en orden. Crossbooks lo presenta en tapa dura con cantos tintados y 560 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es la de Crossbooks en tapa dura que indica el título Fuego y metal 2. Light Wielder: Edición con cantos tintados (Ficción). Consta de 560 páginas y fecha de publicación 2026-07-08, con el acabado de cantos tintados que la separa de otras ediciones sin ese detalle.",
+      "texto": "Cantos tintados distinguen esta presentación de Crossbooks frente a una edición sin ese acabado. Light Wielder aparece junto a Fuego y metal 2 en el título de Rachel Schneider. La encuadernación es en tapa dura y suma 560 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "formato_edicion",
-        "numero_paginas",
-        "fecha_publicacion"
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre los formatos disponibles solo figura Tapa dura para este libro de Rachel Schneider. En tapa dura, las 560 páginas aguantan mejor el regalo y la relectura, y conservan los cantos tintados.",
+      "texto": "560 páginas en tapa dura forman el único formato de Crossbooks para Light Wielder. Esa misma edición incorpora los cantos tintados anunciados en el título. No consta tapa blanda, Kindle ni audiolibro para esta segunda parte.",
       "evidencias": [
-        "formatos_disponibles",
-        "autores",
         "numero_paginas",
-        "formato_edicion",
+        "formatos_disponibles",
+        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Reino de garras (De las cenizas 2) (Ficción crossover) también es una segunda parte identificada con el número 2. La diferencia está en la serie y en que Fuego y metal 2. Light Wielder: Edición con cantos tintados (Ficción) anuncia cantos tintados.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427247864"
       ]
     }
   ],

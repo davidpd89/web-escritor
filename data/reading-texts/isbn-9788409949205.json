@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde al interés de quienes buscan mundos imaginarios y fantasía en un volumen de 296 páginas de Raul Navas Montero. Queda más lejos de lectores orientados a la divulgación práctica, los manuales o el relato realista sin elementos fantásticos.",
+      "texto": "Raul Navas Montero sitúa La Voz del Raudal dentro de Las Llaves de Jayyān, serie nombrada entre paréntesis. La clasificación editorial es fantasía, con Jayyān como referencia propia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, un formato manejable para seguir los 296 páginas de La Voz del Raudal (Las Llaves de Jayyān) en desplazamientos. No cubre necesidades de lectura en audiolibro ni de edición cartoné de coleccionista.",
+      "texto": "La Voz del Raudal (Las Llaves de Jayyān), de Raul Navas Montero, alcanza 296 páginas en tapa blanda. Es una edición en castellano clasificada en fantasía, sin otro formato citado. El ISBN 9788409949205 corresponde a la fecha editorial de 13 de diciembre de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "categorias",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adria y la esfera en el espejo (La trilogía de las esferas) también anuncia una serie entre paréntesis, La trilogía de las esferas. La Voz del Raudal (Las Llaves de Jayyān) se distingue por Jayyān y por el Raudal del título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781953540522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ac737dfba6dbe849",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

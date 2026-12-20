@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kalie Cassidy dirige La estela de los naufragios: La maga y la sirena: libro 2 a lectores juveniles que buscan fantasía, romance y romantasy en una serie ya iniciada. No es el punto de partida más cómodo para quien rechace las continuaciones ni para quien prefiera ensayo o no ficción.",
+      "texto": "La estela de los naufragios: La maga y la sirena: libro 2 pertenece a una propuesta juvenil de fantasía y romance. El título lo identifica como el n.º 2 de La maga y la sirena, por lo que el orden de lectura es relevante para quienes siguen la serie de Kalie Cassidy.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre sus formatos disponibles figuran Tapa blanda y Kindle: las 480 páginas de Faeris en papel resultan adecuadas para coleccionar la serie, mientras que el formato digital facilita leer en el móvil o tablet sin sumar peso. No cuenta con edición en tapa dura ni audiolibro.",
+      "texto": "La estela de los naufragios: La maga y la sirena: libro 2 se ofrece en tapa blanda y Kindle. La edición impresa de Faeris consta de 480 páginas en castellano y lleva el ISBN 9791388108266; Kindle es la alternativa electrónica para leer esta entrega de Kalie Cassidy.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El exorcismo de las hadas: Perversas realidades: libro 1 comparte con La estela de los naufragios: La maga y la sirena: libro 2 el uso de figuras sobrenaturales en títulos de fantasía. La obra de J.L. Vampa se identifica como el n.º 1 de Perversas realidades, mientras que la de Kalie Cassidy aparece como el n.º 2 de La maga y la sirena y combina fantasía con romance juvenil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388108280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "77fc740865480f35",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

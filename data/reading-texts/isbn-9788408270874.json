@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que quieren La vuelta al mundo en 80 días (cómic) de Jules Verne en 64 páginas. Quien busque la novela completa en prosa encontrará aquí una versión breve en cómic.",
+      "texto": "80 días y el paréntesis (cómic) definen La vuelta al mundo en 80 días (cómic), de Jules Verne. Austral Editorial lo publica con 64 páginas, fechado el 2023-04-12. Quien busque a Jules Verne en cómic breve lo distingue por esa extensión.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee como álbum ligero de 64 páginas y se presta o regala con facilidad. En Kindle se lleva en el móvil o la tableta, útil para leer fuera de casa.",
+      "texto": "64 páginas en tapa blanda forman La vuelta al mundo en 80 días (cómic) en Austral Editorial. Kindle consta como segundo formato, sin audiolibro citado. Jules Verne es el autor que figura en esta edición fechada el 2023-04-12.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Isla del Tesoro (cómic), de Robert Louis Stevenson, comparte el formato cómic aplicado a un clásico. Jules Verne pone el viaje alrededor del mundo en 80 días frente a la isla del título afín.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408270898"
       ]
     }
   ],

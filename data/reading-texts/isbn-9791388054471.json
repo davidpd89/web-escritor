@@ -4,8 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía en castellano y prefieren detenerse en el lenguaje antes que seguir una trama narrativa. Sus 120 páginas permiten distribuir la lectura en sesiones breves, frente a la continuidad que suele exigir una novela.",
+      "texto": "Alejandro Bekes publica Los ojos tras la máscara en La Cruz del Sur. Es poesía en castellano, en un volumen de 120 páginas. Esa extensión lo sitúa como un poemario más extenso que un cuaderno breve de poemas.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
         "idioma",
         "numero_paginas"
@@ -13,15 +15,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 120 páginas en tapa blanda permiten disponer de un volumen de extensión reducida para llevar durante los desplazamientos. La edición impresa también facilita señalar pasajes y regresar a ellos en sucesivas lecturas.",
+      "texto": "Editorial Pre-Textos lo edita en tapa blanda con 120 páginas, en castellano, dentro de La Cruz del Sur. No hay otro formato disponible para Los ojos tras la máscara, poemario de Alejandro Bekes. Su ISBN es 9791388054471, con fecha de publicación 2026-11-04.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "titulo",
+        "autores",
+        "categorias",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Buenos días, medianoche (La Cruz del Sur) comparte colección con Los ojos tras la máscara. Cambian la autora, Susana Benet, y la imagen del título, del saludo a la medianoche frente a la máscara.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388054242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d97a25aaa52f6aca",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

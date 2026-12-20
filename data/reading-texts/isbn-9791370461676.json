@@ -4,36 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca recetas vegetarianas con base en alimentación consciente y salud. Comer con Sentido, Fundamentos de Alimentación Consciente y Recetas vegetarianas, de Elvira A. Machado, parte de fundamentos y no solo de platos. No encaja con quien quiere un recetario general sin enfoque de bienestar.",
+      "texto": "Alimentación consciente y recetas vegetarianas vertebran Comer con Sentido, Fundamentos de Alimentación Consciente y Recetas vegetarianas, obra de Elvira A. Machado. Encaja con quienes buscan bases de cocina vegetariana vinculadas a la elección deliberada de ingredientes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Incluye fundamentos de alimentación consciente y recetas vegetarianas, en 254 páginas. La edición de Grupo Editorial Círculo Rojo lo sitúa en salud y cocina, con una parte teórica y otra práctica. Sirve para ordenar criterios de compra, cocina y hábitos diarios.",
+      "texto": "Fundamentos de alimentación consciente y preparaciones vegetarianas se reúnen en 254 páginas editadas por Grupo Editorial Círculo Rojo SL en castellano. El título indica una estructura doble entre principios de dieta y recetas aplicables en cocina.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "editorial",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 254 páginas de Comer con Sentido, Fundamentos de Alimentación Consciente y Recetas vegetarianas se abren con facilidad en la encimera y permiten marcar recetas. Al estar disponible en Tapa blanda entre los formatos disponibles, todo el uso se concentra en ese soporte. Resulta manejable para consulta diaria y transporte.",
+      "texto": "Rústica de 254 páginas en castellano identifica la edición impresa de Comer con Sentido, Fundamentos de Alimentación Consciente y Recetas vegetarianas. El catálogo no registra edición en tapa dura ni en formato electrónico para este título.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Empieza hoy y cambia tu vida para siempre: Hábitos y recetas antiinflamatorias para mejorar tu salud, tu cuerpo y tu ánimo (GROU), de María Pérez Espín comparte el cruce entre hábitos y recetas, pero Elvira A. Machado centra el recetario en lo vegetariano. Respecto a Mis mejores recetas antiinflamatorias: 90 recetas rápidas y fáciles para una vida saludable (GROU), de María Pérez Espín, el enfoque prioriza la alimentación consciente frente al criterio antiinflamatorio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410395220",
+        "isbn-9791387724504"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "541fbdec8d5beb8a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia que quieran leer a Miguel Delibes de Castro sobre la naturaleza. No encaja con quien busque ficción o una guía práctica de campo, porque se presenta como divulgación.",
+      "texto": "Miguel Delibes de Castro firma Gracias a la vida: La naturaleza indispensable (Imago Mundi), divulgación científica de 248 páginas. La naturaleza indispensable del subtítulo marca su asunto central.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 248 páginas de Ediciones Destino para leer y conservar en papel. En Kindle se lleva en el móvil o el lector electrónico sin el peso del ejemplar impreso.",
+      "texto": "Gracias a la vida: La naturaleza indispensable (Imago Mundi), de Miguel Delibes de Castro, se ofrece en tapa blanda de Ediciones Destino con 248 páginas y también en Kindle. Los formatos disponibles son esos dos, sin audiolibro para esta divulgación científica.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cerebro, infancia y juego: Cómo los juegos de mesa cambian el cerebro (Imago Mundi), de María Couso, comparte colección Imago Mundi con el libro de Miguel Delibes de Castro. El fondo del pozo: De la transición energética fallida a las guerras por el petróleo (Imago Mundi), de Antonio Turiel, gira en cambio sobre energía y petróleo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423362691",
+        "isbn-9788423370610"
       ]
     }
   ],

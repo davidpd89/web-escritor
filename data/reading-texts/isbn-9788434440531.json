@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia cultural vinculada al aceite de oliva articula Un mar de oro verde: Historia cultural del aceite de oliva, de Emilio Lara. Queda lejos de quienes buscan un recetario paso a paso sin contexto histórico o una novela de ficción.",
+      "texto": "Emilio Lara convierte el aceite de oliva en asunto de historia cultural en Un mar de oro verde. Editorial Ariel lo ubica entre historia, tiempo libre y cocina, con 408 páginas en castellano. Quien busca un solo producto tratado culturalmente tiene aquí ese enfoque, distinto de un libro general de cocina.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y Kindle atienden distintos hábitos de lectura en Un mar de oro verde: Historia cultural del aceite de oliva. Los 408 páginas de Editorial Ariel lucen en tapa dura como regalo o consulta de mesa, y Kindle permite llevar el texto completo en el móvil.",
+      "texto": "Editorial Ariel reúne 408 páginas en tapa dura. El Kindle permite leer esa historia cultural sin el volumen impreso.",
       "evidencias": [
-        "titulo",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Cuándo se come aquí?: Breve historia cultural del horario de las comidas: 31 (Tascabili), de Alessandro Barbero, también usa la historia cultural de la comida. Un mar de oro verde se concentra en un producto concreto, el aceite de oliva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410435261"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1770820e3b6e9e4d",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

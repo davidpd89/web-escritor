@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788428363419",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vanessa Viqueira García firma un manual sobre psicología aplicada a la protección de personas y bienes, dentro de Seguridad y Medio Ambiente. Quien busque una novela o una lectura general de psicología clínica encontrará aquí un enfoque formativo y sectorial.",
+      "texto": "Vanessa Viqueira García aplica la psicología a la protección de personas y bienes dentro de Seguridad y Medio Ambiente. Su clasificación como Psicología y Manuales y formación lo sitúa como manual profesional de ese ámbito.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "136 páginas en tapa blanda hacen un volumen manejable para consultar y llevar a clase o al trabajo. No hay Kindle ni audiolibro entre los formatos disponibles, así que la lectura es en papel.",
+      "texto": "Ediciones Paraninfo reúne 136 páginas en tapa blanda, con fecha 2026-01-26, para Seguridad y Medio Ambiente. Vanessa Viqueira García consta solo en tapa blanda entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casos clínicos desde las terapias contextuales (Psicología) trabaja casos clínicos, mientras Psicología aplicada a la protección de personas y bienes (Seguridad y Medio Ambiente) aplica la psicología a protección. Comparten disciplina y difieren en escenario profesional.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436849967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d3c03ae2a1837d3",
+  "fuente_hash": "83a6041f738bae41",
   "origen": "meta-web"
 }

@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791388084164",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La identificación de la autoría es el asunto de Anónimos y lingüística forense: Manual esencial para la identificación de la autoría, de Mireia Hernández Esteban. Sirve a quien trabaja o estudia en derecho; no es una novela de misterio.",
+      "texto": "Identificar quién escribió un anónimo es el problema que ordena este manual de Mireia Hernández Esteban. Anónimos y lingüística forense: Manual esencial para la identificación de la autoría une lingüística forense, manuales y formación y derecho. Sus 164 páginas se dirigen a aplicar ese método, no a una introducción general al derecho.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "164 páginas de Anónimos y lingüística forense: Manual esencial para la identificación de la autoría se consultan de forma distinta en Kindle y en tapa blanda de J.m. Bosch Editor. Kindle sirve para buscar un término de lingüística forense en el móvil durante un trabajo; el papel se deja abierto junto a un anónimo impreso y admite subrayados y notas al margen.",
+      "texto": "J.m. Bosch Editor pone Anónimos y lingüística forense: Manual esencial para la identificación de la autoría en tapa blanda y Kindle. Mireia Hernández Esteban suma 164 páginas en la edición impresa en castellano. La publicación se fecha el 17 de febrero de 2026, con ISBN 9791388084164.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "editorial"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia Artificial Explicable en el Análisis Testimonial Forense: Fundamentos, Limitaciones Actuales y Propuesta de un Marco Integrador para la Justicia, de Kenneth Matías Echaiz Ríos, comparte el ámbito forense, pero se centra en testimonios e inteligencia artificial. Mireia Hernández Esteban se ocupa, en cambio, de la autoría de anónimos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388084133"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c5b51e615cd6846",
+  "fuente_hash": "aa6c7fc177caa3a9",
   "origen": "meta-web"
 }

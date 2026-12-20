@@ -4,31 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que consultan actas municipales y documentación histórica de Vitoria entre 1481 y 1482. No encaja con quien busca una narración general sobre ese periodo, porque el título identifica la obra como actas del Concejo.",
+      "texto": "Agurtzane Paz Moro, Igor Santos Salazar, Lucía Lahoz Gutiérrez, Emiliana Ramos, Consuelo Villacorta Macho, Ana Galdós Monfort y José Ramón Díaz de Durana editan «Libros de Cámara del Concejo». Actas Municipales de Vitoria (1481-1482): 19 (Inéditos de Historia) para lectores interesados en el registro municipal de Vitoria entre 1481 y 1482. La presencia en Inéditos de Historia sitúa el volumen en un trabajo de archivo sobre actas concejiles.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda los «Libros de Cámara del Concejo» correspondientes a las Actas Municipales de Vitoria de 1481-1482. El enfoque es documental y se presenta dentro de Inéditos de Historia, con autoría de Agurtzane Paz Moro, Igor Santos Salazar y Lucía Lahoz Gutiérrez, entre otros.",
+      "texto": "Actas municipales de Vitoria correspondientes a 1481-1482 componen el núcleo documental de este tomo publicado por la Universidad del País Vasco. El título lo identifica como el n.º 19 dentro de Inéditos de Historia, en edición en castellano del 17 de junio de 2026.",
       "evidencias": [
         "titulo",
-        "autores"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para consultar sus 358 páginas y tomar notas durante el estudio. Es la única opción recogida entre los formatos disponibles, así que la elección no pasa por leerlo en pantalla.",
+      "texto": "Con 358 páginas en tapa blanda, la entrega de la Universidad del País Vasco es la única edición catalogada para «Libros de Cámara del Concejo». Actas Municipales de Vitoria (1481-1482): 19 (Inéditos de Historia). El catálogo no recoge opciones en tapa dura ni versión digital para este tomo en español. Registrado con el ISBN 9788413197845 y fecha de publicación 2026-06-17, su paginación media-alta responde al volumen de actas reunidas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a «Libros de Cámara del Concejo» Actas Municipales de Vitoria (1480-1481): 18 (Inéditos de Historia), de Agurtzane Paz Moro, Ernesto García Fernández, Ana Galdós Monfort, Ismael García Gómez, María Consuelo Villacorta Macho, Emiliana Ramos Remedios, José Ramón Díaz de Durana Ortiz de Urbina, este tomo avanza un año en Vitoria. Con «Libros de Cámara del Concejo». Actas municipales de Vitoria (1428): 15 (Inéditos de Historia) mantiene la serie, pero retrocede varias décadas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413196411",
+        "isbn-9788490827208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "32143f6ac8d4210b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

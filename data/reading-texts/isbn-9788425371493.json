@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La intriga es el eje de Nada que ocultar (Novela de intriga), de Fabián Plaza, una novela que combina el misterio con la ciencia ficción en su clasificación editorial. Sus 448 páginas plantean una lectura extensa para quienes buscan ficción de estos géneros, menos ajustada a quien prefiere relatos breves o novelas centradas exclusivamente en el realismo.",
+      "texto": "448 páginas convierten Nada que ocultar (Novela de intriga), de Fabián Plaza, en una lectura larga de misterio. Grijalbo la publicó en castellano el 2026-02-05, con la intriga anunciada desde el subtítulo.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 448 páginas de Nada que ocultar (Novela de intriga) pueden leerse en tapa blanda o en Kindle. La primera permite conservar el volumen físico y consultar sus páginas sin dispositivo electrónico; Kindle facilita llevar la novela completa en un lector digital o en el móvil. Ambas opciones contienen una obra de intriga publicada por Grijalbo.",
+      "texto": "448 páginas pesan en la decisión entre la rústica de Grijalbo y el Kindle de Nada que ocultar (Novela de intriga). Fabián Plaza firma la salida en castellano del 2026-02-05; el ISBN 9788425371493 identifica la referencia impresa.",
+      "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de la reina, de M.ª Concepción Regueiro Digón, comparte el secreto como motor, pero lo vincula a una reina. U.N.I.: 46, de Antonio Garber, presenta su intriga mediante siglas y número, sin subtítulo explicativo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419879738",
+        "isbn-9788419964359"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f5a181e9bf840907",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

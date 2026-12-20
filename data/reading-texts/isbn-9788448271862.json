@@ -1,32 +1,43 @@
 {
   "id": "isbn-9788448271862",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca en castellano la historia de un guion perdido vinculado a Blasco Ibáñez, Le romancier: El guión perdido de Blasco Ibáñez de Carlos Aimeur encaja por sus 272 páginas. No encaja con quien espera una novela romántica o un manual técnico ajeno a arte y diseño.",
+      "texto": "Carlos Aimeur reúne en Le romancier: El guión perdido de Blasco Ibáñez un trabajo vinculado a la creación y al estudio de guion que encaja con lectores interesados en arte y diseño. Combina el atractivo documental de un manuscrito perdido con una aproximación formativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 272 páginas editadas por Generalitat Valenciana. Esa edición en tapa blanda permite lectura seguida y transporte de un volumen de investigación sobre guion.",
+      "texto": "Rústica de 272 páginas editada por Generalitat Valenciana en castellano, sin edición alternativa en tapa dura ni soporte electrónico. La publicación fechada el 2026-10-29 presenta todo el material en un solo volumen de estudio.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Relieve de la pintura: una nueva aproximación a la superficie pictórica desde la conservación (Arte y Arqueología), de Carlos Bayod Lucini, comparte el vínculo con el patrimonio y la práctica artística, aunque centra su examen en la materia pictórica. La representación del flamenco en el cine musical español: de Embrujo a la Trilogía Flamenca de Carlos Saura, de Irene Alcalá Lizuain, aproxima el cruce audiovisual desde el cine musical en lugar del guion de Blasco Ibáñez.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433877123",
+        "isbn-9791399308938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d4151bbafeffd08",
-  "origen": "meta-web"
+  "fuente_hash": "b2052b3556b6d745",
+  "origen": "gemini-web"
 }

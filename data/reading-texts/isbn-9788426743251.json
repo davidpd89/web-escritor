@@ -4,23 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la inteligencia artificial, especialmente en el control de sus agentes. Su enfoque temático resulta más específico que el de una introducción general a la ciencia y se aleja de la lectura de ficción.",
+      "texto": "Andrés Tomás centra Agentes de IA bajo control en mantener bajo control a los agentes de IA. Quien ya trabaja con agentes y busca ese control en un manual de Marcombo encuentra aquí ese título.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 310 páginas en un volumen físico adecuado para la lectura continuada. Permite marcar pasajes, incorporar anotaciones al margen y recuperar apartados durante consultas posteriores.",
+      "texto": "Agentes de IA bajo control, de Andrés Tomás, aparece en tapa blanda de 310 páginas en la edición en castellano de Marcombo. Fechado el 28 de enero de 2027 y clasificado en Manuales y formación, ese impreso es la única opción recogida.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84b47c01fa9e4275",
-  "origen": "chatgpt-web"
+  "fuente_hash": "da0c545432184dfc",
+  "origen": "meta-web"
 }

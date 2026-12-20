@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias de la posguerra española centradas en amistad femenina. No encaja con quien espere ficción actual, porque Vidas en alto: Una amistad femenina en la posguerra española (Cuentahílos) de Juan C. Rodulfo se presenta como relato de vidas en alto en ese periodo.",
+      "texto": "Juan C. Rodulfo centra Vidas en alto: Una amistad femenina en la posguerra española (Cuentahílos) en una amistad femenina tras la guerra civil en la posguerra. Quien busque un relato biográfico sobre el Siglo XX en este periodo encuentra un enfoque de historia y memoria.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y tiene 186 páginas, un tamaño manejable para subrayar y llevar. La edición de Sílex Ediciones en tapa blanda facilita la lectura seguida sin peso extra.",
+      "texto": "Con 186 páginas en tapa blanda, la edición de Sílex Ediciones reúne Vidas en alto: Una amistad femenina en la posguerra española (Cuentahílos) en castellano bajo ISBN 9791388205699. No hay alternativa en tapa dura, Kindle ni audiolibro en el catálogo, con fecha de publicación 2026-11-18. Es un volumen breve de extensión contenida, adecuado para leer en pocas sesiones o llevar en un trayecto.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "edicion"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sobre mis escombros: Estampas de la guerra civil española, de Tere Medina comparte el marco bélico español, aunque aquí el foco se desplaza a la amistad femenina en la posguerra. Frente a Damas de la Casa de Mendoza: Vidas y biografías, de Esther Alegre Carvajal, la cronología se sitúa en el Siglo XX en lugar de una casa nobiliaria.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694388",
+        "isbn-9788478399727"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eb5925347d12ad14",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

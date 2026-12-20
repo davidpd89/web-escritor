@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos de Diana Violeta Solares Pineda en 152 páginas. No encaja con quien prefiera una novela seguida o lectura infantil, porque Nadie envia postales figura en relatos.",
+      "texto": "Nadie envia postales, de Diana Violeta Solares Pineda, reúne relatos en 152 páginas. Las postales del título dan el motivo visible de un libro breve, publicado el 2021-04-01. Diana Violeta Solares Pineda figura también como editorial.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en castellano, con 152 páginas de Diana Violeta Solares Pineda. En papel se lee por piezas, se deja y se retoma sin depender de una pantalla ni de cargar un dispositivo. Quien prefiera leer en pantalla tendrá que buscar otra edición de Nadie envia postales.",
+      "texto": "152 páginas suma el impreso en tapa blanda editado por Diana Violeta Solares Pineda. Su fecha es 2021-04-01 y no consta edición en Kindle.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Y mientras tanto la vida (Relatos), de Enric Sánchez, comparte la forma breve señalada entre paréntesis. Modern love: Historias reales de amor, pérdida y reconciliación (Relatos), de Daniel Jones, anuncia historias reales, frente al título de Diana Violeta Solares Pineda centrado en postales.",
       "evidencias": [
         "titulo",
         "autores",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418118296",
+        "isbn-9788411193207"
       ]
     }
   ],

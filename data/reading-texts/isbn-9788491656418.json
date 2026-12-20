@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788491656418",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con lectores adultos que quieren pensar qué significa ser cristiano en el momento presente, como anuncia el título de Josep Lligadas Vendrell. sus 192 páginas lo sitúan como una lectura de reflexión religiosa, no como ficción. no encaja con quien busca una novela, un relato infantil o una guía devocional con ejercicios diarios.",
+      "texto": "Josep Lligadas Vendrell plantea Ser cristiano en el momento presente (Emaus) desde la religión y espiritualidad. El foco está en el momento presente, como anuncia el título, dentro de Emaus.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "solo consta en tapa blanda, en la edición de CPL Editorial Centre Pastoral Liturgica, con 192 páginas. ese formato es el adecuado para llevarlo a un grupo de lectura, subrayarlo y consultarlo fuera de casa. quien prefiera leer en el móvil tendrá que asumir el ejemplar en papel, porque no consta otra opción entre los formatos disponibles.",
+      "texto": "Ser cristiano en el momento presente (Emaus) suma 192 páginas en CPL Editorial Centre Pastoral Liturgica. Josep Lligadas Vendrell lo publica el 2024-10-16, en castellano. Solo aparece tapa blanda entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Espiritualidad para personas no espirituales: 187 (Emaús), de Oriol Xirinachs Benavent, comparte colección Emaús. Ser cristiano en el momento presente (Emaus), de Josep Lligadas Vendrell, se centra en cambio en ser cristiano hoy.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491657446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "740f2d282a78c0bb",
+  "fuente_hash": "910508e66241651f",
   "origen": "meta-web"
 }

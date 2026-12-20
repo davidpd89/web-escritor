@@ -1,29 +1,40 @@
 {
   "id": "isbn-9788417753863",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales, estudiantes y aficionados interesados en la arquitectura contemporánea y en la trayectoria de João Mendes Ribeiro. Su delimitación al periodo 2000–2026 responde a una búsqueda especializada, distinta de la de quienes desean una introducción general a la historia de la arquitectura.",
+      "texto": "Arquitectura de João Mendes Ribeiro entre 2000 y 2026 reúne TC 177-178 · João Mendes Ribeiro. Arquitectura 2000–2026 (TC Cuadernos). Su arco de fechas lo orienta a revisar una trayectoria amplia, no un solo edificio.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 405 páginas dedicadas a la arquitectura de João Mendes Ribeiro. Por su extensión, se presta a la consulta sobre una mesa de trabajo y a la lectura repartida en varias sesiones, con una encuadernación flexible que facilita su manipulación.",
+      "texto": "405 páginas en tapa blanda publica General de Ediciones de Arquitectura, S.l. dentro de TC Cuadernos. Es el único formato recogido.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alejandro Muñoz Miranda: Arquitectura 2004-2026: 14 (Prospectiva) también delimita una trayectoria por años. TC 177-178 · João Mendes Ribeiro. Arquitectura 2000–2026 (TC Cuadernos) empieza en 2000 y pertenece a TC Cuadernos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788417753856",
+        "isbn-9791388247361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f6f44397fdcc686",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ac4b914c06bdcd98",
+  "origen": "meta-web"
 }

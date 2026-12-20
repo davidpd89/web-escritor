@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una novela de misterio ambientada en Iruña en 1997. No encaja con quien prefiera relatos sin intriga ni con quien busque un libro infantil o juvenil.",
+      "texto": "Natxo López titula Iruña 1997 (Novela) una obra marcada por un topónimo y un año concreto. Libros Cúpula la incluye en biografías y memorias y en misterio, una combinación que la separa de una novela de misterio sin ese componente memorialístico.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Libros Cúpula de Iruña 1997 (Novela), de Natxo López, reparte sus 424 páginas en un volumen manejable para seguir una novela de misterio en sesiones largas. En Kindle, ese mismo texto de 424 páginas se lleva entero en el móvil y ocupa menos espacio en la maleta o la mochila. Quien prefiera subrayar y volver atrás en papel tiene la tapa blanda; quien lee fuera de casa y cambia de dispositivo tiene el Kindle.",
+      "texto": "Libros Cúpula publica Iruña 1997 (Novela) en castellano y en tapa blanda, con 424 páginas, el 29 de abril de 2026. Kindle es la otra opción registrada; no consta audiolibro para la obra de Natxo López.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tor: El fuego que no se apaga, de Carles Porta, comparte vecindad en el catálogo de misterio. Iruña 1997 (Novela), de Natxo López, se distingue por situar su referencia en Iruña y en 1997 desde el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418897757"
       ]
     }
   ],

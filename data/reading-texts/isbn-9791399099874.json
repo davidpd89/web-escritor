@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca psicología y ensayo breve sobre identidad y quiere una lectura de 52 páginas de Erika Serra López. No encaja tanto con quien espera un manual extenso o una novela, porque Tu Tú no tú y tu yo real se mueve en formato corto y está incluido por la editorial en psicología, ensayo.",
+      "texto": "Tu Tú no tú y tu yo real, de Erika Serra López, se sitúa en la intersección entre ensayo y psicología con una extensión breve de 52 páginas. Encaja con quienes buscan un texto conciso sobre identidad y reflexión psicológica en castellano. El volumen publicado por Varia Editio evita desarrollos extensos y prioriza la síntesis.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Tu Tú no tú y tu yo real, de Erika Serra López, reúne sus 52 páginas en un cuadernillo ligero que se lee de una sentada y se presta bien. Es el formato disponible, editado por Varia Editio en castellano.",
+      "texto": "Tapa blanda es el único formato recogido para Tu Tú no tú y tu yo real, editado por Varia Editio. Consta de 52 páginas en castellano, con fecha de publicación del 2026-12-01 y encuadernación flexible.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La arquitectura invisible de la personalidad, de Víctor García se aproxima a Tu Tú no tú y tu yo real por centrarse en el terreno psicológico desde una perspectiva analítica. En contraste con Ensayos de ecologia lacaniana, de Josep Maria Panes (Compilador), la obra de Erika Serra López concentra su propuesta en 52 páginas sin el formato coral de compilación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387970505",
+        "isbn-9791388532085"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8eb0f0b1082cf0a2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

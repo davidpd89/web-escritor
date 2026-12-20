@@ -4,35 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a niños pequeños que comparten momentos de lectura con un adulto antes de acostarse. Sus 26 páginas y su edición de cartón encajan menos con quienes buscan historias infantiles extensas para leer de manera autónoma.",
+      "texto": "¡A dormir, pequeña ballena! es un libro infantil centrado en una pequeña ballena y el momento de dormir. Bàrbara Castro Urío presenta esta propuesta en una edición de cartón de 26 páginas, un formato asociado a los primeros libros infantiles.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "categorias",
         "edicion",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede incorporarse a la rutina de acostarse mediante una lectura compartida entre el adulto y el niño. Las páginas de cartón facilitan que los pequeños manipulen el libro y participen pasando las hojas durante la lectura.",
+      "texto": "Las 26 páginas de ¡A dormir, pequeña ballena! permiten recorrer una lectura breve alrededor de la hora de acostarse. El libro de Bàrbara Castro Urío tiene una edición de cartón publicada por Zahorí Books, por lo que puede utilizarse como lectura compartida durante la rutina de dormir.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "edicion",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física de cartón permite que el niño manipule directamente sus 26 páginas durante la lectura acompañada. Kindle ofrece una alternativa digital para que el adulto tenga el libro disponible en un dispositivo durante los desplazamientos.",
+      "texto": "¡A dormir, pequeña ballena! se ofrece en tapa dura y Kindle. La versión física de Zahorí Books es un libro de cartón de 26 páginas, mientras que Kindle ofrece la edición digital de esta obra infantil de Bàrbara Castro Urío.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A dormir (Abrazalibro), de Susaeta Ediciones, comparte con ¡A dormir, pequeña ballena! el tema de la hora de acostarse. El primero se identifica con la colección Abrazalibro, mientras que la obra de Bàrbara Castro Urío concreta ese momento en una pequeña ballena y se presenta como libro de cartón.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370340629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "efa1a062ed6c0974",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

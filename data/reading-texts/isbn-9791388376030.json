@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791388376030",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudios de Platería. San Eloy 2026: 26 se dirige a lectores interesados en el estudio de la platería y las artes vinculadas al trabajo de la plata. Su especialización temática y su carácter de publicación universitaria encajan menos con quienes buscan una introducción general al arte o una lectura recreativa.",
+      "texto": "Estudios de Platería. San Eloy 2026: 26 atiende al interés especializado por el metal noble en la obra de Ignacio José García Zapata. El volumen universitario reúne 382 páginas dedicadas a la convocatoria de San Eloy 2026.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 382 páginas dedicadas al estudio de la platería. El formato impreso permite consultar el volumen sobre una mesa de trabajo, marcar pasajes de interés y añadir anotaciones durante sesiones de estudio o investigación artística.",
+      "texto": "Tapa blanda identifica la encuadernación registrada para Estudios de Platería. San Eloy 2026: 26. El sello de la Universidad de Murcia publica este tomo de 382 páginas en castellano el 30 de noviembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Reconstruyendo la memoria: Un mural dedicado a Federico García Lorca en la Universidad de Granada: 21 (Cuadernos Técnicos de Patrimonio) se aproxima a Estudios de Platería. San Eloy 2026: 26 por su anclaje universitario y patrimonial. Sus 382 páginas se centran en la platería de San Eloy, sin el foco muralístico ni el marco de cuaderno técnico de esa obra.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433875884"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af07f3453566f2e0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7aec9d89dab8ca5f",
+  "origen": "gemini-web"
 }

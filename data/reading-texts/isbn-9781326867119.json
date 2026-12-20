@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con lectores adultos interesados en la historia de los lenguajes de programación durante los años 1960-1969, en el trabajo de Manuel Ángel Rubio Jiménez. sus 319 páginas indican un recorrido de estudio, para leer con calma y consultar por periodos. no encaja con quien busca aprender a programar hoy con ejercicios, ni con quien quiere una novela o una lectura breve.",
+      "texto": "Historia de los Lenguajes de Programación: Años 1960-1969, de Manuel Ángel Rubio Jiménez, se centra en la evolución histórica de los lenguajes informáticos durante esa década. Su delimitación temporal y su temática científica la orientan hacia lectores adultos interesados en la historia de la informática y la programación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "solo consta en tapa blanda, en la edición de Lulu.com, con 319 páginas. conviene para consultar en papel, marcar páginas y transportar un volumen de estudio sin cubierta rígida. si se prefiere buscar términos en pantalla, no consta esa opción entre los formatos disponibles.",
+      "texto": "Historia de los Lenguajes de Programación: Años 1960-1969 cuenta con 319 páginas en tapa blanda. Lulu.com publicó esta edición en castellano el 2024-11-01, con Manuel Ángel Rubio Jiménez como autor. El volumen está dedicado al periodo histórico que figura expresamente en su título.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El poder en la Segunda República: Gobiernos civiles y administración local en la primavera española de 1936: 419 (Historia) comparte con Historia de los Lenguajes de Programación: Años 1960-1969 el estudio de un periodo histórico delimitado. La primera obra examina instituciones políticas españolas durante 1936; Manuel Ángel Rubio Jiménez centra la suya en los lenguajes de programación entre 1960 y 1969.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788447227013"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f45ca9a98b8ca1c0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

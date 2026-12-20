@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer una historia real contada por su protagonista y busca apoyo para un cambio personal, con la voz de Menchu G. Marchante. No encaja con quien busca manual técnico o ficción, porque Despierta combina biografía y desarrollo personal y se extiende 374 páginas.",
+      "texto": "Vivencia personal y crecimiento se cruzan en Despierta, de Menchu G. Marchante. Resulta adecuado para quien lee relatos de vida en castellano ligados al desarrollo personal, editado por Uno Editorial el 2026-11-20 en 374 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 374 páginas de Uno Editorial permiten una lectura seguida y el transporte sin demasiado peso. Al no existir otras ediciones, es la opción para lectura doméstica, préstamo o subrayado.",
+      "texto": "La ficha de Despierta registra únicamente la edición en tapa blanda, identificada como Tapa blanda · Uno Editorial y publicada el 2026-11-20. Consta de 374 páginas en idioma es y corresponde al ISBN 9791388148880, sin variantes en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abrazando cada desafío: Después de 690 noches sin dormir, de María del Carmen Zamora Z., parte de un episodio concreto de privación de sueño, mientras Despierta reúne la trayectoria de Menchu G. Marchante. Catarsis: El arte de florecer desde las cicatrices, de MONITILY, plantea un título centrado en la superación simbólica frente a la obra de Menchu G. Marchante.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789993929697",
+        "isbn-9788410943834"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dc56c3d0056603fc",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

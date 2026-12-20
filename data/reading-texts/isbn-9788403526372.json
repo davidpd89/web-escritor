@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que prefieren relatos actuales de extensión media y con un componente de ensayo. Sus 224 páginas permiten leerlo en pocos días sin exigir una saga ni un argumento extenso. No encaja con quien busque una novela histórica, un thriller o una lectura juvenil.",
+      "texto": "Corderito (Primera persona), de Yunez Chaib, aparece en Aguilar entre ensayo y narrativa contemporánea. Quien busca esa zona intermedia, con la primera persona señalada en el título, tiene aquí 224 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para un libro de 224 páginas. Se lleva bien en el bolso y se lee con comodidad en trayectos o en casa. También funciona como regalo sin la solemnidad de una edición de tapa dura.",
+      "texto": "Aguilar publica Corderito (Primera persona) en tapa blanda y en castellano. Son 224 páginas en ese único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alto perfil, de Esperanza García Aguilar, comparte vecindad de narrativa actual con Corderito (Primera persona). Amado amo (Hispánica), de Rosa Montero, se distingue ya por la colección Hispánica indicada en su título, ausente en el de Yunez Chaib.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388226533",
+        "isbn-9791387975548"
       ]
     }
   ],

@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "DramaQueenn 04 se orienta al público juvenil interesado en la ciencia ficción narrada mediante viñetas. Encaja menos con lectores que buscan historias realistas o prefieren novelas en prosa frente al cómic.",
+      "texto": "DramaQueenn 04, de Kuraku Ichikawa, pertenece al manga juvenil de ciencia ficción; el título lo identifica como el n.º 04. Su clasificación combina elementos de ciencia ficción con narrativa gráfica, dentro de una obra publicada por Editorial Ivrea.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 200 páginas y permite continuar la lectura de la colección en papel. Es un formato manejable para llevar en la mochila y guardar junto a otros volúmenes.",
+      "texto": "DramaQueenn 04 tiene 200 páginas en tapa blanda. Editorial Ivrea publica esta edición de Kuraku Ichikawa en castellano, identificada con el ISBN 9791388450426 y fechada el 22 de septiembre de 2026.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cosmos 05, de Ryuhei Tamura, comparte con DramaQueenn 04 el formato manga y la temática de ciencia ficción. El título de Cosmos identifica el volumen 05 de una obra distinta; DramaQueenn 04 corresponde al número 04 de la serie de Kuraku Ichikawa y está clasificada también como lectura juvenil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387981648",
+        "isbn-9791388450846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "81523822c3e92f6d",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

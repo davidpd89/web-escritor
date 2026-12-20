@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791388511059",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de derecho, profesionales del ámbito jurídico y lectores que necesitan estudiar la seguridad social mediante un manual especializado. Su extensión de 782 páginas responde a necesidades de estudio y consulta diferentes de las de quien busca una introducción jurídica breve.",
+      "texto": "Con 782 páginas dedicadas a la seguridad social, Manual de seguridad social 2026 encaja con estudiantes y profesionales del ámbito jurídico que buscan consulta sistemática. Francisco Lozano Lares firma este volumen editado por Ediciones Laborum dentro de la práctica normativa.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar sobre las 782 páginas del manual mediante anotaciones, subrayados y separadores para localizar contenidos jurídicos. Por su considerable extensión, resulta más manejable como volumen de consulta sobre una mesa de estudio que como ejemplar destinado a desplazamientos frecuentes.",
+      "texto": "Laborum Ediciones distribuye este manual en castellano en un único tomo en rústica de 782 páginas, sin edición electrónica ni sonora registrada. La referencia del 2026-10-01 fija su vigencia documental en ese corte anual.",
       "evidencias": [
-        "titulo",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de Derecho administrativo 4ª ed. (Manuales universitarios), de Francisco Velasco Caballero, Mercé Darnaculleta Gardella coincide con Manual de seguridad social 2026 en su enfoque docente de manual. Por su parte, Análisis del sistema actual de seguridad social 2 tomos., de LABORUM reparte la materia en dos tomos frente al volumen único de Francisco Lozano Lares.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388286117",
+        "isbn-9791388511011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7c00f6a9b08bf2d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a209b67fa2ae5ba7",
+  "origen": "gemini-web"
 }

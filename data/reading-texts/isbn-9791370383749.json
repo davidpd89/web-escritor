@@ -1,44 +1,46 @@
 {
   "id": "isbn-9791370383749",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la teoría marxista, el Estado y las relaciones de dependencia política. Sus 404 páginas y su orientación académica lo separan de los manuales de iniciación general y de la narrativa de ficción.",
+      "texto": "Debates sobre el Estado dependiente articulan La teoría marxista del Estado dependiente: entre senderos, ecos y encrucijadas (Plural -México-), con autoría coral encabezada por Héctor Ignacio Martínez Álvarez y Andrés Tzeiman. Sus 404 páginas se sitúan entre el análisis político, el derecho y la formación especializada.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 404 páginas en castellano publicadas por Tirant Humanidades. Este formato permite trabajar sobre el ejemplar físico durante una lectura de estudio y conservarlo para consultas posteriores.",
+      "texto": "La ficha de La teoría marxista del Estado dependiente: entre senderos, ecos y encrucijadas (Plural -México-) registra la edición Tapa blanda · Tirant Humanidades en idioma es, con 404 páginas. La publicación figura el 2026-10-19 bajo el ISBN 9791370383749, sin alternativa en tapa dura o e-book.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "titulo",
         "editorial",
-        "edicion"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La democracia confrontada: retos, disputas teóricas y dilemas persistentes (Monografías Maior -México-) comparte el interés por los fundamentos teóricos del poder político. Ambas obras tienen autoría colectiva, pero la primera aborda las controversias de la democracia y la segunda estudia el Estado dependiente desde el pensamiento marxista.",
+      "texto": "La democracia confrontada: retos, disputas teóricas y dilemas persistentes (Monografías Maior -México-), de Rafael Plancarte Escobar y coautores, comparte el peso teórico institucional. Gobernanza y Gestión Pública en Panamá: Reformas y Desafíos institucionales, de Argelia Zambrano Barletta y coautores, baja en cambio a reformas de gestión en un Estado concreto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370590932"
+        "isbn-9791370590932",
+        "isbn-9789962285021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65f5afdb7a9a04db",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5dac876b47cb8d16",
+  "origen": "gemini-web"
 }

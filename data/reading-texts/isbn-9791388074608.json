@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en el cómic clásico de aventuras y en las recopilaciones de obra gráfica. El periodo 1943-1950 identificado en el título aporta un interés adicional para quienes buscan publicaciones de otras épocas, frente a quienes prefieren historietas contemporáneas o novelas exclusivamente textuales.",
+      "texto": "Príncipe valiente integral: 1943-1950, de Harold R. Foster, reúne en 360 páginas el tramo de 1943-1950 de la serie. Es un integral de aventuras en cómic y novela gráfica pensado para seguir al personaje por periodos cerrados.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una estructura rígida para conservar las 360 páginas de esta edición integral. Es un formato orientado a la lectura en casa, la consulta repetida de las páginas y la conservación del volumen dentro de una colección de cómics.",
+      "texto": "Sin Fronteras reúne Príncipe valiente integral: 1943-1950, de Harold R. Foster, en una tapa dura en castellano de 360 páginas, fechada el 2026-06-25. El integral cubre el periodo 1943-1950 indicado en el título. No constan tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Príncipe valiente integral: 1950-1957 continúa el periodo que cierra Príncipe valiente integral: 1943-1950. Ambos son integrales del mismo personaje, separados por los años que recoge cada uno.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388441097"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0c8ff60a4cddbacb",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

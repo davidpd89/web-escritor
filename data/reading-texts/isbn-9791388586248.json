@@ -1,33 +1,46 @@
 {
   "id": "isbn-9791388586248",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Manuales y formación que necesitan el contenido AGAU020PO de Elsa Rubio Duce sobre uso eficiente del agua en el sector agrario. No encaja con quien busca narrativa o ensayo general, porque son 182 páginas técnicas en castellano editadas por Ediciones Playa Blanca.",
+      "texto": "Agua en el sector agrario y su uso eficiente ordenan el AGAU020PO de Elsa Rubio Duce. Responde a quien gestiona riego o consumo hídrico en explotaciones agrícolas y busca un manual específico de 182 páginas. Ediciones Playa Blanca lo publicó el 2026-10-15.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Uso eficiente del agua en el sector agrario-AGAU020PO ofrece sus 182 páginas en un manual de Ediciones Playa Blanca pensado para consulta en campo y subrayado. Al constar solo Tapa blanda, no hay edición en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "182 páginas en tapa blanda publica Ediciones Playa Blanca para Uso eficiente del agua en el sector agrario-AGAU020PO. Elsa Rubio Duce firma la edición en castellano, con fecha 2026-10-15. AGAU020PO no aparece en Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trazabilidad en el sector agrario-AGAU018PO coincide en sector agrario y en autoría de Elsa Rubio Duce. Aquel sigue el rastro de productos agrarios; este AGAU020PO se centra en usar el agua con eficiencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388586705"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ee8b90cc48047e6",
+  "fuente_hash": "f55a8764c0540aee",
   "origen": "meta-web"
 }

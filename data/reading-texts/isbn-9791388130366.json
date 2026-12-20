@@ -1,27 +1,57 @@
 {
   "id": "isbn-9791388130366",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a empresarios, emprendedores y profesionales financieros que necesitan evaluar la situación económica de una compañía. Su orientación hacia la gestión empresarial lo aleja de quienes buscan aprender a administrar sus finanzas domésticas.",
+      "texto": "Mas alla del ebitda, de Mario Jimenez, enseña a interpretar la situación financiera de una empresa mediante la relación entre beneficios, cobros y disponibilidad de dinero. El contenido está pensado para responsables financieros, empresarios y emprendedores que necesitan evaluar la salud económica de un negocio. Su enfoque permite distinguir el crecimiento de las ventas de la generación efectiva de caja.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 204 páginas y permite consultar y anotar los ejemplos financieros sobre papel. Kindle facilita la búsqueda de conceptos concretos y la consulta del contenido desde dispositivos electrónicos durante la jornada laboral.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La diferencia entre EBITDA, beneficio contable y flujo de caja es el núcleo de Mas alla del ebitda. Mario Jimenez explica cómo conectar la cuenta de resultados con el balance, la deuda y las necesidades de financiación. El libro desarrolla un caso empresarial a lo largo de sus páginas y añade ejemplos para identificar problemas de liquidez y evaluar la calidad de los resultados.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Mas alla del ebitda cuenta con tapa blanda y Kindle. LID Editorial publica la edición impresa de Mario Jimenez en castellano, con 204 páginas e ISBN 9791388130366. La tapa blanda corresponde al volumen fechado el 10 de noviembre de 2026 y Kindle permite acceder al contenido en formato digital.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Domina el arte de los negocios, de Brian Tracy, y Mas alla del ebitda, de Mario Jimenez, comparten una orientación práctica hacia la gestión empresarial. Brian Tracy presenta habilidades generales de negocios y liderazgo; Mario Jimenez se concentra en interpretar estados financieros, relacionar el EBITDA con la caja y detectar problemas de financiación. La diferencia está entre una formación empresarial amplia y el análisis económico de una compañía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466390514"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb1a64c11514328b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "46c4029043f3ccb3",
+  "origen": "copilot-web"
 }

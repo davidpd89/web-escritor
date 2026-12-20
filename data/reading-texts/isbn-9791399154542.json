@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que buscan una novela de 242 páginas en español de Jorge Tamargo González. No encaja con quien espera cómic o relato juvenil ligero, porque Ella: 47 (Narrativa) está incluida por la editorial en misterio.",
+      "texto": "Ella: 47 (Narrativa), de Jorge Tamargo González, pertenece al género de misterio. Su título utiliza una referencia femenina y el número 47 como elementos de identificación, dentro de la colección Narrativa. La obra se presenta como ficción de misterio para lectores adultos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 242 páginas que hacen cómoda la lectura en papel sin exceso de volumen. Ese formato permite doblar esquinas y avanzar de forma lineal sin pantallas.",
+      "texto": "Ella: 47 (Narrativa) tiene 242 páginas y encuadernación en tapa blanda. Trifaldi Producciones Multimedia S.l. publica esta edición en castellano de Jorge Tamargo González. El ISBN 9791399154542 identifica el volumen, cuyo título incluye el número 47.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de Madama Butterfly: 69 (Cum Sideris Narrativa), de José María García González, comparte con Ella: 47 (Narrativa) su vinculación con el misterio y una identificación numérica dentro de una línea narrativa. El primer título anuncia expresamente un secreto relacionado con Madama Butterfly; Jorge Tamargo González utiliza una referencia más abierta, Ella, acompañada del número 47. La diferencia está en cómo cada título presenta su enigma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388285257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "54a379fb1f5642de",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

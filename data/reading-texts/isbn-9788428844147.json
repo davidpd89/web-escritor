@@ -1,25 +1,50 @@
 {
   "id": "isbn-9788428844147",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con fieles, sacerdotes y grupos de liturgia que preparan la eucaristía y quieren elegir los prefacios con más criterio. Quien busque devoción general o narrativa encontrará un estudio concreto sobre una parte de la misa.",
+      "texto": "Prefacios de la misa que dan gracias por Cristo ocupan a José Manuel Hernández Carracedo. Fieles, sacerdotes y grupos de liturgia aparecen como destinatarios de esa atención al prefacio.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La plegaria eucarística y su prefacio como introducción forman el punto de partida. José Manuel Hernández Carracedo se fija en los prefacios que nombran explícitamente a Cristo y en sus resonancias de las escrituras.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, suficiente para consultar sus 144 páginas antes de preparar una celebración. Su tamaño breve facilita llevarlo a reuniones de liturgia y marcar los prefacios comentados.",
+      "texto": "Pastoral Aplicada identifica la edición de PPC Editorial de Es justo y necesario dar gracias por Cristo. José Manuel Hernández Carracedo firma 144 páginas en tapa blanda. El texto en castellano lleva fecha editorial 2026-10-29.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ejercicio de lectura orante de los evangelios dominicales: Ciclo B (Fuera de Colección) se centra en leer orantemente los evangelios dominicales. Es justo y necesario dar gracias por Cristo se concentra en prefacios de la misa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788428844352"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9abedf891c07351e",
+  "fuente_hash": "2c29bbeff0ba8cd1",
   "origen": "meta-web"
 }

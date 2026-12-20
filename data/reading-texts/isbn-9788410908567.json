@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mientras no nos vean, de Isabel Rosselló Nadal, encaja con quien busca narrativa contemporánea en castellano y novelas cortas. Quien no quiera 134 páginas en tapa blanda buscará una historia más larga.",
+      "texto": "Mientras no nos vean, firmada por Isabel Rosselló Nadal, plantea una lectura breve de 134 páginas dentro de la narrativa contemporánea. Publicada el 2026-11-18 por Editorial Letra Minúscula, encaja con quien busca una novela corta en español sin tramas extensas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Mientras no nos vean ofrece 134 páginas fáciles de llevar y de prestar. En Kindle se guarda entero en el móvil y permite ajustar el tamaño de letra.",
+      "texto": "Editorial Letra Minúscula ofrece esta obra en Tapa blanda y Kindle, con 134 páginas en su edición impresa. El sello identifica el volumen como Tapa blanda · Editorial Letra Minúscula bajo el ISBN 9788410908567.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a David y el hombre que no existe, de Braulio Calle: David y el hombre que no existe, de Braulio Calle, comparte el registro de obra breve en castellano, aunque aquí la firma corresponde a Isabel Rosselló Nadal. Con El jugador: Edición con prólogo y notas, de Fiódor Dostoievski: El jugador: Edición con prólogo y notas, de Fiódor Dostoievski se distancia por carecer de aparato crítico o notas añadidas en la ficha.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9788410909168",
+        "isbn-9788410908703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "466549988cd31b84",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

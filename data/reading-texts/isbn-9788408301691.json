@@ -1,30 +1,50 @@
 {
   "id": "isbn-9788408301691",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atenas De cerca 6, de Alexis Averbuck, encaja con quien prepare una escapada a Atenas y quiera rutas a pie, mapas y lugares esenciales. No encaja con quien busque una novela sobre Atenas ni un tratado de historia.",
+      "texto": "Alexis Averbuck firma la guía de Atenas de la colección Guías De cerca Lonely Planet. Quien prepara una escapada a Atenas encuentra rutas a pie, mapas y lugares señalados.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas a pie, mapas y los mejores lugares articulan esta guía de Atenas. El título lo identifica como el n.º 6 dentro de Guías De cerca Lonely Planet.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en una edición de 200 páginas de Geoplaneta. Ese formato conviene para llevarla en la mochila, abrirla en la calle y seguir las rutas a pie sin depender del móvil.",
+      "texto": "200 páginas con encuadernación blanda componen la guía de Atenas de Alexis Averbuck. Geoplaneta publicó la edición en castellano el 2025-07-16, con ISBN 9788408301691. Rutas a pie y mapas se consultan en esa presentación de Guías De cerca Lonely Planet.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "edicion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Grecia 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) abarca todo el país, mientras Atenas De cerca 6 se concentra en una escapada a Atenas. Uno es guía de país y el otro, guía De cerca de ciudad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408301752"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ac511eff785b976",
+  "fuente_hash": "f9fb525248941a86",
   "origen": "meta-web"
 }

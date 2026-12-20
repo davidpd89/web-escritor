@@ -1,32 +1,43 @@
 {
   "id": "isbn-9798852608635",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guía Amigable de Internet para la Tercera Edad: Navegando con éxito por el mundo digital, de Kristina Farkas, encaja con personas mayores que quieren moverse por Internet con orientación clara. No encaja con quien busque una obra de ficción o un manual técnico avanzado.",
+      "texto": "Kristina Farkas escribe para la tercera edad que quiere navegar por internet con éxito en el mundo digital. Son 72 páginas centradas en ese uso práctico, no en comercio ni en derecho laboral.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Independently Published, en castellano, con 72 páginas, publicada el 2023-07-17. Al ser breve, se puede consultar por secciones y tenerla al lado mientras se usa Internet. Esa misma brevedad la hace fácil de transportar y de repasar cuando surge una duda concreta sobre el mundo digital.",
+      "texto": "Kristina Farkas firma una guía de 72 páginas que Independently Published editó el 2023-07-17 en tapa blanda. El texto está en castellano y se dirige a la tercera edad que navega por internet. Entre los formatos disponibles solo figura esa tapa blanda, sin Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "autores",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
         "idioma",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curso Práctico de Comercio en Internet: Estrategias para optimizar recursos y maximizar beneficios también trata de internet, pero orientado al comercio. Aquí el foco es la tercera edad y navegar, no optimizar recursos de un negocio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387642006"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dcaab1008e3f707f",
+  "fuente_hash": "565a624feb71b0fa",
   "origen": "meta-web"
 }

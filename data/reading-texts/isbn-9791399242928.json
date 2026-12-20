@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia del nazismo y en las figuras vinculadas a sus organizaciones juveniles. Su atención a un personaje histórico concreto encaja menos con quienes buscan una introducción general al periodo o una narración de ficción.",
+      "texto": "Baldur von Schirach y su vinculación con las Juventudes Hitlerianas constituyen el centro de esta obra de Oliver Rathkolb. Su enfoque biográfico e histórico la sitúa entre las lecturas sobre figuras relacionadas con el nacionalsocialismo y las organizaciones juveniles de ese movimiento.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 336 páginas y permite alternar la lectura continuada con consultas puntuales. El soporte físico facilita marcar pasajes y añadir anotaciones durante el estudio de la figura histórica.",
+      "texto": "Las 336 páginas de Baldur von Schirach. El Führer de las Juventudes Hitlerianas se presentan en tapa blanda bajo el sello Ápeiron Ediciones. La edición en castellano de Oliver Rathkolb lleva el ISBN 9791399242928 y tiene fecha de publicación editorial 2026-07-15.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
         "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor), de Daisy Dunn, comparte con Baldur von Schirach. El Führer de las Juventudes Hitlerianas el estudio histórico a través de una figura individual. La diferencia está en sus protagonistas y contextos: Daisy Dunn se ocupa de Plinio y su relación con el Vesubio, mientras Oliver Rathkolb centra su obra en Baldur von Schirach y las Juventudes Hitlerianas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418708459"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e730f5e035ff4ab",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren un ensayo breve sobre la amistad, firmado por Joana D'Alessio, sin entrar en un tratado extenso. Sus 84 páginas y su lugar en una colección de miniaturas apuntan a una lectura concentrada y rápida. Quien busque ficción, consejos prácticos paso a paso o un estudio académico largo quedará fuera de lo que anuncia el título.",
+      "texto": "Joana D'Alessio dedica 84 páginas a pensar la amistad en forma de pequeño tratado. El volumen es el número 2 de Miniaturas y está clasificado en ensayo. Su brevedad viene marcada por la propia colección y por el adjetivo del título.",
       "evidencias": [
-        "categorias",
-        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Tránsito lo publica en tapa blanda, de 84 páginas, un tamaño reducido para llevar encima y leer en una o dos sesiones. La cubierta flexible encaja con un ensayo corto que se presta, se subraya y se guarda en un bolso sin ocupar sitio. Para regalar, su brevedad y formato ligero lo hacen más de detalle personal que de volumen de estantería.",
+      "texto": "84 páginas en tapa blanda forman la salida de Editorial Tránsito del 2025-08-27. El ISBN 9791399017144 corresponde a esa presentación en castellano. No figuran Kindle, audiolibro ni tapa dura.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Leer con cuidado: Amistad, justicia y medios de comunicación (SIN COLECCION), de Éric Méchoulan, también pone la amistad en el título. Joana D'Alessio la trata en un pequeño tratado de 84 páginas, sin justicia ni medios de comunicación en el subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412538762"
       ]
     }
   ],

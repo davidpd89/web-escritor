@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan cómic y novela gráfica en un solo volumen, Abandonados (Sillón Orejero), de Dani Rovira, Tirso Cons y David Muñoz. No encaja con quien prefiera solo texto, porque la edición se incluye en cómic y novela gráfica.",
+      "texto": "Dani Rovira, Tirso Cons y David Muñoz firman Abandonados (Sillón Orejero). Es una obra gráfica de 232 páginas en la colección Sillón Orejero de Astiberri Ediciones.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, un formato que protege bien sus 232 páginas al leerlo y al guardarlo en la estantería. Esa única edición en papel es la opción para verlo a tamaño completo.",
+      "texto": "Astiberri Ediciones lo presenta en tapa dura, único formato listado. El volumen de Abandonados (Sillón Orejero) alcanza 232 páginas.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Saquen sus muertos (Sillón Orejero), de Rayco Pulido, comparte colección, pero su título apunta a muertos frente al abandono de Abandonados (Sillón Orejero). Amistad estrecha (Sin coleccion), de Bastien Vives, nombra la amistad y no pertenece a Sillón Orejero.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410332768",
+        "isbn-9788493793364"
       ]
     }
   ],

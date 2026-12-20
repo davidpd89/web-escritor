@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Plagio, de Julia Muñoz Ramírez, una historia a caballo entre Romance y Misterio y thriller. No encaja con quien evita las tramas románticas con componente de intriga.",
+      "texto": "El plagio que anuncia el título marca el conflicto de Plagio, de Julia Muñoz Ramírez, publicado por Julia Muñoz Ramírez. Son 439 páginas en castellano, una novela larga sostenida por ese asunto de copia y autoría. Quien busque una historia breve o un relato suelto tiene aquí lo contrario: un solo volumen extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Plagio conserva sus 439 páginas en un volumen manejable para subrayar y prestar. En Kindle se lleva entero en el móvil y permite buscar nombres y pistas sin cargar peso.",
+      "texto": "439 páginas tiene Plagio en tapa blanda, y también consta en Kindle, ambos en castellano. La elección es entre ese volumen impreso de Julia Muñoz Ramírez, con fecha editorial 2026-11-01, y la edición Kindle. No consta tapa dura ni audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover) anuncia misterio romántico y páginas selladas. Plagio comparte el cruce de romance y misterio, sin ese recurso de páginas selladas en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427255876"
       ]
     }
   ],

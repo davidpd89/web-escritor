@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "552 páginas sostienen la novela histórica de Luis Herrero sobre Carmen Díez de Rivera. Quien quiera una lectura breve o alejada del pasado reciente tendrá que asumir una extensión considerable.",
+      "texto": "Luis Herrero novela la vida prohibida de Carmen Díez de Rivera en Dejé de pronunciar tu nombre: La vida prohibida de Carmen Díez de Rivera (NOVELA HISTÓRICA). El nombre dejado de pronunciar abre el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dejé de pronunciar tu nombre: La vida prohibida de Carmen Díez de Rivera (NOVELA HISTÓRICA) puede leerse en tapa blanda, en Kindle o escucharse en audiolibro. Con 552 páginas, Kindle y audiolibro facilitan llevarlo o avanzar sin cargar el volumen.",
+      "texto": "552 páginas en Tapa blanda de La Esfera de los Libros se acompañan de Kindle y Audiolibro. Dejé de pronunciar tu nombre: La vida prohibida de Carmen Díez de Rivera (NOVELA HISTÓRICA) es la opción con tres formatos.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El enigma del Papa Luna (NOVELA HISTÓRICA) comparte la etiqueta NOVELA HISTÓRICA y pone un enigma, mientras este libro pone la vida prohibida de Carmen Díez de Rivera. Al calor de tu nombre (Éxitos) también juega con tu nombre, pero sin Carmen Díez de Rivera en el título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410942578",
+        "isbn-9788401037740"
       ]
     }
   ],

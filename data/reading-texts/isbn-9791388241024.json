@@ -4,32 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la poesía mexicana, los encuentros entre escritores y las reflexiones sobre el oficio literario. Su planteamiento se aleja de los poemarios destinados exclusivamente a la lectura de composiciones en verso.",
+      "texto": "La poesía mexicana y la figura de Ramón López Velarde centran Devotamente fiel, de Héctor Sánchez Tagle. El libro parte de una reunión de poetas en Jerez, Zacatecas, para tratar la creación literaria y la relación de los escritores con la tradición cultural mexicana.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Explora la naturaleza de la creación poética, el aislamiento del escritor y la transmisión del legado literario mexicano. Héctor Sánchez Tagle sitúa estas reflexiones en un encuentro de poetas celebrado en Jerez, Zacatecas, en homenaje a Ramón López Velarde.",
-      "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 164 páginas en un volumen flexible que permite anotar las reflexiones literarias y señalar referencias. La edición Kindle facilita la lectura en dispositivos móviles y la búsqueda de nombres o conceptos dentro del libro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Un homenaje a Ramón López Velarde celebrado en Jerez, Zacatecas, sirve de punto de partida para examinar la identidad de la poesía mexicana. Devotamente fiel sitúa el encuentro entre finales de los años cincuenta y comienzos de los sesenta, y utiliza la reunión de escritores para reflexionar sobre el aislamiento del poeta y la transmisión de su legado literario.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Devotamente fiel cuenta con una edición de 164 páginas en tapa blanda publicada por Universo de Letras. También figura Kindle entre sus formatos disponibles, como alternativa electrónica al volumen impreso en castellano.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mediodía: Revista de Sevilla. 1926-1933 (FACSIMILES) comparte con Devotamente fiel el interés por las reuniones y agrupaciones de escritores vinculadas a una tradición literaria. La obra de José María Barrera López recupera una publicación colectiva sevillana, mientras que Héctor Sánchez Tagle toma como eje un homenaje a Ramón López Velarde celebrado en Jerez, Zacatecas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419026354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "22b8ddcc311bde70",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

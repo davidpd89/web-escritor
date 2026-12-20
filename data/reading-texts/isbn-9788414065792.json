@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jean-François Sénéchal firma Valentina no necesita a nadie (Álbumes ilustrados), un álbum infantil de 40 páginas. Atiende a quien busca álbum ilustrado y no a quien quiere una novela infantil por capítulos.",
+      "texto": "Valentina protagoniza el título de Jean-François Sénéchal, Valentina no necesita a nadie (Álbumes ilustrados). Editorial Luis Vives lo incluye en infantil. Álbumes ilustrados indica su presentación como álbum.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Valentina no necesita a nadie (Álbumes ilustrados), de Jean-François Sénéchal, viene en tapa dura de Editorial Luis Vives con 40 páginas. Ese acabado sostiene mejor el álbum al mostrarlo a un niño o al leerlo en voz alta. También aguanta mejor que una cubierta flexible el paso repetido de páginas.",
+      "texto": "40 páginas en Tapa dura componen la salida de Editorial Luis Vives. La edición en castellano se fecha el 15 de febrero de 2026. No figura otra presentación en formatos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Barba Azul (Álbumes ilustrados) comparte Álbumes ilustrados con Valentina no necesita a nadie (Álbumes ilustrados). El Desordenasaurio (Álbumes ilustrados) cambia a Valentina por el personaje nombrado en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414023372",
+        "isbn-9788414074121"
       ]
     }
   ],

@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Valiant Origenes: Ninjak encaja con aficionados a los cómics centrados en los orígenes de un personaje y a los volúmenes de autoría colectiva. Sus 424 páginas se ajustan menos a quien busca una lectura gráfica breve o una novela escrita exclusivamente en prosa.",
+      "texto": "Ninjak da nombre a Valiant Origenes: Ninjak, con Matt Kindt, Clay Mann, Juan José Ryp y Raúl Allén entre los autores. Moztros Producciones lo incluye en cómic y novela gráfica, con 424 páginas. Origenes en el título lo presenta como volumen de origen del personaje.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen se publica en tapa blanda y contiene 424 páginas en castellano. Por su extensión, resulta más adecuado para leer con el ejemplar apoyado sobre una superficie que para sostenerlo durante desplazamientos prolongados.",
+      "texto": "424 páginas en Tapa blanda componen Valiant Origenes: Ninjak en Moztros Producciones. Matt Kindt y Clay Mann figuran entre los autores de esta edición en castellano, fechada el 2027-01-21. Un cómic de 424 páginas en tapa blanda es la única presentación registrada.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Valiant Origenes: Ninjak comparte la participación de Butch Guice con Amber Blake. Edición integral (Súper BD). El primero se presenta como una obra centrada en los orígenes de un personaje, mientras que el segundo aborda una historia marcada por los abusos y la explotación durante la infancia.",
+      "texto": "Amber Blake. Edición integral (Súper BD), de Lagardère Jade y Butch Guice, comparte a Butch Guice entre los autores y una protagonista nombrada en el título. Valiant Origenes: Ninjak se diferencia por Valiant Origenes y por Ninjak frente a Amber Blake.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388003592"
@@ -36,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40eaac4c4861a1cd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b26a6ee507045fe7",
+  "origen": "meta-web"
 }

@@ -4,25 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer una comedia en 3 actos, La Bruja De Lanjaron, O Una Boda En El Infierno, de Tomas Rodriguez Rubi, Juan-Eugenio Hartzenbusch. No encaja con quien busque una novela, porque se lee como una pieza teatral de 288 páginas.",
+      "texto": "Una boda en el infierno y una bruja de Lanjaron dan título a la comedia en 3 actos de Tomas Rodriguez Rubi y Juan-Eugenio Hartzenbusch. El planteamiento teatral se anuncia desde La Bruja De Lanjaron, O Una Boda En El Infierno. Comedia En 3 Actos...",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda de Legare Street Press, en castellano y con fecha de publicación 2023-07-18. Con 288 páginas, la comedia en 3 actos de Tomas Rodriguez Rubi, Juan-Eugenio Hartzenbusch se lee acto a acto y admite preparar una lectura dramatizada con marcas en el texto. El papel resulta práctico para repartir papeles, señalar entradas y ensayar sin depender de una pantalla.",
+      "texto": "288 páginas en tapa blanda forman el volumen de Legare Street Press con la comedia en 3 actos. No consta otro formato para La Bruja De Lanjaron, O Una Boda En El Infierno. Comedia En 3 Actos...",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas",
-        "autores",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La gran vía: Revista madrileña cómico-lírica, fantástico callejera en un acto y cinco cuadros se organiza en un acto y cinco cuadros. La Bruja De Lanjaron, O Una Boda En El Infierno. Comedia En 3 Actos... reparte su acción en 3 actos, con Lanjaron y el infierno en el título frente al marco madrileño de la revista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021241320"
       ]
     }
   ],

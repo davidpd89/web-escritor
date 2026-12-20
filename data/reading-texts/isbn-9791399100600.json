@@ -4,19 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños pequeños que empiezan a escuchar cuentos sobre acompañarse y apoyarse mutuamente. No encaja con lectores que busquen una novela larga, porque Dos veces luz (Edita) | Un cuento sobre la importancia de acompañarse y apoyarse mutuamente., de Mar Díaz Oropesa, es un cuento breve pensado para la infancia.",
+      "texto": "Acompañarse y apoyarse mutuamente es el tema declarado de Dos veces luz. Mar Díaz Oropesa lo presenta como cuento en Edita.es.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege bien sus 32 páginas frente al uso repetido y a las manos pequeñas. Además, el formato resiste la lectura en voz alta y el regalo mejor que una edición más ligera.",
+      "texto": "32 páginas en tapa dura forman Dos veces luz. Edita.es no ofrece otro formato para este cuento.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mara y el miedo: Un cuento para aprender a acompañar el miedo (Los niños del parque), de Armando Bastida, también habla de acompañar. Dos veces luz lo plantea como apoyo mutuo, según su subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798255307197"
       ]
     }
   ],

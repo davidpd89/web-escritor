@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ramón Ortega (Tres) reúne un Anecdotario de un breaking up en 132 páginas de narrativa contemporánea. Quien busque una novela larga o una historia de amor al uso encontrará anécdotas de una ruptura en formato breve.",
+      "texto": "Ramón Ortega (Tres) firma Anecdotario de un breaking up, una obra breve de 132 páginas. Su encuadre en narrativa contemporánea y su salida el 27 de febrero de 2026 la sitúan entre las novedades de Chiado Editorial.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Anecdotario de un breaking up, de Ramón Ortega (Tres), dura 132 páginas, así que la tapa blanda de Chiado Editorial se termina en pocas sesiones y se presta sin que pese. Kindle encaja mejor para leer esas anécdotas de narrativa contemporánea en ratos sueltos desde el móvil, sin llevar encima el ejemplar en castellano.",
+      "texto": "132 páginas en tapa blanda o lectura en Kindle son las dos vías para Anecdotario de un breaking up. Chiado Editorial mantiene el mismo título de Ramón Ortega (Tres) en ambos formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
-        "categorias",
-        "idioma"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Masía, de Filip Markovi?, aparece junto a Anecdotario de un breaking up en el mismo entorno de Chiado Editorial. La diferencia visible está en la autoría y en que Masía consta como título afín frente a las 132 páginas de Ramón Ortega (Tres).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789893809488"
       ]
     }
   ],

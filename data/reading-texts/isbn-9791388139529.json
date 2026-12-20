@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La herencia hispana se orienta a lectores adultos interesados en la influencia española sobre la historia de Estados Unidos. Su planteamiento histórico y político resulta menos afín a quienes buscan una novela ambientada en ese país o una guía práctica para viajar.",
+      "texto": "Roger L. Martínez-Dávila centra el relato en el legado español dentro de la historia de Estados Unidos. Quien busque esa conexión entre herencia hispana y formación del país encuentra aquí el eje completo del libro, sin salir de ese marco.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La herencia hispana está disponible en tapa blanda, con 352 páginas en castellano. La edición de Roca Editorial permite leer y consultar en papel este estudio histórico, con una encuadernación flexible que facilita su transporte y almacenamiento.",
+      "texto": "Roca Editorial publica esta versión en tapa blanda con 352 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles, así que la elección se reduce a ese volumen impreso en castellano.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Latino Americanos: El legado de 500 años que dio forma a una nación, de Ray Suarez, comparte el interés por una herencia prolongada en la formación nacional. Frente a ese arco de 500 años, La herencia hispana: El legado español que dio forma a la historia de Estados Unidos (No ficción) acota el foco al legado español en Estados Unidos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786287874299",
+        "isbn-9780451238153"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "48a1ef39299aaf15",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

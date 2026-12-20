@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adelaide Faith firma narrativa contemporánea en 264 páginas bajo un título, Felicidad eterna, que no anuncia género ni serie. Quien necesite saber de antemano si hay misterio, romance o aventuras no obtiene esa pista del título.",
+      "texto": "Adelaide Faith firma Felicidad eterna en Mapa, clasificada como Narrativa contemporánea y fechada en 2026-01-23. Quien busque ficción actual bajo ese título tiene una novela contemporánea, no un ensayo de psicología.",
       "evidencias": [
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "264 páginas en tapa blanda de Mapa sirven para leer en papel y prestarlo; Kindle lo lleva en el móvil o en el lector sin ocupar sitio. La elección depende de si se quiere ejemplar físico o lectura en pantalla en cualquier lugar.",
+      "texto": "Mapa imprime 264 páginas en tapa blanda para Felicidad eterna, de Adelaide Faith. Kindle figura también entre los formatos disponibles, así que la elección queda entre tapa blanda y Kindle.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "titulo",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amado amo (Hispánica), de Rosa Montero, comparte terreno de narrativa en español, mientras Felicidad eterna es de Adelaide Faith. La comparación sirve por tono narrativo contemporáneo frente a una autora distinta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387975548"
       ]
     }
   ],

@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen fantasía y aventuras en castellano y ya conocen el mundo de Fernando Alonso Mega. No encaja con quien busca una historia autoconclusiva corta, porque Luces y Sombras de Datôi II: El Regreso de los Kitaríes tiene 521 páginas y el título lo identifica como el n.º II.",
+      "texto": "Datôi y el regreso de los Kitaríes sitúan a Fernando Alonso Mega en la fantasía de aventuras. El título lo identifica como el n.º II, así que conviene conocer antes ese mundo de Datôi.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, las 521 páginas de Luces y Sombras de Datôi II: El Regreso de los Kitaríes aguantan mejor la relectura y el regalo. En Kindle, esa misma novela de Nnaiobes Editorial se lleva entera en el móvil y aligera el peso de una saga larga.",
+      "texto": "521 páginas tiene la tapa dura de Nnaiobes Editorial, y también hay tapa blanda y Kindle. Entre las tres opciones, la tapa dura es la edición descrita con esas 521 páginas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Luces y Sombras de Datôi: Guardianes de los Misterios de la Luna comparte Datôi y autor con este volumen. La diferencia la marca el subtítulo: guardianes y Luna allí, regreso de los Kitaríes aquí.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789915444383"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7b63a2706abe25a",
+  "fuente_hash": "b28a5c95317a9a07",
   "origen": "meta-web"
 }

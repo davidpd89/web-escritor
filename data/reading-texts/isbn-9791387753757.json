@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "96 páginas de poesía de Bartolomé Ferrando en A la deriva (Eria) piden lectura adulta por sesiones, con pausas entre poemas. Encaja con quien busca un poemario breve en castellano publicado por Eolas Ediciones, no con quien espera una trama narrativa continuada. Tampoco es una propuesta infantil ni un volumen extenso para leer durante semanas.",
+      "texto": "Bartolomé Ferrando publica A la deriva en la colección Eria de Eolas Ediciones, clasificado en poesía. Con 96 páginas en castellano, es un poemario breve para quien busca poesía contemporánea reunida bajo la imagen de la deriva.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
         "autores",
         "titulo",
-        "sinopsis_editorial",
-        "editorial"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 96 páginas, A la deriva (Eria) en tapa blanda cabe en una bolsa pequeña y se hojea con facilidad. Eolas Ediciones lo publica en ese único formato.",
+      "texto": "Bartolomé Ferrando publica A la deriva (Eria) en tapa blanda con Eolas Ediciones. Son 96 páginas en castellano, sin Kindle ni audiolibro entre los formatos.",
       "evidencias": [
-        "numero_paginas",
+        "autores",
         "titulo",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animalia: (A la rueda, rueda) (Eria), de Cecilia Domínguez Luis, comparte la colección Eria con A la deriva. Bartolomé Ferrando se diferencia porque su título remite a la deriva frente a Animalia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387753788"
       ]
     }
   ],

@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788419555625",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectoras y lectores de ensayo, historia y arte y diseño tienen en EXPERIMENTA 104: Reimaginar el diseño en tiempos de desgaste una propuesta de Marcelo Ghio centrada en repensar la disciplina. Queda lejos de quien busca entretenimiento narrativo o literatura infantil.",
+      "texto": "Reimaginar el diseño en tiempos de desgaste da título al EXPERIMENTA 104 de Marcelo Ghio, entre ensayo y arte y diseño. Quien busca una reflexión sobre el desgaste en el diseño tiene aquí 144 páginas con ese problema como eje.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 144 páginas en tapa blanda publicadas por Experimenta, el ejemplar es manejable para el transporte diario y admite anotaciones o consulta rápida. No dispone de versión en tapa dura, Kindle ni audiolibro.",
+      "texto": "144 páginas en tapa blanda forman EXPERIMENTA 104: Reimaginar el diseño en tiempos de desgaste, de Marcelo Ghio, publicado por Experimenta en castellano. Es el único formato disponible para este número de ensayo y arte y diseño.",
       "evidencias": [
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "EXPERIMENTA 105: Diseñar para lo cotidiano, eliminando el ruido continúa la serie de Marcelo Ghio con otro problema, el ruido cotidiano. GERMINAL: Diseño de Guerrilla, de Felipe Ibáñez, cambia de autor y de planteamiento nominal.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419555670",
+        "isbn-9788419555588"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8eb7c3f42cb2d11e",
-  "origen": "gemini-web"
+  "fuente_hash": "58c1dda5d78261b6",
+  "origen": "meta-web"
 }

@@ -1,27 +1,46 @@
 {
   "id": "isbn-9791370475673",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un estudio sobre políticas económicas y fiscales referido a China, en 266 páginas de Juan Calvo Vérgez. No encaja con quien necesite consejos prácticos para su economía personal o una lectura divulgativa breve.",
+      "texto": "China: políticas económicas y fiscales analiza el marco tributario y económico chino bajo la autoría de Juan Calvo Vérgez. Sus 266 páginas combinan perspectiva jurídica y económica sobre ese sistema.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato práctico para manejar sus 266 páginas en papel durante una consulta prolongada. Es la opción indicada si se prefiere leer y anotar sin pantalla.",
+      "texto": "Editorial Dykinson edita esta referencia en tapa blanda con 266 páginas en castellano, registrada como Tapa blanda · Editorial Dykinson, S.l. y ISBN 9791370475673. Lleva fecha de publicación 2026-11-23 y carece de variantes en tapa dura, Kindle o audiolibro. Quien necesite revisar apartados normativos o económicos en un ejemplar impreso cuenta únicamente con esta encuadernación.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "edicion",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Fiscalidad de las criptomonedas: Monedas virtuales e impuestos: claves fiscales básicas para el inversor particular, de Iberley Departamento de documentación, enfocado en tributación de activos digitales para particulares, este volumen trata políticas estatales en China. Con Los límites al poder del estado: Diez reglas fiscales (Derecho y Libertad), de Ricardo Manuel Rojas, coincide en el cruce fiscal-jurídico, aunque sin centrarse en el modelo chino.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370650865",
+        "isbn-9786316631664"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebad45e794f02643",
-  "origen": "meta-web"
+  "fuente_hash": "96203068420d9430",
+  "origen": "gemini-web"
 }

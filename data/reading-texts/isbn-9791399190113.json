@@ -4,33 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia cultural, el arte y la construcción de la identidad española a partir de Andalucía. Su enfoque temático se aleja de las guías turísticas y de los manuales generales de historia.",
+      "texto": "Andalucía sirve de vía para examinar el mito de lo español en ¡Olé!, firmado por Bárbara García Menéndez, Alberto Gil Arias y Luis Méndez Rodríguez. Historia y arte y diseño enmarcan una lectura adulta de 208 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro examina la relación entre Andalucía y la construcción del imaginario cultural español. Combina la perspectiva histórica con la artística para abordar cómo una identidad regional se vincula con la representación de todo un país.",
+      "texto": "Andalucía funciona como territorio desde el que ¡Olé! examina el mito de lo español. Bárbara García Menéndez, Alberto Gil Arias y Luis Méndez Rodríguez firman un volumen clasificado en historia y arte y diseño. La Fundación Palacio de Villalón lo edita en castellano.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 208 páginas dedicadas a la identidad cultural española desde una perspectiva histórica y artística. La rigidez de la encuadernación favorece su conservación como volumen de biblioteca personal y su presentación como regalo.",
+      "texto": "208 páginas en tapa dura forman ¡Olé!: El mito de lo español a través de Andalucía, de la Fundación Palacio de Villalón. La fecha editorial indicada es 2026-10-05. Los formatos disponibles no incluyen Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Patrimonio Universitario: Gestión, Conservación e Investigación (Patrimonio UGR) comparte a Luis Méndez Rodríguez entre sus autores, pero trata gestión y conservación del patrimonio universitario. ¡Olé! se diferencia por centrarse en Andalucía y el mito de lo español.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433875716"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1075cf4e9a87c432",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

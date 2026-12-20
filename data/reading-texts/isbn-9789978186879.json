@@ -1,27 +1,42 @@
 {
   "id": "isbn-9789978186879",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a las sopas de letras que buscan ejercicios de nivel avanzado para ocupar su tiempo libre. Resulta menos apropiado para principiantes que prefieren empezar con pasatiempos sencillos o para quienes buscan una lectura narrativa.",
+      "texto": "Sopas de letras interactiva, nivel avanzado, tomo 1, de Jonathan Tayupanta, está orientado a quienes practican sopas de letras y buscan un nivel avanzado. El título lo identifica como el tomo 1 y destaca el carácter interactivo de la propuesta, dentro de las actividades de ocio basadas en palabras.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 112 páginas y permite resolver las sopas de letras directamente sobre el papel. Su formato facilita llevar el libro durante desplazamientos y utilizarlo en ratos libres sin depender de una pantalla.",
+      "texto": "Sopas de letras interactiva, nivel avanzado, tomo 1 tiene 112 páginas en tapa blanda. Radmandí Proyectos Editoriales publica esta edición en castellano, identificada con el ISBN 9789978186879.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Más de 350 Sopas de Letras: 1, de Equipo Editorial Libsa, comparte con Sopas de letras interactiva, nivel avanzado, tomo 1 el formato de pasatiempos basados en la búsqueda de palabras. El primero destaca por anunciar más de 350 sopas de letras, mientras que el segundo identifica expresamente su dificultad como avanzada y presenta una propuesta interactiva.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466246163"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d39b759220490f06",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3dc36568cd577257",
+  "origen": "copilot-web"
 }

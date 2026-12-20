@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de la fantasía y las aventuras con animales y tensión. El título lo identifica como el n.º 6 de Seawalkers, así que conviene haber seguido la serie; quien empiece desde cero puede perderse parte del recorrido.",
+      "texto": "Seawalkers 6: En el punto de mira de la pitón, de Katja Brandis, pertenece a la fantasía infantil de aventuras. El título lo identifica como el n.º 6 de Seawalkers y presenta una pitón como elemento destacado de la historia. Su clasificación editorial también incorpora el terror, además de la fantasía y la aventura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, una edición de Editorial Luis Vives (edelvives) con 430 páginas. Ese formato resiste mejor el uso frecuente y el préstamo entre lectores jóvenes, y se guarda bien en la estantería de la serie.",
+      "texto": "Las 430 páginas de Seawalkers 6: En el punto de mira de la pitón corresponden a una edición en tapa dura. Editorial Luis Vives publica este volumen de Katja Brandis en castellano, con fecha 2026-04-15. El ISBN 9788414065334 identifica esta edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "edicion",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Cinco Reinos: El don de Foso Oscuro: 2, de Kieran Larwood, comparte con Seawalkers 6: En el punto de mira de la pitón su orientación hacia la fantasía de aventuras y la presencia de una numeración en el título. La diferencia está en el motivo fantástico anunciado: Kieran Larwood destaca un don relacionado con Foso Oscuro, mientras que Katja Brandis introduce una pitón como elemento central. Los títulos los identifican respectivamente como el n.º 2 y el n.º 6.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414074251",
+        "isbn-9788414073476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "71209bc4c25ca4c8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

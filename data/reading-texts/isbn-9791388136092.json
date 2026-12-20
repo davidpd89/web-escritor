@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela criminal que disfrutan de las historias de asesinatos ambientadas en la Costa del Sol. Su presentación en forma de pack responde mejor al interés por una serie narrativa que a la búsqueda de una lectura breve e independiente.",
+      "texto": "Los asesinatos en la Costa del Sol constituyen el eje del pack de Mari Jungstedt, pensado para lectores adultos interesados en el misterio criminal. La referencia a la serie Málaga sitúa la propuesta en un escenario español concreto, mientras que el título vincula a su autora con la novela nórdica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El pack en tapa blanda suma 680 páginas. Es una presentación física pensada para quienes desean disponer de la serie en una misma compra y distribuir su lectura durante varias sesiones.",
+      "texto": "El ISBN 9791388136092 corresponde a un volumen de 680 páginas en tapa blanda, publicado por Ediciones Maeva. Esta presentación en castellano tiene fecha editorial del 2026-07-01 y se identifica en los datos de edición como Tapa blanda · Maeva Ediciones.",
+      "evidencias": [
+        "isbn13",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agua pasada: En Beresteira, nadie muere por azar comparte con el pack de Mari Jungstedt el interés por las muertes vinculadas a un lugar concreto. La diferencia está en la localización anunciada: Beresteira en el libro de Rodrigo Carretero y la Costa del Sol en la serie Málaga.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387664978"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45746104ae50261a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "14fd9ccf7b176efa",
+  "origen": "copilot-web"
 }

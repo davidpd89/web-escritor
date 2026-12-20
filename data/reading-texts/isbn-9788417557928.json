@@ -1,33 +1,36 @@
 {
   "id": "isbn-9788417557928",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Modular micro apartments. Living in Less Than 50m2 se dirige a lectores interesados en el diseño modular y el aprovechamiento de espacios residenciales reducidos. Su enfoque se aparta de los intereses de quienes buscan libros de decoración centrados en cuestiones ornamentales.",
+      "texto": "Apartamentos modulares de menos de 50m2 centran Modular micro apartments. Living in Less Than 50m2, de Eva Minguet. Monsa Publications lo ubica en arte y diseño, y sus 144 páginas delimitan un recorrido concreto por esa vivienda reducida que anuncia el título en inglés.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 144 páginas en castellano. El formato físico permite consultar el contenido sobre viviendas modulares durante la planificación de espacios domésticos y recuperar las páginas de interés mediante anotaciones o marcadores.",
+      "texto": "Monsa Publications edita en tapa blanda las 144 páginas de Modular micro apartments. Living in Less Than 50m2. Sin versión digital registrada, el trabajo de Eva Minguet sobre menos de 50m2 se consulta en ese volumen impreso en castellano.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 100 historias breves sobre diseño, de Cristóbal Páez, el interés por el diseño. Eva Minguet centra su obra en los apartamentos modulares de superficie reducida, mientras que Cristóbal Páez aborda el diseño desde una perspectiva temática más amplia mediante historias breves.",
+      "texto": "100 historias breves sobre diseño comparte el terreno del diseño, pero lo organiza en historias breves. Modular micro apartments. Living in Less Than 50m2 acota el tema a apartamentos modulares de menos de 50m2, según su título.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788419555601"
@@ -36,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "250633bd76d566ba",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fcbb07b68b478402",
+  "origen": "meta-web"
 }

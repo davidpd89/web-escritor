@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791387510596",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La selección de contenidos educativos es el centro de ¿Qué quiero que aprendan mis estudiantes? Una visión didáctica de los contenidos, de Rafael Porlan. Sus 68 páginas se orientan a adultos interesados en la enseñanza, la planificación didáctica y la formación docente. No responde a la búsqueda de una novela ni de materiales de entretenimiento para estudiantes.",
+      "texto": "Decidir qué contenidos deben aprender los estudiantes es la cuestión central de ¿Qué quiero que aprendan mis estudiantes? Una visión didáctica de los contenidos, de Rafael Porlan. La obra se orienta a docentes y profesionales de la educación interesados en la selección y el enfoque didáctico de los contenidos de enseñanza.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 68 páginas y una edición en tapa blanda de Educación, ¿Qué quiero que aprendan mis estudiantes? Una visión didáctica de los contenidos ofrece una lectura física de extensión breve. El formato permite llevar el volumen a sesiones de formación o tenerlo a mano durante la preparación de contenidos docentes. Su tamaño en páginas también facilita volver a consultar cuestiones concretas.",
+      "texto": "Las 68 páginas de ¿Qué quiero que aprendan mis estudiantes? Una visión didáctica de los contenidos se presentan en tapa blanda. Educación publica esta edición en castellano, identificada con el ISBN 9791387510596 y fechada editorialmente el 2026-06-30.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Procesos creativos en educación: Alternativas a la rutina: 196 (Educación Hoy Estudios) comparte con ¿Qué quiero que aprendan mis estudiantes? Una visión didáctica de los contenidos el interés por revisar las decisiones que intervienen en la enseñanza. Rafael Lamata Cotanda centra su obra en los procesos creativos y las alternativas a la rutina, mientras que Rafael Porlan aborda la selección de contenidos desde una perspectiva didáctica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427733602"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4fb478dc78eecc05",
+  "fuente_hash": "551bd11f4492335b",
   "origen": "copilot-web"
 }

@@ -1,28 +1,44 @@
 {
   "id": "isbn-9791370550318",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de criminología y lectores interesados en la influencia de la cultura popular sobre nuestra percepción de la delincuencia. Su enfoque académico se aleja tanto de las novelas policiacas como de las crónicas centradas en resolver casos criminales.",
+      "texto": "Criminología cultural: 14 aborda el cruce entre infracciones penales, mecanismos de control y cultura popular en pantalla, viñetas, libros y canciones. Carlos J. López Gobernado, miembro del CITCO y docente de Derecho Penal en la Universidad de Valladolid, sostiene este enfoque. El título lo identifica como el n.º 14 de su colección.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 288 páginas en castellano. El formato permite trabajar directamente sobre el texto, subrayar conceptos criminológicos y añadir anotaciones durante las sesiones de estudio.",
+      "texto": "Sintesis reúne el contenido en una edición de 288 páginas bajo la etiqueta Tapa blanda · Sintesis, sin alternativa digital ni de audio en el catálogo. El ISBN 9791370550318 corresponde a una publicación en castellano fechada el 2026-11-20. Quien busque edición electrónica o audiolibro no encontrará otra opción registrada aquí.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Criminología de la dependencia. Prisión y estructura social: Prisión y estructura social: 5 (Reflexiones en Derecho Penal y Criminología), este volumen desplaza el foco desde la prisión y la estructura social hacia el cine, la televisión y la música. Con Aplicaciones prácticas de la IA en la actividad administrativa y su control judicial comparte el marco jurídico-institucional, aunque aquí pesa la representación cultural del delito.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788498905465",
+        "isbn-9788429030099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6667fc872644fdf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8665d000b74a021e",
+  "origen": "gemini-web"
 }

@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Belleza con criterio encaja con lectores interesados en abordar la belleza desde una perspectiva relacionada con la ciencia y el bienestar. Su planteamiento temático se aleja de las lecturas destinadas exclusivamente al entretenimiento narrativo.",
+      "texto": "Dr. Andrés Martin Rey aborda la belleza con criterio en 264 páginas clasificadas en nutrición y bienestar. El enfoque anunciado es aplicar criterio a ese tema, no un recetario ni una guía de ejercicios.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 264 páginas de Belleza con criterio en una edición de cubiertas flexibles. Este formato facilita alternar sesiones de lectura en casa con consultas durante los desplazamientos.",
+      "texto": "264 páginas en tapa blanda componen Belleza con criterio, de Dr. Andrés Martin Rey. Editorial Autografía firma la edición en castellano, con fecha 2026-11-05. Entre los formatos disponibles no consta Kindle ni audiolibro.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alto en mitos: Sobre medicina y alimentación. Derriba las creencias que te impiden tener una vida saludable (Bienestar, salud y vida sana), de Dr. Nico Soto, comparte la revisión crítica, aplicada a medicina y alimentación. Belleza con criterio traslada ese examen a la belleza.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425367564"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4153aee86f668ea2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

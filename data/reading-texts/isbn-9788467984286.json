@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores de cómic de ciencia ficción que siguen a Brian Michael Bendis y André Lima Araujo. Phenomena. Libro 3. El secreto tiene 144 páginas y el título lo identifica como el n.º 3, así que no encaja con quien busque una entrada independiente a la serie.",
+      "texto": "Phenomena. Libro 3. El secreto se presenta como una entrega de una serie de ciencia ficción en formato cómic. El título la identifica como el libro 3, un dato relevante para quien sigue la colección de Brian Michael Bendis y André Lima Araujo. Su clasificación incluye narrativa juvenil, aventuras y ciencia ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Esa edición de Norma Editorial de 144 páginas resulta manejable para llevar y para leer por capítulos, con el dibujo en formato cómic.",
+      "texto": "Las 144 páginas de Phenomena. Libro 3. El secreto se publican en tapa blanda. Norma Editorial firma esta edición en castellano, fechada el 21 de agosto de 2026, y la sitúa dentro del cómic de ciencia ficción.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4ca8da8e0d8cbb0b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Como diamantes entre café y asfalto, de Juanjo Pasarríos, encaja con quien busca una novela de ciencia ficción en castellano y de extensión media. Sus 336 páginas piden una lectura continuada, así que no encaja con quien prefiera relatos breves o libros de consulta.",
+      "texto": "Juanjo Pasarríos firma Como diamantes entre café y asfalto, incluida por la editorial en ciencia ficción. Su lectura corresponde a quien busca ese género en una novela en castellano de 336 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer en casa y llevar en el bolso. Sus 336 páginas lo hacen manejable para la lectura diaria sin necesidad de otro soporte.",
+      "texto": "Como diamantes entre café y asfalto, de Juanjo Pasarríos, se compra en tapa blanda de Grupo Editorial Círculo Rojo. Son 336 páginas en castellano, ISBN 9791370605339, con fecha 2026-10-28. No hay Kindle ni audiolibro para esta novela incluida en ciencia ficción.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Encuentros cercanos, de Anabel Colazo, es una referencia cercana para situar Como diamantes entre café y asfalto dentro del catálogo. El título de Juanjo Pasarríos combina café y asfalto, mientras que Encuentros cercanos pone el acento en el encuentro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788416400799"
       ]
     }
   ],

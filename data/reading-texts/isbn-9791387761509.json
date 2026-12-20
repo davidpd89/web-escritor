@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791387761509",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue arte y diseño y quiere un volumen de 224 páginas de Nicolas Rapold sobre el universo de Hayao Miyazaki. No encaja con quien busca novela o un manual paso a paso de dibujo.",
+      "texto": "Hayao Miyazaki y sus icónicas películas son el centro de Los mundos de Hayao Miyazaki, de Nicolas Rapold. La colección Guías ilustradas lo presenta como un recorrido visual por esos mundos cinematográficos.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, el libro de 224 páginas de Lunwerg Editores se conserva mejor como volumen ilustrado y queda bien como regalo. Al ser el único formato disponible, es el previsto para consultar láminas y leer con calma.",
+      "texto": "Los mundos de Hayao Miyazaki se presenta en tapa dura de Lunwerg Editores, con 224 páginas y dentro de Guías ilustradas. Nicolas Rapold firma esta edición en castellano, fechada el 2026-09-16, sin opción Kindle.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas de Arquitectura: Los Edificios más Increíbles que (Probalemente) no Sabías que Existían: 2 (Guías Ilustradas), de Peter Allen, comparte el planteamiento de guía ilustrada, pero se ocupa de edificios. Nicolas Rapold se ocupa en cambio de los mundos de Hayao Miyazaki y de sus icónicas películas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466245081"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7ec6d277dc1ed9b",
+  "fuente_hash": "30f1d1bb4f54f7e7",
   "origen": "meta-web"
 }

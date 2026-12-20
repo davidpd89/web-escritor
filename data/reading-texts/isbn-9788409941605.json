@@ -1,33 +1,45 @@
 {
   "id": "isbn-9788409941605",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue temas de economía y empresa y poder y política y busca una guía en castellano sobre el dinero. No encaja con quien busca ficción o un manual técnico con ejercicios. Manual de resistencia económica: Lo que se ve y lo que no se ve de tu dinero, de Chico Alba, se mueve en ese ámbito.",
+      "texto": "Chico Alba plantea en Manual de resistencia económica: Lo que se ve y lo que no se ve de tu dinero una lectura sobre economía, poder y política. Sus 210 páginas lo sitúan como manual breve para revisar decisiones monetarias desde ese cruce.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 210 páginas en castellano. Grosor contenido para llevar en mochila, subrayar y consultar sin que el lomo sufra en relecturas. Pekenike firma la edición de Manual de resistencia económica: Lo que se ve y lo que no se ve de tu dinero, de Chico Alba.",
+      "texto": "Pekenike sacó el 1 de diciembre de 2026 esta versión en castellano de Chico Alba, con 210 páginas y encuadernación en tapa blanda. Quien busque Manual de resistencia económica: Lo que se ve y lo que no se ve de tu dinero debe contar con ese único soporte impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elección Pública: Un Manual para los Políticamente Sobrios comparte el planteamiento de manual aplicado a decisiones públicas, mientras Chico Alba lo centra en tu dinero. La impunidad del poder: Del acero al silicio desplaza el foco hacia el poder, frente al subtítulo económico de este título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798905937378",
+        "isbn-9788409956500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8104002917ae4a7b",
+  "fuente_hash": "5c8e5dc70d51c08e",
   "origen": "meta-web"
 }

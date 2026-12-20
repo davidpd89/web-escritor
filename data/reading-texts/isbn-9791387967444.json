@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387967444",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en psicologia y en la Serie Lacaniana que firman Miquel Bassols y Ricardo Seldes, con el titulo El tiempo del psicoanálisis: 2133 (Psicoanálisis / Serie Lacaniana). No encaja con quien busca ficción narrativa o manuales de otras disciplinas distintas a psicologia.",
+      "texto": "El tiempo del psicoanálisis constituye el asunto específico de la obra de Miquel Bassols y Ricardo Seldes. Su pertenencia a Psicoanálisis / Serie Lacaniana la sitúa en una línea de estudio vinculada al psicoanálisis lacaniano. Está orientada a lectores adultos interesados en esta perspectiva de la psicología.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro figura en Tapa blanda entre los formatos disponibles, con 176 páginas en la edición de Ned Ediciones. Esa tapa blanda resulta manejable para consulta y subrayado en papel.",
+      "texto": "El tiempo del psicoanálisis: 2133 (Psicoanálisis / Serie Lacaniana) se publica en tapa blanda y tiene 176 páginas. Ned Ediciones presenta esta edición en castellano de Miquel Bassols y Ricardo Seldes. El título incluye el número 2133 y el ISBN del volumen es 9791387967444.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nueva clínica psicoanalítica y la teoría de freud, la 2a ed (Psicologia y psicoanalisis), de André Green, comparte con El tiempo del psicoanálisis: 2133 (Psicoanálisis / Serie Lacaniana) el estudio del psicoanálisis. André Green vincula expresamente su obra con la clínica y la teoría de freud; Miquel Bassols y Ricardo Seldes centran la suya en la cuestión del tiempo dentro de la Serie Lacaniana. La diferencia está en el problema teórico identificado por cada título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789505182763"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b87c9dec634edd36",
-  "origen": "meta-web"
+  "fuente_hash": "7484917db14f6fef",
+  "origen": "copilot-web"
 }

@@ -4,32 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las relaciones familiares, la migración y los conflictos sociales abordados mediante la ficción. Se aleja de las novelas de aventuras centradas exclusivamente en la acción, pues el desplazamiento por carretera sirve para examinar una crisis matrimonial y la situación de los menores migrantes.",
+      "texto": "Valeria Luiselli pone a dos documentalistas y sus hijos en carretera desde Nueva York rumbo a la frontera con México. Él graba rastros sonoros de los pueblos apaches; ella sigue a menores que buscan asilo al cruzar esa frontera.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Desierto sonoro combina la narrativa familiar con la reflexión sobre la justicia y los desplazamientos humanos. Las historias escuchadas por los hijos, las noticias radiofónicas y el trabajo de los padres documentalistas relacionan la experiencia doméstica con la realidad migratoria.",
+      "texto": "Matrimonio en crisis y niños que cruzan tierras desoladas de la frontera forman el doble viaje. Desde el asiento trasero, los hijos mezclan historias apaches, El señor de las moscas y noticias de la crisis migratoria.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 480 páginas en un volumen físico que puede conservarse y prestarse. La edición Kindle permite llevar la novela completa en un dispositivo electrónico y ajustar el tamaño de letra durante las sesiones de lectura.",
+      "texto": "480 páginas en tapa blanda de Feltrinelli Editores conviven con Kindle para Desierto sonoro, de Valeria Luiselli. La edición impresa en castellano es la que lleva esa paginación del viaje familiar.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ocupación de los terrenos (Sillón Orejero) narra a un padre y su hijo tras perder a su esposa y madre en un incendio. Desierto sonoro pone a una familia en carretera entre Nueva York y la frontera con México.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387927585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "918aed9169c7de70",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

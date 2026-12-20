@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras protagonizadas por grupos de personajes y las situaciones de supervivencia en lugares aislados. El escenario insular y el naufragio orientan la lectura hacia quienes prefieren conflictos de aventura frente a historias centradas en la vida cotidiana.",
+      "texto": "Somos náufragos en una isla desierta resume la aventura anunciada en Los Compas ¡Al abordaje!. Mikecrack El Trollino y Timba Vk firman esta entrega de 176 páginas para quien siga a Los Compas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 176 páginas del libro frente al uso frecuente y resulta adecuada para conservar el ejemplar en una colección infantil. También ofrece una encuadernación rígida para quienes buscan un libro físico de regalo.",
+      "texto": "176 páginas en tapa dura es la única presentación citada de Ediciones Martínez Roca. No constan Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Compas se convierten en bebés, de Mikecrack El Trollino, Timba Vk, comparte protagonistas y autores con esta entrega. Aquí Los Compas son náufragos en una isla desierta; allí el reclamo es que se convierten en bebés.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427054820",
+        "isbn-9786073949545"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f27a94eb04ddae10",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

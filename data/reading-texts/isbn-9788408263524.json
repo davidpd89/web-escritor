@@ -1,42 +1,52 @@
 {
   "id": "isbn-9788408263524",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien organiza días en Austria y busca rutas detalladas, mapas y consejos de expertos en un solo volumen. Austria 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), de Catherine Le Nevez, Marc Di Duca, Anthony Haywood, Kerry Walker, reúne ese tipo de información. No encaja con quien busca narrativa o una novela ambientada en el país.",
+      "texto": "Catherine Le Nevez, Marc Di Duca, Anthony Haywood y Kerry Walker estructuran esta obra para viajeros que planifican un recorrido por Austria con apoyo cartográfico y recomendaciones prácticas. Sus 424 páginas atienden a quien necesita itinerarios detallados antes de partir.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Austria 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) organiza el destino mediante rutas, mapas y sugerencias de campo. Geoplaneta edita esta entrega en castellano desde el 11 de enero de 2023.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, formato habitual de la colección de Geoplaneta para llevar en la mochila. Con sus 424 páginas, ocupa y pesa, pero permite consultar mapas y rutas sobre el terreno. Publicación del 11 de enero de 2023.",
+      "texto": "Tapa blanda · Geoplaneta concentra las 424 páginas de la referencia ISBN 9788408263524, sin otras variantes. La publicación fechada el 2023-01-11 mantiene el planteamiento de guía impresa en español.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "editorial",
+        "isbn13",
+        "formatos_disponibles",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte estructura y autoría con Marc Di Duca y Anthony Haywood, pero cambia de país y de autores principales. Austria 7, de Anthony Haywood, cubre el mismo destino con edición posterior y enfoque de la misma serie.",
+      "texto": "Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), de Andrea Schulte-Peevers, Marc Di Duca, Harmony Difo, Anthony Haywood, Hugh McNaughtan, Leonid Ragozin, Barbara Woolsey, Kat Barber comparte el formato de guía nacional, mientras que París 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Ciudad Lonely Planet), de Catherine Le Nevez, Jean-Bernard Carillet, Christopher Pitts, Nicola Williams acota el radio a una metrópolis. Aquí el territorio cubierto es Austria.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
         "isbn-9788408288367",
-        "isbn-9788408322221"
+        "isbn-9788408260837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ecec28d46c03f62",
-  "origen": "meta-web"
+  "fuente_hash": "a37a9e883bb2ce0f",
+  "origen": "gemini-web"
 }

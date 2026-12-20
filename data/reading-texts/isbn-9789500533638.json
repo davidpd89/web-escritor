@@ -1,45 +1,46 @@
 {
   "id": "isbn-9789500533638",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Choque de gigantes se dirige a lectores adultos interesados en el poder, la política y su relación con la economía. Julio Sevares firma una obra de 224 páginas publicada por Ediciones Corregidor | Argentina. Por su clasificación temática, encaja menos con quienes buscan una novela de ficción o una lectura centrada exclusivamente en cuestiones empresariales.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Choque de gigantes está disponible en tapa blanda, con 224 páginas en castellano. Esta edición de Ediciones Corregidor | Argentina permite consultar el contenido en papel y volver a pasajes concretos durante la lectura. Su extensión facilita organizar la lectura por sesiones sin recurrir a un volumen especialmente largo.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Choque de gigantes puede compararse con A toda máquina: China y la gran carrera por el futuro por su proximidad a las cuestiones políticas y económicas. La diferencia está en el enfoque identificable: el libro de Dan Wang sitúa a China y la carrera por el futuro en el título, mientras que el de Julio Sevares se presenta dentro del ámbito del poder y la política. Ambos pertenecen al terreno del análisis de asuntos públicos.",
+      "texto": "Choque de gigantes, de Julio Sevares, se sitúa entre poder y política, economía y empresa y política y actualidad. Sus 224 páginas apuntan a un análisis de actores de gran escala, como sugiere el título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "224 páginas en tapa blanda componen Choque de gigantes, de Julio Sevares, en Ediciones Corregidor | Argentina. La edición en castellano es de 2023 y se sitúa entre poder y política y economía y empresa. La compra se limita al impreso, sin Kindle ni audiolibro.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El regreso de China: La batalla con Estados Unidos por el nuevo orden mundial (GEOPOLÍTICA), de Juan Vázquez Rojo, nombra a China y Estados Unidos como polos del choque. A toda máquina: China y la gran carrera por el futuro, de Dan Wang, se centra solo en China frente al planteamiento más amplio de Julio Sevares.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788411005241",
         "isbn-9788410424470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7134ff562bb893bc",
-  "origen": "copilot-web"
+  "fuente_hash": "24be58e6cdc9a993",
+  "origen": "meta-web"
 }

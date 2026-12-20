@@ -1,30 +1,49 @@
 {
   "id": "isbn-9788429333114",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la reflexión moral desde una perspectiva religiosa, especialmente en la relación entre vulnerabilidad, ética y discipulado. Su enfoque sobre los fundamentos de la conducta moral se aleja de quienes buscan exclusivamente oraciones o ejercicios devocionales.",
+      "texto": "James F. Keenan plantea fundamentos para una ética de la vulnerabilidad y el discipulado en La vida moral, dentro de Presencia Teologica. Sus 240 páginas y esa colección sitúan el libro en una reflexión teológica sobre la vida moral.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Vulnerabilidad y discipulado son los dos ejes que el subtítulo une a la vida moral, con un enfoque fundacional anunciado por la palabra Fundamentos. El título lo identifica además con el número 328 de Presencia Teologica.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial SAL Terrae reúne 240 páginas en castellano. El soporte impreso permite subrayar conceptos éticos, incorporar anotaciones al margen y volver a determinados pasajes durante sesiones de estudio o reflexión personal.",
+      "texto": "Editorial SAL Terrae publica 240 páginas en tapa blanda, único formato disponible, con fecha 2026-06-01. No constan Kindle ni audiolibro para La vida moral: Fundamentos para una ética de la vulnerabilidad y el discipulado: 328 (Presencia Teologica).",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fronteras de la moral social. De Evangelii gaudium a Magnifica humanitas (PRESENCIA TEOLOGICA) comparte colección y preocupación moral. Su título apunta a la moral social, mientras James F. Keenan se centra en vulnerabilidad y discipulado.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788429333077"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e600d3021afad715",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7778cca59e715af8",
+  "origen": "meta-web"
 }

@@ -1,29 +1,54 @@
 {
   "id": "isbn-9791370274238",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita técnicas de comunicación con el cliente para trabajo o formación y busca un manual corto en castellano; no encaja con quien quiere novela o poesía. COM_A_3005_01. Técnicas de comunicación con el cliente. COM_C_002_3B, de Natalia López Ligero, tiene 114 páginas y la editorial lo incluye en Economía y empresa.",
+      "texto": "Natalia López Ligero firma COM_A_3005_01 para quien cursa COM_C_002_3B y estudia técnicas de comunicación con el cliente. Es una unidad formativa de IC Editorial, en economía y manuales y formación. Su código la separa de venta, información y reclamaciones.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda sus 114 páginas permiten subrayar procedimientos y llevarlo a clase o al puesto; en Kindle ocupa poco y se consulta rápido en el móvil. Ambos formatos recogen el mismo contenido de IC Editorial, sin cambios de extensión.",
+      "modulo": "contenido_y_uso",
+      "texto": "Comunicación con el cliente, con sus técnicas, es el contenido de COM_A_3005_01 dentro de COM_C_002_3B. IC Editorial lo publica en castellano con 114 páginas y fecha 2026-09-21. Se usa como unidad concreta de esa formación, identificada por su código.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "IC Editorial ofrece COM_A_3005_01 en tapa blanda de 114 páginas y en Kindle. Natalia López Ligero es la autora y la fecha editorial, 2026-09-21. La elección es de soporte para la misma unidad de comunicación con el cliente.",
+      "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "COM_A_3005_02. Proceso de venta o prestación del servicio. COM_C_002_3B, de Natalia López Ligero, sigue en código a COM_A_3005_01. Técnicas de comunicación con el cliente. COM_C_002_3B. Uno trata proceso de venta; este, comunicación con el cliente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370274252"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cd6af2987d030d5",
+  "fuente_hash": "7810f053b35876cd",
   "origen": "meta-web"
 }

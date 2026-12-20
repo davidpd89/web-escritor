@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apunta a quien busca El misterio (Narrativa), de Alivel, dentro de fantasía y con la etiqueta de ciencia que indica la editorial. No encaja con quien quiere un ensayo técnico, porque consta de 196 páginas en tapa blanda de narrativa.",
+      "texto": "El misterio (Narrativa), de Alivel, pertenece a la ficción fantástica. Su título sitúa un misterio como referencia central, mientras que la clasificación de fantasía lo relaciona con ese tipo de narrativa. La obra se presenta como una publicación de ficción de Npq Editores.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda y tiene 196 páginas, un largo intermedio que se lee en pocas sesiones. Ese formato en tapa blanda facilita llevarlo y no requiere elegir entre dura o digital.",
+      "texto": "El misterio (Narrativa) tiene 196 páginas en tapa blanda. Npq Editores publica esta edición de Alivel en castellano, identificada con el ISBN 9791388234361. El volumen corresponde a una obra clasificada como fantasía y presentada bajo el título El misterio.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sara-Li 6 - El sello arcano: Sumérgete en un mundo de magia y misterio que te atrapará de principio a fin (para niñas y niños a partir de 8 años), de Julio Santos, comparte con El misterio (Narrativa) su relación con la fantasía y el misterio. La primera anuncia magia, un sello arcano y una orientación infantil; la obra de Alivel presenta el misterio como referencia central dentro de la ficción fantástica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418875816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "397c7e188365e1a3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

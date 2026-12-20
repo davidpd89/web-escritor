@@ -1,27 +1,48 @@
 {
   "id": "isbn-9791388023552",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chanel. Elegancia, sobriedad, libertad. se ajusta a los intereses de quienes leen sobre diseño, moda y estética. Su atención a una figura concreta del diseño lo aleja de las preferencias de quienes buscan ficción o una panorámica de distintas corrientes artísticas.",
+      "texto": "Mara Cappelletti ordena Chanel. Elegancia, sobriedad, libertad. alrededor de tres rasgos asociados a Chanel. Blume lo clasifica en arte y diseño y lo publica en castellano con 240 páginas. Es una aproximación temática a Chanel, no una novela ni un manual de moda.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 240 páginas y encuadernación en tapa dura, el volumen está orientado a la lectura en casa y a su conservación en una colección de libros de diseño. La rigidez de la cubierta aporta protección durante las consultas repetidas y facilita su presentación como regalo.",
+      "texto": "240 páginas en tapa dura componen la única edición de Blume para el ISBN 9791388023552. Chanel. Elegancia, sobriedad, libertad., de Mara Cappelletti, sale en castellano el 2026-09-03. Kindle y tapa blanda no aparecen entre sus formatos.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "isbn13",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pequeño libro de Armani, de Thomas Elliott, comparte con Chanel. Elegancia, sobriedad, libertad. el foco en un nombre propio de la moda. Mara Cappelletti resume a Chanel en elegancia, sobriedad y libertad, frente al formato de pequeño libro dedicado a Armani.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388454028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f11cee331db86cdb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4420330a089a7579",
+  "origen": "meta-web"
 }

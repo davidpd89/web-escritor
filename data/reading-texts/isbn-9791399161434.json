@@ -4,23 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Al ayre de Orfeo se dirige a lectores de biografías y memorias interesados en el ámbito artístico. Su carácter biográfico responde a una búsqueda distinta de la de quienes prefieren relatos ficticios o materiales destinados al aprendizaje de técnicas artísticas.",
+      "texto": "Francisco Javier Aguirre articula Al ayre de Orfeo entre las biografías y memorias y el arte y diseño, pensado para lectores interesados en el cruce entre trayectoria vital y creación. Onix Editor publica esta obra en castellano, catalogada por la editorial dentro de biografías y memorias. La fecha de publicación registrada es 2026-10-08.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "idioma",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 178 páginas y permite alternar la lectura en casa con los desplazamientos cotidianos. Su extensión y encuadernación favorecen el manejo del ejemplar durante sesiones de lectura fuera del domicilio.",
+      "texto": "Con 178 páginas, Al ayre de Orfeo se edita únicamente en Tapa blanda bajo el sello de Onix Editor, sin alternativa digital ni de cubierta rígida en el catálogo. El registro figura como Tapa blanda · Onix Editor en castellano, con ISBN 9791399161434 y fecha de publicación 2026-10-08. Es la opción directa si se busca la edición impresa de extensión media tal como consta en la ficha.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre las obras próximas del catálogo figuran Pier Paolo Pasolini: Una biografía sentimental, de Javier Enríquez Román y El silencio de una artista, la pianista Sara Guzman (Ensayo y biografias), de Francisco Javier Laso Guzmán. A diferencia de Pier Paolo Pasolini: Una biografía sentimental, de Javier Enríquez Román, centrada en un cineasta concreto, y de El silencio de una artista, la pianista Sara Guzman (Ensayo y biografias), de Francisco Javier Laso Guzmán, vinculada a una intérprete, Al ayre de Orfeo parte del motivo mitológico de Orfeo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412408072",
+        "isbn-9788410328747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "85573411180b8262",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

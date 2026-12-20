@@ -4,31 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee narrativa contemporánea y poesía y busca una obra de 219 páginas de Liliana Díaz Mindurry. No encaja con quien busque un libro infantil o una guía sobre arte, porque Guernica, de Liliana Díaz Mindurry, se presenta como narrativa de autora.",
+      "texto": "Guernica se relaciona con la poesía y la creación artística. Liliana Díaz Mindurry firma una obra cuyo título remite directamente a Guernica y que la editorial vincula con el arte, el diseño y la narrativa contemporánea, además de la expresión poética.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en castellano y en la edición de Huso Editorial, así que no hay que decidir entre tapa dura y blanda. Sus 219 páginas se prestan a la lectura seguida en casa y al transporte en bolso o mochila. Al ser una obra de Liliana Díaz Mindurry en narrativa contemporánea y poesía, el ejemplar en papel también sirve para regalar y subrayar.",
+      "texto": "Guernica reúne 219 páginas en una edición de tapa blanda. Editorial Huso publica el volumen de Liliana Díaz Mindurry en castellano, con fecha del 27 de agosto de 2026 y el ISBN 9788412025392.",
       "evidencias": [
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "edicion",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuerpo enigmático: Bailar y escribir: 246 (Otros títulos) comparte con Guernica el interés por relacionar la expresión escrita con otras manifestaciones artísticas. María Tausiet vincula expresamente la escritura con la danza, mientras que Liliana Díaz Mindurry presenta una obra asociada a la poesía y al arte. Clasicos rimas y leyendas, de Gustavo Adolfo Bécquer, ofrece otra referencia poética, aunque su título anuncia también leyendas.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788420468792",
+        "isbn-9791388381188"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bcf7b32720491822",
-  "origen": "meta-web"
+  "fuente_hash": "72d91561e63141ae",
+  "origen": "copilot-web"
 }

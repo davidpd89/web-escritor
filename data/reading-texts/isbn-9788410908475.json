@@ -4,24 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan poesía en castellano de extensión reducida. Sus 88 páginas permiten distribuir la lectura en sesiones breves, frente a quienes prefieren novelas extensas con una trama continuada.",
+      "texto": "Ochenta y ocho páginas de poesía en castellano componen Estoy seguro, pero no siempre, la obra de José María Martín Martínez publicada por Editorial Letra Minúscula. Su extensión breve resulta abarcable para lectores de verso contemporáneo que buscan un poemario de lectura directa.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "idioma",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 88 páginas, la edición en tapa blanda resulta manejable para leer en papel y volver sobre determinados pasajes. El formato Kindle permite conservar la obra en una biblioteca digital y acceder a ella desde dispositivos compatibles.",
+      "texto": "Editorial Letra Minúscula edita las 88 páginas de Estoy seguro, pero no siempre en tapa blanda, y el libro cuenta además con edición Kindle. Ambos formatos recogen en castellano este volumen de poesía de José María Martín Martínez.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre versos, acrósticos y rimas, de Martí Balaguer Albiac, coincide en el formato poético en castellano, aunque su título apunta a un juego formal más marcado que Estoy seguro, pero no siempre. También comparte espacio en el catálogo con A solas, de María Jesús Martínez Ramos, otro poemario breve en el que varía la voz autoral y el planteamiento del título.",
+      "evidencias": [
+        "titulo",
+        "idioma",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410907539",
+        "isbn-9788410907997"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fd91d5550901a8b4",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

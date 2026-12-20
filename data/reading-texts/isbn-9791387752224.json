@@ -4,34 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un clásico breve de Jane Austen en edición ilustrada. No encaja con quien espera una novela larga, porque Los Watson (Clásicos ilustrados) consta de 96 páginas y la editorial lo sitúa entre clásicos y narrativa contemporánea.",
+      "texto": "Los Watson se presenta como un clásico narrativo de Jane Austen para lectores adultos. Sus 96 páginas y su pertenencia a Clásicos ilustrados identifican una publicación breve dentro del catálogo de Editorial Alma.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 96 páginas se conservan mejor para la relectura y queda presentable como regalo. Al ser el único formato, es el que ofrece Editorial Alma para esta edición de 2026-10-14.",
+      "texto": "Los Watson se presenta en tapa dura como parte de la colección Clásicos ilustrados de Editorial Alma. Esta edición de la obra de Jane Austen tiene 96 páginas en castellano, una extensión breve dentro de las publicaciones de la autora. El volumen está identificado con el ISBN 9791387752224 y su publicación editorial corresponde al 14 de octubre de 2026.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
+        "edicion",
         "editorial",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Si dudas entre títulos de la misma autora, La abadía de Northanger (Austral Singular), de Jane Austen, comparte autoría y época con Los Watson (Clásicos ilustrados), aunque pertenece a otra colección. Lady Susan (Clásicos ilustrados), de Jane Austen, se parece más por formar parte de Clásicos ilustrados y por la extensión contenida propia de estos rescates.",
+      "texto": "Lady Susan (Clásicos ilustrados) y Los Watson (Clásicos ilustrados) son obras diferentes de Jane Austen publicadas dentro de la misma colección. Los Watson tiene 96 páginas en tapa dura y pertenece a Editorial Alma; Lady Susan ofrece otra narración de la autora bajo el mismo sello de Clásicos ilustrados.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9788408293910",
         "isbn-9791387752132"
       ]
     }
@@ -39,5 +47,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "4d1daf20f90d6362",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

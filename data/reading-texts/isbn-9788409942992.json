@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MELANIA: El amor llega cuando no lo buscas, de Alexa Lloret, encaja con quien busca romance en castellano y una lectura larga. Quien no quiera 557 páginas en tapa blanda encontrará la extensión exigente.",
+      "texto": "Alexa Lloret presenta MELANIA: El amor llega cuando no lo buscas como romance de 557 páginas. Alexandra Llinares Vivas lo fecha el 2026-11-18 y lo clasifica solo en Romance. El subtítulo anuncia el amor inesperado como eje y la extensión exige una lectura larga.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, MELANIA: El amor llega cuando no lo buscas, de Alexa Lloret, mantiene sus 557 páginas en castellano en la edición de Alexandra Llinares Vivas publicada el 2026-11-18. Ese soporte permite anotar en los márgenes, prestar el ejemplar y conservarlo en estantería. En Kindle lleva las mismas 557 páginas en el móvil, con búsqueda de texto y sin peso extra.",
+      "texto": "557 páginas en tapa blanda o lectura en Kindle son las opciones para MELANIA. No consta audiolibro entre los formatos disponibles de Alexa Lloret.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tantas veces como respiro: Bilogía Algo como nosotros 1 se identifica como primera parte de una bilogía. MELANIA: El amor llega cuando no lo buscas, de Alexa Lloret, no lleva en su título esa indicación de bilogía.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408319870"
       ]
     }
   ],

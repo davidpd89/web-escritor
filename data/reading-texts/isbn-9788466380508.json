@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en la ficción histórica y a adultos que prefieren novelas de extensión contenida. Encaja menos con quienes buscan una reconstrucción histórica de carácter documental o académico.",
+      "texto": "John Boyne aparece aquí en una edición limitada firmada de El niño con el pijama de rayas. Quien ya conoce la novela y busca esa presentación concreta de Penguin Bolsillo encuentra el rasgo distintivo en la propia cubierta editorial.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publicó esta edición limitada en abril de 2025, dentro de una campaña de libros firmados. Presenta la novela de John Boyne en castellano, con encuadernación rígida y 224 páginas.",
+      "texto": "Campaña | Libros firmados identifica esta tirada de Penguin Bolsillo fechada el 2025-04-03. El título añade edición limitada, dato que la separa de una edición corriente de El niño con el pijama de rayas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "autores",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura resulta adecuada para conservar el ejemplar, regalarlo o incorporarlo a una colección personal. Sus 224 páginas mantienen una extensión moderada pese a la encuadernación rígida.",
+      "texto": "Penguin Bolsillo presenta El niño con el pijama de rayas en tapa dura, con 224 páginas y fecha de 2025-04-03. El ISBN 9788466380508 corresponde a esa edición limitada de Campaña | Libros firmados en castellano. No consta tapa blanda, Kindle ni audiolibro, así que quien quiera el ejemplar firmado debe aceptar la encuadernación rígida.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Soldados de Salamina (edición limitada) (Campaña | Libros firmados), de Javier Cercas, coincide en campaña y carácter limitado. Frente a John Boyne, Javier Cercas firma otro título histórico, con autor y asunto distintos pese a compartir presentación.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466381345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "296fd6a5d5efde4d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

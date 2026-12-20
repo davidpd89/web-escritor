@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en filosofía que buscan una guía ilustrada, como indica el título de Philip Thody. Quien busque narrativa encontrará aquí un enfoque de guía.",
+      "texto": "Sartre es el objeto de esta guía ilustrada de Philip Thody, pensada para acercarse a su filosofía con apoyo visual. Las 192 páginas y la inclusión en ensayo delimitan una introducción, no una obra del propio Sartre.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, cómoda para llevar encima las 192 páginas de Philip Thody y consultar esta guía ilustrada de filosofía. La cubierta flexible facilita subrayar y marcar páginas, pero se dobla si viaja suelta en una mochila. Para estudio en casa, su extensión permite tenerla junto a otros libros sin ocupar como un tomo grande.",
+      "texto": "Tecnos lo publica en tapa blanda, con 192 páginas y carácter ilustrado según el título. Esa es la única presentación disponible de Sartre: Una guía ilustrada (Filosofía - Filosofía y Ensayo).",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esto no es un libro de sexo (No ficción juvenil) también usa un formato divulgativo, pero se anuncia para público juvenil. La guía de Philip Thody se concentra en Sartre y en filosofía, sin esa marca juvenil en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427209855"
       ]
     }
   ],

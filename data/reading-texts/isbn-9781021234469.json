@@ -4,20 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer novelas ambientadas en Madrid como Las Harpias en Madrid: Tiempo de regocijo, y Carnestolendas de Madrid, novelas: 7, de Alonso de Castillo Solórzano. No encaja con quien busque una novela actual ni una lectura breve.",
+      "texto": "Madrid y Carnestolendas de Madrid articulan Las Harpias en Madrid: Tiempo de regocijo, y Carnestolendas de Madrid, novelas: 7 de Alonso de Castillo Solórzano. Quien busca novelas vinculadas a Madrid y a ese tiempo de regocijo tiene ese marco en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hay dos opciones: tapa blanda y Kindle. La tapa blanda acompaña la lectura en casa de las 466 páginas de Las Harpias en Madrid, con el texto a mano para releer escenas y seguir a los personajes. El Kindle evita cargar con un volumen grueso y permite llevar las dos novelas en el móvil, lo que conviene para leer en desplazamientos o fuera de casa.",
+      "texto": "466 páginas suma el impreso de Legare Street Press en Tapa blanda. También hay Kindle, de modo que la elección es entre ese volumen extenso y la versión digital de Las Harpias en Madrid.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Indole (novela peruana), de Clorinda Matto De Turner, marca su ámbito en el subtítulo como novela peruana. Las Harpias en Madrid: Tiempo de regocijo, y Carnestolendas de Madrid, novelas: 7 desplaza el escenario a Madrid y agrupa novelas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021216977"
       ]
     }
   ],

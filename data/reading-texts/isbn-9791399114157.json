@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La chica del faro de Roche, de María Luisa Sancho, encaja con lectores adultos interesados en el misterio. Sus 252 páginas y su clasificación editorial la sitúan en ese terreno, por lo que se aleja de las lecturas centradas exclusivamente en el romance o la fantasía.",
+      "texto": "María Luisa Sancho centra La chica del faro de Roche en una chica y en el faro de Roche, dos elementos que ya orientan la lectura de misterio. La clasificación editorial añade ensayo a misterio, un cruce que conviene tener presente antes de esperar solo una trama de intriga. Con 252 páginas en castellano, queda en una extensión media para ese registro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 252 páginas, La chica del faro de Roche se ofrece en tapa blanda, publicada por Editorial Kaunan. Esta presentación permite leerla en papel, transportarla y conservarla en una biblioteca física; el volumen mantiene una extensión intermedia dentro de la narrativa.",
+      "texto": "Editorial Kaunan SL es el sello de la salida en tapa blanda de La chica del faro de Roche, fechada el 2026-01-29. El impreso suma 252 páginas en castellano y es el único formato disponible, sin Kindle ni audiolibro en la lista. La elección se reduce, por tanto, a esa encuadernación blanda concreta.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "titulo",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La chica del puente, de Marc Sans, comparte con La chica del faro de Roche el arranque con una chica en el título y un lugar concreto. Angel negro (FICCIÓN), de Manuel Gago, se aparta por ese rótulo entre paréntesis y por no nombrar un escenario en la cubierta.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399297546",
+        "isbn-9788417302276"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6b8f2aaa080d611e",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

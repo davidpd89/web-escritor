@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que prefieren relatos breves y narrativa contemporánea en castellano, en un volumen de 180 páginas. No encaja con quien busca una novela larga o una lectura juvenil con una trama única.",
+      "texto": "Adrián Fauro presenta Mare meua dentro de relatos y narrativa contemporánea. Quien busca una obra breve de Adrián Fauro con ese título tiene aquí la edición de Editorial Dieciséis.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 180 páginas. Ese formato ligero facilita leerlo por relatos sueltos, en trayectos cortos o en casa. Para regalarlo sin decidir entre formatos, el volumen único en tapa blanda es la opción disponible.",
+      "texto": "Editorial Dieciséis fechó el 2023-11-30 Mare meua, de Adrián Fauro, en castellano. El volumen reúne 180 páginas en tapa blanda. No figura otro formato registrado para esta obra de relatos.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colirio para cangrejos, de Adrián Pérez Avendaño, comparte vecindad de catálogo con Mare meua. Lo imaginado, de Juncal Baeza, ofrece otro título breve y abstracto, mientras Adrián Fauro firma Mare meua.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412809398",
+        "isbn-9788412837957"
       ]
     }
   ],

@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Al final, te comeré: Álbum ilustrado sobre el ciclo de la vida (Álbums Locomotora), de David Duff, encaja con niños que empiezan a preguntar por el ciclo de la vida y disfrutan de los álbumes ilustrados con humor. Quien busque un cuento largo de aventuras o un libro de chistes puede no encontrar ese planteamiento aquí.",
+      "texto": "David Duff plantea Al final, te comeré como álbum ilustrado sobre el ciclo de la vida. Álbums Locomotora indica el tipo de lectura: imágenes y un título que anuncia quién come a quién. Andana Editorial lo edita en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 48 páginas aguantan mejor la lectura repetida y el uso en casa o en el aula. Es el único formato disponible entre los formatos listados, así que la elección no admite comparar con tapa blanda, Kindle o audiolibro.",
+      "texto": "Andana Editorial fecha el 15 de abril de 2026 Al final, te comeré, de David Duff, con ISBN 9791387883263 y 48 páginas en tapa dura. Álbums Locomotora es la colección declarada para este álbum ilustrado en castellano. Kindle y audiolibro no figuran como alternativas.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "isbn13",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡Vaya noche! – Álbum ilustrado infantil sobre la hora de dormir | Animales, humor y rutinas nocturnas | A partir de 2 años comparte álbum ilustrado y humor con Al final, te comeré. Guilherme Karsten gira en torno a la hora de dormir; David Duff anuncia el ciclo de la vida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411583824"
       ]
     }
   ],

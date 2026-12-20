@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El experimento prohibido encaja con lectores interesados en el ensayo de orientación histórica y biográfica. Su planteamiento se aleja de las preferencias de quienes buscan entretenimiento basado exclusivamente en la ficción.",
+      "texto": "Roger Shattuck firma El experimento prohibido, clasificado entre biografías y memorias e historia. Sus 288 páginas se orientan a quien sigue ese cruce entre vida, historia y ensayo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 288 páginas que permite subrayar y consultar pasajes sobre el papel. El formato Kindle facilita la lectura en dispositivos compatibles, con opciones para ajustar el tamaño de letra y guardar anotaciones digitales.",
+      "texto": "Gatopardo Ediciones ofrece El experimento prohibido en tapa blanda y en Kindle. La edición impresa consta de 288 páginas en castellano, mientras que Kindle es la alternativa digital recogida.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor), de Daisy Dunn, anuncia una vida concreta, la de Plinio, frente al experimento del título de Roger Shattuck. Benito Arias Montano: En la escondida senda (Ensayo) también nombra a su protagonista en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418708459",
+        "isbn-9791388127298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1223d5bcafb3e50e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "83014f21b2c6e6fc",
+  "origen": "meta-web"
 }

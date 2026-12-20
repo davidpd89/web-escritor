@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alquimia prohibida, fantasía y romance se combinan en las 528 páginas de Stacey McEwan para público juvenil. Quien busque una historia breve, realista o sin componente romántico tendrá que asumir otra clase de novela.",
+      "texto": "Stacey McEwan combina fantasía y romance en Una alquimia prohibida, con 528 páginas. La alquimia prohibida del título sitúa el conflicto en esa práctica, mientras la extensión larga marca una lectura de fondo publicada por Gran Travesía. Quien busque una historia breve tiene aquí, en cambio, un volumen de más de quinientas páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una alquimia prohibida alcanza 528 páginas en tapa dura, sin alternativa digital indicada. Stacey McEwan firma así un volumen de fantasía y romance que resiste relecturas y préstamos, pero que exige mochila grande o lectura en casa. Quien lea en transporte a diario tendrá que cargar con todo el tomo desde la primera página.",
+      "texto": "Gran Travesía edita Una alquimia prohibida, de Stacey McEwan, en tapa dura como único formato disponible. El volumen alcanza 528 páginas en castellano y lleva el ISBN 9791399060843. La fecha editorial consignada es 2026-03-25, sin versión en Kindle.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Destino y furias (Lit - New Adult), de Helen Scheuerer, se identifica como New Adult en el título. Una alquimia prohibida, de Stacey McEwan, pone la alquimia prohibida en primer plano y llega a 528 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410988989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef93536d62bd0e03",
+  "fuente_hash": "a6b30408abaa5b5b",
   "origen": "meta-web"
 }

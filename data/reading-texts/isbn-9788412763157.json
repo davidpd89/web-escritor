@@ -4,18 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nuevas fábulas de animales (Cuentos para todos) encaja con lectores infantiles que disfrutan de relatos con animales. No encaja con quien busque una novela juvenil o una historia única de principio a fin.",
+      "texto": "Animales y fábulas nuevas reúne Nuevas fábulas de animales (Cuentos para todos), de Stefania Lepera, Laura Giorgi y Silvia Iriso. Es un volumen infantil de relatos dentro de Cuentos para todos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, una opción resistente para lecturas repetidas y para regalar. El volumen tiene 192 páginas, por lo que conviene pensar en leerlo por cuentos y no de una sentada.",
+      "texto": "Gribaudo Kids publica 192 páginas en tapa dura de Nuevas fábulas de animales (Cuentos para todos). Ese es el único formato recogido para la edición en castellano.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de las mil y una noches (Cuentos para todos), de Martina Forti, comparte colección con Nuevas fábulas de animales (Cuentos para todos). La diferencia está en la materia: cuentos de las mil y una noches frente a fábulas de animales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412804676"
       ]
     }
   ],

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788472072961",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Genealogías (in)verosímiles encaja con lectores interesados en el arte y el diseño que busquen una obra breve de David Casino Rubio. Quien espere una novela extensa o un tratado técnico denso encontrará aquí una propuesta distinta por su extensión de 64 páginas.",
+      "texto": "Genealogías (in)verosímiles, de David Casino Rubio, pertenece al ámbito del arte y el diseño. Su título sitúa las genealogías y la tensión entre lo verosímil y lo inverosímil como eje conceptual, mientras que sus 64 páginas delimitan una publicación breve dentro de esta materia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 64 páginas, la edición de Editorial Rueda, S.l. en formato grapado resulta ligera y manejable para llevar o consultar. El catálogo recoge su disponibilidad en Tapa blanda, adecuada para una lectura directa y sin volumen excesivo.",
+      "texto": "Genealogías (in)verosímiles se publica en una edición grapada de 64 páginas, a cargo de Editorial Rueda, S.l. El volumen está editado en castellano y aparece dentro de los formatos disponibles como tapa blanda, aunque la encuadernación concreta de esta edición se identifica como grapado.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
+        "titulo",
         "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA), de Marísa García Vergara, David Mesa Cedillo y Antonio Pizza, comparte con Genealogías (in)verosímiles el interés por las relaciones y conexiones dentro del ámbito artístico. La primera obra delimita su estudio a las redes internacionales de una revista de arquitectura, mientras que David Casino Rubio sitúa las genealogías y su verosimilitud en el centro de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387634728"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44ea593c57e9df67",
-  "origen": "gemini-web"
+  "fuente_hash": "ce947aeab406fcaf",
+  "origen": "copilot-web"
 }

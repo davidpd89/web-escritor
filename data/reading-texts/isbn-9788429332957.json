@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788429332957",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orar a Cristo presente en el universo con Teilhard de Chardin: 496 (El Pozo de Siquén) plantea oración y espiritualidad cristiana en 144 páginas. Quien busque narrativa o una guía devocional sin referencia a Teilhard de Chardin no tiene aquí su lectura.",
+      "texto": "Teilhard de Chardin acompaña en el título la oración de Agustín Udías Vallina a Cristo presente en el universo. Orar a Cristo presente en el universo con Teilhard de Chardin: 496 (El Pozo de Siquén) ocupa el n.º 496 de El Pozo de Siquén y se clasifica en Religión y espiritualidad. Sus 144 páginas lo hacen más breve que un tratado teológico extenso.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 144 páginas, la tapa blanda de Editorial SAL Terrae resulta ligera para leer por tramos y anotar. Es el único formato disponible para esta edición.",
+      "texto": "144 páginas componen la edición en tapa blanda de Editorial SAL Terrae. Orar a Cristo presente en el universo con Teilhard de Chardin: 496 (El Pozo de Siquén) no aparece en Kindle ni en audiolibro.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contar a Jesús (EL POZO DE SIQUEM): Lectura orante de 24 textos del evangelio comparte la lectura orante y la colección El Pozo de Siquén. Orar a Cristo presente en el universo con Teilhard de Chardin: 496 (El Pozo de Siquén) se apoya en Teilhard de Chardin y en el universo, no en 24 textos del evangelio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788429333107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1cbfb4d3d6c90656",
+  "fuente_hash": "4c9b68f62b2d93eb",
   "origen": "meta-web"
 }

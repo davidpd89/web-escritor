@@ -4,32 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que buscan Filosofía y Religión y espiritualidad a través de historias zen comentadas. Barrera sin puerta: El arte de comprender lo incomprensible.: HISTORIAS ZEN COMENTADAS: 45 (CUENTOS ORIENTALES), de MUMON y Norberto Tucci Romero, se ajusta a quien quiere textos breves de tradición oriental; no encaja con quien espera una guía práctica extensa.",
+      "texto": "MUMON y Norberto Tucci Romero firman una recopilación breve de 94 páginas dedicada a historias zen comentadas, indicada para quien busca textos breves de tradición oriental. El volumen reúne 45 piezas orientadas a la lectura pausada y al comentario doctrinal.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda el arte de comprender lo incomprensible a partir de 45 historias zen comentadas. El enfoque viene del propio título, que plantea las historias como vía para pensar lo que no se deja atrapar con lógica habitual.",
+      "texto": "Barrera sin puerta: El arte de comprender lo incomprensible.: HISTORIAS ZEN COMENTADAS: 45 (CUENTOS ORIENTALES) se sitúa entre filosofía y religión y espiritualidad. Ediciones Librería Argentina lo publica el 2025-10-15 con un enfoque exegético sobre relatos breves.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 94 páginas se leen de una sentada y se subrayan sin peso. Es un volumen de Ediciones Librería Argentina (ela) pensado para llevar en bolsa y retomar por fragmentos.",
+      "texto": "Ediciones Librería Argentina (ela) edita Barrera sin puerta: El arte de comprender lo incomprensible.: HISTORIAS ZEN COMENTADAS: 45 (CUENTOS ORIENTALES) en tapa blanda y castellano, con 94 páginas. No constan ediciones en tapa dura, digital o audio en este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La voz del silencio: Escucha tu sabiduría interior.: 43 (TEOSOFIA), de Helena Petrovna Blavatsky, se acerca en su tono contemplativo, pero responde a un corpus teosófico distinto del zen. Apariencia y vacuidad: 09 (Biblioteca de Sabiduría y Compasión), de Dalai Lama, Thubten Chodron, ofrece un desarrollo doctrinal más extenso que el comentario de cuentos.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788499502540",
+        "isbn-9788495094995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "33871b3982838dcb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

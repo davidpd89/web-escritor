@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Misterio y thriller en español de Fco. Basilio Campos y prefiere lecturas de 142 páginas. No encaja con quien quiere una novela extensa de narrativa contemporánea larga, porque este título es breve.",
+      "texto": "La llave (Mascarón ficción), de Fco. Basilio Campos, se presenta como una obra de misterio y thriller vinculada también a la narrativa contemporánea. El título introduce una llave como elemento central de identificación, dentro de la colección Mascarón ficción. Su planteamiento editorial combina ambas vertientes narrativas.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La llave (Mascarón ficción) ofrece 142 páginas de Mascarón de Proa para lectura directa. Figuran Tapa blanda y Kindle; Kindle permite llevar las 142 páginas en el móvil, tapa blanda facilita el préstamo y la anotación.",
+      "texto": "La llave (Mascarón ficción) tiene una edición de 142 páginas en tapa blanda y también se ofrece en Kindle. Mascarón de Proa publica la versión impresa en castellano. Las opciones permiten elegir entre el volumen encuadernado de esta colección y el formato digital.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "4 mentiras, de Francesca Cala, permite comparar La llave (Mascarón ficción) con otro título que introduce una incógnita desde su formulación. La diferencia está en el elemento anunciado: La llave utiliza un objeto concreto, mientras que 4 mentiras señala varias falsedades. La llave pertenece además a Mascarón ficción y se clasifica como misterio y thriller.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419074409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a36c22de05bbb7fc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

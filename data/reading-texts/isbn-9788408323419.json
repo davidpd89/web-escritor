@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para aficionados a la ficción histórica con componentes de misterio que no teman un volumen largo; no convendrá a quien prefiera lecturas rápidas o sin reconstrucción de época. Kai Meyer entrega 608 páginas en este sello.",
+      "texto": "Kai Meyer publica La biblioteca de la niebla (Novela histórica) en Booket, entre novela histórica y misterio y thriller. La clasificación editorial añade historia, misterio y narrativa contemporánea a sus 608 páginas. Biblioteca y niebla nombran el centro anunciado por el título.",
       "evidencias": [
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de bolsillo bajo el sello Booket, La biblioteca de la niebla (Novela histórica) prioriza la portabilidad frente a sus 608 páginas. Es un formato práctico para leer en trayectos, con menor presencia de regalo que una cubierta rígida.",
+      "texto": "La biblioteca de la niebla (Novela histórica), de Kai Meyer, llega en Booket como libro de bolsillo en tapa blanda. Son 608 páginas en castellano, con fecha 2026-07-22. Ese bolsillo concentra la novela histórica y de misterio en un solo volumen impreso.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
+        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los libros, el niño y la noche, de Kai Meyer, comparte autor con La biblioteca de la niebla (Novela histórica). El contraste está en los motivos: libros, niño y noche frente a biblioteca y niebla.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408333531"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "32e95ac66ed406b3",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

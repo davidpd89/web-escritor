@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788425236099",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes trabajan o estudian en arquitectura, edificación, ingeniería y construcción, así como a docentes de estos ámbitos. Resulta pertinente para consultar soluciones de diseño, criterios dimensionales y aspectos técnicos de los edificios, más que para quienes buscan una lectura general sobre historia o teoría arquitectónica.",
+      "texto": "Ernst Neufert firma un manual con normas sobre dimensiones, recintos e instalaciones. Su uso se orienta a proyectar edificios, con apartados actualizados sobre sostenibilidad y hospitales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 628 páginas en un volumen físico de consulta para profesionales y estudiantes. Este formato permite trabajar directamente con sus contenidos durante el desarrollo de proyectos y conservarlo como material de referencia.",
+      "texto": "Editorial GG reúne 628 páginas en tapa blanda para la 17ª edición actualizada y ampliada. El manual de Ernst Neufert está en castellano y se clasifica en Manuales y formación y Arte y diseño.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de Arqueología de la Arquitectura, de Agustín Azkarate Garai-Olaun y Rebeca Blanco-Rotea, comparte manual y arquitectura, pero añade arqueología. Construcción para no técnicos: de propietario a abogado o comercial: Todo lo que necesitas saber sobre ingeniería y arquitectura básica para no depender de terceros se dirige desde el título a no técnicos.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781967167739",
+        "isbn-9788445142462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98283aa2da7c331e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "65df5c046f12ea15",
+  "origen": "meta-web"
 }

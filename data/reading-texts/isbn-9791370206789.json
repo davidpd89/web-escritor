@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se pregunta por qué una crítica arruina el día o por qué la mente busca peligros aun cuando todo va bien. No es un tratado académico extenso, sino una propuesta breve de 152 páginas para entender reacciones cotidianas.",
+      "texto": "Tres figuras —el centinela, el jardinero y el caminante— organizan El centinela, el jardinero y el caminante: ¿Cómo funciona nuestra mente? (Desarrollo personal), de Luis Francisco Pastor Torres. El recorrido cruza neurociencia, psicología, filosofía y experiencia médica para examinar miedos, rumiación y toma de decisiones.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 152 páginas, es un volumen ligero para leer de una sentada y anotar. Al ser el único formato, concentra la edición de Almuzara en esta presentación.",
+      "texto": "Únicamente en tapa blanda aparece El centinela, el jardinero y el caminante: ¿Cómo funciona nuestra mente? (Desarrollo personal) en el catálogo. Esta edición de Almuzara en castellano suma 152 páginas y fecha de publicación del 12 de enero de 2027.",
       "evidencias": [
-        "formato_edicion",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sin filtro, de Leslie John, comparte con El centinela, el jardinero y el caminante: ¿Cómo funciona nuestra mente? (Desarrollo personal) el examen de reacciones tras conversaciones difíciles, aunque se centra en el habla y la fricción social. Abraza a tu niño interior: Nunca es tarde para sanar tu infancia, de Victoria Cadarso, ancla el malestar presente en la infancia en lugar de en la metáfora de los tres roles mentales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410944206",
+        "isbn-9788403526761"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a4478998305272ae",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

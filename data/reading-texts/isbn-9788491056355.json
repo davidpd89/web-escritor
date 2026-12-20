@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca a Mary Shelley en una edición de bolsillo de Penguin Clásicos, dentro de su línea Góticos. Quien prefiera una presentación ilustrada o en viñetas encontrará otra respuesta en este mismo catálogo, porque aquí el texto se ofrece en 258 páginas sin ese apoyo visual.",
+      "texto": "Mary Shelley y Prometeo en el subtítulo sitúan Frankenstein entre terror y ciencia ficción. Penguin Clásicos ofrece esta versión en castellano fechada el 24 de octubre de 2024.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
-        "numero_paginas"
+        "categorias",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la opción para llevar las 258 páginas en el bolso y subrayar sobre papel. Kindle sirve mejor para leer en el móvil o alternar dispositivos sin cargar con el volumen.",
+      "texto": "258 páginas en castellano suma la presentación impresa de Penguin Clásicos, registrada como libro de bolsillo y tapa blanda. Kindle es la otra opción consignada para Frankenstein.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Frankenstein o el moderno Prometeo, también de Mary Shelley, esta ficha se distingue por la mención Penguin Clásicos | Góticos en el título. Frankenstein (Novela gráfica): 1 (Obras maestras en novela gráfica) cambia el modo de lectura, porque traslada la historia del doctor y su criatura a viñetas.",
+      "texto": "Frankenstein (Novela gráfica): 1 (Obras maestras en novela gráfica) adapta a Frankenstein como novela gráfica y presenta al doctor Frankenstein buscando dar vida a una criatura. Cuentos góticos (Álbumes ilustrados) reúne cuentos de varios autores, entre ellos Mary Shelley, frente a esta novela completa de Frankenstein o el moderno Prometeo.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370310486",
-        "isbn-9788410043985",
         "isbn-9788445019795",
-        "isbn-9788491058069"
+        "isbn-9788410043985",
+        "isbn-9788414073575"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b36df422aadda545",
+  "fuente_hash": "69a55cef30563fd6",
   "origen": "meta-web"
 }

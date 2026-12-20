@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de la fantasía y de los cómics de superhéroes, en Superpegote: nace Un Superheroe! (Calcetín), de Andrés Guerrero. Sus 120 páginas lo alejan de lectores que buscan una novela larga sin dibujos.",
+      "texto": "Superpegote: nace Un Superheroe! (Calcetín), de Andrés Guerrero, pertenece al cómic infantil de temática fantástica. El título presenta el nacimiento de un superhéroe llamado Superpegote, dentro de una obra publicada en la colección Calcetín y orientada al público infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para sus 120 páginas y fácil de manejar para manos pequeñas. Sirve para leer en casa, llevar en la mochila y releer los dibujos.",
+      "texto": "Superpegote: nace Un Superheroe! (Calcetín) se publica en tapa blanda, con 120 páginas en castellano. Algar Editorial presenta esta edición de Andrés Guerrero dentro de Calcetín, identificada con el ISBN 9788491429319.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Max Miau 2 - Un superhéroe ¿sin poderes? (Ficción Kids): Un superhéroe sin poderes? / Donuts and Danger, de John Gallagher, comparte con Superpegote: nace Un Superheroe! (Calcetín) la temática de los superhéroes en una lectura infantil. Max Miau plantea desde el título la posibilidad de un héroe sin poderes; Andrés Guerrero presenta el nacimiento de Superpegote dentro de una obra de fantasía y cómic.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427240407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "967fe68e88a34650",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

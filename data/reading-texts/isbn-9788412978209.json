@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de libros breves e ilustrados, en este caso de Silvia Achille y en edición de Gribaudo Kids. Son 32 páginas, una extensión para leer en una sentada y repetir en lectura compartida. Quien busque un texto largo para lectura autónoma prolongada encontrará una obra muy corta.",
+      "texto": "¡Caca para siempre! forma parte de Ilustres ilustrados y está pensado para público infantil. Silvia Achille firma un álbum de 32 páginas, una extensión propia de lectura compartida breve.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa dura de Gribaudo Kids, con 32 páginas. La cubierta rígida resiste mejor el manejo frecuente, abrir y cerrar muchas veces y guardarlo entre otros libros infantiles. No consta una opción digital para llevarlo en tableta ni una tapa blanda más ligera.",
+      "texto": "Gribaudo Kids lo edita en tapa dura con 32 páginas dentro de Ilustres ilustrados. Es el único formato disponible para ¡Caca para siempre!, de Silvia Achille. La edición en castellano tiene fecha 2025-03-12.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dinosaurios contra alienígenas (Ilustres ilustrados) comparte colección, pero plantea un enfrentamiento entre dinosaurios y alienígenas. Y tú, ¿qué monstruo eres? (Ilustres ilustrados) se diferencia porque interpela sobre monstruos frente al tema anunciado por ¡Caca para siempre!.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412763164",
+        "isbn-9788412978261"
       ]
     }
   ],

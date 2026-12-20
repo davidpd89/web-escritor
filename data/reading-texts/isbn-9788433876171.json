@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788433876171",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte y diseño y en el estudio, la catalogación y la conservación de vidrieras históricas. Quien busque una novela o una guía general de arte encontrará un enfoque mucho más específico en Teresa Palomar Sanz.",
+      "texto": "Teresa Palomar Sanz estudia vidrieras históricas desde el estudio, la catalogación y la conservación. Sus 306 páginas lo orientan a quien trabaja con patrimonio y arte y diseño, no a una lectura general sobre vidrieras.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda reúne 306 páginas, adecuadas para consulta y estudio con anotaciones. Al tratarse de un tema de conservación, conviene tenerlo en una mesa de trabajo más que leerlo en trayectos.",
+      "texto": "306 páginas en tapa blanda reúnen Vidrieras históricas: estudio, catalogación y conservación, de Teresa Palomar Sanz. Editorial Universidad de Granada lo fecha el 2025-07-08 en castellano y no suma Kindle ni audiolibro a los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Patrimonio Universitario: Gestión, Conservación e Investigación (Patrimonio UGR) comparte la conservación patrimonial como eje. Vidrieras históricas se diferencia porque acota ese trabajo a las vidrieras y a su catalogación, con Teresa Palomar Sanz como autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433875716"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "702b4f4f8d6303db",
+  "fuente_hash": "ad7b7d886870a727",
   "origen": "meta-web"
 }

@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo y arte y diseño que quieren un texto de 272 páginas de Nathan Richardson. Quien busque ficción narrativa, un libro infantil o una guía práctica paso a paso no encontrará ese tipo de lectura en La ciudad no es para mí.",
+      "texto": "Con 272 páginas, el ensayo de Nathan Richardson encaja con lectores interesados en reflexiones críticas sobre el espacio urbano desde el ensayo y el arte y diseño. El título plantea una postura de distancia frente a la vida en la ciudad. No es una guía práctica ni un recorrido ilustrado de destinos.",
       "evidencias": [
-        "categorias",
         "numero_paginas",
         "autores",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de Underdog Ventures. Con 272 páginas, es un formato ligero para leer fuera de casa y anotar en los márgenes, aunque menos resistente que una cubierta rígida si se consulta a diario.",
+      "texto": "Underdog Ventures edita La ciudad no es para mí en tapa blanda como única modalidad disponible en este catálogo, sin versión digital ni audiolibro. El volumen de Nathan Richardson suma 272 páginas en castellano con ISBN 9788412917390. Salió el 2026-11-30 bajo la ficha Tapa blanda · Underdog Ventures, pensada para quien busca el ejemplar impreso de ensayo y arte y diseño.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), que organiza su reflexión desde un planteamiento teórico-filosófico, La ciudad no es para mí articula su crítica en torno a la relación con lo urbano. Ambos comparten el registro ensayístico en el catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60d04383b559238b",
-  "origen": "meta-web"
+  "fuente_hash": "a9889108d6561bce",
+  "origen": "gemini-web"
 }

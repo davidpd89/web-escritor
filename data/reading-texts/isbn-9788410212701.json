@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee misterio y thriller en castellano y sigue a José Antonio Giménez Fernández. No encaja con quien busca poesía o guía breve, porque Renacida suma 404 páginas y la editorial la incluye en misterio, ensayo.",
+      "texto": "Renacida, de José Antonio Giménez Fernández, se incluye en misterio y ensayo según la editorial. Son 404 páginas, una extensión larga para sostener ese cruce entre misterio y ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda, con 404 páginas en la edición de La Consentida Editorial. Ese grosor da lomo para lectura prolongada y se deja subrayar.",
+      "texto": "Renacida, de José Antonio Giménez Fernández, suma 404 páginas en tapa blanda de La Consentida Editorial. Está en castellano, con publicación editorial 2026-08-11, y la editorial lo incluye en misterio y ensayo. No consta Kindle ni tapa dura, así que esas 404 páginas se leen en el volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Beltenebros: 560 (Letras Hispánicas), de Antonio Muñoz Molina, ofrece un contraste de colección y numeración clásica. Renacida, de José Antonio Giménez Fernández, se presenta con título de una palabra y 404 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788437621456"
       ]
     }
   ],

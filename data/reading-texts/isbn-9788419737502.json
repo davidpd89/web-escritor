@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Narrativa contemporánea clasifica Madame Vargas Llosa (NARRATIVA), de Gustavo Faverón Patriau, en 192 páginas. Quien busque ensayo político o lectura infantil encontrará un planteamiento distinto.",
+      "texto": "Gustavo Faverón Patriau titula su novela Madame Vargas Llosa (NARRATIVA), con el apellido Vargas Llosa incorporado al propio título. Fulgencio Pimentel la sitúa en narrativa contemporánea.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fulgencio Pimentel lo publica en tapa dura, formato que protege mejor 192 páginas para conservar o regalar. No hay Kindle ni tapa blanda entre los formatos disponibles.",
+      "texto": "Fulgencio Pimentel publica Madame Vargas Llosa (NARRATIVA) en tapa dura, con 192 páginas. No aparece una versión en tapa blanda, Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
         "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Le dedico mi silencio (Contemporánea | Narrativa), de Mario Vargas Llosa, conecta por el apellido que Gustavo Faverón Patriau lleva al título de Madame Vargas Llosa (NARRATIVA). Los cachorros (Láurea), también de Mario Vargas Llosa, cambia esa referencia personal por un título colectivo y breve.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466379779",
+        "isbn-9791387975685"
       ]
     }
   ],

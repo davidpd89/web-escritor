@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción atraídos por El valle de los mamuts / Valley of the Mammoths, de Igor Ramírez García-Peralta, y por un título que combina castellano e inglés. Sus 224 páginas apuntan a una lectura contenida, no a un tratado sobre mamuts. No encaja con quien espera un ensayo extenso, un álbum infantil o una saga larga de ciencia ficción.",
+      "texto": "Igor Ramírez García-Peralta firma El valle de los mamuts / Valley of the Mammoths, con título bilingüe en la ficha editorial. La inclusión en ensayo, relatos y ciencia ficción marca una lectura breve de 224 páginas entre esos terrenos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda de Penguin Random House Grupo Editorial, con 224 páginas, sin alternativa en Kindle dentro de los formatos disponibles. Para leer fuera de casa, ese grosor se transporta sin la rigidez ni el volumen de una tapa dura. Si el uso previsto es prestarlo, subrayarlo mucho o conservarlo como pieza de estantería, la cubierta flexible exige más cuidado.",
+      "texto": "Penguin Random House Grupo Editorial ofrece El valle de los mamuts / Valley of the Mammoths en tapa blanda. Esa presentación reúne 224 páginas y es el formato disponible para esta edición en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todos los fines del mundo / All the Ends of the World comparte el título bilingüe con El valle de los mamuts / Valley of the Mammoths, aunque cambia el escenario sugerido: fines del mundo frente a un valle de mamuts. Juan sin nombre / Juan with No Name también presenta doble título, pero pone el foco en Juan.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073869492",
+        "isbn-9786073857451"
       ]
     }
   ],

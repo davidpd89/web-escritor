@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alejandro Fuster Román abre Los misterios de Jembruk 1: El despertar para lectores juveniles de fantasía y aventuras. Quien no quiera empezar una serie o prefiera realismo puede quedarse fuera de su propuesta.",
+      "texto": "Los misterios de Jembruk 1: El despertar, de Alejandro Fuster Román, pertenece a la fantasía juvenil y combina misterio con aventuras. El título lo identifica como el n.º 1 y presenta Jembruk como referencia central de la obra. Su planteamiento reúne una ambientación fantástica y la idea de un despertar asociada al misterio.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Platero Editorial publica Los misterios de Jembruk 1: El despertar en tapa blanda, con 280 páginas de fantasía juvenil. El ejemplar flexible se lleva en mochila y permite leer por capítulos sin el peso de una edición rígida. Al no haber otro formato disponible, quien siga la serie tendrá que hacerlo en papel.",
+      "texto": "Platero Editorial publica Los misterios de Jembruk 1: El despertar en tapa blanda, con 280 páginas. Esta edición en castellano de la obra de Alejandro Fuster Román lleva el ISBN 9791388290060. El título incorpora el número 1 como parte de su identificación.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jano y el talismán del trueno (MR Narrativa), de Damián Mollá, comparte con Los misterios de Jembruk 1: El despertar, de Alejandro Fuster Román, el interés por elementos asociados a la fantasía y el misterio. La diferencia está en el centro anunciado por cada título: Jano y el talismán del trueno (MR Narrativa) destaca un personaje y un objeto, mientras que Los misterios de Jembruk 1: El despertar sitúa el misterio de Jembruk como referencia principal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427054868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "821b1899cce76bdb",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

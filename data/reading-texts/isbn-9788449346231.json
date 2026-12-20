@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en mejorar sus decisiones mediante el razonamiento lógico y la comprensión del comportamiento ajeno. Su uso de acertijos y experimentos mentales lo diferencia de la autoayuda centrada en la introspección emocional o las prácticas espirituales.",
+      "texto": "Kaushik Basu usa la teoría de juegos para pensar decisiones, relaciones y sociedad en La razón de ser feliz. Quien quiere razonar situaciones sociales con experimentos mentales y acertijos tiene ese enfoque, no consejos sin ese marco.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda, con 216 páginas, facilita detenerse ante los acertijos y anotar posibles soluciones. Kindle permite consultar el texto desde el móvil y releer los razonamientos. El audiolibro ofrece una alternativa para escuchar las explicaciones durante los desplazamientos, aunque resolver los problemas puede requerir pausas.",
+      "texto": "216 páginas en tapa blanda, Kindle y audiolibro son las tres vías para La razón de ser feliz, de Kaushik Basu. Ediciones Paidós lo incluye en Contextos, con fecha 2027-01-08. El audiolibro permite seguir los experimentos mentales y acertijos sin el papel, mientras Kindle y tapa blanda mantienen el texto de 216 páginas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sin filtro, de Leslie John, parte de conversaciones y de lo que se dice o se calla. La razón de ser feliz se apoya en la teoría de juegos de Kaushik Basu para decidir ante un adversario inteligente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788403526761"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bcb8bc5c659332cb",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

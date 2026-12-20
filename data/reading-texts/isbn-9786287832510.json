@@ -4,23 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la autoayuda que prefieren obras de extensión reducida. Sus 112 páginas encajan menos con quienes buscan un manual de desarrollo personal extenso.",
+      "texto": "Viña Machado reúne en 112 páginas una publicación de Grijalbo en castellano fechada el 2026-12-08. Encaja con lectores de poesía que también aceptan el cruce con autoayuda señalado por la editorial.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 112 páginas en un volumen breve y manejable. Su extensión permite repartir la lectura en sesiones cortas y llevar el ejemplar durante los desplazamientos cotidianos.",
+      "texto": "Tapa blanda reúne 112 páginas en castellano en la edición de Grijalbo fechada el 2026-12-08 bajo el ISBN 9786287832510. Quienes prefieran lectura electrónica cuentan con Kindle y quienes busquen escucha disponen de Audiolibro dentro de los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calma desinquieta, de Carmen María Berjano Rodríguez guarda proximidad con La calma del volcán / The Calm of the Volcano por la idea de quietud frente a la tensión. Respecto a Campos de Castilla (Letras Hispánicas), de Antonio Machado, la obra de Viña Machado no se presenta como clásico canónico de esa colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388036637",
+        "isbn-9788437608662",
+        "isbn-9798690591373"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0cada47e9b13951",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6219db7fe648c073",
+  "origen": "gemini-web"
 }

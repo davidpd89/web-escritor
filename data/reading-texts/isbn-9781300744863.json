@@ -4,19 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y aventuras dispuestos a leer 476 páginas de Angel S. Torres-Cabassa. No encaja con quien busque historia académica o una novela contemporánea breve.",
+      "texto": "Angel S. Torres-Cabassa firma El alma entre dos fuegos como novela histórica de aventuras en 476 páginas. Quien busca una narración extensa de ese género, publicada por Lulu Press el 2024-12-24, tiene aquí esa combinación concreta.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 476 páginas. Es un volumen físico para lectura continuada en casa más que para trayectos cortos.",
+      "texto": "476 páginas en tapa blanda componen la salida de Lulu Press fechada el 2024-12-24, con ISBN 9781300744863. Angel S. Torres-Cabassa aparece como autor de esta edición en castellano de El alma entre dos fuegos. Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "autores",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El Horóscopo: Novela Histórica... de Alexandre Dumas, El alma entre dos fuegos comparte la etiqueta de novela histórica, pero cambia de autor y de edición de Lulu Press. También dialoga con El Vuelo del Quetzal, un encuentro de dos Mundos de Humberto Villafuerte por el componente de aventuras, con una extensión propia de 476 páginas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "editorial",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9781021255839",
+        "isbn-9781257782253"
       ]
     }
   ],

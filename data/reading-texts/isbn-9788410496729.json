@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee relatos y narrativa contemporánea en castellano, en un volumen de 176 páginas de Carme Riera. No encaja si se busca una novela larga con una única trama continuada.",
+      "texto": "Carme Riera reúne relatos en Te dejo, amor, en prenda el mar (Hispánica), con el mar nombrado en el propio título. Quien lea narrativa contemporánea en piezas breves encuentra aquí ese formato, no una novela continua.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, los relatos de Carme Riera se leen bien a ratos: se abre por una pieza, se marca y se retoma otro día sin perder el hilo de una novela. Las 176 páginas dan un tomo ligero para llevar y para releer fragmentos. La edición de Alfaguara en papel también sirve para regalar a quien ya lee narrativa contemporánea.",
+      "texto": "Te dejo, amor, en prenda el mar (Hispánica), de Carme Riera, suma 176 páginas en la tapa blanda de Alfaguara. El ISBN 9788410496729 y la fecha 2025-09-10 identifican esa edición en castellano de relatos. Hispánica es la colección que acompaña al título en este impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "sinopsis_editorial"
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Aleph (Hispánica), de Jorge Luis Borges, coincide en colección Hispánica y en el relato como unidad. Ella, maldita alma (Hispánica), de Manuel Rivas, cambia de autor y de título, manteniendo esa misma colección.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387846114",
+        "isbn-9791387846626"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan romance oscuro en castellano, con la etiqueta DARK ROMANCE que lleva el título de Dolores Hc. Quien prefiera un romance sin esa marca oscura encontrará otra propuesta en el catálogo.",
+      "texto": "Redamancia (DARK ROMANCE), de Dolores Hc, pertenece al romance oscuro, una modalidad de ficción romántica identificada expresamente en su título. Esta denominación orienta la lectura hacia relaciones sentimentales tratadas desde una perspectiva más sombría que la del romance convencional.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas se leen cómodas en papel y se guardan sin ocupar mucho sitio. En Kindle, el mismo texto de Dolores Hc se lleva entero en el móvil para leer en trayectos.",
+      "texto": "Sombras ofrece Redamancia (DARK ROMANCE) en tapa blanda y Kindle. La edición impresa de Dolores Hc tiene 288 páginas en castellano, lleva el ISBN 9788415955474 y tiene fecha de publicación editorial 2026-07-14.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la caza del cazador (DARK ROMANCE), de Hanna Harp, comparte con Redamancia (DARK ROMANCE) su identificación expresa como romance oscuro. La diferencia está en lo que anticipan sus títulos: Hanna Harp introduce una relación de persecución entre cazador y presa, mientras Dolores Hc utiliza el concepto de redamancia, asociado al amor correspondido.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788415955467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "09e863018a52da2e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

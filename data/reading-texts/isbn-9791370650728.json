@@ -1,28 +1,40 @@
 {
   "id": "isbn-9791370650728",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien necesita entender los beneficios fiscales para mayores de 65 años impuesto a impuesto en IRPF, IVA y otros tributos. No encaja con quien busca narrativa o divulgación general, porque es un manual de Departamento de Documentación Iberley centrado en ventajas fiscales y su entorno más próximo.",
+      "texto": "Cumplir 65 años abre ventajas en el IRPF, el IVA y otros tributos que conviene revisar impuesto a impuesto. También interesa a su entorno más próximo cuando comparte decisiones fiscales con la persona mayor. El estudio ordena esas ventajas por tributo, no por situación personal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 204 páginas según la edición de Colex. Ese formato permite subrayar, llevarlo a gestoría y consultar el paso a paso impuesto a impuesto.",
+      "texto": "204 páginas en tapa blanda permiten recorrer los beneficios fiscales de los mayores de 65 años tributo a tributo. Colex lo edita en castellano con fecha 2026-10-19. Departamento de Documentación Iberley firma el estudio.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donar bienes y dinero: implicaciones fiscales para ambas partes. Paso a paso: Claves tributarias para donantes y donatarios: Tratamiento de las donaciones en el ISD y otros tributos se centra en donante y donatario. Aquí el criterio ordenador es cumplir 65 años y revisar cada impuesto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370651848"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de9e6eef35bf7d03",
+  "fuente_hash": "0b9a871e1e0d6f6f",
   "origen": "meta-web"
 }

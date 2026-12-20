@@ -1,28 +1,42 @@
 {
   "id": "isbn-9781021237538",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Origen Poliédrico De As Especies: Unidad, Origen, Reproducción Y Sintesis De Las Formas..., de Arturo Soria Y Mata, encaja con quien le interesa cómo se pensaba el origen y la unidad de las especies en la ciencia antigua. Sus 114 páginas permiten una lectura seguida sin perderse en un tratado extenso. No encaja con quien busque biología actual o un texto de aula.",
+      "texto": "Unidad, origen, reproducción y sintesis de las formas son los ejes que anuncia Arturo Soria Y Mata. Quien sigue el origen poliédrico de las especies tiene aquí su planteamiento en 114 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para un ensayo de 114 páginas que se lee en un par de sesiones. Se guarda bien junto a otros textos históricos de ciencia y se relee con facilidad. Quien lo compre por interés histórico encontrará en esta edición lo suficiente.",
+      "texto": "114 páginas en tapa blanda recogen Origen Poliédrico De As Especies: Unidad, Origen, Reproducción Y Sintesis De Las Formas... de Arturo Soria Y Mata. Legare Street Press lo publica en castellano el 2023-07-18, sin otra presentación para ese planteamiento breve sobre las especies.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Moluscos Fósiles Recogidos En Los Terrenos Pliocenos De Cataluña: Descripciones Y Figuras De Las Formas Nuevas Y Enumeración De Todas Las Encontradas En Dichos Yacimientos... también se ocupa de formas y especies, desde moluscos fósiles de Cataluña. Origen Poliédrico De As Especies: Unidad, Origen, Reproducción Y Sintesis De Las Formas... plantea en cambio una explicación general del origen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021274595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a935fd12128abf3c",
+  "fuente_hash": "3d76574249c6941b",
   "origen": "meta-web"
 }

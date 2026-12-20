@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bibliografía sentimental (des)ordenada: 35 (Adivinos) encaja con lectores interesados en la poesía y atraídos por una temática sentimental, sugerida por su título. Se aleja de las preferencias de quienes buscan una novela o una narración convencional en prosa.",
+      "texto": "Enrique Trogal ordena una Bibliografía sentimental (des)ordenada, identificada en el título como 35 de Adivinos. Es un libro de poesía de 130 páginas en castellano. El juego entre bibliografía, sentimiento y desorden define su planteamiento ya desde la cubierta.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Bibliografía sentimental (des)ordenada: 35 (Adivinos), publicada por Mahalta Ediciones, ofrece 130 páginas de poesía en castellano en formato físico. Su extensión permite llevar el volumen en el bolso o la mochila para leer durante los desplazamientos. El papel facilita marcar versos, añadir anotaciones al margen y recuperar fragmentos concretos durante la relectura, algo especialmente práctico para quienes acostumbran a trabajar o leer poesía de forma pausada.",
+      "texto": "Mahalta Ediciones publica Bibliografía sentimental (des)ordenada: 35 (Adivinos) solo en tapa blanda. La edición en castellano suma 130 páginas, lleva el ISBN 9791399164282 y está fechada el 2026-11-03. Kindle, audiolibro y tapa dura no aparecen entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inventario del tránsito, de Jorge Enrique González Pacheco, comparte con Bibliografía sentimental (des)ordenada la idea de reunir y ordenar materiales, tránsito frente a bibliografía. A la deriva (Eria), de Bartolomé Ferrando, sugiere en cambio un desplazamiento sin rumbo fijo desde el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399297522",
+        "isbn-9791387753757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d260de23cdabfc69",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

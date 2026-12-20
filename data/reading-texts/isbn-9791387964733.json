@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El maestro de amor: 402 se dirige a lectores adultos interesados en la narrativa contemporánea y en obras que también se relacionan con la filosofía y el ensayo. Sus 336 páginas permiten abordar una lectura de extensión media. Quien busque una obra identificada expresamente como fantasía, novela histórica o thriller encontrará aquí un planteamiento editorial distinto.",
+      "texto": "Mauricio Wiesenthal firma El maestro de amor: 402, narrativa contemporánea de 336 páginas en Editorial Acantilado. El título pone el amor y la figura del maestro en el centro de la propuesta narrativa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El maestro de amor: 402 se presenta en tapa blanda, con 336 páginas en castellano. Esta edición de Editorial Acantilado permite leerlo en papel sin el peso habitual de una encuadernación rígida. Es una opción para quien prefiera conservar el libro físicamente o llevarlo consigo durante la lectura.",
+      "texto": "El maestro de amor: 402, de Mauricio Wiesenthal, ocupa 336 páginas en tapa blanda de Editorial Acantilado. Esa edición en castellano, numerada 402, es la que recogen los formatos disponibles, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amado amo (Hispánica), de Rosa Montero, comparte el amor en el título y el terreno narrativo. El maestro de amor: 402 se diferencia por la figura del maestro y por la firma de Mauricio Wiesenthal frente a Rosa Montero.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387975548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "78716acae78d5049",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

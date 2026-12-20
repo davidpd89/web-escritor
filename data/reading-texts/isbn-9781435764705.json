@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de historias breves para compartir, como las de Momentos: Pequeñas historias para compartir, de Alvaro Tucci Reali, y quiere una lectura de 86 páginas para un fin de semana. No encaja con quien busca una novela larga ni una biografía extensa, porque el libro reúne piezas cortas para leer en sesiones sueltas. Tampoco encaja con quien espera un ensayo con datos o un manual, porque el centro son las pequeñas historias.",
+      "texto": "Alvaro Tucci Reali agrupa pequeñas historias para compartir bajo el título Momentos: Pequeñas historias para compartir. El conjunto breve suma 86 páginas en castellano y se ubica entre biografías y memorias y ocio y tiempo libre.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Lulu Press. Con 86 páginas, es un volumen ligero para llevar en el bolso y leer en sesiones cortas.",
+      "texto": "Lulu Press edita Momentos: Pequeñas historias para compartir en tapa blanda, con 86 páginas en castellano. El ISBN 9781435764705 identifica ese impreso de Alvaro Tucci Reali, publicado el 2022-05-01.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario De Un Peregrino En Tierra Santa... adopta forma de diario y sitúa el recorrido en Tierra Santa. Pequeñas Cargas, de Claudio Herbener, comparte la brevedad sugerida por pequeñas, sin anunciar historias para compartir.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021252555",
+        "isbn-9788409915576"
       ]
     }
   ],

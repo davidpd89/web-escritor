@@ -1,43 +1,42 @@
 {
   "id": "isbn-9788467079340",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miguel Ángel Revilla firma Por qué pasa lo que pasa (Actualidad), situado por Booket entre poder y política. Quien siga su figura pública encontrará también el componente de biografías y memorias que señala la editorial.",
+      "texto": "Miguel Ángel Revilla pregunta Por qué pasa lo que pasa (Actualidad) en un libro de poder y política. Quien busca su mirada sobre la actualidad, no una biografía de otra persona, tiene aquí su nombre como autor.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Booket ofrece 280 páginas en libro de bolsillo, catalogado como tapa blanda. No consta Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Booket lo saca como libro de bolsillo de 280 páginas, registrado en tapa blanda. No consta Kindle entre los formatos disponibles.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
         "edicion",
+        "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antes de irme, también de Miguel Ángel Revilla, se presenta como su libro más personal, mientras Por qué pasa lo que pasa (Actualidad) se anuncia desde la actualidad política. Comparten autor y voz pública, pero el acento pasa de lo emotivo a lo que ocurre en el presente.",
+      "texto": "Antes de irme, de Miguel Ángel Revilla, comparte autoría y se anuncia como personal, frente a Por qué pasa lo que pasa (Actualidad), centrado en por qué pasa lo que pasa. El secuestro de la vivienda: Por qué es tan difícil tener casa y cómo esto puede romper la sociedad (Actualidad), de Jaime Palomera, comparte Actualidad pero se limita a la vivienda.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788467085044"
+        "isbn-9788467085044",
+        "isbn-9788411004947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1b2a3e09a44434f",
+  "fuente_hash": "59330b8a5852ab0e",
   "origen": "meta-web"
 }

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La rebelión de los monstruos de feria encaja con lectores infantiles interesados en las aventuras fantásticas y el humor protagonizado por criaturas imaginarias. Sus 234 páginas requieren mayor autonomía lectora que los cuentos breves y se alejan de las preferencias de quienes buscan historias realistas.",
+      "texto": "Monstruos de feria en pie de guerra protagonizan La rebelión de los monstruos de feria, de Jason R. Forbus. Combina aventura, fantasía y humor en una historia breve de 234 páginas publicada por Ali Ribelli Edizioni.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 234 páginas y permite repartir la lectura en varias sesiones con un ejemplar físico. La versión Kindle facilita llevar el libro en un dispositivo electrónico y ajustar el tamaño de letra a las necesidades del lector infantil.",
+      "texto": "Ali Ribelli Edizioni distribuye La rebelión de los monstruos de feria en tapa blanda, con 234 páginas, y en Kindle. La edición en tapa blanda mantiene el formato impreso en castellano, y Kindle ofrece la alternativa digital de la misma obra.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Emilio y Margot 3 Un jaleo monstruoso, de Anne Didier, Olivier Muller, comparte el humor con criaturas fantásticas, aunque se apoya en una serie episódica distinta de La rebelión de los monstruos de feria. Superpatata: El origen de Superpatata (Mamut 6+), de Artur Laperla, gira en torno a un héroe de cómic y parodia, a diferencia del planteamiento de Jason R. Forbus.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419183262",
+        "isbn-9788415051251"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "91e0e07fb3657c92",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

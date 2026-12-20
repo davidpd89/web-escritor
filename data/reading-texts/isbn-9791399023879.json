@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "304 páginas de fantasía y narrativa juvenil de Esther Carretero giran, desde el título, en torno a magia y tinta china. Quien busque realismo adulto, una historia sin magia o una lectura infantil muy breve puede elegir otra novela.",
+      "texto": "Trazos de magia en tinta china, de Esther Carretero, combina fantasía y novela juvenil según Munyx Editorial. El título pone la tinta china en el centro de esa magia.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Munyx Editorial lo publica en tapa blanda, manejable para 304 páginas en casa o en la mochila. La lectura en pantalla queda fuera de los formatos disponibles, así que el préstamo y la relectura se hacen con el ejemplar físico.",
+      "texto": "304 páginas en tapa blanda forman Trazos de magia en tinta china. Munyx Editorial lo ofrece en ese formato en castellano.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Venganza de Tinta: Saga Mundo de Tinta 4: 19, de Cornelia Funke, comparte la tinta como motivo y se numera dentro de una saga. Trazos de magia en tinta china, de Esther Carretero, no lleva numeración de saga en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387688400"
       ]
     }
   ],

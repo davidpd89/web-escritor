@@ -1,33 +1,33 @@
 {
   "id": "isbn-9788411354615",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara el certificado TMVI0024 o trabaja en formación vial y necesita procedimientos generales sobre seguridad vial. No encaja con quien busca una novela o ensayo divulgativo, porque es un manual de 136 páginas encuadrado en derecho.",
+      "texto": "TMVI0024 identifica este manual de Alejandro Téllez Aragón sobre procedimientos generales de seguridad vial. Su planteamiento es formativo y procedimental, ligado a esa clave concreta.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, edición de Avanza Editorial en castellano. Sus 136 páginas permiten subrayar y llevarlo a clase o al centro de trabajo sin depender de dispositivos.",
+      "texto": "Alejandro Téllez Aragón firma para Avanza Editorial un manual TMVI0024 de 136 páginas en tapa blanda. La clave formativa y los procedimientos de seguridad vial quedan reunidos en esa sola presentación, clasificada en Manuales y formación y Derecho.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "idioma"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Gestión de la PRL en Pymes y MicroPymes-SEAD097PO (v2), de Francisco Javier Moreno Arrebola, Avanza Editorial, ambos son manuales de Avanza Editorial orientados a formación profesional. Este título trata seguridad vial-TMVI0024, el otro prevención de riesgos laborales en pymes, por lo que cambian normativa y entorno de aplicación.",
+      "texto": "Gestión de la PRL en Pymes y MicroPymes-SEAD097PO (v2) comparte el formato de manual codificado, pero trata prevención en empresas. Aquí el objeto es la seguridad vial y la clave TMVI0024, no la gestión preventiva en pymes.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388586835"
@@ -36,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4352b3784be4d77d",
+  "fuente_hash": "cc583e4f0c91e45e",
   "origen": "meta-web"
 }

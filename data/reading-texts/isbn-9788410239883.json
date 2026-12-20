@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan suspense y elementos de terror dentro de una misma novela. Quienes prefieren historias alejadas de la inquietud y la tensión encontrarán aquí una propuesta de otro género.",
+      "texto": "Laura Steven plantea La sociedad para chicas sin alma (#Thriller) para lectores juveniles atraídos por una sociedad de chicas y un componente inquietante. Puck lo publica con 416 páginas, una extensión considerable para ese público.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 416 páginas se presentan en tapa blanda y en castellano. Este formato permite leer la novela en papel con una cubierta flexible, aunque su extensión supone transportar un volumen de cierto grosor.",
+      "texto": "Laura Steven publica con Puck La sociedad para chicas sin alma (#Thriller), referencia ISBN 9788410239883. El tomo en castellano suma 416 páginas en tapa blanda y lleva fecha 2026-05-12. No figura Kindle y tampoco audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "titulo",
+        "isbn13",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El juego de Dante (Matchstories thriller), de Ángel Fernández, comparte la etiqueta thriller visible en el título, pero sustituye la sociedad de chicas por un juego. Fantasma: 1 (Midian), de Laura Lee Bahr, concentra la amenaza en una figura única, Fantasma.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408320302",
+        "isbn-9788412604276"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d9e954c9aa6dd27c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

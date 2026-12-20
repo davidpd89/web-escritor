@@ -1,28 +1,47 @@
 {
   "id": "isbn-9788409901364",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en cuestiones espirituales relacionadas con la conciencia y la existencia de un más allá. Sus 828 páginas plantean una lectura extensa, alejada de las introducciones breves a la espiritualidad o de las obras de ficción.",
+      "texto": "Quienes buscan una obra extensa sobre espiritualidad y la cuestión del más allá tienen en CONCIENCIA PRIMERA: La Revelación Empírica de un Más Allá un volumen de 828 páginas firmado por Roberto Lloreda. La edición en castellano se enmarca dentro de la autoayuda, la religión y la espiritualidad.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 828 páginas en un volumen físico de considerable extensión. Su tamaño favorece una lectura reposada en casa, donde también pueden realizarse anotaciones y señalarse pasajes para consultas posteriores.",
+      "texto": "Roberto Lloreda publica CONCIENCIA PRIMERA: La Revelación Empírica de un Más Allá en edición única en tapa blanda. El volumen reúne 828 páginas en castellano sin versión digital Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía del corazón: Compasión budista para transformar tu vida / A Fearless Heart: How the Courage to Be Compassionate Can Transform Our Lives, de Thupten Jinpa, comparte el terreno espiritual, pero desde la compasión budista en lugar de una investigación sobre el más allá. Frente a ello, Armar con acierto nuestro puzle interno. Y entender la mente para vivir sin sufrimiento.: 130 (A los cuatro vientos), de Enrique Martínez Lozano, se centra en comprender la mente para reducir el sufrimiento cotidiano.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073864572",
+        "isbn-9788433040060"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbbb6f8f462043d4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "547e720fca989af0",
+  "origen": "gemini-web"
 }

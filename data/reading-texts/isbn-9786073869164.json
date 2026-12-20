@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en conocer la trayectoria vital de Marie Curie mediante una obra biográfica. Su planteamiento se ajusta menos a quienes buscan una novela de ficción o un manual centrado exclusivamente en conceptos científicos.",
+      "texto": "Adela Muñoz Páez dedica Marie Curie a una sola figura, con el nombre como título y sin subtítulo que desplace el foco. La clasificación en biografías y memorias y las 336 páginas apuntan a un recorrido biográfico amplio, fechado el 23 de junio de 2026. Quien busque un perfil corto de Marie Curie encontrará aquí una extensión considerablemente mayor.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen se presenta en tapa blanda y reúne 336 páginas en castellano. La cubierta flexible facilita su transporte y permite consultar la biografía en papel durante sesiones de lectura repartidas a lo largo de varios días.",
+      "texto": "336 páginas en castellano forman el ISBN 9786073869164 de Penguin Random House Grupo Editorial. La presentación fechada el 23 de junio de 2026 viene en rústica. Para Marie Curie no consta en esta ficha una alternativa en tapa dura, Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mujer triqui: Una vida construyendo la paz / Triqui Woman también sigue una vida, pero ligada a construir la paz. Esta soy / This Is Me plantea una presentación en primera persona desde el título, distinta del nombre propio que encabeza Marie Curie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073866972",
+        "isbn-9786073866774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2af0081415870d51",
-  "origen": "chatgpt-web"
+  "fuente_hash": "06cc9fc69277e15d",
+  "origen": "meta-web"
 }

@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance que prefieren una historia breve, de 61 páginas, de Nicole Salvador. Quien busque una novela larga o un romance desarrollado en muchas páginas encontrará aquí una extensión muy corta.",
+      "texto": "61 páginas de romance firma Nicole Salvador en Falling for my mother's boss, publicado por Lulu.com en 2023. El título en inglés anuncia el enamoramiento del jefe de la madre, un vínculo laboral y familiar a la vez. Su brevedad lo acerca a una historia romántica corta, no a una novela extensa.",
       "evidencias": [
-        "categorias",
         "numero_paginas",
-        "autores"
+        "categorias",
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lulu.com en tapa blanda deja Falling for my mother's boss en 61 páginas de romance que caben en un bolso pequeño y se terminan en una o dos sesiones. Ese grosor mínimo hace innecesaria una tapa dura para conservarlo y facilita prestarlo al acabar. No hay edición digital, así que no se puede leer en el móvil ni retomar la historia en pantalla durante un trayecto.",
+      "texto": "Falling for my mother's boss se compra en tapa blanda de Lulu.com, con 61 páginas en castellano. La edición de Nicole Salvador es de 2023 y carece de Kindle y de audiolibro en las opciones recogidas. El impreso breve es la única vía para este romance.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adversaria del villano, de Hannah Nicole Maehrer, también pone una relación de oposición en el título, frente al jefe de la madre de Nicole Salvador. Dulce Pasion Gitana: Una Visión del Amor, de Tabatha Pérez García, se diferencia porque anuncia una visión del amor en general y no un vínculo laboral y familiar concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388108327",
+        "isbn-9781387441631"
       ]
     }
   ],

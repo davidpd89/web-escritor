@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en las controversias intelectuales que relacionan medicina, teología y derecho. Su planteamiento de refutación de una disertación concreta responde a un interés especializado, distinto del que motiva la lectura de manuales médicos prácticos o textos de devoción.",
+      "texto": "Francisco Perena escribe contra la disertación medico-theologica de Diego Matheo Zapata para quien sigue polémicas theologico-medico-legales. Son 100 páginas de conclusiones breves y claras, en réplica directa. Su lector busca esa controversia concreta, no un tratado general.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El texto examina cuestiones médicas, teológicas y jurídicas mediante una respuesta crítica a la disertación de Diego Matheo Zapata. Francisco Perena articula su intervención mediante conclusiones dirigidas contra los planteamientos de dicha disertación.",
+      "texto": "Conclusiones theologico-medico-legales contra Diego Matheo Zapata definen la réplica de Francisco Perena. El título las contrapone a la disertación medico-theologica que Zapata dio a luz. El enfoque es polémico y se presenta como breve y claro.",
       "evidencias": [
         "titulo",
         "autores"
@@ -20,16 +21,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 100 páginas en tapa blanda, constituye un volumen de extensión reducida para la consulta de una controversia especializada. El soporte físico permite subrayar las conclusiones y volver sobre ellas durante el estudio de los argumentos.",
+      "texto": "100 páginas en tapa blanda tiene esta réplica en Legare Street Press, edición de 2023 en castellano. Es el único formato disponible para las conclusiones de Francisco Perena contra Diego Matheo Zapata. No consta Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "formatos_disponibles",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas Importantes Del Papa Clemente Xiv (ganganeli)... comparte el terreno religioso e histórico de cartas y documentos de época. Aquí, en cambio, Francisco Perena responde en 100 páginas a la disertación de Diego Matheo Zapata. La forma es de conclusiones theologico-medico-legales, no epistolar.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "numero_paginas",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021230171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f973cc4710761423",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

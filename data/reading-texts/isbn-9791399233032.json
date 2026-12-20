@@ -4,22 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cementerio de Gaucín, de Jesús Cánovas Martínez, encaja con lectores de poesía que buscan un libro breve en castellano. No encaja con quien espera narrativa lineal o ensayo, porque la obra está incluida en poesía y consta de 122 páginas.",
+      "texto": "Jesús Cánovas Martínez titula Cementerio de Gaucín un libro incluido en poesía, con Gaucín como lugar concreto del título. Quien busque poesía anclada a un cementerio y a ese topónimo tiene 122 páginas en castellano de Aesc Editores, con fecha 2026-10-25.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, edición de Aesc Editores publicada el 2026-10-25. Con 122 páginas, ese formato facilita la lectura pausada y el préstamo entre lectores de poesía.",
+      "texto": "Aesc Editores publica en castellano las 122 páginas en tapa blanda de Cementerio de Gaucín, con fecha 2026-10-25. Jesús Cánovas Martínez queda en ese único volumen de poesía impreso, ISBN 9791399233032, sin Kindle ni tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "edicion",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "titulo",
+        "fecha_publicacion",
+        "autores",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al irse la luz (POESIA), de José Manuel García Gil, comparte el terreno poético y una imagen de pérdida en el título. Jesús Cánovas Martínez ancla esa pérdida a un cementerio y a Gaucín.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412885439"
       ]
     }
   ],

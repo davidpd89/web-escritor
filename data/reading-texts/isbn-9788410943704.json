@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las niñas de Morningside (FICCIÓN), de Carmen Santaella, encaja con quien busca Misterio y thriller en formato breve. No encaja con quien quiere ensayo o biografía, porque su filiación es misterio, aventuras. Con 240 páginas, se lee en pocos días sin exigir lecturas previas.",
+      "texto": "Carmen Santaella pone a las niñas de Morningside en el centro de una obra de 240 páginas. Quien busque ese grupo y ese lugar, Morningside, como eje anunciado tiene aquí su referencia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las niñas de Morningside (FICCIÓN) está en Tapa blanda, con 240 páginas que lo hacen fácil de llevar y de abrir en cualquier sitio. Ese soporte favorece la lectura continuada y el préstamo. No figura otra presentación para este título.",
+      "texto": "Las niñas de Morningside (FICCIÓN), de Carmen Santaella, sale en La Esfera de los Libros en tapa blanda. El impreso tiene 240 páginas y fecha de publicación del 2026-08-26. Ese volumen en tapa blanda es el formato registrado para Morningside.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Funeral en Greyfriars + Guía de Edimburgo, también de Carmen Santaella, une un funeral en Greyfriars y una guía de Edimburgo. Las niñas de Morningside se centra en las niñas de Morningside, sin esa guía añadida en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410944350"
       ]
     }
   ],

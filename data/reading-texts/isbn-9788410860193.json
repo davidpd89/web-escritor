@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mitos y leyendas de América Latina es el terreno de Por qué el tigre le tiene miedo al fuego, pensado para público infantil. Quien prefiera una sola novela de aventuras encontrará relatos en 104 páginas.",
+      "texto": "América Latina aporta los mitos y leyendas que reúne Ana Garralón De la Torre. El tigre y su miedo al fuego abren el título de un libro infantil de 104 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ana Garralón De la Torre reúne mitos y leyendas de América Latina en 104 páginas en tapa blanda de Editorial Casals, cómodas para leer un relato, marcar la página y seguir otro día sin cargar un tomo rígido. Entre los formatos disponibles aparece solo esa edición flexible, sin Kindle para el móvil ni tapa dura para un uso intensivo de biblioteca. Quien lo quiera para mochila escolar o lectura por tramos tiene ahí la ventaja; quien busque conservarlo muchos años tendrá que cuidarlo más.",
+      "texto": "Editorial Casals edita en tapa blanda Por qué el tigre le tiene miedo al fuego. Mitos y leyendas de América Latina, con fecha 2026-02-01. Suma 104 páginas en castellano y es el único formato disponible, sin tapa dura ni Kindle. Esa encuadernación blanda es la referencia para los mitos de América Latina de Ana Garralón De la Torre.",
       "evidencias": [
-        "autores",
+        "editorial",
+        "edicion",
         "titulo",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mitos y leyendas de Corea, de Valentina Camerini, comparte la fórmula mitos y leyendas con el libro de Ana Garralón De la Torre. Mitos y leyendas de Japón, de Stefania Viti, cambia América Latina por Japón como territorio de los relatos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412901160",
+        "isbn-9788417127497"
       ]
     }
   ],

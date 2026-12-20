@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788413023748",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trabajos de fin de máster. Máster Universitario Neuroarquitectura: PRIMERA EDICIÓN 2024-2025 encaja con lectores adultos vinculados a formación universitaria y arquitectura. Quien busque divulgación general encontrará un material académico, con 184 páginas.",
+      "texto": "Trabajos de fin de máster del Máster Universitario Neuroarquitectura, en su PRIMERA EDICIÓN 2024-2025, es lo que reúne Antonio Maciá Mateu. Publicacions Institucionals Universitat D'alacant lo incluye en arte y diseño, ciencia y psicología. Sus 184 páginas sirven para ver resultados de esa promoción, no para cursar el máster desde cero.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Trabajos de fin de máster. Máster Universitario Neuroarquitectura: PRIMERA EDICIÓN 2024-2025, de Antonio Maciá Mateu, consta solo en tapa blanda. Sus 184 páginas se prestan a consulta en mesa, marcas con pestañas y traslado entre clase, estudio o despacho. Al no figurar Kindle entre los formatos disponibles, quien necesite buscar texto en pantalla o llevarlo en el móvil no tiene esa alternativa en esta edición.",
+      "texto": "184 páginas en tapa blanda publica Publicacions Institucionals Universitat D'alacant para Trabajos de fin de máster. Máster Universitario Neuroarquitectura: PRIMERA EDICIÓN 2024-2025. La edición en castellano tiene fecha editorial 2026-10-22. No hay Kindle ni tapa dura entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de tesis: Metodología especial de investigación aplicada a trabajos terminales en Arquitectura se ocupa de cómo hacer el trabajo terminal. Trabajos de fin de máster. Máster Universitario Neuroarquitectura: PRIMERA EDICIÓN 2024-2025 reúne trabajos ya realizados en neuroarquitectura.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786071728586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dcbf0a19c437d154",
+  "fuente_hash": "c10b6fad5186d556",
   "origen": "meta-web"
 }

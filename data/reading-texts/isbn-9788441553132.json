@@ -1,26 +1,43 @@
 {
   "id": "isbn-9788441553132",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que quieren aprender a programar agentes de inteligencia artificial y comprender su funcionamiento interno. La presencia de ejemplos de código, herramientas de desarrollo y procedimientos de evaluación lo diferencia de una introducción divulgativa destinada únicamente a conocer los usos de esta tecnología.",
+      "texto": "Crear agentes de IA con LLM, MCP y A2A es el trabajo que propone Micheal Lanham en esta segunda edición. Quien programa y quiere diseñar, implementar y evaluar agentes con ejemplos de código tiene aquí ese recorrido.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 408 páginas y permite consultar los ejemplos de programación junto al ordenador. Kindle ofrece una alternativa digital para mantener el manual accesible desde dispositivos compatibles durante las sesiones de desarrollo y aprendizaje.",
+      "texto": "Anaya Multimedia publica en tapa blanda y en Kindle las 408 páginas de Micheal Lanham sobre LLM, MCP y A2A. Los ejemplos de código funcional acompañan el recorrido desde un agente mínimo hasta sistemas multiagente.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia artificial con Python: Sistemas de aprendizaje, machine learning y deep learning paso a paso se centra en Python. Agentes de IA en acción. Segunda Edición: Flujos de trabajo inteligentes con LLM, MCP, A2A y mucho más (TÍTULOS ESPECIALES) se centra en agentes y sistemas multiagente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426742803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e4080d98c963d8f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5f63230451ee0a7b",
+  "origen": "meta-web"
 }

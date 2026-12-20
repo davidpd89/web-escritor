@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "FML 1. Fuego (Sillón Orejero) se dirige a quienes buscan una lectura en formato de cómic con componentes de humor. La obra de Kelly Sue Deconnick y David Lopez tiene 272 páginas y está publicada por Astiberri Ediciones. Por su clasificación editorial, encaja menos con lectores que prefieren una novela convencional escrita exclusivamente en prosa.",
+      "texto": "FML 1. Fuego se identifica como número 1, con Fuego y la mención Sillón Orejero en el título. Kelly Sue Deconnick y David Lopez firman este cómic que Astiberri Ediciones incluye en humor y cómic y novela gráfica. Quien empiece FML tiene aquí el 1 señalado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "FML 1. Fuego (Sillón Orejero) se presenta en tapa dura y reúne 272 páginas en castellano. La encuadernación rígida resulta práctica para conservar un cómic de esta extensión y consultarlo en distintas sesiones. Es una edición física de Astiberri Ediciones, adecuada para quien prefiere mantener sus lecturas gráficas en papel.",
+      "texto": "272 páginas en tapa dura reúne Astiberri Ediciones para FML 1. Fuego (Sillón Orejero). Es el único formato disponible, en castellano, con publicación editorial 2026-10-29. No incluye tapa blanda ni Kindle.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "idioma",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía de un esqueleto (Sillón Orejero), de Pep Brocal, comparte la mención Sillón Orejero con FML 1. Fuego. Uno nombra la anatomía de un esqueleto y el otro se numera como 1 con Fuego como subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410332379"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "910884efdc32b33b",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

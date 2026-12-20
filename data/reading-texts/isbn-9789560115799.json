@@ -1,29 +1,46 @@
 {
   "id": "isbn-9789560115799",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La música penquista y los discos publicados entre 2010 y 2019 son el centro de Códigos que conocemos. Los discos que cambiaron la música penquista, 2010-2019. Por su enfoque musical y sus 242 páginas, encaja con lectores adultos interesados en la historia de la música y sus grabaciones, más que con quienes buscan una novela o una guía para aprender a tocar un instrumento.",
+      "texto": "La música penquista y los discos publicados entre 2010 y 2019 constituyen el centro de Códigos que conocemos. Los discos que cambiaron la música penquista, 2010-2019. Marcelo Bustamante y Eduardo Gutiérrez delimitan su trabajo a una escena musical concreta y a un periodo definido, con 242 páginas dedicadas a ese ámbito cultural.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 242 páginas de Códigos que conocemos. Los discos que cambiaron la música penquista, 2010-2019 se presentan en tapa blanda, publicada por RIL Editores. Es una edición física que permite consultar el recorrido musical de 2010 a 2019 y volver a los discos que interesen durante la lectura. El formato facilita llevar el volumen y conservarlo en una biblioteca dedicada a la música.",
+      "texto": "Códigos que conocemos. Los discos que cambiaron la música penquista, 2010-2019 cuenta con una edición en tapa blanda de RIL Editores, de 242 páginas. El volumen de Marcelo Bustamante y Eduardo Gutiérrez está publicado en castellano y fechado en enero de 2024; esta es la encuadernación recogida para la obra.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La música cambia, la ciudad tiembla: Apuntes sobre lenguaje, tecnología y estética comparte con Códigos que conocemos. Los discos que cambiaron la música penquista, 2010-2019 el interés por la música y sus relaciones con la cultura. Eduardo Berti anuncia una reflexión sobre lenguaje, tecnología y estética, mientras que Marcelo Bustamante y Eduardo Gutiérrez centran su obra en los discos que marcaron la música penquista durante 2010-2019.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786316636287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f75494ab4118b794",
+  "fuente_hash": "8bce262c252f5a7d",
   "origen": "copilot-web"
 }

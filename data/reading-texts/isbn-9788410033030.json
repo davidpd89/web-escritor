@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca álbum ilustrado de 40 páginas sobre la magia del circo con protagonista animal, de Xavi Forcadell Drago. No encaja con quien quiere novela larga o texto de crianza para adultos, aunque la editorial lo incluye en familia y crianza.",
+      "texto": "El circo y un cangrejo juguetón protagonizan el n.º 3 de Xavi Forcadell Drago, dentro de familia e infantil y juvenil. Editorial Germinar lo resuelve en 40 páginas, lectura breve para primeros lectores de álbumes cortos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 40 páginas en Editorial Germinar. La tapa dura aguanta manos pequeñas y lecturas repetidas, y el formato cuadrado se hojea bien en regazo.",
+      "texto": "Editorial Germinar publica El Cangrejo Juguetón. ¡Descubre la magia del circo!: 3 en tapa dura. Son 40 páginas en castellano, sin otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Exploradores de Emociones / The Emotion Explorers, de Karmele Morales Aspra, pone las emociones en el centro frente al circo del cangrejo. Casi familia / Almost Family, de Ana Romero, comparte la edición bilingüe del título y desplaza el tema hacia la familia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073877374",
+        "isbn-9786073875011"
       ]
     }
   ],

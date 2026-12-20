@@ -1,31 +1,34 @@
 {
   "id": "isbn-9791388351006",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia geometría afín y necesita las lecciones de José Manuel Rodríguez Sanjurjo y Jesús María Ruiz Sancho. Quien busque divulgación general o novela no encontrará aquí ese planteamiento.",
+      "texto": "José Manuel Rodríguez Sanjurjo y Jesús María Ruiz Sancho firman unas Lecciones de geometría afín de 128 páginas. El tema concreto es la geometría afín, dentro de un manual de formación.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Sanz y Torres publica estas Lecciones de geometría afín solo en tapa blanda, en castellano y con 128 páginas. El formato breve se transporta con facilidad entre clase, biblioteca y casa, y permite abrir el libro por la lección que se necesita sin buscar en un archivo. Al no haber versión Kindle, quien estudie solo en pantalla tendrá que trabajar con el ejemplar en papel.",
+      "texto": "José Manuel Rodríguez Sanjurjo y Jesús María Ruiz Sancho firman Lecciones de geometría afín en Editorial Sanz y Torres, con 128 páginas en tapa blanda y fecha del 2026-09-05. El manual en castellano se ofrece solo en ese impreso de 128 páginas, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formato_edicion",
-        "idioma",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Iniciación al estudio de las variedades diferenciables, de José Manuel Gamboa y Jesús María Ruiz Sancho, que aborda las variedades diferenciables, este libro se centra en la geometría afín. Ambos comparten autoría de Jesús María Ruiz Sancho y un enfoque de estudio, pero tratan materias distintas.",
+      "texto": "Iniciación al estudio de las variedades diferenciables comparte autor, Jesús María Ruiz Sancho, y el terreno matemático. Se diferencia en el objeto: variedades diferenciables frente a geometría afín, y en el planteamiento de iniciación frente a lecciones.",
       "evidencias": [
         "titulo",
         "autores",
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc80267aff01307b",
+  "fuente_hash": "53b5bc762a0692d7",
   "origen": "meta-web"
 }

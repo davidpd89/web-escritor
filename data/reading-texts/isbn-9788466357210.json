@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mansión. Tiempos gloriosos (Best Seller | Ficción), de Anne Jacobs, encaja con quien disfruta de la novela histórica con romance. Sus 512 páginas piden una lectura repartida en varios días. Quien busque una historia corta o de otro género no encontrará aquí su libro.",
+      "texto": "La mansión. Tiempos gloriosos (Best Seller | Ficción), de Anne Jacobs, combina novela histórica y romance. El título sitúa una mansión como referencia central y alude a unos tiempos gloriosos, dentro de una ficción que reúne elementos sentimentales y de ambientación histórica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 512 páginas se llevan con facilidad y se leen en sesiones largas. En Kindle, el mismo texto viaja entero en el móvil. La elección depende de si se prefiere el papel o la lectura digital.",
+      "texto": "La mansión. Tiempos gloriosos (Best Seller | Ficción) tiene opciones de tapa blanda, Kindle y audiolibro. Penguin Bolsillo publicó la edición impresa en formato de bolsillo, con 512 páginas en castellano, en marzo de 2022. Kindle ofrece la versión digital y el audiolibro permite acceder a la obra mediante audio.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La villa de las telas (La villa de las telas 1) (Best Seller | Ficción), de Anne Jacobs, comparte autora y género con La mansión. Tiempos gloriosos (Best Seller | Ficción), de Anne Jacobs. La villa abre una saga larga, mientras que La mansión se lee como historia aparte. Quien disfrute con una puede pasar a la otra sin necesidad de orden.",
+      "texto": "La villa de las telas (La villa de las telas 1) (Best Seller | Ficción) comparte con La mansión. Tiempos gloriosos (Best Seller | Ficción) la combinación de romance y novela histórica de Anne Jacobs. La diferencia identificable está en sus títulos: uno presenta la villa de las telas y se identifica como el n.º 1 de su serie, mientras que el otro sitúa una mansión en el centro de su denominación.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466346238"
@@ -36,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae4610bb00e47ccd",
-  "origen": "meta-web"
+  "fuente_hash": "8af122c8ab892d95",
+  "origen": "copilot-web"
 }

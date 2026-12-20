@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan del humor en formato cómic y siguen series por entregas. Sus 128 páginas se leen en sesiones cortas y no encaja con quien busque una novela larga o una historia cerrada en un solo volumen.",
+      "texto": "128 páginas de Kakifly forman K-On! Vol. 2, cómic juvenil con humor publicado por Sekai Editorial. El título lo identifica como Vol. 2, de modo que encaja tras el primer volumen y antes del tercero.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, que resulta manejable para llevar sus 128 páginas en la mochila o el bolso. Ese formato también facilita releer las viñetas y prestar el ejemplar dentro de la serie.",
+      "texto": "Sekai Editorial ofrece K-On! Vol. 2 en tapa blanda y en Kindle. La edición impresa consignada suma 128 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "K-On! Vol. 3 continúa después de este Vol. 2, ambos de Kakifly y con la misma numeración de serie. Bocchi The Rock 03, de Aki Hamazi, también es tercer volumen de su serie, pero cambia de autoría y no continúa la historia de K-On!.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399226997",
+        "isbn-9788410388239"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46472ce128a270eb",
+  "fuente_hash": "151b8fd5c3828d7c",
   "origen": "meta-web"
 }

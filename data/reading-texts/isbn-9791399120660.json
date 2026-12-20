@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Historia en formato extenso, con 504 páginas y firma de Emma Southon. No encaja con quien quiere novela, porque SERVUS: Cómo la esclavitud creó el imperio romano (HISTORIA) consta en Editorial Pasado y Presente como obra de historia.",
+      "texto": "Emma Southon firma SERVUS: Cómo la esclavitud creó el imperio romano (HISTORIA), un estudio extenso de 504 páginas. Conviene a quien busque historia centrada en el papel de la esclavitud dentro de ese imperio. Editorial Pasado y Presente publica el volumen en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "autores",
         "editorial",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda entre los formatos disponibles. Sus 504 páginas piden lectura asentada y soporte cómodo para capítulos largos.",
+      "texto": "De tapa blanda parte la única opción catalogada para SERVUS: Cómo la esclavitud creó el imperio romano (HISTORIA). Sus 504 páginas llevan fecha de publicación 2026-09-14 e ISBN 9791399120660 en Editorial Pasado y Presente.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion",
+        "isbn13",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con El martillo de los dioses: La conquista vikinga del rey olaf (Historia), de Don Hollway: El martillo de los dioses: La conquista vikinga del rey olaf (Historia), de Don Hollway., este volumen de 504 páginas examina el impacto de la esclavitud en el imperio romano. Con Cruzados sin gloria: El ejército de Franco en la Guerra Civil (HISTORIA), de Miguel Alonso Ibarra: Cruzados sin gloria: El ejército de Franco en la Guerra Civil (HISTORIA), de Miguel Alonso Ibarra. comparte el formato de ensayo histórico de largo aliento, aunque con otro periodo y enfoque.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412899528",
+        "isbn-9791399120639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "18008568b5a59c9a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

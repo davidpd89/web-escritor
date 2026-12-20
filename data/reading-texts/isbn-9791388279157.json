@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lector que quiere una novela de misterio de 240 páginas en libro de bolsillo, con firma de Xavi Puig. La mejor persona (Novela) aparece catalogada en misterio, narrativa contemporánea y ciencia, por lo que puede no encajar si se busca solo narrativa realista sin elementos de intriga.",
+      "texto": "Xavi Puig titula La mejor persona (Novela) una obra clasificada en misterio y thriller. Tiene 240 páginas en Booket, extensión media para seguir un enigma sin llegar a una novela extensa. El título pone el foco en una persona y en el juicio que sugiere llamarla la mejor.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda como libro de bolsillo. Sus 240 páginas lo hacen manejable para llevar en mochila y leer en ratos sueltos, sin el volumen de una edición en tapa dura.",
+      "texto": "La mejor persona (Novela), de Xavi Puig, llega como libro de bolsillo de Booket en tapa blanda. Son 240 páginas en castellano para esta edición. No figura Kindle entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El misterio de la lavandería de Yeonnam-dong: El besteller coreano que ha fascinado a lectores en todo el mundo (Novela) anuncia su misterio desde el título. La mejor persona (Novela) plantea la incógnita desde una valoración de una persona, sin lugar en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408325697"
       ]
     }
   ],

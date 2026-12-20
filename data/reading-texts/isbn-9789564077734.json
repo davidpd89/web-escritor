@@ -1,30 +1,48 @@
 {
   "id": "isbn-9789564077734",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia derecho y quiere una introducción a Derecho Privado Europeo, de Giuseppe Vettori, en 150 páginas. No encaja con quien busca novela, fantasía o relatos.",
+      "texto": "Derecho Privado Europeo, de Giuseppe Vettori, delimita su materia en el título: derecho privado y ámbito europeo, en 150 páginas de Ediciones Olejnik. No se anuncia como manual de derecho penal ni procesal, sino con ese objeto privado europeo como eje.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda (Bunko), las 150 páginas se leen de una sentada y se guardan fácil para clase o despacho. Es el único formato disponible en la edición de Ediciones Olejnik.",
+      "texto": "Giuseppe Vettori firma Derecho Privado Europeo en Ediciones Olejnik, con tapa blanda (Bunko), 150 páginas en castellano y fecha del 2026-09-06. Esa tapa blanda (Bunko) de 150 páginas es el único formato disponible, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juristas Del Common Law, Del Derecho Europeo Continental Y Otros Creadores Del D también toca el derecho europeo, pero desde sus juristas y el Common Law. Argumentacion Juridica se centra en argumentación, frente al derecho privado europeo de Giuseppe Vettori.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564077840",
+        "isbn-9789564078014"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fee2b3e28a12cb91",
+  "fuente_hash": "fbc6ca363ad0dc11",
   "origen": "meta-web"
 }

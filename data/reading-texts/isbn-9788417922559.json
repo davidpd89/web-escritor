@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores juveniles de fantasía y aventuras, en una novela de 320 páginas de Natasha Bowen. Quien busque realismo adulto o una lectura infantil breve encontrará aquí otro público y otro género.",
+      "texto": "Natasha Bowen escribe La piel de las sirenas (Infinita Plus) como fantasía juvenil de aventuras, publicada por Montena el 2021-11-11. Las sirenas del título marcan el elemento fantástico y Infinita Plus indica la colección. Sus 320 páginas forman una novela juvenil extensa, no un álbum ilustrado.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La piel de las sirenas (Infinita Plus), de Natasha Bowen, viene solo en tapa blanda, con 320 páginas. Es manejable para llevar en la mochila, leer en trayectos o prestar, aunque se marca más que una cubierta rígida. Quien quiera tapa dura para conservarlo o versión para móvil no la tiene entre estas opciones.",
+      "texto": "Montena edita La piel de las sirenas (Infinita Plus) en tapa blanda y en castellano, con 320 páginas. La edición de Natasha Bowen tiene fecha 2021-11-11 y pertenece a Infinita Plus. No figura Kindle ni tapa dura para este volumen.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Héspero, de Lic Daniela Olivares Arteaga, comparte el terreno fantástico juvenil con otro autor. El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL), de Pedro Urvi, abre una serie numerada frente al volumen de Natasha Bowen.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410646889",
+        "isbn-9786075981734"
       ]
     }
   ],

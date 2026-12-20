@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el tarot y en los gatos místicos que anuncia el título. Quien busque una novela o un tratado religioso extenso encontrará aquí un volumen breve de 95 páginas.",
+      "texto": "Michelle Romo une tarot y gatos místicos en Tarot de los gatos místicos, publicado por Patas. Son 95 páginas en castellano sobre tarot con gatos como motivo del título. La extensión breve lo separa de manuales largos de tarot sin ese componente felino.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Tarot de los gatos místicos se hojea con facilidad y sus 95 páginas ocupan poco en una bolsa o junto a otros libros breves. Es el único formato disponible para esta edición de Michelle Romo, publicada por Patas. Encaja mejor con una lectura en papel, de consulta rápida y relectura frecuente, que con quien busque llevarlo en el móvil.",
+      "texto": "Michelle Romo publica Tarot de los gatos místicos en Patas únicamente en tapa blanda, con fecha 2026-10-15. El libro tiene 95 páginas en castellano sobre tarot y gatos místicos. Audiolibro y Kindle quedan fuera de esta edición de Patas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "autores",
-        "editorial"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Aventura del Tarot: La Guía de Un Amigo Para No Perderte En El Camino / The Tarot Adventure: Find Your Path, de Patricio Ramírez, también trata el tarot como guía. Tarot de los gatos místicos se diferencia por poner a los gatos místicos en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073947213"
       ]
     }
   ],

@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve de Paolo Cognetti para leer en pocos días, con 168 páginas en la edición de Penguin Bolsillo. La extensión lo sitúa lejos de la novela larga de varios cientos de páginas. Tampoco es una lectura infantil ni un libro de consulta, sino ficción para público adulto.",
+      "texto": "La felicidad del lobo (Best Seller | Ficción) lleva la firma de Paolo Cognetti y la marca Best Seller | Ficción en el título. Penguin Bolsillo lo publicó el 2025-03-19 en castellano, dato útil para distinguirlo de otros títulos del mismo autor en el catálogo.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda sirve para llevar sus 168 páginas en papel y prestarlo con facilidad. Kindle conviene si se prefiere leer en el móvil o guardar varios libros sin peso.",
+      "texto": "168 páginas tiene el libro de bolsillo en tapa blanda identificado por 9788466380478. Kindle es la otra vía para La felicidad del lobo (Best Seller | Ficción), sin tapa dura entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ay, William (Best Seller | Ficción), de Elizabeth Strout, comparte la colección Best Seller | Ficción con La felicidad del lobo (Best Seller | Ficción). Boulder (traducción en lengua española) (Best Seller | Ficción), de Eva Baltasar, subraya en el título la traducción, rasgo que no aparece en el de Paolo Cognetti.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466364133",
+        "isbn-9788466391238"
       ]
     }
   ],

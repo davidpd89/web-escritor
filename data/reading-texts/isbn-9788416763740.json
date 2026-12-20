@@ -4,19 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Tupac Shakur y en leer una vida en cómic y novela gráfica. Sus 152 páginas lo dejan en una lectura breve; no encaja con quien busque una biografía extensa solo en texto.",
+      "texto": "Tupac Shakur protagoniza el volumen de Antonio Solinas, situado entre cómic y novela gráfica y biografías y memorias. La Otra H publica 152 páginas en castellano con el título identificado como el n.º 0.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción es la tapa blanda de 152 páginas, manejable para leer y guardar sin el peso de un tomo grande. Para regalo funciona como volumen ligero; para llevarlo a diario, su extensión corta ayuda.",
+      "texto": "La Otra H presenta Tupac Shakur; Solo Dios puede juzgarme: 0 en tapa blanda, con 152 páginas en castellano. El ISBN 9788416763740 identifica ese impreso de Antonio Solinas, publicado el 2022-05-03.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angela Davis: 0 también pone un nombre propio como título, Angela Davis frente a Tupac Shakur. Beethoven: el manga: 0 anuncia manga y a Beethoven, mientras Antonio Solinas firma el volumen sobre Tupac Shakur.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416763665",
+        "isbn-9788416763443"
       ]
     }
   ],

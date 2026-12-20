@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los archivos de Ares 3 - La sombra del caos está dirigido a lectores infantiles que disfrutan de las aventuras fantásticas y ya pueden afrontar libros de 272 páginas. Por su extensión y orientación narrativa, se distancia de los cuentos breves destinados a las primeras etapas de aprendizaje lector.",
+      "texto": "Víctor Sabaté continúa Los archivos de Ares con La sombra del caos, y el título lo identifica como el n.º 3. Montena lo incluye en fantasía, aventuras e infantil, con 272 páginas para seguir la serie en orden.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "editorial",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 272 páginas durante el uso cotidiano y facilita conservar el ejemplar junto al resto de la colección. En Kindle, el lector puede ajustar el tamaño de letra y llevar el libro en un dispositivo compatible sin cargar con el volumen físico.",
+      "texto": "272 páginas en tapa dura componen la edición de Montena de Los archivos de Ares 3 - La sombra del caos. Junto a esa tapa dura figura Kindle entre los formatos disponibles en castellano.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enigmas de mitología, también de Víctor Sabaté, anuncia enigmas mitológicos en el título, mientras La sombra del caos continúa Los archivos de Ares. Uno se presenta por su tema y el otro como entrega numerada.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387709983"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "63bcfca5e18e95ff",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

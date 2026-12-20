@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue divulgación científica y quiere 384 páginas en castellano sobre Star Wars y la ciencia: Los secretos científicos de la fuerza de Mark Brake, Jon Chase. No encaja con quien busca ficción de Star Wars o manual universitario, porque la edición de Blackie Books se incluye en ciencia y ciencia ficción divulgativa.",
+      "texto": "Los secretos científicos de la fuerza son el punto de partida de Star Wars y la ciencia: Los secretos científicos de la fuerza. Mark Brake y Jon Chase vinculan en el título el universo de Star Wars con la explicación científica, de modo que el interés principal está en esa relación entre ciencia y ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 384 páginas de Star Wars y la ciencia: Los secretos científicos de la fuerza resisten mejor la consulta y el regalo. Es el formato disponible para esta edición de Blackie Books, pensado para tener a mano en estantería.",
+      "texto": "Blackie Books publica Star Wars y la ciencia: Los secretos científicos de la fuerza en tapa dura, con 384 páginas. Esta edición en castellano de Mark Brake y Jon Chase tiene como fecha de publicación el 14 de octubre de 2026.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un ascensor al espacio: Un viaje fascinante por las innovaciones que marcarán nuestro futuro, de Kelly Weinersmith y Zach Weinersmith, también relaciona la ciencia con posibilidades tecnológicas. La diferencia está en el enfoque: ese libro anuncia innovaciones futuras, mientras Star Wars y la ciencia: Los secretos científicos de la fuerza utiliza Star Wars como referencia para abordar cuestiones científicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388154447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "34c5a24b7d619780",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,31 +1,43 @@
 {
   "id": "isbn-9791388013607",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con adultos interesados en reflexiones sobre familia y crianza desde el ensayo, con 246 páginas de desarrollo. Queda lejos de quienes buscan ficción narrativa, humor o guías de consulta rápida sin marco teórico. Su sello editorial, Tu Voz en Mi Pluma, lo ancla en un catálogo de no ficción reciente.",
+      "texto": "Reflexiones sobre modelos educativos articulan Una nueva educación para un nuevo mundo, de Lourdes Bouton. Conecta con quienes siguen debates sobre crianza y enseñanza desde el ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Una nueva educación para un nuevo mundo ofrece 246 páginas ligeras para subrayar en casa o consultar por capítulos. Al no contar con tapa dura, Kindle ni audiolibro en los formatos disponibles, conviene más a quien prefiere papel flexible que a quien busca escucha en trayectos.",
+      "texto": "Tapa blanda con 246 páginas conforma el volumen de Tu Voz en Mi Pluma catalogado con ISBN 9791388013607 en castellano. No aparecen ediciones paralelas en tapa dura ni en lectura digital. La elección se reduce a esa tirada impresa.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Detrás del pupitre: Radiografía de la violencia en educación y decálogo para erradicarla enfoca el aula desde el conflicto escolar, mientras que Una nueva educación para un nuevo mundo plantea un horizonte más amplio. Diálogos sobre educación y problemáticas sociales adopta un formato dialogado que no aparece en la propuesta de Lourdes Bouton.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409964826",
+        "isbn-9791388349980"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9621fa7ca9638463",
+  "fuente_hash": "a3edb179a9635a62",
   "origen": "gemini-web"
 }

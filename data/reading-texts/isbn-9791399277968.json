@@ -1,27 +1,46 @@
 {
   "id": "isbn-9791399277968",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca El viaje espiritual de tu vida, de Juan E: Piccoli, encuadrado en religión y espiritualidad. No encaja con quien quiera ficción, aventura o un enfoque ajeno a lo espiritual, porque la obra se mueve en ese ámbito.",
+      "texto": "Juan E: Piccoli plantea El viaje espiritual de tu vida como un recorrido espiritual personal en 128 páginas. Quien busca religión y espiritualidad en un volumen breve, publicado por Logos Ediciones, tiene aquí esa extensión. Está en castellano y su fecha de publicación indicada es 2026-09-17.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 128 páginas. Esa ligereza facilita llevarlo en bolso, subrayar y retomarlo en ratos cortos, frente a formatos digitales que aquí no figuran entre los disponibles.",
+      "texto": "Logos Ediciones publica El viaje espiritual de tu vida en tapa blanda. Sus 128 páginas no figuran en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autobiografías. Un viaje interior compartido anuncia un viaje interior compartido y autobiografías en plural. El viaje espiritual de tu vida, de Juan E: Piccoli, se dirige en el título a una sola vida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388385377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4503b4f0c6e0bb95",
+  "fuente_hash": "72b101bee23f7330",
   "origen": "meta-web"
 }

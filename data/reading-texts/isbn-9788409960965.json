@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue sagas largas de fantasía con terror y ya ha leído el primer volumen, porque el título lo identifica como el n.º 2 de La Saga de Orden y Caos. No encaja con quien busca una historia autoconclusiva o prefiere no entrar en una serie a mitad de camino.",
+      "texto": "Javier F. Rodríguez extiende su ciclo en Caos: (Libro 2: La Saga de Orden y Caos), una novela de 514 páginas en castellano. Encaja con lectores que ya siguen el universo de la serie y buscan un volumen extenso con cruce de fantasía y terror. El título lo identifica como el n.º 2.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 514 páginas en castellano y edición de Javier Fernández Rodríguez. El volumen único concentra la segunda entrega de La Saga de Orden y Caos sin dividir la lectura. La tapa blanda aligera el traslado y deja margen para subrayar en una novela larga de fantasía y terror.",
+      "texto": "Javier Fernández Rodríguez edita Caos: (Libro 2: La Saga de Orden y Caos) en tapa blanda como única opción disponible. Suma 514 páginas en castellano y figura con fecha del 10 de diciembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gris era el páramo, de Javier Miró y Los fantasmas de Marley (Monstruos y adolescentes), de Rubén Benítez Bravo se acercan al terreno de lo inquietante y lo sobrenatural en español. A diferencia de esos títulos, esta entrega forma parte de una serie numerada de 514 páginas con presencia explícita de fantasía.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425369551",
+        "isbn-9788409958870"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "67dde2720bcb7c7d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

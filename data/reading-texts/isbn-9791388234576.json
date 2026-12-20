@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere conocer el camino de Agustín Torres Bas a través de las personas que lo marcaron, con lectura de recuerdos y trayectoria vital. No encaja con quien busque un tratado de economía, porque el peso del libro está en lo biográfico aunque la editorial lo sitúe también en economía.",
+      "texto": "Agustín Torres Bas pone el foco en Las personas que construyeron mi camino, entre biografías y memorias y economía y empresa. Quien busca una trayectoria contada a través de otras personas encuentra 116 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Las personas que construyeron mi camino, de Agustín Torres Bas, tiene 116 páginas en castellano de NPQ Editores, un volumen corto que se completa en pocas sesiones y se guarda en cualquier bolso o mochila. Ese tamaño encaja con una lectura seguida del relato biográfico, sin interrupciones por el peso o el volumen del libro. Al ser el único formato disponible, no hay que elegir entre tapa dura, Kindle o audiolibro.",
+      "texto": "NPQ Editores publica Las personas que construyeron mi camino en tapa blanda. Agustín Torres Bas suma 116 páginas en castellano, sin alternativa digital entre los formatos disponibles.",
       "evidencias": [
+        "edicion",
         "titulo",
         "autores",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "edicion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atrevi2: Emprendedores en primera persona, de Manuel Fernández, comparte el relato emprendedor en primera persona, aunque lo plantea en plural frente a Las personas que construyeron mi camino. Como ser millonario: Una historia verídica. Tú también puedes serlo, de Antonio Prieto, se diferencia porque su título pone el acento en ser millonario y en una historia verídica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789569986949",
+        "isbn-9788409859313"
       ]
     }
   ],

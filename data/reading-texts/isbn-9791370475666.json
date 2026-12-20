@@ -1,28 +1,46 @@
 {
   "id": "isbn-9791370475666",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de derecho que trabajan con sentencias de unificación de doctrina en materia civil y mercantil. No encaja con quien busca una novela o una lectura general, porque se trata del Volumen 17. 2025 de Comentarios a las sentencias de unificación de doctrina. Civil y Mercantil.",
+      "texto": "El análisis jurisprudencial civil y mercantil de 2025 centra Comentarios a las sentencias de unificación de doctrina. Civil y Mercantil. Volumen 17. 2025, de Mariano Yzquierdo Tolsada. Es un volumen técnico de derecho y formación pensado para juristas o estudiantes avanzados que consultan doctrina.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para consultar sus 388 páginas con calma y marcar pasajes. Ese ejemplar de Mariano Yzquierdo Tolsada se adapta mejor al estudio y a la consulta que a la lectura ligera.",
+      "texto": "Con 388 páginas en tapa blanda, el Volumen 17 de Comentarios a las sentencias de unificación de doctrina. Civil y Mercantil. Volumen 17. 2025 llega bajo la mención Tapa blanda · Editorial Dykinson, S.l. No existen ediciones Kindle, audiolibro ni tapa dura asociadas al ISBN 9791370475666. Su publicación en castellano figura el 2026-10-09 a cargo de Editorial Dykinson.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "titulo",
+        "edicion",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Derecho Civil Aragones Ilustrado Con La Doctrina De Los Autores Forales: Con El Derecho Comun Y Con La Jurisprudencia Aragonesa Del Tribunal Supremo De Justicia..., de Aragon (Kingdom), este tomo se ciñe a la unificación de doctrina civil y mercantil de 2025. Autonomía local, democracia y organización territorial. Volumen I: El gobierno local en el sistema constitucional: 51 (Serie Claves del Gobierno Local), de Tomàs Font i Llovet, Alfredo Galán Galán, Marc Vilalta Reixach, mantiene la estructura seriada, pero en el ámbito constitucional y local.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021258038",
+        "isbn-9791399142730"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f040357034c16a96",
-  "origen": "meta-web"
+  "fuente_hash": "22c9df204a351e2f",
+  "origen": "gemini-web"
 }

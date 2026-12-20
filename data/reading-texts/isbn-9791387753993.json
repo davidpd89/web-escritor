@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea de Yolanda Izard en una novela corta. Con 152 páginas, no encaja con quien prefiera novelas extensas con muchos personajes y tramas secundarias.",
+      "texto": "Yolanda Izard titula El viaje de los niños sin nombre y lo publica en Narrativa con Eolas Ediciones. Son 152 páginas de narrativa contemporánea, una novela breve frente a volúmenes más extensos del catálogo. Niños sin nombre y viaje son los dos elementos que el título pone en juego.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que la elección es ese formato. Sus 152 páginas lo hacen un ejemplar ligero para llevar y para leer en dos o tres sesiones.",
+      "texto": "152 páginas en tapa blanda publica Eolas Ediciones para El viaje de los niños sin nombre, de Yolanda Izard. Kindle y audiolibro no aparecen entre los formatos disponibles de esta narrativa contemporánea. El ejemplar impreso, breve por su paginación, es la única opción registrada.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Páramos negros (Narrativa), de Ignacio Martín Verona, comparte con El viaje de los niños sin nombre la indicación Narrativa entre paréntesis. La diferencia visible está en el título: páramos negros frente a niños sin nombre en viaje. Yolanda Izard firma una propuesta de 152 páginas en Eolas Ediciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387753795"
       ]
     }
   ],

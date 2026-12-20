@@ -4,24 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias de Anna Ortiz que busquen un relato personal breve, porque Mi luz (Lo más visto) suma 192 páginas. La edición en tapa dura de Montena apunta a lectura pausada y a conservar el ejemplar. No encaja con quien busque ficción o una biografía extensa de consulta.",
+      "texto": "Anna Ortiz firma Mi luz (Lo más visto) dentro de biografías y memorias. Quien busca un relato personal ligado a su nombre tiene ese eje en primera persona desde el título.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Mi luz (Lo más visto) protege sus 192 páginas de Montena en un volumen rígido apto para regalo y relectura. El formato físico breve se deja en mesilla, se presta con cuidado o se guarda sin que la cubierta se doble. Quien lo quiera en pantalla no tiene esa opción entre los formatos ofrecidos.",
+      "texto": "Montena lo publica en tapa dura con 192 páginas. Esa es la única encuadernación citada para Mi luz (Lo más visto), sin versión Kindle entre las opciones.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa de mi madre: La lucha de una hija por la libertad (GROU), de Shari Franke, anuncia una lucha familiar en el subtítulo. Mi luz (Lo más visto) se presenta con Anna Ortiz y la marca Lo más visto en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387724214"
       ]
     }
   ],

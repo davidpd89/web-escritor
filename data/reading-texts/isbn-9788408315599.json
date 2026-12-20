@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fideos y pasta ocupan el centro del tratado de Antonio Campins Chaler, con 272 páginas. Quien busque cocina generalista o recetas rápidas de todo tipo encontrará un foco mucho más estrecho.",
+      "texto": "Fideos y pasta son el asunto de este tratado de Antonio Campins Chaler, dentro de Cocina Temática. Quien cocina pasta y quiere un libro centrado solo en ese ingrediente tiene aquí ese recorte temático.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los hilos de la vida, tratado de los fideos y la pasta de Antonio Campins Chaler, suma 272 páginas: en Tapa blanda de Planeta Gastro se deja abierto en la encimera y se consulta con las manos en la masa sin tocar una pantalla. Kindle evita manchas de harina o salsa y ocupa menos junto a la cocina, aunque obliga a desbloquear el móvil o la tableta con los dedos sucios.",
+      "texto": "Los hilos de la vida: Tratado de los fideos y la pasta (Cocina Temática), de Antonio Campins Chaler, sale el 2026-02-11 con Planeta Gastro. Hay 272 páginas en tapa blanda y también Kindle dentro de Cocina Temática. El audiolibro no figura entre los formatos de este tratado de fideos y pasta.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fuego madre (Cocina Temática), de Javier Brichetto, comparte la colección Cocina Temática. Los hilos de la vida: Tratado de los fideos y la pasta (Cocina Temática) se diferencia por limitarse a fideos y pasta, frente al fuego que anuncia el otro título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408320685"
       ]
     }
   ],

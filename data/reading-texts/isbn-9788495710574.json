@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Composiciones de lugar, de Andrés Catalán, encaja con quien lee poesía en castellano y busca un libro muy breve. Sus 56 páginas se leen en una o dos sesiones y sin seguir una trama. Quien busque una novela juvenil con historia continuada no encontrará esa estructura.",
+      "texto": "Andrés Catalán publica Composiciones de lugar con Ayuntamiento de San Sebastíán de los Reyes, en poesía. El lugar del título orienta la lectura hacia composiciones vinculadas a un espacio.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar y leer en ratos cortos. Con 56 páginas, es uno de los volúmenes más breves del lote. Funciona bien para una primera aproximación a la poesía de Andrés Catalán.",
+      "texto": "56 páginas en tapa blanda hacen de Composiciones de lugar, de Andrés Catalán, un poemario especialmente corto. Ayuntamiento de San Sebastíán de los Reyes lo publicó en castellano el 2023-11-01, con ISBN 9788495710574. No consta edición Kindle.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor divino: 16 (Libros Inútiles), de Ángela Segovia, se acerca a Composiciones de lugar por su vecindad en poesía. Se diferencia por el número 16 y la colección Libros Inútiles, frente al lugar del título de Andrés Catalán.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788495291660"
       ]
     }
   ],

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia sobre La Habana y la mafia en un libro de 283 páginas de Enrigue Circules. No encaja con quien quiera ficción, porque la editorial lo sitúa en historia y biografías y memorias.",
+      "texto": "La Mafia en La Habana se centra en la mafia y su relación con La Habana desde una perspectiva histórica. Enrigue Circules firma una obra de 283 páginas publicada por Seven Stories Press, destinada a lectores interesados en ese ámbito de la historia cubana.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda en la edición de Seven Stories Press, en castellano y con 283 páginas. Ese formato facilita subrayar, doblar la cubierta al leer y llevarlo a una biblioteca o a un viaje sin el peso de un volumen rígido. Para consulta repetida en casa ocupará poco en la estantería, aunque se marcará antes con el uso.",
+      "texto": "Las 283 páginas de La Mafia en La Habana se presentan en tapa blanda. Seven Stories Press publica esta edición en castellano, identificada con el ISBN 9781925317312 y con fecha de publicación 2025-06-03.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "idioma",
-        "numero_paginas"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Che Guevara y la revolución latinoamericana comparte con La Mafia en La Habana el interés por asuntos históricos vinculados a La Habana y la revolución latinoamericana. El libro de Manuel Pineiro se centra en Che Guevara, mientras que el de Enrigue Circules toma como asunto la mafia en La Habana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781920888855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c2bceaf0a0274c92",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

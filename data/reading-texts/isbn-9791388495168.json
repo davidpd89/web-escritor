@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector de cómic y novela gráfica de romance y humor que sigue la serie Enamoraos,falsos ángeles, vol. 7 y busca entregas cortas. No encaja con quien evita el formato manga en tapa blanda o busca una historia autoconclusiva sin continuidad.",
+      "texto": "El título Enamoraos,falsos ángeles, vol. 7 identifica este libro como el volumen 7 de la serie de Coco Uzuki. Su clasificación combina romance, humor y público juvenil dentro del cómic, por lo que corresponde a una entrega de una narración gráfica seriada con componentes románticos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "formato_edicion",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 176 páginas de la edición de Milky Way Ediciones. La rústica resulta ligera para leer a ratos y guardar en mochila; al tener 176 páginas se lee de una sentada.",
+      "texto": "Milky Way Ediciones publica Enamoraos,falsos ángeles, vol. 7 en tapa blanda, con 176 páginas en castellano. Esta edición del cómic de Coco Uzuki está identificada con el ISBN 9791388495168 y corresponde al volumen señalado en el título.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "TÚ y yo somos polos opuestos, vol 8 comparte con Enamoraos,falsos ángeles, vol. 7 el formato de cómic romántico presentado en entregas numeradas. Kocha Agasawa plantea desde el título una relación entre personajes opuestos, mientras que Coco Uzuki introduce la idea de falsos ángeles y enamoramiento; los títulos identifican respectivamente los volúmenes 8 y 7.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "editorial"
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388495076"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "def92441d58e75b1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,28 +1,42 @@
 {
   "id": "isbn-9781021295996",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una obra de religión y espiritualidad firmada por Nicolas Caussin. Sus 538 páginas exigen constancia; quien prefiera un devocionario breve o una novela encontrará un planteamiento distinto.",
+      "texto": "Nicolas Caussin firma La Corte Santa..., una obra de religión y espiritualidad centrada en una corte calificada de santa. Quien busca ese cruce entre corte y santidad tiene aquí el tema anunciado sin rodeos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 538 páginas que conviene leer apoyadas. Ese formato permite marcar pasajes y volver sobre ellos, aunque el grosor lo hace menos cómodo para llevar encima.",
+      "texto": "538 páginas alcanza La Corte Santa... en tapa blanda de Legare Street Press. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ilustraciones De La Santa Biblia, 2: Obra De Incomparable Lujo ... Según Los Mejores Cuadros De Ilustraciones De La Santa Biblia gira en torno a ilustraciones bíblicas. La Corte Santa... pone el acento en la corte, no en cuadros de la Biblia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021287496",
+        "isbn-9781021274700",
+        "isbn-9781021173638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9626b34587683e84",
+  "fuente_hash": "2aa15486fb6f98f0",
   "origen": "meta-web"
 }

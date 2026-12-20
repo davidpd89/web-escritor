@@ -1,27 +1,53 @@
 {
   "id": "isbn-9788410290525",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en el arte contemporáneo, la perspectiva feminista y las relaciones entre creación visual y escritura. Su enfoque crítico encaja menos con quienes buscan un manual práctico para aprender técnicas de pintura o dibujo.",
+      "texto": "Magali Lara: Robar lo que me pertenece (ARTE) permite estudiar la obra de Magali Lara desde el feminismo y los movimientos conceptuales del arte mexicano de la década de 1970. El volumen relaciona su producción pictórica con el dibujo, la poesía visual y las cuestiones políticas presentes en su trayectoria.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La relación entre imagen, escritura e identidad femenina articula el análisis de la producción de Magali Lara. Gabriela Rangel edita el volumen, que incorpora textos de María Minera e Irmgard Emmelhainz para examinar cómo la artista combina figuración y abstracción, además de cuestiones afectivas y políticas.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 144 páginas en un volumen dedicado al análisis artístico. La rigidez de las cubiertas favorece su conservación como libro de consulta y protege el ejemplar cuando se utiliza para releer los distintos textos críticos.",
+      "texto": "Magali Lara: Robar lo que me pertenece (ARTE) se presenta en tapa dura, con 144 páginas dedicadas a la trayectoria artística de Magali Lara. RM publica esta edición en castellano, identificada con el ISBN 9788410290525.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carmen Calvo.: Platos Giratorios. (Libros de autor) comparte con Magali Lara: Robar lo que me pertenece (ARTE) el estudio de una artista vinculada a prácticas conceptuales. Carmen Calvo desarrolla una trayectoria que incorpora surrealismo, dadaísmo y arte povera, mientras Magali Lara trabaja las relaciones entre pintura, escritura y feminismo en el contexto mexicano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387960483"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27861bd7ea2e22aa",
-  "origen": "chatgpt-web"
+  "fuente_hash": "938b2b3e45f8bb51",
+  "origen": "copilot-web"
 }

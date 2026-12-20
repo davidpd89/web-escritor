@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la lectura comentada de un clásico y de la reflexión sobre leer hoy. Quien busque una novela o una trama dejará este ensayo de Juan José Gómez Cadenas a un lado.",
+      "texto": "La lectura de la odisea desde una perspectiva contemporánea es el asunto de Leer la odisea en tiempos iletrados. Juan José Gómez Cadenas plantea un ensayo relacionado con los clásicos, dirigido a lectores interesados en reflexionar sobre la relación entre una obra literaria antigua y el presente.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer y anotar sus 308 páginas sin que el volumen pese en la mano. Sirve tanto para la lectura en casa como para llevarlo en la mochila.",
+      "texto": "Leer la odisea en tiempos iletrados tiene 308 páginas y se publica en tapa blanda. Jot Down Books edita en castellano este ensayo de Juan José Gómez Cadenas sobre la lectura de la odisea, con una extensión superior a las trescientas páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Érase una vez... la Economía: cuentos clásicos para entender el mundo actual, de Domingo Payo Hernández, comparte con Leer la odisea en tiempos iletrados el interés por relacionar los clásicos con cuestiones contemporáneas. Domingo Payo Hernández utiliza cuentos clásicos para explicar la economía actual, mientras que Juan José Gómez Cadenas centra su ensayo en la lectura de la odisea en tiempos iletrados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388608452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bd8629cd6f0bb0ad",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

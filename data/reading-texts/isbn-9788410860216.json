@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Misterio en la mansión es el caso de Montgomery 3, para público infantil y con 288 páginas. Quien no haya leído antes la serie o busque un cuento breve encontrará un volumen extenso.",
+      "texto": "Montgomery 3 Misterio en la mansión (Montgomery Bonbon - Numero de volumen: 3) pertenece a la narrativa infantil de misterio y aventuras. El título lo identifica como el n.º 3 de Montgomery Bonbon, por lo que permite reconocer su posición dentro de la serie antes de abordar el misterio ambientado en una mansión.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Montgomery 3 Misterio en la mansión suma 288 páginas en tapa blanda de Editorial Casals, un grosor considerable para público infantil que conviene llevar en mochila amplia y leer por tramos. Al constar solo ese formato, no hay Kindle para aligerar el peso ni tapa dura para un uso más intensivo en biblioteca. Quien lo lea en casa o en clase tendrá un ejemplar flexible y fácil de hojear.",
+      "texto": "Montgomery 3 Misterio en la mansión (Montgomery Bonbon - Numero de volumen: 3) tiene una edición de 288 páginas en tapa blanda. Editorial Casals publica el volumen en castellano, con fecha 2026-02-01 e ISBN 9788410860216.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hermanas Coscorrón. Agencia de investigación. El misterio de la casa del terror: Hermanas Coscorrón Volume 69 comparte con Montgomery 3 Misterio en la mansión (Montgomery Bonbon - Numero de volumen: 3) el misterio vinculado a una vivienda inquietante. Anna Cabeza sitúa su historia en una casa del terror, mientras que Alasdair Beckett-King utiliza una mansión como escenario anunciado y la vincula con Montgomery Bonbon.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788483439753"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5fe4b49e4759f18e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

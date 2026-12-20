@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca terror en castellano firmado por G. G. Lapresa y quiere empezar una serie; el título lo identifica como el n.º 1. No encaja con quien evita el terror o no quiere un libro de 276 páginas que abre saga.",
+      "texto": "Irás y no volverás lleva en el título el aviso Novela de terror y el título lo identifica como el n.º 1. G. G. Lapresa abre así una serie de terror en prosa, no un volumen suelto sin numeración.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura en los formatos disponibles, edición de Sugaar Editorial con 276 páginas. Esa tapa dura aguanta mejor el uso y el regalo, frente a una lectura ligera en móvil que aquí no está listada.",
+      "texto": "Sugaar Editorial publica Irás y no volverás en tapa dura, con 276 páginas. No hay tapa blanda ni Kindle entre los formatos disponibles de esta edición.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Black Paradox (Novela gráfica), de Junji Ito, comparte el terreno del terror con Irás y no volverás. La diferencia es de forma: Junji Ito firma una novela gráfica y G. G. Lapresa una novela de terror numerada como 1.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388100161"
       ]
     }
   ],

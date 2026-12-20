@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee romance y acepta novelas muy largas, porque Boss (Wattpad.dominio), de Eva Muoz, tiene 928 páginas. Quien busque una historia breve, lectura para pocos días o algo fuera del romance encontrará aquí un compromiso de lectura mucho mayor.",
+      "texto": "Eva Muoz firma Boss (Wattpad.dominio), romance de 928 páginas publicado por Montena. Quien busca una novela romántica muy extensa, con Wattpad.dominio en el título, tiene aquí ese volumen. La fecha editorial es el 2025-10-21.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Montena. Con 928 páginas, Boss (Wattpad.dominio) conviene leerlo apoyado en casa, en cama o en un sillón, y reservar el transporte para trayectos donde el peso y el grosor no importen.",
+      "texto": "Montena publicó el 2025-10-21 Boss (Wattpad.dominio) en tapa blanda. Eva Muoz alcanza 928 páginas en castellano. Quien valora el formato debe contar con un único impreso de 928 páginas entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
         "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Belle Morte 1 - Belle Morte: Fantasía, romance y vampiros (Wattpad), de Bella Higgin, comparte Wattpad y romance, pero añade fantasía y vampiros en el título. Mentiras y secretos (Perfectos Mentirosos 1) (Wattpad), de Alex Mírez, pone el acento en mentiras y secretos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419085603",
+        "isbn-9788418057618"
       ]
     }
   ],

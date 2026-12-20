@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y en el enfrentamiento que anuncia el subtítulo: La Armada Nacional frente al ejército rojo. Felipe Pinto lo desarrolla en 182 páginas, una extensión media para un tema concreto. No encaja con quien busca ficción bélica o una biografía centrada en una sola persona.",
+      "texto": "La Armada Nacional frente al ejército rojo es el enfrentamiento que subtitula Héroes sin tumba, de Felipe Pinto. La editorial lo incluye en biografías y memorias e historia, con 182 páginas centradas en ese choque nombrado en portada.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, el formato de esta edición de Eride Ediciones. Sus 182 páginas forman un volumen ligero para leer en papel y transportar. Es la única opción entre los formatos disponibles.",
+      "texto": "182 páginas en tapa blanda publica Eride Ediciones de Héroes sin tumba: La Armada Nacional frente al ejército rojo, de Felipe Pinto. La edición en castellano es del 10 de abril de 2026 y tapa blanda es el único formato recogido.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yo también viví en el comunismo (No ficción) parte de una vivencia en el comunismo, mientras Felipe Pinto se centra en la Armada Nacional. Semprún: El hombre que arriesgó (MEMORIA GRAFICA) pone el foco en Semprún, una figura concreta frente al colectivo de Héroes sin tumba.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412835601",
+        "isbn-9791399167900"
       ]
     }
   ],

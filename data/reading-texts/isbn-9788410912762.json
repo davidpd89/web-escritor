@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de teatro que buscan Don Quijote de Dublín | Don Quixote from Dublin (Serie Conmemorativa, 24) de Denis Rafter y Javier Burguillo. No encaja con quien espera una novela larga, porque es un texto dramático de 128 páginas pensado para escena.",
+      "texto": "Dublín aparece junto a Don Quijote en el título bilingüe de Denis Rafter y Javier Burguillo. Don Quijote de Dublín | Don Quixote from Dublin (Serie Conmemorativa, 24) se clasifica en Teatro.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 128 páginas cómodas para leer y anotar. El libro de Ediciones Universidad de Salamanca se transporta fácil a clase o a ensayo y ocupa poco en estantería.",
+      "texto": "128 páginas en tapa blanda forman la entrega Serie Conmemorativa, 24 de Ediciones Universidad de Salamanca. Don Quijote de Dublín | Don Quixote from Dublin no figura en Kindle ni audiolibro, así que el texto de Denis Rafter y Javier Burguillo se ofrece en ese volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comedias áureas de varios ingenios. Tomo III: 35 (EDICIONES CRÍTICAS) remite a comedias áureas, frente al Don Quijote de Dublín de Denis Rafter y Javier Burguillo. Ataka: 3 (Clásicos del Teatro Noh), de Anónimo, se sitúa en el Teatro Noh que indica su colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788490447765",
+        "isbn-9788410404144"
       ]
     }
   ],

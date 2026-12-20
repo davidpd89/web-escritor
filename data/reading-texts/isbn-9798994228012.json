@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi Corazón de Margarita, de Lidieisy Avalos, encaja con quien busca narrativa contemporánea en una extensión de 32 páginas, para una sentada corta en castellano. La edición de Editorial Corazón Insólito se publicó el 2026-03-26, dato útil para quien sigue novedades recientes. Quien busque una trama larga, con muchos personajes o varios días de lectura, encontrará aquí un formato mucho más breve.",
+      "texto": "32 páginas bastan para Mi Corazón de Margarita, de Lidieisy Avalos, en Editorial Corazón Insólito. Quien busca una lectura narrativa contemporánea muy breve tiene aquí esa extensión cerrada.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda es un ejemplar corto de Editorial Corazón Insólito, fácil de llevar encima. En Kindle se lee en el móvil y no ocupa espacio, algo práctico tratándose de 32 páginas.",
+      "texto": "Kindle acompaña a la cubierta flexible en la salida de Editorial Corazón Insólito fechada el 26 de marzo de 2026. El impreso de Lidieisy Avalos se queda en 32 páginas en castellano, una extensión que marca la elección frente a la vía digital. No consta audiolibro entre los formatos disponibles para Mi Corazón de Margarita.",
       "evidencias": [
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El corazón de Yamato (Narrativa) comparte la palabra corazón en el título y la adscripción narrativa, con autoría de Aki Shimazaki. Mi Corazón de Margarita se distingue por sus 32 páginas y por la firma de Lidieisy Avalos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426406262"
       ]
     }
   ],

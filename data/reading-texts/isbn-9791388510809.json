@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791388510809",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores interesados en el derecho internacional y en la aplicación de la convención CEDAW. La perspectiva temporal de 45 años desde su entrada en vigor responde a intereses académicos y jurídicos, más que a la búsqueda de una introducción general al funcionamiento del derecho.",
+      "texto": "Implementación de la convención citada en el título, 45 years after its entry into force, es el eje del estudio. Ana Gemma López Martín lo desarrolla como obra de derecho en 396 páginas. El balance temporal marca el enfoque: no es una presentación general, sino una revisión tras ese plazo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 396 páginas en tapa blanda, el volumen ofrece una extensión considerable para el estudio de la aplicación de la convención CEDAW. El formato físico facilita incorporar marcadores, subrayados y notas marginales para localizar pasajes durante posteriores consultas jurídicas.",
+      "texto": "Atelier Libros edita en tapa blanda las 396 páginas de Ana Gemma López Martín. El título se mantiene en inglés, The CEDAW Convention’s implementation 45 years after its entry into force, en una edición en castellano. No figura Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "autores",
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafios poshumanistas del derecho internacional en la era digital comparte derecho internacional, pero mira a la era digital. The CEDAW Convention’s implementation 45 years after its entry into force se centra en la aplicación de esa convención.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388510908"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "917e25d510f6e95c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "00a19b9abd938db0",
+  "origen": "meta-web"
 }

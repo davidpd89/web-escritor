@@ -1,27 +1,42 @@
 {
   "id": "isbn-9798905044175",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de perfil jurídico o politológico que estudien la reforma administrativa y la reconstrucción institucional en Venezuela. Con 780 páginas, no es la mejor elección para quien busca una lectura ligera o ajena al análisis estatal.",
+      "texto": "Reconstruir la Administracio Publica en Venezuela es el problema que plantean estos estudios de Allan R Brewer-Carías. El subtítulo la presenta como destruida, así que el enfoque es de reforma administrativa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Su única opción es la tapa blanda, útil para manejar un tomo extenso de 780 páginas con un coste de encuadernación contenido. Carece de formatos de audio o lectura en móvil, por lo que se reserva a consulta directa en papel.",
+      "texto": "780 páginas en tapa blanda contienen los estudios de Allan R Brewer-Carías sobre la reforma administrativa en Venezuela. Fundación Editorial Juridica Venezolana fecha esta publicación en castellano en 2026.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Procesos constituyentes en america latina. Estudios. Colombia, Venezuela, república dominicana, honduras, Perú, Chile reparte la mirada entre varios países. Aquí, en cambio, la reforma administrativa se concentra en Venezuela y en su Administracio Publica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798893428612"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf2efdf66d4ec799",
-  "origen": "gemini-web"
+  "fuente_hash": "187afc38d984ace9",
+  "origen": "meta-web"
 }

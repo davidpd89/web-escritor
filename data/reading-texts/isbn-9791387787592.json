@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee romance en novela de extensión media, con 314 páginas firmadas por Louise Bay. Quien busque relatos cortos o una trama ajena al romance encontrará otro tipo de lectura.",
+      "texto": "Amor intenso (Phoebe), de Louise Bay, declara romance e intensidad en el título y se acoge a Phoebe. Quien sigue esa colección tiene aquí 314 páginas de Ediciones Pàmies, publicadas con fecha 2025-11-17. La extensión lo coloca como novela completa y no como relato breve.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, adecuada para leer Amor intenso (Phoebe) de corrido y llevarlo en un bolso. Sus 314 páginas no exigen el espacio de un volumen grueso ni de una edición rígida.",
+      "texto": "314 páginas en tapa blanda forman Amor intenso (Phoebe), de Louise Bay, en Ediciones Pàmies. La edición en castellano lleva fecha 2025-11-17 dentro de Phoebe. Es el único formato disponible, sin Kindle ni audiolibro para este romance.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprender a ganar (Phoebe) comparte la colección Phoebe, pero su título habla de aprender a ganar frente al amor intenso. Condéname (Phoebe) también es Phoebe y cambia el enunciado a una orden, Condéname.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387787837",
+        "isbn-9791387787844"
       ]
     }
   ],

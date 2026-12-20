@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Scott McCloud firma una novela gráfica de 488 páginas vinculada a fantasía, romance y terror. Quien busque cómic breve o lectura infantil tendrá aquí un volumen largo y de otro tono.",
+      "texto": "Scott McCloud firma El escultor (Novela gráfica), una obra en viñetas de 488 páginas vinculada al terror. Quien busca una novela gráfica extensa de un solo autor tiene aquí esa extensión y ese registro.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "488 páginas de El escultor (Novela gráfica), de Scott McCloud, forman un volumen grueso para llevar a diario, y Kindle reduce ese peso en desplazamientos largos. La tapa blanda conserva mejor el gesto de retroceder unas páginas, comparar viñetas y mirar el dibujo completo sin ampliar ni desplazar la imagen. Para leer en casa por sesiones, el papel da más control visual; para viajar, la pantalla aligera la mochila.",
+      "texto": "Planeta Cómic lo publica en tapa blanda con 488 páginas y también en Kindle. La elección es entre ese volumen impreso en castellano y la versión Kindle de El escultor (Novela gráfica).",
       "evidencias": [
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El país donde el dragón hace llover nº 01: 1 (Manhwa), de Summer, El escultor (Novela gráfica) se presenta como novela gráfica de Scott McCloud y no como manhwa numerado. Ambos comparten lectura en viñetas, pero este título no lleva número de entrega en su nombre.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "formatos_disponibles"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387920722"
       ]
     }
   ],

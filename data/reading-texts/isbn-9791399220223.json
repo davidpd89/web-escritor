@@ -1,27 +1,40 @@
 {
   "id": "isbn-9791399220223",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un texto extenso, de 784 páginas, sobre GREEN VICTIMOLOGY y la protección global a las víctimas. No encaja con quien necesite una introducción breve o una lectura ajena a ese ámbito de las víctimas.",
+      "texto": "GREEN VICTIMOLOGY: Y la Protección Global a las Víctimas, de María Teresa Muiña Ruiz, centra su asunto en la protección global a las víctimas. Geoforenseek® Editorial Científica y Académica lo publica en castellano.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, una edición en papel de 784 páginas pensada para consulta sobre la mesa. Al no constar Kindle, llevarlo y buscar dentro en el móvil no es una opción en estos formatos.",
+      "texto": "784 páginas componen GREEN VICTIMOLOGY: Y la Protección Global a las Víctimas. Consta en tapa blanda, sin otro formato.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho Penal Canónico y Protección de menores: Análisis crítico y sistemático: Claves jurídicas y procesales (Estudios), de Deibi Jesus Diaz Matheus, comparte la protección como eje jurídico. Se diferencia en las personas protegidas y el marco: menores y Derecho Penal Canónico allí, víctimas y protección global en GREEN VICTIMOLOGY: Y la Protección Global a las Víctimas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410856974"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "990ea9fb61e60db6",
+  "fuente_hash": "21174a06f482ecc9",
   "origen": "meta-web"
 }

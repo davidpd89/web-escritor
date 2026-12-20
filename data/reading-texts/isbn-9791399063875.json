@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de 304 páginas de Rosana Mínguez Bello. Quien prefiera géneros como el misterio o la fantasía encontrará aquí una propuesta distinta, centrada en la narrativa actual.",
+      "texto": "Rosana Mínguez Bello titula su novela Un océano entre cerezos, con el océano y los cerezos como imágenes centrales del título. Es narrativa contemporánea de 304 páginas publicada por Milmadres.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición de Un océano entre cerezos es en tapa blanda, un formato ligero para llevar y leer fuera de casa. Sus 304 páginas se manejan bien en ese acabado para lectura continuada o para regalar sin el peso de una tapa dura.",
+      "texto": "Rosana Mínguez Bello publica Un océano entre cerezos en tapa blanda con 304 páginas. Editorial Milmadres es la responsable de esta edición en castellano fechada el 2026-04-01. No hay opción en Kindle o audiolibro.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amarga, de Julia Gebhard, comparte la brevedad de un título de una palabra frente a la imagen oceánica de Rosana Mínguez Bello. Lo bello y lo triste (Biblioteca Formentor), de Yasunari Kawabata, aporta otra referencia narrativa con una colección distinta, Biblioteca Formentor.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399063899",
+        "isbn-9788432249648"
       ]
     }
   ],

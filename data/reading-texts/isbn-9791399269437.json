@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia política española y los procesos contrarrevolucionarios. Su extensión de 92 páginas permite acercarse a una cuestión histórica delimitada, frente a quienes buscan una panorámica general de la historia de España.",
+      "texto": "Robert Louzon firma La contrarrevolución en España: 24 (Estel Negre), un texto de historia de solo 92 páginas. El número 24 y la colección Estel Negre sitúan esta lectura breve sobre la contrarrevolución en España.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
         "numero_paginas"
@@ -13,16 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 92 páginas, una extensión que permite transportar el volumen sin cargar con una obra histórica extensa. El formato físico también permite realizar anotaciones y señalar pasajes durante la lectura.",
+      "texto": "Calumnia edita La contrarrevolución en España: 24 (Estel Negre), de Robert Louzon, únicamente en tapa blanda. Son 92 páginas en castellano, con publicación editorial el 20 de noviembre de 2026.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El camino al 18 de julio: La erosión de la democracia en España (diciembre de 1935-julio de 1936), de Stanley G. Payne, también examina la España previa al 18 de julio. La contrarrevolución en España: 24 (Estel Negre) se diferencia por su brevedad de 92 páginas y por la colección Estel Negre.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081565"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "43e5ff55e72ec942",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

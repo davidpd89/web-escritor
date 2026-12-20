@@ -4,26 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de poesía que quieran un libro de Francisca Olivari titulado Ingrávida. Tiene 184 páginas, una extensión considerable para leer por partes y volver a poemas concretos. No encaja con quien busque una novela, un relato seguido o un libro infantil.",
+      "texto": "Francisca Olivari escribe versos sobre desilusión, caída y soledad, con el amor y el desamor como trasfondo. Quien busca una historia con personajes encuentra aquí emociones y recuerdos propios, no una trama.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ingrávida se mueve en el inconsciente con un lenguaje descarnado y sugerente. La lucha por aferrarse a la vida atraviesa los poemas y marca el tono frente a una poesía de escenas cotidianas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición consta en tapa blanda, de Aliar 2015 Ediciones. Con 184 páginas, la tapa blanda resulta más ligera para llevarlo y leerlo fuera de casa. La ficha no incluye tapa dura, Kindle ni audiolibro, así que no hay opción para leer en el móvil o escuchar.",
+      "texto": "184 páginas en tapa blanda contienen los versos de Francisca Olivari sobre caída, soledad, amor y desamor. Aliar 2015 Ediciones publica Ingrávida en castellano como único formato, sin Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
         "editorial",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pocas palabras: 640 recorre amor, memoria y sentimientos cotidianos, un terreno cercano al de Francisca Olivari. La diferencia está en el acento: Ingrávida insiste en caída, soledad y desilusión desde el inconsciente.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388356155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a3582cd3135fb05",
+  "fuente_hash": "2044a95a43473de0",
   "origen": "meta-web"
 }

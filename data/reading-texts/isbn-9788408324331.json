@@ -1,28 +1,53 @@
 {
   "id": "isbn-9788408324331",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien viaja al extranjero y quiere saludar, gesticular y sentarse a la mesa sin cometer un error cultural. No encaja con quien busca destinos, rutas o recomendaciones de lugares para visitar.",
+      "texto": "Patrick Kinsella reúne en Allí donde fueres... 144 páginas dedicadas a normas de cortesía y etiqueta en desplazamientos internacionales. Encaja con viajeros que buscan advertencias concretas antes de salir al extranjero.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Saludos en Japón, gestos a evitar y protocolo en la mesa estructuran Allí donde fueres... bajo el sello de Geoplaneta. El planteamiento prioriza errores culturales habituales frente a la crónica de ruta.",
+      "evidencias": [
+        "titulo",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 144 páginas se llevan bien en la maleta y se consultan antes de salir. En Kindle se lleva entero en el móvil y permite buscar el consejo justo antes de saludar, gesticular o sentarse a la mesa.",
+      "texto": "Tapa dura y Kindle figuran entre las opciones de Allí donde fueres..., con 144 páginas en la edición cartoné de Geoplaneta. Quien busque consulta rápida en pantalla tiene Kindle, mientras que la edición impresa mantiene el cartoné sin sobrecubierta.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No metas la pata en Japón comparte el interés por los tropiezos de cortesía, pero Allí donde fueres... amplía el marco a 144 páginas de etiqueta viajera. Viajar por el mundo 3 reparte su extensión en curiosidades de países en lugar de centrarse en protocolo.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408327196",
+        "isbn-9788408319931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a89526a297cd6efe",
-  "origen": "meta-web"
+  "fuente_hash": "0a76298c37ea2f78",
+  "origen": "gemini-web"
 }

@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Milo. Mi primer libro con puzles encaja con los primeros lectores que disfrutan de los puzles y de Milo. Con 8 páginas, queda corto para quien busque una historia larga o una lectura autónoma extensa.",
+      "texto": "Milo protagoniza Milo. Mi primer libro con puzles, propuesta infantil de Planeta Junior publicada el 2023-11-22. Los puzles definen la actividad y el primer libro marca su lugar de inicio. Todo se concentra en 8 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Milo. Mi primer libro con puzles ofrece 8 páginas de puzles en castellano, un formato pensado para manipular una y otra vez. La encuadernación rígida protege las páginas durante el juego compartido en casa o en el aula. La edición de Planeta Junior se publicó el 2023-11-22 y solo está disponible en esa presentación.",
+      "texto": "Planeta Junior edita Milo. Mi primer libro con puzles en tapa dura. El librito consta de 8 páginas y no suma formato digital en la lista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
         "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Academia Unicornio. La guía mágica se presenta como guía mágica, mientras Milo. Mi primer libro con puzles se presenta como libro con puzles. Ambos se dirigen al público infantil con actividades nombradas distintas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408314721"
       ]
     }
   ],

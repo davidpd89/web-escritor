@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Cruz De Plata: Memorias De Diego Garcia De Paredes..., de Florencio Moreno Godino, se orienta a lectores de novela histórica interesados en relatos vinculados a personajes del pasado. Sus 648 páginas exigen más tiempo que una novela breve, por lo que encaja menos con quien busca una lectura corta o una historia contemporánea.",
+      "texto": "Las memorias de Diego Garcia De Paredes dan forma al planteamiento de La Cruz De Plata: Memorias De Diego Garcia De Paredes..., de Florencio Moreno Godino. La obra pertenece a la novela histórica y utiliza la referencia a unas memorias personales como elemento de identificación de su relato.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 648 páginas, La Cruz De Plata: Memorias De Diego Garcia De Paredes... tiene una extensión considerable para una edición de tapa blanda. Legare Street Press la publica en castellano y en formato físico, una combinación que permite conservarla en la biblioteca, aunque su volumen resulta menos cómodo para llevarla a diario.",
+      "texto": "La Cruz De Plata: Memorias De Diego Garcia De Paredes... ocupa 648 páginas en la edición de tapa blanda de Legare Street Press. Esta publicación en castellano tiene fecha del 18 de julio de 2023 y está identificada con el ISBN 9781021258380.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cid Rodrigo De Vivar (el Cid Campeador): Novela Histórica Original..., de Manuel Fernández Y González, comparte con La Cruz De Plata: Memorias De Diego Garcia De Paredes... el protagonismo titular de una figura identificada por su nombre dentro de la novela histórica. El primero se presenta como novela original sobre Cid Rodrigo De Vivar; Florencio Moreno Godino utiliza las memorias de Diego Garcia De Paredes como referencia narrativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781021295750"
       ]
     }
   ],

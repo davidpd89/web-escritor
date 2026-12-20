@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De Mijaíl Shishkin, El cabello de Venus conviene a lectores de narrativa contemporánea dispuestos a sostener una obra extensa. Quien prefiera tramas breves o géneros de evasión rápida encontrará menos afinidad con su propuesta. Impedimenta publica esta edición en castellano.",
+      "texto": "Mijaíl Shishkin firma El cabello de Venus como narrativa contemporánea de 512 páginas. Quien busque una novela extensa en castellano encuentra aquí esa escala, muy por encima de una lectura breve.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 512 páginas, tapa blanda resulta cómoda para leer en sillón o conservar en biblioteca sin el peso de un volumen rígido. Kindle facilita retomar capítulos largos en el móvil o tablet en cualquier trayecto. Ambos formatos corresponden al catálogo de Impedimenta.",
+      "texto": "Impedimenta permite elegir entre tapa blanda y Kindle para El cabello de Venus, de Mijaíl Shishkin, fechado el 2026-03-23. El impreso en castellano suma 512 páginas, una extensión considerable para narrativa contemporánea. El audiolibro no figura, así que la decisión queda entre ese volumen de 512 páginas y la lectura en Kindle.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "idioma",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Física de la tristeza, de Gueorgui Gospodínov, pone un estado de ánimo en el título, como El cabello de Venus pone una imagen corporal. Fonseca, de Jessica Francis Keane, se titula con un solo nombre propio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387641672",
+        "isbn-9791387641634"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3902655e4ff567af",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

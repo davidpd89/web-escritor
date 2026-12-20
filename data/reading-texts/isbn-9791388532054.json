@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El destino de Zoe encaja con quien busca historias de destino personal con suspense sostenido y eco de relato clásico. Con 386 páginas de Esther López Haro en tapa blanda, pide lector que siga intriga de largo aliento; no encaja con quien quiere solo romance ligero sin tensión.",
+      "texto": "Esther López Haro construye El destino de Zoe sobre una extensión de 386 páginas fechada el 2026-11-17 por Editorial Autografía. La trama une elementos de misterio y thriller con un aire clásico en español. Conviene a lectores dispuestos a sostener un desarrollo largo dentro de ese registro.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "autores",
-        "formato_edicion"
+        "fecha_publicacion",
+        "editorial",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El destino de Zoe está en tapa blanda, con 386 páginas. Ese formato deja subrayar y transportar la novela en bolso; al ser edición de Editorial Autografía en castellano, mantiene el texto corrido sin solapas rígidas.",
+      "texto": "Tapa blanda define la edición de El destino de Zoe en Editorial Autografía, identificada con el ISBN 9791388532054. Sus 386 páginas se presentan en castellano sin edición paralela en audiolibro ni formato electrónico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "isbn13",
         "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caso: El novato: Serie del inspector Paco López, de José Hernández Mondéjar se acerca a El destino de Zoe por el terreno del suspenso, aunque con estructura seriada e investigación policial. Donde ya no existes, de Raquel Montiel ofrece otro punto de contraste dentro del catálogo sin repetir el sello de Editorial Autografía. La diferencia principal para quien lee reside en el recorrido de 386 páginas de Esther López Haro frente a propuestas de colección o serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "autores",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388532283",
+        "isbn-9791399322002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8cced6b83ce91bf1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

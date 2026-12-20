@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres maneras de volcar un barco (Best Seller | Ficción), de Chris Stewart, encaja con lectores interesados en biografías y memorias con tiempo libre y viajes. Sus 192 páginas permiten una lectura ligera, por episodios. Quien busque una novela de aventuras inventada no encontrará aquí ese enfoque.",
+      "texto": "Chris Stewart cuenta Tres maneras de volcar un barco entre biografías y memorias y viajes. El barco del título orienta la lectura hacia experiencias náuticas narradas en primera persona.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en libro de bolsillo de Penguin Bolsillo con 192 páginas. Ese formato resulta cómodo para llevar de viaje y para leer en trayectos. No hay en esta ficha edición en tapa dura, Kindle ni audiolibro.",
+      "texto": "Tres maneras de volcar un barco (Best Seller | Ficción) aparece como libro de bolsillo de Penguin Bolsillo, con 192 páginas. Chris Stewart firma la edición en castellano de 2022, recogida en tapa blanda. Kindle no figura entre las vías para estas memorias de viajes.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "edicion",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apuntes sobre México (fuera de colección), de Conde Harry Kessler, se ata a México en el título. Tres maneras de volcar un barco, de Chris Stewart, se ata a un barco y a volcarlo de tres maneras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425440397"
       ]
     }
   ],

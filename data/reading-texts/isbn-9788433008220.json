@@ -1,28 +1,55 @@
 {
   "id": "isbn-9788433008220",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Religión y espiritualidad y quiere un material de oración ligado al Nuevo Testamento firmado por Nekane Adrien, Xabier Etxeberria. No encaja si busca fantasía o novela juvenil, aunque la editorial lo incluya también en esas etiquetas.",
+      "texto": "Nekane Adrien y Xabier Etxeberria proponen encuentros de oración con el Nuevo Testamento, en edición de 1990. SIN COLECCION es la indicación editorial que acompaña al título. Desclée de Brouwer lo publica en castellano dentro de religión y espiritualidad.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "fecha_publicacion",
+        "editorial",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 288 páginas se manejan como libro de trabajo para subrayar y llevar a encuentros. Es el único formato disponible en Desclée de Brouwer para este título, pensado para consulta continuada.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Oración y Nuevo Testamento se unen en los encuentros que firman Nekane Adrien y Xabier Etxeberria. El encuentro funciona como forma de acercamiento a ese texto, según el propio título. SIN COLECCION completa la identificación editorial de la obra.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Desclée de Brouwer publicó en 1990 las 288 páginas en tapa blanda de Nekane Adrien y Xabier Etxeberria. La lista de formatos se limita a esa encuadernación en castellano. Encuentros de oración con el Nuevo Testamento lleva la indicación SIN COLECCION.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida de Jesús y sus enseñanzas.: 105 (A los cuatro vientos) se centra en Jesús y sus enseñanzas, frente a la oración con el Nuevo Testamento. Biblia De Jerusalen Bol. Mod 0 nombra la Biblia de Jerusalén, un texto distinto de estos encuentros.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433031815",
+        "isbn-9788433014443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3117b3110ea44ac",
+  "fuente_hash": "04ba9ffb60b0d4c0",
   "origen": "meta-web"
 }

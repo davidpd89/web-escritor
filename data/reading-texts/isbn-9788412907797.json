@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un volumen breve, de 88 páginas, de Víctor Briones Antón. No encaja con quien busca narrativa o un manual práctico sobre galgos, porque la obra se incluye en poesía pese al título Galgos: Manual de acogimiento: 37 (Mirto).",
+      "texto": "Víctor Briones Antón titula Galgos: Manual de acogimiento: 37 (Mirto) un libro de poesía de 88 páginas. El 37 de Mirto ayuda a ubicarlo si ya se siguen otros títulos de esa colección.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,10 +14,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, un formato ligero para llevar y leer sus 88 páginas en desplazamientos. Para lectura en casa y anotación, el papel facilita volver a poemas concretos sin depender de pantalla.",
+      "texto": "Galgos: Manual de acogimiento: 37 (Mirto), de Víctor Briones Antón, aparece en Maclein y Parker en tapa blanda y en castellano. Con 88 páginas, el número 37 de Mirto queda como un poemario breve frente a volúmenes de poesía más extensos. Su fecha editorial es 2026-03-05.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Resonancia del pájaro, de Luis Baeza Andreu, comparte la presencia animal en el título con Galgos: Manual de acogimiento: 37 (Mirto). La diferencia está en el animal nombrado, pájaro frente a galgos, y en la colección Mirto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412907766"
       ]
     }
   ],

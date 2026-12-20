@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que buscan una novela corta de Terror incluida también en Misterio y thriller ambientada en Navidad. No estés sola en Navidad (Novelas de Terror), de Kristin Mulligan, no encaja con quien evita el terror navideño o quiere una novela larga, porque tiene 208 páginas.",
+      "texto": "Quien busca terror y misterio ambientado en Navidad encuentra en No estés sola en Navidad (Novelas de Terror), de Kristin Mulligan, una novela de 208 páginas publicada por RBA Libros.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, la edición de RBA Libros en castellano. Con 208 páginas, se lleva fácil en bolso y es un formato directo para lectura estacional y para regalo sin pretensiones de biblioteca.",
+      "texto": "La única opción catalogada para No estés sola en Navidad (Novelas de Terror), de Kristin Mulligan, es la edición en tapa blanda de RBA Libros con 208 páginas en castellano. No figura alternativa en tapa dura ni en formato electrónico Kindle en el catálogo. Su ficha indica publicación el 2026-09-23 bajo el ISBN 9791370311100.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "edicion",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro del terror del catálogo, se diferencia de El guardián de Chamberí: Relatos de terror y misterio, que es una antología de varios autores, porque No estés sola en Navidad (Novelas de Terror) es una obra firmada solo por Kristin Mulligan. También comparte terreno con Días oscuros: 52 (Noches Negras), de Thomas Olde Heuvelt, aunque este último pertenece a la colección Noches Negras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387690397",
+        "isbn-9791387643645"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0942c306e5d37447",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

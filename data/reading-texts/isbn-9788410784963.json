@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788410784963",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Impacto normativo y administración pública ocupan 462 páginas de Julia Carceller Stella. Quien busque comentar una norma concreta encontrará un estudio sobre calidad y efectividad del derecho.",
+      "texto": "Julia Carceller Stella vincula análisis de impacto normativo y administración pública con calidad y efectividad del derecho. Sus 462 páginas en Estudios apuntan a quien evalúa normas desde la administración pública.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "462 páginas en tapa blanda piden consulta en mesa y subrayado por apartados. Aranzadi recoge Análisis de impacto normativo y administración pública: generar conocimiento para la calidad y efectividad del derecho (Estudios) así.",
+      "texto": "462 páginas en tapa blanda publica Aranzadi en la colección Estudios. Es el único formato disponible de este análisis de Julia Carceller Stella.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia Artificial y contratación pública (Monografías), de Aranzadi LA LEY, comparte el terreno público. Julia Carceller Stella se diferencia al estudiar el impacto normativo y la efectividad del derecho.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410856813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c3e6fa2dbcbcd23",
+  "fuente_hash": "8e3c669c0af64a37",
   "origen": "meta-web"
 }

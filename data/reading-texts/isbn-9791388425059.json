@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las historias de animales, las situaciones cómicas y las aventuras cotidianas. Su estructura de diario, narrado desde la perspectiva de una perrita, favorece las lecturas breves frente a las historias que desarrollan una aventura extensa y continuada.",
+      "texto": "Gurty, una perrita, narra sus vacaciones en la Provenza junto a Gaspard, su humano. Es el primer título de la serie de Bertrand Santini, con una aventura o broma cada día en forma de diario.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 144 páginas durante el manejo frecuente por parte de los pequeños lectores. Es un formato que facilita conservar el ejemplar para sucesivas relecturas o entregarlo como regalo.",
+      "texto": "Librooks Barcelona S.l.l. lo edita en tapa dura, dentro de Imagina y con 144 páginas. No constan tapa blanda, Kindle ni audiolibro para El diario de Gurty. Vacaciones en la Provenza.",
       "evidencias": [
+        "edicion",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Detectives de barrio 3 - ¿Quién la está liando en la feria?, de Isaac Palmiola, mezcla misterio, humor y aventuras para lectores infantiles. El diario de Gurty se diferencia porque quien cuenta el viaje a la Provenza es la perrita Gurty.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387924959"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9cc6eef7749b2f72",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

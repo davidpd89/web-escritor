@@ -1,28 +1,47 @@
 {
   "id": "isbn-9788408313533",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abel Valverde pone la sala en el centro de La sala tiene la palabra: Manifiesto (Ensayo), publicado por Planeta Gastro en 296 páginas. Interesa a quien trabaja en sala o sigue la restauración desde dentro y quiere un manifiesto, no un recetario. Quien busque cocina paso a paso o técnicas de fogones encontrará otro enfoque.",
+      "texto": "Abel Valverde pone el foco en la sala en La sala tiene la palabra: Manifiesto (Ensayo), publicado por Planeta Gastro. El planteamiento de manifiesto lo acerca a quien trabaja o se interesa por el servicio en cocina y hostelería.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Doscientas noventa y seis páginas en tapa blanda permiten consultar y subrayar en papel. Kindle facilita llevarlo y buscar términos en el móvil.",
+      "texto": "Planeta Gastro pone La sala tiene la palabra: Manifiesto (Ensayo), de Abel Valverde, en tapa blanda y en Kindle. El impreso lleva ISBN 9788408313533, salió el 2026-01-14 y suma 296 páginas en castellano. Frente a ese tomo, el Kindle es el segundo soporte recogido para el manifiesto sobre la sala.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cocina sana-HOTR0009, de Miguel Ángel Cañedo Fernández, se centra en la cocina sana, mientras Abel Valverde habla de la sala. Cocina para celiacos-HOTR0048, de Alexandra Pérez Cortés, acota su tema a la cocina para celiacos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586460",
+        "isbn-9791388586477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12405bf521b95b0b",
+  "fuente_hash": "385889a679a5738f",
   "origen": "meta-web"
 }

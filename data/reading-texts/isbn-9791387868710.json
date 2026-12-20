@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387868710",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pablo Ferreirós Bennett plantea el neuromarketing desde la frase La emoción decide, la razón justifica. Quien busque psicología clínica o un tratado académico de economía puede desviarse; quien trabaje en empresa y decisión de compra tiene el tema directo.",
+      "texto": "El neuromarketing y la relación entre emoción y razón en las decisiones constituyen el asunto de El libro del neuromarketing: La emoción decide, la razón justifica. Pablo Ferreirós Bennett firma una obra para lectores adultos interesados en la aplicación de conceptos psicológicos al marketing y al comportamiento del consumidor.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro del neuromarketing: La emoción decide, la razón justifica, de Pablo Ferreirós Bennett, suma 426 páginas entre psicología y economía y empresa. En tapa blanda se consulta por partes y se subraya en mesa; en Kindle se aligera el volumen para desplazamientos y se localiza un pasaje sin hojear todo el tomo.",
+      "texto": "El libro del neuromarketing: La emoción decide, la razón justifica se ofrece en tapa blanda y Kindle. La edición impresa de Npq Editores alcanza las 426 páginas y está fechada el 26 de febrero de 2026; Kindle constituye la alternativa digital del trabajo de Pablo Ferreirós Bennett.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ciencia de la influencia. Neurocomunicación y neuromarketing en la era digiital: 9 (Comunicación, Neurocomunicación y Salud) comparte con El libro del neuromarketing: La emoción decide, la razón justifica el estudio de la influencia y los procesos psicológicos relacionados con el marketing. Ubaldo Cuesta y Almudena Barrientos-Báez incorporan expresamente la neurocomunicación y el entorno digital, mientras que Pablo Ferreirós Bennett destaca la relación entre emoción y justificación racional.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399066135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d61fe3a3b637800",
-  "origen": "meta-web"
+  "fuente_hash": "18aa2117e721a92a",
+  "origen": "copilot-web"
 }

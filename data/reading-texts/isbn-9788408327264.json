@@ -4,38 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche El caos de Beca 1-2 está dirigido al público infantil que lee historias de humor y quiere reunir entregas de una misma serie. Raquel Díaz Reguera firma este estuche, identificado en el título con los números 1-2. No responde a quien busque una obra independiente de una sola entrega o un libro de actividades con instrucciones de juego.",
+      "texto": "Beca protagoniza este estuche con los libros 1-2 de Raquel Díaz Reguera, pensado para lectura infantil con humor. Reunir el arranque en un solo volumen sirve para seguir la serie desde el principio sin buscar cada entrega por separado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Estuche El caos de Beca 1-2 se utiliza como lectura de una serie infantil, no como un juego de reglas o pruebas. El título identifica las entregas 1 y 2, por lo que permite comenzar por la primera y continuar con la segunda. Sus 416 páginas corresponden al conjunto presentado en este estuche, pensado para leer y conservar en formato físico.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
         "categorias"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "Raquel Díaz Reguera ordena el estuche como lectura secuencial: primero el volumen 1 de El caos de Beca y después el volumen 2. El conjunto suma 416 páginas en castellano, por lo que conviene tratarlo como dos entregas encadenadas y no como un relato independiente. Destino Infantil & Juvenil lo fecha el 2026-10-28.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Estuche El caos de Beca 1-2 figura en tapa dura, con una edición descrita como libro de cartón. Sus 416 páginas reúnen el contenido del estuche en un formato físico, adecuado para colocarlo en una estantería o entregarlo como regalo. Es la opción indicada para quien quiera conservar juntas las entregas identificadas en el título.",
+      "texto": "Destino Infantil & Juvenil lo presenta como libro de cartón y consta en tapa dura. Esa es la única opción registrada para este estuche de 416 páginas.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Después de este estuche, El caos de Beca 3. Vale, este no era el plan continúa la numeración de Beca. El caos de Beca 4. ¿Y ahora qué hago? queda un paso más adelante, mientras que aquí se concentran las dos primeras entregas.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408331278",
+        "isbn-9788408326342"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8c51f0c7e4ac680f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

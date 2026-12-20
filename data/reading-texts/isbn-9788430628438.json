@@ -1,39 +1,51 @@
 {
   "id": "isbn-9788430628438",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en comprender la desigualdad económica, las tensiones comerciales y los cambios en el equilibrio internacional de poder. Su perspectiva mundial responde a inquietudes distintas de las propias de quienes buscan instrucciones sobre ahorro, inversión personal o gestión empresarial.",
+      "texto": "Branko Milanovic examina declive de la globalización, desigualdad y nuevo orden mundial desde la historia mundial. Asia, clase media global y reorganización de ingresos ocupan el centro del análisis. Bloqueos comerciales, sanciones y nacionalismo completan el escenario para quien sigue economía política.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Bloqueos comerciales, guerras arancelarias, sanciones económicas y líderes nacionalistas enmarcan el cambio. Plutocracia, nacionalismo y extrema derecha aparecen como fuerzas del nuevo sistema.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta el análisis en 304 páginas, un formato que permite tomar notas al margen y señalar argumentos para revisarlos posteriormente. Kindle facilita la búsqueda de conceptos económicos, el subrayado digital y la recuperación de fragmentos durante la relectura.",
+      "texto": "304 páginas en tapa blanda o Kindle publica Taurus el ensayo de Branko Milanovic, fechado el 2026-11-12. El subtítulo anuncia declive de la globalización y nuevo orden mundial. Tapa dura y audiolibro quedan fuera de las opciones.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global (PRINCIPAL DE LOS LIBROS) comparte el interés por el funcionamiento de la economía internacional, desde la explotación de recursos y las relaciones de poder. Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo) estudia una corriente ideológica concreta. Branko Milanovic centra su análisis en la desigualdad y la transformación del orden económico mundial.",
+      "texto": "El regreso de China: La batalla con Estados Unidos por el nuevo orden mundial (GEOPOLÍTICA) también trata el nuevo orden mundial, centrado en China y Estados Unidos. La gran transformación global: El declive de la globalización y el nuevo orden mundial (Economía) lo aborda desde desigualdad e ingresos con Branko Milanovic.",
       "evidencias": [
-        "autores",
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388182457",
-        "isbn-9788410424647"
+        "isbn-9788411005241"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "efb644cabd542e18",
-  "origen": "chatgpt-web"
+  "fuente_hash": "83b90f11a446b639",
+  "origen": "meta-web"
 }

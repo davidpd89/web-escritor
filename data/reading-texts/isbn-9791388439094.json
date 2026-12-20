@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de los dinosaurios, las aventuras en grupo y el humor protagonizado por personajes torpes. Resulta menos adecuado para quienes buscan aprender sobre la prehistoria desde una perspectiva científica o prefieren historias sin amenazas ni depredadores.",
+      "texto": "Pensado para público infantil, Dinodisea 1. Amigos para siempre de Gaët's sigue al joven velocirraptor Veloz tras ser expulsado de su familia, cuando bolas de fuego amenazan a los dinosaurios. El título lo identifica como el n.º 1 y reúne a un grupo torpe para buscar al anquilosaurio Anky.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 56 páginas de cómic en un volumen de extensión reducida. La cubierta rígida favorece su conservación durante las relecturas y el uso habitual por parte de lectores infantiles.",
+      "texto": "Con 56 páginas en tapa dura y castellano, la edición de Editorial Base para Dinodisea 1. Amigos para siempre (ISBN 9791388439094) responde a la ficha registrada con fecha editorial 2026-11-12. El catálogo no recoge tapa blanda, Kindle ni audiolibro para este título de Gaët's.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la aventura de grupo con Los Gatos Guerreros: Comienzan las profecías (una novela gráfica) (COMIC), de Erin Hunter, aunque aquí el peligro llega del cielo y el tono es más disparatado. Con Aprendo a leer con cómics Disney - Ice Age: Cómic con letra MAYÚSCULA, ideal para primeros lectores. (Aprendo con Disney), de Disney, coincide en la ambientación prehistórica sin replicar su planteamiento de lectura inicial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410647121",
+        "isbn-9788419487889"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c4c28ee50acd961f",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

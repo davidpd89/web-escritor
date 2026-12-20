@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo interesados en textos ocasionales y en la obra de Maximiano Trapero. No encaja con quien busca ficción breve o divulgación general, porque Textos ocasionales: 5 (Alexis Ravelo. Ficción, Memoria y Ensayo) tiene 436 páginas.",
+      "texto": "Textos ocasionales: 5 (Alexis Ravelo. Ficción, Memoria y Ensayo), de Maximiano Trapero, se clasifica en Ensayo. El título lo identifica como el n.º 5 y nombra a Alexis Ravelo junto a ficción, memoria y ensayo. Universidad de las Palmas de Gran Canaria lo fecha el 2025-03-05.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, más manejable que un volumen rígido de este tamaño. Sus 436 páginas piden lectura de mesa o consulta por partes.",
+      "texto": "Universidad de las Palmas de Gran Canaria lo publica en tapa blanda de 436 páginas, con ISBN 9788490425572 y fecha 2025-03-05. No se listan Kindle ni tapa dura para Textos ocasionales: 5. Es un volumen impreso extenso, de 436 páginas.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de escribir ficción: Apuntes de escritores contemporáneos (Guías del escritor/Textos de referencia), de Varios autores, comparte el interés por la ficción. Textos ocasionales: 5 se vincula a Alexis Ravelo y a Maximiano Trapero; el título afín reúne apuntes de escritores contemporáneos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411782289"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer Ni tribus ni esclavos crianza imaginativa: Teoría e historia de los cuidados infantiles de Patricia Quiroga y Jon Igelmo desde la mirada de Ensayo y Filosofía. No encaja con quien busca un manual práctico de crianza con pautas diarias, porque plantea teoría e historia.",
+      "texto": "La teoría y la historia de los cuidados infantiles constituyen el asunto de Ni tribus ni esclavos crianza imaginativa: Teoría e historia de los cuidados infantiles. Patricia Quiroga y Jon Igelmo plantean una obra relacionada con la crianza desde una perspectiva de ensayo y filosofía. Su título vincula expresamente los cuidados infantiles con la crianza imaginativa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda en edición de Universo de Letras, con 234 páginas. Ese volumen se presta a lectura con subrayado y a llevarlo en mochila, sin opciones de audiolibro o tapa dura en los formatos disponibles.",
+      "texto": "Ni tribus ni esclavos crianza imaginativa: Teoría e historia de los cuidados infantiles tiene 234 páginas en tapa blanda. Universo de Letras publica esta edición en castellano de Patricia Quiroga y Jon Igelmo. El volumen está identificado mediante el ISBN 9791388243523.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida o la nada: Por qué tener hijos en tiempos de colapso (Teorema. Serie mayor), de Marianne Durano, comparte con Ni tribus ni esclavos crianza imaginativa: Teoría e historia de los cuidados infantiles el interés por las decisiones y reflexiones relacionadas con la crianza. Marianne Durano plantea la cuestión de tener hijos en tiempos de colapso; Patricia Quiroga y Jon Igelmo centran su obra en la teoría y la historia de los cuidados infantiles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788437649955"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d139983d4ec61b59",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

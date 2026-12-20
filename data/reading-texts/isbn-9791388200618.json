@@ -1,48 +1,49 @@
 {
   "id": "isbn-9791388200618",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores que coleccionan la obra musical de Eme Moragues y quieren la entrega dedicada a Franz liszt -1ª parte-. No es el volumen si se busca un repaso general de la música clásica: son 69 páginas centradas en un único compositor y en arte y diseño.",
+      "texto": "Franz liszt -1ª parte- define el Vol. XVII de Eme Moragues y avisa desde el título de que no agota el tema en un solo volumen. Conviene a quien siga la serie por compositores y acepte leer a Franz liszt en dos entregas consecutivas. Esta primera parte tiene 69 páginas y sale en castellano con El Séptimo Cielo.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda entre los formatos disponibles, con 69 páginas en castellano editadas por El Séptimo Cielo. Esa extensión breve de Obra musical eme moragues: Vol. XVII + Franz liszt -1ª parte- de Eme Moragues cabe en el atril y se subraya sin curvar lomos gruesos. Al ser tapa blanda, pesa poco para clase y deja el volumen manejable frente a una tapa dura más voluminosa.",
+      "texto": "69 páginas ocupa la 1ª parte sobre Franz liszt en tapa blanda, publicada por El Séptimo Cielo el 2026-10-01. Al identificarse el título como Vol. XVII y como 1ª parte, la compra impresa deja el recorrido de Franz liszt incompleto hasta dar con su continuación. No hay Kindle ni audiolibro entre los formatos disponibles para esta entrega en castellano de Eme Moragues.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
         "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se alinea con Obra musical eme moragues: Vol VIII + Franz Schubert por autor y por enfoque monográfico en un compositor. Respecto a Obra musical eme moragues: Vol. II + Franz Joseph haydn, ambos son de Eme Moragues, pero este Vol. XVII + Franz liszt -1ª parte- aborda a Liszt y se presenta como primera parte.",
+      "texto": "Obra musical eme moragues: Vol. XVIII + Franz liszt -2ª parte- es la continuación numerada y temática de este volumen. Frente a Obra musical eme moragues: Vol VIII + Franz Schubert, aquí el eje es Franz liszt y además queda partido en dos entregas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
+        "isbn-9791388200625",
         "isbn-9791388200526",
-        "isbn-9791388200458",
         "isbn-9791388200465",
-        "isbn-9791388200472",
-        "isbn-9791388200489"
+        "isbn-9791388200458",
+        "isbn-9791388200472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea40c9498cc980d3",
+  "fuente_hash": "4675302e582a4868",
   "origen": "meta-web"
 }

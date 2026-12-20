@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Grandes manuscritos medievales (edición limitada con cantos pintados): 27 encaja con lectores adultos interesados en historia, arte y diseño y en la Edad Media. Christopher de Hamel firma 688 páginas, así que no encaja con quien busca una introducción breve o una lectura ligera para llevar encima.",
+      "texto": "Christopher de Hamel firma un volumen sobre manuscritos medievales clasificado en Historia, Edad Media y Arte y diseño. Sus 688 páginas lo sitúan en una lectura extensa y especializada sobre ese periodo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Grandes manuscritos medievales (edición limitada con cantos pintados): 27 se distingue por ser edición limitada con cantos pintados, según indica el título. Atico de los Libros la publica en tapa dura y en castellano, con 688 páginas.",
+      "texto": "Cantos pintados y carácter limitado definen la presentación de Atico de los Libros para Grandes manuscritos medievales (edición limitada con cantos pintados): 27. Christopher de Hamel firma esta versión en castellano, fechada el 2026-10-19. El 27 forma parte literal del título registrado.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formato_edicion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el formato disponible para Grandes manuscritos medievales (edición limitada con cantos pintados): 27, con 688 páginas. Tapa dura protege mejor un volumen extenso pensado para consultar en casa, regalar o conservar en una estantería.",
+      "texto": "688 páginas en tapa dura componen el único formato registrado para Christopher de Hamel. No figuran Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Museología: Una mirada a la historia de los museos: 118 también recorre historia cultural, aunque centrada en museos. Codex Vestigio: El tatuaje: memoria, identidad y poder a través de la historia cambia los manuscritos medievales por el tatuaje como objeto histórico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387592707",
+        "isbn-9788409902088"
       ]
     }
   ],

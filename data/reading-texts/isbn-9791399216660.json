@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee Poesía breve en castellano y le interesa la noche rave como escenario, tal como propone Pedro Viñuela Romero. No es para quien busca narrativa extensa; Rave: Amaneceres que no terminan nunca suma 68 páginas en formato corto.",
+      "texto": "Rave: Amaneceres que no terminan nunca es el poemario de Pedro Viñuela Romero en Libros del Aire. Sus 68 páginas sitúan la lectura en un libro de poesía breve, marcado por la rave y el amanecer del título. Quien lee poesía desde una imagen nocturna concreta encuentra aquí ese punto de partida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y, con 68 páginas, se lee de una sentada y se regala sin abultar. Ese formato de Libros del Aire facilita llevarlo en el bolsillo a una lectura o recital.",
+      "texto": "Libros del Aire publica Rave: Amaneceres que no terminan nunca, de Pedro Viñuela Romero, en tapa blanda con 68 páginas e ISBN 9791399216660. Fecha de publicación 2026-10-01 y ningún Kindle ni audiolibro recogidos para este poemario. Queda ese libro breve de poesía, marcado por la rave y el amanecer del título, solo en impreso.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aquello de lo que nunca pudimos hablar pone el acento, desde el título, en lo no dicho. Rave: Amaneceres que no terminan nunca desplaza esa tensión hacia la noche que se alarga hasta el amanecer.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781329858305"
       ]
     }
   ],

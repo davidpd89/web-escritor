@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en empresa, desarrollo personal y las ideas de Elon Musk en sus propias palabras, reunidas por Eric Jorgenson. Son 352 páginas situadas también en autoayuda y economía, así que piden lectura de consulta y subrayado. No encaja con quien busque ficción o una biografía narrativa al uso.",
+      "texto": "Las ideas de Elon Musk, recogidas en sus propias palabras, constituyen el contenido de El libro de Elon, de Eric Jorgenson. Su pertenencia a la colección Negocios lo sitúa entre las lecturas relacionadas con el pensamiento empresarial y el desarrollo personal a partir de las declaraciones de una figura concreta.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tenos lo edita en tapa blanda, con 352 páginas en castellano. Es el formato para consultar, subrayar y volver a ideas concretas en papel durante el trabajo. Al ser un volumen grueso, la cubierta flexible ayuda a abrirlo sobre la mesa y a transportarlo sin tapa dura.",
+      "texto": "Tenos publica El libro de Elon en tapa blanda, con una extensión de 352 páginas en castellano. Esta edición de Eric Jorgenson pertenece a la colección Negocios, lleva el número 022 y está identificada con el ISBN 9791387936587.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The Coaching Habit: Las 7 preguntas clave para liderar equipos y organizaciones (Negocios), de Michael Bungay Stanier, comparte con El libro de Elon su vinculación con el ámbito empresarial. La diferencia está en el contenido anunciado: Michael Bungay Stanier presenta preguntas para el liderazgo de equipos, mientras Eric Jorgenson reúne ideas expresadas por Elon Musk.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387936280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4a977ef78275409a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

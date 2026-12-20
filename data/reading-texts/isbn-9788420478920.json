@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica breve, de 216 páginas, centrada en Charlotte, la figura que nombra el título, y firmada por David Foenkinos. Esa extensión permite leerla en pocas sesiones sin renunciar al marco histórico. No encaja con quien prefiera fantasía, misterio contemporáneo o una novela muy extensa.",
+      "texto": "Charlotte (60.º aniversario de Alfaguara) (Literaturas) pone un nombre propio en el centro de la novela histórica de David Foenkinos. Son 216 páginas en castellano. La edición conmemorativa indicada en el título distingue esta versión.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Alfaguara es en tapa blanda, con 216 páginas, ligera para llevar en bolso y leer en trayectos o en pocas sesiones en casa. La cubierta flexible ocupa poco y se abre con facilidad, aunque protege menos que una rígida si se transporta a diario. Para regalar, conviene revisar esquinas y usar envoltorio rígido.",
+      "texto": "216 páginas en tapa blanda tiene Charlotte (60.º aniversario de Alfaguara) (Literaturas) en Alfaguara. La edición en castellano tiene fecha 2024-11-14. No figura Kindle ni audiolibro para esta edición.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Número dos: El nuevo libro del aclamado autor de La delicadeza (Best Seller | Ficción) comparte autor, David Foenkinos. Charlotte (60.º aniversario de Alfaguara) (Literaturas) se distingue por la edición conmemorativa indicada en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466390743"
       ]
     }
   ],

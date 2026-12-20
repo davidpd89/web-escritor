@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luisa Martín pone un nombre propio, Victoria Burton, al frente de una obra de narrativa contemporánea. Quien busque ensayo de arte o una trama anunciada desde el título encontrará una presentación más cerrada.",
+      "texto": "Victoria Burton, de Luisa Martín, se sitúa en arte y diseño y ensayo según su clasificación editorial. Sus 250 páginas piden una lectura adulta centrada en ese cruce, no una novela infantil ni una guía práctica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Victoria Burton, de Luisa Martín, se publica en tapa blanda con 250 páginas en Eride Ediciones. Esa extensión media se transporta bien y no exige el cuidado de un volumen grande, aunque la cubierta flexible se marca antes si va suelta en una mochila. Al ser la única presentación disponible, también es la opción para regalar o guardar en casa.",
+      "texto": "Victoria Burton, de Luisa Martín, sale con Eride Ediciones en tapa blanda y 250 páginas en castellano, con publicación editorial el 1 de junio de 2026. Esa es la única opción entre los formatos disponibles: no hay Kindle ni audiolibro para leerlo en otro soporte. Quien lo busque debe contar, por tanto, con ese volumen impreso de 250 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nido para aves de paso: 53 (Colección Pulpas), de Sonia Rayos, comparte vecindad de catálogo con Victoria Burton. Frente a ese título numerado en Colección Pulpas, el de Luisa Martín se presenta sin colección indicada y con arte y diseño en su clasificación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419550262"
       ]
     }
   ],

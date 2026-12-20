@@ -4,32 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuada para lectores adultos atraídos por el erotismo, la memoria y la prosa con carga filosófica; queda lejos de quienes busquen tramas ligeras o desenlaces convencionales. Con 576 páginas, Juego de espejos (Biblioteca Breve) exige continuidad.",
+      "texto": "Juego de espejos (Biblioteca Breve) presenta una relación amorosa entre una escritora de trayectoria consolidada y Andrea, una poeta de poco más de veinte años. Cristina Peri Rossi desarrolla el vínculo mediante el deseo, los celos y las diferencias de edad y experiencia. La novela incorpora erotismo y reflexiones sobre la identidad, el cuerpo y las contradicciones afectivas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela centrada en el vínculo entre una escritora consagrada y Andrea, una joven poeta, donde entran el deseo, los celos y la literatura. El texto cruza recuerdos, cine y reflexión sobre el paso del tiempo.",
+      "texto": "La relación entre una escritora consagrada y Andrea constituye el eje narrativo de Juego de espejos (Biblioteca Breve). Cristina Peri Rossi intercala el desarrollo sentimental con recuerdos, referencias literarias, cine y reflexión filosófica. El conflicto examina cómo el deseo y los celos modifican la percepción que las protagonistas tienen de sí mismas y de su relación.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda acomoda sus 576 páginas en una edición de Seix Barral pensada para lectura sostenida en casa. En Kindle resulta más cómoda para moverse por un volumen extenso en el móvil o en e-reader.",
+      "texto": "Juego de espejos (Biblioteca Breve) se ofrece en tapa blanda y Kindle. Seix Barral publica la edición impresa en castellano, con 576 páginas e ISBN 9788432251559. El formato Kindle constituye la alternativa digital a esta edición de Cristina Peri Rossi, fechada el 11 de noviembre de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poemas escogidos (1971-2023): 61 y Juego de espejos (Biblioteca Breve) permiten acercarse a la escritura de Cristina Peri Rossi desde formas literarias distintas. El primero reúne poesía identificada con el periodo 1971-2023; Juego de espejos (Biblioteca Breve) desarrolla una narración sobre el vínculo entre una escritora y Andrea, con el erotismo, la memoria y los celos integrados en el conflicto sentimental.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388327360"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e3fd60380204fef9",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

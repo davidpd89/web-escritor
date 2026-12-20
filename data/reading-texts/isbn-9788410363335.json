@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perra vieja, de Aida Sandoval, encaja con quien busca narrativa contemporánea en castellano y prefiere una lectura de 285 páginas. Quien busque otro género o una obra breve puede no encontrar aquí lo que espera.",
+      "texto": "Perra vieja lleva entre paréntesis Clásicos del siglo XXIII, etiqueta que acompaña al título de Aida Sandoval. Editorial Difácil lo incluye en narrativa contemporánea, en castellano. Quien siga esa mención al siglo XXIII tiene aquí su referencia concreta.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Perra vieja (Clásicos del siglo XXIII), de Aida Sandoval, se presenta en tapa blanda en la edición de Editorial Difácil. Sus 285 páginas en castellano caben en un bolso y se sostienen con una mano en el transporte, y el formato blando facilita abrir el libro en cualquier página para retomar la lectura.",
+      "texto": "Perra vieja (Clásicos del siglo XXIII), de Aida Sandoval, ocupa 285 páginas en tapa blanda de Difácil. Es el único formato disponible para esta edición en castellano, con ISBN 9788410363335. Editorial Difácil fija la publicación en 2026-11-02, sin Kindle, tapa dura ni audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
         "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
         "idioma",
-        "formatos_disponibles"
+        "isbn13",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amok (Clásicos), de Stefan Zweig, marca su colección como Clásicos sin siglo añadido. Perra vieja precisa Clásicos del siglo XXIII junto al título de Aida Sandoval. La comparación útil está en esa etiqueta: Clásicos frente a Clásicos del siglo XXIII.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387833510"
       ]
     }
   ],

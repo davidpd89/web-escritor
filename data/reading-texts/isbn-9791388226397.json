@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela de fantasía con desarrollo amplio y mundo propio. Quien prefiera relatos realistas o lecturas breves encontrará aquí una propuesta más extensa.",
+      "texto": "Aguas de salvación, escrito por Ana Nayra Gorrín Navarro, alcanza las 364 páginas dentro de Fantasía. Ediciones CON M de Mujer lo publica en castellano y en tapa blanda.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "edicion",
+        "formato_edicion",
+        "idioma",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Aguas de salvación, de Ana Nayra Gorrín Navarro, permite seguir una novela de fantasía de 364 páginas en casa o fuera de ella sin el peso de una edición más rígida. El formato se presta a la lectura continuada por capítulos y a marcar el punto donde se queda la historia.",
+      "texto": "Ediciones CON M de Mujer publica Aguas de salvación en tapa blanda con 364 páginas, ISBN 9791388226397 y ficha Tapa blanda · CON M de Mujer Editorial. No figuran ediciones en tapa dura, Kindle ni audiolibro, por lo que la decisión se reduce a ese único volumen impreso en castellano.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edicion",
+        "editorial",
+        "formato_edicion",
         "formatos_disponibles",
+        "idioma",
+        "isbn13",
         "numero_paginas",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ana Nayra Gorrín Navarro comparte espacio en el catálogo con Ventisca, de Mariluz Santalla Soto, dentro de la narrativa vinculada a la fantasía. A diferencia de Iris y Luna: cuidadoras de cachorritos mágicos 4 - ¡Las criaturas del bosque!: ¡Un libro con purpurina en la cubierta! (Primeras lecturas), de Aurora Quirón, Aguas de salvación no se presenta como entrega de primeras lecturas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387695057",
+        "isbn-9791388226403"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "86fe4f6bee16261a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

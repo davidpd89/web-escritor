@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cozy Mystery y un trono en el título sitúan A la caza del trono (Cozy Mystery): 3, de Rhys Bown, en misterio para adultos. El título lo identifica como el n.º 3, relevante para quien siga el orden.",
+      "texto": "A la caza del trono (Cozy Mystery): 3, de Rhys Bown, pertenece al misterio de tipo cozy mystery. El título sitúa un trono en el centro de la intriga y lo identifica con el n.º 3. La denominación Cozy Mystery señala el tipo de relato detectivesco al que pertenece esta obra.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,19 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "A la caza del trono (Cozy Mystery): 3, de Rhys Bown, tiene 368 páginas en tapa blanda de Editorial Alma. Es un volumen de misterio para leer en casa o en trayectos sin el peso de una tapa dura, y para prestarlo una vez terminado; la lectura en pantalla no figura entre los formatos disponibles.",
+      "texto": "Las 368 páginas de A la caza del trono (Cozy Mystery): 3 se presentan en tapa blanda. Editorial Alma publica esta edición en castellano de la novela de Rhys Bown. El ejemplar está identificado con el ISBN 9788410206281.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El manuscrito maldito (Cozy Mystery): 3, de Elizabeth Penney, comparte con A la caza del trono (Cozy Mystery): 3 su identificación como cozy mystery. La diferencia está en el elemento que anuncia cada misterio: Elizabeth Penney presenta un manuscrito maldito, mientras que Rhys Bown sitúa un trono en el título de su intriga. Ambos títulos se identifican con el n.º 3.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410206922"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e7a454f8b8fe772",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

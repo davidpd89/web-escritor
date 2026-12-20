@@ -1,27 +1,41 @@
 {
   "id": "isbn-9788410856530",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales que necesitan una aproximación teórico-práctica al sistema español vigente de contratos. No encaja con quien busque una novela, una guía divulgativa o un texto sobre otra rama del derecho.",
+      "texto": "Xabier Basozabal Arrue y Beatriz Gregoraci firman un Manual Universitario sobre el sistema español vigente en materia de contratos. Derecho de contratos: Aproximación teórico-práctica al sistema español vigente (Manual Universitario) se orienta por su propio subtítulo al estudio jurídico aplicado.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, cómodo para estudiar sus 300 páginas y llevarlo a clase o al despacho. El formato permite subrayar y consultar capítulos concretos sin depender de una pantalla.",
+      "texto": "Aranzadi ofrece 300 páginas en tapa blanda y también versión en Kindle. La elección aquí es entre el manual impreso de Derecho de contratos y su edición en Kindle, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blockchain: un desafío legal (Monografía), de Ana Isabel Quiroz Ruiz, toca los contratos inteligentes, mientras que Xabier Basozabal Arrue y Beatriz Gregoraci exponen el sistema español vigente de contratos. El proceso monitorio. Naturaleza, práctica judicial y su transformación digital (Monografía) se limita a un procedimiento judicial concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370610401",
+        "isbn-9791370610265"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2b7f813e2cb9b19",
+  "fuente_hash": "f8f711d7d86b6c72",
   "origen": "meta-web"
 }

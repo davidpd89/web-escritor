@@ -1,39 +1,50 @@
 {
   "id": "isbn-9788408280910",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien prepara la visita a Tanzania y necesita rutas detalladas, mapas y consejos de expertos. No sirve a quien busque una novela ambientada en el país ni una guía de otro destino.",
+      "texto": "Anthony Ham, Mary Fitzpatrick, Mark Eveleigh y Nasibu Mahinya firman la guía dedicada a Tanzania. Quien prepara ese destino encuentra 352 páginas dentro de Guías de País Lonely Planet.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Tanzania 6 combina rutas detalladas con mapas y consejos de expertos. Las experiencias seleccionadas ocupan el otro eje anunciado en el subtítulo.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda, con 352 páginas de Geoplaneta. En papel permite consultar mapas y rutas durante la planificación y llevar la guía en la mochila.",
+      "texto": "Geoplaneta publica Tanzania 6 en tapa blanda con 352 páginas en castellano. La fecha editorial, 2024-03-20, y la firma de Anthony Ham y sus coautores identifican esta entrega frente a otras guías.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Argelia 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) por la misma estructura de guía de país. La diferencia es el destino, Tanzania frente a Argelia, y parte del equipo autor.",
+      "texto": "Madagascar 2: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte formato de rutas, mapas y consejos. Tanzania 6 cambia el territorio y suma a Mary Fitzpatrick y Nasibu Mahinya entre sus autores.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408312352"
+        "isbn-9788408227113"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85358dfa65ed8937",
+  "fuente_hash": "eb51543e4391c11d",
   "origen": "meta-web"
 }

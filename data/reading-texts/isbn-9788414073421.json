@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que ya sostienen una lectura de 171 páginas de aventuras. No es la opción de quien busca un álbum breve o un cómic, porque aquí el peso está en el texto seguido.",
+      "texto": "Laura Santullo Barrio firma Llegaron con el viento: 130 (Ala Delta - Serie verde), una aventura infantil de 171 páginas. El título lo identifica como el n.º 130 de Ala Delta - Serie verde.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Llegaron con el viento: 130 (Ala Delta - Serie verde), de Laura Santullo Barrio, está disponible en tapa blanda de Editorial Luis Vives, con 171 páginas en castellano. Para una lectura infantil de aventuras de ese grosor, la tapa blanda aligera el transporte diario en la mochila y permite marcar el avance por capítulos sin manejar una encuadernación rígida. No consta opción en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Laura Santullo Barrio publica con Editorial Luis Vives el 15 de marzo de 2026 una aventura infantil en castellano de 171 páginas. Llegaron con el viento: 130 (Ala Delta - Serie verde) consta solo en tapa blanda. No se recogen Kindle ni audiolibro para este n.º 130 de Ala Delta - Serie verde.",
       "evidencias": [
-        "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
+        "fecha_publicacion",
+        "categorias",
         "idioma",
-        "categorias"
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cualquier noche puede salir el sol: 129 (Ala Delta - Serie verde) comparte Ala Delta - Serie verde y precede en numeración. Llegaron con el viento: 130 (Ala Delta - Serie verde), de Laura Santullo Barrio, cambia la noche y el sol por la llegada con el viento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788414073339"
       ]
     }
   ],

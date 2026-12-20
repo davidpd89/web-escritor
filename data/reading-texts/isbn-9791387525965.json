@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791387525965",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales y estudiantes de odontología interesados en la atención a pacientes con enfermedades sistémicas o necesidades especiales. Su enfoque sanitario especializado responde menos a los intereses de quienes buscan una introducción general al cuidado dental doméstico.",
+      "texto": "Diego Gómez-Costa firma un manual centrado en enfermedades sistémicas y necesidades especiales dentro de la odontología. El volumen está planteado para profesionales o estudiantes del ámbito sanitario que busquen un enfoque clínico orientado a la persona.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 154 páginas en un volumen manejable para la formación odontológica. El soporte impreso permite incorporar anotaciones personales, señalar contenidos de interés profesional y conservar el ejemplar como material de consulta.",
+      "texto": "Editorial la Rueca publica esta obra en tapa blanda con 154 páginas en castellano. Al contar con una única edición en el catálogo, la referencia física marca la extensión del ejemplar desde su publicación el 2026-10-16.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "idioma",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Atención de la matrona en los estados hipertensivos del embarazo, de Marta Gómez Liz, este libro traslada el enfoque sanitario a la consulta odontológica. Con Burnout en profesionales del equipo de Atención Primaria en un centro de salud de la Región de Murcia, de María Dolores Sánchez Hidalgo, comparte el ámbito asistencial, pero prioriza el manejo clínico de pacientes complejos.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781291005615",
+        "isbn-9788468585376"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecb7cb6e42dd2406",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3df3a5f6b1775c15",
+  "origen": "gemini-web"
 }

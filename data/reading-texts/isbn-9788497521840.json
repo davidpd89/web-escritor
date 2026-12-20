@@ -1,32 +1,46 @@
 {
   "id": "isbn-9788497521840",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un volumen de 192 páginas sobre El Bosco y Bruegel desde arte y diseño. No encaja con quien espera novela o biografía tradicional, porque su autor es Peter Peter van der Coelen y su enfoque es visual.",
+      "texto": "El Bosco y Bruegel son las figuras artísticas que articulan El Bosco y Bruegel.: Un viaje a mundos fantásticos. Peter Peter van der Coelen firma esta obra centrada en sus universos fantásticos, dentro del estudio del arte y el diseño.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición listada es Tapa dura de Fundación Barrié, con 192 páginas. Ese acabado protege mejor las imágenes a doble página y resiste la consulta repetida sobre mesa.",
+      "texto": "Fundación Barrié edita El Bosco y Bruegel.: Un viaje a mundos fantásticos en tapa dura, con 192 páginas en castellano. El volumen de Peter Peter van der Coelen lleva el ISBN 9788497521840 y tiene fecha de publicación del 2026-11-02.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas de Arquitectura: Los Edificios más Increíbles que (Probalemente) no Sabías que Existían: 2 (Guías Ilustradas) comparte con El Bosco y Bruegel.: Un viaje a mundos fantásticos el interés por creaciones artísticas singulares. Peter Allen se centra en edificios y arquitectura, mientras que Peter Peter van der Coelen sitúa el foco en El Bosco, Bruegel y sus mundos fantásticos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466245081"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e8107a0a6960f2d",
-  "origen": "meta-web"
+  "fuente_hash": "1ade73084645278a",
+  "origen": "copilot-web"
 }

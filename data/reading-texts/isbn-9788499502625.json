@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788499502625",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por los chakras, la kundalini y el yoga desde una mirada espiritual. No es un manual de posturas ni una lectura para quien busque solo ejercicio físico.",
+      "texto": "George Sidney Arundale trata los chakras y el desarrollo de la kundalini, según el subtítulo de Kundalini. Una experiencia oculta. Quien siga yoga y espiritualidad tiene esos términos en portada.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda, con 100 páginas, da un tomo breve para leer por partes sobre los chakras y la kundalini y consultar después un pasaje concreto. George Sidney Arundale se lee mejor con pausas, y el papel facilita poner una marca y retomar la práctica o la lectura. Ocupa poco en una estantería de yoga y espiritualidad y se lleva sin esfuerzo.",
+      "texto": "Ediciones Librería Argentina publica 100 páginas en tapa blanda, con YOGA en el título. Es el único formato disponible para Kundalini. Una experiencia oculta.: LOS CHAKRAS Y EL DESARROLLO DE LA KUNDALINI: 72 (YOGA).",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Maestro de tu destino: El karma y la reencarnación explicados por Swami Sivananda y Swami Vishnudevananda.: 74 (YOGA), de Swami Sivananda, Swami Vishnudevananda, comparte YOGA y un número cercano, 74 frente a 72. Barrera sin puerta: El arte de comprender lo incomprensible.: HISTORIAS ZEN COMENTADAS: 45 (CUENTOS ORIENTALES), de MUMON, Norberto Tucci Romero, pasa a historias zen comentadas.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788499502649",
+        "isbn-9788499502687"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48cc732f109e0851",
+  "fuente_hash": "bb58335cbb5cdc41",
   "origen": "meta-web"
 }

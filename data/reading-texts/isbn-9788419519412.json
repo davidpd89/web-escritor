@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Alba plantea en 84 páginas un recorrido hacia sí mismo para lectores adultos de ensayo breve. Quien busque ficción extensa o literatura infantil no encontrará ese planteamiento.",
+      "texto": "Juan Alba titula El camino hacia mí mismo un relato clasificado en biografías y memorias. El título plantea un recorrido hacia sí mismo en primera persona.",
       "evidencias": [
         "autores",
-        "numero_paginas",
         "titulo",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial La Calle publica El camino hacia mí mismo en tapa blanda como único formato. Sus 84 páginas hacen que resulte manejable para leerlo de una sentada o llevarlo encima.",
+      "texto": "Editorial La Calle publica El camino hacia mí mismo en tapa blanda. El libro suma 84 páginas y no registra otro formato.",
       "evidencias": [
         "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El camino de los gitanos (NO FICCIÓN), de Montero Glez, comparte la palabra camino y el terreno de la no ficción. El camino hacia mí mismo se diferencia porque Juan Alba orienta ese camino hacia sí mismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467082708"
       ]
     }
   ],

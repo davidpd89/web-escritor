@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una narración donde el misterio convive con la aventura. Su extensión de 194 páginas se ajusta a quienes prefieren novelas relativamente breves, frente a lectores interesados en historias de mayor desarrollo y extensión.",
+      "texto": "Crónicas de sangre: Metamorfosis une sangre y transformación en el título de Sr Iván Maraver Martin. Quien lee misterio con componente de aventuras, en 194 páginas, encuentra esa mezcla anunciada desde la cubierta.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 194 páginas en castellano y permite completar la lectura en un volumen físico de extensión moderada. Este formato facilita alternar sesiones de lectura en casa con desplazamientos sin depender de un dispositivo electrónico.",
+      "texto": "Crónicas de sangre: Metamorfosis, de Sr Iván Maraver Martin, tiene edición en tapa blanda bajo Iván Maraver Martín. Son 194 páginas en castellano, con fecha editorial del 26 de noviembre de 2026 y un solo formato disponible.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sangre de herejes, de Elena Ojer Armendariz, también coloca la sangre en primer plano, ligada a herejes. Crónicas de sangre: Metamorfosis añade la idea de metamorfosis y el formato de crónicas, ausentes en aquel título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409958795"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "49a5d46e49e656dd",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los relatos de temática rural y las referencias a la cocina. Las huertas, los almendros y el cuaderno que anuncia el título delimitan sus intereses temáticos, alejados de quienes buscan exclusivamente un recetario práctico.",
+      "texto": "Huertas, almendros y un viejo cuaderno articulan La otra mitad de la receta: Historias entre huertas, almendros y un viejo cuaderno, de Fernando García. Historias en plural y la clasificación en Relatos indican piezas breves frente a una sola trama.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 536 páginas, una extensión considerable para un libro de relatos. El formato físico permite intercalar marcadores entre las historias y distribuir la lectura en sesiones independientes.",
+      "texto": "536 páginas reúne Fernando García Vintimilla en tapa blanda. No consta Kindle ni audiolibro para La otra mitad de la receta: Historias entre huertas, almendros y un viejo cuaderno.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alcasser. Mi verdad, de Fernando García, comparte autor, pero sustituye huertas y almendros por Alcasser y Mi verdad. Desde la cripta: Historias para el Día de Muertos también reúne historias, aunque las orienta al Día de Muertos y a una cripta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388234316",
+        "isbn-9786072683532"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7fca8ee60d54c5d1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

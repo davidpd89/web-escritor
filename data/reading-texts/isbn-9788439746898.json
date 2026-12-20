@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Malas lenguas, de Alan Pauls, se sitúa en la narrativa contemporánea, con una vinculación editorial al misterio. Sus 320 páginas se orientan a lectores adultos que buscan ficción de este ámbito; no corresponde a quien quiere una obra de divulgación, una guía práctica o literatura infantil.",
+      "texto": "Malas lenguas, de Alan Pauls, se clasifica en narrativa contemporánea sin subtítulo que acote el asunto. El título pone el acento en las lenguas y en lo que se dice de otros. Sus 320 páginas corresponden a una novela de extensión media.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 320 páginas de Malas lenguas se presentan en tapa blanda, en una edición de Random House en castellano. El formato permite leer la novela en papel, transportarla y conservarla en una biblioteca personal. Su extensión exige más tiempo de lectura que el de un relato breve.",
+      "texto": "320 páginas suma Malas lenguas, de Alan Pauls, en la tapa blanda en castellano de Random House fechada el 2026-05-07. El ISBN 9788439746898 identifica esa edición, que también tiene versión en Kindle. No consta audiolibro para esta novela de narrativa contemporánea.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mal de río / River Sickness, de Luisa Reyes Retana, comparte el arranque con mal y una edición bilingüe en el título. Alan Pauls se queda en Malas lenguas, sin subtítulo que amplíe el asunto.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073867542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea0e29159f8c6aeb",
-  "origen": "copilot-web"
+  "fuente_hash": "2fb9d5cb4263bda8",
+  "origen": "meta-web"
 }

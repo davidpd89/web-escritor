@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788419780577",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa el CFGM ATENCIÓN A PERSONAS EN SITUACIÓN DE DEPENDENC y necesita el manual Organización de la atención a las personas en situación de dependencia. Nueva edición (CFGM ATENCIÓN A PERSONAS EN SITUACIÓN DE DEPENDENC) de Montserrat Sorribas Pareja. No encaja con quien busca narrativa o un texto de consulta general de derecho, porque la obra pertenece a Manuales y formación.",
+      "texto": "Organización de la atención a las personas en situación de dependencia es el módulo de Montserrat Sorribas Pareja en el CFGM ATENCIÓN A PERSONAS EN SITUACIÓN DE DEPENDENC. Atiende a quien estudia cómo se organiza esa atención.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,29 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en una edición de Editorial Altamar de 140 páginas. Ese formato permite subrayar, llevar a clase y consultar los esquemas del CFGM sin depender de batería.",
+      "texto": "Montserrat Sorribas Pareja firma las 140 páginas en tapa blanda que Editorial Altamar publica en esta nueva edición. No consta tapa dura, Kindle ni audiolibro entre los formatos disponibles. La edición en castellano, de 2026-11-05, lleva ISBN 9788419780577.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Apoyo domiciliario. Nueva edición. (CFGM ATENCIÓN A PERSONAS EN SITUACIÓN DE DEPENDENC) comparte ciclo y autora con el libro de 140 páginas de Montserrat Sorribas Pareja. Se diferencia porque uno trata organización de la atención y otro apoyo en el domicilio.",
+      "texto": "Atención y apoyo psicosocial. Nueva edición (CFGM ATENCIÓN A PERSONAS EN SITUACIÓN DE DEPENDENC) comparte ciclo formativo. La diferencia está en que ese título trata apoyo psicosocial y Montserrat Sorribas Pareja se centra en organización de la atención.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419780591"
+        "isbn-9788419780553"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f20e699c11de3019",
+  "fuente_hash": "ef0ee2f6d1783944",
   "origen": "meta-web"
 }

@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra literaria de extensión media. Sus 320 páginas ofrecen una lectura más extensa que la de una narración breve y se ajustan menos a quienes prefieren textos cortos para sesiones puntuales.",
+      "texto": "Elisa Mújica presenta Los dos tiempos / Two Times como novela en castellano publicada por Alfaguara. El título bilingüe y sus 320 páginas lo sitúan como lectura adulta de narrativa actual. La fecha editorial es el 21 de julio de 2026.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "idioma",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alfaguara publica esta obra en tapa blanda, con 320 páginas en castellano. La encuadernación flexible favorece su transporte y permite alternar la lectura doméstica con la realizada durante desplazamientos.",
+      "texto": "Alfaguara edita Los dos tiempos / Two Times en tapa blanda, con 320 páginas en castellano. Elisa Mújica firma esta edición del 21 de julio de 2026. Kindle y audiolibro quedan fuera de los formatos registrados.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la sombra de las muchachas en flor (En busca del tiempo perdido 2) (Literaturas), de Marcel Proust, forma parte de En busca del tiempo perdido. Amado amo (Hispánica), de Rosa Montero, se presenta como novela independiente frente a ese ciclo proustiano y al título bilingüe de Elisa Mújica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410299290",
+        "isbn-9791387975548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "02b37941f4c669d4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

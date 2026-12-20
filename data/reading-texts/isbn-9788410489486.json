@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Games (edición en español): Tu próxima adicción (Sin límites), de Anna Maria Volkova, encaja con quien busca una novela romántica larga en castellano, publicada por Alfaguara. Sus 608 páginas piden una lectura con tiempo, no una historia breve para un rato suelto.",
+      "texto": "Con 608 páginas, Games: Tu próxima adicción (Sin límites) pide una lectura larga de romance de Anna Maria Volkova. La colección Sin límites lo coloca junto a otros títulos románticos de Alfaguara.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
+        "titulo",
+        "categorias",
+        "autores",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, así que la decisión es esa edición de Alfaguara. Con 608 páginas, resulta un volumen consistente para leer en casa y releer, aunque pesa más en el bolso que una novela corta.",
+      "texto": "Alfaguara publica Games: Tu próxima adicción (Sin límites) en tapa blanda. El tomo alcanza 608 páginas y no aparece en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Games: Una Historia de Amor / Games: A Love Story, de Anna Maria Volkova, comparte Games y autora con este volumen. Tu próxima adicción se diferencia por la colección Sin límites y por un subtítulo que no anuncia directamente una historia de amor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073873536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85e0d976262bda26",
+  "fuente_hash": "617e52bf0b6ca02a",
   "origen": "meta-web"
 }

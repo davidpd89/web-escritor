@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791399091977",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en Japón y en las publicaciones dedicadas a conocer otros destinos. Responde a intereses distintos de quienes buscan una novela de ficción o una lectura centrada en las relaciones entre personajes.",
+      "texto": "Antonio Fernández Montoya presenta Japón a mano alzada dentro de VAGAMUNDOS. Quien busca un libro de viajes centrado en Japón, firmado por un solo autor, tiene el destino y la colección en el propio título.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite llevar sus 182 páginas durante un desplazamiento sin el volumen adicional de una cubierta rígida. También facilita su incorporación a una biblioteca personal de viajes.",
+      "texto": "Antonio Fernández Montoya firma en Traspies,c.b un volumen en tapa blanda de 182 páginas, dentro de VAGAMUNDOS. Japón a mano alzada queda así como edición impresa en castellano, sin alternativa en Kindle ni en audiolibro dentro de los formatos disponibles.",
       "evidencias": [
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el Japón sagrado: Un año de viaje entre templos, santuarios, mitos, espíritus y otras criaturas mágicas (La muchacha de dos cabezas), de Michiko Barbieri, también recorre Japón desde una experiencia prolongada. Japón a mano alzada se presenta en VAGAMUNDOS y con Antonio Fernández Montoya como única firma.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387597122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "962d74809faf82e0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4211aebb720eb330",
+  "origen": "meta-web"
 }

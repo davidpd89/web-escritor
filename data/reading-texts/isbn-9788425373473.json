@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ficción contemporánea extensa, con 448 páginas de Allen Levi y un componente de religión y espiritualidad. No encaja con quien busque una novela corta o una lectura sin ese componente.",
+      "texto": "Allen Levi pone a Theo de Golden en el centro de una novela de Ficción de 448 páginas. La lectura combina narrativa contemporánea y religión y espiritualidad según su clasificación editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lee en papel la edición en español de Grijalbo, de 448 páginas. En Kindle, Theo de Golden (edición en español) (Ficción) se lleva en el móvil o en un lector sin cargar con el volumen completo.",
+      "texto": "Grijalbo ofrece Theo de Golden (Ficción) en tapa blanda y en Kindle, sin audiolibro. El impreso de Allen Levi alcanza 448 páginas en castellano, con fecha editorial del 17 de marzo de 2026. La elección queda entre ese volumen extenso en papel y su versión digital.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gilead- rústica (Narrativa) comparte terreno narrativo con un nombre propio como título, como Theo de Golden. Encrucijadas (Best Seller | Ficción) cambia el eje a un cruce anunciado en su título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466375467",
+        "isbn-9791388236761"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50e9fd467f46c4ec",
+  "fuente_hash": "0be8a2f5d3be0718",
   "origen": "meta-web"
 }

@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788411922326",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los 65 casos de estudio sobre el orden mundial convierten GEOECONOMÍA ESTRATÉGICA: 65 casos de estudio transformadores del orden mundial (Libros profesionales de empresa) en una lectura orientada al análisis económico y estratégico. José Luis Moreno Casas aborda un campo relacionado con la empresa y la política internacional. Su enfoque profesional se aleja de las lecturas narrativas y de los manuales básicos de economía personal.",
+      "texto": "José Luis Moreno Casas reúne 65 casos de estudio en GEOECONOMÍA ESTRATÉGICA: 65 casos de estudio transformadores del orden mundial (Libros profesionales de empresa). El orden mundial es el marco que anuncia el subtítulo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 308 páginas de GEOECONOMÍA ESTRATÉGICA: 65 casos de estudio transformadores del orden mundial (Libros profesionales de empresa) pueden leerse en tapa blanda o Kindle. El papel facilita mantener el volumen como referencia física para consultar sus casos de estudio; Kindle permite transportar el contenido digitalmente y leerlo en dispositivos compatibles sin cargar con el libro impreso.",
+      "texto": "Esic Editorial presenta GEOECONOMÍA ESTRATÉGICA: 65 casos de estudio transformadores del orden mundial (Libros profesionales de empresa) en tapa blanda con 308 páginas y en Kindle. No consta audiolibro.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El regreso de China: La batalla con Estados Unidos por el nuevo orden mundial (GEOPOLÍTICA), de Juan Vázquez Rojo, también habla del orden mundial, pero lo acota a China y Estados Unidos. GEOECONOMÍA ESTRATÉGICA lo aborda mediante 65 casos de estudio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411005241"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4e043491c5c580c",
-  "origen": "copilot-web"
+  "fuente_hash": "ce5559498383953f",
+  "origen": "meta-web"
 }

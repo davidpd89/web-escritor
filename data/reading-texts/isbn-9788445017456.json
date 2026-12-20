@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía épica y aventuras que ya siguen la saga de Terry Goodkind y buscan una entrega larga. El título lo identifica como el n.º 11 de 17, así que quien empiece por aquí se perderá parte del recorrido. No encaja con quien busque una novela autoconclusiva o un primer contacto con la serie.",
+      "texto": "La Espada de la Verdad nº 11/17 La Confesora (Biblioteca Fantasía Épica), de Terry Goodkind, pertenece a la fantasía épica y las aventuras. El título lo identifica como el n.º 11/17 de La Espada de la Verdad, por lo que su numeración es el dato principal para situarlo dentro de la serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 624 páginas se llevan con más comodidad que un volumen de gran formato y aguantan bien la lectura continuada de una saga. Es la única opción disponible en esta ficha, así que la elección es entre este ejemplar en papel y esperar a otra edición.",
+      "texto": "Minotauro publica La Espada de la Verdad nº 11/17 La Confesora (Biblioteca Fantasía Épica) en tapa blanda, con 624 páginas en castellano. Esta edición de Terry Goodkind lleva el ISBN 9788445017456 y tiene fecha de publicación editorial 2026-07-08.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de la Dragonlance nº 06/06 La Guerra de la Lanza: 6, de Margaret Weis y Tracy Hickman, comparte con La Espada de la Verdad nº 11/17 La Confesora (Biblioteca Fantasía Épica) su pertenencia a la fantasía y su identificación mediante entregas numeradas. La diferencia está en la presentación: el título de Margaret Weis y Tracy Hickman anuncia cuentos vinculados a una guerra, mientras el de Terry Goodkind destaca a La Confesora dentro de La Espada de la Verdad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445011362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fb9165eba1859bfc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

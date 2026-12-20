@@ -1,45 +1,41 @@
 {
   "id": "isbn-9788428373517",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un manual práctico en castellano sobre instalación y puesta en marcha de aparatos de calefacción y climatización de uso doméstico, firmado por Jesus Nieto Palomo. No encaja con quien busca novela, ensayo económico general o lectura de ocio, porque el contenido es técnico de Instalación y Mantenimiento.",
+      "texto": "Jesus Nieto Palomo trata aparatos de calefacción y climatización de uso doméstico en 250 páginas. Instalación y puesta en marcha marca el contenido técnico dentro de Instalación y Mantenimiento.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Instalación y puesta en marcha de aparatos de calefacción y climatización de uso doméstico (Instalación y Mantenimiento) circula en Tapa blanda, con 250 páginas de Ediciones Paraninfo. Ese formato permite tenerlo abierto junto al equipo, hacer anotaciones y consultar esquemas durante la intervención.",
+      "texto": "Ediciones Paraninfo lo edita en tapa blanda con 250 páginas. Instalación y puesta en marcha de aparatos de calefacción y climatización de uso doméstico (Instalación y Mantenimiento) no consta en Kindle.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Manipulación y ensamblaje de tuberías (Instalación y Mantenimiento), de Jesus Nieto Palomo y Replanteo y preparación de tuberías (Instalación y Mantenimiento), de Jesus Nieto Palomo, comparte autor, colección y enfoque técnico en castellano. Se diferencia por objeto: este aborda aparatos de calefacción y climatización, aquellos se centran en tuberías.",
+      "texto": "Manipulación y ensamblaje de tuberías (Instalación y Mantenimiento) comparte colección y autor, Jesus Nieto Palomo. Aquí el objeto cambia de tuberías a aparatos de calefacción y climatización de uso doméstico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788428373449",
-        "isbn-9788428373432"
+        "isbn-9788428373449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dbb7e15d29cd2971",
+  "fuente_hash": "678d55c4d31a33ce",
   "origen": "meta-web"
 }

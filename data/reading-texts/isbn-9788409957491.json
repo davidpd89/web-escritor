@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la relación entre el autismo, la cocina y la nutrición. Su planteamiento temático es más específico que el de un libro destinado exclusivamente a buscar ideas para preparar comidas.",
+      "texto": "José Miguel da nombre a Cocinando con José Miguel: Autismo, cocina, nutrición y transformación desde dentro (Colección Qimadiet), de Daniel Martín. Cruza autismo, cocina y nutrición dentro de Colección Qimadiet, más allá de un recetario convencional.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda, de 140 páginas, resulta práctica para quienes desean consultar en papel los contenidos relacionados con el autismo, la cocina y la nutrición, subrayar pasajes o compartir el ejemplar con familiares. Kindle permite ajustar el tamaño de letra, guardar anotaciones digitales y recuperar fragmentos mediante el buscador. El formato impreso facilita la consulta en casa, mientras que el digital permite continuar la lectura desde el móvil sin transportar el libro.",
+      "texto": "Daniel Martín Cansino lo edita en tapa blanda con 140 páginas y en Kindle. Esas dos opciones recogen Cocinando con José Miguel: Autismo, cocina, nutrición y transformación desde dentro (Colección Qimadiet).",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cocina sana-HOTR0009 anuncia cocina sana sin mencionar autismo, frente a Cocinando con José Miguel: Autismo, cocina, nutrición y transformación desde dentro (Colección Qimadiet). El poder del tupper: Medicina y placer para cada día (Salud y bienestar) se centra en el tupper, no en José Miguel.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388586477",
+        "isbn-9788448049249"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3973faec368852da",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

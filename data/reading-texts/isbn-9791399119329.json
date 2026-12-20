@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee cómic en castellano y ya sigue la serie de Shuho Sato, porque el título lo identifica como el n.º 4. Sus 200 páginas en la edición de Sekai Editorial continúan una historia en marcha, no empiezan desde cero. Quien no conozca los volúmenes anteriores puede perderse con personajes y tramas ya presentados.",
+      "texto": "Shuho Sato firma New Give my regards to Black Jack 4, y el título lo identifica como el n.º 4 de Black Jack. Sekai Editorial lo incluye en cómic y novela gráfica, en castellano y con 200 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
-        "idioma",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 200 páginas en la edición de Sekai Editorial. Ese formato sirve para leerlo en papel y guardarlo junto a los demás volúmenes de la serie. No hay versión Kindle ni audiolibro entre los formatos disponibles, así que la elección es el papel.",
+      "texto": "200 páginas forman la tapa blanda en castellano de Sekai Editorial para New Give my regards to Black Jack 4. Su ISBN 9791399119329 corresponde a ese volumen fechado el 2026-04-30, sin otra opción recogida.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
         "editorial",
-        "titulo"
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yuru Camp nº 03: 3 (Manga Seinen), de Afro, lleva el 03 y la marca Manga Seinen, frente al 4 de New Give my regards to Black Jack 4. BECK (edición kanzenban) 17 (Shônen), de Harold Sakuishi, llega al 17 y se marca Shônen, mientras Shuho Sato firma el volumen de Black Jack.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411129039",
+        "isbn-9788410305922"
       ]
     }
   ],

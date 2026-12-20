@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tocado por una sirena: Escogido por el mar encaja con lectores interesados en la ciencia ficción y atraídos por el imaginario marino que anuncia su título. Su orientación temática queda alejada de las lecturas centradas exclusivamente en el realismo cotidiano.",
+      "texto": "Fermín Garcia presenta a alguien tocado por una sirena y escogido por el mar en Tocado por una sirena: Escogido por el mar. Quien busca fantasía y aventuras con sirena y mar como elementos centrales tiene ambos en el título.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 170 páginas, una extensión que facilita llevar el libro durante los desplazamientos. El formato físico permite repartir la lectura en sesiones breves sin depender de un dispositivo electrónico.",
+      "texto": "170 páginas en castellano reúne Tocado por una sirena: Escogido por el mar, de Fermín Garcia. Grupo Editorial Círculo Rojo lo publica en tapa blanda el 4 de septiembre de 2026 y no consta en Kindle ni en audiolibro. Quien lo quiera tendrá esa única edición impresa de 170 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Hermandad de los Vientos (Valkiria), de Alicia del Rey, también anuncia un mundo de fantasía con los Vientos y Valkiria. Tocado por una sirena: Escogido por el mar, de Fermín Garcia, cambia ese marco por una sirena y por ser escogido por el mar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412825190"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "522e47ca8cffebcc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2e341a978cdb631a",
+  "origen": "meta-web"
 }

@@ -1,31 +1,40 @@
 {
   "id": "isbn-9788413444673",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de empresa interesados en neuroventas y en vender hablando menos, como indica el subtítulo. Quien busque ficción o economía teórica encontrará un enfoque comercial, firmado por Jürgen Klarić.",
+      "texto": "Jürgen Klarić propone neuroventas en Vende a la mente, no a la gente: Neuroventas: la ciencia de vender más hablando menos (Empresa y Talento). Quien vende y busca vender más hablando menos tiene esa promesa formulada en el subtítulo.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vende a la mente, no a la gente: Neuroventas: la ciencia de vender más hablando menos (Empresa y Talento) solo consta en tapa blanda, como libro de bolsillo de Booket. Sus 224 páginas de Jürgen Klarić se llevan bien a reuniones y se leen por bloques, marcando ideas de neuroventas. No hay opción digital entre los formatos disponibles.",
+      "texto": "224 páginas tiene el libro de bolsillo de Booket, registrado en tapa blanda. No hay Kindle listado entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El patrón Bitcoin: La alternativa descentralizada a los bancos centrales (Empresa y Talento), de Saifedean Ammous, comparte Empresa y Talento pero trata Bitcoin y bancos centrales. Vende a la mente, no a la gente: Neuroventas: la ciencia de vender más hablando menos (Empresa y Talento) se centra en neuroventas, frente a Emprende en positivo (Empresa y Talento), de Natalia de Santiago, orientado a emprender.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788423439706",
+        "isbn-9788408309277"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0d6ff2c623a8ec0",
+  "fuente_hash": "f17153a902589ce6",
   "origen": "meta-web"
 }

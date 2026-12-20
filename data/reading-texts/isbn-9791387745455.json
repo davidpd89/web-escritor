@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de poesía interesados en Gabriele D'Annunzio y en un volumen de 238 páginas, más extenso que una antología breve. Canto nuevo: 1315 pide lectura pausada y relectura. No encaja con quien busque una novela, poemas infantiles o textos de actualidad.",
+      "texto": "Canto nuevo: 1315, de Gabriele D'Annunzio, es una obra poética para lectores adultos interesados en la expresión lírica. El título incorpora el número 1315 y su publicación corresponde al catálogo de poesía de Visor Libros.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa blanda, en un volumen de 238 páginas para leer en papel. Ese formato favorece volver sobre los poemas y marcar páginas.",
+      "texto": "Canto nuevo: 1315 se presenta en tapa blanda, con una extensión de 238 páginas. Visor Libros publica esta edición en castellano de Gabriele D'Annunzio, identificada con el ISBN 9791387745455.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canto a mi tierra comparte con Canto nuevo: 1315 la forma poética y la presencia del canto en el título. Juan Pérez García vincula expresamente su obra a la tierra, mientras Gabriele D'Annunzio utiliza la idea de un canto nuevo, sin delimitarlo a ese motivo territorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388532344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7d1dc5bc83b25037",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

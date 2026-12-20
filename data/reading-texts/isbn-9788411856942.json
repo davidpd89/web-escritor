@@ -1,31 +1,33 @@
 {
   "id": "isbn-9788411856942",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se forma o trabaja en el montaje de instalaciones de recepción y distribución de señales de radiodifusión. No encaja con quien busque una introducción general a la radio o la televisión, porque el contenido es el montaje de esas instalaciones.",
+      "texto": "UF0424 identifica el módulo de Montaje de Instalaciones de Recepción y Distribución de Señales de Radiodifusión. Euroinnova Editorial S.L. lo orienta a quien estudia ese montaje concreto, distinto de la recepción y distribución general.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 100 páginas. Ese formato permite llevarlo a la práctica y consultarlo durante la formación, con una extensión manejable para una unidad formativa.",
+      "texto": "100 páginas en tapa blanda componen UF0424 Montaje de Instalaciones de Recepción y Distribución de Señales de Radiodifusión. Euroinnova Editorial lo publica en castellano con fecha 2026-09-18.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Forma serie con UF0423 Recepción y Distribución de Señales de Radiodifusión, de Euroinnova Editorial S.L., aunque aquel aborda recepción y distribución y este libro aborda el montaje de las instalaciones. También se acerca a UF0425 Mantenimiento y Reparación de Instalaciones de Antenas en Edificios, de Euroinnova Editorial S.L., que trata mantenimiento y reparación en lugar de montaje.",
+      "texto": "UF0423 Recepción y Distribución de Señales de Radiodifusión, de Euroinnova Editorial S.L., comparte señales de radiodifusión, pero no incluye montaje en el título. UF0425 Mantenimiento y Reparación de Instalaciones de Antenas en Edificios cambia el objeto a antenas en edificios y la tarea a mantenimiento y reparación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788411856935",
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1d642660639b7e8",
+  "fuente_hash": "3278885e100b31e7",
   "origen": "meta-web"
 }

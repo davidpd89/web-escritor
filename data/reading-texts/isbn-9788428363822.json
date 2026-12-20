@@ -1,34 +1,36 @@
 {
   "id": "isbn-9788428363822",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Sistema de Gestión Ambiental (SGA) es el centro del manual de Pedro Mas Alique, dentro de Seguridad y Medio Ambiente. Quien no necesite formación ambiental aplicada encontrará un contenido demasiado específico.",
+      "texto": "Pedro Mas Alique centra Puesta en marcha del Sistema de Gestión Ambiental (SGA) (Seguridad y Medio Ambiente) en implantar ese sistema, dentro de Seguridad y Medio Ambiente. Quien prepara esa puesta en marcha encuentra aquí el objeto concreto del manual, no una panorámica general del medio ambiente.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pedro Mas Alique explica la puesta en marcha del Sistema de Gestión Ambiental (SGA) en 264 páginas, solo en tapa blanda de Ediciones Paraninfo. Tenerlo en papel ayuda a seguir pasos, marcar apartados ya revisados y consultarlo en el puesto de estudio sin cambiar de ventana.",
+      "texto": "264 páginas en tapa blanda forman el volumen de Ediciones Paraninfo para Puesta en marcha del Sistema de Gestión Ambiental (SGA) (Seguridad y Medio Ambiente), de Pedro Mas Alique. Publicado el 2 de febrero de 2026 en castellano, se ofrece solo en esa encuadernación, sin alternativa en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "autores",
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Prevención de riesgos ambientales (Seguridad y Medio Ambiente), de Pedro Mas Alique, comparte autor y serie con este manual. Uno se ocupa de prevenir riesgos y el otro de poner en marcha el Sistema de Gestión Ambiental (SGA).",
+      "texto": "Prevención de riesgos ambientales (Seguridad y Medio Ambiente), también de Pedro Mas Alique, comparte serie y ámbito ambiental. La diferencia está en el foco: aquel título apunta a prevenir riesgos y este a poner en marcha el Sistema de Gestión Ambiental (SGA).",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788428371162"
@@ -37,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28a6f3b6a3265d1f",
+  "fuente_hash": "ca43e4fca51a38d3",
   "origen": "meta-web"
 }

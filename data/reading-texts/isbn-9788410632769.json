@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410632769",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Religión y espiritualidad que buscan encuentros bíblicos desde la lectio divina vinculados a la Doctrina Social de la Iglesia, en la propuesta de Equipo Bíblico Verbo. No encaja con quien busca novela o espiritualidad sin referencia bíblica y pastoral, ya que el título es ¿Qué tenemos que hacer?: Encuentros bíblicos desde la lectio divina sobre la Doctrina Social de la Iglesia (Animación Bíblica de la Pastoral).",
+      "texto": "Los encuentros bíblicos de Equipo Bíblico Verbo están orientados a lectores adultos interesados en la formación cristiana y la pastoral. ¿Qué tenemos que hacer?: Encuentros bíblicos desde la lectio divina sobre la Doctrina Social de la Iglesia (Animación Bíblica de la Pastoral) vincula el estudio religioso con la enseñanza social de la Iglesia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -12,18 +12,38 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 176 páginas funcionan como material de trabajo de Editorial Verbo Divino, fácil de subrayar y llevar a grupo. En Kindle permite consultar los encuentros en el móvil y localizar pasajes sin cargar el libro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La pregunta ¿Qué tenemos que hacer? sitúa la acción como cuestión central de la reflexión cristiana. El contenido se organiza alrededor de la relación entre los textos bíblicos y la doctrina social, con la lectio divina como procedimiento de lectura e interpretación. La referencia a Animación Bíblica de la Pastoral delimita el ámbito religioso de esta propuesta.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 176 páginas de ¿Qué tenemos que hacer?: Encuentros bíblicos desde la lectio divina sobre la Doctrina Social de la Iglesia (Animación Bíblica de la Pastoral) corresponden a la versión en tapa blanda de Editorial Verbo Divino. También existe una opción Kindle para acceder al contenido en formato digital. La edición impresa está identificada con el ISBN 9788410632769.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Buena Noticia de cada día 2027 - Letra grande: Edición España (365 días con la Biblia) comparte con ¿Qué tenemos que hacer?: Encuentros bíblicos desde la lectio divina sobre la Doctrina Social de la Iglesia (Animación Bíblica de la Pastoral) la autoría de Equipo Bíblico Verbo y el trabajo con textos bíblicos. La primera obra adopta una organización diaria, mientras que la segunda plantea encuentros centrados en la Doctrina Social de la Iglesia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410632509"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3c2fd3d508ef71b",
-  "origen": "meta-web"
+  "fuente_hash": "9394ddca48abad9b",
+  "origen": "copilot-web"
 }

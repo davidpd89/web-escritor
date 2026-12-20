@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los huevos fatales (Contemporánea | Narrativa), de Mijaíl Bulgákov, encaja con lectores adultos que disfrutan de los clásicos con ciencia ficción y humor. Sus 152 páginas permiten leerlo en pocas sesiones. Quien busque una novela larga y actual encontrará otro tipo de libro.",
+      "texto": "152 páginas en libro de bolsillo reúnen esta obra breve de Mijaíl Bulgákov. Quien quiere una primera toma de contacto corta con el autor, antes de su novela sobre Margarita, tiene aquí ese paso previo.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "edicion",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los huevos fatales (Contemporánea | Narrativa), de Mijaíl Bulgákov, solo está en tapa blanda según los formatos disponibles. Con 152 páginas, el libro de bolsillo de Penguin Bolsillo se lleva con facilidad. La edición en castellano permite leer este clásico en papel sin cargar peso.",
+      "texto": "152 páginas en libro de bolsillo, con fecha de 2026-04-30, forman la presentación de Penguin Bolsillo para Los huevos fatales (Contemporánea | Narrativa). Mijaíl Bulgákov consta aquí únicamente en tapa blanda, bajo el ISBN 9788466378185. No aparecen tapa dura, Kindle ni audiolibro como vías alternativas para esta obra breve.",
       "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "fecha_publicacion",
+        "editorial",
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El maestro y Margarita (nueva traducción) (Edición conmemorativa) (Contemporánea | Narrativa) comparte autor, Mijaíl Bulgákov, en edición conmemorativa. Los huevos fatales (Contemporánea | Narrativa), en cambio, se queda en 152 páginas de bolsillo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "edicion"
+      ],
+      "enlaces": [
+        "isbn-9788466387767"
       ]
     }
   ],

@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de El caos de sentir de Alec que buscan un poemario breve en castellano para ratos cortos. No encaja con quien espera novela o ensayo extenso, porque son 94 páginas de poesía.",
+      "texto": "El caos de sentir, firmado por Alec, se dirige a lectores de poesía de extensión breve que buscan un conjunto compacto de 94 páginas. Talón de Aquiles presenta la obra en castellano sin añadir notas de serie ni marco narrativo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El caos de sentir de Alec solo consta en Tapa blanda, con 94 páginas en edición de Talón de Aquiles en castellano, publicada el 2026-10-01. Ese volumen de 2026 cabe en bolsillo, aguanta subrayado y notas al margen y se presta sin depender de batería. Por su extensión breve, funciona para llevar, leer en trayectos y regalar sin pantalla.",
+      "texto": "Talón de Aquiles ofrece esta edición en rústica con 94 páginas y fecha de publicación del 2026-10-01, sin opción paralela de audiolibro o Kindle. Todo el cuerpo del libro se concentra en ese único soporte impreso.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo referente al alma, de Carla Laredo se sitúa en la misma órbita lírica que El caos de sentir dentro del catálogo. En cambio, Bitácora de un instante, de Miguel Ángel Guinea Cabrera sugiere un registro de anotación puntual frente a la unidad de 94 páginas de Alec.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388122132",
+        "isbn-9791387650452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4921a6862229e906",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

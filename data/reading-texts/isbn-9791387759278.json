@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el ensayo de temática científica y en el medio natural. Se aparta de las preferencias de quienes buscan una novela de ficción o una historia centrada en relaciones entre personajes.",
+      "texto": "Un arroyo con vocación de rio, de Concha Lopez Llamas, se clasifica como ensayo vinculado a la ciencia. Su imagen central es ese arroyo que aspira a río, anunciada ya en el título.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene un volumen de 124 páginas que puede transportarse durante los desplazamientos cotidianos. Su extensión permite distribuir la lectura en sesiones breves y reservar espacio para anotaciones personales.",
+      "texto": "Tundra lo publica en tapa blanda con 124 páginas. No consta versión en Kindle ni en audiolibro.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa en llamas: Tensiones de la política climática: 566 (Antrazyt), de Pablo Castaño, aborda tensiones de política climática. Concha Lopez Llamas parte de un arroyo con vocación de rio, una escala fluvial distinta de ese marco climático.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387991586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4fd3a428a7a8d906",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

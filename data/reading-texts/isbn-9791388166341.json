@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libro de los juegos de ajedrez, dados e Tablas, de Alfonso X, de Sonja Musser Golladay, José Sánchez Compañy, encaja con quien disfruta de historia y ocio y aficiones y quiere acercarse a los juegos medievales. No encaja con quien busque una novela ligera actual, porque es una edición en tapa dura de 356 páginas sobre un texto de Alfonso X.",
+      "texto": "El ajedrez, los dados y las tablas constituyen el contenido identificado en Libro de los juegos de ajedrez, dados e Tablas, de Alfonso X. Sonja Musser Golladay y José Sánchez Compañy presentan una obra vinculada a la historia de estas prácticas lúdicas y a la figura de Alfonso X. El interés principal reside en la relación entre los juegos y su contexto histórico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Libro de los juegos de ajedrez, dados e Tablas, de Alfonso X, de Sonja Musser Golladay, José Sánchez Compañy, está en Tapa dura, con 356 páginas, edición de Aache,editorial. La tapa dura protege mejor un volumen de consulta que se abre sobre la mesa para ver tableros. Para regalo o para tenerlo junto al tablero, la encuadernación dura resiste mejor el uso repetido.",
+      "texto": "Las 356 páginas de Libro de los juegos de ajedrez, dados e Tablas, de Alfonso X se publican en tapa dura. Aache,editorial firma esta edición en castellano de Sonja Musser Golladay y José Sánchez Compañy, fechada el 18 de noviembre de 2026. El volumen reúne bajo esa encuadernación el contenido dedicado a los juegos históricos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia de los juegos de rol en España comparte con Libro de los juegos de ajedrez, dados e Tablas, de Alfonso X el estudio histórico de actividades lúdicas. Millán Mozota Holgueras se centra en los juegos de rol dentro de España, mientras la obra de Sonja Musser Golladay y José Sánchez Compañy se vincula a Alfonso X y a tres modalidades concretas: ajedrez, dados y tablas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399068948"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "66984fac2aed0d2d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

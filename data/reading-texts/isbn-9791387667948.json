@@ -1,26 +1,47 @@
 {
   "id": "isbn-9791387667948",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el ocultismo, las creencias ancestrales y las distintas manifestaciones de la espiritualidad. Se aleja de quienes buscan una novela de terror sobrenatural o una lectura centrada exclusivamente en una religión.",
+      "texto": "Acheron Delacroix recorre tradiciones ocultas de África, América, Europa, Asia y Oceanía. Ancestros, espíritus, cultos, símbolos y ceremonias son sus materiales principales. El interés está en rituales transmitidos en voz baja y en saberes que permanecen en los márgenes.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ritos guardados en voz baja y creencias de África, América, Europa, Asia y Oceanía forman el recorrido. Ancestros, espíritus y ceremonias se presentan desde el límite entre lo visible y lo que permanece oculto.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y marcar pasajes de sus 208 páginas en un volumen físico de extensión moderada. La edición Kindle facilita la lectura desde dispositivos electrónicos y la consulta de términos mediante el buscador.",
+      "texto": "Luciérnaga CAS lo edita en tapa blanda de 208 páginas y también en Kindle. Cultos y sombras: Un viaje por las tradiciones ocultas del mundo (LIBROS DE CABECERA) no lista audiolibro.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los símbolos (ESTUDIOS Y DOCUMENTOS) se pregunta si una imagen solo debe gustar o también comunicar una idea. Cultos y sombras: Un viaje por las tradiciones ocultas del mundo (LIBROS DE CABECERA) amplía ese interés por símbolos a cultos y ceremonias de cinco continentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411724548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "250e53bc349542a1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7ca472cfd81fe26c",
+  "origen": "meta-web"
 }

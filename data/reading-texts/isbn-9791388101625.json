@@ -4,34 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Pelo negro mojado (Novela gráfica) de Mimika Ito y lee terror en cómic y novela gráfica en formato corto. No encaja si evita relatos de terror gráfico y prefiere novela juvenil amable.",
+      "texto": "Mimika Ito firma Pelo negro mojado (Novela gráfica) dentro del terror dibujado. Quien busca relatos gráficos de terror encuentra aquí una novela gráfica de 192 páginas, no una novela en prosa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 192 páginas en edición de Planeta Cómic. La tapa dura de 192 páginas sostiene bien la ilustración y funciona como volumen de relatos para relectura.",
+      "texto": "Planeta Cómic publica Pelo negro mojado (Novela gráfica) solo en tapa dura. La edición en castellano suma 192 páginas con esa encuadernación rígida.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se alinea con Fragmentos del mal (Novela gráfica) de Junji Ito y Carne desgarrada de Taro Bonten por temática de terror en novela gráfica, con historias breves e imágenes inquietantes. Frente a Cthulhu 34 de Varios autores, que recopila varios autores en torno a un mito, aquí hay una sola autora, Mimika Ito.",
+      "texto": "Fragmentos del mal (Novela gráfica), de Junji Ito, comparte novela gráfica y apellido Ito con Mimika Ito, aunque son autores distintos. Donde nacen las pesadillas, de Adam Ellis, se acerca por las pesadillas de su título frente al pelo negro mojado.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387995416",
-        "isbn-9791387995454",
-        "isbn-9791388101120"
+        "isbn-9791388101120",
+        "isbn-9791388034534"
       ]
     }
   ],

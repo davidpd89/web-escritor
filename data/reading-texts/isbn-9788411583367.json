@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Meec!, de Georgette, es un libro de tela infantil de solo 6 páginas, pensado para manipularlo, abrirlo y cerrarlo sin seguir una historia larga. Sirve para primeros contactos con un libro, cuando importa tocar y mirar más que escuchar un cuento completo. Quien busque texto para leer en voz alta, capítulos o una novela juvenil necesita otro tipo de edición.",
+      "texto": "6 páginas de tela definen ¡Meec!, de Georgette, en Combel Editorial. La editorial lo incluye en infantil y su extensión mínima lo separa de un cuento ilustrado al uso, con historia desarrollada en decenas de páginas. La fecha editorial es el 2 de febrero de 2026, en castellano.",
       "evidencias": [
+        "numero_paginas",
+        "edicion",
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Combel Editorial publica ¡Meec! como libro de tela de 6 páginas, en castellano. La tela resiste tirones, babas y caídas mejor que el papel, y permite limpiarlo tras usarlo en el suelo o en el cochecito. Esa es la presentación disponible, con fecha del 2 de febrero de 2026, frente a un álbum de papel para mirar con más cuidado.",
+      "texto": "Combel Editorial describe ¡Meec! como libro de tela, mientras los formatos disponibles lo registran como tapa dura. En ambos datos coinciden las 6 páginas y la edición en castellano de Georgette. Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
         "editorial",
         "titulo",
-        "sinopsis_editorial",
+        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diez ardillitas anuncia desde el título diez ardillitas, con número y animales explícitos para contar o seguir. ¡Meec!, de Georgette, se presenta en cambio como libro de tela infantil de 6 páginas y una sola exclamación como título. La diferencia práctica está entre un título animal numerado y un objeto de tela brevísimo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "edicion",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788411583534"
       ]
     }
   ],

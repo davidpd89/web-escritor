@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y en el análisis cultural que plantea Cristina Moreiras Menor en 284 páginas. No encaja con quien busca ficción narrativa o una guía práctica breve.",
+      "texto": "Cristina Moreiras Menor firma Cultura herida, un volumen de 284 páginas en castellano editado por Editorial Comares. La ficha registra su publicación el 2026-10-01. Resulta acorde con quienes buscan un estudio de largo aliento en torno a este título.",
       "evidencias": [
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cultura herida, de Cristina Moreiras Menor, está en tapa blanda con 284 páginas, un tamaño que permite leerlo en sesiones de estudio y anotar al margen. La edición de Editorial Comares resulta práctica para transportarlo entre casa y biblioteca sin el peso de una tapa dura. Si la lectura va a ser de consulta repetida, conviene proteger las esquinas porque la cubierta flexible se marca antes.",
+      "texto": "Disponible en Tapa blanda a través de Comares, con 284 páginas y edición en castellano. Identificada con el ISBN 9791370331726, no presenta alternativas de tapa dura ni formato digital en el catálogo. La consulta del texto pasa por esta encuadernación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guarda relación con El metal y su ciclo productivo, de Maria Isabel Molina Campuzano, por compartir sello en el catálogo y un tratamiento especializado. Difiere de ese estudio técnico-histórico y de El Archivo de la Catedral de Badajoz: Clasificación y descripción del fondo capitular (Ciencias y técnicas de la cultura), de Jesús Blázquez Ruiz, Agustín Vivas Moreno y Guadalupe Pérez Ortiz, al no centrarse en catalogación archivística.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410263505",
+        "isbn-9791370331757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "340aecbcf7570c2f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

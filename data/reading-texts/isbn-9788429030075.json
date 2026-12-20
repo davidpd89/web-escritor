@@ -1,28 +1,40 @@
 {
   "id": "isbn-9788429030075",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que necesitan entender cómo se reparten competencias entre federaciones deportivas y ligas profesionales en el ámbito público y privado. Su enfoque es jurídico y especializado, por lo que no encaja con quien busque una crónica deportiva o una lectura divulgativa general.",
+      "texto": "Federaciones deportivas y ligas profesionales son el objeto jurídico que estudia Javier Rodríguez Ten. Su régimen público y privado centra el análisis, dentro de la colección Scientia iuridica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, un formato manejable para consultar sus 238 páginas durante el estudio o el trabajo. Esa extensión permite llevarlo en la mochila y subrayar o marcar los apartados de régimen jurídico que interesen.",
+      "texto": "Editorial Reus publica las 238 páginas únicamente en tapa blanda. Esa es la única presentación disponible para consultar el estudio de Javier Rodríguez Ten.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El régimen jurídico de las obras fuera del circuito comercial: 126 (Propiedad Intelectual) también examina un régimen jurídico concreto, aunque centrado en obras fuera del circuito comercial. Cuestiones actuales del Derecho espacial (Monografías) traslada ese enfoque jurídico al ámbito espacial, lejos de federaciones deportivas y ligas profesionales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788429030457",
+        "isbn-9788410859487"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4628863dc3fc9a5a",
+  "fuente_hash": "e69fda85c52c91b0",
   "origen": "meta-web"
 }

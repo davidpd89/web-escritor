@@ -1,41 +1,48 @@
 {
   "id": "isbn-9791388079658",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucía Madrid y Aníbal Bueno cuentan la parte íntima de una vuelta al mundo en pareja durante 39 meses. Quien busque solo datos prácticos de destinos o una lectura breve, frente a 370 páginas, encontrará otro enfoque.",
+      "texto": "39 meses dura la vuelta al mundo en pareja que Lucía Madrid y Aníbal Bueno cuentan desde su parte íntima en 39 meses. La parte íntima de una vuelta al mundo en pareja. Exlibric lo sitúa en Viajes, con 370 páginas publicadas el 2026-02-11.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "370 páginas en tapa blanda de Exlibric pesan menos al llevar 39 meses. La parte íntima de una vuelta al mundo en pareja fuera de casa. El papel permite seguir el recorrido por etapas y marcar lugares o momentos. No hay formato digital ni audio disponibles.",
+      "texto": "370 páginas en tapa blanda de Exlibric, ISBN 9791388079658, recogen los 39 meses de Lucía Madrid y Aníbal Bueno. La edición en castellano del 2026-02-11 no anuncia Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "titulo"
+        "isbn13",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Last tribes of Angola, de Joan Riera, Aníbal Bueno, comparte a Aníbal Bueno con 39 meses. La parte íntima de una vuelta al mundo en pareja. Se diferencia porque aquel título se centra en Angola, mientras este anuncia una vuelta al mundo en pareja.",
+      "texto": "La Vuelta al Mundo a 50 km/h: Tomo 1: De Europa al la Fin del Mundo, de Estelle Ohanian, también narra una vuelta al mundo y se anuncia como Tomo 1. 39 meses. La parte íntima de una vuelta al mundo en pareja se centra en la parte íntima de Lucía Madrid y Aníbal Bueno.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9791388445750"
+        "isbn-9791098352669"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96b5d6730260d4ed",
+  "fuente_hash": "11834da351493931",
   "origen": "meta-web"
 }

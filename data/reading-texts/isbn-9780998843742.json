@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De la mala memoria y el verano encaja con lectores de poesía interesados en motivos literarios como los recuerdos y el verano, presentes en su título. Sus 98 páginas permiten una lectura pausada, distinta de la experiencia que busca quien prefiere novelas extensas con una trama continua.",
+      "texto": "La memoria y el verano son los motivos que articulan De la mala memoria y el verano, de Nelson Simon. Su clasificación como poesía, con una vinculación editorial a los relatos, la sitúa entre las lecturas para adultos interesados en la expresión literaria de los recuerdos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite conservar las 98 páginas en papel, señalar fragmentos y volver a ellos durante la relectura. Kindle facilita alternar sesiones breves de lectura poética desde el móvil o un lector electrónico sin transportar el ejemplar físico.",
+      "texto": "De la mala memoria y el verano se ofrece en tapa blanda y Kindle. La edición impresa de Editorial Dos Orillas tiene 98 páginas en castellano y lleva el ISBN 9780998843742; Kindle constituye la alternativa electrónica de la obra de Nelson Simon.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "«La sangre dulce» y otros poemas: I premio de poesía sobre patrimonio azucarero «Memoria de la caña» comparte con De la mala memoria y el verano el interés poético por la memoria. Gerardo Martín Rodríguez vincula sus poemas al patrimonio azucarero y a la caña, mientras Nelson Simon relaciona el recuerdo con el verano desde una obra clasificada como poesía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399305326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0759ac089da55970",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

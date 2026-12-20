@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano Una noche de 1947 (Narrativa) de Ángeles González-Sinde dentro de narrativa contemporánea. No encaja con quien quiere ensayo histórico extenso o con quien evita las novelas de 280 páginas centradas en familia y crianza e historia reciente.",
+      "texto": "Una noche de 1947 (Narrativa), de Ángeles González-Sinde, sitúa su referencia temporal en 1947. La obra pertenece a la narrativa contemporánea y su clasificación editorial también la relaciona con la historia y los asuntos familiares. Interesa a lectores que buscan ficción vinculada a un momento concreto del pasado.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda de Lumen, con 280 páginas, un formato manejable para llevar y leer seguido. Al ser el único disponible, la elección no es entre soportes sino decidir si ese tamaño de libro encaja con el uso diario.",
+      "texto": "Una noche de 1947 (Narrativa) tiene 280 páginas en tapa blanda. Lumen publica esta edición en castellano, firmada por Ángeles González-Sinde. El volumen impreso corresponde a la obra cuyo título sitúa la referencia temporal en 1947.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La resta / The Remainder (Narrativa), de Alia Trabucco Zerán, comparte con Una noche de 1947 (Narrativa) su pertenencia a la ficción narrativa. La diferencia identificable está en el marco anunciado: Ángeles González-Sinde sitúa una noche concreta en 1947 y su obra se vincula editorialmente con la historia, mientras que Alia Trabucco Zerán presenta un título bilingüe centrado en la idea de resta o remanente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426426154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "446fd00023e15406",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

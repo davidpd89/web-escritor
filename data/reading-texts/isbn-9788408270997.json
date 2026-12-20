@@ -4,18 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes atraídos por una aventura dentro de la inteligencia artificial. No encaja con quien busque una historia breve o realista sin componente fantástico.",
+      "texto": "Marta R. Costa-jussà y M.J. Bausá llevan a Mia al interior de la inteligencia artificial en El sueño de Mia, dentro de La isla del tiempo. Sus 352 páginas y su marco juvenil de aventuras definen esa lectura.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 352 páginas aguantan mejor el uso continuado y el préstamo. En Kindle se lee la novela completa en el móvil sin llevar un volumen grueso.",
+      "texto": "352 páginas en tapa dura tiene El sueño de Mia en Destino Infantil & Juvenil, fechado el 2023-05-31. También se recoge en Kindle, de modo que la alternativa es entre ese impreso de La isla del tiempo y la edición Kindle.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Criaturas imposibles: Gran fenómeno internacional: 1 (La isla del tiempo), de Katherine Rundell, comparte colección La isla del tiempo. El sueño de Mia se distingue por situar la aventura en el interior de la inteligencia artificial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408286974"
       ]
     }
   ],

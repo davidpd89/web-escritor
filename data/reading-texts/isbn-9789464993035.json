@@ -1,31 +1,44 @@
 {
   "id": "isbn-9789464993035",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un manual práctico de tarot vinculado a la estética del tatuaje vintage. El tarot de los tatuajes vintage.: MANUAL Y BARAJA DE 78 CARTAS (ESOTERISMO), de Alyssa Wilson, está incluido en Religión y espiritualidad y cuenta con 96 páginas; no encaja con quien evita los mazos y barajas como herramienta.",
+      "texto": "El tarot con estética de tatuajes vintage es el elemento distintivo de El tarot de los tatuajes vintage.: MANUAL Y BARAJA DE 78 CARTAS (ESOTERISMO). Alyssa Wilson combina en este título un manual con una baraja de 78 cartas. Su contenido se sitúa en el ámbito del esoterismo y la interpretación del tarot.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 96 páginas conservan mejor la baraja de 78 cartas y el manual para consulta repetida. Es el único formato listado, pensado para tener el mazo a mano en mesa.",
+      "texto": "El tarot de los tatuajes vintage.: MANUAL Y BARAJA DE 78 CARTAS (ESOTERISMO) se publica en tapa dura, con un manual de 96 páginas y una baraja de 78 cartas anunciada en el título. Librero IBP edita el conjunto en castellano, con fecha del 20 de septiembre de 2026 e ISBN 9789464993035.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alas y coronas + cartas: Tu Baraja de Tarot Romantasy Y Tu Libro Guía (Cartomancia y tarot), de Regina De Spada, comparte con El tarot de los tatuajes vintage.: MANUAL Y BARAJA DE 78 CARTAS (ESOTERISMO) la combinación de baraja y libro de acompañamiento. La propuesta de Regina De Spada se identifica con el romantasy, mientras que Alyssa Wilson utiliza la estética de los tatuajes vintage y anuncia expresamente una baraja de 78 cartas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411723893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef05d2a39cb345d4",
-  "origen": "meta-web"
+  "fuente_hash": "e430fd3391ca0b06",
+  "origen": "copilot-web"
 }

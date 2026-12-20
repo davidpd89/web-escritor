@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan del cómic de fantasía y misterio ligado a Persona 5. El título lo identifica como el vol.02, por lo que quien no conozca la serie puede perderse al empezar por aquí.",
+      "texto": "Destinado a lectores juveniles, Persona 5 - mementos mission. Vol.02 de Atlus Rokuro Saito continúa una serie de misterio y fantasía en formato de cómic. El título lo identifica como el n.º 02 dentro de esta rama derivada.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda (bunko) de Ediciones Babylon, en castellano, con 164 páginas. Es una lectura corta que se termina en una o dos sesiones y que no exige hueco extra en la estantería. Si coleccionas la serie, este formato mantiene el mismo tamaño y presentación que los demás tomos en bunko.",
+      "texto": "De 164 páginas en tapa blanda (bunko) y castellano, la edición de Ediciones Babylon para Persona 5 - mementos mission. Vol.02 (ISBN 9791387593414) figura en el catálogo con publicación editorial 2026-11-12. No hay alternativa en tapa dura, e-book ni audiolibro asociada a esta obra de Atlus Rokuro Saito.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el cruce entre intriga y cómic con Bungou stray dogs 10 (Nuevo pvp), de Kafka Asagiri, Sango Harukawa, si bien mantiene el vínculo directo con el universo de Persona 5. Frente a El pájaro y la serpiente (Las Tres Noches 3), de Borja González, se apoya en una entrega numerada de edición bunko.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467984675",
+        "isbn-9788419437150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8de5567d12e8c05",
-  "origen": "meta-web"
+  "fuente_hash": "d1b0a642a593b2a5",
+  "origen": "gemini-web"
 }

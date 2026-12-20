@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance en castellano de Katie Holt, con 448 páginas para una lectura continuada. Amor entre líneas (KING) se publica en tapa blanda por Newton Compton Editores, y la editorial la sitúa en novela histórica. Quien busca un romance contemporáneo sin marco histórico o una lectura breve quedará fuera de lo que propone.",
+      "texto": "Katie Holt publica Amor entre líneas en KING, dentro de Romance según la clasificación del catálogo. Newton Compton Editores le da 448 páginas, una extensión larga para desarrollar la historia. El título sitúa el amor entre líneas como imagen central.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma",
         "editorial",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 448 páginas que se prestan a la lectura continuada en casa. Esa edición de Newton Compton Editores es la opción para quien prefiere el libro en papel.",
+      "texto": "448 páginas en tapa blanda forman el ejemplar de Newton Compton Editores para Amor entre líneas. No aparecen Kindle ni audiolibro entre los formatos disponibles. Quien siga la colección KING en este título cuenta solo con el volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todos mis veranos contigo (ROMÁNTICA), de Tinx, comparte el terreno romántico. Amor entre líneas lo formula con la imagen de las líneas y la colección KING.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387575946"
       ]
     }
   ],

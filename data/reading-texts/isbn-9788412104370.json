@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que prefieren relatos y una extensión contenida de 192 páginas. Quien busque una novela única y muy larga encontrará una estructura distinta.",
+      "texto": "Ricardo Montesinos titula Sabio idiota una obra de ciencia ficción de 192 páginas. El contraste entre sabio e idiota marca el punto de entrada nominal para quien busca ese género en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la vía para leer Sabio idiota en papel, con 192 páginas de relatos de ciencia ficción que se pueden retomar por piezas sin cargar un tomo grueso. Ese peso contenido ayuda si se lee en trayectos o se alterna con otros libros. Para quien prefiere pantalla, esta edición queda pensada como ejemplar físico para guardar y prestar.",
+      "texto": "Insólita Editorial fecha Sabio idiota el 2021-05-17 en tapa blanda. Ricardo Montesinos ocupa 192 páginas en castellano dentro de ciencia ficción. Esa edición impresa concentra la propuesta en un volumen medio, sin el grosor de una saga extensa.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Adviento Fantástico, de Ana Saiz, David Fernández Vaamonde, por moverse en terreno fantástico. Se diferencia en la autoría y en el enfoque de relatos de ciencia ficción de Sabio idiota, de Ricardo Montesinos.",
+      "texto": "Estación Catorce: 25, de Albert Franquesa Valcárcel, sitúa su título en una estación numerada. Sabio idiota, de Ricardo Montesinos, pone en cambio el foco en esa pareja de términos opuestos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798298825436"
+        "isbn-9788412682052"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4d8e484cff4879d",
+  "fuente_hash": "41023931ca91aec3",
   "origen": "meta-web"
 }

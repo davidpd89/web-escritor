@@ -1,26 +1,45 @@
 {
   "id": "isbn-9788410451476",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos con gato que buscan en 128 páginas qué puede enseñarles su michi sobre la vida. No encaja con quien espere un manual veterinario o una novela con trama.",
+      "texto": "Vive Como Tu Gato, de Maite Martín, toma a tu michi como referencia para hablar de la vida, según su subtítulo. En 128 páginas de Amat Editorial, el gato doméstico es el punto de partida declarado.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, fácil de dejar a mano y hojear por partes. No consta formato digital, así que la lectura se hace con el ejemplar físico de Vive Como Tu Gato: Aprende lo que tu michi puede enseñarte de la vida.",
+      "texto": "Vive Como Tu Gato, de Maite Martín, tiene 128 páginas en tapa blanda en Amat Editorial, en castellano. Es el único formato registrado para el libro que toma a tu michi como referencia sobre la vida. No consta Kindle, tapa dura ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 historias de un Rayo centenario: 36 (Cien x 100) comparte a Maite Martín, pero cambia el gato por 100 historias de un Rayo centenario. Cambiar para Vivir, Colección Autoayuda se presenta desde la Colección Autoayuda sin el michi como referencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418735479",
+        "isbn-9788415122562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfbadd7e02d3e5a0",
+  "fuente_hash": "a9fb148b267e3d81",
   "origen": "meta-web"
 }

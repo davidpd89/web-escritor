@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren dedicar tiempo a Persia en una obra histórica de 544 páginas, firmada por Louis Dubeux. La extensión pide lectura pausada y gusto por seguir nombres y periodos, no una pasada rápida. Puede no encajar con quien busca una síntesis breve, una novela con trama o un texto pensado para público juvenil.",
+      "texto": "Persia es el territorio de Historia De La Persia..., de Louis Dubeux. Quien quiere una historia centrada en ese nombre, en un solo volumen de 544 páginas, tiene aquí su referencia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para Historia De La Persia..., de Louis Dubeux, en la edición de Legare Street Press en castellano. Sus 544 páginas en papel se manejan mejor en casa, apoyadas en una mesa, con espacio para marcar periodos y volver a nombres ya leídos. Para desplazamientos resulta pesado, así que conviene reservarlo a sesiones tranquilas de estudio.",
+      "texto": "544 páginas en tapa blanda reúne Historia De La Persia..., de Louis Dubeux, publicado por Legare Street Press el 2023-07-18. Está en castellano y es el único formato disponible, un solo volumen extenso dedicado a Persia.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Antiguedades Celticas De La Isla De Menorca Desde Los Tiempos Mas Remotos Hasta El Siglo Iv De La Era Cristiana, Persia marca un ámbito distinto de la Isla De Menorca. Además, aquel título fija un límite en el Siglo Iv y este no anuncia fechas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021286918"
       ]
     }
   ],

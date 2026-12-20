@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien planifica una segunda carrera y busca claves para construirla desde hoy, con interés por desarrollo personal y economía y empresa. No encaja con quien quiere una novela o un manual técnico de oficio concreto.",
+      "texto": "Plantea claves para construir una segunda carrera profesional a partir de un volumen de 400 páginas. Alfonso Jiménez firma esta obra editada por Almuzara en castellano, vinculada a economía, ensayo y ciencia.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle, con 400 páginas de Almuzara. La Tapa blanda facilita subrayar y repasar las claves; en Kindle se lleva en el móvil y permite buscar términos durante la jornada.",
+      "texto": "Almuzara ofrece esta edición en tapa blanda con 400 páginas en castellano, además de disponibilidad en Kindle. La versión impresa fija la extensión de 400 páginas y la digital aporta el acceso en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Qué harías si no tuvieras miedo: El valor de reinventarse para transformar el trabajo, la empresa y la economía, de Borja Vilaseca, se formula como preparación de una segunda carrera con 400 páginas en Almuzara. Respecto a Gerencia Emocional: 10 claves para conectar con empatía, gestionar el estrés y multiplicar tu liderazgo., de Antonio Rojas, el eje se sitúa en la transición laboral y no en el liderazgo de equipos.",
+      "evidencias": [
+        "afines_catalogo",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789907813098",
+        "isbn-9788415431282"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "39e7b5b22c4a4736",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carne de ángel: 16 (Midian) encaja con quien busca terror en formato de relatos, firmado por Laura Lee Bahr. Es una lectura de 206 páginas, pensada para lectores adultos; no es una opción para quien quiera fantasía ligera o aventuras sin sombra.",
+      "texto": "Carne de ángel: 16 (Midian) reúne terror y relatos de Laura Lee Bahr en 206 páginas. El título lo identifica como el n.º 16 de Midian, dato clave para quien siga esa colección de Orciny Press. Salió en 2022 en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Carne de ángel: 16 (Midian) solo está disponible en tapa blanda, publicada por Orciny Press. Sus 206 páginas se leen en una edición manejable, sin opción de Kindle ni de audiolibro.",
+      "texto": "Orciny Press edita Carne de ángel: 16 (Midian), de Laura Lee Bahr, en tapa blanda y en castellano. Son 206 páginas con fecha 2022-06-01. No se recoge Kindle ni audiolibro junto a esa tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fantasma: 1 (Midian), de Laura Lee Bahr, comparte Midian y autora, pero su título apunta a un fantasma y lleva el n.º 1. La vieja sangre: 17 (Tar) cambia Midian por Tar y la carne de ángel por la sangre.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412604276",
+        "isbn-9788412604221"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bb9cd15f87f9c6dd",
-  "origen": "perplexity-web"
+  "origen": "meta-web"
 }

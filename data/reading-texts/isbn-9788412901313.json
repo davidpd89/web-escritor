@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Blackberry winter: Mis años jóvenes: 5 (Meridianos) el relato de una vida contada por Margaret Mead desde el viaje y la memoria. No encaja con quien espera una guía práctica de viajes, porque la obra se encuadra en Biografías y memorias y en Viajes como testimonio personal.",
+      "texto": "Margaret Mead relata en Blackberry winter: Mis años jóvenes: 5 (Meridianos) su etapa de formación, con un enfoque que combina memoria personal y recorridos asociados a los viajes. Quienes buscan un testimonio biográfico vinculado a desplazamientos y observación de campo encuentran aquí una pieza numerada dentro de la colección Meridianos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 352 páginas en la edición de La Línea del Horizonte Ediciones. Ese volumen se lleva bien en mochila y se maneja para lectura continuada, y conserva el formato habitual de la colección Meridianos.",
+      "texto": "Con 352 páginas en castellano, la edición publicada por La Línea del Horizonte Ediciones llega en tapa blanda y fecha de 2026-10-21. Es la única opción recogida en el catálogo para este título, sin alternativa digital ni sonora.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cartas desde Estambul: 3 (Meridianos), de Lady Mary Wortley Montagu, comparte la numeración de colección Meridianos, aunque se apoya en la memoria retrospectiva de Margaret Mead en lugar del formato epistolar. Con Del nacimiento al mar: Diario de un caminante por el Guadalquivir (Otras narrativas), de Fernando Morales Astola, coincide en el cruce entre itinerario y relato, pero desplaza el foco desde la trayectoria vital hacia un recorrido fluvial concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399142549",
+        "isbn-9788410286658"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "68de833357ac7165",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

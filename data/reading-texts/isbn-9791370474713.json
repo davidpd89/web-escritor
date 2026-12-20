@@ -1,42 +1,46 @@
 {
   "id": "isbn-9791370474713",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de derecho interesados en los animales y en los fundamentos jurisdiccionales de su normativa. No encaja con quien busque un ensayo general sobre animales sin análisis jurídico, y suma 290 páginas.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Justicia animal o justicia humana para los animales. Fundamentos jurisdiccionales a partir del análisis de su normativa, de Ixusko Ordeñana Gezuraga, consta solo en tapa blanda. Sus 290 páginas se prestan a consulta, subrayado y vuelta a pasajes concretos en estudio o trabajo jurídico. Como lectura de trayecto resulta menos cómoda: es libro de mesa para quien necesita revisar la normativa, no para hojear de pie.",
+      "texto": "La normativa sobre los animales y sus fundamentos jurisdiccionales ocupan Justicia animal o justicia humana para los animales. Fundamentos jurisdiccionales a partir del análisis de su normativa. Ixusko Ordeñana Gezuraga lo plantea desde el derecho en Editorial Dykinson.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se acerca a Preguntas y respuestas sobre la Ley Orgánica del Poder Judicial, de Sonia Calaza López, Ixusko Ordeñana Gezuraga, también con Ixusko Ordeñana Gezuraga entre sus autores. Se diferencia porque Justicia animal o justicia humana para los animales. Fundamentos jurisdiccionales a partir del análisis de su normativa se centra en los animales.",
+      "modulo": "que_formato_elegir",
+      "texto": "290 páginas en tapa blanda desarrollan los fundamentos jurisdiccionales sobre la normativa de los animales. Editorial Dykinson publica en castellano a Ixusko Ordeñana Gezuraga el 2026-08-27. La ficha de formatos solo recoge esa encuadernación impresa.",
       "evidencias": [
-        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "autores"
+        "editorial",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Preguntas y respuestas sobre la Ley Orgánica del Poder Judicial comparte autoría de Ixusko Ordeñana Gezuraga, pero trata del Poder Judicial y no de los animales. La prueba en el proceso penal. Análisis jurídico-procesal: 60 (Ética, Justicia y Proceso) se centra en la prueba penal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788490908914"
+        "isbn-9788490908914",
+        "isbn-9791370474454"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c83b3709cd311ca",
+  "fuente_hash": "36d0e44c4e6ffd97",
   "origen": "meta-web"
 }

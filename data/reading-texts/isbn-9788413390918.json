@@ -1,33 +1,46 @@
 {
   "id": "isbn-9788413390918",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca religión y espiritualidad en un texto breve de 112 páginas de Adrien Candiard. El título anuncia un recorrido de Pablo a Filemón, así que no encaja con quien busca una introducción sin referencias bíblicas.",
+      "texto": "Adrien Candiard trata la libertad cristiana de Pablo a Filemón en La libertad cristiana. Es una lectura breve para adultos interesados en esa cuestión paulina concreta.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Ediciones Encuentro de 2022-01-14, con 112 páginas en castellano. Es un volumen breve de religión y espiritualidad de Adrien Candiard, fácil de llevar en papel y leer en ratos cortos. Quien prefiera Kindle o audiolibro no los tiene entre los formatos disponibles de esta ficha.",
+      "texto": "Encuentro publica La libertad cristiana en tapa blanda, con 112 páginas en castellano. La edición de Adrien Candiard es del 14 de enero de 2022 y lleva el ISBN 9788413390918. No figura Kindle, así que la opción es ese volumen impreso breve en rústica.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "autores"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esperanza para náufragos: Manual de usuarios para el siglo XXI comparte autor, pero plantea un manual para el siglo XXI frente a Pablo y Filemón. Fanatismo no figura entre sus afines, y Retiros en la ciudad: Saborear la palabra: 310 (Espiritualidad) suma a Anne Lécu y Hervé Ponsot junto a Adrien Candiard.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432169373",
+        "isbn-9788427723900"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d85c29827a8eb701",
+  "fuente_hash": "ef117d76fc2326c2",
   "origen": "meta-web"
 }

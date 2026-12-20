@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791387932763",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales sanitarios que tratan úlceras de pie diabético y quieren comparar la terapia de presión negativa con la cura húmeda convencional. No encaja con quien busque consejos generales de cuidado del pie sin contenido clínico.",
+      "texto": "La terapia de presión negativa frente a la cura húmeda convencional en úlceras de pie diabético centra este texto firmado por Óscar Armengol Sanz. Sus 64 páginas reúnen una revisión técnica pensada para quienes estudian o aplican protocolos de cicatrización clínica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato fácil de llevar para consultar sus 64 páginas entre consultas o clases. Su extensión breve lo orienta a una lectura de estudio concreta, no a un tratado amplio.",
+      "texto": "El único formato registrado es Tapa blanda, en una edición de Grupo Editor RCA SL de 64 páginas en castellano. Responde a la consulta sobre encuadernación con una tirada breve centrada en el seguimiento de la cicatrización.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Diagnóstico por Imagen Aplicado a la Fisioterapia: Fundamentos, Marco Legal y Razonamiento Clínico Interdisciplinar., de Eva Isabel Vanni Lorente, este título se ciñe a la comparación entre técnicas de cicatrización en lugar del razonamiento diagnóstico. Con El Papel de la Enfermería en el Manejo del Dolor en el Niño Hospitalizado: Estrategias y Enfoques Multidisciplinarios., de Cristina Casero Valero, comparte el enfoque sanitario aplicado, aunque cambia el perfil del paciente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387932824",
+        "isbn-9791387932787"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88a8e621a224d746",
-  "origen": "meta-web"
+  "fuente_hash": "df8aa79077d3fe2c",
+  "origen": "gemini-web"
 }

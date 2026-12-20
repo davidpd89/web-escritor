@@ -1,20 +1,23 @@
 {
   "id": "isbn-9788402432100",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con parejas adultas que quieren completar actividades juntas y registrar recuerdos compartidos. No encaja con quien busca una novela o una lectura para hacer en solitario, porque las preguntas y los desafíos están pensados para dos personas.",
+      "texto": "Madame G. Rouge plantea Nuestra historia de amor como diario de actividades para hacerse en pareja. Incluye cupones para sorpresas románticas, cuestionarios y espacios para pegar fotos.",
       "evidencias": [
+        "autores",
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa dura, un formato adecuado para escribir, pegar fotos y conservar las 192 páginas completadas. Para regalarlo o guardarlo como recuerdo de pareja, esa encuadernación protege mejor las páginas que se van rellenando.",
+      "texto": "Nuestra historia de amor, de Madame G. Rouge, se edita en Bruguera en tapa dura. Sus 192 páginas incluyen cupones para sorpresas románticas, cuestionarios y espacios para pegar fotos. Completar esas páginas en pareja define el uso de esta edición impresa.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
@@ -22,10 +25,11 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Familia, ¿contamos nuestra historia? (¿Me cuentas tu historia?) en que ambos se completan con recuerdos y pueden regalarse. Se diferencia en el destinatario: aquel se orienta a la familia y este se centra en la historia de una pareja.",
+      "texto": "Familia, ¿contamos nuestra historia? (¿Me cuentas tu historia?), de Elma van Vliet, también invita a contar una historia compartida. Nuestra historia de amor se centra en la pareja, con cupones y cuestionarios, frente al ámbito familiar del otro.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788401039836"
@@ -34,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35bf581001e03604",
+  "fuente_hash": "b503a41df6431604",
   "origen": "meta-web"
 }

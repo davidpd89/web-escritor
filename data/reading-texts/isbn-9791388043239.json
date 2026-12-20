@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en la maternidad que sugieren las palabras madre y cunas del título, en 140 páginas. Quien busque una novela sobre ese tema encontrará un libro de poemas de Raquel Romarís.",
+      "texto": "Raquel Romarís ordena su poesía alrededor de madre, lunas, cunas y latidos compartidos. Quien busca esos motivos reunidos en un mismo título tiene aquí 140 páginas de Talón de Aquiles. La fecha editorial es el 2025-10-20, la misma que la de Estaciones del vacío en su catálogo afín.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Madre de lunas y cunas: Latidos compartidos, de Raquel Romarís, se ofrece solo en tapa blanda. La edición de Talón de Aquiles tiene 140 páginas en castellano, un tamaño manejable para leer poemas sueltos, regalarlo o llevarlo en el bolso. Quien prefiera la pantalla no tiene una alternativa entre los formatos disponibles.",
+      "texto": "Talón de Aquiles publicó el 2025-10-20 Madre de lunas y cunas: Latidos compartidos en tapa blanda. Son 140 páginas en castellano de Raquel Romarís. Frente a Estaciones del vacío, también de Talón de Aquiles, este volumen se distingue por sus 140 páginas y por el subtítulo Latidos compartidos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "fecha_publicacion",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estaciones del vacío, de Arantxa Iturbe Artola, comparte editorial, Talón de Aquiles, pero su título apunta al vacío y las estaciones. Mi vida en una poesía, de Ana Isabel González Ramil, pone el acento en una vida contada en poesía.",
+      "evidencias": [
+        "afines_catalogo",
+        "editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388043710",
+        "isbn-9791388043543"
       ]
     }
   ],

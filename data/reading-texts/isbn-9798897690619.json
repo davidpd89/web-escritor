@@ -1,28 +1,44 @@
 {
   "id": "isbn-9798897690619",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en el discipulado y la práctica religiosa. El título lo identifica como el n.º 2, por lo que su planteamiento interesa especialmente a quienes buscan dar continuidad a su formación espiritual, antes que a quienes prefieren una lectura de ficción.",
+      "texto": "Discipulado en Acción, Libro 2, de Casa Nazarena de Publicaciones, se centra en el discipulado dentro del ámbito religioso. El título lo identifica como el n.º 2, un dato relevante para quienes siguen esta propuesta de formación espiritual y buscan distinguir sus entregas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 180 páginas en tapa blanda ofrecen un volumen manejable para la lectura personal y las sesiones de formación religiosa. El formato permite incorporar anotaciones manuscritas y consultar pasajes durante el estudio.",
+      "texto": "Las 180 páginas de Discipulado en Acción, Libro 2 se presentan en tapa blanda. Casa Nazarena de Publicaciones edita el volumen en castellano, identificado con el ISBN 9798897690619, que permite localizar esta entrega concreta y distinguirla de otros libros de discipulado.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias",
-        "titulo"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estas Cosas: Un Manual de Referencia para Discipulado, de W.K. Volkmer, comparte con Discipulado en Acción, Libro 2 el discipulado como asunto central. El primero se presenta expresamente como manual de referencia, mientras que la publicación de Casa Nazarena de Publicaciones se identifica como una entrega numerada de una propuesta centrada en el discipulado en acción.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781365637902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe356cbec565d4ed",
-  "origen": "chatgpt-web"
+  "fuente_hash": "73d2941201840e95",
+  "origen": "copilot-web"
 }

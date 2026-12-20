@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Siete principios, de Henry Nutt, encaja con quien busca un texto corto de desarrollo personal con foco en economía. No encaja con quien espera una novela o un ensayo académico extenso, porque consta de 98 páginas y la editorial lo incluye en autoayuda, economía, ensayo.",
+      "texto": "Siete principios condensa la propuesta de Henry Nutt en el propio título: siete ideas como estructura. Con 98 páginas, se lee como texto breve de desarrollo personal y empresa, no como tratado extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Siete principios, de Henry Nutt, con 98 páginas, se lee en una tarde y admite subrayado y notas al margen sin forzar el lomo. Al ser el único entre los formatos disponibles, resulta ligero para llevar en mochila y tener a mano en la mesa, con edición de Hgn3 Partners LLC en castellano para consulta rápida entre tareas.",
+      "texto": "98 páginas en tapa blanda forman el volumen de Henry Nutt publicado por Hgn3 Partners LLC el 1 de junio de 2023. Siete principios se ofrece en castellano en esa única encuadernación, sin alternativa en Kindle o audiolibro entre los formatos citados.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Control, de Freddy Vega, comparte la brevedad del título imperativo, pero no anuncia un número cerrado de principios como Henry Nutt. Hacia la Gerencia: Construyendo las Bases del Liderazgo acota su tema al liderazgo, mientras Siete principios deja el alcance en esos siete puntos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073872492",
+        "isbn-9788409911714"
       ]
     }
   ],

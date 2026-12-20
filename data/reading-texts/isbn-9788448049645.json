@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo sobre algoritmos, economía y política actual y quiere una lectura de divulgación sobre posthumanismo, como propone El posthumanismo: La conspiración de los algoritmos (Divulgación) de Daniel Estulin. No encaja con quien busca manual técnico o ficción distópica, porque el planteamiento es ensayístico y la editorial lo incluye en economía, ensayo, ciencia.",
+      "texto": "Algoritmos y posthumanismo definen El posthumanismo: La conspiración de los algoritmos (Divulgación), de Daniel Estulin. La lectura se mueve entre ensayo, filosofía, economía y empresa y política y actualidad.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Daniel Estulin publica El posthumanismo: La conspiración de los algoritmos (Divulgación) en tapa blanda de 368 páginas o en Kindle. Libros Cúpula fecha la edición en castellano el 2026-10-07, con ISBN 9788448049645, dentro de ensayo, filosofía, economía y empresa y política y actualidad. No hay tapa dura ni audiolibro entre los formatos disponibles. La elección es entre ese volumen impreso extenso y la versión Kindle del mismo título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, El posthumanismo: La conspiración de los algoritmos (Divulgación) de Daniel Estulin suma 368 páginas en la edición de Libros Cúpula en castellano para subrayar y volver a capítulos densos con calma. En Kindle se lleva entero en el móvil y facilita búsquedas de conceptos y subrayado para repaso. La versión en tapa blanda sirve mejor para mesa de trabajo, el digital para consulta rápida.",
+      "modulo": "lecturas_afines",
+      "texto": "Limitarianismo: Contra la riqueza extrema (Pensamiento) también plantea una tesis sobre poder y riqueza, firmada por Ingrid Robeyns. Daniel Estulin desplaza el foco hacia el posthumanismo y la conspiración de los algoritmos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "edicion",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430629411"
       ]
     }
   ],

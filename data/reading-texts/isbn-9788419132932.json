@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee poesía contemporánea de Jordi Doce y busca un libro de 184 páginas en tapa blanda de Fundación José Manuel Lara. No encaja con quien busca novela o ensayo narrativo, porque Dime el regreso (VANDALIA) está incluido en poesía.",
+      "texto": "Jordi Doce firma un poemario breve de 184 páginas publicado por Fundación José Manuel Lara en septiembre de 2026. Encaja con quienes siguen el catálogo VANDALIA y buscan versos en castellano sin trama narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 184 páginas se prestan a la lectura pausada y al subrayado de versos. En Kindle, permite llevar Dime el regreso (VANDALIA) completo y releer poemas concretos sin cargar el libro.",
+      "texto": "Tapa blanda y Kindle son las dos opciones registradas para Dime el regreso (VANDALIA). La edición impresa de Fundación José Manuel Lara reúne 184 páginas en castellano, mientras que la versión digital prescinde de la encuadernación física.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "formato_edicion"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Senderos entre los árboles, de Jordi Doce: Senderos entre los árboles, de Jordi Doce, comparte autoría pero cambia el título y el sello explícito del catálogo. Con De un adiós permanente (VANDALIA), de Jacobo Cortines: De un adiós permanente (VANDALIA), de Jacobo Cortines coincide en la marca VANDALIA, aunque responde a otra firma.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412486483",
+        "isbn-9788419132802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "eddea2662e243f40",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

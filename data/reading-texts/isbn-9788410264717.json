@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y humor que quieren empezar por el principio. El título lo identifica como Volumen 1, de Peter Bagge, así que sirve como inicio para quien no conoce la serie. No encaja con quien busque cómic infantil o una historia sin componente humorístico.",
+      "texto": "Las crónicas de Odio (Volumen 1), de Peter Bagge, pertenece al cómic de humor. El título lo identifica como el n.º 1 y presenta Odio como referencia central de la obra. Su formato de novela gráfica y su vinculación con el humor definen el tipo de lectura al que pertenece esta entrega.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones la Cúpula lo edita en tapa blanda, con 224 páginas en castellano. Ese formato permite leer el tomo en papel, hojearlo con comodidad y guardarlo con otros cómics. Su grosor da para varias sesiones sin llegar a un recopilatorio pesado.",
+      "texto": "Las crónicas de Odio (Volumen 1) reúne 224 páginas en tapa blanda. Ediciones la Cúpula, S.l. publica esta edición en castellano, identificada con el ISBN 9788410264717. El volumen de Peter Bagge corresponde a la entrega señalada como Volumen 1.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "edicion",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Peter Pank: Edición Integral. (VIBORA COMIX), de MAX, comparte con Las crónicas de Odio (Volumen 1), de Peter Bagge, su presentación como publicación gráfica. La diferencia está en la estructura editorial: Peter Pank se identifica como edición integral, mientras que Las crónicas de Odio anuncia un primer volumen y aparece clasificado dentro del humor. Esa distinción permite comparar una recopilación integral con una entrega numerada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410264809"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "70e1a835d36a9638",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

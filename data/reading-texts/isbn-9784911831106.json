@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en un gato rescatado, en una historia breve de 32 páginas de Hiroshi Rio. Quien busque una lectura larga encontrará un libro corto en Aquí todo está bien: La historia de Rio, el gato rescatado.",
+      "texto": "Hiroshi Rio centra este relato breve en Rio, el gato rescatado, con un desarrollo corto de 32 páginas pensado para primeros lectores o lectura compartida. La obra aparece en castellano el 18 de octubre de 2026 bajo Archi Hills Editorial, con un eje narrativo directo alrededor del rescate animal.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aquí todo está bien: La historia de Rio, el gato rescatado, de Hiroshi Rio, está en tapa blanda en la edición de Archi Hills Editorial en castellano. Con 32 páginas, se sostiene bien durante una lectura compartida y se termina en una sola sesión. Su brevedad lo hace práctico para llevarlo de visita o leerlo antes de dormir, aunque la tapa flexible pide cuidado con manos pequeñas.",
+      "texto": "Publicado por Archi Hills Editorial en tapa blanda, el ejemplar reúne 32 páginas en español sin alternativas digitales o en cartoné dentro del catálogo. Quien busque esta edición encontrará un volumen ligero y de lectura rápida, idéntico en encuadernación a su ficha base.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Anatol Lapifia Vol.1 ¡Allá Vamos!, de Anne Didier, Olivier Muller, que se apoya en una serie de aventuras numeradas, aquí el foco está en un rescate felino unitario. También se aparta de Aventuras de Blef. Un paquete misterioso: 2, de Eva Clemente, por centrarse en la historia de Rio, el gato rescatado en lugar de un enigma de entregas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412257168",
+        "isbn-9788412359787"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d0ca8d7a324b76c1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

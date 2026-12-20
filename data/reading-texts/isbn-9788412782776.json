@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela extensa, de 520 páginas. No encaja con quien prefiere lecturas breves o historias de género con una trama cerrada en pocas páginas.",
+      "texto": "Las pirañas pertenece a la narrativa contemporánea para adultos. Miguel Sánchez-Ostiz firma una obra de 520 páginas cuyo título utiliza la referencia a las pirañas como elemento identificador. Su extensión corresponde a una narración larga dentro de la ficción contemporánea.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las pirañas, de Miguel Sánchez-Ostiz, se ofrece en tapa blanda en la edición de Malas Tierras Editorial. Aunque la cubierta flexible aligera sus 520 páginas frente a una rígida, el grosor sigue haciendo más cómoda la lectura en casa o en mesa. Para llevarlo a diario ocupará bastante espacio en la mochila y convendrá proteger las esquinas.",
+      "texto": "Las pirañas se presenta en tapa blanda, con 520 páginas. Malas Tierras Editorial publicó esta edición de Miguel Sánchez-Ostiz en castellano en febrero de 2025, identificada mediante el ISBN 9788412782776.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El camino más largo permite comparar Las pirañas con otra obra narrativa cuyo título recurre a una imagen concreta. Emily Hall utiliza la idea de un camino y su extensión, mientras que Miguel Sánchez-Ostiz identifica su obra mediante las pirañas. La diferencia reconocible está en esas referencias: un recorrido en el primer título y unos animales en el segundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399035742"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f3905c430b6228db",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

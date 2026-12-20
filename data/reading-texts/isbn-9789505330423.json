@@ -1,46 +1,42 @@
 {
   "id": "isbn-9789505330423",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cortázar y lo fotolúdico definen esta propuesta de Varios autores en Asunto Impreso, incluida por la editorial en arte y diseño. Sus 64 páginas en castellano la hacen una pieza breve centrada en ese cruce entre nombre propio y juego fotográfico.",
+      "texto": "Cortázar fotolúdico pone a Cortázar en el centro desde Asunto Impreso, con Varios autores. La editorial lo incluye en arte y diseño, y el adjetivo fotolúdico marca el enfoque del título.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "64 páginas en tapa blanda forman Cortázar fotolúdico en Asunto Impreso, en castellano y con fecha 2026-12-07. Los formatos disponibles se limitan a esa tapa blanda, sin tapa dura, Kindle ni audiolibro.",
+      "texto": "64 páginas tiene Cortázar fotolúdico en tapa blanda de Asunto Impreso. Es el único formato registrado para este volumen breve.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
         "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mimos y meriendas. Cozy coloring (Varios) se orienta a colorear. Cortázar fotolúdico gira en torno a Cortázar y la fotografía lúdica, mientras All Black Cuaderno (LIBRETAS ARTÖSTICAS) se presenta como cuaderno.",
+      "texto": "Banksy: I want to be what you saw in me (MISCELANEAS) también gira en torno a una figura creativa, Banksy, en vez de Cortázar. Dialéctica de la estetización: Ensayos sobre la relación entre el arte y la vida (Biblioteca de Filosofía) plantea ensayos sobre arte y vida, mientras Cortázar fotolúdico se anuncia desde lo fotolúdico.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408306955",
-        "isbn-9789879871119"
+        "isbn-9789509509504",
+        "isbn-9788425454257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d26f80dc91be159",
+  "fuente_hash": "72bb18f40ec207f4",
   "origen": "meta-web"
 }

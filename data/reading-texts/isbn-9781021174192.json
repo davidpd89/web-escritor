@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obras De Rabindranath Tagore: Mashi, Y Otros Cuentos..., de Rabindranath Tagore, encaja con lectores que disfrutan de los cuentos breves y de la prosa de Tagore. Sus 208 páginas permiten leer un relato por sesión. No encaja con quien busca una novela larga o un único relato.",
+      "texto": "Mashi y otros cuentos de Rabindranath Tagore constituyen el contenido de Obras De Rabindranath Tagore: Mashi, Y Otros Cuentos... La obra reúne narraciones breves bajo un título colectivo, con Mashi destacado como uno de los cuentos incluidos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, así que no hay que comparar ediciones. Sus 208 páginas forman un volumen cómodo para leer en casa o llevar en la bolsa. La tapa blanda se presta a la lectura por relatos.",
+      "texto": "Obras De Rabindranath Tagore: Mashi, Y Otros Cuentos... reúne 208 páginas en la edición de tapa blanda de Legare Street Press. El volumen está publicado en castellano, lleva el ISBN 9781021174192 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos Para El Viaje..., de Federico Degetau Y González, comparte con Obras De Rabindranath Tagore: Mashi, Y Otros Cuentos... la presentación como conjunto de cuentos, aunque el primero los vincula al viaje y el segundo destaca Mashi. Gitánjali (ofrenda de poemas): 45 (Litteraria), de Rabindranath Tagore, permite comparar dos formas literarias del mismo autor: poemas en Gitánjali y cuentos en la recopilación encabezada por Mashi.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427152090",
+        "isbn-9781021296597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2d9a50a9575c56ea",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

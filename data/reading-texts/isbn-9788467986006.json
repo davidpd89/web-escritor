@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un testimonio en cómic sobre cáncer de mama contado desde experiencia millenial. No encaja con quien busque un manual clínico o una biografía ajena al cómic. A los pechos me remito: Manual de supervivencia millenial para el cáncer de mama, de JESS y David Güell, combina biografía y novela gráfica en 104 páginas.",
+      "texto": "El cáncer de mama desde una perspectiva millennial es el asunto de A los pechos me remito: Manual de supervivencia millenial para el cáncer de mama, de JESS y David Güell. La obra se presenta como un cómic o novela gráfica y vincula su planteamiento con la experiencia de afrontar esta enfermedad.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, con 104 páginas de Norma Editorial en castellano, edición de 2026-10-23. A los pechos me remito: Manual de supervivencia millenial para el cáncer de mama, de JESS y David Güell, se beneficia de la tapa rígida porque protege el dibujo y permite abrirlo plano para leer viñetas a doble página. Al tener 104 páginas, es un volumen breve que cabe en bolso y se consulta sin atril.",
+      "texto": "Norma Editorial publica A los pechos me remito: Manual de supervivencia millenial para el cáncer de mama en tapa dura, con 104 páginas en castellano. La edición de JESS y David Güell, fechada el 23 de octubre de 2026, corresponde a un volumen de cómic y novela gráfica.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion",
         "idioma",
         "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ala rota. Edición bolsillo: 1, de Antonio Altarriba y KIM, permite comparar dos obras vinculadas al relato de experiencias humanas mediante el cómic. La diferencia temática está en que A los pechos me remito: Manual de supervivencia millenial para el cáncer de mama, de JESS y David Güell, identifica expresamente el cáncer de mama como asunto central, mientras que El ala rota. Edición bolsillo: 1 se presenta como una edición de bolsillo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467985047"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3b73e3f42eac69f5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

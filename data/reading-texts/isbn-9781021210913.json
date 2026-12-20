@@ -1,28 +1,40 @@
 {
   "id": "isbn-9781021210913",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Código Penal Del Estado De México..., de Mexico (Mexico State), encaja con quien estudia o aplica la legislación penal de ese estado y necesita el texto reunido en un solo volumen. Sus 474 páginas indican una obra de consulta amplia, pensada para ir a un artículo concreto. No encaja con quien busque una introducción breve o una lectura de ocio.",
+      "texto": "Código Penal Del Estado De México... anuncia sin rodeos su contenido penal y su ámbito territorial. Con 474 páginas, responde a quien consulta ese código en una edición extensa en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para tener el código en la mesa de trabajo y marcar los preceptos usados. Con 474 páginas, se lleva bien en la mochila o el maletín sin ser un volumen de consulta permanente en estantería. Sirve para la revisión continuada del texto durante el estudio o el ejercicio profesional.",
+      "texto": "Código Penal Del Estado De México... se presenta en 474 páginas en tapa blanda, en castellano, dentro de la edición de Legare Street Press de 2023-07-18. No aparece otro formato, de modo que quien lo necesite debe contar con ese volumen penal completo en impreso.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Constitución Federal De Los Estados Unidos Mexicanos: Con Todas Sus Adiciones, Reformas Y Leyes Organicas comparte el terreno normativo mexicano. La diferencia es de materia y escala: constitución federal con reformas frente a código penal del Estado De México.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021237835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e79f8c830d619e9",
+  "fuente_hash": "c715d6d2775e8df9",
   "origen": "meta-web"
 }

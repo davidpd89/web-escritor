@@ -1,28 +1,49 @@
 {
   "id": "isbn-9788419672797",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Discursos del papa León XIV: Visita a España (6-12 de junio de 2026): 29 (Fuera de colección) está orientado a lectores interesados en religión y espiritualidad que quieran consultar los textos de esa visita en castellano. No encaja con quien busque ficción narrativa o un manual práctico alejado de la actualidad religiosa.",
+      "texto": "María Teresa Cid Vázquez firma un volumen de discursos del papa León XIV durante su visita a España. Quien busca esos textos reunidos por fechas, del 6-12 de junio de 2026, tiene aquí la recopilación.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "España, del 6-12 de junio de 2026, delimita los Discursos del papa León XIV reunidos por María Teresa Cid Vázquez. El volumen se presenta como número 29 de Fuera de colección. Su materia son intervenciones de esa visita, no una biografía del papa León XIV.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fundación Universitaria Española publica esta obra en tapa blanda. Sus 186 páginas en encuadernación flexible permiten manejar el volumen con comodidad para la lectura pausada, subrayar fragmentos de los discursos o guardarlo en estantería sin ocupar demasiado espacio.",
+      "texto": "186 páginas en tapa blanda componen la edición de Fundación Universitaria Española. María Teresa Cid Vázquez firma el volumen en castellano, como número 29 de Fuera de colección. La fecha editorial es 2026-10-29.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección) se centra en una figura y las periferias. Discursos del papa León XIV reúne en cambio intervenciones de una visita a España con fechas precisas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425439919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59e6ab46e5b084cf",
-  "origen": "gemini-web"
+  "fuente_hash": "fd2d76b315fd09ba",
+  "origen": "meta-web"
 }

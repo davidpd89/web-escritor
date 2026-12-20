@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en títulos que plantean una visión crítica del amor. Por su adscripción literaria, responde a una búsqueda distinta de la de quienes prefieren manuales sobre relaciones sentimentales.",
+      "texto": "Ricardo Aguirre Fernández elige un título sobre el amor formulado sin rodeos: El amor es una mierda. Tierra de Nadie Editores lo cataloga en narrativa contemporánea. Son 482 páginas en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 482 páginas en un volumen físico en castellano. Permite repartir la lectura en varias sesiones, utilizar un marcapáginas y conservar el ejemplar en una biblioteca personal.",
+      "texto": "482 páginas alcanza la salida en tapa blanda de Tierra de Nadie Editores. No hay Kindle registrado para El amor es una mierda. La referencia lleva ISBN 9791399237191 y fecha 2026-11-23.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cementerio de la tierra ajena, de Ricardo Pérez García, comparte el nombre Ricardo pero cambia el asunto del título al cementerio. La octava planta, de Ricardo Romero Piqueras, también lleva Ricardo y se centra en una planta, no en el amor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399181500",
+        "isbn-9788409932276"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5adadebda857ab47",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

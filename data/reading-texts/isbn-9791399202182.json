@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y narrativa contemporánea que prefieren una extensión contenida de 222 páginas. Quien busque fantasía, misterio o un libro infantil encontrará otro tipo de lectura.",
+      "texto": "María Ruiz titula El tiempo que nos une una novela situada entre narrativa contemporánea y novela histórica. Quien busca ficción donde el tiempo une a los personajes tiene aquí ese eje anunciado en el título.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El tiempo que nos une se lleva con facilidad en trayectos, con 222 páginas en un ejemplar flexible de María Ruiz. Sirve para leer en papel, prestar y retomar sin el peso de una cubierta rígida. Es el único formato disponible, sin edición digital para leer en el móvil.",
+      "texto": "El tiempo que nos une, de María Ruiz, lo publica Estrella del Norte Ediciones en tapa blanda con 222 páginas. No hay Kindle ni audiolibro entre los formatos disponibles para esta novela incluida en narrativa contemporánea y novela histórica. La lectura queda limitada a esa edición impresa en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Letras comparte la autoría de María Ruiz, así que sirve para seguir a la misma firma en otro título del catálogo. Se diferencia en el anuncio de cada título: El tiempo que nos une pone el acento en un vínculo que une, mientras Letras remite de forma directa a la escritura o a las palabras. Aquí además la lectura se concreta en 222 páginas en tapa blanda.",
+      "texto": "Letras, de María Ruiz, comparte autora pero se presenta como poesía frente a esta novela. Cada seis meses, de Clara Duarte, también sugiere en su título una relación marcada por el paso del tiempo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388122033"
+        "isbn-9791388122033",
+        "isbn-9788419478597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c01777d06a6f209",
+  "fuente_hash": "9e390a7ad12f4ebd",
   "origen": "meta-web"
 }

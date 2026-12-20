@@ -4,33 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aby encaja con lectores adultos interesados en la historia del arte, los procesos mentales y las formas experimentales de narrar una vida. Se aleja de las preferencias de quienes buscan una biografía convencional o una novela de desarrollo estrictamente cronológico, debido a su estructura de montaje y sus asociaciones de imágenes e ideas.",
+      "texto": "Aby Warburg, historiador del arte nacido en Hamburgo, centra la novela de Marie de Quatrebarbes. Biblioteca, Instituto Warburg en Londres y locura tras la Gran Guerra forman su arco.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Marie de Quatrebarbes plantea una novela de inspiración biográfica cuya composición reproduce el principio asociativo del Atlas Mnemosyne. La narración incorpora material procedente del historial clínico de Aby Warburg y relaciona su experiencia psiquiátrica con el coleccionismo, el pensamiento artístico y las transformaciones científicas de su época.",
+      "texto": "Marie de Quatrebarbes monta Aby con piezas breves y saltos entre imágenes e ideas. La estancia clínica de Warburg, documentada por Ludwig Binswanger, ocupa el tramo de la locura y su curación.",
       "evidencias": [
         "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 160 páginas y permite volver físicamente sobre los fragmentos de una narración construida mediante montaje. Kindle ofrece herramientas de subrayado y búsqueda que facilitan recuperar conceptos, nombres y referencias durante la relectura.",
+      "texto": "Editorial Periférica publica 160 páginas en tapa blanda para Aby, de Marie de Quatrebarbes. También consta Kindle entre los formatos disponibles para la historia de Aby Warburg. Hamburgo, Londres y el Instituto Warburg aparecen en ese recorrido.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los restos de la espesura recorre más de un siglo de una familia centrándose en Rodrigo Yáñez, frente a la vida de Aby Warburg. Después de treinta inviernos (Novela) sigue a Fidel Herguido treinta años después de abandonar su pueblo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388008085",
+        "isbn-9791388155512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bbc3587813bec67e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

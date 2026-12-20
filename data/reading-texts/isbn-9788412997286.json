@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El segador de almas: Los crímenes del agua II encaja con quien sigue el Misterio y thriller de Samuel Vernal y busca continuar la serie. No encaja con quien evita segundas partes, porque el título lo identifica como el n.º II de Los crímenes del agua.",
+      "texto": "El segador de almas: Los crímenes del agua II, de Samuel Vernal, pertenece a la narrativa de misterio y el título lo identifica como el n.º II de Los crímenes del agua. Se orienta a lectores adultos interesados en una serie de intriga criminal, con una extensión de 408 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El segador de almas: Los crímenes del agua II está en Tapa blanda y en Kindle, edición Tapa blanda · Uzanza Editorial en castellano. En Tapa blanda, sus 408 páginas ofrecen lectura seguida propia de saga y resisten relectura. En Kindle, permite llevar la segunda entrega sin peso, retomar la trama donde se dejó y guardar subrayados.",
+      "texto": "El segador de almas: Los crímenes del agua II se ofrece en tapa blanda y Kindle. La edición impresa de Uzanza Editorial tiene 408 páginas en castellano; Kindle constituye la alternativa digital para leer esta entrega de Samuel Vernal.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "edicion",
         "editorial",
+        "numero_paginas",
         "idioma",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El verdugo del agua: Los crímenes del agua I, de Samuel Vernal, pertenece a la misma serie que El segador de almas: Los crímenes del agua II y comparte su vinculación con la intriga criminal. Los títulos identifican respectivamente los números I y II, por lo que El verdugo del agua aparece antes en la numeración de Los crímenes del agua.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412997248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f2a2ae062fbc2ee0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

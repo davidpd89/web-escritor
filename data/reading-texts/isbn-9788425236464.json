@@ -1,35 +1,41 @@
 {
   "id": "isbn-9788425236464",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Taller De Dibujo. Gatos Domésticos Y No Tan Domésticos: Aprende a dibujar con formas simples 60 divertidos mininos y otros animales amigos: 3, de Heegyum Kim, encaja con quien quiere practicar dibujo con formas simples y 60 motivos felinos. No encaja con quien busca un tratado teórico de arte o una historia sobre gatos.",
+      "texto": "Sesenta mininos y otros animales amigos marcan el punto de partida de Heegyum Kim. El aprendizaje se apoya en formas simples, así que el recorrido va de trazos básicos a gatos domésticos y no tan domésticos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Gatos domésticos y no tan domésticos ocupan el centro, junto a otros animales amigos. El enfoque anunciado es construir cada figura con formas simples, en el volumen identificado en el título con el 3.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda y con 128 páginas, Taller De Dibujo. Gatos Domésticos Y No Tan Domésticos: Aprende a dibujar con formas simples 60 divertidos mininos y otros animales amigos: 3 se presta a tenerlo abierto sobre la mesa mientras se dibuja. Al estar solo en ese formato, no hay versión Kindle listada para consulta en el móvil.",
+      "texto": "128 páginas en tapa blanda reúnen los 60 divertidos mininos y otros animales amigos de Heegyum Kim. Editorial GG lo publica en castellano con fecha 2026-09-07, y el título lo identifica como el 3. Tapa blanda es el formato disponible para este taller de formas simples.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Taller de dibujo. Flores: Aprende a dibujar con formas simples 60 flores, animales y otros elementos, del mismo autor Heegyum Kim, cambia el repertorio de flores a mininos y otros animales amigos. Mantiene el método de formas simples y la adscripción a arte y diseño.",
+      "texto": "Taller de dibujo. Flores: Aprende a dibujar con formas simples 60 flores, animales y otros elementos comparte autora y método de formas simples. La diferencia está en el repertorio: allí mandan las flores y aquí los 60 mininos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788425236068"
@@ -38,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4919118249325b3",
+  "fuente_hash": "6409b78bf943534e",
   "origen": "meta-web"
 }

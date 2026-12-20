@@ -4,31 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entra para quien sigue misterio y thriller en castellano y busca una lectura de 308 páginas en tapa blanda. No encaja con quien evita ese género o necesita otro idioma, porque la edición es de Ediciones Sumario en castellano.",
+      "texto": "Cillas Abadía Escario sitúa Veredicto Anticipado en el terreno de Misterio y thriller con una extensión de 308 páginas. Publicado en castellano el 2026-11-18 por Ediciones Sumario, encaja con lectores atraídos por tramas de intriga.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 308 páginas en castellano publicadas por Ediciones Sumario. Ese volumen de 308 páginas se lleva bien en mochila, admite subrayado y funciona como regalo sin necesidad de funda. Al no depender de batería, permite avanzar de forma continua en un misterio de extensión media.",
+      "texto": "La edición impresa de Veredicto Anticipado, registrada como Tapa blanda · Ediciones Sumario, concentra sus 308 páginas en castellano bajo el sello de Ediciones Sumario. En el catálogo aparece vinculada al ISBN 9788409911455 y a la fecha de publicación 2026-11-18, con Tapa blanda como única presentación listada por el editor.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "edicion",
         "numero_paginas",
         "idioma",
         "editorial",
-        "edicion",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con Agua pasada: En Beresteira, nadie muere por azar, de Rodrigo Carretero, Veredicto Anticipado se mueve en el mismo eje de misterio. Frente a A ciegas: 51 (Noches Negras), de Josh Malerman, no se integra en la colección Noches Negras.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387690458",
+        "isbn-9791387664978"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3744ef56bd751709",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

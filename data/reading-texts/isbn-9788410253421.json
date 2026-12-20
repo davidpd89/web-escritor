@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción y relatos que aceptan un volumen de 540 páginas de Carlos Añó. Quien busque una novela corta o no ficción encontrará otra extensión y otro género.",
+      "texto": "¿De quién es esta especie? plantea desde su título una pregunta sobre la pertenencia de una especie dentro de una obra de ciencia ficción. Carlos Añó sitúa esa cuestión como referencia central de una narración de 540 páginas. Su planteamiento corresponde a lectores adultos interesados en la ficción especulativa relacionada con las especies y su identidad.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿De quién es esta especie? solo está en tapa blanda, publicado por Editorial Adarve con 540 páginas. Al reunir ciencia ficción y relatos en un volumen largo, el papel sirve para leer por piezas y marcar cuáles se quieren retomar, pero resulta voluminoso para llevarlo a diario. No consta Kindle para repartir esas 540 páginas entre móvil y lector electrónico.",
+      "texto": "¿De quién es esta especie? tiene 540 páginas en tapa blanda. Editorial Adarve publicó esta edición de Carlos Añó en castellano en enero de 2025, identificada con el ISBN 9788410253421.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "categorias"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2.350, ¡El año del contacto! comparte con ¿De quién es esta especie? el interés por cuestiones que remiten al encuentro y la relación entre formas de vida dentro de la ciencia ficción. Carlos García Barbé sitúa su propuesta en un año concreto y anuncia un contacto, mientras que Carlos Añó formula una pregunta sobre la pertenencia de una especie. La diferencia está en el acontecimiento anunciado frente al interrogante central.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560809582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5648290de5e0b7fe",
-  "origen": "meta-web"
+  "fuente_hash": "641d4299748b6333",
+  "origen": "copilot-web"
 }

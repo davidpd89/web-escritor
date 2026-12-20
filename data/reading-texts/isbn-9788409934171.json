@@ -1,32 +1,43 @@
 {
   "id": "isbn-9788409934171",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ERGOCRACIA: La evolución natural de la democracia de JC Pascual encaja con quien sigue temas de poder y política y economía y empresa. Su edición de 246 páginas en tapa blanda de Juan Carlos Pascual Medina no encaja con quien busca ficción o cómic.",
+      "texto": "JC Pascual plantea en ERGOCRACIA: La evolución natural de la democracia una revisión del sistema democrático desde su propio subtítulo. El libro se sitúa en poder y política y en economía y empresa, con 246 páginas para desarrollar esa propuesta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, ERGOCRACIA: La evolución natural de la democracia ofrece 246 páginas publicadas el 2026-10-23, cómodas para subrayar y transportar. En Kindle, el mismo texto se lleva en el móvil y permite búsquedas rápidas, dentro de los formatos disponibles indicados.",
+      "texto": "Juan Carlos Pascual Medina ofrece ERGOCRACIA: La evolución natural de la democracia en tapa blanda, con 246 páginas, y también en Kindle. La diferencia queda entre ese volumen impreso de JC Pascual y la lectura digital en Kindle.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El primer paso: Un sistema que no necesita héroes coincide con ERGOCRACIA: La evolución natural de la democracia en poner un sistema en el título. El de JC Pascual nombra expresamente la democracia y su evolución natural, mientras el otro subraya que el sistema no necesita héroes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409934676"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0415cb4b2f5045f",
+  "fuente_hash": "1a51a981d2d01a7d",
   "origen": "meta-web"
 }

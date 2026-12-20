@@ -1,41 +1,43 @@
 {
   "id": "isbn-9788412969863",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por el cine español en línea entre 1982 y 2024, como indica el título. No encaja con quien busque ficción, porque es un libro de 358 páginas sobre ese tema.",
+      "texto": "Alfonso López Yepes centra Cine español en línea (1982-2024): 236 en el cine español entre 1982 y 2024. Quien estudia ese periodo desde su presencia en línea tiene aquí un recorrido acotado por esas fechas.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, útil para consultar, anotar y volver sobre pasajes concretos en papel. Sus 358 páginas, dedicadas al cine español en línea entre 1982 y 2024, se llevan mejor en un formato flexible que en uno rígido. Quien trabaje con el libro sobre la mesa deberá contar con que la cubierta no lo mantiene abierto con la misma firmeza.",
+      "texto": "Cine español en línea (1982-2024): 236, de Alfonso López Yepes, se publicó el 6 de febrero de 2025 con Editorial Fragua. La presentación es tapa blanda en castellano, con 358 páginas. No consta Kindle ni audiolibro para el ISBN 9788412969863.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "isbn13",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Obras selectas del Dr. José López Yepes: padre de la documentación Tomo I (Plural -México-), donde también figura Alfonso López Yepes. Cine español en línea (1982-2024): 236 se diferencia por centrarse en el cine en línea entre 1982 y 2024.",
+      "texto": "Comparado con Cine Por Dentro: Tras La Pantalla. Los Oficios Del Cine Español: Producción cinematográfica. Metodología de trabajo del cineasta. Inteligencia artificial y cine español.: 248, también de Alfonso López Yepes, este título mira el cine español en línea entre 1982 y 2024. El otro se desplaza hacia los oficios, la producción y la inteligencia artificial.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370383008",
-        "isbn-9791370383022",
-        "isbn-9791370383046"
+        "isbn-9791399213676"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "364f33185b9fb320",
+  "fuente_hash": "2b61d9e819bd84cf",
   "origen": "meta-web"
 }

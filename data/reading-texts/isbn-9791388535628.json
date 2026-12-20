@@ -1,31 +1,35 @@
 {
   "id": "isbn-9791388535628",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes de Educación Física que quieran ajustar su enseñanza por competencias y atender a la educación personalizada. No encaja con quien busque una guía de ejercicios o una lectura sobre deporte en general, porque el libro de Adrián Alarcón Elche se centra en los estilos de enseñanza-aprendizaje.",
+      "texto": "Quien imparte Educación Física y busca personalizar la enseñanza por competencias tiene en Adrián Alarcón Elche un planteamiento centrado en estilos. Son 40 páginas, una lectura breve sobre ese ajuste entre estilo docente y aprendizaje.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, fácil de llevar al centro y de consultar entre clases. Con 40 páginas, funciona como un texto breve para revisar un estilo concreto antes de preparar una sesión.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Su complemento más directo es Metodología de aprendizaje por competencias en la Educación Física. Perspectiva funcional-estructural., del mismo autor. Mientras este libro aborda los estilos de enseñanza-aprendizaje, el otro expone la metodología desde una perspectiva funcional-estructural.",
+      "modulo": "que_formato_elegir",
+      "texto": "Adrián Alarcón Elche aparece en Palmito Books, S.l. con 40 páginas en tapa blanda y en castellano. Su fecha editorial es 2026-10-29, sin Kindle ni audiolibro entre los formatos. Es la presentación única para estos estilos de enseñanza-aprendizaje por competencias.",
       "evidencias": [
-        "afines_catalogo",
+        "autores",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Metodología de aprendizaje por competencias en la Educación Física. Perspectiva funcional-estructural. trata la misma materia desde otro ángulo. Frente a su perspectiva funcional-estructural, este volumen se detiene en los estilos y en la educación personalizada.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388535635"
@@ -34,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7715a0b5c13a1c3d",
+  "fuente_hash": "b142755c0f77ccee",
   "origen": "meta-web"
 }

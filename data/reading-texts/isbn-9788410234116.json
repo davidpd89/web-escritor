@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que quieran probar a Bárbara Espinosa en Es PA ÑO la. Son 232 páginas, una extensión media para leer en pocas sesiones. No encaja con quien busque romance, misterio u otro género bien marcado.",
+      "texto": "Es PA ÑO la, con esa grafía separada en el título, es la obra de Bárbara Espinosa publicada el 2025-03-19 por La Navaja Suiza Editores. Quien busca una novela en castellano de esa autora, fuera de una colección numerada en el título, encuentra aquí esa referencia.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "fecha_publicacion",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 232 páginas. Es un volumen manejable para leer fuera de casa y guardar después.",
+      "texto": "232 páginas alcanza el volumen en tapa blanda identificado por 9788410234116. La Navaja Suiza Editores no añade Kindle ni audiolibro a Es PA ÑO la, así que la decisión se reduce a esa edición impresa en castellano.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "editorial",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuántas noches son esta noche, de Juan Domingo Aguilar, comparte catálogo de narrativa contemporánea con Es PA ÑO la. El cobertizo, de Pablo Gutiérrez, aporta otro título breve y concreto, distinto del juego gráfico del título de Bárbara Espinosa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410234086",
+        "isbn-9788410234123"
       ]
     }
   ],

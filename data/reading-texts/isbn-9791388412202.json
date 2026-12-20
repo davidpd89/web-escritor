@@ -4,24 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan narrativa con humor en una novela de 272 páginas. No es la opción para quien pida literatura infantil o juvenil, ni para quien prefiera un libro de chistes breves en lugar de una novela de Compton Mackenzie.",
+      "texto": "Whisky a gogó utiliza el humor para narrar cómo una comunidad isleña afronta el racionamiento durante la Segunda Guerra Mundial. Compton Mackenzie sitúa la acción en Great y Little Todday, donde la escasez de whisky afecta a las relaciones personales y provoca conflictos con la autoridad.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El naufragio de un barco cargado de whisky desencadena el conflicto colectivo de Whisky a gogó. En 1943, los habitantes de Great y Little Todday intentan aprovechar el cargamento, mientras George Campbell necesita valor para enfrentarse a su madre y expresar sus sentimientos por Catriona. Compton Mackenzie construye una comedia sobre el ingenio de los isleños y su resistencia a las restricciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, formato ligero para una novela de 272 páginas y cómodo para leer fuera de casa. Si se busca una edición rígida para conservar o regalar, esta ficha no ofrece esa alternativa.",
+      "texto": "Impedimenta publica Whisky a gogó en tapa blanda, con 272 páginas en castellano. Esta edición de Compton Mackenzie, fechada el 1 de febrero de 2027, presenta por primera vez en español la novela ambientada en las islas Hébridas durante la Segunda Guerra Mundial.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Qué pasa con Baum? (Novela contemporánea) comparte con Whisky a gogó el uso de situaciones personales problemáticas como punto de partida para una narración humorística. Woody Allen presenta a Asher Baum en una crisis individual, mientras Compton Mackenzie desarrolla un conflicto comunitario en Great y Little Todday, provocado por el racionamiento y la llegada inesperada de un cargamento de whisky.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387739447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "158223fb8489c2a5",
-  "origen": "meta-web"
+  "fuente_hash": "7699cd7728bf780f",
+  "origen": "copilot-web"
 }

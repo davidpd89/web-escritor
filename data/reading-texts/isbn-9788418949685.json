@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que siguen historias de fantasía y aventuras con unicornios, en un volumen de 128 páginas. El título lo identifica como el n.º 3, así que quien empiece por el principio de la serie puede preferir un número anterior.",
+      "texto": "Un reto mágico da nombre a Unicornia 3 - Un reto mágico: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia). Ana Punset mantiene la fantasía infantil de Universo Unicornia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, ligera para llevar sus 128 páginas en la mochila. La cubierta con purpurina que anuncia el título se aprecia en el ejemplar físico, y no consta edición digital.",
+      "texto": "Con fecha 2022-10-20, Montena ofrece el volumen 3 en tapa blanda y 128 páginas. La cubierta con purpurina y el ISBN 9788418949685 distinguen esta presentación, sin Kindle ni audiolibro disponibles.",
       "evidencias": [
+        "fecha_publicacion",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unicornia 14 - Luces, nieve... ¡y acción!: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) también anuncia purpurina en la cubierta. Su escena de luces y nieve se aparta del reto mágico de este título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410395206"
       ]
     }
   ],

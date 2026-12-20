@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una entrada al estoicismo desde la autoayuda y la filosofía, con lenguaje directo para aplicar en el día a día. No encaja con quien espere un tratado académico extenso, porque Estoicismo para esta vida de mierda consta de 180 páginas en tapa blanda.",
+      "texto": "Quienes buscan reflexiones prácticas sobre el malestar cotidiano encuentran en Estoicismo para esta vida de mierda, de Sara Suero Narváez, un cruce entre filosofía y autoayuda. Sus 180 páginas condensan un enfoque directo alejado del tratado académico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 180 páginas de Estoicismo para esta vida de mierda se llevan fácil, se subraya y funciona como ejemplar de mano. En Kindle, el mismo contenido se lee entero en el móvil y permite buscar pasajes, dentro de los formatos disponibles que son Tapa blanda y Kindle.",
+      "texto": "Dos opciones conviven para Estoicismo para esta vida de mierda: el ejemplar impreso de 180 páginas en tapa blanda y la edición digital en Kindle. Ambas corresponden a la publicación de Sara Suero Narváez en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Arte de ser feliz (3ª ed.): Explicado en cincuenta reglas para la vida (fuera de colección), de Arthur Schopenhauer, la obra de Sara Suero Narváez adopta una voz contemporánea en lugar de un repertorio clásico de reglas. Con Autoayuda medieval: Cómo reconciliarte con los siete pecados capitales, de Peter Jones, coincide en el tono provocador, pero cambia la tradición filosófica de referencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425438929",
+        "isbn-9791387740726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "21989c94b6c5798c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

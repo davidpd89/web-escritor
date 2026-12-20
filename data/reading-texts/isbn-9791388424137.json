@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca en Rafael Castro una reflexión sobre cómo vemos el mundo y el error. Antes de los espejos: Cuando dejamos de ver el mundo como un error es un texto de 224 páginas que la editorial sitúa entre desarrollo personal y filosofía. No encaja con quien quiere memorias personales o novela.",
+      "texto": "Cuando dejamos de ver el mundo como un error resume la propuesta de Rafael Castro en Antes de los espejos: Cuando dejamos de ver el mundo como un error. Conecta con quienes leen desarrollo personal y filosofía con un planteamiento reflexivo sobre la mirada propia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Con 224 páginas de Universo de Letras permite subrayado cómodo y transporte diario. Al no haber tapa dura, audiolibro o Kindle listados, no ofrece opción de escucha o de edición de regalo más rígida.",
+      "texto": "Antes de los espejos: Cuando dejamos de ver el mundo como un error cuenta con una sola opción en Tapa blanda, de 224 páginas en castellano, editada por Universo de Letras. La ficha detalla Tapa blanda · Universo de Letras, el ISBN 9791388424137 y la fecha de publicación 2026-10-14. En el catálogo no figuran ediciones en tapa dura alternativa, Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "edicion",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autoayuda medieval: Cómo reconciliarte con los siete pecados capitales, de Peter Jones, aborda el crecimiento personal desde un marco histórico medieval, a diferencia de la formulación de Rafael Castro. Frente a Comprendiendo el tao: La sabiduria de lao tse para una vida mejor (Sabiduría del Tao: Traducida y Comentada), de Alberto Pascual Romero, no se apoya en el comentario de un texto clásico concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387740726",
+        "isbn-9788409951055"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6584ed1d3b54eb6f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

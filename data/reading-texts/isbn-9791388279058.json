@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores atraídos por la ciencia ficción y la narrativa contemporánea en ediciones breves de 208 páginas. Resulta menos indicada para quienes busquen un desarrollo extenso o tramas ajenas a la especulación.",
+      "texto": "El precio de nacer: Toda vida nueva exige otra a cambio (Historias de hoy), de Laura Gost, pertenece a la ciencia ficción y plantea una relación entre el nacimiento y la muerte. Su clasificación editorial también lo vincula con la narrativa contemporánea, mientras que el subtítulo introduce la idea de un intercambio de vidas como punto de partida de la obra.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda reúne las 208 páginas de Temas de Hoy en un volumen ligero para estantería o traslado diario. Kindle facilita llevar El precio de nacer: Toda vida nueva exige otra a cambio (Historias de hoy) en el móvil o lector electrónico.",
+      "texto": "El precio de nacer puede adquirirse en tapa blanda o Kindle. La edición impresa de Temas de Hoy reúne 208 páginas en castellano y está identificada con el ISBN 9791388279058; Kindle constituye la alternativa digital de la novela de Laura Gost.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2037 Paraíso neuronal: 92 (Sueños de tinta), de Jose Maria de Teresa Nogueras, comparte con El precio de nacer su vinculación con la ficción especulativa. El título de Jose Maria de Teresa Nogueras introduce un escenario neuronal asociado a 2037, mientras que Laura Gost plantea una condición ficticia en la que cada nueva vida requiere otra a cambio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788484655800"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fc03e79224ea2237",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

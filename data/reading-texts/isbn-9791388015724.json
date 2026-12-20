@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388015724",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien vive en Barcelona o la visita y quiere una lista concreta de planes para hacer al menos una vez, que es lo que propone 101 cosas que hacer en Barcelona al menos una vez en la vida (FUERA DE ESCENA). No encaja con quien busque una guía de viaje extensa de todo el país, porque el libro de Xavier Carmaniu Mainadé se ciñe a la ciudad.",
+      "texto": "Barcelona es el centro de 101 cosas que hacer en Barcelona al menos una vez en la vida (FUERA DE ESCENA), de Xavier Carmaniu Mainadé. El título plantea una selección de 101 actividades vinculadas a la ciudad, dentro de una publicación de viajes y tiempo libre que se distingue de las guías organizadas únicamente por itinerarios.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 288 páginas en la edición de Newton Compton Editores. Ese formato es práctico para llevar en bolso y consultar en la calle, y para marcar con post-its los planes pendientes.",
+      "texto": "Las 288 páginas de 101 cosas que hacer en Barcelona al menos una vez en la vida (FUERA DE ESCENA) se presentan en tapa blanda, bajo el sello Newton Compton Editores. El volumen de Xavier Carmaniu Mainadé está publicado en castellano y lleva el ISBN 9791388015724, que permite identificar esta edición concreta de la colección FUERA DE ESCENA.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Barcelona, un libro abierto: 853 (Ensayo), de Santiago Tejedor, comparte con 101 cosas que hacer en Barcelona al menos una vez en la vida (FUERA DE ESCENA) su atención a Barcelona. La obra de Santiago Tejedor se identifica como ensayo, mientras que Xavier Carmaniu Mainadé organiza su propuesta alrededor de 101 cosas que hacer en la ciudad, con un enfoque de ocio y viajes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387623593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc463a4caba673ad",
-  "origen": "meta-web"
+  "fuente_hash": "c846dc9b31201161",
+  "origen": "copilot-web"
 }

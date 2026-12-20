@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788410906242",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el trabajo de guionista y en cómo se cruza con la IA, como plantea el título de Mercè de Clascà Marín. Sus 176 páginas lo sitúan como una lectura breve y concentrada. No encaja con quien busca una novela o un relato de ficción.",
+      "texto": "IA contra guionista es la oposición que plantea Mercè de Clascà Marín en IA vs guionista. La editorial lo incluye en ensayo y arte y diseño, con 176 páginas sobre ese cruce entre inteligencia artificial y escritura de guiones.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, el formato de esta edición de Editorial Letra Minúscula. Con 176 páginas, es un volumen manejable para leer y consultar en papel. No consta otra opción entre los formatos disponibles.",
+      "texto": "Editorial Letra Minúscula lo publica en tapa blanda con 176 páginas. No consta versión en Kindle para este título.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de enamorar en pantalla, también de Mercè de Clascà Marín, se centra en enamorar en pantalla frente al choque entre IA y guionista. Aprender a empezar reúne a Berta Bardí-Milà, Anna Clivillé y Daniel García Escudero, tres firmas frente a una.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410906259",
+        "isbn-9791399289121"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de2b4e60f013ce47",
+  "fuente_hash": "d14044b21fac5974",
   "origen": "meta-web"
 }

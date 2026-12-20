@@ -4,20 +4,22 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano con Adivinanza, de Juan Carlos Suñén García-Vaquero, un volumen de 156 páginas. No encaja con quien quiere novela, ciencia ficción o ensayo argumentativo, porque la editorial lo incluye en poesía.",
+      "texto": "Juan Carlos Suñén García-Vaquero reúne 156 páginas en Adivinanza, un título adscrito a poesía en castellano. Publicado el 12 de diciembre de 2026 por Juan Carlos Suñén, se ajusta a lectores habituales del género lírico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Adivinanza circula en Tapa blanda, con 156 páginas que se prestan a la lectura pausada y a la relectura de poemas. Ese formato de Juan Carlos Suñén resulta cómodo para subrayar versos y llevar el libro en la bolsa.",
+      "texto": "Juan Carlos Suñén edita Adivinanza en tapa blanda con 156 páginas en castellano. La ficha registra solo esa encuadernación, etiquetada como Tapa blanda · Juan Carlos Suñén. Carece de menciones a Kindle, tapa dura o audiolibro en el catálogo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
         "editorial"
       ]
@@ -26,5 +28,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "cf1b44591bb58a79",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

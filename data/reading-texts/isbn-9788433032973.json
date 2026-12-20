@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788433032973",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el diagnóstico psicoanalítico y en comprender la estructura de la personalidad en el proceso clínico. No encaja con quien busca una lectura narrativa o una introducción breve, porque Nancy McWilliams desarrolla el tema en 472 páginas.",
+      "texto": "Nancy McWilliams aborda la estructura de la personalidad en el proceso clínico. El diagnóstico psicoanalítico. Comprender la estructura de la personalidad en el proceso clínico: 288 (Biblioteca de Psicología) suma 472 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, un formato manejable para consultar y subrayar durante el estudio. Sus 472 páginas hacen que resulte más práctica para leer en mesa que para llevarla a diario en un bolso pequeño.",
+      "texto": "472 páginas tiene El diagnóstico psicoanalítico. Comprender la estructura de la personalidad en el proceso clínico: 288 (Biblioteca de Psicología), de Nancy McWilliams. Desclée de Brouwer lo publica en tapa blanda, en castellano y con fecha 2025-02-03. Es la única presentación recogida para el número 288 de Biblioteca de Psicología.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La formulación como base para planificar el tratamiento psicoterapéutico: 291 (Biblioteca de Psicología) comparte colección y orientación clínica. El diagnóstico psicoanalítico. Comprender la estructura de la personalidad en el proceso clínico: 288 (Biblioteca de Psicología) pone el acento en diagnosticar la personalidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433039514"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8c6319f7b3354f8",
+  "fuente_hash": "93f475a8a34243b9",
   "origen": "meta-web"
 }

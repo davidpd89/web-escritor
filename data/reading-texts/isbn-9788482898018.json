@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan una historia breve sobre querer ganar, en las 44 páginas de Lo que quiero es ganar. No es una propuesta para quien busque datos, juegos o preguntas y respuestas.",
+      "texto": "Lo que quiero es ganar pone el deseo de ganar en boca de quien protagoniza el título de Simon Philip. Es una lectura breve para niños, pensada también para hablar en familia de querer ganar. Simon Philip firma un álbum cuyo conflicto se anuncia ya en esa primera persona.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, un formato resistente para releer sus 44 páginas y para regalar. Es la única opción de los formatos disponibles para esta edición de Edicións Do Cumio.",
+      "texto": "44 páginas en castellano forman Lo que quiero es ganar, de Simon Philip, en Edicións Do Cumio. Su encuadernación es tapa dura y su fecha editorial es 2026-03-19. Ese álbum de 44 páginas contiene completo el deseo de ganar anunciado en el título.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Quiero ser la dragona (Lemos) comparte el quiero inicial, pero lo dirige a ser la dragona frente a ganar. De mayor quiero ser... feliz 2 (nueva edición): 6 cuentos cortos para potenciar la positividad y autoestima de los niños (Emociones, valores y hábitos) se anuncia como 6 cuentos cortos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788482897974",
+        "isbn-9788448852016"
       ]
     }
   ],

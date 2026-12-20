@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan a Lauren Palphreyman en una historia de 408 páginas donde la fantasía se cruza con el romance. No encaja con quien quiere romance contemporáneo sin mundo inventado, porque el libro está encuadrado en aventuras y fantasía además de romance.",
+      "texto": "El rey de los lobos / The Wolf King: 1 combina fantasía y romance en una obra de Lauren Palphreyman. El título la identifica como el n.º 1, una referencia útil para lectores que buscan comenzar esta historia de romantasy desde la entrega señalada con esa numeración.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El título lo identifica como el n.º 1 y cuenta con Tapa dura, Tapa blanda, Kindle y Audiolibro. La Tapa blanda de 408 páginas pesa menos para llevar; el Kindle guarda marcas de lectura y el Audiolibro permite avanzar sin tener el libro delante.",
+      "texto": "El rey de los lobos / The Wolf King: 1 ofrece cuatro opciones de lectura: tapa dura, tapa blanda, Kindle y audiolibro. La edición de Penguin Random House Grupo Editorial identificada con el ISBN 9786073874762 corresponde a la tapa blanda de 408 páginas; las otras opciones permiten escoger otra encuadernación, texto digital o narración en audio.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "isbn13",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El príncipe de la noche (El Rey de los Lobos 2) (edición especial limitada) (Éxitos) pertenece al mismo universo editorial que El rey de los lobos / The Wolf King: 1, de Lauren Palphreyman. El primer título identifica su entrega con el número 2 y anuncia una edición especial limitada, mientras el segundo lleva el número 1 y presenta su título también en inglés. Ambos comparten la referencia a El Rey de los Lobos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788401038587",
+        "isbn-9788401038495"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f625d74c40a79ca",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

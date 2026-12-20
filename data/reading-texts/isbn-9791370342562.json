@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque un acercamiento histórico breve al naufragio del transatlántico encaja con este volumen infantil y juvenil. Resulta menos indicado para lectores que prefieran ficción pura o un tratado exhaustivo.",
+      "texto": "El Titanic centra este volumen de Olga M. Yuste en Nuevos clásicos juveniles, con 96 páginas. Es una versión breve para público infantil de ese episodio, no un tratado de historia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible únicamente en tapa dura con 96 páginas, editado por Susaeta Ediciones. Su encuadernación soporta consultas repetidas en casa o en clase, sin edición digital ni audiolibro en el catálogo.",
+      "texto": "Susaeta Ediciones publica Susaeta - El Titanic (Nuevos clásicos juveniles) en tapa dura de 96 páginas. No consta otro formato para esta edición de Olga M. Yuste.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - El cascanueces, de Olga M. Yuste, comparte autora y editorial con este Titanic. La diferencia está en el asunto: un cascanueces frente al Titanic de Nuevos clásicos juveniles.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370340247"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7761bad4a309cf5a",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

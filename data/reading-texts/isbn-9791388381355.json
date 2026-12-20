@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta leyendo correspondencia real entre autores y quiere seguir el diálogo de Victoria Ocampo y Soledad Ortega Spottorno entre 1956 y 1978. No encaja con quien busca novela o ensayo breve; es un epistolario de 568 páginas incluido en Biografías y memorias.",
+      "texto": "Interesa a lectores atraídos por la correspondencia histórica y el cruce entre memoria y ensayo. Epistolario. 1956-1978: 22 (Biblioteca de la Memoria), de Victoria Ocampo y Soledad Ortega Spottorno, reúne cartas de un periodo de veintidós años. El título lo identifica como el n.º 22 dentro de Biblioteca de la Memoria.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda; sus 568 páginas piden lectura por tramos y mesa de apoyo. No consta edición en Kindle ni audiolibro para Epistolario. 1956-1978: 22 (Biblioteca de la Memoria) en este catálogo.",
+      "texto": "Editorial Renacimiento publica Epistolario. 1956-1978: 22 (Biblioteca de la Memoria) en tapa blanda con 568 páginas. Es el único formato disponible en esta ficha, editado en castellano bajo el ISBN 9791388381355.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Memorias. Mi medio siglo se confiesa a medias: 3 (Biblioteca de la Memoria), de César González-Ruano, este volumen de Victoria Ocampo y Soledad Ortega Spottorno adopta la forma epistolar entre 1956 y 1978. Con Lengua mortal no dice lo que sentía: Giacomo Leopardi a través de sus cartas (Biblioteca de la memoria), de Diego Garrido, comparte el interés por las cartas, pero aquí dialogan dos firmas en 568 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433950802",
+        "isbn-9791387939601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e3faea46b0b56880",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

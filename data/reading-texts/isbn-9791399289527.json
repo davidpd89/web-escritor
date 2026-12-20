@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que buscan una obra en castellano de extensión moderada. Sus 252 páginas permiten plantear una lectura repartida en varias sesiones, frente a quienes prefieren relatos breves o novelas estrictamente realistas.",
+      "texto": "Cristina Ortas firma la 2ª edición de Advientocalipsis, novela juvenil de fantasía y aventuras. Con 252 páginas, el título fusiona calendario festivo y fin del mundo en una sola palabra.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 252 páginas en castellano. Su encuadernación flexible resulta práctica para llevar el libro en una mochila y alternar la lectura en casa con los desplazamientos habituales.",
+      "texto": "252 páginas en tapa blanda componen la 2ª edición de Advientocalipsis, de Cristina Ortas. Droids & Druids0 la publica en castellano el 20 de diciembre de 2026, entre fantasía, juvenil y aventuras. Sin tapa dura ni edición digital, esta segunda edición se adquiere en ese volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con tirsos y a lo loco, de Cristina Mestre González, comparte tono fantástico desde el título. Las entrañas del mundo: Primera Parte: El Secreto de Lumin, de Pavis Cristina Beiras Morán, anuncia una primera parte y un secreto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370678531",
+        "isbn-9788412633238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55e266abd83a1d01",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b708137c88e19f55",
+  "origen": "meta-web"
 }

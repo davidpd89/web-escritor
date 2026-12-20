@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788425361012",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien convive con animales y quiere entender cómo se comunican desde las claves neurocientíficas y emocionales que anuncia el título. Clara Martín lo plantea para la vida cotidiana, no como un manual técnico de adiestramiento. Quien busque una novela o un tratado de veterinaria no encontrará aquí ese enfoque.",
+      "texto": "Clara Martín propone claves neurocientíficas y emocionales para comunicarse con los animales. El planteamiento es general, sobre ellos, y no se limita a una sola especie doméstica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 240 páginas se manejan con comodidad para consultar en casa junto al animal. En Kindle se lleva entero en el móvil y sirve para repasar un capítulo fuera de casa. La elección depende de si se prefiere el papel para la lectura pausada o la versión digital para tenerlo siempre a mano.",
+      "texto": "240 páginas forman la edición de Grijalbo en tapa blanda. También existe en Kindle, mientras que el audiolibro no figura para Clara Martín.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro que tu perro quiere que leas: Una guía para conocer, entender y respetar a tu compañero canino (Estilo de vida) se concentra en el perro. Cuando los animales nos hablan amplía el foco a comunicarse con ellos desde claves neurocientíficas y emocionales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425366154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5db9ce1360e59dc7",
+  "fuente_hash": "8a0e55096c2579db",
   "origen": "meta-web"
 }

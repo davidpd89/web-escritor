@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un thriller dibujado de 258 páginas con investigación, como La vista gorda de Santiago SASTRE ARIZA en Editorial Ledoria. No encaja con quien prefiere novela negra solo textual, porque la historia avanza con viñeta y diálogo visual.",
+      "texto": "Adecuado para lectores de novela gráfica atraídos por el cruce entre misterio, suspense y relato histórico. Santiago SASTRE ARIZA firma La vista gorda en Editorial Ledoria con 258 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en edición de Editorial Ledoria. Con 258 páginas en tapa blanda aguanta la relectura y el préstamo sin que las páginas se marquen tanto.",
+      "texto": "Registrada con ISBN 9788419887986 y 258 páginas en castellano, la edición disponible corresponde a la tapa blanda de Editorial Ledoria. La fecha de publicación editorial es el 23 de noviembre de 2026, sin variantes en tapa dura ni soporte digital o de audio. Todo el recorrido de lectura pasa por ese ejemplar en rústica.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Archivos dc watchmen, centrada en el universo de superhéroes de DC, La vista gorda sitúa su intriga en una historieta de misterio y corte histórico. Frente a La hormiga y el socorrista, comparte autoría y sello de Editorial Ledoria, pero desplaza el acento hacia el suspense.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388342028",
+        "isbn-9791370132880"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3db60611a3adfdc3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

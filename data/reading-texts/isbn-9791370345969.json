@@ -4,47 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un panda que aprende a tocar el xilófono protagoniza este infantil de ¡Música para todos!. Susaeta Ediciones lo edita en 12 páginas de cartón.",
+      "texto": "El panda que aprende a tocar el xilófono da sentido a ¡Música para todos!: no es un cuento de animales sin más, sino el aprendizaje de un instrumento concreto. Las 12 páginas de cartón permiten seguir ese proceso en escenas breves y repetir el nombre del xilófono en cada apertura. Encaja con una primera aproximación musical centrada en un solo instrumento y un solo protagonista.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Acompañar al panda en su aprendizaje del xilófono, dentro de ¡Música para todos!, ocupa las 12 páginas. El instrumento del título marca cada paso.",
+      "texto": "El panda y el xilófono marcan la actividad de cada doble página en ¡Música para todos!. Se recorre en orden, nombrando el instrumento mientras avanza el aprendizaje del protagonista.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Susaeta - El búho enseña a tocar el xilófono (¡Música para todos!) comparte xilófono y serie, con el búho como maestro. En Susaeta - El panda aprende a tocar el xilófono (¡Música para todos!) el panda es quien aprende.",
-      "evidencias": [
-        "afines_catalogo",
         "titulo"
-      ],
-      "enlaces": [
-        "isbn-9791370345952"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aquí solo aparece en Tapa dura como libro de cartón. Con 12 páginas, resulta manejable para manos pequeñas y más resistente que otros formatos para llevar a cualquier parte.",
+      "texto": "¡Música para todos! se presenta en tapa dura y libro de cartón, publicado por Susaeta Ediciones el 2026-09-09. El panda y su xilófono ocupan 12 páginas en castellano, una extensión cerrada que no tiene alternativa en tapa blanda. Tampoco figura una edición digital, así que la elección se reduce a aceptar esta presentación física o buscar otro título de la colección.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - El búho enseña a tocar el xilófono (¡Música para todos!) usa el mismo instrumento y colección, aunque el búho enseña y aquí el panda aprende. Susaeta - Formas (Aprendizaje divertido) cambia la música por las formas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370345952",
+        "isbn-9791370342692"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "ada911af393538bc",
   "origen": "meta-web"

@@ -4,29 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ogro. acto 01 encaja con aficionados al cómic histórico y a las aventuras desarrolladas mediante narrativa gráfica. Su propuesta se aleja tanto de la novela escrita exclusivamente en prosa como de los manuales académicos de historia.",
+      "texto": "El ogro. Acto 01, de Jean Dufaux y Juan Luis Landa, se presenta como acto inicial; el título lo identifica como el n.º 01. Sus 112 páginas en Yermo Ediciones y Publicaciones abren la serie desde ese ogro del título. Quien quiere empezar por el Acto 01, y no entrar a mitad, tiene aquí el arranque.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación resistente para las 112 páginas de esta obra gráfica. El formato favorece la conservación del ejemplar en una colección de cómics y permite consultar de nuevo las páginas durante sucesivas lecturas.",
+      "texto": "Yermo Ediciones y Publicaciones publica a Jean Dufaux y Juan Luis Landa en tapa dura, con 112 páginas. El ogro. Acto 01 no figura en tapa blanda, Kindle ni audiolibro. La vía recogida es ese álbum impreso en tapa dura.",
       "evidencias": [
+        "editorial",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Murena nº 13 (BD - Autores Europeos) comparte con El ogro. acto 01 la participación de Jean Dufaux y la vertiente histórica del cómic. Murena nº 13 (BD - Autores Europeos) aborda las luchas de poder y las traiciones en época romana, mientras que El ogro. acto 01 cuenta con la participación de Juan Luis Landa.",
+      "texto": "Murena nº 13 (BD - Autores Europeos) comparte a Jean Dufaux y sitúa sus intrigas de poder y traición en época romana. El ogro. Acto 01 se presenta, en cambio, como acto inicial centrado en el ogro.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791387779788"
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd34c8d778a5a727",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9914fca278deb5b0",
+  "origen": "meta-web"
 }

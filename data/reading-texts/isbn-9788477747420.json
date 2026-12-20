@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un robo de arte ocurrido en España es el asunto de Marquesa: Crónica del mayor robo de arte de la historia de España: 242, de Peio H Riaño. Sus 278 páginas se orientan a lectores interesados en la historia y los acontecimientos relacionados con el patrimonio artístico, más que a quienes buscan ficción detectivesca o una historia general del arte.",
+      "texto": "Marquesa anuncia en su subtítulo la crónica del mayor robo de arte de la historia de España, con el número 242 en el título. Peio H Riaño lo sitúa entre historia y arte y diseño, en 278 páginas de crónica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marquesa: Crónica del mayor robo de arte de la historia de España: 242 tiene una edición de 278 páginas en tapa blanda. Publicada por La Balsa de la Medusa, ofrece un volumen físico para leer la crónica de forma continuada o volver a consultar pasajes sobre el robo de arte que aborda.",
+      "texto": "Peio H Riaño publica Marquesa en tapa blanda con La Balsa de la Medusa. Son 278 páginas en castellano para la crónica del robo de arte, sin Kindle ni audiolibro entre los formatos.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El patronazgo artístico de la Casa Ducal de Medina Sidonia (1297-1645): \"El triunfo de la fama\": 84 (Arte) comparte el cruce de arte e historia de España. Marquesa se diferencia porque Peio H Riaño lo plantea como crónica de un robo de arte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788447227259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fb86a4c0c1be3940",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Córdoba y en los santos mártires desde el arte y el patrimonio. No encaja con quien busca una novela ni una lectura breve, porque suma 320 páginas.",
+      "texto": "Córdoba y sus santos mártires, en Arte y patrimonio, son el asunto de Antonio Varo Pineda para Almuzara. Ciudad, mártires y patrimonio acotan una lectura entre Historia y religión y espiritualidad. El título no anuncia otro escenario.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Córdoba y los santos mártires (Arte y patrimonio), de Antonio Varo Pineda, está en tapa blanda y en Kindle. El papel conviene para consultar sus 320 páginas, poner marcas y volver a un santo o a un lugar sin perder el hilo. El Kindle conviene si se quiere llevar de viaje o leerlo fuera de casa sin cargar el ejemplar.",
+      "texto": "Córdoba y los santos mártires (Arte y patrimonio), de Antonio Varo Pineda, se vende en tapa blanda de Almuzara con 320 páginas en castellano y en Kindle. El ISBN citado es 9791370204426. La fecha editorial es 2026-10-06, entre Historia y Religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia de los mozarabes en cordoba: Mártires cristianos bajo el dominio omeya, de Rafael Sánchez Saus, coincide en Córdoba y mártires cristianos. Precisa el dominio omeya, dato que no anuncia el título de Antonio Varo Pineda. Vírgenes de Córdoba (Arte y patrimonio), de Juan José Primo Jurado, comparte ciudad y colección, con vírgenes como centro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370205027",
+        "isbn-9791370201357"
       ]
     }
   ],

@@ -4,35 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cantos Pastorales... encaja con lectores interesados en la poesía de temática pastoril y en la obra de Alexander Pope. Su género se aleja de las preferencias de quienes buscan una novela con una trama narrativa.",
+      "texto": "Alexander Pope firma estos Cantos Pastorales en castellano para quien lee poesía pastoril en un volumen breve. Sus 112 páginas concentran esa propuesta sin convertirla en antología amplia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Legare Street Press está publicada en castellano y tiene 112 páginas. Se comercializa en tapa blanda con el ISBN 9781021290861, que permite identificar esta presentación concreta.",
+      "texto": "Cantos Pastorales... de Alexander Pope salió en Legare Street Press el 2023-07-18, en castellano y con 112 páginas. El ISBN 9781021290861 y la tapa blanda identifican esta publicación frente a otras ediciones de Alexander Pope. Su adscripción editorial es Poesía, dato útil para no confundirla con una antología narrativa.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
         "idioma",
         "numero_paginas",
+        "isbn13",
         "formato_edicion",
-        "isbn13"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de un ejemplar físico de 112 páginas para leer y realizar anotaciones sobre el papel. El formato Kindle facilita la lectura desde dispositivos compatibles sin transportar el volumen.",
+      "texto": "112 páginas tiene Cantos Pastorales... tanto en tapa blanda como en Kindle, los dos formatos disponibles de Legare Street Press. El ISBN 9781021290861 corresponde a la edición impresa en castellano del 2023-07-18, mientras el Kindle ofrece el mismo título de Alexander Pope en digital. No figura audiolibro para estos cantos.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Amor Y El Rio Piedra, Poema En Tres Cantos; organiza un poema en tres cantos, mientras Cantos Pastorales se anuncia en plural pastoril. Ramón de Campoamor firma aquella y Alexander Pope esta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021187963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3eae12624581c670",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

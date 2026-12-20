@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la experiencia autobiográfica, la recuperación física y la reflexión sobre el propio cuerpo. Su atención a las consecuencias de un problema de salud lo distancia de las lecturas centradas en la evasión y el entretenimiento.",
+      "texto": "La merma / The Decline, de María Moreno, pertenece al ámbito de las memorias y el ensayo personal. El título reúne las denominaciones La merma y The Decline, y su clasificación temática lo sitúa entre los relatos de experiencia personal y la reflexión ensayística.",
       "evidencias": [
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 160 páginas que permite realizar anotaciones directamente sobre el papel. La edición Kindle facilita leer en dispositivos compatibles, ajustar el tamaño de letra y guardar fragmentos destacados.",
+      "texto": "La merma / The Decline cuenta con ediciones en tapa blanda y Kindle. Penguin Random House Grupo Editorial publica el volumen impreso de María Moreno en castellano, con 160 páginas y el ISBN 9786073878180; Kindle constituye la alternativa digital de esta edición.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La merma, de María Moreno, permite comparar directamente La merma / The Decline con una edición del mismo título en castellano. Ambas están firmadas por María Moreno, pero La merma / The Decline incorpora una denominación en inglés al título; la ficha de La merma describe además la recuperación de la autora tras un ACV y las consecuencias de esa experiencia sobre su cuerpo y su escritura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788439746621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "93e8061c1b200c9d",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "96 páginas de relatos forman Exilio: 390 (Voces / Literatura), de Clara Obligado. Quien prefiera una novela continuada o una lectura infantil extensa no encontrará aquí ese formato.",
+      "texto": "El exilio es el asunto que da título a Exilio: 390 (Voces / Literatura), de Clara Obligado, una obra clasificada como relatos. Su pertenencia a Voces / Literatura y su extensión de 96 páginas delimitan una propuesta de narrativa breve centrada en ese tema. El título identifica el volumen con el número 390.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Exilio: 390 (Voces / Literatura) se puede guardar en tapa dura o llevar en Kindle. Sus 96 páginas hacen que ambas opciones sean ligeras, una para la estantería y otra para el móvil.",
+      "texto": "Exilio: 390 (Voces / Literatura) puede elegirse en tapa dura o Kindle. La edición impresa de Páginas de Espuma tiene 96 páginas, está publicada en castellano y lleva el ISBN 9788483933862. Ambas opciones corresponden a la obra de Clara Obligado.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cuerpo roto: 381 (Voces / Literatura), de Ana María Shua, comparte con Exilio: 390 (Voces / Literatura) su pertenencia a la colección Voces / Literatura y su relación con la narrativa breve. La diferencia está en el asunto anunciado: Clara Obligado sitúa el exilio en el centro del título, mientras que Ana María Shua utiliza la imagen de un cuerpo roto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788483933756"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0fa40eb3a6cde755",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

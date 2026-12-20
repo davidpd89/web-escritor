@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción y narrativa contemporánea en una novela extensa de 480 páginas de Sebastian Rodrigo. No encaja con quien prefiera una lectura breve o infantil.",
+      "texto": "480 páginas de Sebastian Rodrigo en La nueva violencia moderna piden una lectura larga de ciencia ficción. Editorial Siriza Agaria Spa lo incluye también en narrativa contemporánea.",
       "evidencias": [
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, lo que aligera una novela de 480 páginas frente a una edición rígida y la hace más cómoda para leer en la cama o en un sillón. Para llevarla a diario sigue siendo un tomo grueso, así que encaja mejor como lectura principal en casa que como libro de trayectos cortos.",
+      "texto": "Tapa blanda con 480 páginas es la presentación de Editorial Siriza Agaria Spa. Los formatos disponibles no añaden otra opción para La nueva violencia moderna.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bienvenidos a C.A.S.A. (Spanish Bombs), de Tomeu Riera, comparte vecindad de catálogo con La nueva violencia moderna, pero su título nombra C.A.S.A. Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., se identifica como parte de una trilogía, dato que no lleva el libro de Sebastian Rodrigo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388003226",
+        "isbn-9781953540522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26482e9fe2a70f32",
+  "fuente_hash": "34b2f683a8db7b29",
   "origen": "meta-web"
 }

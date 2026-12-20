@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ken Krimstein firma una obra en viñetas de 224 páginas vinculada a la biografía y la historia. Quien busque una novela solo en texto, sin dibujo, encontrará aquí otro tipo de lectura.",
+      "texto": "Ken Krimstein cruza a Einstein y Kafka en Einstein en el país de Kafka, clasificado en cómic y novela gráfica y en biografías y memorias. Esos dos nombres propios definen el interés del volumen de Salamandra.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "224 páginas en tapa blanda resultan manejables para leer y guardar sin el peso de un tomo rígido. Es el único formato disponible, así que la elección pasa por asumir el papel o esperar otra edición.",
+      "texto": "Cómic y novela gráfica y biografías y memorias son las dos clasificaciones del volumen de Ken Krimstein en Salamandra. Sus 224 páginas salen en tapa blanda y también en Kindle, en castellano, con ISBN 9788418621178. Einstein y Kafka se siguen así en papel o en pantalla desde el 2026-06-11, sin audiolibro.",
       "evidencias": [
+        "categorias",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kafka; Diario de un desaparecido, de Mauro Falchetti, comparte a Kafka como referencia central. El de Ken Krimstein lo pone junto a Einstein, mientras el de Mauro Falchetti lo vincula a un diario de un desaparecido.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788416763849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f372834ad55f6a0",
+  "fuente_hash": "d25920b4dd54ca68",
   "origen": "meta-web"
 }

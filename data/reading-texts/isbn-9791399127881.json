@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Semilla, de Ania Ahlborn, encaja con quien busca terror en una novela de 240 páginas. Quien prefiera lecturas sin tensión ni atmósferas inquietantes encontrará aquí un registro distinto.",
+      "texto": "Ania Ahlborn firma Semilla, novela de terror de 240 páginas en Obscura Editorial. El título, de una sola palabra, no anuncia subgénero ni escenario, y la clasificación es directamente terror. Su extensión media lo deja lejos tanto del relato breve como de la novela extensa.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 240 páginas se prestan a la lectura en papel y a conservar el ejemplar en la estantería. En Kindle, el mismo texto se lleva entero en el móvil para leer fuera de casa.",
+      "texto": "Obscura Editorial edita Semilla, de Ania Ahlborn, en tapa blanda con 240 páginas y también en Kindle. Es una novela de terror publicada el 2026-06-03, ISBN 9791399127881, sin audiolibro entre sus formatos. La decisión es entre el impreso de 240 páginas y la lectura digital de Semilla.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anda de día, que la noche es mía: Historias sobre la muerte y el más allá, de María del Roxo, anuncia historias sobre la muerte y el más allá. Semilla, de Ania Ahlborn, se presenta con un título de una sola palabra y sin ese subtítulo temático.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412386684"
       ]
     }
   ],

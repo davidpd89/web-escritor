@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un libro de psicología sobre trauma, duelo y recuperación. No encaja con quien busca narrativa o un manual centrado en otro tema, porque el título de Vanessa Nahoul delimita esos tres asuntos.",
+      "texto": "Vanessa Nahoul ordena Trauma, duelo y recuperación alrededor de esos tres procesos nombrados en el título. Pax lo publica en 320 páginas, una extensión que anuncia un tratamiento desarrollado y no un folleto breve. Quien busque solo duelo o solo trauma encontrará aquí ambos términos unidos a recuperación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Trauma, duelo y recuperación se ofrece en tapa blanda en la edición de Pax, con 320 páginas. Es la opción a elegir si se va a consultar por tramos, llevar en un bolso o tenerlo a mano durante semanas, porque la cubierta flexible abulta menos que una rígida de ese grosor. Para regalarlo o guardarlo como libro de referencia en psicología, conviene proteger las esquinas, que en tapa blanda se doblan con el uso continuado.",
+      "texto": "Pax publica Trauma, duelo y recuperación en tapa blanda, con 320 páginas. Vanessa Nahoul no aparece en Kindle, tapa dura o audiolibro entre los formatos disponibles. La única presentación recogida es ese impreso flexible de extensión media-larga.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El duelo: Psicoterapia cognitivo-evolucionista y EMDR (LIBROS DE PSICOLOGIA), de Cecilia La Rosa y Antonio Onofri, comparte el duelo con Trauma, duelo y recuperación. Cecilia La Rosa y Antonio Onofri añaden psicoterapia cognitivo-evolucionista y EMDR en el título, frente a la tríada trauma, duelo y recuperación de Vanessa Nahoul.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788494801716"
       ]
     }
   ],

@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren una extensión contenida, de 184 páginas. No encaja con quien busca una novela histórica, de género o de gran extensión.",
+      "texto": "Narrativa contemporánea es la clasificación de Cuántas noches son esta noche, de Juan Domingo Aguilar. Sus 184 páginas y la pregunta por las noches contenida en el título definen una novela breve. La referencia a esta noche concentra el marco temporal anunciado.",
       "evidencias": [
         "categorias",
+        "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuántas noches son esta noche, de Juan Domingo Aguilar, consta en tapa blanda en la edición de La Navaja Suiza Editores. Sus 184 páginas forman un volumen ligero para llevar en bolso, leer en trayectos y terminar en pocas sesiones. La cubierta flexible se dobla con facilidad, así que no es la opción más resistente si va suelto entre llaves u otros objetos.",
+      "texto": "184 páginas componen Cuántas noches son esta noche en tapa blanda de La Navaja Suiza Editores. La edición en castellano lleva fecha 2025-02-05 y no figura en otro formato. El ISBN 9788410234086 identifica la presentación de Juan Domingo Aguilar.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
-        "autores",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El año en que hablamos con el mar y El cobertizo plantean marcos muy distintos: un año junto al mar frente a un cobertizo. Cuántas noches son esta noche reduce la medida a las noches y a una noche concreta. Esa escala temporal breve lo separa de ambos títulos afines.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410234185",
+        "isbn-9788410234123"
       ]
     }
   ],

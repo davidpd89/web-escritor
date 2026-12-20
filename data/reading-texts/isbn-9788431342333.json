@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca filosofía en castellano y quiere un volumen de 380 páginas sobre metafísica y humanismo. No encaja con quien busca cómic, narrativa juvenil o una guía práctica inmediata.",
+      "texto": "Orientado a lectores de tratados filosóficos que buscan un estudio sistemático de Jose M Torralba. Filosofia trascendental metafisica y humanismo reúne 380 páginas publicadas el 2026-11-18 por Ediciones Universidad de Navarra,s.a. Su enfoque combina tradición metafísica y formación humanística en un desarrollo extenso.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
-        "idioma"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 380 páginas publicadas por Ediciones Universidad de Navarra,s.a, útil para subrayar y consultar con calma. El soporte en papel facilita el estudio continuo de filosofía frente a la lectura rápida en pantalla.",
+      "texto": "Tapa blanda define la edición en castellano de Filosofia trascendental metafisica y humanismo. Ediciones Universidad de Navarra,s.a fija su extensión en 380 páginas bajo el ISBN 9788431342333.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "categorias"
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Estudios sobre teoria del conocimiento, de Alejandro Llano, comparte el registro académico y la vinculación con la tradición filosófica universitaria. Frente a Biociencias y humanismo: Reflexiones sobre ética, tecnociencia y vida (Fuera de Colección), de Luis Montuenga Badía, Miguel Pérez De Laborda, Filosofia trascendental metafisica y humanismo prioriza el eje trascendental y metafísico de Jose M Torralba antes que el debate biotecnológico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341909",
+        "isbn-9788431341398"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2bbe42fe359d7754",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

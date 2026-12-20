@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Basura / Garbage encaja con lectores de narrativa contemporánea que prefieren obras de extensión contenida. Sus 201 páginas permiten plantear una lectura relativamente breve frente a quienes buscan novelas extensas o prefieren géneros especializados como la fantasía.",
+      "texto": "Basura / Garbage, de Sylvia Aguilar Zéleny, pertenece a la narrativa contemporánea y presenta un título bilingüe que utiliza el mismo concepto en español e inglés. La obra se identifica mediante esa doble denominación y está publicada en castellano por PRH Grupo Editorial.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 201 páginas de Basura / Garbage en una edición en castellano. Por su extensión y encuadernación, resulta manejable para llevar en el bolso o la mochila y leer durante desplazamientos o descansos.",
+      "texto": "Basura / Garbage cuenta con una edición de 201 páginas en tapa blanda publicada por PRH Grupo Editorial. El volumen de Sylvia Aguilar Zéleny está escrito en castellano y lleva el ISBN 9798890987372.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cometas en el cielo / The Kite Runner, de Khaled Hosseini, comparte con Basura / Garbage la presentación de un título en español acompañado de su equivalente en inglés. La diferencia está en las imágenes elegidas: Khaled Hosseini alude a cometas en el cielo, mientras que Sylvia Aguilar Zéleny utiliza la basura como concepto central del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073865692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7cca65e2ba1d79dc",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

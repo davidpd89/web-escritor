@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Unicornia 8 - Unos patines voladores: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia), de Ana Punset, encaja con lectores infantiles que disfrutan de la fantasía y las aventuras en el universo Unicornia. Quien busque una historia independiente puede notar que forma parte de una serie numerada.",
+      "texto": "Unos patines voladores centran el título infantil de Ana Punset. Unicornia 8 - Unos patines voladores: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) se ubica en Universo Unicornia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,14 +13,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Unicornia 8 - Unos patines voladores: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia), de Ana Punset, solo está en tapa blanda de Montena, en castellano y con 128 páginas. El formato ligero facilita la lectura en sesiones cortas y el transporte en la mochila. Quien busque tapa dura o lectura digital no encontrará esas opciones para este título.",
+      "texto": "Unos patines voladores nombran el volumen 8 de Ana Punset, fechado por Montena el 2024-02-08. Está en castellano, en tapa blanda y con 128 páginas, con purpurina en la cubierta y la marca Universo Unicornia en el título. Su ISBN es 9788419746474 y los formatos disponibles no incluyen tapa dura, Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
         "idioma",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unicornia 10 - Una fiesta de pijamas: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) lleva una numeración posterior a la de este volumen. El episodio comparado se anuncia como fiesta de pijamas, mientras este se anuncia con patines voladores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419975676"
       ]
     }
   ],

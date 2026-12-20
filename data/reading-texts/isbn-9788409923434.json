@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca misterio en castellano con desarrollo en 322 páginas. La mirada verde, de Esteban Vilches, entra en misterio y thriller; no encaja con quien espera guía práctica o ensayo.",
+      "texto": "Esteban Vilches firma La mirada verde, novela de misterio de 322 páginas editada por Esteban Vilches Lozano. La mirada teñida de verde da título a una intriga de extensión media, clasificada solo en misterio y thriller.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en edición de Esteban Vilches Lozano. Sus 322 páginas piden marcapáginas y lectura en mesa, sin versión Kindle ni audiolibro en los formatos disponibles.",
+      "texto": "322 páginas en tapa blanda, en castellano, forman la edición de Esteban Vilches Lozano de La mirada verde, de Esteban Vilches, con fecha editorial de 2026-11-07. No hay Kindle ni tapa dura para esta novela clasificada en misterio y thriller, así que la lectura queda en ese único volumen impreso de extensión media.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "idioma",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mirada indiscreta, de Ángel Burgas, comparte la mirada como palabra central con La mirada verde. Esteban Vilches la tiñe de verde, mientras Ángel Burgas la califica de indiscreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410860094"
       ]
     }
   ],

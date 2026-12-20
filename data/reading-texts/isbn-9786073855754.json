@@ -4,30 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las memorias y en la dimensión personal de la creación artística. Responde menos a quienes buscan una novela de ficción o un manual práctico de arte.",
+      "texto": "Amandititita, también citada como Amanda Lalena Escalante, firma este relato incluido en biografías y memorias. Quien sigue su trabajo y busca su historia contada en primera persona tiene aquí el título central.",
       "evidencias": [
-        "categorias"
+        "autores",
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro se sitúa en la intersección entre la escritura biográfica y el ámbito artístico. Su enfoque pertenece a la literatura de memorias, frente al tratamiento exclusivamente técnico de las disciplinas creativas.",
+      "texto": "Un día contaré esta historia / One Day I Will Tell This Story presenta el pasado como materia del relato. Penguin Random House Grupo Editorial lo clasifica además en arte y diseño, junto a biografías y memorias.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite transportar sus 272 páginas con comodidad durante los desplazamientos cotidianos. Es un formato pensado para la lectura personal y fácil de guardar junto a otros volúmenes de memorias.",
+      "texto": "Amandititita y Amanda Lalena Escalante aparecen como autoras de esta edición de 272 páginas. Penguin Random House Grupo Editorial la publicó en tapa blanda el 2025-07-22. No hay versión en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trece latas de atún / Thirteen Cans of Tuna comparte autoría de Amandititita y Amanda Lalena Escalante. La diferencia está en el planteamiento anunciado por cada título: contar esta historia frente a las trece latas de atún.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073883375"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f2eeb81dd08b7a70",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de romance contemporáneo interesados también en las relaciones familiares. Por su orientación sentimental, queda fuera de las preferencias de quienes buscan principalmente aventuras, investigación criminal o ficción histórica.",
+      "texto": "Quienes sigan el romance contemporáneo de Colleen Hoover tienen aquí una entrega de 384 páginas en formato de bolsillo. Primer amor (Heart Bones) (Bestseller) aparece en Booket con fecha del 20 de mayo de 2026. El catálogo lo sitúa en Romance bajo el sello indicado.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "edicion",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 384 páginas de la edición de bolsillo en tapa blanda ofrecen un volumen físico pensado para transportar. La versión Kindle permite ajustar el tamaño de letra y continuar la lectura desde dispositivos compatibles sin llevar el ejemplar.",
+      "texto": "Tapa blanda y Kindle conviven en las opciones registradas para esta edición de 384 páginas en castellano. El sello Booket identifica el impreso como libro de bolsillo publicado el 20 de mayo de 2026 con ISBN 9788408319733. La ficha no recoge edición en tapa dura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Hopeless. Tocando el cielo: Por la autora de Romper el círculo: 1, de Colleen Hoover, este título prescinde del marcaje numérico de serie y reduce su extensión a 384 páginas. Con Primer amor (Heart Bones) (Bestseller) no hay contraste de autoría, pero sí de presentación al incorporar Kindle junto al bolsillo.",
+      "evidencias": [
+        "afines_catalogo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408325475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e8a4e39d493f24c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

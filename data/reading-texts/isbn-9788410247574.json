@@ -1,29 +1,40 @@
 {
   "id": "isbn-9788410247574",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a quienes busquen un volumen de 376 páginas de Inocencio Arias dentro de arte y diseño, con un título que alude a política, dinero, sexo y censura. Se ajusta menos a quienes prefieran lecturas breves o ajenas a estos temas.",
+      "texto": "Político, dinero, sexo y censura son los ejes que anuncia Hollywood al descubierto: Politico, dinero, sexo y censura (Fuera de coleccion), de Inocencio Arias. El foco está en Hollywood y en esos cuatro asuntos, dentro de Fuera de coleccion.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 376 páginas editadas por Notorious Ediciones. Es un formato práctico para transportar y subrayar, aunque carece de edición en tapa dura, Kindle o audiolibro.",
+      "texto": "Notorious Ediciones publica Hollywood al descubierto: Politico, dinero, sexo y censura (Fuera de coleccion) en tapa blanda. El volumen suma 376 páginas y no consta en otro formato.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Capitales de cine (Fuera de coleccion) comparte colección y materia cinematográfica, con varios autores firmantes. Hollywood al descubierto: Politico, dinero, sexo y censura (Fuera de coleccion) es obra de Inocencio Arias y centra el subtítulo en político, dinero, sexo y censura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409762361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "912914639facd0a6",
-  "origen": "gemini-web"
+  "fuente_hash": "cc064f708de3bc8b",
+  "origen": "meta-web"
 }

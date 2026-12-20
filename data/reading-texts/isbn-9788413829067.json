@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788413829067",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a estudiantes de medicina y profesionales sanitarios interesados en ampliar o repasar conocimientos de ginecología. Por su carácter especializado, responde a necesidades de formación distintas de las de quienes buscan una introducción divulgativa a la salud femenina.",
+      "texto": "Gonzalez-Merlo. Ginecologia trata una especialidad médica concreta: la ginecología. La obra de Eduardo González Bosquet pertenece al ámbito de los manuales y la formación, por lo que su enfoque temático responde a necesidades de estudio y consulta de esta disciplina.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 536 páginas del manual durante las consultas frecuentes y las sesiones de estudio. La edición Kindle permite transportar la obra en un dispositivo electrónico, localizar términos mediante la búsqueda de texto y realizar anotaciones digitales sin ocupar espacio físico.",
+      "texto": "Gonzalez-Merlo. Ginecologia ofrece dos formatos: tapa dura y Kindle. La edición impresa de Elsevier tiene 536 páginas en castellano; Kindle constituye la alternativa digital de la misma obra de Eduardo González Bosquet.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enfermería y envejecimiento comparte con Gonzalez-Merlo. Ginecologia su vinculación con la formación sanitaria, aunque se centra en la enfermería y el envejecimiento. La obra de Eduardo González Bosquet delimita su materia a la ginecología, mientras que el título de Julia González Vaca y sus coautoras señala otro campo de atención sanitaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788413828459"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69c643d2c755bb6f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "865964fcdc209503",
+  "origen": "copilot-web"
 }

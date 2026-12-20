@@ -1,27 +1,45 @@
 {
   "id": "isbn-9789561238244",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de economía y empresa interesados en metros cuadrados, como indica el título. Con 176 páginas, no es una lectura para quien busque una novela o un tratado extenso.",
+      "texto": "Con Peras y metros cuadrados sitúa a Francisco Ackermann en economía y empresa con los metros cuadrados como pista central del título. Zig-zag lo publicó en 2025 en castellano, así que la búsqueda que resuelve es la de un libro económico reciente ligado a superficie, no la de una novela con ese mismo juego de palabras.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda sirve para leer y anotar sus 176 páginas en papel; Kindle permite llevarlo en el móvil y retomarlo en trayectos. Para regalar, el papel se entrega mejor que el archivo.",
+      "texto": "9789561238244 identifica el ejemplar en tapa blanda de Zig-zag, con 176 páginas. Junto a ese impreso figura Kindle como segunda vía, de modo que Con Peras y metros cuadrados se lee en papel o en pantalla sin pasar por audiolibro.",
       "evidencias": [
+        "isbn13",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AHORA, AHORRA: Defensa teórica y práctica del ahorro en diez argumentos (Acción Empresarial) se centra en el ahorro. Con Peras y metros cuadrados, de Francisco Ackermann, pone los metros cuadrados en primer plano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388130168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "92274b835ebd903b",
+  "fuente_hash": "1a20cfc14e8cc1e9",
   "origen": "meta-web"
 }

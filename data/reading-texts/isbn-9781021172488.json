@@ -1,32 +1,41 @@
 {
   "id": "isbn-9781021172488",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee textos místicos y quiere adentrarse en la obra de Maria de Jesús Agreda sobre la Ciudad de Dios. Quien busque una introducción breve, un ensayo actual o una lectura ligera encontrará un libro extenso y de lenguaje devocional.",
+      "texto": "Mística Ciudad De Dios, Milagro De Su Omnipotencia Y Abismos De Gracia... firma Maria de Jesús Agreda. El título marca su carácter místico y esos abismos de gracia, diferenciándolo de una novena o de ejercicios de retiro. Las 658 páginas lo hacen el volumen más extenso de este conjunto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aquí no hay que elegir entre formatos: la edición de Legare Street Press sale en tapa blanda y en castellano. Sus 658 páginas piden un sitio fijo de lectura y sesiones por partes, no un libro de trayecto. Mística Ciudad De Dios, Milagro De Su Omnipotencia Y Abismos De Gracia..., de Maria de Jesús Agreda, se presta a marcar pasajes y volver a ellos, así que conviene tenerlo a mano en casa.",
+      "texto": "658 páginas alcanza la edición en tapa blanda de Legare Street Press. No consta otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Exercicios Espirituales De Retiro... anuncia ejercicios de retiro, frente a la Mística Ciudad De Dios de Agreda. Alianza De Amor Con El Corazón De Jesús... centra su título en el Corazón de Jesús.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021298300",
+        "isbn-9781021295101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27a44d238fdb7d68",
+  "fuente_hash": "c1b8532c6fa505d2",
   "origen": "meta-web"
 }

@@ -1,40 +1,42 @@
 {
   "id": "isbn-9791387748371",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para personas experimentadas, como indica el título, este cuaderno de 72 páginas apunta a quien ya tiene práctica en este tipo de pasatiempos. Quien empiece desde cero puede encontrarlo menos ajustado a su nivel.",
+      "texto": "Para personas experimentadas advierte el subtítulo del Cuaderno Golden Blackie Books. Vol. 6, de Pau Valls y María López Villodres. El título lo identifica como el n.º 6 y lo reserva a quien ya tiene experiencia con estos cuadernos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "72 páginas en tapa blanda hacen un cuaderno fácil de abrir sobre una mesa y de guardar después. Es el formato recogido para este Vol. 6.",
+      "texto": "72 páginas en tapa blanda forman Cuaderno Golden Blackie Books. Vol. 6: Para personas experimentadas, de Pau Valls y María López Villodres, en Blackie Books. El título lo identifica como el Vol. 6 y la edición del 2026-06-03, ISBN 9791387748371, no tiene Kindle ni audiolibro. Es un cuaderno breve, únicamente impreso y pensado para personas experimentadas.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La cita (Magnánimos), de Pau Valls, comparte uno de los nombres de la cubierta con este cuaderno firmado también por María López Villodres. Aquel título no se presenta como cuaderno ni como Vol. 6.",
+      "texto": "Kakebo Blackie Books 2027. EL ORIGINAL.: El método japonés para aprender a ahorrar, de Cinta Arribas, Raül Sànchez-Serrano y Comité Blackie, comparte Blackie Books en el título, pero trata de ahorrar. Cuaderno Golden Blackie Books. Vol. 6: Para personas experimentadas se define por su nivel, para personas experimentadas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788419605429"
+        "isbn-9791388154171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a333ff81d649cf48",
+  "fuente_hash": "7ceab63a2d469758",
   "origen": "meta-web"
 }

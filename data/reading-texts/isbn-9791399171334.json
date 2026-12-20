@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791399171334",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los fundamentos teóricos del psicoanálisis y su relación con el lenguaje. Su atención a conceptos como el estadio del espejo y la estructura discursiva lo aleja de los libros de psicología centrados en consejos cotidianos.",
+      "texto": "Releer a Lacan constituye el eje de este estudio de Ruben Carmine Fasolino, orientado a lectores familiarizados con el psicoanálisis y su diálogo con Freud. El texto recorre el estadio del espejo, el grafo del deseo, los cuatro discursos, lalangue, el nudo borro meo y el sinthome.",
       "evidencias": [
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 240 páginas de análisis psicoanalítico. El formato físico permite subrayar conceptos, incorporar anotaciones y regresar a los pasajes dedicados a las estructuras del lenguaje y del deseo.",
+      "texto": "Doscientas cuarenta páginas en tapa blanda integran la edición de Materia Oscura en castellano, publicada el 25 de noviembre de 2026. El ser (y) la letra no registra otras ediciones alternativas en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Introducción clínica al psicoanálisis lacaniano: Teoría y técnica (Biblioteca de Psicoanálisis), de Bruce Fink prioriza la vertiente clínica y técnica, mientras Ruben Carmine Fasolino enfatiza el cruce con la lingüística y la hermenéutica. Nueva clínica psicoanalítica y la teoría de freud, la 2a ed (Psicologia y psicoanalisis), de André Green revisa la herencia freudiana desde una perspectiva clínica distinta.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789505182763",
+        "isbn-9788425453953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8df5d23ae0837c78",
-  "origen": "chatgpt-web"
+  "fuente_hash": "94132e1f0b29e283",
+  "origen": "gemini-web"
 }

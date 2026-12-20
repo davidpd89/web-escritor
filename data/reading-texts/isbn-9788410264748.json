@@ -4,24 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Astral panic (Novela grafica) se dirige al público juvenil interesado en el humor y la narrativa gráfica. Encaja menos con quienes prefieren historias desarrolladas exclusivamente mediante la prosa o buscan lecturas alejadas del registro humorístico.",
+      "texto": "Astral panic (Novela grafica), de Katie Hicks, combina novela gráfica, público juvenil y humor según su clasificación. Ediciones la Cúpula la publica en castellano con 192 páginas. El título une lo astral con el pánico, una pista del tono antes de abrir el volumen.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite leer esta novela gráfica en un volumen de 192 páginas. La cubierta flexible facilita su transporte y resulta práctica para quienes alternan la lectura en casa con los desplazamientos.",
+      "texto": "Katie Hicks y Ediciones la Cúpula, S.l. firman la edición en castellano de Astral panic (Novela grafica), fechada el 2026-09-03 e identificada por el ISBN 9788410264748. Son 192 páginas en tapa blanda para una novela gráfica juvenil con humor. Kindle, tapa dura y audiolibro no aparecen entre los formatos registrados.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "edicion",
+        "idioma",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13",
         "numero_paginas",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Croqueta y Empanadilla 1, de Ana Oncina, comparte la novela gráfica con Astral panic (Novela grafica). Katie Hicks titula desde un pánico astral; Ana Oncina, desde Croqueta y Empanadilla.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418809118",
+        "isbn-9788410264755"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2c46b39ca102a4d0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

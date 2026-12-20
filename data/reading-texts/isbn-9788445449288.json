@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788445449288",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando Borrás Amblar y José Vicente Navarro Alcázar tratan los regímenes especiales del impuesto sobre sociedades con comentarios y casos prácticos. Quien no trabaje con fiscalidad societaria encontrará un manual jurídico muy específico.",
+      "texto": "Fernando Borrás Amblar y José Vicente Navarro Alcázar comentan regímenes especiales del impuesto sobre sociedades con comentarios y casos prácticos. El título lo identifica como (2) y su clasificación es Manuales y formación y Derecho.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Impuesto sobre sociedades (2). Regímenes especiales Comentarios y casos prácticos llega a 800 páginas en tapa blanda de CEF, sin Kindle ni audiolibro. Su tamaño lo orienta a consulta en mesa, con marcadores entre regímenes especiales y casos prácticos. Para desplazarlo a diario entre despacho y cliente resulta un tomo pesado de transportar.",
+      "texto": "CEF edita 800 páginas en tapa blanda, con fecha 2026-01-26, para estos comentarios y casos prácticos sobre sociedades. La lista de formatos disponibles se limita a tapa blanda.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casos prácticos sobre la fiscalidad de las «holding» y sus grupos (monografico) comparte fiscalidad y casos prácticos. Impuesto sobre sociedades (2). Regímenes especiales Comentarios y casos prácticos (Impuesto sobre sociedades. Comentarios y casos prácticos) se limita a regímenes especiales de sociedades.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370650186"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6ad7d2cbb077130",
+  "fuente_hash": "de793c7613d7317f",
   "origen": "meta-web"
 }

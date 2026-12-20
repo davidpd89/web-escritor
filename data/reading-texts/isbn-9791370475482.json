@@ -1,26 +1,39 @@
 {
   "id": "isbn-9791370475482",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que trabajan o estudian la relación entre inteligencia artificial, cirugía y derecho. Sus 1032 páginas lo alejan de quien busca una introducción breve o una lectura de ocio.",
+      "texto": "Cirugía 4.0 y salud digital con incidencias jurídicas: Juan Antonio Moreno Martínez reúne perspectivas tecnológicas, médicas y legales. Esa triple mirada define a quién interesa el análisis de la inteligencia artificial aplicada a ese ámbito.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura la tapa blanda para un volumen de 1032 páginas, más manejable que una encuadernación rígida de ese grosor. Conviene para consulta en mesa; para llevarlo a diario resulta voluminoso.",
+      "texto": "1032 páginas en tapa blanda publica Editorial Dykinson para este estudio. Es un volumen único y extenso, sin otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia artificial en el sistema penal acusatorio: Desafíos, aplicaciones y perspectivas jurídicas, de Patricia Alejandra Gutiérrez Ramírez, coincide en el enfoque jurídico de la inteligencia artificial. Cambia el campo, sistema penal acusatorio frente a cirugía 4.0 y salud digital. Comentarios al Reglamento Europeo de Inteligencia Artificial, de Moisés Barrio Andrés, se centra en un reglamento concreto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786630314892",
+        "isbn-9791388078798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6b453126cf9b862",
+  "fuente_hash": "a878f3c9502f31e7",
   "origen": "meta-web"
 }

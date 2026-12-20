@@ -1,32 +1,45 @@
 {
   "id": "isbn-9788419640949",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores adultos vinculados a la oración, la pastoral, la catequesis o el estudio de los sacramentos. Quien busque una obra ajena al ámbito religioso o una novela de entretenimiento no encontrará aquí su registro.",
+      "texto": "Sacramentos, pastoral y catequesis articulan El padrenuestro, para orar mejor. (Sacramentos, pastoral, catequesis) para lectores interesados en la oración cristiana. José Román Flecha firma una obra breve de 164 páginas centrada en el padrenuestro dentro del ámbito de la religión y la espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la única opción disponible para El padrenuestro, para orar mejor. (Sacramentos, pastoral, catequesis), de José Román Flecha, en castellano. Sus 164 páginas publicadas por Edibesa el 2026-12-14 resultan ligeras para llevar a sesiones de catequesis, retiros o reuniones de grupo. Si buscas lectura en el móvil, audiolibro o una encuadernación rígida para biblioteca, esta edición no cubre ese uso.",
+      "texto": "Tapa blanda de 164 páginas es la única edición recogida en el catálogo para El padrenuestro, para orar mejor. (Sacramentos, pastoral, catequesis). Publicada por Edibesa el 14 de diciembre de 2026 en castellano, reúne la extensión completa de la obra en un solo volumen físico.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El credo (Sacramentos, pastoral, catequesis) comparte autor, José Román Flecha, y el mismo marco de sacramentos, pastoral y catequesis que El padrenuestro, para orar mejor. (Sacramentos, pastoral, catequesis). Mientras el primero gira en torno a la confesión de fe, este volumen de 164 páginas enfoca la oración del padrenuestro.",
+      "evidencias": [
         "titulo",
         "autores",
-        "idioma",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419640956"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1ce57e0f5d41495",
+  "fuente_hash": "c18f91a309c11cba",
   "origen": "gemini-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando las mujeres mandaban: Viaje a la historia del matriarcado (Divulgación), de Mara Malibrán, encaja con lectores de ensayo interesados en la historia del matriarcado y en la divulgación histórica. No encaja con quien busca ficción o historia política reciente, porque la obra se encuadra en ensayo.",
+      "texto": "La historia del matriarcado es el objeto de Cuando las mujeres mandaban: Viaje a la historia del matriarcado (Divulgación), de Mara Malibrán. Su enfoque histórico y divulgativo se orienta a lectores adultos interesados en estudiar las formas de autoridad femenina a través del pasado.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 256 páginas de Cuando las mujeres mandaban: Viaje a la historia del matriarcado (Divulgación) facilitan la lectura lineal y el préstamo. En Kindle, la edición de RBA Libros de 256 páginas se transporta completa y permite buscar términos.",
+      "texto": "Cuando las mujeres mandaban: Viaje a la historia del matriarcado (Divulgación) se publica en tapa blanda y Kindle. La edición impresa de RBA Libros contiene 256 páginas en castellano, mientras que Kindle permite acceder al texto en formato digital.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los trabajos de las mujeres: Mujeres, telas y sociedad en la antigüedad (Ensayo), de Elizabeth Wayland Barber, comparte con Cuando las mujeres mandaban: Viaje a la historia del matriarcado (Divulgación) el estudio histórico de las mujeres. El primero delimita su tema al trabajo textil y la sociedad antigua; Mara Malibrán toma como eje la historia del matriarcado y la autoridad femenina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399105797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "de75d0f83129b1a2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

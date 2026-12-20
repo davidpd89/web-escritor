@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788419287557",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sixto González-Víllora propone mejorar el rendimiento cognitivo desde la actividad física en 266 páginas. Quien busca solo rutinas de ejercicio sin relación con la mente no encuentra aquí ese planteamiento.",
+      "texto": "Sixto González-Víllora propone mejorar el rendimiento cognitivo desde la actividad física, como anuncia el subtítulo Propuestas para mejorar el rendimiento cognitivo. Hackeando la mente desde la actividad física suma 266 páginas en Educación, en castellano. La editorial lo incluye en ensayo.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "266 páginas de propuestas para mejorar el rendimiento cognitivo desde la actividad física se consultan mejor en tapa blanda, marcando lo aplicable y retomando apartados. El ejemplar impreso permite trabajar junto a notas propias sin depender de una pantalla.",
+      "texto": "266 páginas tiene el impreso en tapa blanda de Educación, y Hackeando la mente desde la actividad física también está en Kindle. La edición en castellano se publicó el 2 de marzo de 2026. No consta audiolibro ni tapa dura.",
       "evidencias": [
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mente de juego: Psicología clínica, rendimiento mental y construcción de equipos aplicada al fútbol de competición. se aplica al fútbol de competición. González-Víllora vincula actividad física y rendimiento cognitivo sin limitarlo a ese deporte en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409824816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3560bf53fc95a3fc",
+  "fuente_hash": "2d3dc1afab190ed0",
   "origen": "meta-web"
 }

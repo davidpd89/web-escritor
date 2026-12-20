@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788429333244",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de religión y espiritualidad que aceptan una lectura de 328 páginas de José María Rodríguez Olaizola. No encaja con quien busca una guía breve o ficción juvenil.",
+      "texto": "Bailar con dios (EL POZO DE SIQUEM): 505 (El Pozo de Siquén), de José María Rodríguez Olaizola, pertenece al ámbito de la espiritualidad religiosa. El título lo identifica como el n.º 505 de El Pozo de Siquén, una referencia útil para quienes siguen las publicaciones de esta colección.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es práctica para leer por partes y subrayar en un volumen de 328 páginas. Al ser la opción disponible, conviene a quien prefiere papel ligero frente a un tomo rígido.",
+      "texto": "Las 328 páginas de Bailar con dios (EL POZO DE SIQUEM): 505 (El Pozo de Siquén) se publican en tapa blanda. Editorial SAL Terrae presenta esta obra de José María Rodríguez Olaizola en castellano, con el ISBN 9788429333244 para identificar el volumen dentro de la colección.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contar a Jesús (EL POZO DE SIQUEM): Lectura orante de 24 textos del evangelio: 503 (El Pozo de Siquén), de Dolores Aleixandre, comparte con Bailar con dios (EL POZO DE SIQUEM): 505 (El Pozo de Siquén) su pertenencia a El Pozo de Siquén y su orientación espiritual. Dolores Aleixandre plantea expresamente una lectura orante de textos evangélicos; José María Rodríguez Olaizola presenta su obra bajo el título Bailar con dios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788429333107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e908d0a3e2ab6738",
-  "origen": "meta-web"
+  "fuente_hash": "4f3b0390f465db54",
+  "origen": "copilot-web"
 }

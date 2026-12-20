@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de la novela histórica con bandoleros y de las aventuras ambientadas en otro tiempo. El Pálido: Historia de un bandolero: 23 (Partal), de Sergio Molina Reina, pide interés por ese pasado; quien busque una historia actual o un relato breve no lo encontrará aquí.",
+      "texto": "Sergio Molina Reina sitúa El Pálido: Historia de un bandolero: 23 (Partal) en la tradición del bandolerismo, con un conflicto de aventuras anclado en la reconstrucción histórica. El título lo identifica como el n.º 23 de Partal y suma 320 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para llevar y leer durante varios días. Sus 320 páginas lo hacen un volumen manejable para la lectura en casa o fuera; no hay en este caso otra edición entre la que elegir.",
+      "texto": "Tapa blanda es el único formato disponible de El Pálido: Historia de un bandolero: 23 (Partal), con 320 páginas editadas por Editorial Nazarí S.l. La publicación fechada el 2026-11-06 en castellano no figura con edición digital ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hidalgo; la última aventura de don quijote (Novela Histórica), de Sergio Gil Torrijos coincide con El Pálido: Historia de un bandolero: 23 (Partal) en el cruce entre pasado y peripecia, pero gira en torno a una relectura literaria. Desterrados de castilla: Aventura, traición y venganza en las Indias, de Antonio Ortega Castro desplaza la acción hacia el ámbito ultramarino.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370204297",
+        "isbn-9788410907478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2415c48466eb3720",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

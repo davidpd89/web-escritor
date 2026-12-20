@@ -1,32 +1,36 @@
 {
   "id": "isbn-9791388502606",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blanqueamiento dental, de Rosa Izquierdo Soler, encaja con quien necesita consultar el tema en 32 páginas, sin una obra extensa. Su enfoque de manual lo hace más útil para consulta puntual que para quien busque narrativa o divulgación general.",
+      "texto": "Blanqueamiento dental, de Rosa Izquierdo Soler, se centra en una intervención concreta del ámbito odontológico. Su identificación como obra de formación y su tema específico la sitúan entre las publicaciones dirigidas al estudio del blanqueamiento de los dientes.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda. Con 32 páginas, resulta fácil de llevar y de consultar junto al material de trabajo.",
+      "texto": "Las 32 páginas de Blanqueamiento dental se presentan en una edición de tapa blanda de Palmito Books. El libro de Rosa Izquierdo Soler está publicado en castellano, con fecha del 23 de octubre de 2026, y reúne su materia en un volumen de extensión reducida.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Trastornos de conducta alimentaria y repercusión en la cavidad oral., de la misma autora, comparte el ámbito de la cavidad oral y el formato breve de consulta. Blanqueamiento dental se centra en un procedimiento concreto, mientras el otro aborda la repercusión de unos trastornos en la boca.",
+      "texto": "Trastornos de conducta alimentaria y repercusión en la cavidad oral., de Rosa Izquierdo Soler, comparte con Blanqueamiento dental la atención a la salud de la boca y la misma autoría. La primera obra estudia la relación entre trastornos alimentarios y alteraciones orales; Blanqueamiento dental delimita su asunto a un tratamiento odontológico específico.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388502613"
@@ -35,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb01bdcc33b3b7ca",
-  "origen": "meta-web"
+  "fuente_hash": "e53dd835ab05e538",
+  "origen": "copilot-web"
 }

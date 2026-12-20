@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todo lo inolvidable: Antología poética: 1310 reúne una propuesta de lectura poética firmada por Alejandro Guillermo Roemmers. Sus 84 páginas encajan con quien busca una antología de extensión breve, pero no con quien espera una narración en prosa, una novela de trama continuada o un ensayo sobre literatura.",
+      "texto": "Alejandro Guillermo Roemmers reúne su poesía en una antología de 84 páginas titulada Todo lo inolvidable: Antología poética: 1310. Quien prefiere una selección breve de un solo autor encuentra aquí ese formato.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen de Alejandro Guillermo Roemmers tiene 84 páginas y se publica en tapa blanda. Esta edición en castellano de Visor Libros permite leer la antología en papel, conservarla y regresar a sus poemas sin depender de un dispositivo electrónico. Su extensión corresponde a un libro de poesía relativamente breve.",
+      "texto": "84 páginas en tapa blanda reúnen Todo lo inolvidable: Antología poética: 1310, de Alejandro Guillermo Roemmers, en Visor Libros. La numeración 1310 y la fecha del 20 de mayo de 2026 identifican esta edición en castellano. Kindle y audiolibro no figuran entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La otra mitad del sueño me pertenece: Antología poética: 1308, de Alicia Gallienne, comparte la forma de antología poética numerada. Alejandro Guillermo Roemmers ocupa el 1310, dos números después del 1308 de Alicia Gallienne.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387745387"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e4079ac502d08980",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

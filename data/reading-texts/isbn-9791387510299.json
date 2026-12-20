@@ -1,30 +1,44 @@
 {
   "id": "isbn-9791387510299",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pablo Saiz-González escribe Educación física con significado. Un nuevo Horizonte educativo en 160 páginas. Interesa a quien trabaja o estudia educación física, no a quien busca ficción deportiva.",
+      "texto": "Pablo Saiz-González plantea una educación física con significado como nuevo horizonte educativo. Sus 160 páginas se dirigen al ámbito de la educación física y su sentido formativo.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Educación ofrece tapa blanda y Kindle para 160 páginas sobre educación física. El papel viene bien para anotar al margen antes de una clase o una sesión de formación. Kindle permite consultar el texto en el móvil y llevarlo junto a otros materiales docentes.",
+      "texto": "Pablo Saiz-González puede leerse en papel o en Kindle en Educación física con significado. Un nuevo Horizonte educativo. La versión impresa suma 160 páginas en tapa blanda, en castellano, dentro de la editorial Educación. No consta tapa dura para esta referencia fechada el 2 de marzo de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Educación Física en Secundaria: planificación curricular y propuestas para el aula, de Gabriel González Rojo, concreta el nivel de Secundaria y la planificación curricular. Pablo Saiz-González formula en cambio un horizonte educativo general para una educación física con significado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388535642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "212a066a4730216f",
+  "fuente_hash": "28a8c94187acc287",
   "origen": "meta-web"
 }

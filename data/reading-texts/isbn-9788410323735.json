@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en textos religiosos y clásicos, en una edición de 384 páginas atribuida a Mateo. Quien busque narrativa contemporánea de ficción encontrará un planteamiento muy distinto.",
+      "texto": "Mateo aparece como autor de Evangelio liberado, clasificado en clásicos y religión y espiritualidad. El término liberado en el título marca el carácter de esta edición de Clásicos Liberados.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, más duradera para consultar y releer sus 384 páginas. También es el formato más adecuado si se piensa como ejemplar para conservar o regalar.",
+      "texto": "Evangelio liberado, de Mateo, tiene 384 páginas en tapa dura y en castellano. Clásicos Liberados lo publicó el 2025-10-01 y entre los formatos disponibles figura esa edición impresa, clasificada en clásicos y religión y espiritualidad.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro del Génesis: liberado, de Javier Alonso, comparte el calificativo liberado y un texto bíblico en el título, Génesis frente a Evangelio. El libro del tao liberado, de LAOZI, mantiene liberado pero desplaza el referente al tao.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418733383",
+        "isbn-9791387748623"
       ]
     }
   ],

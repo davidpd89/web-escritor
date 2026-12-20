@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Víctor Conde firma La caja infinita: 128, una novela de ciencia ficción de 288 páginas. Quien busque realismo o una historia sin elementos especulativos encontrará un planteamiento distinto desde el título.",
+      "texto": "La caja infinita: 128, de Víctor Conde, se clasifica como misterio y thriller y como ciencia ficción. Sus 288 páginas en Alamut plantean una caja infinita como elemento central, con el n.º 128 en el título.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La caja infinita: 128, de Víctor Conde, llega en tapa dura de Alamut con 288 páginas, un formato que protege el tomo al prestarlo, releerlo o guardarlo en la estantería. Su grosor es manejable para leer en casa, aunque la cubierta rígida pesa más que una flexible si se lleva a diario. Al no haber Kindle, quien lea en el móvil o busque pasajes en pantalla tendrá que usar el ejemplar físico.",
+      "texto": "Alamut publica La caja infinita: 128, de Víctor Conde, en tapa dura en castellano de 288 páginas, fechada el 2026-06-25. La clasificación registrada combina misterio y thriller con ciencia ficción. No aparecen tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Disolución (Ciencia Ficción), de Nicholas Binge, anuncia una disolución, mientras La caja infinita: 128, de Víctor Conde, anuncia una caja infinita. Ambos se mueven en la ciencia ficción, pero uno pone el foco en disolverse y el otro en un objeto sin fin.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445021941"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "606c2b1337bc4d53",
+  "fuente_hash": "0d4a8d55e8bc1d5a",
   "origen": "meta-web"
 }

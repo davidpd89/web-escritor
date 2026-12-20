@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MÁS (la continuación del bestseller del Sunday Times QUIERO) (Literatura Juvenil) de Gillian Anderson encaja con quien sigue la línea del título anterior QUIERO y busca un texto incluido en biografías y memorias. No encaja con quien busca una novela juvenil de ficción pura sin base ensayística.",
+      "texto": "MÁS (la continuación del bestseller del Sunday Times QUIERO) (Literatura Juvenil) llega firmado por Gillian Anderson como continuación de QUIERO. Su ficha editorial lo vincula a biografías y memorias, pese a que el propio título incorpora la mención a literatura juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 312 páginas en edición de Ediciones Camelot0. Ese volumen en tapa blanda resulta manejable para lectura continuada y subrayado.",
+      "texto": "Ediciones Camelot0 distribuye el volumen bajo la ficha Tapa blanda · Ediciones Camelot0, con 312 páginas y sin edición Kindle ni audiolibro listados. Registra el ISBN 9791399302325, fecha 2026-11-19 e idioma castellano. Si se necesita lectura en pantalla o audio, no consta otra presentación en el catálogo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "96e284e7796a3358",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

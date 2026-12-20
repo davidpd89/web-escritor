@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en el pensamiento de Sartre y en la discusión filosófica mediante argumentos. Sartre contra la corriente: Argumentos para un retorno (CONTRACORRIENTES), de Eduardo Grüner, pertenece al ámbito del ensayo y la filosofía, por lo que se aleja de la narrativa de ficción.",
+      "texto": "Eduardo Grüner firma este ensayo sobre Sartre contra la corriente: Argumentos para un retorno (CONTRACORRIENTES) bajo el sello Marea. Quien busque una aproximación filosófica de extensión media encontrará aquí un volumen de 264 páginas publicado en 2026-12-07.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y consultar físicamente las 264 páginas de Sartre contra la corriente: Argumentos para un retorno (CONTRACORRIENTES). La edición Kindle ofrece una alternativa digital para llevar el ensayo en un lector electrónico o en el móvil, sin transportar el volumen impreso.",
+      "texto": "Con 264 páginas en su edición impresa, Sartre contra la corriente: Argumentos para un retorno (CONTRACORRIENTES) convive con la versión Kindle. La encuadernación física de Marea es en tapa blanda, mientras que la alternativa digital prescinde del papel.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Curso de filosofía: De Sócrates a Foucault (Argumentos), de Dardo Scavino comparte el terreno del debate filosófico en castellano. También dialoga con Contra la Ilustración oscura: Marx y Nietzsche frente al transhumanismo aceleracionista (Ensayo), de Carlos Fernández Liria, por su postura crítica frente a corrientes dominantes.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387833367",
+        "isbn-9788433949370"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6500d92b2168df7a",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

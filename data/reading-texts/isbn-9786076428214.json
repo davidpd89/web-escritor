@@ -1,26 +1,42 @@
 {
   "id": "isbn-9786076428214",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de Derecho y lectores interesados en los fundamentos jurídicos de la posesión romana. Su atención al origen y las distintas clases de posesión responde a un interés especializado, alejado de la divulgación histórica general.",
+      "texto": "La possessio romana es el objeto de estudio de Laura Velázquez, desde su origen hasta su concepto y sus clases. El número 1065 de Doctrina Jurídica sitúa la obra en un trabajo jurídico especializado sobre esa institución romana.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 374 páginas y permite alternar la lectura continuada con la consulta puntual. El formato facilita su transporte entre casa, biblioteca y lugar de estudio, además de permitir anotaciones sobre el papel.",
+      "texto": "Instituto de Investigaciones Juridicas edita el volumen en tapa blanda, con 374 páginas en castellano. Los formatos disponibles se limitan a esa edición impresa de Doctrina Jurídica.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Legitimidad judicial a debate: 1079 (Doctrina Jurídica) comparte colección y planteamiento jurídico, aunque trata la legitimidad judicial. Frente a ese debate, Laura Velázquez reconstruye una figura concreta, la possessio romana, en su origen, concepto y clases.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786076471883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07e625d4330680b9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "39cca3f0dba49e65",
+  "origen": "meta-web"
 }

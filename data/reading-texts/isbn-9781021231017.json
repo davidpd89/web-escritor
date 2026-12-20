@@ -1,28 +1,43 @@
 {
   "id": "isbn-9781021231017",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diccionario De Medicina Veterinaria Práctica..., de Louis Valentin Delwart, encaja con quien consulta términos y prácticas de la veterinaria histórica y quiere una obra de referencia ordenada como diccionario. Sus 604 páginas lo orientan a la consulta puntual más que a la lectura seguida. No encaja con quien busque un manual actual de clínica veterinaria.",
+      "texto": "Louis Valentin Delwart ordena la medicina veterinaria práctica como diccionario, un planteamiento de consulta por entradas y no de lectura seguida. Sus 604 páginas en castellano, publicadas por Legare Street Press, responden a quien busca términos y asuntos veterinarios concretos dentro de una obra extensa. La amplitud marca también su uso: sirve para localizar, no para un repaso breve de la materia.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 604 páginas forman un volumen de consulta para tener en la mesa y abrir por la entrada que se necesite. En Kindle se lleva entero en el móvil y permite buscar un término sin cargar con el libro. Quien lo consulte a diario agradecerá la búsqueda digital; quien prefiera anotar, la edición en papel.",
+      "texto": "Kindle y tapa blanda son las dos opciones para el Diccionario De Medicina Veterinaria Práctica... de Louis Valentin Delwart. El impreso de Legare Street Press, en castellano y fechado el 2023-07-18, suma 604 páginas; la alternativa digital evita ese volumen cuando la consulta por entradas es frecuente.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual De Zootecnia General Y Especial... se acerca por el mundo animal, pero como manual de zootecnia. Diccionario De Medicina Veterinaria Práctica... organiza en cambio la medicina veterinaria práctica como diccionario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021182579"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e7230ca9c9c883f",
+  "fuente_hash": "6b47c4c6069093be",
   "origen": "meta-web"
 }

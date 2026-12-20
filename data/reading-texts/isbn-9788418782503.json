@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caridad: 63 (Libros robados), de Angélica Liddell, encaja con lectores de teatro que siguen a Angélica Liddell en formato libro. Quien busque relato breve o guía práctica no encontrará aquí ese tipo de texto.",
+      "texto": "280 páginas dan a Caridad: 63 (Libros robados), de Angélica Liddell, un peso mayor que otros títulos breves de Libros robados. Quien lee teatro de Ediciones la Uña Rota lo reconoce por el 63 de su título.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 280 páginas, volumen medio para trabajo de mesa. La tapa blanda permite subrayar réplicas y transportarlo con facilidad.",
+      "texto": "Ediciones la Uña Rota publica Caridad: 63 (Libros robados) en tapa blanda, con 280 páginas. No hay Kindle ni audiolibro entre los formatos disponibles para esta edición en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vudú: (3318) Blixen: 60 (Libros robados), de Angélica Liddell, es la comparación inmediata dentro de Libros robados. Caridad: 63 (Libros robados) se distingue por llevar el 63 y reunir 280 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788418782435"
       ]
     }
   ],

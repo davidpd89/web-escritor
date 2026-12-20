@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mei Segura continúa Etérlume en su libro 2, como indica el título, con 448 páginas de fantasía, romance y novela juvenil. Encaja con quien leyó el primero y quiera seguir la serie sin cambiar de tono. Quien empiece por aquí o busque fantasía sin romance juvenil no encaja igual.",
+      "texto": "Etérlume libro 2 identifica La luz de la eternidad: Etérlume libro 2, de Mei Segura, como continuación de Etérlume. Con 448 páginas, presupone haber leído antes la entrega anterior de esa misma serie.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La luz de la eternidad: Etérlume libro 2 suma 448 páginas: en tapa blanda se maneja mejor que un volumen rígido del mismo grosor y se presta con facilidad. En Kindle, la continuación se lleva en el móvil y se lee en trayectos sin peso extra. Para completar la serie en papel, la tapa blanda; para avanzar fuera de casa, la pantalla.",
+      "texto": "448 páginas definen el impreso en tapa blanda de La luz de la eternidad: Etérlume libro 2, de Mei Segura, publicado por Faeris el 2026-02-26. Kindle es la otra opción para seguir Etérlume libro 2 sin el volumen de 448 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El fin del amanecer: Etérlume libro 1 (Romantasy), de Mei Segura, precede a La luz de la eternidad: Etérlume libro 2 dentro de la misma serie. Comparten autora, fantasía y romance juvenil, y el orden viene marcado en los títulos. Leer el segundo sin el primero deja la historia empezada a mitad de camino.",
+      "texto": "El fin del amanecer: Etérlume libro 1 (Romantasy), de Mei Segura, es la entrega anterior de Etérlume. La luz de la eternidad: Etérlume libro 2 continúa esa secuencia, mientras Las reliquias del Zodiaco: Astralea libro 1 abre Astralea con dos almas condenadas a orbitar.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387739409"
+        "isbn-9791387739409",
+        "isbn-9791388108457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4227938abca3fbd",
+  "fuente_hash": "5f45109c81dd83ec",
   "origen": "meta-web"
 }

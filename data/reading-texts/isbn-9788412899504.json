@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia militar interesados en la batalla de normandía vista por los alemanes, como dice el título. No encaja con quien busque una novela bélica, porque Jonathan Trigg firma un libro de historia de 432 páginas.",
+      "texto": "Jonathan Trigg anuncia la batalla de normandía vista por los alemanes en El día d: La batalla de normandía vista por los alemanes (Historia). Ese punto de vista alemán define la aproximación del volumen.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Pasado y Presente es en tapa blanda, con 432 páginas, sin otro formato disponible. Es un libro de historia extenso de Jonathan Trigg para leer en casa y volver a capítulos concretos sobre la batalla de normandía, no para llevar a diario.",
+      "texto": "432 páginas en tapa blanda componen El día d: La batalla de normandía vista por los alemanes (Historia), de Jonathan Trigg. Editorial Pasado y Presente lo publica en castellano como único formato recogido. La fecha indicada es 2024-11-11.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi familia nazi: Un relato íntimo sobre la culpa, la herencia y la importancia de no olvidar el pasado para comprender el presente, de Bas von Benda-Beckmann, se anuncia como relato íntimo familiar. El día d: La batalla de normandía vista por los alemanes (Historia), de Jonathan Trigg, se anuncia desde una batalla concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467081602"
       ]
     }
   ],

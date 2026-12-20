@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791388425073",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a los misterios detectivescos que disfrutan resolviendo acertijos y problemas de lógica. Requiere una participación activa, por lo que se aparta de las preferencias de quienes buscan una narración lineal sin interrupciones para resolver pruebas.",
+      "texto": "Holmes y Watson viajan en el Flying Scotsman hacia Edimburgo en este quinto escape book de Ormond Sacker. Pistas visuales, acertijos, lógica y problemas matemáticos hacen avanzar la carrera de trenes.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite manipular la rueda descodificadora de la cubierta y consultar las ilustraciones durante la resolución de las pruebas. Sus 152 páginas reúnen la narración y los elementos necesarios para participar en el juego.",
+      "texto": "Librooks Barcelona S.l.l. lo presenta en tapa blanda con 152 páginas y rueda descodificadora en la portada. Esa rueda forma parte del mecanismo para desbloquear la página siguiente.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black - Escape Book: El castillo del Vizconde: ¡Un libro lleno de enigmas y acertijos para resolver! (Juan Gómez-Jurado y Bárbara Montes) comparte enigmas de escape book. Ormond Sacker los traslada a Holmes, Watson y dos Flying Scotsmen.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410269064",
+        "isbn-9788419048172"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4fdc91189e6f6601",
-  "origen": "chatgpt-web"
+  "fuente_hash": "065d9c130c9b7448",
+  "origen": "meta-web"
 }

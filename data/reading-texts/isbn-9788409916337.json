@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos breves en castellano de Cristian Nicolás Guijarro. No encaja con quien espera novela larga o infantil ilustrada, porque la editorial lo incluye en relatos y consta de 148 páginas.",
+      "texto": "Relatos es la clasificación de Azul celeste, firmado en solitario por Cristian Nicolás Guijarro. Su título no anuncia una novela ni una serie, sino un volumen de piezas breves bajo ese nombre. Quien prefiere entrar y salir de textos cortos tiene aquí esa estructura de relatos.",
       "evidencias": [
         "categorias",
-        "autores",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Azul celeste, de Cristian Nicolás Guijarro, está en tapa blanda y en Kindle, con 148 páginas en castellano. La tapa blanda, edición del propio autor, sirve para regalo y lectura sin pantalla. En Kindle se lleva entero en el móvil, con búsqueda y tamaño de letra ajustable para ratos cortos.",
+      "texto": "Cristian Nicolás Guijarro publica Azul celeste en tapa blanda con 148 páginas. Kindle es la otra opción registrada para estos relatos.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion",
-        "formato_edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "13 Elefantes Rosados, de Gaba Agudo Adriani, sirve como contraste de autoría única frente a antologías como Cruces negras: La España oscura. Azul celeste también lleva la firma única de Cristian Nicolás Guijarro y se presenta como relatos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781520433301",
+        "isbn-9789801883333"
       ]
     }
   ],

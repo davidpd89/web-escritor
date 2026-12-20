@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791387583347",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Ordás del Corral centra Vulnerabilidad urbana en la ciudad de León en un problema urbano concreto, con 340 páginas de desarrollo. Interesa a quien estudia la ciudad de León desde un enfoque técnico; quien busque narrativa o una guía general encontrará un planteamiento demasiado específico.",
+      "texto": "La vulnerabilidad urbana de León es el objeto de estudio de Vulnerabilidad urbana en la ciudad de León. Javier Ordás del Corral delimita su trabajo a una ciudad concreta, por lo que el tema se relaciona con lectores adultos interesados en el análisis urbano, la planificación territorial y los problemas de vulnerabilidad de las ciudades.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "340 páginas en tapa blanda permiten subrayar y consultar el volumen de Publicaciones Universidad de León sin el peso de una edición rígida. Es el formato disponible para Vulnerabilidad urbana en la ciudad de León, pensado para lectura de estudio en papel.",
+      "texto": "Vulnerabilidad urbana en la ciudad de León tiene 340 páginas en tapa blanda. Publicaciones Universidad de León edita en castellano esta obra de Javier Ordás del Corral, fechada en diciembre de 2025. El volumen corresponde a una publicación académica centrada en la ciudad de León.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agricultura Urbana En La Ciudad de Matanzas, Cuba: COMPORTAMIENTO ENTRE LOS AÑOS 2020-2025 comparte con Vulnerabilidad urbana en la ciudad de León el estudio de fenómenos urbanos delimitados geográficamente. Milagros de la Conce Alfonso Cabrera y Yoel Sanabria Yanes se centran en la agricultura urbana de Matanzas, Cuba, durante el periodo indicado, mientras que Javier Ordás del Corral estudia la vulnerabilidad urbana en León. La diferencia está en el fenómeno analizado y la ciudad elegida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786630318593"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b9f9fadc3908f4c",
-  "origen": "meta-web"
+  "fuente_hash": "1bbb81b24a18b508",
+  "origen": "copilot-web"
 }

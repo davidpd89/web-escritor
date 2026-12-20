@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan cartas dirigidas a seres queridos fallecidos por suicidio. No encaja con quien prefiera evitar ese tema o busque una exposición teórica alejada del testimonio personal.",
+      "texto": "Los gritos del alma: Cartas a nuestros seres de Luz que fallecieron por suicidio se centra en la experiencia de quienes han perdido a una persona cercana por suicidio. La autoría de Ubuntu-Asociación Andaluza de Supervivientes por Suicidio de un Ser Querido y la forma epistolar anunciada en el título sitúan la lectura en el terreno del testimonio personal y el duelo.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda el duelo tras el suicidio desde la forma epistolar indicada en el título: cartas a nuestros seres de Luz. La autoría de Ubuntu-Asociación Andaluza de Supervivientes por Suicidio de un Ser Querido sitúa el enfoque en la experiencia de supervivientes.",
+      "texto": "El título Los gritos del alma: Cartas a nuestros seres de Luz que fallecieron por suicidio combina una expresión de sufrimiento con una forma afectiva de nombrar a las personas fallecidas. La escritura de cartas plantea una comunicación dirigida a quienes ya no están, desde la perspectiva de los supervivientes. Este planteamiento corresponde a la obra firmada por Ubuntu-Asociación Andaluza de Supervivientes por Suicidio de un Ser Querido.",
       "evidencias": [
         "titulo",
         "autores"
@@ -20,16 +21,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que la elección no es entre papel y pantalla, sino si ese ejemplar físico de 168 páginas encaja con el uso previsto. Permite leer las cartas de Los gritos del alma: Cartas a nuestros seres de Luz que fallecieron por suicidio en sesiones separadas, dejar marcadores y volver a páginas concretas. Para leer en el móvil o escuchar durante desplazamientos, este formato exige llevar el volumen encima.",
+      "texto": "Las 168 páginas de Los gritos del alma: Cartas a nuestros seres de Luz que fallecieron por suicidio se presentan en tapa blanda. El Boletín publica esta edición en castellano con el ISBN 9791399135565, correspondiente a la obra de Ubuntu-Asociación Andaluza de Supervivientes por Suicidio de un Ser Querido. Su fecha editorial es 2026-10-09.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafiar a las furias: Lo que la tragedia griega me enseñó sobre el suicidio, de Edith Hall, comparte con Los gritos del alma: Cartas a nuestros seres de Luz que fallecieron por suicidio el suicidio como cuestión central. Edith Hall relaciona el asunto con la tragedia griega, mientras que Ubuntu-Asociación Andaluza de Supervivientes por Suicidio de un Ser Querido presenta cartas dirigidas a personas fallecidas, con el vínculo afectivo como eje.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413617763"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9238743f4b86626a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

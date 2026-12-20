@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en seguir las vivencias y andanzas de don Fernando y don José, en el libro de Alfonso López Piñeiro. Quien prefiera una historia general y panorámica encontrará aquí un foco más concreto en dos nombres.",
+      "texto": "Don Fernando y don José protagonizan el título De las vivencias y andanzas de don Fernando y don José (El trocador de sueños), de Alfonso López Piñeiro. La editorial lo incluye en historia.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De las vivencias y andanzas de don Fernando y don José (El trocador de sueños), de Alfonso López Piñeiro, se ofrece en tapa blanda en la edición de Editorial Anáfora. Con 196 páginas, cabe bien en una mochila o en un bolso grande y se puede leer en pocos días sin cargar con un tomo voluminoso. Es el formato a elegir si se busca papel para leer seguido, prestar el ejemplar o dejarlo en una estantería sin ocupar mucho espacio.",
+      "texto": "196 páginas en tapa blanda publica Editorial Anáfora en castellano. Es el único formato disponible para este libro de Alfonso López Piñeiro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Grandas de salime se titula con un lugar, mientras De las vivencias y andanzas de don Fernando y don José (El trocador de sueños) se titula con dos personas y sus andanzas. Antropología, historia y género: un homenaje a Beatriz Moncó (Plural) plantea un homenaje colectivo, frente al seguimiento de don Fernando y don José.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410819573",
+        "isbn-9788483679128"
       ]
     }
   ],

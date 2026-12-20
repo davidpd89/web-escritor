@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791387934316",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la creación artística y en la relación entre originalidad y apropiación de ideas. El planteamiento de Debra N. Mancoff responde a una curiosidad por los procesos creativos diferente de la búsqueda de ejercicios técnicos para aprender a dibujar o pintar.",
+      "texto": "Debra N. Mancoff firma un volumen de arte cuyo título, Los grandes artistas roban, plantea la apropiación entre creadores como eje. Con 224 páginas, se presenta como libro de arte y diseño, no como biografía de un solo artista.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una cubierta rígida que protege las 224 páginas durante su conservación y las consultas repetidas. Es una presentación pensada para mantener el ejemplar en una biblioteca dedicada al arte o entregarlo como regalo a alguien interesado en la creación artística.",
+      "texto": "224 páginas en tapa dura de Cinco Tintas componen Los grandes artistas roban (ARTE), de Debra N. Mancoff. Frente a una edición en tapa blanda o digital, aquí la compra se limita a ese volumen rígido de arte y diseño.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Artemisia Gentileschi. Una vida en imágenes (ARTE) recorre una trayectoria individual a partir de obras, frente al planteamiento plural de Los grandes artistas roban. Frida Kahlo. Una vida en imágenes (ARTE) también se concentra en una artista, mientras Debra N. Mancoff no limita el título a un nombre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387934279",
+        "isbn-9791387934262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "537f0c63d6ea2552",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ff893a0717e6f13a",
+  "origen": "meta-web"
 }

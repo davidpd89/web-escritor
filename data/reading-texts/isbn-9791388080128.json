@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791388080128",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No fiches cracks, mejora la organización: Las competencias colectivas que impulsan el talento individual, de Oriol Montanyà, encaja con quienes gestionan equipos y quieren mejorar cómo funciona la organización en conjunto. Quien busque un manual de contratación centrada en fichajes individuales o un texto de fiscalidad no encontrará ese enfoque aquí.",
+      "texto": "Oriol Montanyà contrapone fichar cracks y mejorar la organización en No fiches cracks, mejora la organización. El subtítulo precisa el mecanismo: Las competencias colectivas que impulsan el talento individual. Plataforma Editorial lo edita con 168 páginas de economía.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 168 páginas se consultan con comodidad y se prestan en el trabajo. En Kindle se lleva entero en el móvil y se consulta en reuniones o desplazamientos sin cargar con el ejemplar.",
+      "texto": "Plataforma Editorial ofrece No fiches cracks, mejora la organización en tapa blanda con 168 páginas. También hay Kindle del título de Oriol Montanyà. No figura tapa dura ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Headhunting: saber buscar, saber elegir: Qué hay detrás de la búsqueda de talento (TEMATICOS), de Jordi Berenguer Vall-llobera, se centra en buscar talento. No fiches cracks, mejora la organización desplaza el foco a las competencias colectivas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399111446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0e3693beb40c77c",
+  "fuente_hash": "fbefe18a2f9f3d7a",
   "origen": "meta-web"
 }

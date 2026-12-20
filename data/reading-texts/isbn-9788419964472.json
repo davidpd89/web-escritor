@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores curiosos por la ciencia que se esconde en las obras del Museo del Prado, de Álvaro Martínez Camarena. Quien busque un catálogo del museo o una historia del arte sin explicaciones científicas encontrará aquí otro enfoque.",
+      "texto": "De Saturno a la locura: Ciencia en el Museo del Prado: 23 (Arca de Darwin), de Álvaro Martínez Camarena, relaciona el conocimiento científico con el arte del Museo del Prado. Su planteamiento reúne divulgación científica, historia y cuestiones artísticas en torno a esa institución. El título lo identifica con el número 23 de Arca de Darwin.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 224 páginas se leen bien en sesiones cortas y se llevan con facilidad a una visita al museo. El tamaño invita a leerlo antes o después de ver las obras, más que a usarlo como guía de sala.",
+      "texto": "De Saturno a la locura: Ciencia en el Museo del Prado: 23 (Arca de Darwin) tiene 224 páginas en tapa blanda. Menoscuarto Ediciones publica esta edición de Álvaro Martínez Camarena en castellano. El ISBN 9788419964472 identifica el volumen de Arca de Darwin dedicado a la ciencia en el Museo del Prado.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las miradas del pintor Edgar Degas, un estudio médico artístico (Ciencias Experimentales y de la Salud), de Carmen Fernández Jacob, comparte con De Saturno a la locura: Ciencia en el Museo del Prado: 23 (Arca de Darwin) el análisis de conexiones entre ciencia y arte. Carmen Fernández Jacob delimita su estudio a Edgar Degas desde una perspectiva médica y artística, mientras que Álvaro Martínez Camarena sitúa esa relación en el Museo del Prado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491597070"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3eb00e8af28ae841",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

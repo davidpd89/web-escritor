@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica de misterio en lectura corta. El misterio de Hayas Cobrizas, de Jean Leroy, figura en infantil y tiene 72 páginas con apoyo visual continuo. No encaja si se busca novela solo con texto o una trama larga sin imágenes.",
+      "texto": "El misterio de Hayas Cobrizas, de Jean Leroy, pertenece al cómic infantil y plantea un misterio vinculado a Hayas Cobrizas. Su clasificación combina narrativa gráfica, misterio y literatura infantil y juvenil. La lectura se articula alrededor de una incógnita identificada desde el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura. Con 72 páginas, la edición en tapa dura de Libros del Zorro Rojo protege el álbum y funciona para biblioteca y regalo. No hay versión Kindle ni audiolibro registrada para este título.",
+      "texto": "El misterio de Hayas Cobrizas tiene 72 páginas encuadernadas en tapa dura. Libros del Zorro Rojo publica este cómic de Jean Leroy en castellano, con fecha editorial de 2026-09-30. El ejemplar lleva el ISBN 9791399153316.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eva y Oso Holmes: El caso de la flor desaparecida (Los misterios de Eva y Oso Holmes) comparte con El misterio de Hayas Cobrizas el planteamiento de una incógnita dentro de la lectura infantil. Kristyna Litten identifica expresamente la desaparición de una flor como caso central, mientras que Jean Leroy sitúa el misterio en Hayas Cobrizas. La obra de Jean Leroy pertenece además al formato de cómic y novela gráfica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414065471"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "863cdfd6b96a5136",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

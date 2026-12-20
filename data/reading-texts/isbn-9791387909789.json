@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción dispuestos a una novela de 412 páginas. Quien busca una lectura corta o un relato breve encontrará aquí una extensión mayor, firmada por A. M. Bauset.",
+      "texto": "A. M. Bauset firma Los vértices de la luz, ciencia ficción de 412 páginas. Quien busca una novela extensa con la luz como imagen titular tiene esta.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 412 páginas quedan en un solo volumen para leer en casa. En Kindle, Los vértices de la luz se transporta con menos peso y se retoma en el móvil.",
+      "texto": "Editorial Adarve ofrece tapa blanda y Kindle para Los vértices de la luz. El impreso suma 412 páginas; Kindle es la alternativa digital.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas de Gaia, de Robert García, también sugiere un mundo propio desde el título. Los vértices de la luz se distingue por A. M. Bauset y por no anunciar crónicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388292170"
       ]
     }
   ],

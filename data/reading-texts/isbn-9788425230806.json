@@ -1,27 +1,54 @@
 {
   "id": "isbn-9788425230806",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado tanto para aficionados que dibujan habitualmente como para quienes desean recuperar una práctica artística abandonada. Encaja con lectores interesados en experimentar con materiales y combinaciones cromáticas, más que con quienes buscan exclusivamente contemplar obras terminadas sin realizar ejercicios propios.",
+      "texto": "El dibujo, la pintura y la experimentación con el color son el punto de partida de Pinta tu mundo: Color en acción, de Maru Godas. Está planteado tanto para quienes dibujan habitualmente como para quienes quieren recuperar esa práctica, con ejercicios que permiten trabajar distintas técnicas y materiales.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El gouache, el acrílico y la técnica mixta ocupan un lugar central en Pinta tu mundo: Color en acción. Maru Godas combina explicaciones sobre materiales, herramientas y teoría del color con proyectos, trucos y ejercicios que trabajan las capas, las texturas y la relación entre técnicas húmedas y secas.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 208 páginas y está orientada a la consulta durante la práctica artística. El ejemplar físico permite tener las instrucciones cerca de los materiales de pintura, revisar los proyectos anteriores y volver a los ejercicios cromáticos conforme avanza el aprendizaje.",
+      "texto": "Las 208 páginas de Pinta tu mundo: Color en acción se publican en tapa dura por Editorial GG. Esta edición impresa reúne los contenidos prácticos de Maru Godas en un volumen de encuadernación rígida, sin una segunda versión en tapa blanda entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte en 15 minutos. Dibujo y color, de Jessica Smith, comparte con Pinta tu mundo: Color en acción el aprendizaje práctico del dibujo y el tratamiento del color. La guía de Smith organiza sus ejercicios en seis pasos o menos, mientras Maru Godas desarrolla proyectos de técnica mixta con gouache, acrílico, capas y texturas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425236242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9617d56a90e6a0d5",
+  "fuente_hash": "03b168076d44fe65",
   "origen": "chatgpt-web"
 }

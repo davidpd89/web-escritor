@@ -1,33 +1,47 @@
 {
   "id": "isbn-9788419933430",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un estudio breve, de 64 páginas, sobre La Hora Suprema de Jesús en El Expolio, firmado por Antonio Hernández-Sonseca Pérez. Quien espere novela o memorias personales no lo hallará, porque la edición de Celya Editorial se incluye en religión y espiritualidad y arte y diseño.",
+      "texto": "Antonio Hernández-Sonseca Pérez reúne en La Hora Suprema de Jesús en El Expolio: 159 (Lunaria) un cruce entre Religión y espiritualidad y Arte y diseño. Su extensión de 64 páginas en Celya Editorial encaja con lectores interesados en piezas devocionales y análisis iconográfico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
+        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 64 páginas, para La Hora Suprema de Jesús en El Expolio: 159 (Lunaria) de Antonio Hernández-Sonseca Pérez en edición de Celya Editorial. Con 64 páginas, la tapa blanda permite una lectura concentrada en una tarde, llevarlo a una exposición y hacer anotaciones al margen sobre arte y diseño.",
+      "texto": "La única opción registrada es Tapa blanda, con 64 páginas editadas por Celya Editorial. Esta entrega de la serie Lunaria salió en castellano el 2026-10-27 bajo el ISBN 9788419933430.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Semana Santa de León (Arte y patrimonio), de Jorge Revenga, coincide en la vinculación con la devoción y el patrimonio artístico. A diferencia de La sagrada familia de Barcelona. Cuando las piedras gritan, de Rodolfo Puigdollers, este título de Antonio Hernández-Sonseca Pérez se concentra en 64 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788491657736",
+        "isbn-9791370201890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3177ca0c0145c8cf",
-  "origen": "meta-web"
+  "fuente_hash": "eed613b0abe82157",
+  "origen": "gemini-web"
 }

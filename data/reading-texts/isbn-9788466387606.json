@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan misterio y thriller firmado por James Ellroy en una edición de bolsillo. Quien prefiera historias breves o lecturas sin tensión criminal lo encontrará largo y denso.",
+      "texto": "Los seductores (Best Seller | Ficción), de James Ellroy, combina historia y misterio en la clasificación de Penguin Bolsillo. Sus 536 páginas exigen una lectura larga dentro de ese cruce. La edición en castellano está fechada el 2026-05-21.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Penguin Bolsillo, en libro de bolsillo y en castellano, con 536 páginas. Esa extensión pide leer Los seductores en tramos largos y con marcapáginas, más que de una sentada. Al ser de bolsillo, cabe en la mochila y se sostiene con una mano en el transporte.",
+      "texto": "536 páginas en libro de bolsillo reúne Los seductores (Best Seller | Ficción) en Penguin Bolsillo. Tapa blanda es el único formato citado.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "edicion",
-        "idioma"
+        "titulo",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alma negra (Inspectora Ane Cestero 4) (Best Seller | Ficción), de Ibon Martín, se identifica como el n.º 4 de Inspectora Ane Cestero. Los seductores (Best Seller | Ficción), de James Ellroy, no lleva número de serie en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466395762"
       ]
     }
   ],

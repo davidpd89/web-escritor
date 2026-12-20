@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vicente Valero-Costa firma una narrativa contemporánea de 360 páginas en torno a una niña y una lágrima de hielo. Va a quien acepta una novela de esa extensión; no a quien busca lectura infantil breve pese al título.",
+      "texto": "Vicente Valero-Costa firma La niña de la lágrima de hielo: 24 (Nuestro Mundo). Su clasificación en narrativa contemporánea lo coloca ante lectores de ficción actual, con una niña y una lágrima de hielo como imagen del título.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones de la Torre edita las 360 páginas de Vicente Valero-Costa en tapa blanda. La cubierta flexible hace más llevadero un volumen ya grueso y permite doblarlo ligeramente al leer en sofá o en cama; sin edición digital, no se puede continuar la lectura en el móvil.",
+      "texto": "Vicente Valero-Costa publica el número 24 de Nuestro Mundo con 360 páginas en tapa blanda de Ediciones de la Torre. La niña de la lágrima de hielo: 24 (Nuestro Mundo) no consta en Kindle ni en audiolibro, solo en ese impreso de narrativa contemporánea.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "autores",
-        "formatos_disponibles"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La niña de los cepillos (Narrativa) comparte el arranque con una niña en el título. La niña de la lágrima de hielo: 24 (Nuestro Mundo) se distingue por la lágrima de hielo y por pertenecer a Nuestro Mundo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387673369"
       ]
     }
   ],

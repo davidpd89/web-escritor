@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y thriller que disfrutan de un secreto como motor de la historia. No encaja con quien busque fantasía o romance como eje, y suma 352 páginas.",
+      "texto": "Griffiths Elly plantea El secreto del rey cuervo en 352 páginas, incluido en misterio y narrativa contemporánea según su sinopsis editorial. El secreto del rey cuervo es el centro anunciado por el título.",
       "evidencias": [
-        "categorias",
+        "autores",
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El secreto del rey cuervo, de Griffiths Elly, consta solo en tapa blanda. Sus 352 páginas forman una novela de misterio de varios días que cabe en bolso o mochila y se dobla mejor para leer fuera de casa que una tapa dura. Si se va a prestar o a releer, conviene proteger la cubierta, porque el uso continuado se nota antes en este formato.",
+      "texto": "El secreto del rey cuervo, de Griffiths Elly, se publica en Ediciones Maeva en tapa blanda. El volumen tiene 352 páginas y fecha del 2026-08-26. Ese impreso en tapa blanda es el formato registrado para el rey cuervo.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nunca estuvimos alli, de Quintial Gema, anuncia una ausencia compartida en primera persona del plural. El secreto del rey cuervo, de Griffiths Elly, anuncia un secreto atribuido al rey cuervo. Uno se define por no haber estado allí; el otro, por guardar un secreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9780107202620"
       ]
     }
   ],

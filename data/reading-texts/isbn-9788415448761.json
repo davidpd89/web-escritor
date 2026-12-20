@@ -1,33 +1,40 @@
 {
   "id": "isbn-9788415448761",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por el cine actual y por conversaciones con la nueva generación de cineastas, reunidas por Miguel Llamas Jiménez en 270 páginas. La edición de Ediciones JC pertenece a Imágenes. No encaja con quien busca una novela ni un álbum de fotografía sin entrevistas.",
+      "texto": "Conversaciones con la nueva generación de cineastas forman el contenido que anuncia Miguel Llamas Jiménez. Una mirada femenina: Conversaciones con la nueva generación de cineastas (Imágenes) se lee como acercamiento hablado a esas cineastas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones JC es en tapa blanda, publicada el 2024-04-29, con 270 páginas en castellano dentro de Imágenes. Para unas conversaciones con la nueva generación de cineastas reunidas por Miguel Llamas Jiménez, el papel permite marcar nombres, volver a una entrevista y consultar una respuesta sin buscar en pantalla. No consta Kindle, así que las 270 páginas se leen y se anotan sobre el volumen físico.",
+      "texto": "270 páginas suma Ediciones JC en tapa blanda dentro de Imágenes. Una mirada femenina: Conversaciones con la nueva generación de cineastas (Imágenes) no suma formato digital.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "fecha_publicacion",
-        "numero_paginas",
-        "sinopsis_editorial",
         "titulo",
-        "autores"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El oscuro mito del arte: Cuestiones disputadas sobre arte y estética, de Luis Carlos Martín Jiménez, discute arte y estética en términos generales. Miguel Llamas Jiménez baja a conversaciones concretas con cineastas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788478486656"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0be1ec47b99db7c",
+  "fuente_hash": "a176547aeadccdaa",
   "origen": "meta-web"
 }

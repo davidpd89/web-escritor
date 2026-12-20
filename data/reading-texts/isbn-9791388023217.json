@@ -4,22 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para público infantil, como indica el propio título ¿Dónde está Alfonso? (INFANTIL), de Emma Clarke. Sus 32 páginas lo sitúan en una lectura breve, lejos de quien busca preguntas y respuestas o una historia juvenil extensa.",
+      "texto": "Emma Clarke firma ¿Dónde está Alfonso? (INFANTIL), un infantil de 32 páginas en castellano publicado por Blume. La pregunta del título convierte a Alfonso en el personaje buscado desde la portada, antes de abrir el libro. Esa búsqueda nombrada marca la lectura frente a un infantil titulado por mamá y papá o por una exclamación.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de Blume. Para 32 páginas de lectura infantil, la tapa dura resiste mejor el abrir y cerrar repetido y el transporte en mochila que una cubierta flexible.",
+      "texto": "Blume (naturart) fechó el 2026-03-24 ¿Dónde está Alfonso? (INFANTIL), de Emma Clarke, en tapa dura. Son 32 páginas en castellano, con ISBN 9791388023217, para este infantil de búsqueda. No hay tapa blanda ni Kindle entre las opciones, así que el formato es ese impreso breve en tapa dura.",
       "evidencias": [
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "idioma",
+        "isbn13",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brunilda y Bruno ¿Dónde está Bruno?, de Valerie Thomas, también pregunta dónde está un personaje, pero nombra a Brunilda además de a Bruno. ¿Dónde está Alfonso? (INFANTIL) concentra la búsqueda en un solo nombre, Alfonso. Mamá y papá, ¡qué fenómenos! (INFANTIL), de Sara Ogilvie y Peter Bently, cambia la pregunta por una exclamación sobre mamá y papá.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387881344",
+        "isbn-9791387881320"
       ]
     }
   ],

@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Misterio y thriller que siguen a Luis Carlos Hernández y buscan una novela en castellano de 474 páginas. No encaja con quien evita el misterio extenso editado por Ápeiron Ediciones en tapa blanda.",
+      "texto": "474 páginas convierten La lengua de oro de Luis Carlos Hernández en una lectura extensa de Misterio y thriller. Ápeiron Ediciones la publica en castellano, con fecha 2026-10-15. Quien decide entre novelas del sello por extensión encuentra aquí un volumen mucho más largo que uno breve.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "editorial",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, La lengua de oro ofrece sus 474 páginas en un volumen de Ápeiron Ediciones cómodo para subrayar, prestar y llevar en la mochila. Al ser el único formato, no hay versión en tapa dura, Kindle o audiolibro para esta edición.",
+      "texto": "474 páginas alcanza Ápeiron Ediciones en tapa blanda para La lengua de oro. Es el único formato disponible, sin Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La chica del puente, de Marc Sans, comparte Ápeiron Ediciones y marco de misterio. Se diferencia por autor y título: chica del puente frente a lengua de oro de Luis Carlos Hernández.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399297546"
       ]
     }
   ],

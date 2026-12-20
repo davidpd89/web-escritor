@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rubén Abella plantea 336 páginas inscritas en Narrativa contemporánea. Conviene a quien busca una ficción sostenida de extensión media y no a quien prefiere manuales o libros breves.",
+      "texto": "Un día de fiebre: 53 sitúa a Rubén Abella en la narrativa contemporánea, con mención también a novela juvenil en los datos de Menoscuarto Ediciones. Son 336 páginas para quien decide por esa doble adscripción. La fecha registrada es 2026-04-20.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un día de fiebre: 53 ofrece 336 páginas en castellano por Menoscuarto Ediciones, con fecha de publicación 2026-04-20. Su tapa blanda sostiene sesiones largas de lectura en casa o un regalo sobrio en papel. No cuenta con Kindle ni audiolibro.",
+      "texto": "Menoscuarto Ediciones asigna el ISBN 9788419964458 a Un día de fiebre: 53, fechado el 2026-04-20. Hay tapa blanda en castellano con 336 páginas. Kindle y audiolibro quedan fuera de la relación de formatos de Rubén Abella.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "isbn13",
+        "titulo",
         "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vergüenza es azul: 54, de Isolda Patrón-Costas, comparte la numeración próxima al 53 de Un día de fiebre: 53. Trenviajeros: 52, de Javier Sáez de Ibarra, queda justo antes en esa secuencia numérica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419964489",
+        "isbn-9788419964441"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "55c3c78292dd02da",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

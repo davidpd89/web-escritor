@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca diez relatos macabros y prefiere leer terror en piezas separadas, con varias firmas reunidas en 288 páginas. Noches oscuras: Diez relatos macabros permite parar entre relato y relato sin seguir una única trama larga. No encaja con quien evite lo macabro, busque una novela continua o prefiera un solo autor durante todo el libro.",
+      "texto": "Diez relatos macabros componen Noches oscuras, con firmas como Belén Martínez, Tiffany Calligaris y Silvia Aliaga. La antología suma 288 páginas de Umbriel repartidas entre esos diez relatos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Umbriel facilita llevar las 288 páginas y leer un relato cada vez, en casa o en un trayecto. Al ser una antología, el ejemplar en papel ayuda a volver a un relato concreto y a marcar dónde se dejó cada pieza. Para quien lee de noche a ratos cortos, ese manejo por relatos pesa más que tenerlo en pantalla.",
+      "texto": "Noches oscuras: Diez relatos macabros lleva ISBN 9791387749361 y fecha 2026-10-13. Umbriel lo ofrece en tapa blanda de 288 páginas y también en Kindle, sin audiolibro. Belén Martínez encabeza la lista de firmas de esa antología en castellano.",
       "evidencias": [
+        "titulo",
+        "isbn13",
+        "fecha_publicacion",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ilusiones que matan, de Tiffany Calligaris, comparte una autora con esta antología y un título de amenaza. Espíritu salvaje, de Adriana Criado, también comparte autoría, pero su título no anuncia relatos macabros.",
+      "texto": "Ilusiones que matan, de Tiffany Calligaris, conecta con Noches oscuras porque Tiffany Calligaris figura entre sus autoras. La diferencia está en la forma: diez relatos macabros de varias firmas frente a un título firmado solo por Tiffany Calligaris.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388001369",
         "isbn-9791387749149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b89fbd3c06f56152",
+  "fuente_hash": "8be3fc3b577f70a3",
   "origen": "meta-web"
 }

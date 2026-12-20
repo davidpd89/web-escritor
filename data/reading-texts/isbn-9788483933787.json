@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Magalí Etchebarne reúne relatos en Los mejores días: 382 (Voces / Literatura), un volumen breve de 112 páginas. Encaja con quien lee cuentos sueltos; quien prefiera una novela larga y continua tendrá aquí piezas cortas.",
+      "texto": "Magalí Etchebarne reúne relatos en Los mejores días: 382 (Voces / Literatura). Quien prefiere piezas breves frente a una novela extensa encuentra un volumen de 112 páginas en esa colección.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "112 páginas en tapa blanda de Páginas de Espuma hacen de Los mejores días: 382 (Voces / Literatura), de Magalí Etchebarne, un libro de relatos muy transportable. Se puede leer un cuento en un trayecto corto y cerrarlo sin perder el hilo de una novela. Su ligereza también ayuda si se quiere llevar junto a otra lectura más larga.",
+      "texto": "112 páginas en tapa blanda forman Los mejores días: 382 (Voces / Literatura), de Magalí Etchebarne, editado por Páginas de Espuma. Publicado el 2026-01-28 en castellano, este libro de relatos solo figura en esa encuadernación, sin tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La noche líquida: 383 (Voces / Literatura), de Miguel Garrido de Vega, sigue en numeración a Los mejores días: 382 (Voces / Literatura) dentro de Voces / Literatura. El cuerpo roto: 381 (Voces / Literatura), de Ana María Shua, lo precede en esa misma serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788483933756",
+        "isbn-9788483933794"
       ]
     }
   ],

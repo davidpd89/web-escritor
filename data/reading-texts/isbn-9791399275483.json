@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias interesados en relatos sobre psicología y experiencia personal firmados por Carmen Cadierno Justel. No encaja con quien busca solo ficción de género, porque Princesa de cristal: Entre la luz y la fragilidad se sitúa entre autoayuda e historia personal.",
+      "texto": "Princesa de cristal: Entre la luz y la fragilidad, de Carmen Cadierno Justel, se sitúa entre la psicología y las biografías y memorias. Su título contrapone la luz y la fragilidad mediante la imagen de una princesa de cristal. La clasificación editorial también lo relaciona con la autoayuda y la narrativa juvenil.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,20 +14,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Princesa de cristal: Entre la luz y la fragilidad consta solo en tapa blanda, edición Tapa blanda · Libros para el Infinito. Son 202 páginas en castellano publicadas el 2026-09-30, un volumen manejable para lectura continuada. La rústica facilita anotar al margen y no existe versión en tapa dura ni en Kindle o audiolibro en este listado.",
+      "texto": "Princesa de cristal: Entre la luz y la fragilidad reúne 202 páginas en tapa blanda. Libros para el Infinito publica esta obra de Carmen Cadierno Justel en castellano, con fecha editorial de 2026-09-30. El ISBN de la edición es 9791399275483.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
+        "autores",
         "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando dejé de ser yo: Una historia de manipulación, trauma y supervivencia comparte con Princesa de cristal: Entre la luz y la fragilidad el interés por la vulnerabilidad personal. Marcos Franz identifica expresamente la manipulación, el trauma y la supervivencia, mientras que Carmen Cadierno Justel utiliza la fragilidad como referencia central. El tiempo de renacer: Hay vida tras la depresión | PLATAFORMA concreta otra dimensión psicológica mediante la depresión y la recuperación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413445397",
+        "isbn-9791388080562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "17dfbe0e00f6476e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

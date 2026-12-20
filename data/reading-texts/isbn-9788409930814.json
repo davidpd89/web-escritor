@@ -1,10 +1,20 @@
 {
   "id": "isbn-9788409930814",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien gestiona o quiere abrir una peluquería y busca pasar de peluquero a empresario. Metamorfosis peluqueros empresarios: En quién tienes que convertirte para construir una peluquería rentable, de Mario A. Sánchez, trata de construir una peluquería rentable desde la economía y empresa. No encaja si buscas ficción, técnica de corte o color.",
+      "texto": "Peluqueros que quieran pasar a empresarios son los destinatarios nombrados por Mario A. Sánchez. Construir una peluquería rentable es la meta, en un volumen de 458 páginas de economía y empresa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Metamorfosis peluqueros empresarios plantea primero en quién convertirse y después la peluquería rentable como resultado. Mario A. Sánchez lo sitúa en economía y empresa, no en técnica de peluquería.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +23,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura y Tapa blanda están para este título de 458 páginas. La tapa dura aguanta mejor el uso diario en el salón y el préstamo entre socios; la tapa blanda pesa menos para llevarla al trabajo. Ambas ediciones mantienen el mismo texto de Mario A. Sánchez.",
+      "texto": "458 páginas tiene la edición en tapa blanda de Mario Alberto Sánchez Olmedo, y también existe tapa dura. Mario A. Sánchez ofrece así dos encuadernaciones impresas, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La biblia de la colorimetría: Domina el universo del color y las claves para convertirte en expert@ colorist@ también es de Mario A. Sánchez para peluquería. Aquella se centra en color y esta en construir una peluquería rentable.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409934508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25dccde375a48b7e",
+  "fuente_hash": "742db2372461dfa6",
   "origen": "meta-web"
 }

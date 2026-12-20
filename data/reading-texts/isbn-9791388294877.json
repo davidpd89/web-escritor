@@ -1,26 +1,40 @@
 {
   "id": "isbn-9791388294877",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes y profesionales interesados en la salud comunitaria y las desigualdades asociadas al acceso digital a los servicios sanitarios. Su enfoque se distancia de los libros sobre tratamientos médicos individuales o aprendizaje de herramientas informáticas.",
+      "texto": "Cintia Irene Nieva Rodríguez trata la brecha digital en el acceso al sistema sanitario como un problema de salud comunitaria. En 80 páginas, el foco no es una enfermedad concreta, sino quién queda fuera al acceder al sistema.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 80 páginas en tapa blanda permiten abordar el tema en sesiones de lectura relativamente breves. El formato físico facilita su transporte y la incorporación de anotaciones durante el estudio.",
+      "texto": "Palmito Books ofrece solo tapa blanda para estas 80 páginas. La brevedad del volumen y ese único formato definen la edición en castellano.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comunicación efectiva en salud: Guía práctica para el personal sanitario. también mira al ámbito sanitario, pero desde la comunicación del personal. Brecha digital en el acceso al sistema sanitario. Un problema de salud comunitaria. pone el acento en el acceso y en la brecha digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388535512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f90e6e041217dbf8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f8034e6d624fef5b",
+  "origen": "meta-web"
 }

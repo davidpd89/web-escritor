@@ -1,30 +1,40 @@
 {
   "id": "isbn-9791399321203",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara en castellano el certificado UF0121 de María Dolores Salmerón Salmerón sobre mejora de capacidades físicas y primeros auxilios en domicilio. La editorial lo incluye en familia y crianza y suma 380 páginas de contenido formativo. No encaja con quien busca una novela o una guía breve de divulgación general.",
+      "texto": "Capacidades físicas y primeros auxilios para personas dependientes en el domicilio definen la UF0121 de María Dolores Salmerón Salmerón. Quien cursa el MF0249_2 tiene aquí el Libro 3, identificado como 9 en Certificados de profesionalidad.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda de Leopoldo Nemesio Pascual, con 380 páginas. Ese soporte deja subrayar, anotar y abrir el volumen sobre la mesa de estudio. Para un manual de la serie de Certificados de profesionalidad, la tapa blanda aligera el traslado entre casa y aula.",
+      "texto": "380 páginas tiene Leopoldo Nemesio Pascual en tapa blanda para la UF0121. No consta versión en Kindle ni en tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Higiene y Atención Sanitaria Domiciliaria: MF0249_2: 1 (Certificados Profesionales), de María Dolores Salmerón Salmerón, comparte MF0249_2 y domicilio. Se diferencia por tema: higiene sanitaria frente a capacidades físicas y primeros auxilios de la UF0121.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788494887840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db2f4ab349668f0c",
+  "fuente_hash": "44450ddc3de3a91f",
   "origen": "meta-web"
 }

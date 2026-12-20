@@ -1,33 +1,36 @@
 {
   "id": "isbn-9791370384982",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes universitarios, investigadores y profesionales interesados en la medición psicológica mediante R. El nivel avanzado anunciado en el título orienta la lectura hacia quienes buscan profundizar en procedimientos psicométricos, antes que una introducción divulgativa a la psicología.",
+      "texto": "Psicometría avanzada con R (Plural -México-), escrito por Andrés Ramírez, Vanessa Quito-Calle, Pedro Muñoz-Arteaga y Lorena Cañizares-Jarrín, está pensado para trabajar psicometría aplicada con R. Tirant Humanidades lo publica el 2026-10-21 con 244 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 244 páginas y facilita las anotaciones y la consulta del texto junto al ordenador durante el trabajo con R. La edición Kindle permite mantener el manual accesible desde dispositivos compatibles y ajustar la presentación del texto durante las sesiones de estudio.",
+      "texto": "Doscientas cuarenta y cuatro páginas forma la edición de Tirant Humanidades para Psicometría avanzada con R (Plural -México-), con opciones en tapa blanda y Kindle. El registro corresponde al ISBN 9791370384982.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Psicometría avanzada con R (Plural -México-) comparte equipo de autores con Arquitectura cognitivo-neuro sistémica de los falsos recuerdos (Plural -México-). Ambos libros abordan asuntos especializados de la psicología, pero el primero se centra en la medición psicométrica mediante R y el segundo en el estudio cognitivo y neurológico de los falsos recuerdos.",
+      "texto": "Arquitectura cognitivo-neuro sistémica de los falsos recuerdos (Plural -México-), de Pedro Muñoz-Arteaga, Vanessa Quito-Calle, Lorena Cañizares-Jarrín y Andrés Ramírez, reúne al mismo equipo autoral que Psicometría avanzada con R (Plural -México-). La diferencia visible en ficha está en la extensión y el enfoque: 244 páginas centradas en R frente a la memoria en la otra obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -37,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee298b65add9c13b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "18a826ae4d01ac7e",
+  "origen": "gemini-web"
 }

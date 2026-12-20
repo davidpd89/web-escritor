@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de cómic y novela gráfica con humor de Filipa Beleza. No encaja con quien evite el lenguaje directo del título Hacerse mayor es una mierda (Cómic | Novela gráfica) ni con quien busque prosa extensa en sus 128 páginas.",
+      "texto": "Filipa Beleza aborda hacerse mayor en Hacerse mayor es una mierda (Cómic | Novela gráfica), con humor declarado en su clasificación. Sapristi lo publicó el 2021-04-15 en 128 páginas. La etiqueta Cómic | Novela gráfica forma parte del título.",
       "evidencias": [
-        "categorias",
         "autores",
         "titulo",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 128 páginas forman un tomo físico breve para prestar o regalar. En Kindle, la lectura gráfica se lleva en pantalla sin cargar el ejemplar.",
+      "texto": "128 páginas tiene el tapa blanda de Sapristi publicado el 2021-04-15. Kindle acompaña a ese impreso, sin audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cita (Magnánimos), de Pau Valls, se presenta sin la etiqueta Cómic | Novela gráfica que lleva el título de Filipa Beleza. Gintama nº 09/26: 9 (Manga Shonen), de Hideaki Sorachi, se identifica en cambio como Manga Shonen y como entrega 9.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387919177",
+        "isbn-9788419605429"
       ]
     }
   ],

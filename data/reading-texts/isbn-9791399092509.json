@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que busquen un libro corto, de 86 páginas, firmado por Blanca Ojeda. No encaja con quien prefiera narrativa larga o ensayo, porque Caminar sobre la tierra y otros intentos se clasifica como poesía.",
+      "texto": "Blanca Ojeda reúne en Caminar sobre la tierra y otros intentos un libro de Poesía de 86 páginas. Quien busca un poemario breve en castellano encuentra aquí esa medida, sin extensión de novela.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda, único formato disponible, hace manejable un poemario de 86 páginas para releer y anotar. No hay Kindle, así que la lectura en pantalla no está entre las opciones.",
+      "texto": "Blanca Ojeda publica Caminar sobre la tierra y otros intentos con Grupo Editorial Traveler S.l. en Tapa blanda, único formato registrado. Son 86 páginas en castellano de Poesía, con fecha de publicación 2025-10-07, sin alternativa digital registrada.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Afectos en tierra herida, de José Escolano Gil, comparte con Caminar sobre la tierra y otros intentos la referencia a la tierra en el título. Agonía Desmedida, de Masako Satake Torena, desplaza ese eje hacia un título centrado en la agonía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387806521",
+        "isbn-9789945964004"
       ]
     }
   ],

@@ -4,31 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen debates sobre educación y quieren una defensa argumentada de la pedagogía. Quien busque recetas de aula o un manual de métodos encontrará una discusión teórica, no instrucciones paso a paso.",
+      "texto": "Debate sobre pedagogía y antipedagogismo guía En favor de la pedagogía: Y contra el antipedagogismo, pensado para quienes siguen la discusión teórica y práctica sobre educación. Jaume Trilla Bernet revisa clases, exámenes, neutralidad educativa y el antecedente francés.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la polémica entre antipedagogismo y pedagogismo y la presenta como un debate construido sobre un término inventado. También trata un tipo concreto de clase, los exámenes, otros procedimientos evaluativos y la neutralidad en la educación.",
+      "texto": "Polémica en torno al término pedagogismo centra el examen crítico de En favor de la pedagogía: Y contra el antipedagogismo. El autor desmonta esa contraposición y añade preferencias pedagógicas propias con nombres y apellidos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 216 páginas, un formato manejable para subrayar y consultar por capítulos. Es la opción a elegir si se quiere leerlo en papel y volver a pasajes concretos del debate.",
+      "texto": "Tapa blanda de 216 páginas bajo Editorial Octaedro, S.l. identifica la edición disponible de En favor de la pedagogía: Y contra el antipedagogismo. Consta en castellano con fecha de publicación editorial 2026-11-01.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tono argumentativo y discusión pública aproximan En favor de la pedagogía: Y contra el antipedagogismo a El momento es ahora: Un manifiesto contra la resignación. Se separa de Esto es una guía de uso: Aproximaciones críticas para el uso del lenguaje inclusivo (Serie General Universitaria) por centrarse en la defensa de la pedagogía frente al antipedagogismo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467085174",
+        "isbn-9791387639884"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f17cd0c233d03846",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

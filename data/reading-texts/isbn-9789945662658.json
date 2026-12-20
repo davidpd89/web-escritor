@@ -1,29 +1,45 @@
 {
   "id": "isbn-9789945662658",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en empresa y quiere leer un testimonio breve sobre dejar el empleo, con 138 páginas de economía. No encaja con quien busca un manual fiscal completo o una guía técnica de gestión del talento, porque el planteamiento es personal.",
+      "texto": "Estimado jefe, renuncio, de Daniel Téllez, formula una renuncia dirigida a un jefe en 138 páginas. Bienêtre Editorial lo publica en castellano y lo incluye en economía. Su fecha editorial es 19 de noviembre de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Estimado jefe, renuncio ocupa 138 páginas de Bienêtre Editorial y se lee en dos ratos, útil para llevar en mochila o dejar en la mesa de trabajo. El formato permite anotar y releer sin depender de pantalla.",
+      "texto": "Bienêtre Editorial reúne en castellano las 138 páginas de Estimado jefe, renuncio, de Daniel Téllez. Tapa blanda es el único formato disponible para esta edición. El ISBN 9789945662658 la identifica.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "editorial"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo manejar conflictos en el trabajo: De forma profesional y constructiva (Vida Práctica) pone el foco en conflictos laborales. Estimado jefe, renuncio se formula como renuncia ante el jefe.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399305036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17ac5b3b1f8b2410",
+  "fuente_hash": "4f126f54baa6f493",
   "origen": "meta-web"
 }

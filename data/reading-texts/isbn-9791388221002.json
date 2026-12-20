@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan en castellano información sobre cronodieta, sueño y ejercicio ligada a microbiota según el título. No encaja con quien busca solo recetarios o un manual centrado exclusivamente en rutinas de gimnasio.",
+      "texto": "Santiago Pardo trata el adelgazamiento sin hacer dieta mediante la cronodieta, el sueño y el ejercicio. Su guía relaciona la alimentación y la actividad física con los horarios biológicos y la microbiota, y se centra en el control del peso desde la nutrición y el bienestar.",
       "evidencias": [
         "titulo",
-        "idioma",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda, con 368 páginas en la edición de Amat Editorial. Ese soporte conserva el texto con paginación fija y deja marcas de lectura visibles.",
+      "texto": "Amat Editorial publica la obra de Santiago Pardo en tapa blanda, con 368 páginas en castellano. Esta edición impresa está identificada con el ISBN 9791388221002 y figura con fecha de publicación 2026-10-01.",
       "evidencias": [
+        "editorial",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adelgazar sin dietas: Confesiones de una exobesa (Sociedad y Salud Hoy) comparte con el libro de Santiago Pardo el interés por perder peso sin recurrir a dietas convencionales. El título de Nathalie Gaubert plantea el asunto desde unas confesiones personales, mientras que Santiago Pardo lo articula alrededor de la cronodieta, el sueño, el ejercicio y la microbiota.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788484655428"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d99b652ebfc852b3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

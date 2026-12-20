@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que ya siguen el baloncesto y quieren historias de la NBA pensadas para niños, como anuncia Historias de la NBA (para niños) (Baloncesto para leer), de Iván Libreros Fernández. Sus 192 páginas lo sitúan más cerca de una lectura por capítulos o por historias sueltas que de un álbum para hojear en minutos. También sirve para quien busca ocio y aficiones sin entrar en una novela. No encaja con quien prefiera ficción, otro deporte o un libro sin tema deportivo.",
+      "texto": "Historias de la NBA (para niños) señala en el propio título a lectores infantiles interesados en la NBA. Iván Libreros Fernández lo firma dentro de Baloncesto para leer, en Ediciones JC.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones JC viene en tapa blanda, con 192 páginas. Ese tamaño se maneja bien en casa, en clase o en la mochila, y permite hojearlo por historias sueltas. No hay opción en pantalla ni en audio entre los formatos disponibles.",
+      "texto": "192 páginas componen la edición de Ediciones JC en tapa blanda. Es el único formato listado para Historias de la NBA (para niños) (Baloncesto para leer).",
       "evidencias": [
+        "numero_paginas",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La NBA de los setenta (Baloncesto para leer) acota su tema a una década concreta de la NBA. Los Bad Boys de la NBA (Baloncesto para leer) se centra en un equipo señalado en el título, frente a las historias para niños de Iván Libreros Fernández.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415448907",
+        "isbn-9788415448716"
       ]
     }
   ],

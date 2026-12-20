@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La marca del agua (Narrativa) se dirige a lectores adultos que buscan narrativa histórica. La obra de Montserrat Iglesias tiene 272 páginas y está clasificada como novela histórica. No es una elección orientada a quien busca un manual de historia o un libro divulgativo, pues su clasificación corresponde a la ficción narrativa.",
+      "texto": "La marca del agua (Narrativa) pertenece a la novela histórica de Montserrat Iglesias y también se relaciona con la narrativa contemporánea y los asuntos familiares. El agua aparece como referente central del título, mientras que su clasificación editorial sitúa la obra en un marco histórico con componentes familiares.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La marca del agua (Narrativa) está disponible en tapa blanda, con una extensión de 272 páginas. La edición de Lumen permite leerla en papel sin el peso añadido de una encuadernación de tapa dura. Es una presentación práctica para transportarla y mantener una lectura continuada durante varios días.",
+      "texto": "Las 272 páginas de La marca del agua (Narrativa) están encuadernadas en tapa blanda. Lumen publicó esta edición en castellano el 2021-10-07, con ISBN 9788426410436. El volumen presenta la novela histórica de Montserrat Iglesias dentro de la línea Narrativa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de La Perfección: Un puente de historia y sentimientos entre Galicia y América (HARPERBOLSILLO) comparte con La marca del agua (Narrativa) la relación entre historia y asuntos personales. Lola Fernández Pazos identifica expresamente Galicia y América como espacios de su obra, mientras que Montserrat Iglesias utiliza el agua como referencia principal de su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410644083"
       ]
     }
   ],

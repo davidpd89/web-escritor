@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca La gravedad del silencio, de Jhon Rovin Guzman Bellido, dentro del romance en castellano. No encaja con quien evita la narrativa contemporánea romántica o prefiere otros géneros.",
+      "texto": "Jhon Rovin Guzman Bellido firma La gravedad del silencio como una propuesta centrada en el romance, con 218 páginas publicadas por Rovinbel. Encaja en el catálogo de narrativa en castellano para quienes buscan una lectura breve dentro de esa línea editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La gravedad del silencio, de Jhon Rovin Guzman Bellido, circula solo en Tapa blanda. Son 218 páginas en castellano editadas por Rovinbel, un volumen ligero para mochila y lectura en casa. Al no haber Kindle ni audiolibro, no hay versión para móvil ni para escuchar.",
+      "texto": "Rovinbel edita La gravedad del silencio en tapa blanda, con 218 páginas en castellano. Es la única opción recogida para este ISBN 9788409959662.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 218 páginas en castellano, La gravedad del silencio comparte el vínculo con el catálogo de En visto: Cinco años a solo dos metros de ti., de Luz de Aurora. Frente a Lo que viven las violetas, de Rocío Tudela, se presenta como una edición de Rovinbel.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409954452",
+        "isbn-9788409953202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8fc88f21665f2b3a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

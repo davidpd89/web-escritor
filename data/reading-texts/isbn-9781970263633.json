@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "94 páginas de fantasía, aventuras y relatos componen Los engranes rotos, de Francisco Mariscal. Quien busque una novela extensa o no ficción encontrará aquí un formato mucho más breve.",
+      "texto": "Francisco Mariscal firma Los engranes rotos, clasificado como Fantasía y Relatos. La editorial añade aventuras a esa inclusión, en un volumen de solo 94 páginas. Su publicación es el 4 de febrero de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "94 páginas en tapa blanda hacen de Los engranes rotos un volumen muy ligero, fácil de llevar y de terminar en pocas sesiones. La edición de Shanti Nilaya Editorial es la única que figura entre los formatos disponibles, así que la lectura queda en papel. Ese tamaño encaja para alternarlo con libros largos de fantasía o aventuras sin cargar la mochila.",
+      "texto": "Los engranes rotos consta en tapa blanda, publicado por Shanti Nilaya Editorial en castellano. Son 94 páginas con ISBN 9781970263633. La fecha editorial es el 4 de febrero de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos...Realidad o Fantasía, de Rosa Fuentes, comparte la referencia fantástica en el título. Los engranes rotos se clasifica además como relatos y está firmado por Francisco Mariscal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9780359180509"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49dd084d46fd58ce",
+  "fuente_hash": "3e9a996184183b14",
   "origen": "meta-web"
 }

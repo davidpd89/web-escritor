@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788418919503",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rudolf Steiner trata entidades espirituales en cuerpos celestes y reinos de la naturaleza, en 290 páginas. Interesa a quien sigue espiritualidad; no a quien busca divulgación astronómica o ficción.",
+      "texto": "Rudolf Steiner trata las entidades espirituales en los cuerpos celestes y en los reinos de la naturaleza. Entidades espirituales: En los cuerpos celestes y en los reinos de la naturaleza. se clasifica en religión y espiritualidad.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Rudolf Steiner publica las 290 páginas de Rudolf Steiner en tapa blanda. El papel facilita subrayar ideas sobre cuerpos celestes y reinos de la naturaleza y volver a ellas con notas propias; quien prefiera buscar términos en pantalla no tendrá edición digital.",
+      "texto": "Rudolf Steiner se edita en Editorial Rudolf Steiner con 290 páginas en tapa blanda para Entidades espirituales: En los cuerpos celestes y en los reinos de la naturaleza. No consta Kindle ni audiolibro, solo ese impreso en castellano sobre cuerpos celestes y naturaleza.",
       "evidencias": [
+        "autores",
         "editorial",
         "numero_paginas",
-        "autores",
+        "titulo",
         "formatos_disponibles",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ALTA MAGIA: Las prácticas espirituales que me salvaron la vida en el corredor de la muerte: 3 (Fnord) también habla de prácticas espirituales. Entidades espirituales se distingue por su foco en cuerpos celestes y reinos de la naturaleza.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412604283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c1baafd3a6bd205",
+  "fuente_hash": "cbf82ed39138bb04",
   "origen": "meta-web"
 }

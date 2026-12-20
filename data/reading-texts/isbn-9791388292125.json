@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía interesados en la relación entre la belleza y la opresión que plantea el título. Su naturaleza poética responde a gustos distintos de los de quienes buscan una novela con personajes y una trama continuada.",
+      "texto": "Belleza opresiva (Poesía) anuncia el género en el propio título y lleva la firma de Carmen Alcalde Garriga. Editorial la Cueva del Topo lo publica en castellano el 2026-10-23, con 106 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 106 páginas en tapa blanda, Belleza opresiva (Poesía) permite una lectura física de extensión reducida. El ejemplar resulta manejable para alternar sesiones breves, relecturas y anotaciones personales.",
+      "texto": "Editorial la Cueva del Topo edita Belleza opresiva (Poesía) en tapa blanda con 106 páginas. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calma desinquieta, de Carmen María Berjano Rodríguez, comparte autoría única con Belleza opresiva (Poesía). Cambios de estación, de Carmen Serrano Coello, también lleva un solo nombre, mientras que Carmen Alcalde Garriga firma un título que añade (Poesía).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388036637",
+        "isbn-9789591027559"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "57c224d52e717793",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

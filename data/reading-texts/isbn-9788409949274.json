@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores atraídos por la ciencia ficción de Pedro Castillo en una extensión media de 262 páginas; no encaja con quien busque ensayo histórico o libros infantiles. La edición en castellano de Pedro Javier Castillo Saez propone una lectura contenida frente a sagas kilométricas. Quienes prefieran no ficción práctica no verán cubierto su interés.",
+      "texto": "Superfluo, de Pedro Castillo, se presenta como ciencia ficción en castellano, sin subtítulo que concrete su argumento. Quien elige por género y extensión se encuentra con una novela de 262 páginas bajo ese título de una sola palabra.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 262 páginas ofrecen un formato físico equilibrado para estantería o préstamo. En Kindle, el libro resulta cómodo para leer en movilidad o en pantallas con luz regulable. La elección depende de si se prefiere el objeto impreso o la portabilidad digital.",
+      "texto": "Pedro Javier Castillo Saez edita Superfluo en tapa blanda, con 262 páginas. Consta además en Kindle, así que no hay tapa dura entre las opciones registradas para esta obra de Pedro Castillo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde nunca nos encuentren (Salem), de Dioni Arroyo, Javier Rauela, lleva Salem entre paréntesis en el título, un anclaje que Superfluo no ofrece. La belleza del Uróboros (Wyser (Ciencia Ficción)), de Javier Castañeda de la Torre, explicita su adscripción en el propio título, mientras que aquí esa pista viene de la clasificación editorial.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399022087",
+        "isbn-9788494745423"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c176001385f45eda",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Eibar desaparecida, de Josean Blanco, y le interesan los cambios urbanos de Eibar desde la historia y el tiempo libre. No encaja con quien espere ficción histórica o manual práctico.",
+      "texto": "Josean Blanco centra Eibar desaparecida en Eibar, en 184 páginas clasificadas en historia, ocio y tiempo libre y arte y diseño. Efados lo publica en castellano el 2026-11-27. El interés está en ese lugar concreto y en lo desaparecido que anuncia el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Eibar desaparecida, de Josean Blanco, figura únicamente en Tapa dura · Editorial Efadós, con 184 páginas en castellano. La tapa dura mantiene plano el libro al mostrar fotos a doble página y resiste el uso en biblioteca o centro cultural. Con ese paginado no pesa para llevarlo a una presentación.",
+      "texto": "Efados publica Eibar desaparecida en tapa dura, con 184 páginas en castellano. Es el único formato disponible.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hondarribia desaparecida aplica la misma fórmula de lugar desaparecido a Hondarribia, frente a Eibar. Historia de la moda: Desde Egipto hasta nuestros días (SIN COLECCION) recorre la moda desde Egipto, un ámbito distinto del local.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387658984",
+        "isbn-9788425220647"
       ]
     }
   ],

@@ -4,33 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía en castellano de Ramón de Campoamor y que prefieren un poema articulado en tres cantos. No encaja con quien busque novela o un texto extenso, porque esta edición consta de 64 páginas.",
+      "texto": "Poema En Tres Cantos define la lectura de El Amor Y El Rio Piedra, de Ramón de Campoamor, en solo 64 páginas. Quien busca poesía breve con estructura en tres partes y un río nombrado en el título encuentra esa forma cerrada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La versión que firma Legare Street Press ofrece el poema en castellano y en tapa blanda, con salida el 2023-07-18. El Amor Y El Rio Piedra, de Ramón de Campoamor, Poema En Tres Cantos; se presenta aquí en 64 páginas.",
+      "texto": "2023-07-18 es la fecha de Legare Street Press para esta entrega en castellano de Ramón de Campoamor. El título conserva El Amor Y El Rio Piedra, Poema En Tres Cantos; y la clasificación lo sitúa en Poesía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
         "fecha_publicacion",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para leer las 64 páginas de una sentada o en varias lecturas cortas. Su tamaño reducido lo hace fácil de llevar y de guardar junto a otros libros de poesía.",
+      "texto": "64 páginas en tapa blanda contienen los tres cantos de Ramón de Campoamor, sin Kindle ni audiolibro entre los formatos disponibles. Legare Street Press fecha esta única opción impresa el 2023-07-18.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cantos Pastorales..., de Alexander Pope, comparte la palabra cantos, pero anuncia un marco pastoral. El Amor Y El Rio Piedra une amor y Rio Piedra en un poema en tres cantos de Ramón de Campoamor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021290861"
       ]
     }
   ],

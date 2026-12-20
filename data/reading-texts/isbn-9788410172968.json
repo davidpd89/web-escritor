@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788410172968",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paisaje, conocimiento e identidad. Visiones emergentes entrelazadas: 25 (Vestigios de un mismo mundo) de J. Roca I Albert es para lector que estudia paisaje desde la perspectiva de conocimiento e identidad. Con 191 páginas y encuadre en manuales y formación, no es lectura para quien busca ficción o guía divulgativa ligera.",
+      "texto": "Paisaje, conocimiento e identidad. Visiones emergentes entrelazadas ocupa el n.º 25 de Vestigios de un mismo mundo. J. Roca I Albert plantea el cruce de esos tres conceptos en clave universitaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Paisaje, conocimiento e identidad. Visiones emergentes entrelazadas: 25 (Vestigios de un mismo mundo) figura en Tapa blanda. Con 191 páginas en ese formato de Editum, se puede abrir sobre la mesa y transportar en mochila sin depender de dispositivo.",
+      "texto": "Paisaje, conocimiento e identidad. Visiones emergentes entrelazadas: 25 (Vestigios de un mismo mundo) se edita en castellano el 2026-11-10. Editum. Ediciones de la Universidad de Murcia lo ofrece en tapa blanda, con 191 páginas y sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Salus in periculis: el mundo sanitario como sujeto de investigación histórica: 28 (Vestigios de un mismo mundo) comparte colección con este volumen. Aquel se centra en el mundo sanitario; Paisaje, conocimiento e identidad. Visiones emergentes entrelazadas se centra en paisaje e identidad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388376092"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ade6a3c0e5ef2cb1",
+  "fuente_hash": "4a907e1de9c6367f",
   "origen": "meta-web"
 }

@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Peter Stamm reúne en Cuando oscurece: 399 una propuesta pensada para quienes buscan relatos breves y narrativa contemporánea. Resulta menos indicada para lectores que prefieran novelas extensas de trama continuada.",
+      "texto": "Peter Stamm reúne en Cuando oscurece: 399 un conjunto de relatos de 160 páginas. La forma breve permite leer por piezas y retomar el volumen sin depender de una sola trama. Editorial Acantilado lo publica en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en Tapa blanda reúne 160 páginas ligeras, fáciles de llevar en mochila o leer en sesiones cortas. Editorial Acantilado publicó este ejemplar en castellano el 2026-09-09.",
+      "texto": "Cuando oscurece: 399, de Peter Stamm, se ofrece en tapa blanda de Editorial Acantilado. La edición tiene 160 páginas y es la única recogida en formatos disponibles. No aparece Kindle para este volumen de relatos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mirar el mar: 387, de Pablo Echart Orús, comparte la numeración visible en el título y el terreno breve. Cuando oscurece: 399 se distingue por la firma de Peter Stamm y por agruparse como relatos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387964610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5cc3a64213bb1fd9",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

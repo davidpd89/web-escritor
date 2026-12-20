@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Manuel Sánchez firma Robolex, un libro de 414 páginas vinculado al misterio y la ciencia ficción. Quien prefiere lecturas breves o ajenas a esos registros tendrá que asumir una extensión considerable.",
+      "texto": "Robolex, de Juan Manuel Sánchez, se sitúa entre la ciencia ficción y el misterio. Su título de resonancia tecnológica y su clasificación temática permiten identificarlo como una propuesta narrativa para lectores adultos interesados en la combinación de ambos géneros.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "414 páginas solo en Tapa blanda hacen de este un libro para leer con apoyo y por sesiones. Para regalarlo, el papel deja claro desde el principio que no es una lectura de una tarde.",
+      "texto": "Robolex tiene una extensión de 414 páginas y se presenta en tapa blanda. Samarcanda publicó esta edición en castellano el 16 de febrero de 2026, con Juan Manuel Sánchez como autor.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La imitación de éxitos ya conocidos, de Malka Older, ofrece una comparación con Robolex dentro de una selección de narrativa próxima a la ciencia ficción y el misterio. El primero anuncia la imitación como asunto de su título; el segundo, firmado por Juan Manuel Sánchez, utiliza una denominación de resonancia tecnológica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412661743"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "baffe0c17947c892",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

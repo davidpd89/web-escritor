@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ricardo Chávez Castañeda firma Y habrá una vez Romala / And There Will Be a Time, Romala, narrativa contemporánea de 336 páginas. Quien prefiera no ficción o lecturas muy breves tendrá aquí una novela extensa.",
+      "texto": "Ricardo Chávez Castañeda firma Y habrá una vez Romala / And There Will Be a Time, Romala para quien busca narrativa contemporánea con componente de aventuras y novela histórica. Sus 336 páginas sitúan la lectura en una novela extensa, no en un relato breve.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "336 páginas de Y habrá una vez Romala / And There Will Be a Time, Romala, de Ricardo Chávez Castañeda, se editan en tapa blanda de Penguin Random House Grupo Editorial. La flexibilidad ayuda en sesiones largas de narrativa contemporánea; para transporte diario pide mochila, porque no hay Kindle entre los formatos disponibles.",
+      "texto": "Penguin Random House Grupo Editorial publica Y habrá una vez Romala / And There Will Be a Time, Romala en tapa blanda. El volumen suma 336 páginas en castellano.",
       "evidencias": [
-        "numero_paginas",
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cometas en el cielo / The Kite Runner, de Khaled Hosseini, comparte con Y habrá una vez Romala / And There Will Be a Time, Romala el título bilingüe en castellano e inglés. Una holandesa en América / A Dutch Woman in America, de Soledad Acosta De Samper, repite ese bilingüismo, aunque cambia la autoría y el nombre propio que encabeza la historia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789585573895",
+        "isbn-9786073865692"
       ]
     }
   ],

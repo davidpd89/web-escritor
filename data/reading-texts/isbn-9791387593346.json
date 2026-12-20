@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La combinación de fantasía y romance sitúa Death or marriage vol 02, de COJOMO, entre las lecturas juveniles de cómic. Sus 162 páginas permiten abordar un volumen de extensión contenida. Por su género y presentación, no responde a quien busca una novela romántica escrita exclusivamente en prosa.",
+      "texto": "Death or marriage vol 02 continúa en cómic la serie de COJOMO, dentro de fantasía, romance y juvenil. El título lo identifica como el vol 02, así que el orden importa antes de empezar por esta entrega. Son 162 páginas en castellano para quien ya siga la historia.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Death or marriage vol 02 cuenta con una edición de 162 páginas en tapa blanda, presentada en formato bunko por Ediciones Babylon. Es un volumen físico en castellano que puede guardarse junto a otros tomos de una colección. La numeración del título lo identifica como el volumen 02, un detalle relevante para quien organiza sus lecturas por entregas.",
+      "texto": "162 páginas en tapa blanda (Bunko) componen la edición en castellano de Ediciones Babylon. La fecha editorial recogida es 2026-10-09 y no figura Kindle ni audiolibro. El volumen impreso es, por tanto, la única vía recogida para leer este vol 02 de COJOMO.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La novia maldita y el cazador de demonios, 8 (Shojo - La novia maldita) llega a su entrega 8 con novia y cazador. Death or marriage vol 02 va por el vol 02 y plantea matrimonio o muerte en el título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791043306747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "faa3e5a44736c71c",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

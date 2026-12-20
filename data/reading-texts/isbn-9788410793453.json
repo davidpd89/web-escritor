@@ -1,29 +1,40 @@
 {
   "id": "isbn-9788410793453",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes y lectores adultos interesados en la lectura activa en aula en las etapas de frontera entre Primaria y Secundaria. Quien busque un poemario para leer por placer no encontrará aquí ese libro, porque se trata de un trabajo de 422 páginas de Sergio Arlandis sobre cómo trabajar la poesía en el aula.",
+      "texto": "Sergio Arlandis trata la lectura activa de poesía en el aula entre Primaria y Secundaria. Horizontes Educación lo sitúa como material para trabajar esa etapa de frontera, no como antología de poemas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para consultar y trabajar sus 422 páginas. Esa edición de Editorial Octaedro se presta a la lectura por capítulos y a la consulta en el aula, más que a una lectura seguida de principio a fin.",
+      "texto": "422 páginas en tapa blanda publica Editorial Octaedro. Es el único formato disponible para Leer poesía contra todo pronóstico: Lectura activa en aula: etapas de frontera entre Primaria y Secundaria (Horizontes Educación).",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mejora educativa, género y bienestar (Horizontes Educación) comparte colección, pero aborda género y bienestar. Este volumen se concentra en leer poesía entre Primaria y Secundaria, un objeto más específico que el de Perspectivas teóricas sobre la educación familiar en tiempos cambiantes (Horizontes Universidad).",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410792388",
+        "isbn-9788410793644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "359cef55221acda9",
+  "fuente_hash": "fea328168647652c",
   "origen": "meta-web"
 }

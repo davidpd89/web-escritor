@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788433039798",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nicole Vliegen, Eileen Tang, Nick Midgley, Patrick Luyten y Peter Fonagy firman un trabajo terapéutico con niños con trauma complejo. No es lectura infantil ni divulgación ligera: son 384 páginas de psicología.",
+      "texto": "Niños con trauma complejo son el centro del trabajo terapeutico que firman Nicole Vliegen, Eileen Tang, Nick Midgley, Patrick Luyten y Peter Fonagy. Forma parte de Biblioteca de psicologia como número 296.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Trabajo terapeutico con niños con trauma complejo (Biblioteca de psicologia): 296 reúne 384 páginas en tapa blanda de Desclée de Brouwer. Sirve para consulta profesional, subrayado de conceptos y vuelta a apartados concretos en mesa; no hay otro formato para llevarlo en pantalla a sesiones o desplazamientos.",
+      "texto": "384 páginas en tapa blanda reúne el trabajo con niños con trauma complejo de Desclée de Brouwer. Forma parte de Biblioteca de psicologia como número 296 y está en castellano. No consta Kindle ni audiolibro para esta edición de 2026-01-02.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Terapia focalizada en las emociones para el trauma complejo. Un enfoque integrador: 287 (Biblioteca de Psicología) comparte el trauma complejo y la misma biblioteca. Trabajo terapeutico con niños con trauma complejo (Biblioteca de psicologia): 296 se concreta en niños.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433032966"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c08f85b7b254ddb5",
+  "fuente_hash": "dda71040a0e06df1",
   "origen": "meta-web"
 }

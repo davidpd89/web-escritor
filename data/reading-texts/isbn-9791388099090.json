@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Epitafios y asesinatos poco ejemplares acompañan La verdad del caso de los hermanos Villar Lledías, de Pedro Tejada Tello. Quien busca misterio con historia y memoria encaja; quien espera novela gráfica o un caso protestante encontrará otros enfoques.",
+      "texto": "La verdad del caso de los hermanos Villar Lledías: Aderezada con epitafios y asesinatos poco ejemplares (Historia y memoria) plantea un misterio relacionado con asesinatos y secretos familiares. Pedro Tejada Tello incorpora los epitafios y la referencia a los hermanos Villar Lledías como elementos identificadores de una obra situada entre el misterio y la novela histórica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La verdad del caso de los hermanos Villar Lledías: Aderezada con epitafios y asesinatos poco ejemplares (Historia y memoria) tiene 272 páginas en tapa blanda. Ediciones Algorfa publica esta edición en castellano de Pedro Tejada Tello, fechada en enero de 2026. El volumen lleva la identificación Historia y memoria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cielo rojo sobre Glasgow (Serie Joseph Gunner 1) (Andanzas) comparte con La verdad del caso de los hermanos Villar Lledías: Aderezada con epitafios y asesinatos poco ejemplares (Historia y memoria) su vinculación al misterio narrativo. Alan Parks identifica una serie protagonizada por Joseph Gunner y situada en Glasgow, mientras que Pedro Tejada Tello centra su título en un caso relacionado con los hermanos Villar Lledías y varios asesinatos. La diferencia está en los personajes y referencias que articulan cada misterio.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Pedro Tejada Tello publica en Ediciones Algorfa 272 páginas en tapa blanda, en castellano. Para seguir el caso de los hermanos Villar Lledías, el papel permite marcar nombres, epitafios y asesinatos y regresar a ellos sin perder el hilo. Quien quiera continuarlo en el móvil no tiene Kindle entre los formatos disponibles.",
-      "evidencias": [
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411077958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3a9565b90caf6590",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

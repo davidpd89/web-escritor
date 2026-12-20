@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de biografías y memorias interesados en El abuelo Delibes (Imago Mundi), de Germán Delibes Caballero. Quien busque una novela de Delibes no encaja con este enfoque biográfico.",
+      "texto": "Germán Delibes Caballero escribe El abuelo Delibes (Imago Mundi) desde el vínculo familiar que anuncia el título. Quien busca memorias sobre Delibes contadas por su nieto encuentra ese punto de vista.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El abuelo Delibes (Imago Mundi), de Germán Delibes Caballero, en tapa dura de Ediciones Destino protege sus 264 páginas y se presta mejor a regalar o guardar en biblioteca. En Kindle, el mismo texto se lleva en el móvil para leer fuera de casa sin peso. El audiolibro no figura entre los formatos disponibles, así que elegir es entre papel duradero y pantalla ligera.",
+      "texto": "El abuelo Delibes (Imago Mundi), de Germán Delibes Caballero, se ofrece en tapa dura y en Kindle con Ediciones Destino. El volumen impreso de Imago Mundi tiene 264 páginas, ISBN 9788423368389 y fecha 2025-10-15. No figura tapa blanda ni audiolibro, por lo que en papel la única encuadernación es la dura.",
       "evidencias": [
         "titulo",
         "autores",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Borges: Edición al cuidado de Daniel Martino (Imago Mundi) comparte colección y el retrato de un escritor en el título. El abuelo Delibes (Imago Mundi) añade la relación de abuelo, ausente en aquel otro título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423370498"
       ]
     }
   ],

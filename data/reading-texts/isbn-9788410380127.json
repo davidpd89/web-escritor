@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Michael Scott presenta las flores en un libro-diorama de 112 páginas sobre ciencia y naturaleza. Quien busque solo texto corrido o una novela no encaja con ese formato visual anunciado.",
+      "texto": "El libro-diorama de las flores (Ciencia y Naturaleza), de Michael Scott, une flores y diorama dentro de Ciencia y Naturaleza. Folioscopio lo clasifica en Divulgación científica y Arte y diseño, con 112 páginas fechadas el 2026-02-11.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "112 páginas en tapa dura de Folioscopio protegen mejor El libro-diorama de las flores (Ciencia y Naturaleza), pensado para abrirse y mirarse. La cubierta rígida ayuda a apoyarlo sobre una mesa y a conservarlo tras consultas repetidas. Ese formato favorece también el regalo.",
+      "texto": "112 páginas en tapa dura de Folioscopio, ISBN 9788410380127, forman El libro-diorama de las flores (Ciencia y Naturaleza). No consta tapa blanda ni Kindle para esta edición en castellano de Michael Scott.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "isbn13",
+        "titulo",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Floripedia: Una exploración de la belleza y el arte de las flores (CONOCIMIENTO), de Colvin, también trata las flores desde la belleza y el arte. El libro-diorama de las flores (Ciencia y Naturaleza) se distingue por el diorama y por Ciencia y Naturaleza.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419043610"
       ]
     }
   ],

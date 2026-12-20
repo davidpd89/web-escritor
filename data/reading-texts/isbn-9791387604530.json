@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un libro breve: La hija: 240 (Poesía), de María García Zambrano, tiene 84 páginas en tapa blanda de Vaso Roto Ediciones. Su extensión permite leerlo en pocas sesiones y volver a poemas concretos sin retomar una trama larga. Quien busque una novela con personajes y argumento seguido puede no encontrar aquí ese tipo de lectura.",
+      "texto": "La hija: 240 (Poesía), de María García Zambrano, pertenece a la poesía y sitúa la figura de la hija en el centro de su título. Esa referencia familiar delimita el motivo anunciado de la obra. Su presentación corresponde a un volumen poético identificado con el número 240.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para sus 84 páginas y para leer en ratos cortos. Su extensión breve facilita releer poemas concretos sin cargar con un volumen pesado.",
+      "texto": "Vaso Roto Ediciones publica La hija: 240 (Poesía) en tapa blanda, con 84 páginas. La edición en castellano de María García Zambrano lleva el ISBN 9791387604530. El volumen incorpora el número 240 en su identificación editorial.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c47eeb49d5c39031",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

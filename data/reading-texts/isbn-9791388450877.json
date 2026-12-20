@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Shuumatsu No Valkyrie-Record of Ragnarök 27 de Azychika y busca cómic y novela gráfica de Fantasía. El título lo identifica como el n.º 27, así que no encaja con quien quiera empezar la serie sin haber leído lo anterior.",
+      "texto": "Shuumatsu No Valkyrie-Record of Ragnarök 27 corresponde a una entrega avanzada de fantasía en viñetas; el título lo identifica como el n.º 27. Azychika presenta este tomo de 200 páginas en castellano para lectores familiarizados con la serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 200 páginas en la edición de Editorial Ivrea. Ese formato de Shuumatsu No Valkyrie-Record of Ragnarök 27 facilita guardarlo junto al resto de tomos.",
+      "texto": "Tapa blanda es el único soporte disponible para Shuumatsu No Valkyrie-Record of Ragnarök 27 en el sello Editorial Ivrea. El volumen cuenta con 200 páginas en castellano, sin edición digital asociada en estos datos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Iruma-Kun, En el Instituto Demoniaco 19 comparte el universo fantástico de manga, aunque gira en torno a la vida escolar frente al choque frontal de Shuumatsu No Valkyrie-Record of Ragnarök 27. Con Konosuba 11 coincide en la fantasía de catálogo, pero se distancia del humor paródico centrado en Kazuma Sato.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388450389",
+        "isbn-9791388487972"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4c250aeaabdd0617",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

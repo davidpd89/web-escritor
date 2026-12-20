@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic interesados en la historia de Johnny Lawrence que anuncia el título. Con 96 páginas es una lectura corta, y no encaja con quien busca humor sin relación con esa saga.",
+      "texto": "La historia de Johnny Lawrence es el eje de Cobra Kai: La Saga De Karate Kid continúa. La Historia de Johnny Lawrence (COMIC USA). El cómic de Denton J. Tipton, Kagan Mcleod y Luis Antonio Delgado permite acercarse a este personaje mediante una narración gráfica vinculada a Karate Kid.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta solo en tapa dura, adecuada para conservar un cómic de 96 páginas y para regalar. No hay opción digital indicada para leerlo en el móvil.",
+      "texto": "Cobra Kai: La Saga De Karate Kid continúa. La Historia de Johnny Lawrence (COMIC USA) tiene 96 páginas en tapa dura. Norma Editorial publicó esta edición en castellano el 11 de diciembre de 2020, con ISBN 9788467943849.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cofre Especial El Último Ronin comparte con Cobra Kai: La Saga De Karate Kid continúa. La Historia de Johnny Lawrence (COMIC USA) el medio narrativo del cómic y la participación de Luis Antonio Delgado. La diferencia está en sus referentes: el primero se identifica con El Último Ronin, mientras que el segundo centra su propuesta en Johnny Lawrence y Karate Kid.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388484025"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d67f227af3586c6e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

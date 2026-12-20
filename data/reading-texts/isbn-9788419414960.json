@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de divulgación científica interesados en la historia oculta de un virus, contada por Bill Wasik y Monica Murphy. No encaja con quien evite temas de enfermedad o busque ficción, porque el eje es la rabia como virus.",
+      "texto": "Bill Wasik y Monica Murphy firman Rabia; la historia oculta del virus más diabólico del mundo (Divulgación Científica). La lectura se orienta a la historia de ese virus, en 240 páginas de Divulgación científica.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 240 páginas en un formato cómodo para leer por capítulos y subrayar datos. No figura Kindle entre los formatos disponibles, así que la opción es el ejemplar físico.",
+      "texto": "Guadalmazán edita sus 240 páginas en Tapa blanda como único formato registrado. Esa presentación impresa corresponde a Rabia; la historia oculta del virus más diabólico del mundo (Divulgación Científica).",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Así se forjan las pandemias. Animales, virus y epidemias (Divulgación Científica), de Pedro Rubio Nistal, comparte el foco en virus que anuncia su título. Rabia; la historia oculta del virus más diabólico del mundo (Divulgación Científica) acota ese foco a la rabia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387941116"
       ]
     }
   ],

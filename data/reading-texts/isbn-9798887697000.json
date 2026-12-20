@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un cuento de 32 páginas con el oso Teo como guía para trabajar la calma en la playa. La obra de Daniela Vega se mueve entre Religión y espiritualidad e Infantil y juvenil, así que no encaja si se espera una novela larga o un manual para adultos.",
+      "texto": "Daniela Vega presenta El oso Teo y un día de paz en la playa con técnicas para ayudar a los niños a reducir la ansiedad, relajarse y dormir mejor. Es un libro infantil breve, con el oso Teo y la playa como escenario.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, que es el de la edición de Whitaker House en Español. Con 32 páginas, resulta manejable para leer juntos y llevar a la playa, y el papel resiste el uso repetido con niños.",
+      "texto": "32 páginas tiene la edición en tapa blanda de Whitaker House en Español de El oso Teo y un día de paz en la playa, de Daniela Vega. Es el único formato disponible, en castellano, con fecha de publicación indicada de 2026-10-06. El título completo lo identifica además como Storybook y anuncia técnicas para reducir la ansiedad, relajarse y dormir mejor.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblia para niños en español: Las historias seleccionadas y más importantes de la Biblia para niños - Relatos coloridos sobre fe, valentía y amor, ideales para leer juntos, de Safari Scribe, reúne historias bíblicas para niños. Daniela Vega sigue en cambio a un solo personaje, el oso Teo, en un día de paz en la playa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788368391039"
       ]
     }
   ],

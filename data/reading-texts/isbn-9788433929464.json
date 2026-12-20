@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Balada de los esqueletos encaja con lectores de poesía que buscan un volumen breve de Allen Ginsberg, de 96 páginas, para leer o releer en sesiones cortas. La edición de La Bella Varsovia lo sitúa en poesía, no en narrativa. Quien prefiera una novela larga, un ensayo extenso o una historia con trama encontrará otro tipo de lectura.",
+      "texto": "Balada de los esqueletos corresponde a lectores adultos interesados en la poesía de Allen Ginsberg. El título identifica una balada y utiliza los esqueletos como imagen central. La obra figura dentro de la poesía y también aparece vinculada editorialmente al ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 96 páginas forman un libro ligero para llevar y releer. En Kindle ocupa poco y permite abrirlo en el móvil en cualquier momento.",
+      "texto": "Balada de los esqueletos ofrece tapa blanda y Kindle. La edición impresa de La Bella Varsovia tiene 96 páginas y se publicó en castellano en abril de 2025, con ISBN 9788433929464. Kindle es la alternativa digital de la obra de Allen Ginsberg.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De las cosas pálidas comparte con Balada de los esqueletos el uso de imágenes relacionadas con la apariencia física dentro de la poesía. Alberto Santamaría recurre a la palidez como cualidad de las cosas, mientras que Allen Ginsberg identifica los esqueletos como figura central de una balada. La diferencia está en una característica visual general frente a una imagen corporal concreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433947116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f25bf0d5d946ff9a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

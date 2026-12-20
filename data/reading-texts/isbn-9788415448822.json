@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788415448822",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Charles Chaplin y en el cine como tema central. Quien busque una novela o una lectura breve tiene aquí 352 páginas firmadas por Manuel Villegas López.",
+      "texto": "Charles Chaplin ocupa el centro de Charles Chaplin. El genio del cine (Clásicos), firmado por Manuel Villegas López. Las 352 páginas apuntan a un recorrido amplio por esa figura del cine, no a una semblanza breve.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que la elección es el ejemplar en papel de Ediciones JC. Sus 352 páginas piden una lectura en casa o en trayectos largos, con el libro físico entre manos.",
+      "texto": "Ediciones JC publica Charles Chaplin. El genio del cine (Clásicos), de Manuel Villegas López, en tapa blanda. Son 352 páginas en castellano, con fecha 2025-09-22 y Clásicos indicado en el título. Los formatos disponibles recogen únicamente esa tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hitchcock y Lynch: Una extraña fascinación (Chaplin), de Almudena López Molina, también parte de nombres del cine, pero los pone en relación entre sí. Aquí Manuel Villegas López concentra el título en Charles Chaplin, mientras Cristina de Suecia (Creadoras del Prado: artistas y promotoras) cambia el foco a Cristina de Suecia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388205545",
+        "isbn-9788410356511"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58192dcd5464f91d",
+  "fuente_hash": "56e315ef16ba9112",
   "origen": "meta-web"
 }

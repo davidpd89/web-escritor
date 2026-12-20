@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de Bella, en casa M encaja con lectores de ciencia ficción que buscan una lectura breve de 66 páginas. Se aleja de las preferencias de quienes disfrutan de obras extensas del género.",
+      "texto": "Bella es la protagonista nombrada en Las aventuras de Bella, en casa M, de Alba Lorente. Grupo Editorial Círculo Rojo lo incluye en ciencia ficción y lo publica en castellano con fecha 2026-11-10.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 66 páginas en castellano. Su reducida extensión facilita llevar el libro durante los desplazamientos y leerlo en sesiones cortas sin recurrir a dispositivos electrónicos.",
+      "texto": "66 páginas componen Las aventuras de Bella, en casa M en tapa blanda, con ISBN 9791370674465. Grupo Editorial Círculo Rojo es la editorial de esta edición en castellano, sin Kindle recogido.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cómplice de korimaya, de Roma Galée, comparte el terreno de la ficción especulativa del catálogo afín. Las aventuras de Bella, en casa M se distingue por centrar el título en Bella y en casa M.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370605889"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f7f5070365e9e5ed",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

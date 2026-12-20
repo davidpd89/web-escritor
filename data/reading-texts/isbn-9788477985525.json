@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores atraídos por la trayectoria de Alfonso Martínez entre 1612 y 1668 a lo largo de 206 páginas. Queda lejos de quienes buscan una guía práctica o un relato ajeno a las artes visuales.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina la figura del escultor Alfonso Martínez entre 1612 y 1668 dentro de la serie Arte Hispalense. Francisco José Martín López articula el volumen en el cruce entre biografía y arte.",
+      "texto": "Alfonso Martínez (1612-1668) es el escultor que estudia Francisco José Martín López en el número 131 de Arte Hispalense. Quien sigue arte y diseño e historia de la escultura encuentra una monografía centrada en una sola figura.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,16 +12,37 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo se edita en Tapa blanda con 206 páginas, un formato práctico para anotar y revisar láminas en mesa. Carece de edición digital o sonora, por lo que conviene a quien prefiere el papel físico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Alfonso Martínez y sus fechas, 1612-1668, delimitan el estudio. Arte Hispalense sitúa al escultor en ese marco sevillano de colección.",
       "evidencias": [
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "206 páginas y encuadernación en tapa blanda: así se presenta el estudio sobre Alfonso Martínez. Lo edita la Diputación de Sevilla, sin Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pedro de Mena (1628-1688): un singular escultor andaluz del pleno Barroco español (Arte y Arqueología) estudia a otro escultor andaluz con fechas cercanas. Francisco José Martín López se centra en Alfonso Martínez (1612-1668).",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433874269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "193d2e4edf857eb3",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -1,29 +1,41 @@
 {
   "id": "isbn-9791387936266",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la inversión inmobiliaria como vía hacia la libertad financiera, tema central de Libertad inmobiliaria: Consigue la libertad financiera con la inversión inmobiliaria (Negocios). Carlos Galán lo plantea en 176 páginas dentro de economía y empresa. Quien busque ficción o un manual fiscal detallado encontrará otro enfoque.",
+      "texto": "Carlos Galán plantea Libertad inmobiliaria como vía hacia la libertad financiera mediante inversión inmobiliaria. Quien busca ese activo concreto, el inmobiliario, y no inversión en general, tiene el enfoque delimitado en 176 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Tenos. Sus 176 páginas hacen un volumen manejable para leer y consultar sin el peso de una tapa dura. Es el formato a elegir si se quiere el libro en papel para subrayar y volver a pasajes concretos.",
+      "texto": "Tenos publica Libertad inmobiliaria: Consigue la libertad financiera con la inversión inmobiliaria (Negocios) en tapa blanda, con 176 páginas. Es el único formato disponible para el libro de Carlos Galán.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Millonario discreto: Cómo generar una riqueza extraordinaria comprando negocios ordinarios: 011, de Codie Sanchez, también persigue riqueza, pero comprando negocios ordinarios. Libertad inmobiliaria estrecha el camino a la inversión inmobiliaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387936167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df1a3b2ede9c854c",
+  "fuente_hash": "9f934df7d0a1256b",
   "origen": "meta-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370272142",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas en formación o en el trabajo en administración y gestión que necesitan aplicar la prevención de riesgos laborales en su ámbito. No encaja con quien busque prevención en otro sector, como las artes gráficas o la electricidad.",
+      "texto": "1782. Prevención de riesgos laborales. Administración y gestión trata la seguridad laboral desde la especialidad administrativa y de gestión. Vicente García Segura y Roberto Pérez Huguet desarrollan esta materia dentro de una publicación clasificada como manual de formación y vinculada al derecho.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 144 páginas se llevan con facilidad al aula o al puesto de trabajo y se consultan durante la jornada. En Kindle se lleva entero en el móvil y permite buscar un tema concreto sin cargar con el ejemplar en papel.",
+      "texto": "Las 144 páginas de 1782. Prevención de riesgos laborales. Administración y gestión corresponden a la edición en tapa blanda de IC Editorial. El título también figura en Kindle; la versión impresa en castellano está identificada con el ISBN 9791370272142.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1782. Prevención de riesgos laborales. Imagen personal y 1782. Prevención de riesgos laborales. Administración y gestión comparten la formación en prevención laboral y la autoría de Vicente García Segura y Roberto Pérez Huguet. La diferencia está en el sector al que se aplica esa formación: imagen personal en el primero y administración y gestión en el segundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370274726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9dc204a2af0ce4e5",
-  "origen": "meta-web"
+  "fuente_hash": "bed266286e41b7e0",
+  "origen": "copilot-web"
 }

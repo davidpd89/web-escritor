@@ -1,26 +1,45 @@
 {
   "id": "isbn-9789564077895",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en los fundamentos económicos y jurídicos de la tributación. Su planteamiento teórico encaja menos con quienes buscan instrucciones prácticas para ahorrar impuestos o gestionar sus obligaciones fiscales cotidianas.",
+      "texto": "La teoría de la tributación es el objeto de Teoria De La Tributacion, de Charles M. Allan. La obra se orienta a lectores adultos interesados en los fundamentos económicos y jurídicos de los impuestos, desde una perspectiva teórica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 184 páginas en un volumen manejable para el estudio y la consulta. El soporte físico permite incorporar anotaciones y señalar conceptos durante la lectura.",
+      "texto": "Teoria De La Tributacion tiene 184 páginas en tapa blanda, con presentación Bunko. Ediciones Olejnik publica esta edición de Charles M. Allan en castellano, identificada con el ISBN 9789564077895.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estudio económico del Derecho societario, de Guillermo Cabanellas de las Cuevas, comparte con Teoria De La Tributacion el análisis de cuestiones jurídicas desde una perspectiva económica. El primero delimita su estudio al derecho societario; Charles M. Allan centra su obra en la teoría de la tributación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789508939586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b4f20f8f4e5abe5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fa76ac4ea922278b",
+  "origen": "copilot-web"
 }

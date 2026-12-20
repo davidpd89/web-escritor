@@ -4,30 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de infantil que buscan un busca y encuentra de monumentos en gran formato panorámico y de Fleurus Éditions. No encaja con quien espera relato seguido en ¡MONUMENTOS DEMENCIALES! Busca y encuentra. Panorámico.",
+      "texto": "Niños que disfrutan mirando escenas llenas de detalles tienen en ¡MONUMENTOS DEMENCIALES! Busca y encuentra. Panorámico. un juego de observación. Fleurus Éditions firma esta edición infantil de Edebé. El libro de cartón y sus 16 páginas lo sitúan en la primera infancia lectora.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se abre como libro de cartón y se explora a doble página buscando elementos entre los monumentos. La edición de Edebé trae 16 páginas pensadas para señalar con el dedo y contar.",
+      "texto": "Cada doble página panorámica se recorre buscando monumentos entre lo que muestra la escena. Son 16 páginas de cartón en castellano, pensadas para mirar y señalar. Fleurus Éditions plantea el juego ya desde el título: Busca y encuentra.",
       "evidencias": [
-        "formato_edicion",
-        "editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "edicion",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En los formatos disponibles solo figura Tapa dura, en libro de cartón de Edebé. Con 16 páginas rígidas, resiste el uso repetido y el paso rápido de página en la búsqueda visual.",
+      "texto": "Edebé ofrece este busca y encuentra en tapa dura y libro de cartón, con 16 páginas. No hay otro formato disponible.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡BIENVENIDOS A VILLABARULLO! Busca y encuentra. Panorámico., de Fleurus Éditions, comparte busca y encuentra panorámico, pero cambia los monumentos por Villabarullo. Busca y encuentra los dinosaurios, de Susaeta Ediciones, traslada el juego a los dinosaurios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788468377537",
+        "isbn-9791370346270"
       ]
     }
   ],

@@ -1,31 +1,43 @@
 {
   "id": "isbn-9789930008850",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un texto breve de introspección firmado por Luis Estefano Molina Aguero. Sus 61 páginas piden una lectura pausada, no un manual extenso; quien busque teoría psicológica sistemática encontrará otro tipo de libro.",
+      "texto": "Luis Estefano Molina Aguero escribe En los caminos como autoayuda. Son 61 páginas en torno a esos caminos del título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, En los caminos tiene 61 páginas en castellano, así que se lee en una o dos sentadas y se subraya con facilidad. En Kindle, ese mismo texto corto se lleva entero en el móvil para releerlo en trayectos o en pausas breves. Quien prefiera marcar pasajes a mano encontrará más cómodo el papel; quien lea casi siempre en el móvil aprovechará mejor la edición digital.",
+      "texto": "En los caminos se ofrece en tapa blanda y en Kindle. La edición impresa de Luis Estefano Molina Aguero tiene 61 páginas en castellano. Entre tapa blanda y Kindle cambia el soporte de ese texto breve.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "edicion"
+        "autores",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La conversación interna y los tres caminos de la mente comparte los caminos, pero los lleva a la conversación interna y a la mente. En los caminos, de Luis Estefano Molina Aguero, deja ese recorrido en el título sin nombrar la mente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388424694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e684654c1f177dd",
+  "fuente_hash": "33c16546155264f7",
   "origen": "meta-web"
 }

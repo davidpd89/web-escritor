@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un río dos riveras, de Guadalupe Rivera Marín, se dirige a lectores adultos interesados en biografías y memorias con relación con el arte y el diseño. Quien busque ficción o una guía práctica encontrará otro tipo de libro, porque esta edición tiene 242 páginas de no ficción.",
+      "texto": "Un río dos riveras, de Guadalupe Rivera Marín, se sitúa entre las biografías, las memorias y el ámbito artístico. El título establece una relación entre el río y las riveras, mientras que su clasificación editorial también incorpora el ensayo y el arte. Esta combinación delimita una obra de carácter biográfico vinculada a cuestiones artísticas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato más ligero para leer fuera de casa y guardar sin ocupar el espacio de una edición rígida. Sus 242 páginas hacen que esa única opción resulte manejable para lectura continuada.",
+      "texto": "Un río dos riveras reúne 242 páginas en tapa blanda. Editorial Atrament publica esta edición en castellano. El volumen de Guadalupe Rivera Marín lleva el ISBN 9786078738670 y tiene fecha editorial del 20 de agosto de 2026.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diego el rojo, de Guadalupe Rivera Marín, comparte con Un río dos riveras la autoría y su vinculación con las biografías y el arte. La diferencia visible está en el foco anunciado: Diego el rojo identifica a Diego mediante un calificativo, mientras que Un río dos riveras utiliza una imagen relacionada con el río y sus orillas. Ambos títulos pertenecen a la producción de Guadalupe Rivera Marín.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786078738663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e1916b17ed75eab",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

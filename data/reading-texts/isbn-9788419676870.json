@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las guerras balcánicas (1912-1913) añade la visión española a los hechos, como anuncia su título. Quien busque historia general sin ese enfoque encontrará un estudio concreto de 328 páginas.",
+      "texto": "Las guerras balcánicas (1912-1913); los hechos. La visión española: 141, de Eladi Romero García, acota el periodo y el punto de vista español. Quien busca historia de 1912-1913 con esa visión tiene ambos datos en el título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "328 páginas de Las guerras balcánicas (1912-1913) en tapa blanda forman un volumen histórico extenso para leer con notas, marcas y consultas frecuentes sobre los hechos y la visión española. Para estudiarlo en una mesa resulta más práctico que para llevarlo a diario, por su grosor. Quien necesite buscar fechas o nombres dentro del texto no tiene una edición digital entre los formatos disponibles.",
+      "texto": "Las guerras balcánicas (1912-1913); los hechos. La visión española: 141, de Eladi Romero García, se edita en tapa blanda con Laertes. Son 328 páginas en castellano sobre las guerras balcánicas de 1912-1913 desde la visión española. No hay Kindle ni audiolibro para esta edición de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una dura maestra: Las guerras de Europa en el mundo moderno: 217 (Història), de Dieter Langewiesche, amplía el marco a las guerras de Europa en el mundo moderno. Grandes batallas de los tercios; De Pavía a Valenciennes, las gestas de un imperio (Divulgación histórica), de Manu P. Villatoro y Norberto Ruiz Lima, se desplaza a los tercios y a Pavía y Valenciennes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388075063",
+        "isbn-9788411186834"
       ]
     }
   ],

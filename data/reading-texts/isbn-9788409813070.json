@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788409813070",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paqui Caballero aborda la vida después de la muerte desde una mirada amorosa, en el terreno de la religión y la espiritualidad. Quien busque una explicación científica o una novela debe esperar otro enfoque.",
+      "texto": "Paqui Caballero escribe sobre la vida después de la muerte desde una mirada amorosa, según el subtítulo de El viaje del alma. La editorial lo incluye en autoayuda, con ese tema espiritual como eje.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El viaje del alma, de Paqui Caballero, tiene 258 páginas y se vende en tapa blanda de Ediciones Integral Cuántica, sin alternativa digital. Para un tema como la vida después de la muerte, el papel permite detenerse, señalar pasajes y releerlos en otro momento con calma.",
+      "texto": "258 páginas en tapa blanda reúne El viaje del alma: Una mirada amorosa a la vida después de la muerte, de Paqui Caballero, en Ediciones Integral Cuántica. Publicado el 27 de enero de 2026 en castellano, este título de autoayuda se registra solo en ese formato impreso.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Budismo para no budistas: 52 (Espiritualidad), de Juan José Trigás Rodríguez, aborda lo espiritual desde el budismo. El viaje del alma: Una mirada amorosa a la vida después de la muerte se concentra en cambio en qué ocurre tras la muerte.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388385292"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "083ed44f3af3347a",
+  "fuente_hash": "51952a7079b8678e",
   "origen": "meta-web"
 }

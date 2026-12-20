@@ -4,27 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica de terror en 216 páginas, en la edición en español de Planeta Cómic firmada por Ed Piskor. No encaja con quien quiere infantil o evita el terror explícito contado en viñetas.",
+      "texto": "Red Room (Novela gráfica), de Ed Piskor, combina terror y cómic y novela gráfica en 216 páginas. Planeta Cómic lo publicó en castellano el 2023-04-05, sin presentarlo como lectura infantil. Quien busque historieta de terror para adultos encuentra aquí un tomo cerrado de esa extensión, no una entrega breve.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
         "autores",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 216 páginas de Planeta Cómic. La tapa dura protege el lomo en una novela gráfica de ese grosor y queda mejor en estantería.",
+      "texto": "216 páginas en tapa dura forman el tomo de Planeta Cómic fechado el 2023-04-05. Ed Piskor no tiene en Red Room (Novela gráfica) una alternativa en tapa blanda ni digital entre los formatos registrados. La edición en castellano se identifica con el ISBN 9788411404235.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Black Paradox (Novela gráfica), de Junji Ito, comparte la novela gráfica de terror, pero cambia a Ed Piskor por Junji Ito. Creepy nº 09/29: 9 (Terror), de Varios autores, se diferencia por reunir a varios autores en un número de Creepy.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388100161",
+        "isbn-9788411406116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da5e6e9681f12ece",
+  "fuente_hash": "3c9147fcc1eb7ffa",
   "origen": "meta-web"
 }

@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Primera Internacional en España: caso de estudio Villena se dirige a lectores adultos interesados en la historia española y en investigaciones centradas en un ámbito local. Sus 88 páginas y su enfoque histórico delimitado lo alejan de las narraciones de ficción y de los manuales generales de formación.",
+      "texto": "Villena como caso de estudio define La Primera Internacional en España: caso de estudio Villena, escrito por Miguel Olmos Íñiguez. Editado por Ayuntamiento de Villena en castellano el 2026-12-01, concentra su exposición en ese municipio con 88 páginas. El enfoque reúne Historia y Manuales y formación en un recorte local concreto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Primera Internacional en España: caso de estudio Villena se publica en tapa blanda, con 88 páginas en castellano. Su extensión permite manejarlo como una monografía breve y transportarlo con facilidad para leerlo o consultarlo, sin el volumen físico de una obra histórica extensa.",
+      "texto": "Tapa blanda define la única edición registrada de La Primera Internacional en España: caso de estudio Villena, con 88 páginas. El sello Ayuntamiento de Villena publica este volumen en castellano bajo el ISBN 9788495112408 con fecha 2026-12-01.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cercano por su vocación de investigación a Antecedentes de los derechos humanos y la autonomía en las universidades públicas latinoamericanas al siglo XX. Un estudio comparativo, de Enrique Arámbula Maravilla, La Primera Internacional en España: caso de estudio Villena reduce el foco a un municipio concreto. Frente a El centinela del honor: un estudio histórico-jurídico de la benemérita (1844-2026), de Fernando Gil González, prioriza el caso local de 88 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388349782",
+        "isbn-9791388227639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1d1bbe5b3eac80aa",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

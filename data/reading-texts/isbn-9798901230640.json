@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Por si las moscas / In Case of las Moscas, de Jackie Morera, se sitúa entre las lecturas infantiles vinculadas a la familia. Sus 40 páginas permiten plantear sesiones de lectura breves, mientras que su orientación familiar lo diferencia de los libros infantiles centrados en aventuras o misterios.",
+      "texto": "Jackie Morera firma Por si las moscas / In Case of las Moscas, un libro infantil de 40 páginas vinculado a familia. Su extensión breve y el título bilingüe lo sitúan para lectura infantil en familia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Por si las moscas / In Case of las Moscas se presenta en tapa dura, con 40 páginas y edición en castellano de Vintage Espanol. Es un formato físico de extensión breve, adecuado para conservar en una biblioteca infantil y compartir durante sesiones de lectura en papel.",
+      "texto": "Por si las moscas / In Case of las Moscas, de Jackie Morera, viene en tapa dura de Vintage Espanol con 40 páginas en castellano. Este libro infantil fechado el 2027-03-09 no suma tapa blanda ni Kindle, así que queda el álbum impreso de 40 páginas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casi familia / Almost Family, de Ana Romero, comparte título bilingüe y cercanía con lo familiar. Por si las moscas / In Case of las Moscas se distingue por sus 40 páginas y por la firma de Jackie Morera.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073875011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5375f41bccaf6c37",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

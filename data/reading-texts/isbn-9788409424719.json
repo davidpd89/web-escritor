@@ -1,31 +1,47 @@
 {
   "id": "isbn-9788409424719",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan religión y espiritualidad en castellano centrada en Jesús, con enfoque de José Luis Molina Millán. Con 346 páginas en tapa blanda, no encaja con quien espera poesía, teatro o novela de género.",
+      "texto": "Jesús, el hombre que despertó, de José Luis Molina Millán, trata la figura de Jesús desde la religión y la espiritualidad. Son 346 páginas en castellano, una extensión de ensayo largo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, formato que para 346 páginas permite lectura continuada, subrayado y anotaciones. La edición de José Luis Molina Millán de 2022-12-21 mantiene ese bloque manejable para estudio personal.",
+      "texto": "346 páginas en tapa blanda forman Jesús, el hombre que despertó, con José Luis Molina Millán como autor y editorial. La edición en castellano es de 2022 y la compra se limita a ese impreso. No hay Kindle ni audiolibro para alternar la lectura de este volumen de religión y espiritualidad.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alianza De Amor Con El Corazón De Jesús..., de Henri Ramière, comparte el foco en Jesús con el libro de José Luis Molina Millán. Buscando la luz: Experiencias cercanas a la muerte y nostalgia de la eternidad: 32 (Panorama), de Jesús Sánchez Adalid, se desplaza en cambio a las experiencias cercanas a la muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021295101",
+        "isbn-9788429333312"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2738e08e5745a5f7",
+  "fuente_hash": "db013d5bdbb6cd21",
   "origen": "meta-web"
 }

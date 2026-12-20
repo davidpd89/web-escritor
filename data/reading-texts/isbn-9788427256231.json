@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores jóvenes interesados en la identidad personal y las distintas maneras de expresarla. Por su carácter de no ficción, responde a intereses diferentes de los de quienes buscan una novela juvenil con personajes y una trama argumental.",
+      "texto": "Chicos que buscan formas de ser ellos mismos es el destinatario que plantea Cosas de chicos: Descubre todas las formas de ser tú (No ficción juvenil), de Álvaro Rodríguez Tormo. Molino lo presenta como no ficción juvenil.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 160 páginas de la edición en tapa blanda permiten alternar sesiones de lectura con momentos de reflexión personal. El formato en papel también facilita marcar pasajes y volver a consultarlos sin utilizar dispositivos electrónicos.",
+      "texto": "160 páginas suma el tomo de Molino en tapa blanda. La otra opción registrada es Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "70 Cosas Que Todo Adolescente Deberia Saber: Trucos y Consejos de vida | Reflexión y Empoderamiento Personal también se dirige a adolescentes desde consejos de vida. Cosas de chicos acota ese planteamiento a los chicos y a las formas de ser uno mismo que anuncia su subtítulo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798872697121"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ea11d51a17c63ea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "67dda5b404c3176c",
+  "origen": "meta-web"
 }

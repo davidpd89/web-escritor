@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791388135200",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en religión y espiritualidad y en corrientes teosóficas vinculadas a la Tabla Esmeralda. No es la elección más adecuada para quien prefiera narrativa de ficción o estudios técnicos ajenos al pensamiento espiritual. El título lo identifica como el n.º 1 de Teosofía (Tabla Esmeralda).",
+      "texto": "Teosofía: 1 (Tabla Esmeralda), de Annie Besant, se identifica en el título como el n.º 1 de Tabla Esmeralda. Sus 152 páginas lo sitúan como volumen inicial de esa colección, dentro de religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Alcaraz Ediciones se ofrece en tapa blanda, cómoda para lecturas pausadas y anotaciones al margen. Con 152 páginas, tiene un volumen contenido para llevar en mochila, aunque no contempla edición electrónica ni audiolibro.",
+      "texto": "Teosofía: 1 (Tabla Esmeralda), de Annie Besant, aparece con Alcaraz Ediciones en tapa blanda como único formato, sin tapa dura, Kindle ni audiolibro. Son 152 páginas en castellano, con fecha del 2 de diciembre de 2026 e ISBN 9791388135200.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los grandes iniciados. La historia secreta de las religiones: 1 (Tabla esmeralda) comparte colección y número 1 en el título. Teosofía: 1 (Tabla Esmeralda) se nombra por la teosofía, mientras el otro se nombra por los grandes iniciados y las religiones.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387586867"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "377bf8d5268e6d0d",
-  "origen": "gemini-web"
+  "fuente_hash": "7133074f9854c4a2",
+  "origen": "meta-web"
 }

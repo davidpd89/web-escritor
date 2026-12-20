@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la Ruta de la Seda y en los relatos de viaje largos, con 480 páginas para seguir un recorrido con calma. Quien busque una guía práctica de viaje o una historia breve encontrará otro tipo de libro.",
+      "texto": "Colin Thubron recorre en La sombra de la Ruta de la Seda (ODISEAS) un itinerario marcado por la Ruta de la Seda. Sus 480 páginas combinan viaje e historia dentro de la colección ODISEAS.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Ediciones Península. Sus 480 páginas pesan en la mochila, así que conviene reservarlo para leer en casa o llevarlo cuando haya sitio, más que como lectura ligera de trayecto.",
+      "texto": "480 páginas en tapa blanda de Ediciones Península o Kindle: así se presenta La sombra de la Ruta de la Seda (ODISEAS), de Colin Thubron. Es la edición en castellano fechada el 29 de abril de 2026, dentro de ODISEAS. No consta audiolibro para este recorrido por la Ruta de la Seda.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La montaña blanca: Viajes reales e imaginarios por el Himalaya (ODISEAS) comparte colección ODISEAS, pero cambia la Ruta de la Seda por el Himalaya. Apuntes sobre México (fuera de colección) desplaza el viaje a México y queda fuera de colección.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411005029",
+        "isbn-9788425440397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "102388f6e1adb351",
+  "fuente_hash": "ec246218683bc458",
   "origen": "meta-web"
 }

@@ -4,33 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que disfrutan de las expediciones en grupo, los conflictos políticos y las sociedades enfrentadas por el uso de la magia. Las traiciones y las luchas por el poder lo alejan de quienes buscan aventuras centradas exclusivamente en la exploración de mundos imaginarios.",
+      "texto": "Manyou acaba de salir de la academia y Jorad desconfía de su magia. Su alianza con rebeldes para liberar al príncipe de Eren Joo atraerá a quien busque intriga política y persecuciones.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El secreto del bosque de los sueños combina fantasía de aventuras e intriga política. La desconfianza hacia la magia condiciona las alianzas entre los personajes, mientras que una misión de rescate sirve de punto de partida para desarrollar conflictos de poder y lealtades enfrentadas.",
+      "texto": "Rescatar al príncipe perdido de Eren Joo mete a Manyou en problemas políticos de una ciudad importante del continente. Traicionados y perseguidos, los rebeldes descubren que son peones en un juego de poder.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 356 páginas y permite recuperar pasajes anteriores para seguir las alianzas entre los personajes. Kindle facilita llevar la novela completa en el móvil o en un lector electrónico, con la posibilidad de ajustar el tamaño del texto.",
+      "texto": "Rosario Jiménez Roque suma 356 páginas en la edición de Exlibric en tapa blanda. También consta Kindle para El secreto del bosque de los sueños.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guerras de poder: Parte 1. Cisma, de Rosario Jiménez Roque, sitúa a Saya en el Japón Meiji junto a un samurái de cabello blanco. El secreto del bosque de los sueños cambia ese escenario por Manyou, Jorad y el príncipe perdido de Eren Joo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388225086"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1043b3e3fb80f302",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

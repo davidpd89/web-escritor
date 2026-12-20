@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que quieren una entrega breve de 128 páginas de Ryan Cahill. Quien prefiera narrativa contemporánea sin magia o novelas muy largas buscará otra opción.",
-      "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, La caída queda como volumen breve de 128 páginas para conservar junto a otros libros de Ryan Cahill y releer sin que la cubierta se doble. La rigidez ayuda si se guarda en estantería o se regala. Es el único formato disponible, sin tapa blanda ni edición digital para llevar en el móvil.",
+      "texto": "Ryan Cahill firma La caída (Los vinculados y los quebrados), una entrega de fantasía y aventuras de 128 páginas. El paréntesis Los vinculados y los quebrados indica el marco al que pertenece, dato clave antes de empezarlo como título suelto. Su extensión breve contrasta con una novela de fantasía de varios cientos de páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Hidra publica La caída (Los vinculados y los quebrados), de Ryan Cahill, en tapa dura. Son 128 páginas en castellano, con fecha de publicación 2026-09-07. No figura tapa blanda, Kindle ni audiolibro como alternativa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche EL REY PASTOR, de Rachel Gillig, se presenta como estuche, frente a la entrega suelta La caída (Los vinculados y los quebrados), de Ryan Cahill. La caída del sol: Crónicas Áureas Volumen 1, de Alan Lapastora Tomás, comparte la caída en el título, pero la liga al sol y se identifica como Volumen 1.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388204319",
+        "isbn-9791387868864"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "542dae1a55ac9330",
+  "fuente_hash": "f9d08cfb5cf3b5c9",
   "origen": "meta-web"
 }

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Prensa y guerra civil, de Martin Minchom, encaja con lectores interesados en historia y en el papel de la prensa durante la guerra civil. Sus 256 páginas lo sitúan como una lectura de fondo, no como un repaso rápido. No encaja con quien busca ficción histórica o un relato novelado del periodo.",
+      "texto": "Prensa y guerra civil, de Martin Minchom, relaciona los medios de comunicación escritos con un conflicto bélico del siglo XX. Interesa a lectores que investigan la historia de la prensa y su vinculación con los periodos de guerra. Su clasificación incluye historia y formación especializada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Comares. Sus 256 páginas lo hacen manejable para leer en casa y consultar pasajes. Es una opción práctica para quien prefiere el papel frente a la pantalla.",
+      "texto": "Prensa y guerra civil cuenta con 256 páginas en tapa blanda. Editorial Comares publica esta edición en castellano, fechada el 2026-09-01. El volumen de Martin Minchom está identificado con el ISBN 9791370331511.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte Universal De La Guerra, de Raimondo Montecuccoli, comparte con Prensa y guerra civil el interés por los conflictos bélicos. El primero plantea la guerra desde una perspectiva general, mientras que el segundo concentra su tema en la prensa y su relación con una guerra civil del siglo XX. La diferencia está en el objeto de estudio: la guerra como materia frente al papel de los medios escritos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021170354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "97107e314b886746",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

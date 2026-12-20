@@ -1,29 +1,41 @@
 {
   "id": "isbn-9791399316704",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "IA práctica para crear ingresos: Cómo convertir la inteligencia artificial en tiempo, productividad y nuevas fuentes de ingresos sin ser programador, de S.L. Alesia Ventures, encaja con quien quiere aplicar la inteligencia artificial al trabajo sin programar. No encaja con quien busque tratado académico, porque la editorial la incluye en ciencia, economía con 375 páginas de manual práctico.",
+      "texto": "S.L. Alesia Ventures plantea aplicar la inteligencia artificial a la productividad y la generación de ingresos sin requerir conocimientos de programación. Encaja con autónomos, gestores o perfiles de negocio que buscan usos operativos antes que fundamentos técnicos. El título delimita el enfoque hacia resultados prácticos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 375 páginas en la edición Tapa blanda · Alesia Books. Ese volumen en papel facilita subrayar procesos y volver atrás, frente a una lectura rápida en pantalla.",
+      "texto": "Alesia Books ofrece este título en tapa blanda con 375 páginas en castellano. Con una extensión amplia y un único formato disponible, todo el contenido queda reunido en ese volumen impreso. Consta como publicado el 2026-11-10.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia Artificial aplicada al comercio comparte la aplicación práctica de la IA, pero IA práctica para crear ingresos: Cómo convertir la inteligencia artificial en tiempo, productividad y nuevas fuentes de ingresos sin ser programador amplía el radio hacia flujos de trabajo y diversificación de ingresos. También se separa de Acelera tu funnel b2b con IA: Inteligencia artificial aplicada a la captación, conversión y retención de clientes (Libros profesionales de empresa) por no centrarse en exclusiva en embudos B2B.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411922784",
+        "isbn-9788410360808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb272712c0433465",
-  "origen": "meta-web"
+  "fuente_hash": "2baa59d793712ed0",
+  "origen": "gemini-web"
 }

@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo sobre lo que se hace por amor y por sexo, planteado desde el concepto de capital sexual. No encaja con quien espere una novela romántica o consejos prácticos de pareja, porque su registro es ensayístico y tiene 282 páginas.",
+      "texto": "Na Pai plantea qué se llega a hacer por amor y un poco de sexo, dentro de Serie General Universitaria. Son 282 páginas para quien busca ensayo sobre ese cruce entre deseo y capital.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata el amor y el sexo a partir de la idea de capital sexual que anuncia el título de Na Pai. La editorial lo sitúa entre el ensayo, la familia y crianza y la psicología, dentro de la Serie General Universitaria.",
+      "texto": "Amor y sexo aparecen ligados al capital en el título de Na Pai. Bellaterra Edicions lo sitúa además entre familia y crianza y psicología, según la clasificación editorial recogida.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, suficiente para leer y subrayar sus 282 páginas sin el peso de una edición rígida. No figura versión para pantalla ni escucha entre los formatos disponibles.",
+      "texto": "Bellaterra Edicions edita El capital sexual: Todo lo que llegamos a hacer por amor y un poco de sexo (Serie General Universitaria) en tapa blanda, con 282 páginas. Es el único formato disponible para la edición en castellano de Na Pai, fechada el 27 de abril de 2026.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Feminismos enemigos: TERFs, policías y jefas contra la liberación (Serie General Universitaria), de Sophie Lewis, comparte colección y debate sobre género. Na Pai se centra en amor y sexo; Sophie Lewis nombra TERFs, policías y jefas en su subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387639624"
       ]
     }
   ],

@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El círculo de ceniza, de Javier Lerín, suma 432 páginas de misterio para leer con continuidad durante varios días. Quien busque una historia corta, romance o un ensayo sin intriga puede esperar a otra ocasión.",
+      "texto": "El círculo de ceniza, de Javier Lerín, pertenece al misterio y combina esa orientación con elementos de aventura. El título introduce la imagen de un círculo asociado a la ceniza, aunque no identifica por sí mismo el origen del conflicto. Suma de Letras publica esta novela en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Leer 432 páginas en Kindle evita cargar el volumen en viajes y permite avanzar en ratos sueltos. La tapa blanda de Suma de Letras conserva el ejemplar para casa, préstamo o relectura en papel.",
+      "texto": "El círculo de ceniza puede adquirirse en tapa blanda o Kindle. La edición impresa de Suma de Letras tiene 432 páginas y está publicada en castellano. Kindle ofrece la versión digital de la novela de Javier Lerín, mientras que las 432 páginas corresponden al volumen en papel.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía de una coartada, de Ashley Elston, comparte con El círculo de ceniza su vinculación con el misterio. La diferencia está en el elemento que destaca cada título: Ashley Elston sitúa una coartada en primer plano, mientras que Javier Lerín utiliza la imagen de un círculo de ceniza. El primero apunta a una cuestión relacionada con la justificación de unos hechos; el segundo introduce una imagen cuyo significado queda abierto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387845568",
+        "isbn-9788408307518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "223254bb98cbaf54",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

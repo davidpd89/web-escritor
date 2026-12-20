@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la narrativa contemporánea y en conocer la obra de Carol Anshaw en castellano. Por sus 256 páginas, encaja menos con quienes buscan un relato muy breve o una lectura exclusivamente informativa.",
+      "texto": "Carol Anshaw firma Aguamarina (El Pasaje de los Panoramas), una obra de narrativa contemporánea publicada por Errata naturae. Sus 256 páginas sitúan la lectura en una extensión media dentro de esa colección.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "idioma",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de extensión intermedia, con 256 páginas. Su encuadernación flexible facilita llevar el libro durante los desplazamientos y continuar la lectura fuera de casa.",
+      "texto": "9791387597443 identifica la edición en tapa blanda de Errata naturae, en castellano y con 256 páginas. La fecha editorial es 2026-08-24. No consta Kindle ni audiolibro para Aguamarina (El Pasaje de los Panoramas).",
       "evidencias": [
+        "isbn13",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lanza tu pan (El Pasaje de los Panoramas), de Alice Rivaz, comparte colección con Aguamarina (El Pasaje de los Panoramas), aunque cambia la autoría frente a Carol Anshaw. A media luz (Narrativa), de Joyce Carol Oates, ofrece otra firma de narrativa contemporánea para contrastar voces.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387597108",
+        "isbn-9788426433688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b4dd6bf2179aa6cf",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan romance en una novela extensa de Litzy Reynoso. El título lo identifica como el n.º 2, así que quien prefiera empezar una historia desde el principio puede encontrarlo menos adecuado como primera lectura.",
+      "texto": "Litzy Reynoso continúa Cicatrices con Cicatrices 2 / Scars 2, donde el título lo identifica como el n.º 2. Quien sigue este romance juvenil debe entrar sabiendo que no es el arranque de la secuencia, sino su continuación numerada. Las 568 páginas anticipan una entrega larga dentro de esa serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para llevar encima pese a sus 568 páginas. Para leer en casa o transportarlo en una mochila, esa edición en castellano es la opción registrada.",
+      "texto": "568 páginas en tapa blanda componen la edición de Penguin Random House Grupo Editorial. Es una extensión larga dentro de un único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El invierno entre nosotros / A Winter Between Us sitúa la relación en un invierno entre dos, frente a las cicatrices del título de Litzy Reynoso. El rey de los lobos / The Wolf King: 1 se identifica como el n.º 1 y nombra a un rey de los lobos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073862172",
+        "isbn-9786073874762"
       ]
     }
   ],

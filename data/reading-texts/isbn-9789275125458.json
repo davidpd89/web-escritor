@@ -1,28 +1,40 @@
 {
   "id": "isbn-9789275125458",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes que necesitan un manual de práctica clínica sobre enfermedades transmisibles. Sus 960 páginas lo alejan del lector general que busca divulgación breve.",
+      "texto": "Omar A Khan y David L Heymann firman un manual de práctica clínica sobre enfermedades transmisibles. Su uso se orienta al control de esas enfermedades desde la práctica clínica nombrada en el título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda pese a sus 960 páginas, por lo que conviene usarlo sobre una mesa para consultar. Es la única opción disponible para este manual de Omar A Khan y David L Heymann.",
+      "texto": "960 páginas reúne el volumen en tapa blanda de Pan American Health Organization. No hay otro formato disponible para El Control de Las Enfermedades Transmisibles - Práctica Clínica.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía de la Mano: Fundamentos anatómicos para la práctica clínica, de David Mayorga Naranjo, comparte la referencia a la práctica clínica. Omar A Khan y David L Heymann tratan enfermedades transmisibles, frente a los fundamentos anatómicos de la mano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417309329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2c17b2198cd06dc",
+  "fuente_hash": "936066ea37602040",
   "origen": "meta-web"
 }

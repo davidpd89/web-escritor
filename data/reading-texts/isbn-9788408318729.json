@@ -4,38 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sight Unseen. Bajo el mismo hechizo: Edición con cantos tintados, de Alexis Marie, encaja con lectores juveniles que buscan fantasía con romance y misterio. No encaja igual con quien prefiera una novela sin componente romántico o una lectura breve, porque tiene 512 páginas.",
+      "texto": "Alexis Marie firma Sight Unseen. Bajo el mismo hechizo: Edición con cantos tintados con un cruce de fantasía, romance y misterio de corte juvenil. Conviene a lectores que busquen un volumen extenso de 512 páginas con ese registro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Editorial Planeta es en tapa dura y el título la identifica como edición con cantos tintados. Está en castellano, tiene 512 páginas y su publicación editorial es el 8 de abril de 2026.",
+      "texto": "Editorial Planeta identifica Sight Unseen. Bajo el mismo hechizo: Edición con cantos tintados como una tirada en tapa dura de 512 páginas bajo el ISBN 9788408318729. El acabado con cantos tintados y la ficha Tapa dura · Editorial Planeta la diferencian de otras posibles presentaciones en es. Su lanzamiento figura en el catálogo para 2026-04-08.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "fecha_publicacion"
+        "formato_edicion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 512 páginas quedan en un ejemplar pensado para conservar y regalar con los cantos tintados visibles. En Kindle se lleva en el móvil sin cargar el volumen, y en audiolibro se escucha sin leer la pantalla.",
+      "texto": "Tapa dura de 512 páginas encabeza la oferta de Editorial Planeta, acompañada por Kindle y audiolibro. La opción impresa incorpora el acabado con cantos tintados que no existe en las variantes digitales.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras), de Anaís Serrada, este título se presenta como edición con cantos tintados de Editorial Planeta. Con Arcanos 1: Fatum, de Javier Santolobo, comparte la etiqueta fantástica, aunque la propuesta de Alexis Marie integra explícitamente romance y misterio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409912780",
+        "isbn-9791399119787"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0f6ece7ea9481d6d",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

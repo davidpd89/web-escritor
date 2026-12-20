@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía y misterio que aceptan una novela larga, de 576 páginas. El título lo identifica como el n.º 1, así que quien prefiera una historia cerrada en un solo tomo debe tenerlo en cuenta.",
+      "texto": "Javier Santolobo plantea en Arcanos 1: Fatum una entrega inicial de fantasía y misterio concebida para lectores juveniles; el título lo identifica como el n.º 1. Sus 576 páginas responden a quienes buscan tramas extensas con elementos sobrenaturales y romance. La edición de Gribaudo, publicada el 2026-10-07 en castellano, mantiene el foco en ese cruce de registros.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Arcanos 1: Fatum tiene 576 páginas, por lo que la tapa dura de Gribaudo protege mejor un volumen grueso pensado para guardar junto a entregas posteriores y releer. Kindle evita llevar ese grosor en la mochila y permite seguir la fantasía y el misterio en el móvil. Para un lector juvenil que lee fuera de casa, el digital es más cómodo; para coleccionar la serie en papel, la tapa dura aguanta mejor el uso.",
+      "texto": "Entre Tapa dura y Kindle, la edición de Gribaudo con 576 páginas define la encuadernación física de Arcanos 1: Fatum. El formato digital en Kindle convive con el volumen impreso en castellano fechado el 2026-10-07. Ambas vías corresponden a la misma obra de Javier Santolobo sin alterar el recuento de páginas de la edición impresa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "categorias"
+        "numero_paginas",
+        "titulo",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras), de Anaís Serrada, Arcanos 1: Fatum comparte el arranque seriado y la mezcla de misterio con romance. También se acerca a Muerto hasta el anochecer (Sookie Stackhouse 1) (Best Seller | Ficción), de Charlaine Harris por abrir una numeración inicial, aunque la obra de Javier Santolobo se sitúa en el catálogo de Gribaudo con 576 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788409912780",
+        "isbn-9788466359764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3cb201bd07edf41",
-  "origen": "meta-web"
+  "fuente_hash": "5ac1fa9ae558fc3a",
+  "origen": "gemini-web"
 }

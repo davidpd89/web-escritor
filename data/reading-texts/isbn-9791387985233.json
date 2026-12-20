@@ -1,31 +1,53 @@
 {
   "id": "isbn-9791387985233",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores con interés formativo en la ciencia y, particularmente, en el estudio del hidrógeno. Sus 428 páginas corresponden a una lectura de mayor extensión que la de una introducción breve destinada a resolver consultas científicas ocasionales.",
+      "texto": "Susana Castilla González desarrolla Hidrógeno, elemento génesis como un volumen extenso de 428 páginas inscrito en Manuales y formación y en el ámbito de ciencia. Aula Magna Proyecto Clave Mcgraw Hill lo edita en castellano desde 2026-10-22 para estudio técnico o consulta especializada.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 428 páginas en castellano, una extensión que favorece su uso como material de estudio en papel. El ejemplar permite incorporar anotaciones, señalar conceptos científicos y mantener abiertas distintas secciones durante las sesiones de consulta.",
+      "texto": "Aula Magna Proyecto Clave Mcgraw Hill edita Hidrógeno, elemento génesis únicamente en Tapa blanda, con 428 páginas en castellano. La ficha del 2026-10-22 recoge tapa blanda como único formato disponible, sin ediciones alternativas en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "formato_edicion",
         "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En contraste con Anatomía humana I: Morfología general y Miembros superior e inferior, de Cristina Verástegui Escolano, José Fernández Vivero, Hidrógeno, elemento génesis reúne 428 páginas bajo Aula Magna Proyecto Clave Mcgraw Hill y se centra en el hidrógeno. Con Baropodometría clínica: Bases para una biomecánica integrada del control postural, de Fernando Ares, comparte el registro formativo, pero su objeto de estudio es la química y la ciencia del elemento.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388377143",
+        "isbn-9791388377167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72e817c04960dfbc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "365e2025c6983bb0",
+  "origen": "gemini-web"
 }

@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un título de Divulgación científica sobre la herencia biológica firmado por Victoria de Andrés. No encaja con quien evita los ensayos de ciencia en tapa blanda y prefiere ficción.",
+      "texto": "El mono canalla: La oscura herencia biológica del ser humano (Condición Humana), de Victoria de Andrés, se centra en la dimensión biológica de la naturaleza humana. El título destaca específicamente los aspectos oscuros de esa herencia. La obra pertenece a la divulgación científica y forma parte de la colección Condición Humana.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "formato_edicion",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 320 páginas de Tusquets Editores se prestan a subrayar y prestar. En Kindle, El mono canalla: La oscura herencia biológica del ser humano (Condición Humana) se lleva completo en el móvil para consultas rápidas.",
+      "texto": "El mono canalla: La oscura herencia biológica del ser humano (Condición Humana) se publica en tapa blanda y Kindle. Tusquets Editores presenta la edición física con 320 páginas en castellano. La versión Kindle permite acceder digitalmente a esta obra de Victoria de Andrés.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los pilares de la evolución humana: Ecología, genética, alimentación, tecnología, comunicación y simbolismo. La historia de cómo llegamos a ser humanos (Ciencia) comparte con El mono canalla: La oscura herencia biológica del ser humano (Condición Humana) el interés por los fundamentos biológicos de la humanidad. Eudald Carbonell e Igor Parra presentan la evolución desde varios factores, mientras que Victoria de Andrés destaca la vertiente oscura de la herencia biológica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387833541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "14f105bd03d4d930",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

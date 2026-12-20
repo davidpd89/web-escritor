@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El silencio no habita en todas partes: 64, de Lola Terol, encaja con lectores adultos de poesía que leen por poemas sueltos y vuelven sobre textos breves. Sus 98 páginas permiten terminarlo en pocas sesiones o abrirlo al azar sin seguir una trama. No encaja igual con quien busca novela, ensayo largo o una historia con personajes y desenlace.",
+      "texto": "Lola Terol reúne en El silencio no habita en todas partes: 64 un poemario que el propio título asocia al número 64. Editado por Averso Poesía el 2026-10-22 en castellano, responde a quienes buscan poesía breve sin desarrollo narrativo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El silencio no habita en todas partes: 64, de Lola Terol, consta solo en tapa blanda. Con 98 páginas, el volumen se lleva en el bolso o la mochila y se presta a releer un poema concreto sin cargar un libro grueso. No figura Kindle entre los formatos disponibles, así que quien lea poesía en el móvil tendrá que optar por este ejemplar en papel.",
+      "texto": "Tapa blanda · Averso Poesía ofrece 98 páginas en la única edición catalogada de El silencio no habita en todas partes: 64. El catálogo no recoge versión en tapa dura, e-book ni audiolibro.",
       "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cerca de Eco de lunas ausentes: 59, de José Siles: Eco de lunas ausentes: 59, de José Siles por la numeración de entrega en la cubierta, El silencio no habita en todas partes: 64 se distingue por la autoría de Lola Terol y el sello de Averso Poesía. Frente a Canto de silencio (Poesía), de Paz Martín-Pozuelo: Canto de silencio (Poesía), de Paz Martín-Pozuelo, ambos comparten el motivo del silencio en el título sin que consten más paralelismos formales.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387838461",
+        "isbn-9791388327391"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "358bb2e866077cd8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

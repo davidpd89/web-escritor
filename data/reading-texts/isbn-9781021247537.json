@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poesías De Andres Cassard, de Andres Cassard, encaja con quien lee poesía y quiere conocer la obra de este autor. Con 224 páginas, permite una lectura por poemas, pero no encaja con quien busque narrativa en prosa.",
+      "texto": "Andres Cassard es el único autor nombrado en Poesías De Andres Cassard, situado por la editorial entre historia y poesía. El volumen está en castellano y reúne sus poesías bajo ese título directo. Son 224 páginas de poemario de un solo nombre.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para un libro de 224 páginas que se lee en sesiones cortas. La edición de Legare Street Press en castellano resulta cómoda para llevar y releer poemas.",
+      "texto": "Con ISBN 9781021247537, el poemario salió en tapa blanda en Legare Street Press el 2023-07-18. Reúne 224 páginas en castellano. No consta tapa dura ni otro formato entre los disponibles.",
       "evidencias": [
+        "isbn13",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poesías De Evaristo Silió reúne las poesías de otro autor, Evaristo Silió, con la misma fórmula de título. Poesías De Andres Cassard cambia el nombre propio y, con él, la voz poética reunida.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021325143"
       ]
     }
   ],

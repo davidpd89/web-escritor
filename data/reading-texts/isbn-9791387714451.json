@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Roma contra Roma encaja con lectores de novela histórica interesados en las aventuras ambientadas en el mundo romano. Sus 576 páginas responden a una preferencia por la ficción extensa, frente a quienes buscan relatos breves o estudios históricos de carácter académico.",
+      "texto": "Juan Torres Zalba plantea en Roma contra Roma un relato de 576 páginas centrado en disputas dentro de la órbita romana, publicado por Istoría el 2026-10-07. Quien busque una ficción extensa anclada en ese marco histórico encontrará aquí una propuesta más densa que un volumen breve.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una cubierta rígida para proteger un volumen de 576 páginas durante su conservación y relectura. Kindle evita transportar el peso del ejemplar físico y permite adaptar la letra. El audiolibro ofrece una alternativa para escuchar la obra durante desplazamientos o tareas cotidianas.",
+      "texto": "Istoría edita Roma contra Roma en tapa dura con 576 páginas, además de contar con versiones en Kindle y Audiolibro. La edición impresa fija la paginación completa de 576 páginas, mientras que Kindle y Audiolibro cubren la lectura digital y la escucha sin pasar página.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El Fratricida, de Javier Pérez Bolet, Roma contra Roma comparte el peso de una trama centrada en tensiones de poder, pero aquí el foco se ancla en la órbita de Roma y en las 576 páginas de Istoría. Con Santiago, de Francisco Narla, el cruce se da en el terreno histórico, aunque la obra de Juan Torres Zalba concentra su recorrido en el título que da nombre al libro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387714291",
+        "isbn-9791387714413"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c51f8a07d1f62237",
-  "origen": "chatgpt-web"
+  "fuente_hash": "75a05e85350fb73a",
+  "origen": "gemini-web"
 }

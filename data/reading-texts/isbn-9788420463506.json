@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan ensayo en 176 páginas, con las palabras como asunto que anuncia el título. Quien espere una novela o relatos de ficción encontrará otro tipo de texto.",
+      "texto": "Alonso Cueto firma Palabras en el mundo (Hispánica), un ensayo de 176 páginas. El título pone las palabras en el centro y la colección Hispánica sitúa el volumen en ese marco editorial.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Palabras en el mundo (Hispánica), de Alonso Cueto, se publica en tapa blanda con 176 páginas en la edición de Alfaguara. Es un tamaño cómodo para subrayar, doblar una esquina o volver a un pasaje sin manejar un volumen pesado. Al ser el único formato disponible, la lectura queda en papel y no en pantalla.",
+      "texto": "Alfaguara publica Palabras en el mundo (Hispánica) en tapa blanda. Son 176 páginas en castellano, sin edición en Kindle entre los formatos disponibles.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Miramientos (Hispánica), de Javier Marías, comparte colección Hispánica con Palabras en el mundo (Hispánica). El libro de Alonso Cueto se distingue por su título, centrado en las palabras en el mundo.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420476186"
       ]
     }
   ],

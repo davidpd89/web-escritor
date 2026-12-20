@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spanish - Eureka Math Grade 2 Fluency Practice Workbook #1 (Modules 1-5), de Great Minds, encaja con escolares de Grade 2 que practican matemáticas en castellano con los módulos 1 a 5. Quien busque una lectura de ocio no encontrará aquí ese tipo de libro.",
+      "texto": "Spanish - Eureka Math Grade 2 Fluency Practice Workbook #1 (Modules 1-5) está destinado al alumnado que trabaja la fluidez matemática de Grade 2. Great Minds organiza la práctica en los módulos 1-5 de Eureka Math, con un enfoque específico en ejercitar la fluidez dentro de ese nivel educativo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, un formato ligero para practicar en sus 200 páginas y llevarlo en la mochila. Su uso como cuaderno de práctica pide una encuadernación sencilla y resistente al manejo diario.",
+      "texto": "Spanish - Eureka Math Grade 2 Fluency Practice Workbook #1 (Modules 1-5) reúne 200 páginas en tapa blanda. Great Minds publicó esta edición en castellano el 2021-03-15, con ISBN 9781640548855. La encuadernación corresponde al cuaderno de práctica de fluidez de los módulos 1-5.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Spanish - Eureka Math Grade 2 Fluency Practice Workbook #2 (Modules 6-8) continúa la cobertura de módulos de Spanish - Eureka Math Grade 2 Fluency Practice Workbook #1 (Modules 1-5). Ambos pertenecen a Grade 2 y trabajan la fluidez matemática, pero el primero del catálogo afín corresponde a los módulos 6-8 y el volumen aquí tratado a los módulos 1-5.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781640548862"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cf021dcd24dc4820",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

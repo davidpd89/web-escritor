@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica con componente de aventuras en una lectura extensa de 430 páginas. Quien prefiera libros breves o ambientación actual encontrará aquí una propuesta distinta a ese gusto.",
+      "texto": "Lejos del corazón combina novela histórica y aventuras en la clasificación de Distrito 93. David Arboledas lo extiende hasta 430 páginas, una novela larga para quien busca ficción histórica con componente de aventuras.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, formato manejable para leer en casa o llevar en la mochila pese a sus 430 páginas. Esa única opción conviene a quien prefiere papel y no busca lectura en pantalla.",
+      "texto": "Distrito 93 lo fecha el 1 de noviembre de 2026 y solo lo da en tapa blanda en castellano. Las 430 páginas de David Arboledas no tienen edición Kindle ni audiolibro entre las opciones disponibles.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Palabra de mohicano, corazón de highlander: Una novela romántica histórica entre la frontera americana y Escocia declara lo romántico histórico y nombra la frontera americana y Escocia. Lejos del corazón no nombra lugar en el título, a diferencia de El caballo de oro / The Golden Horse, que pone un caballo de oro en primer plano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399339802",
+        "isbn-9798890987082"
       ]
     }
   ],

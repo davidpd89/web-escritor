@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos de narrativa contemporánea que siguen la obra de Muriel Barbery. Thomas Helder (Novela) tiene 224 páginas; quien prefiera ensayo, poesía o una trama de género claramente marcada buscará otro tipo de lectura.",
+      "texto": "Thomas Helder (Novela), de Muriel Barbery, se titula con el nombre Thomas Helder y se clasifica en narrativa contemporánea. Booket lo publica como libro de bolsillo de 224 páginas, una extensión media para una novela.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Booket es un libro de bolsillo de 224 páginas, cómodo para leer fuera de casa. En Kindle, el mismo texto se lleva en el móvil o en el lector electrónico y permite ajustar el tamaño de la letra.",
+      "texto": "Booket presenta Thomas Helder (Novela) en castellano como libro de bolsillo de 224 páginas. También figura Kindle entre los formatos disponibles, así que la elección queda entre bolsillo impreso y Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cada día es un buen día (Novela), de Noriko Morishita, comparte con Thomas Helder (Novela) la indicación Novela entre paréntesis. La diferencia visible está en el título: un nombre propio, Thomas Helder, frente a una frase sobre cada día.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408313922"
       ]
     }
   ],

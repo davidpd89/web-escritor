@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a quien disfruta la novela histórica extensa y quiere leer a Vicente Barrantes. Juan De Padilla: Novela Histórica, con 676 páginas, no encaja con quien busque una lectura corta o una novela contemporánea.",
+      "texto": "Vicente Barrantes centra Juan De Padilla: Novela Histórica en el personaje que da título a la novela. Quien busca novela histórica articulada alrededor de Juan De Padilla, y no de un conjunto de escenas, tiene aquí esa propuesta en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, que hace más manejable un volumen de 676 páginas en lectura seguida. La edición de Legare Street Press permite avanzar por capítulos y volver a pasajes sin el peso de una encuadernación rígida.",
+      "texto": "676 páginas alcanza Juan De Padilla: Novela Histórica, una extensión larga para seguir a su protagonista. Legare Street Press la publicó el 2023-07-18 en tapa blanda, con Vicente Barrantes como autor.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cid Rodrigo De Vivar (el Cid Campeador): Novela Histórica Original... también pone a su protagonista histórico en el título. Cambia la figura central: Cid Rodrigo De Vivar frente a Juan De Padilla.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021295750"
       ]
     }
   ],

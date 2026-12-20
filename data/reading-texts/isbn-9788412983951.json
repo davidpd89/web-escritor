@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando VII, sus comienzos encaja con quien sigue a Marqués de la Serna Íñigo Moreno de Arteaga y busca historia centrada en los inicios de Fernando VII. Con 234 páginas en tapa blanda, no encaja con quien espera ficción contemporánea o una biografía completa de todo el reinado.",
+      "texto": "Quienes siguen la trayectoria inicial de Fernando VII encuentran en Fernando VII, sus comienzos una obra firmada por Marqués de la Serna Íñigo Moreno de Arteaga. Cruza el retrato biográfico con el contexto histórico, pensada para lectores atraídos por la monarquía y su etapa formativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, Fernando VII, sus comienzos presenta 234 páginas en edición de Real de Catorce, manejable para anotar y prestar. Su extensión contenida lo hace práctico para lectura en mesa sin necesitar versión digital.",
+      "texto": "Real de Catorce ofrece Fernando VII, sus comienzos en tapa blanda con 234 páginas en castellano. Sin edición en tapa dura ni alternativa electrónica registrada, la decisión gira en torno a esa tirada fechada el 2026-11-01.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a El marqués de la Ensenada: El secretario de todo: 5 (Historia y pensamiento), Fernando VII, sus comienzos enfoca los primeros pasos del soberano en lugar de la administración de un ministro. Frente a Senderos de caza, conserva la misma firma autoral pero cambia el registro hacia la biografía histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412983944",
+        "isbn-9788412747614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "56523471881c5d0c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

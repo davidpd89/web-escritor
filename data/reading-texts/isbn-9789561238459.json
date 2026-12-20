@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Daniela Ginestar aborda clichés del quererse mucho en un libro de desarrollo personal de 200 páginas. Quien busque una historia personal narrada o consejos de longevidad encontrará enfoques diferentes.",
+      "texto": "Daniela Ginestar titula #Quiérete Mucho: Y otros clichés un libro incluido en desarrollo personal y autoayuda. Los clichés del subtítulo son el material que anuncia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "#Quiérete Mucho: Y otros clichés, de Daniela Ginestar, está en tapa blanda de Zig-zag y en Kindle, con 200 páginas de desarrollo personal. En papel se subraya, se dejan marcadores y se vuelve a un pasaje concreto sobre los clichés del título; en Kindle se lleva en el móvil y se retoma en ratos sueltos fuera de casa. Para regalar o trabajar el libro con notas conviene el ejemplar impreso, y para leerlo entre desplazamientos, la versión digital.",
+      "texto": "200 páginas tiene la edición en tapa blanda de Zig-zag. También figura Kindle entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Quiérete bonito: Una guía para ser la protagonista de tu vida (Sin límites) comparte el quiérete del título, pero se presenta como guía. #Quiérete Mucho: Y otros clichés se diferencia al poner los clichés en el subtítulo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387741600"
       ]
     }
   ],

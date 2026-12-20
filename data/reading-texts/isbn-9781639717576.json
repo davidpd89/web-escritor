@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿De Qué Debería Tratar Este Libro? encaja con lectores infantiles que buscan aventuras en un libro muy breve de Colee Regelman, de 28 páginas. No encaja con quien espera una novela infantil larga o una lectura por capítulos.",
+      "texto": "28 páginas componen ¿De Qué Debería Tratar Este Libro?, de Colee Regelman. Su extensión y su inclusión en infantil lo orientan a lectores pequeños que empiezan con libros breves de aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿De Qué Debería Tratar Este Libro?, de Colee Regelman, solo consta en la edición de Author League en tapa blanda, de 28 páginas, publicada el 2024-12-22. Es un cuadernillo fino en papel para una lectura infantil breve, llevarlo en la mochila y releerlo sin peso ni cubierta rígida.",
+      "texto": "¿De Qué Debería Tratar Este Libro?, de Colee Regelman, está fechado el 2024-12-22 en Author League, con ISBN 9781639717576. Son 28 páginas en tapa blanda y en castellano, un álbum infantil breve que se maneja como cuento corto y no como novela por capítulos. La presentación recogida es solo esa tapa blanda, sin tapa dura que refuerce el ejemplar.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
         "fecha_publicacion",
+        "editorial",
+        "isbn13",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Academia Unicornio. El templo secreto: Narrativa 1 plantea una aventura infantil seriada, como indica Narrativa 1. ¿De Qué Debería Tratar Este Libro? se diferencia por su pregunta titular y por cerrarse en 28 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408314707"
       ]
     }
   ],

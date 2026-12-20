@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sin Prestar Atención, de Rick Arellano, encaja con quien busca una lectura breve en castellano, de 45 páginas, para una sola sentada. Quien prefiera novelas extensas con trama desarrollada encontrará aquí un formato mucho más corto.",
+      "texto": "Sin Prestar Atención, de Rick Arellano, se resuelve en 45 páginas de narrativa contemporánea. Arellano Carvajal, Ricardo Ignacio figura como editorial de esta entrega breve en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "categorias",
+        "editorial",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para llevar sus 45 páginas en el bolso o la mochila. Sirve tanto para leerlo de una vez como para regalarlo sin buscar otra edición.",
+      "texto": "45 páginas forman Sin Prestar Atención, fechado el 2023-02-17 en Arellano Carvajal, Ricardo Ignacio. Consta en tapa blanda, sin Kindle, audiolibro ni tapa dura entre los formatos citados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "fecha_publicacion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Luna llena (Andanzas), de Aki Shimazaki, comparte el relato breve sugerido por un título corto, con la luna llena como imagen central. Madonna no nació en Wisconsin (Narrativa), de Natalia Moreno, pone un nombre propio y Wisconsin en primer plano.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411070713",
+        "isbn-9791388019524"
       ]
     }
   ],

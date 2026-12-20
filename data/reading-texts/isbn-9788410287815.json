@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que prefieren contar una historia en imágenes, porque El sonido de las monedas (Novela Gráfica), de Andrés Garrido, Clara Patiño, tiene 112 páginas. Su registro de aventuras lo acerca a quien busca una lectura visual y concentrada. No encaja con quien busque una novela larga solo en texto o un cómic para lectores adultos.",
+      "texto": "El sonido de las monedas (Novela Gráfica), de Andrés Garrido y Clara Patiño, presenta una narración en formato de novela gráfica vinculada a las aventuras. La descripción editorial también la sitúa en el ámbito juvenil. El título introduce las monedas como elemento identificativo de esta historia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa dura, en edición de Nuevo Nueve Editores. Ese formato protege las 112 páginas ilustradas y aguanta bien la relectura. También funciona como ejemplar para conservar y regalar dentro de la lectura juvenil.",
+      "texto": "El sonido de las monedas (Novela Gráfica) tiene 112 páginas en tapa dura. Nuevo Nueve Editores publica esta edición en castellano. El formato corresponde a una novela gráfica de Andrés Garrido y Clara Patiño.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lincoln, integral 1 (Novela Gráfica), de Olivier Jouvray, comparte con El sonido de las monedas (Novela Gráfica) el formato de narración gráfica. La diferencia está en su identificación: Lincoln, integral 1 (Novela Gráfica) se presenta como un integral numerado, mientras que El sonido de las monedas (Novela Gráfica) se identifica por su título y su vinculación con las aventuras. Ambos pertenecen al ámbito del cómic y la novela gráfica.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410287617"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ef891cba276bb7d3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

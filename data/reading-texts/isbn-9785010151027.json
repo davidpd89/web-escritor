@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca historia contada desde dentro por un diplomático, como propone ¿Quién ayudó a Hitler?: De las memorias de un diplomático soviético de I. Maiski. No encaja con quien espera ficción o infantil, porque la edición se incluye en historia y biografías y memorias.",
+      "texto": "I. Maiski parte de las memorias de un diplomático soviético para preguntar ¿Quién ayudó a Hitler? Las 236 páginas interesan a quien busca testimonio diplomático e historia sobre Hitler, contados desde esa posición soviética.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Quién ayudó a Hitler?: De las memorias de un diplomático soviético está solo en Tapa blanda, con 236 páginas en la edición de Editorial Progreso. Ese volumen en blanda facilita la lectura con notas al margen y la consulta seguida, y al no figurar tapa dura, Kindle o audiolibro, no hay que decidir entre soportes distintos para este título.",
+      "texto": "Editorial Progreso edita ¿Quién ayudó a Hitler?: De las memorias de un diplomático soviético, de I. Maiski, solo en tapa blanda. Son 236 páginas en castellano, con fecha de publicación editorial del 21 de noviembre de 2026.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El final: El testimonio excepcional del diplomático sueco que protagonizó las negociaciones con los jerarcas nazis ante el derrumbe del III Reich: 18 (Malentendido), de Folke Bernadotte, también parte de un diplomático ante los jerarcas nazis. I. Maiski aporta en cambio la perspectiva soviética anunciada en su subtítulo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387799601"
       ]
     }
   ],

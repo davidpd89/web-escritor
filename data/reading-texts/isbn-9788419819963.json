@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Shikimori es más que una cara bonita 17 (Shônen), de Keigo Maki, encaja con lector juvenil que sigue romance en formato cómic y novela gráfica. No encaja con quien busca novela sin dibujo o una historia autoconclusiva, porque es continuación de serie.",
+      "texto": "Shikimori es más que una cara bonita 17 (Shônen), de Keigo Maki, pertenece al manga romántico juvenil. El título lo identifica como el n.º 17 y sitúa a Shikimori como figura central. Su pertenencia al shônen y su clasificación como romance definen una entrega de narrativa gráfica centrada en relaciones sentimentales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,19 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Shikimori es más que una cara bonita 17 (Shônen), de Keigo Maki, solo está en Tapa blanda en edición de Distrito Manga y consta de 144 páginas. Con ese volumen, el tomo se lee en una sentada y el dibujo conserva tamaño de viñeta. Al ser tapa blanda, pesa poco para llevar en mochila y guardar junto a otros tomos de romance juvenil.",
+      "texto": "Shikimori es más que una cara bonita 17 (Shônen) tiene 144 páginas en tapa blanda. Distrito Manga publica esta edición en castellano, identificada con el ISBN 9788419819963. El volumen de Keigo Maki corresponde a la entrega que el título señala con el número 17.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Honey lemon soda 2 (Shôjo), de Mayu Murata, comparte con Shikimori es más que una cara bonita 17 (Shônen) su pertenencia al manga romántico juvenil y su presentación mediante entregas numeradas. La diferencia está en la línea demográfica: Honey lemon soda se identifica como shôjo, mientras que Shikimori es más que una cara bonita pertenece al shônen y sitúa a Shikimori como referencia central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387962210"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d2a7a7514c2d4b47",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

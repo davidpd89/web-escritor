@@ -4,26 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mark Frost firma una novela de misterio y aventuras de 520 páginas para quien busca una lectura larga de adulto. Quien prefiera historias breves o un tono infantil encontrará aquí una extensión y un planteamiento distintos.",
+      "texto": "El sexto mesías, de Mark Frost, combina misterio y aventuras en una narración de larga extensión. El título introduce una figura mesiánica identificada como la sexta, mientras que su clasificación sitúa la obra en el terreno del misterio y la narrativa de aventuras.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El sexto mesías ocupa 520 páginas, una extensión que en Kindle se lee sin cargar con un volumen grueso en el tren o en la cama. La tapa blanda conviene a quien quiera prestarlo, marcar pasajes a lápiz o dejarlo visible junto a otras novelas de misterio. Para leer a ratos en el móvil, el formato digital evita perder el punto entre sesiones largas.",
+      "texto": "El sexto mesías puede elegirse en tapa blanda o Kindle. La edición impresa de Impedimenta consta de 520 páginas en castellano y tiene como fecha de publicación el 15 de junio de 2026; Kindle ofrece la alternativa digital del título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d288a80d39122e41",
-  "origen": "meta-web"
+  "fuente_hash": "2157cb1a45186e2d",
+  "origen": "copilot-web"
 }

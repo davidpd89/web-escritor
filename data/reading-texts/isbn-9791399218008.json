@@ -1,28 +1,48 @@
 {
   "id": "isbn-9791399218008",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por el arte y el diseño y quiere acercarse a Guillermo Pérez Villalta en un libro de 232 páginas. Desde lo alto de una escalera se plantea como lectura para mirar y pensar, no como novela ni como manual con ejercicios. No encaja con quien busca instrucciones paso a paso para producir obra o una biografía al uso.",
+      "texto": "El público interesado en las publicaciones de Guillermo Pérez Villalta encontrará Desde lo alto de una escalera dentro del ámbito artístico. Este título forma parte de las publicaciones de arte y diseño de Ediciones Atalanta, S.l.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor un volumen de 232 páginas pensado para conservarse y consultarse apoyado sobre una mesa. Ese acabado ayuda si el libro se abre a menudo por distintas partes y se quiere evitar que las esquinas se doblen. Para llevarlo a diario resulta menos flexible, así que funciona mejor como ejemplar de casa o estudio.",
+      "texto": "Guillermo Pérez Villalta firma Desde lo alto de una escalera, publicado como volumen artístico de 232 páginas con encuadernación en tapa dura. La versión en castellano de Ediciones Atalanta, S.l., fechada el 14 de octubre de 2026, corresponde al ISBN 9791399218008.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "categorias",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El patrón perfecto.: Autismo, dibujar para comunicar. comparte con Desde lo alto de una escalera su pertenencia al ámbito de las publicaciones artísticas. El título de Daniel Comín Pérez identifica expresamente el dibujo como medio de comunicación relacionado con el autismo, mientras que el volumen de Guillermo Pérez Villalta se presenta bajo una denominación artística más abierta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399140866"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d250c4b62ddc349",
-  "origen": "meta-web"
+  "fuente_hash": "3880aa2c070a655b",
+  "origen": "chatgpt-web"
 }

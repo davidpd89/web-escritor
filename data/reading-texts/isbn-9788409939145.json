@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para familias que buscan un cuento de Navidad de 86 páginas para leer juntos. MARÍA Y ELENA: Un cuento de Navidad, de Mari Cruz Ojeda, pertenece a familia y crianza e infantil, así que no encaja si se busca ensayo o novela adulta.",
+      "texto": "Navidad y dos nombres propios, María y Elena, articulan el cuento infantil de Mari Cruz Ojeda publicado por Pequeños Valores. Sus 86 páginas lo alejan del álbum de pocas hojas y lo acercan a una lectura navideña continuada para niños. La editorial lo sitúa además en familia y crianza, según consta en la ficha de la edición en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, de Pequeños Valores, ocupa poco y sirve para regalo o lectura en voz alta. En Kindle se lleva entero en el móvil y permite ajustar el tamaño de letra para los pequeños.",
+      "texto": "Pequeños Valores lo publica en tapa blanda con 86 páginas y también en Kindle. La elección es entre el ejemplar impreso de esa extensión y la lectura digital del mismo cuento.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El castillo fantasma: Cuento infantil sobre valentía, identidad y memoria comparte el formato de cuento infantil, aunque su subtítulo apunta a valentía, identidad y memoria. MARÍA Y ELENA: Un cuento de Navidad se centra, por su título, en la Navidad y en María y Elena.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399091823"
       ]
     }
   ],

@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kendare Blake continúa una serie de fantasía juvenil, como indica el título con el n.º 3, en 464 páginas. Quien empiece por aquí sin los anteriores o busque lectura adulta breve no encaja igual.",
+      "texto": "Kendare Blake firma Dos reinos oscuros y el título lo identifica como el n.º 3 de Coronas oscuras. La clasificación lo sitúa en Fantasía y Narrativa juvenil, con público juvenil. Quien no haya leído los volúmenes anteriores de Coronas oscuras entra aquí en un punto avanzado de la serie.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kendare Blake lleva Dos reinos oscuros a 464 páginas, la entrega que el título identifica como el n.º 3 de Coronas oscuras. En Kindle ese grosor desaparece para leer fuera de casa, en el transporte o en la cama sin sostener un volumen pesado. En tapa blanda, el ejemplar completa la serie en la estantería y se presta a quien siga la fantasía juvenil.",
+      "texto": "464 páginas suma Dos reinos oscuros en papel, con cubierta flexible, y Kindle figura como alternativa. Es el título identificado como el n.º 3 de Coronas oscuras, de Kendare Blake, en Fantasía y Narrativa juvenil. Audiolibro no aparece entre los formatos disponibles para seguir la serie.",
       "evidencias": [
-        "autores",
-        "titulo",
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La caída del sol: Crónicas Áureas Volumen 1, de Alan Lapastora Tomás, se anuncia como Volumen 1 de Crónicas Áureas. Dos reinos oscuros, en cambio, el título lo identifica como el n.º 3 de Coronas oscuras, de Kendare Blake. La diferencia práctica es el punto de entrada: inicio de serie frente a tercer volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387868864"
       ]
     }
   ],

@@ -1,30 +1,51 @@
 {
   "id": "isbn-9781021248039",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los siete principes de los angeles y en la práctica de su devoción, según el título de Andres Serrano ((S I )). No encaja con quien busca una lectura breve, porque son 622 páginas.",
+      "texto": "Los Siete Principes De Los Angeles atraen a quien busca devoción a esos Validos Del Rey Del Cielo. Andres Serrano ((S I )) los presenta como Misioneros, Y Protectores De La Tierra.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Misioneros y protectores de la tierra es el papel de Los Siete Principes De Los Angeles, Validos Del Rey Del Cielo, en la obra de Andres Serrano ((S I )). La Practica De Su Deuocion añade el uso devocional a esa presentación. El conjunto se ubica en Religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 622 páginas sobre los siete principes de los angeles y la práctica de su devoción, de Andres Serrano ((S I )). Es un tomo para casa, para consultar por partes y dedicar sesiones separadas a cada bloque del texto. Quien lo quiera llevar a diario o leerlo en trayectos tendrá que asumir un volumen extenso.",
+      "texto": "622 páginas en tapa blanda alcanza el tomo de Legare Street Press con ISBN 9781021248039, fechado el 2023-07-18. Es el único formato disponible para Andres Serrano ((S I )) y Los Siete Principes De Los Angeles. No hay Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alianza De Amor Con El Corazón De Jesús... comparte la devoción católica, pero su centro es el Corazón De Jesús. Este libro se concentra en Los Siete Principes De Los Angeles y su práctica devocional.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021295101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5168b8ef5e174064",
+  "fuente_hash": "4dc6e507ef41f213",
   "origen": "meta-web"
 }

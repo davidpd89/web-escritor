@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia y biografías sobre las mujeres de la familia Cervantes y la revisión de la leyenda negra y la verdad. No encaja con quien espera una novela o una biografía centrada solo en un varón de la familia.",
+      "texto": "Isabel Castro Latorre revisa la leyenda negra y la verdad de las mujeres de la familia Cervantes en 296 páginas. El foco está en esas mujeres y en cómo se ha contado su historia, dentro de Ares y Mares. Editorial Crítica lo publica en castellano el 2026-09-30.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 296 páginas se conservan mejor para consulta y regalo; es la edición de Editorial Crítica en castellano. En Kindle se lleva completo en el móvil para leer y subrayar sin añadir peso.",
+      "texto": "296 páginas tiene Editorial Crítica en tapa dura para Las Cervantas, dentro de Ares y Mares y con fecha 2026-09-30. También consta Kindle, así que Isabel Castro Latorre puede leerse en ese volumen impreso o en digital en castellano. No aparece audiolibro entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "formato_edicion",
-        "idioma"
+        "formatos_disponibles",
+        "titulo",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mundo de los Bach: La historia de la familia de un genio: 531 también mira a una familia alrededor de una figura central. Las Cervantas se distingue por centrarse en las mujeres de la familia Cervantes y en su leyenda negra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387964245"
       ]
     }
   ],

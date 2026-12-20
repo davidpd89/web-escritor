@@ -1,32 +1,37 @@
 {
   "id": "isbn-9788432169373",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una reflexión sobre la esperanza para el siglo XXI, en formato de manual breve de Adrien Candiard. Sus 96 páginas permiten leerlo en pocos ratos y volver a pasajes concretos. No encaja con quien busque una novela o un ensayo extenso sobre religión.",
+      "texto": "Manual de usuarios para el siglo XXI es el subtítulo con el que Adrien Candiard presenta Esperanza para náufragos. Apunta a adultos que buscan una reflexión cristiana breve sobre la esperanza hoy.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 96 páginas se llevan bien en el bolso y se prestan al subrayado. En Kindle, el texto cabe entero en el móvil y se lee en trayectos cortos. Para regalar, la tapa blanda de bolsillo es práctica por su tamaño reducido.",
+      "texto": "Ediciones Rialp publica Esperanza para náufragos: Manual de usuarios para el siglo XXI en tapa blanda y Kindle, en castellano. La edición impresa de Adrien Candiard tiene 96 páginas, fecha del 3 de febrero de 2025 e ISBN 9788432169373. Al ser un texto breve, elegir Kindle o rústica no cambia la extensión ni el contenido anunciado.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Fanatismo: Cuando la religión enferma (Bolsillo), aunque aquel aborda el fanatismo y este la esperanza como manual para el siglo XXI. Frente a Retiros en la ciudad: Saborear la palabra: 310 (Espiritualidad), que reúne a Anne Lécu, Adrien Candiard y Hervé Ponsot, Esperanza para náufragos: Manual de usuarios para el siglo XXI (Bolsillo) es un texto breve de un solo autor.",
+      "texto": "Fanatismo: Cuando la religión enferma comparte autor, pero trata la religión que enferma frente a la esperanza para náufragos. Retiros en la ciudad: Saborear la palabra: 310 (Espiritualidad) suma a Anne Lécu y Hervé Ponsot junto a Adrien Candiard y se plantea como retiros en la ciudad.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788427723900",
@@ -36,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7da5081750a30514",
+  "fuente_hash": "6c4d4ecf3d55ffc5",
   "origen": "meta-web"
 }

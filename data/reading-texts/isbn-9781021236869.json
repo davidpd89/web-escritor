@@ -1,27 +1,51 @@
 {
   "id": "isbn-9781021236869",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la filosofía del espíritu y del corazón enseñada en los Sagrados Libros citados en el título. No encaja con quien busca una introducción general sin referencia a esos libros.",
+      "texto": "Angel Sánchez enseña filosofía del espíritu y del corazón desde Proverbios, Eclesiastés, Sabiduría y Eclesiástico. Son 306 páginas para quien lee esos libros sagrados con enfoque filosófico. Las cuatro obras citadas delimitan su materia.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Espíritu y corazón se examinan a partir de Proverbios, Eclesiastés, Sabiduría y Eclesiástico. Esos cuatro libros sagrados marcan el recorrido de la filosofía enseñada en el volumen.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 306 páginas en Tapa blanda, esta filosofía del espíritu y del corazón se presta a una lectura de estudio por sesiones. El papel ayuda a marcar referencias a Proverbios, Eclesiastés, Sabiduría y Eclesiástico y a volver sobre ellas. Es un volumen para mesa de trabajo, donde se pueda dejar abierto mientras se contrasta un pasaje.",
+      "texto": "306 páginas en tapa blanda componen esta filosofía en Legare Street Press, edición de 2023 en castellano. Es el único formato disponible para el volumen de Angel Sánchez sobre espíritu y corazón. No hay Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "autores",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Libros Sagrados De Los Psalmos, De Los Proverbios, Del Ecclesiastes, Y De La Prophecia De La Prophecia De Isaias: Traducidos Al Español De La Vulgata Latina comparte Proverbios y Ecclesiastes como fuentes. Aquí Angel Sánchez extrae de ellos una filosofía del espíritu y del corazón.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021303790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55f60dedb86e3911",
+  "fuente_hash": "f983d82f20772d61",
   "origen": "meta-web"
 }

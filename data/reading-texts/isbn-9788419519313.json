@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías y memorias que buscan una lectura larga y sostenida en Lo mejor de vivir contigo, de Salvador Carlos Dueñas Serrano. Sus 874 páginas piden tiempo y constancia, más que ratos sueltos. Quien prefiera un ensayo breve, una novela corta o terminar un libro en pocos días encontrará aquí una exigencia de extensión muy distinta.",
+      "texto": "Salvador Carlos Dueñas Serrano firma Lo mejor de vivir contigo, incluido en biografías y memorias. Su extensión de 874 páginas marca una lectura larga de vida contada, no un ensayo breve.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "sinopsis_editorial",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial La Calle es en tapa blanda, en castellano y con 874 páginas. Con ese grosor, el uso natural es leerlo en casa, apoyado y por sesiones, más que llevarlo a diario en el bolso. Para regalo conviene valorar el tamaño; para leer en pantalla, esta presentación obliga a quedarse con el papel.",
+      "texto": "874 páginas en tapa blanda hacen de Lo mejor de vivir contigo, de Salvador Carlos Dueñas Serrano, un volumen extenso de Editorial La Calle. No consta en tapa dura, Kindle o audiolibro, así que esa única encuadernación concentra todo el texto en castellano.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprendiendo a vivir: 13 (Biblioteca Clarice Lispector), de Clarice Lispector, comparte el verbo vivir en el título con Lo mejor de vivir contigo. Se diferencia por autoría y por pertenecer a Biblioteca Clarice Lispector, frente a la edición de Editorial La Calle de Salvador Carlos Dueñas Serrano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410415836"
       ]
     }
   ],

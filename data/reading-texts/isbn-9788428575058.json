@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El evangelio secreto de José de Nazaret (Narrativa), de Raúl M. Mir Coll, centra su ficción en José de Nazaret a lo largo de 280 páginas de Editorial San Pablo. Interesa a quien lea novela de fondo religioso y pasado bíblico. Quien evite relatos bíblicos o ficción sobre el pasado no encaja con su tema.",
+      "texto": "Narrada en clave de ficción histórica, la obra de Raúl M. Mir Coll suma 280 páginas en Editorial San Pablo y cruza memoria religiosa con relato. Atrae a quien lee recreaciones de figuras bíblicas desde una perspectiva narrativa.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
         "editorial",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "280 páginas en tapa blanda de Editorial San Pablo resultan manejables para leer a diario, llevar en una mochila y prestar. El papel permite marcar pasajes y volver sobre ellos. No hay versión para pantalla ni para escuchar entre los formatos disponibles.",
+      "texto": "La edición registrada es la tapa blanda de Editorial San Pablo, publicada el 11 de febrero de 2026 con 280 páginas e ISBN 9788428575058. El catálogo no incluye otras variantes de formato para este título.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La navaja de Heracles, de Francisco Mesa Varela, El evangelio secreto de José de Nazaret (Narrativa) sitúa su relato en la tradición vinculada a José de Nazaret bajo Editorial San Pablo. Con Sed (Compactos), de Amélie Nothomb, cambia el anclaje histórico-religioso que figura en el título.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410195851",
+        "isbn-9788433949783"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4dcf37d9aa0568be",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

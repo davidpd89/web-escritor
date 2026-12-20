@@ -1,31 +1,46 @@
 {
   "id": "isbn-9791370115180",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El derecho internacional privado y su relación con las nuevas tecnologías constituyen el campo de estudio de Derecho internacional privado y nuevas tecnologías: COLECCIÓN «DERECHO INTERNACIONAL PRIVADO» (monografico). Sus 182 páginas se orientan a lectores adultos con interés académico o profesional en cuestiones jurídicas, no a quienes buscan una novela tecnológica.",
+      "texto": "Antonio Merchán Murillo aborda el derecho internacional privado junto a las nuevas tecnologías. La colección COLECCIÓN «DERECHO INTERNACIONAL PRIVADO» marca su encuadre jurídico en 182 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 182 páginas de Derecho internacional privado y nuevas tecnologías: COLECCIÓN «DERECHO INTERNACIONAL PRIVADO» (monografico) se presentan en tapa blanda. Esta edición de Colex en castellano permite trabajar con un ejemplar físico, consultar apartados durante el estudio y mantener el volumen como referencia jurídica.",
+      "texto": "Colex publica en tapa blanda Derecho internacional privado y nuevas tecnologías: COLECCIÓN «DERECHO INTERNACIONAL PRIVADO» (monografico), de Antonio Merchán Murillo. Son 182 páginas en castellano, con fecha 2026-01-30, y es el único formato disponible. No hay Kindle para consultar ese monografico en pantalla según la lista de formatos.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuaderno de trabajo de Derecho Internacional Privado (monografico), de Gloria Esteban de la Rosa, comparte materia y rótulo monografico con el libro de Antonio Merchán Murillo. Libre circulación transfronteriza del laudo arbitral y orden público internacional: COLECCIÓN «DERECHO INTERNACIONAL PRIVADO» (monografico) se concentra en el laudo arbitral, frente a las nuevas tecnologías del título principal.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370119065",
+        "isbn-9791370115203"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5af2c31a2aef427f",
-  "origen": "copilot-web"
+  "fuente_hash": "aa0ffda59047ee9a",
+  "origen": "meta-web"
 }

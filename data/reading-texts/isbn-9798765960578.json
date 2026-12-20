@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores infantiles que quieren una primera aproximación al sistema solar en formato informativo. Con 32 páginas, queda fuera quien busca una enciclopedia extensa o una aventura espacial inventada.",
+      "texto": "Lisa Greathouse presenta el sistema solar dentro de Science: Informational Text, con 32 páginas en castellano. Es un texto informativo breve sobre ese tema concreto, no una historia con personajes.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las maravillas de nuestro sistema solar (Science: Informational Text), de Lisa Greathouse, solo consta en tapa blanda. Para 32 páginas de divulgación infantil sobre el sistema solar, el papel se hojea bien en una mesa de estudio, se comparte entre dos lectores y permite volver a una página sin buscar en un menú. Como no figura Kindle entre los formatos disponibles, queda fuera para quien quiera llevarlo en pantalla junto a otros informativos.",
+      "texto": "Teacher Created Materials edita Las maravillas de nuestro sistema solar (Science: Informational Text) en tapa blanda. La extensión registrada es de 32 páginas y no consta otro formato.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Investigar el electromagnetismo (Science: Informational Text) comparte colección informativa, pero cambia el sistema solar por el electromagnetismo. Todo sobre la luz y el sonido (Science: Informational Text) también trata un fenómeno físico, frente al recorrido astronómico de Lisa Greathouse.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798765960554",
+        "isbn-9798765960561"
       ]
     }
   ],

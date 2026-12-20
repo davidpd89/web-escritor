@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una guía de naturaleza sobre Gallocanta y los humedales de interior, en 239 páginas de Santiago Osácar. El título lo sitúa como el n.º 42 de Guías de la naturaleza, así que sirve para preparar una visita o reconocer ese entorno concreto. No encaja con quien prefiera ficción, una guía de otro territorio o una lectura sin uso práctico en el campo.",
+      "texto": "Gallocanta y los humedales de interior: 42 (Guías de la naturaleza), de Santiago Osácar, se centra en Gallocanta y en humedales de interior. Sus 239 páginas y su inclusión en Guías y referencia lo plantean como guía de ese territorio concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Prames es práctica para llevar las 239 páginas en salidas de campo, abrirla sobre la marcha y guardarla en la mochila. Al tratarse de una guía de humedales, el ejemplar en papel se consulta sin depender de batería ni de cobertura. En casa, esa misma flexibilidad facilita marcar páginas y volver a los apartados de Gallocanta.",
+      "texto": "Prames publica la guía de Santiago Osácar en tapa blanda, con 239 páginas y fecha 2026-10-13. Los formatos disponibles recogen solo esa tapa blanda para Gallocanta y los humedales de interior: 42 (Guías de la naturaleza).",
+      "evidencias": [
+        "editorial",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Flora leñosa ibérica: Guía de las especies fundamentales comparte el carácter de guía natural, pero se centra en especies leñosas. Guía de especies marinas de interés para la conservación en aguas de la Comunidad Valenciana. cambia los humedales de interior por aguas marinas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788487494772",
+        "isbn-9788413023601"
       ]
     }
   ],

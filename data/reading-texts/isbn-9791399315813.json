@@ -1,31 +1,47 @@
 {
   "id": "isbn-9791399315813",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca un rato de Ocio y tiempo libre con sopas de letras y el formato Escape Books, con La mansión Graywood: El último gran truco - Sólo las sopas de letras te ayudarán a escapar: 2 (Escape Books de sopas de letras) de Helena Holmes. No encaja con quien quiera novela o historia extensa, porque son 82 páginas centradas en resolver.",
+      "texto": "El título lo identifica como el n.º 2 de Escape Books de sopas de letras, centrado en resolver cuadrículas para avanzar en la trama. Helena Holmes ambienta el reto en La mansión Graywood: El último gran truco - Sólo las sopas de letras te ayudarán a escapar.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La mansión Graywood: El último gran truco - Sólo las sopas de letras te ayudarán a escapar: 2 (Escape Books de sopas de letras) de Helena Holmes solo consta en Tapa blanda, con 82 páginas de Book Games Club. Al ser un cuaderno donde hay que buscar y tachar palabras para escapar, el papel es el que permite escribir, borrar y compartir en la mesa sin dispositivo.",
+      "texto": "Encuadernación en tapa blanda y 82 páginas reúnen La mansión Graywood: El último gran truco - Sólo las sopas de letras te ayudarán a escapar: 2 (Escape Books de sopas de letras) en una única opción impresa. Book Games Club edita el ejemplar de Helena Holmes en castellano, catalogado en Ocio y aficiones y fechado el 2026-11-02 con ISBN 9791399315813.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "categorias",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Más de 350 Sopas de Letras. 2, de Equipo Editorial Libsa, la propuesta de Helena Holmes enlaza las sopas de letras con la escapada de la mansión Graywood. Frente a RobArte Junior. Sopas de letras.: Volumen 1, de Patricia Mestres López, prioriza la mecánica de escape book sobre un repertorio suelto de pasatiempos.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466246378",
+        "isbn-9788466246163",
+        "isbn-9788409964154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd252d3a35069b2e",
-  "origen": "meta-web"
+  "fuente_hash": "9037628c9cd58899",
+  "origen": "gemini-web"
 }

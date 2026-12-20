@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de teatro que quieren leer a Molière en varias obras reunidas: La escuela de las mujeres, El tartufo y Don Juan figuran en el título. El volumen suma además El misántropo y Anfitrión, así que permite pasar de una obra a otra sin cambiar de libro. No encaja con quien busca narrativa en prosa ni una lectura infantil.",
+      "texto": "Molière reúne en Teatro I: La escuela de las mujeres / El tartufo / Don Juan / El misántropo / Anfitrión cinco títulos teatrales en un volumen. Quien busca esas obras juntas encuentra aquí La escuela de las mujeres y El tartufo junto a Don Juan.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda funciona como libro de bolsillo de 448 páginas para leer, subrayar y llevar a clase o a un ensayo. En Kindle evita cargar ese grosor y se lee en el móvil en trayectos, aunque marcar escenas resulta menos directo que en papel. Para regalo o estudio continuado encaja mejor el ejemplar físico; para lectura ocasional fuera de casa, la edición digital.",
+      "texto": "Penguin Clásicos edita Teatro I: La escuela de las mujeres / El tartufo / Don Juan / El misántropo / Anfitrión en tapa blanda y en Kindle. La edición impresa, de bolsillo, suma 448 páginas.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se empareja con Teatro II: Georges Dandin / El avaro / El burgués gentilhombre / Las mujeres sabias / El enfermo imaginario, del mismo autor. Difiere en el repertorio, ya que aquí figuran El tartufo y Don Juan en el título.",
+      "texto": "Teatro II: Georges Dandin / El avaro / El burgués gentilhombre / Las mujeres sabias / El enfermo imaginario, de Molière, continúa la numeración con otras cinco obras. Teatro I: La escuela de las mujeres / El tartufo / Don Juan / El misántropo / Anfitrión es el volumen anterior de esa pareja.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788491053743"
@@ -34,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "044bda849246e9ce",
+  "fuente_hash": "d76b9da5b9d790b3",
   "origen": "meta-web"
 }

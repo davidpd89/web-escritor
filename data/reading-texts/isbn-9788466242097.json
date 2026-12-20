@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788466242097",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mitología Dioses y Héroes: 1 (Misal ilustrado), de Luis Tomas Melgar Valero, encaja con quien busca un libro de religión y espiritualidad en castellano, con 192 páginas. No lleva indicación de edad, así que quien lo compre para un niño debe valorarlo antes. Quien busque un manual técnico o una novela no encontrará aquí ese tipo de lectura.",
+      "texto": "Dioses y héroes son el centro de Mitología Dioses y Héroes: 1 (Misal ilustrado), de Luis Tomas Melgar Valero. Sus 192 páginas lo sitúan como obra de consulta sobre mitología, dentro de religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mitología Dioses y Héroes: 1 (Misal ilustrado) solo está disponible en tapa dura. Sus 192 páginas en ese formato resisten el uso repetido y la consulta frecuente, y se prestan a regalar. No hay versión en Kindle ni audiolibro.",
+      "texto": "Libsa sacó Mitología Dioses y Héroes: 1 (Misal ilustrado) en tapa dura el 30 de mayo de 2022, según la fecha 2022-05-30 recogida para esta edición. Son 192 páginas en castellano de Luis Tomas Melgar Valero, y el título lo identifica como el n.º 1. No consta otra opción junto a esa tapa dura para elegir entre impreso y digital.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enciclopedia de Mitología: Dioses, Héroes, Mitos y Leyendas: 5 (Grandes Libros) comparte dioses y héroes en el título, pero suma mitos y leyendas y lleva el n.º 5. Mitos de Babilonia y Asiria: Dioses, héroes y reyes entre el Tigris y el Éufrates (El velo de Isis) acota el tema a Babilonia y Asiria.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466242158",
+        "isbn-9788413055589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8e1f53a51ce257a",
-  "origen": "perplexity-web"
+  "fuente_hash": "2873d7eed0c06790",
+  "origen": "meta-web"
 }

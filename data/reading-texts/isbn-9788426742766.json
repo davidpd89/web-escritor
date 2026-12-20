@@ -1,41 +1,40 @@
 {
   "id": "isbn-9788426742766",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los aspectos técnicos de la fontanería y la calefacción, especialmente desde una perspectiva formativa o profesional. Su temática es más específica que la de un libro de divulgación científica general.",
+      "texto": "Carles Borrás firma Instalaciones de fontanería y calefacción, un manual centrado en esas dos instalaciones. Marcombo lo clasifica entre arte y diseño y ciencia según la editorial.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 270 páginas en castellano. El formato permite utilizar el ejemplar físico como material de estudio, realizar anotaciones y volver a consultar sus páginas durante la formación.",
+      "texto": "270 páginas en Tapa blanda componen la única edición registrada de Marcombo. No consta otro formato en la lista disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 99 JUEGOS DE MAGIA MATEMÁTICA con la explicación matemática correspondiente: 40 juegos sin cartas y 59 juegos con cartas el interés por materias de carácter científico y aplicado. Mientras este último aborda las matemáticas mediante juegos, el libro de Carles Borrás se centra en las instalaciones de fontanería y calefacción.",
+      "texto": "Boletines derivados de una instalación-IMAI0010, de Beatriz Coronado García, comparte el vocabulario de instalación. Instalaciones de fontanería y calefacción se diferencia porque nombra fontanería y calefacción, frente a los boletines de aquel título.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9798180947437"
+        "isbn-9788411354790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ab673bf0e0d8f4a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "797c094f876931e5",
+  "origen": "meta-web"
 }

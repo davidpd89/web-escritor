@@ -1,27 +1,43 @@
 {
   "id": "isbn-9798950037726",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales y estudiantes de enfermería interesados en la atención a pacientes sometidos a tratamientos bariátricos. Su enfoque sobre los cuidados y la recuperación de estos pacientes lo diferencia de los libros destinados al público general que busca pautas para perder peso.",
+      "texto": "Enfermería en el Manejo de Pacientes Bariátricos: Guía Integral para el Cuidado y la Recuperación de Pacientes en Tratamientos de Bariatría, firmada por Dra. Norma Angélica Estevis Adame y Dr. Rogelio Graillet Cervantes, orienta la práctica asistencial en bariatría. Sus 134 páginas responden a necesidades formativas y clínicas vinculadas a la recuperación de estos pacientes.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 134 páginas y permite realizar anotaciones durante el estudio de los cuidados bariátricos. La versión Kindle facilita consultar el contenido desde un dispositivo electrónico y localizar términos relacionados con la atención al paciente mediante el buscador del lector digital.",
+      "texto": "IAM Studio Editorial distribuye Enfermería en el Manejo de Pacientes Bariátricos: Guía Integral para el Cuidado y la Recuperación de Pacientes en Tratamientos de Bariatría en tapa blanda y Kindle. La edición impresa reúne 134 páginas, mientras que Kindle aporta acceso electrónico desde el 14 de octubre de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El Papel de la Enfermería en el Manejo del Dolor en el Niño Hospitalizado: Estrategias y Enfoques Multidisciplinarios., de Cristina Casero Valero, centrada en pediatría, esta guía aborda el cuidado bariátrico. Frente a Cuidados de enfermería en pacientes críticos con shock hipovolémico, de Daniel Linares Sevilla, José López Vicente, Alejandra Martínez Soto, María Folguerias Pérez, Víctor José Bernal González, Cristina Valdés Salmerón, Annia Moya Boix, César Julián Chozas, delimita su alcance a los tratamientos de bariatría.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387932787",
+        "isbn-9791388402883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "180c50d58e997c64",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d689e24364fa2e19",
+  "origen": "gemini-web"
 }

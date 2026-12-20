@@ -4,36 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado al público infantil que disfruta explorando libros mediante el tacto y la observación. Sus texturas interiores y sus 14 páginas lo diferencian de los libros extensos de lectura autónoma o de las colecciones de acertijos.",
+      "texto": "Timun Mas Infantil orienta este volumen de Louise Rupnik y Cristina Feliu Martínez hacia el público infantil con un tono lúdico y de exploración táctil. Sus 14 páginas en libro de cartón encajan con la lectura compartida de primeros años. La edición se publica en castellano con fecha 2026-09-16.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "numero_paginas",
+        "edicion",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La actividad consiste en recorrer las páginas y tocar las texturas incorporadas en el interior del libro. Su formato de cartón y sus 14 páginas permiten alternar la exploración táctil con la lectura compartida, sin depender de instrucciones complejas.",
+      "texto": "¡Cuac! ¡Cuac!: Con texturas en el interior (Libros con texturas) incorpora elementos táctiles en su interior. La lectura se apoya en la exploración física de esas superficies a lo largo de sus 14 páginas. Pertenece a la línea de Libros con texturas de Timun Mas Infantil.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es un libro de cartón de 14 páginas, registrado entre los formatos de tapa dura. Su soporte rígido permite manipular las páginas mientras se exploran las texturas, que constituyen una parte esencial de la experiencia de lectura.",
+      "texto": "Tapa dura figura como formato disponible en la ficha, con encuadernación descrita como Libro de cartón · Timun Mas Infantil. Tiene 14 páginas en español y el ISBN 9788408064336. La fecha de publicación registrada es 2026-09-16.",
       "evidencias": [
-        "edicion",
-        "formato_edicion",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bichos: El libro (Animalotes): ¡Con pestañas, lengüetas, texturas y más! (Cuentos infantiles con mecanismos), de DK comparte el recurso táctil de las texturas, aunque añade pestañas, lengüetas y mecanismos. El ratoncito Pérez. Libro con solapas (Libros con solapas y lengüetas), de Ignacio Hernández Fernández se apoya en solapas y lengüetas en lugar de centrarse en el «¡Cuac! ¡Cuac!» de esta propuesta.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780241834916",
+        "isbn-9788408316022"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f662923b9ab7cc6",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

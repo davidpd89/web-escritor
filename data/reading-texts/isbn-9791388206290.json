@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee misterio y quiere una novela breve de 174 páginas de Enrique Roberto Urrutia. Baile de máscaras también se acerca a la narrativa contemporánea y a la ciencia ficción, así que no es solo intriga clásica. No encaja con quien prefiera narrativa sin misterio o una novela extensa de desarrollo lento.",
+      "texto": "Baile de máscaras, de Enrique Roberto Urrutia, reúne misterio, narrativa contemporánea y ciencia ficción en 174 páginas. Esa mezcla marca la lectura: un título breve donde el enigma convive con elementos de ciencia ficción.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Avant Editorial lo edita en tapa blanda, con 174 páginas en castellano. Su extensión reducida hace que el volumen sea fácil de transportar y de terminar en pocos días. En papel encaja con lectura en trayectos, donde una tapa dura aportaría peso sin ventaja clara.",
+      "texto": "Baile de máscaras llega en la edición en tapa blanda de Avant Editorial, identificada con el ISBN 9791388206290 y fechada el 2026-07-22. Son 174 páginas en castellano de Enrique Roberto Urrutia, y la relación de formatos no incluye Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "edicion",
         "editorial",
-        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Blackout Europa, de José María Palazón Molina, Baile de máscaras se presenta también desde el misterio, pero suma ciencia ficción a su clasificación editorial. Su extensión de 174 páginas lo sitúa como una opción más concentrada dentro de ese cruce de géneros.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788409741489"
       ]
     }
   ],

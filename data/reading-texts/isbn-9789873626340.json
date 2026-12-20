@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Persuasiva y poética (DARK ROMANCE) se dirige a lectores adultos interesados en la vertiente oscura de la narrativa romántica. Su combinación de romance y misterio encaja menos con quienes buscan exclusivamente historias sentimentales ligeras.",
+      "texto": "DARK ROMANCE figura en el título de Persuasiva y poética (DARK ROMANCE), de Pamela Stupia, publicado por Sombras. Son 360 páginas en castellano de romance adulto con ese calificativo oscuro, no una historia juvenil ligera. El propio título avisa del tono antes de abrirlo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 360 páginas en un volumen flexible para quienes prefieren leer en papel y conservar sus novelas. La edición Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de la letra.",
+      "texto": "Sombras lo edita en tapa blanda con 360 páginas, y también consta en Kindle. Persuasiva y poética (DARK ROMANCE) se elige entre ese impreso en castellano, con fecha editorial 2026-11-01, y la edición Kindle. No consta tapa dura ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras) suma fantasía y misterio sobrenatural y es el n.º 1 de Saga en las sombras. Persuasiva y poética (DARK ROMANCE) se anuncia como dark romance sin esa marca de saga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409912780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9507700754a3d6d4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

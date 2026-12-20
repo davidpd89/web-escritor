@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de relatos que prefieren piezas separadas frente a una novela continua. Sus 232 páginas no encajan con quien busca una sola trama larga o lectura infantil sobre animales.",
+      "texto": "Javier Echalecu firma Sin noticias del mundo animal (MRS. DANVERS), incluido por la editorial en ensayo y narrativa contemporánea. Sus 232 páginas sitúan la lectura en ese cruce entre ensayo y narrativa.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Menoslobos tiene 232 páginas de relatos de Javier Echalecu, sin Kindle entre los formatos disponibles. Resulta cómoda para leer una pieza por sesión, dejar el libro en el bolso y retomarlo sin seguir una trama única. Si se presta o se relee mucho, la cubierta flexible se desgastará antes que una tapa dura.",
+      "texto": "232 páginas en tapa blanda componen la edición de Menoslobos fechada el 2025-04-30. Sin noticias del mundo animal (MRS. DANVERS), de Javier Echalecu, se publica en castellano dentro de MRS. DANVERS.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animal print comparte la referencia animal en el título con Sin noticias del mundo animal (MRS. DANVERS). La diferencia está en el planteamiento que anuncia cada título: ausencia de noticias del mundo animal frente a un estampado animal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410352346"
       ]
     }
   ],

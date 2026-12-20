@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Judio Errante, de Eugenio Sue, encaja con quienes buscan narrativa clásica en castellano y prefieren una lectura de extensión media. Sus 276 páginas permiten distinguirlo de obras más breves, mientras que su clasificación como clásico lo aleja de quienes buscan específicamente narrativa actual.",
+      "texto": "El Judio Errante, de Eugenio Sue, pertenece a la narrativa clásica y contemporánea. El título identifica a una figura errante como centro de la obra, con una propuesta de ficción vinculada a la tradición de los clásicos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 276 páginas de El Judio Errante se presentan en tapa blanda, en una edición de Legare Street Press publicada el 18 de julio de 2023. Es un volumen físico de extensión media que puede transportarse y consultarse sin depender de un dispositivo electrónico.",
+      "texto": "El Judio Errante ocupa 276 páginas en la edición de tapa blanda publicada por Legare Street Press. El volumen está en castellano, lleva el ISBN 9781021174123 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "idioma",
+        "isbn13",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Judio Errante, Volume 4..., de Eugène Sue, comparte con El Judio Errante, de Eugenio Sue, el mismo título principal, pero identifica expresamente un volumen 4. La edición atribuida a Eugenio Sue se presenta simplemente como El Judio Errante, mientras que la de Eugène Sue incorpora una numeración que permite distinguir ambas referencias del catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021240545"
       ]
     }
   ],

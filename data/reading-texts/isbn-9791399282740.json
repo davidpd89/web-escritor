@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la fantasía de aventuras y las obras vinculadas a la tradición clásica. Sus 200 páginas permiten abordar una lectura de extensión moderada, frente a quienes prefieren novelas realistas o buscan historias fantásticas de mayor recorrido.",
+      "texto": "Con 200 páginas publicadas por Core Soulware, El Último Pago de Alicia Sarel encaja con lectores de ficción especulativa que buscan una obra breve. Su tono cercano a los clásicos y al terreno fantástico se orienta a quienes prefieren tramas de corte tradicional.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 200 páginas en castellano. Su extensión facilita llevar el libro durante desplazamientos y distribuir la lectura entre varias sesiones sin cargar con un volumen demasiado extenso.",
+      "texto": "Tapa blanda · Core Soulware reúne las 200 páginas de El Último Pago en castellano, en la única edición registrada para este ISBN. La publicación fechada el 12 de diciembre de 2026 mantiene el formato impreso rústico como referencia de la ficha.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Antología de la literatura fantástica: 45 (Pocket), de Adolfo Bioy Casares, J.L. Borges, Silvia Ocampo, El Último Pago concentra la lectura en una sola obra de Alicia Sarel en vez de reunir piezas breves de varios autores. Comparte el terreno de lo fantástico, pero se acerca más a un volumen unitario que a una recopilación de bolsillo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788435017947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0185e6384e878611",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

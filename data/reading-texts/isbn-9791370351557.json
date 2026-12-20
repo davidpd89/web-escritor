@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una historia de amor con sus luces y sus sombras, en la línea de Luces y sombras del amor, de José Manuel de La Torre Montenegro. No encaja con quien busque un relato corto o un libro infantil, porque tiene 366 páginas y se mueve en el romance.",
+      "texto": "José Manuel de La Torre Montenegro pone el amor en el título de Luces y sombras del amor, con 366 páginas. Quien busca romance con ese contraste de luces y sombras lo tiene anunciado desde la cubierta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible es la tapa blanda, cómoda para una lectura larga de 366 páginas en casa o fuera. Su formato permite avanzar sin prisa y retomar la historia donde se dejó.",
+      "texto": "Grupo Editorial Círculo Rojo lo edita en tapa blanda (Bunko) de 366 páginas. Es el único formato registrado para Luces y sombras del amor.",
       "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bridgerton: Felices para siempre, de Julia Quinn, se apoya en el nombre Bridgerton, mientras Luces y sombras del amor, de José Manuel de La Torre Montenegro, se apoya en el contraste del título. Ninguno de los dos muestra número de entrega.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410391710",
+        "isbn-9781445769585"
       ]
     }
   ],

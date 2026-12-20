@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Casa De Pero-hernandez: Leyenda Española se orienta a lectores adultos que buscan narrativa de ambientación o tradición española. Su subtítulo la presenta como una leyenda y sus 466 páginas apuntan a una lectura extensa; encaja menos con quien prefiere ensayos históricos o relatos muy breves.",
+      "texto": "La Casa De Pero-hernandez: Leyenda Española, de Miguel Agustín Príncipe, se presenta expresamente como una leyenda de ámbito español. Esta identificación sitúa su propuesta narrativa en el terreno de la leyenda, con una extensión de 466 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Casa De Pero-hernandez: Leyenda Española está editada en tapa blanda y tiene 466 páginas. Esta presentación en papel de Legare Street Press permite leer la obra de Miguel Agustín Príncipe sin depender de un dispositivo electrónico, aunque su extensión exige más espacio de transporte que un libro corto.",
+      "texto": "La Casa De Pero-hernandez: Leyenda Española ocupa 466 páginas en la edición de tapa blanda de Legare Street Press. El volumen está publicado en castellano, lleva el ISBN 9781021288295 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Poeta Y El Banquero: Escenas Contemporáneas De La Revolucion Española..., de Pedro Mata, comparte con La Casa De Pero-hernandez: Leyenda Española el carácter narrativo y una referencia española, pero sitúa sus escenas en una revolución, mientras que Miguel Agustín Príncipe presenta su obra como leyenda. Adolfo: Anécdota Hallada Entre Los Papeles De Un Desconocido..., de Benjamin Constant, también utiliza una forma narrativa identificada en el título, aunque recurre a una anécdota encontrada entre papeles.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021226594",
+        "isbn-9781021297266"
       ]
     }
   ],

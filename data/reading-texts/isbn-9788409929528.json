@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la espiritualidad zen, la serenidad y la reflexión personal a través de historias. Su enfoque espiritual y narrativo se distingue del que buscan quienes prefieren manuales técnicos de psicología.",
+      "texto": "J.a. M.v. articula El sendero del monje sabio: Historias zen para encontrar la paz en un mundo que no se detiene en torno a relatos breves de inspiración zen. Sus 326 páginas se orientan a quienes buscan serenidad cotidiana desde la tradición espiritual.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 326 páginas y permite una lectura pausada con anotaciones al margen. La tapa dura ofrece mayor rigidez para conservar el ejemplar o regalarlo. Kindle permite leer las historias desde el móvil sin transportar el volumen físico.",
+      "texto": "El sello J.a.m.v. ofrece este título de 326 páginas en Tapa dura, Tapa blanda y Kindle, sin edición en audiolibro. La edición de referencia del catálogo figura en tapa blanda con fecha 2026-11-11.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
         "formatos_disponibles",
-        "titulo"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sendero del monje sabio: Historias zen para encontrar la paz en un mundo que no se detiene conecta con El sendero de la realidad / The Path of Reality, de Emanuel Toledo, en la búsqueda de quietud interior, aunque apoya su desarrollo en historias zen. En comparación con El monje y la isla serena.: 3 (Tradición Theravada), de Master Maitri, no se presenta como entrega numerada de una serie.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399108255",
+        "isbn-9786073865234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "87b11cd6dea28271",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

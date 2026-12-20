@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo que el viento se llevó: Nueva Edición: 173, de Margaret Mitchell, se orienta a lectores adultos que buscan narrativa clásica de aventuras y aceptan una lectura extensa. Sus 816 páginas exigen más tiempo que una novela breve. Por género y extensión, encaja menos con quien busca ficción juvenil corta o una lectura centrada exclusivamente en la acción.",
+      "texto": "Lo que el viento se llevó: Nueva Edición: 173, de Margaret Mitchell, pertenece al ámbito de la novela histórica y el romance clásico. Su extensión de 816 páginas y la combinación de ambos géneros definen una lectura de largo recorrido. El título presenta expresamente esta publicación como una nueva edición.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 816 páginas, Lo que el viento se llevó: Nueva Edición: 173 ofrece tres opciones de lectura. La tapa dura resulta apropiada para conservar el volumen o regalarlo; Kindle permite llevar una obra tan extensa en un dispositivo de lectura o en el móvil. El audiolibro ofrece una alternativa para escucharla durante desplazamientos o actividades cotidianas.",
+      "texto": "Reino de Cordelia S.l. publica Lo que el viento se llevó: Nueva Edición: 173 en tapa dura y con 816 páginas. El título también cuenta con Kindle y audiolibro, dos alternativas a la edición impresa. Las 816 páginas corresponden al volumen encuadernado en tapa dura.",
       "evidencias": [
         "titulo",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Café del Ángel. Años turbulentos (Café del Ángel 2) (Éxitos), de Anne Jacobs, comparte con Lo que el viento se llevó: Nueva Edición: 173 su proximidad a la narrativa histórica. La diferencia identificable está en su presentación: el título de Anne Jacobs señala expresamente el número 2 de Café del Ángel, mientras que la obra de Margaret Mitchell se anuncia como una nueva edición de un clásico de 816 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788401025464"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70633c98f6210eca",
+  "fuente_hash": "510ebbe7f966a17f",
   "origen": "copilot-web"
 }

@@ -4,20 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia del libro y en el papel de las mujeres entre los siglos XIV y XXI, como indica el título Mujeres y bibliofilia: Siglos XIV-XXI: 86 (Periplos). No encaja con quien busca narrativa de ficción, porque Massimo Gatta y Nieves Baranda firman una obra clasificada en Historia y Ensayo.",
+      "texto": "Massimo Gatta y Nieves Baranda recorren la bibliofilia de las mujeres entre los siglos XIV-XXI. El arco temporal del título marca un ensayo histórico amplio, numerado como 86 en Periplos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Fórcola Ediciones. Con 204 páginas, es un volumen manejable para leer en casa, subrayar o llevar en una bolsa sin el peso de un tomo mayor.",
+      "texto": "Fórcola Ediciones edita Mujeres y bibliofilia en tapa blanda con 204 páginas. No figuran versiones en Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin, también adopta una mirada histórica sobre una práctica. Mujeres y bibliofilia se concentra en mujeres y libros entre los siglos XIV-XXI.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032585"
       ]
     }
   ],

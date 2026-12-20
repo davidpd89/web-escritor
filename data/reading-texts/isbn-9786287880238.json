@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Papunagua / Papunagua, de Felipe Román Lozano, se sitúa en la narrativa contemporánea y cuenta con 184 páginas. Su extensión encaja con quien busca una obra de ficción más breve que una novela de gran volumen. La clasificación editorial la distingue de las lecturas centradas expresamente en la reconstrucción de un periodo histórico.",
+      "texto": "Papunagua / Papunagua, de Felipe Román Lozano, se presenta en Alfaguara con el título repetido a ambos lados de la barra. Sus 184 páginas marcan una novela breve en extensión frente a volúmenes más largos del catálogo. La edición en castellano lleva fecha editorial de 2026-09-01.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Papunagua / Papunagua se publica en tapa blanda, con 184 páginas y edición de Alfaguara. Su extensión permite llevar el volumen físico para leer fuera de casa sin cargar con una obra de varios centenares de páginas. Es una opción de lectura en papel para quien prefiere pasar páginas y conservar el libro en su biblioteca.",
+      "texto": "Alfaguara publica Papunagua / Papunagua en tapa blanda, con 184 páginas en castellano. Felipe Román Lozano no consta en Kindle ni en audiolibro entre los formatos disponibles. La fecha editorial de esta edición es 2026-09-01.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conspiración en Londres sitúa su conflicto en Londres ya desde el título. Papunagua / Papunagua, de Felipe Román Lozano, no nombra ciudad en el título y se reconoce por la duplicación de Papunagua.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408329688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "778c9b702c1f7649",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

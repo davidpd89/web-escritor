@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan un libro de Claudia Hernández titulado Cuentos. Sus 286 páginas piden una lectura seguida o por piezas, según el tiempo disponible. Quien prefiera una novela larga con un único arco puede encontrar menos continuidad.",
+      "texto": "Claudia Hernández reúne en Cuentos un conjunto clasificado en Relatos, publicado por Uvieta Ediciones el 2026-12-11. Las 286 páginas indican un volumen amplio de piezas breves, para leer por cuentos sueltos más que como una única historia continuada.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 286 páginas. Ese formato resulta práctico para llevarlo en una bolsa y leerlo fuera de casa. Para regalarlo, conviene tener en cuenta que no consta otra presentación entre los formatos disponibles.",
+      "texto": "Uvieta Ediciones publica Cuentos, de Claudia Hernández, en tapa blanda de 286 páginas, fechada el 2026-12-11. Es el único formato disponible y está en castellano, sin alternativa digital o en audio entre las opciones recogidas.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de vida también reúne cuentos, con la vida como marco explícito en el título. Una gallega llamada Isolina y otros relatos combina un relato ligado a Isolina con otros relatos, mientras Cuentos, de Claudia Hernández, se presenta con un título genérico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388411984",
+        "isbn-9788419232816"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "048a190e2c3bf131",
+  "fuente_hash": "7ded4362fc1508a3",
   "origen": "meta-web"
 }

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791388134340",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crónicas bizantinas encaja con lectores interesados en la literatura de viajes desde una perspectiva narrativa. Su planteamiento de crónica se ajusta menos a quienes buscan exclusivamente instrucciones para organizar desplazamientos, reservar alojamientos o preparar itinerarios turísticos.",
+      "texto": "Crónicas bizantinas, de José María Gil Cruces, se mueve en el terreno de los viajes. Su extensión es de 170 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Distrito 93 publica esta obra en tapa blanda, con 170 páginas en castellano. La combinación de extensión moderada y encuadernación flexible facilita llevar el ejemplar durante los desplazamientos y retomar la lectura en sesiones breves.",
+      "texto": "Distrito 93 publica Crónicas bizantinas en tapa blanda. El libro tiene 170 páginas en castellano.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trás-os-Montes: Un viaje portugués (Hispánica) anuncia un viaje portugués, frente al adjetivo bizantinas de Crónicas bizantinas. Un viaje como otro cualquiera, de Valentín Dieste, formula su desplazamiento sin ese referente bizantino en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788420419794",
+        "isbn-9788419766915"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e953ea43026ee813",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a4f94851fc313735",
+  "origen": "meta-web"
 }

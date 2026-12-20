@@ -4,21 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea de Luis Zapata en 256 páginas, una extensión media para leer en pocos días. El título sitúa la atención en un vampiro y en la colonia Roma, datos útiles para quien elige por ambiente urbano. Queda fuera de quien prefiera fantasía, novela histórica o un volumen mucho más extenso.",
+      "texto": "Luis Zapata coloca a un vampiro en la colonia Roma, pero Caballo de Troya clasifica El vampiro de la colonia Roma como narrativa contemporánea, no como terror. Ese contraste ayuda a decidir: el atractivo está en el personaje y el barrio anunciados en el título, dentro de una edición en castellano fechada el 2024-02-22.",
       "evidencias": [
-        "categorias",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El vampiro de la colonia Roma tiene 256 páginas y se transporta bien en mochila o bolso grande. El papel conviene para prestar, subrayar o leer en casa sin pantalla. No es un bolsillo mínimo, pero su grosor sigue siendo cómodo para trayectos.",
+      "texto": "256 páginas solo en tapa blanda obligan a leer El vampiro de la colonia Roma en el ejemplar impreso de Caballo de Troya. Sin Kindle ni audiolibro, la edición en castellano fechada el 2024-02-22 se identifica con el código 9788417417772 y mantiene una extensión media, ni relato breve ni tomo voluminoso.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Galápagos, de Fátima Vélez, comparte vecindad de narrativa contemporánea con El vampiro de la colonia Roma. El título de Luis Zapata se distingue por nombrar la colonia Roma y por sus 256 páginas en Caballo de Troya.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788417417741"
       ]
     }
   ],

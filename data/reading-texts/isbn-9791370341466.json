@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hierro María Ramos Lara cuenta una leyenda canaria en 32 páginas para público infantil. Quien busque un relato largo o temas ajenos a las leyendas tendrá una propuesta muy breve y localizada.",
+      "texto": "La Casa de los Balcones de La Orotava es el referente concreto de Susaeta - La Casa de los Balcones de La Orotava (Leyendas canarias). Hierro María Ramos Lara presenta este título infantil dentro de Leyendas canarias, una colección vinculada a lugares y relatos de Canarias.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "32 páginas en tapa dura aguantan mejor las manos pequeñas y las lecturas repetidas. Es el único formato disponible para Susaeta - La Casa de los Balcones de La Orotava (Leyendas canarias).",
+      "texto": "Con 32 páginas en tapa dura, Susaeta - La Casa de los Balcones de La Orotava (Leyendas canarias) tiene una extensión breve. Susaeta Ediciones publica este volumen de Hierro María Ramos Lara en castellano, con fecha editorial del 19 de junio de 2026.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - La Casa de los Balcones de La Orotava (Leyendas canarias) puede compararse con Susaeta - Un camión de bomberos por dentro (Cómo es por dentro), de Eva María Gey, por su enfoque infantil sobre asuntos concretos. Hierro María Ramos Lara sitúa su obra en las leyendas vinculadas a La Orotava, mientras que Eva María Gey presenta el interior de un vehículo de bomberos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370340162"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fe932d926e417896",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

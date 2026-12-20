@@ -4,40 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores que empiezan con álbumes ilustrados sobre la granja. Quien busque una historia larga con capítulos o datos técnicos sobre animales no encaja con este libro de 10 páginas.",
+      "texto": "Primeros lectores y familias que buscan un álbum breve encuentran en La granja de Fran (Álbumes ilustrados) una propuesta de 10 páginas. Townhouse Publishing firma esta edición en castellano pensada para el tramo infantil.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro de cartón para mirar y nombrar: cada apertura muestra la granja de Fran. La granja de Fran (Álbumes ilustrados), de Townhouse Publishing, con 10 páginas, se sostiene con una mano y permite pasar páginas gruesas de forma autónoma.",
+      "texto": "Con 10 páginas en formato de libro de cartón, la lectura se resuelve en sesiones cortas centradas en la escena de granja. Editorial Luis Vives (edelvives) presenta el volumen en castellano para acompañamiento directo.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura como libro de cartón, según la edición de Editorial Luis Vives (edelvives). Con 10 páginas en castellano, La granja de Fran (Álbumes ilustrados), de Townhouse Publishing, ofrece páginas rígidas que resisten tirones, se limpian fácil y permiten que manos pequeñas pasen página sin doblarla.",
+      "texto": "Libro de cartón de Editorial Luis Vives (edelvives) define La granja de Fran (Álbumes ilustrados) en esta ficha, con 10 páginas y Tapa dura como único formato disponible. Publicado el 15 de abril de 2026, prioriza la resistencia física de la página.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
-        "idioma",
         "titulo",
-        "autores",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Busca busca en el bosque (Álbumes ilustrados), de Caroline Dall'Ava, este título reduce la extensión a 10 páginas en torno a la granja. Ambos pertenecen a la familia infantil, pero este apuesta por un recorrido más corto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788414065990"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "625d8ad7e723b798",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

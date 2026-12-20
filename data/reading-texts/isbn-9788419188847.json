@@ -1,30 +1,55 @@
 {
   "id": "isbn-9788419188847",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marta del Castillo. Las grietas de un crimen sin cuerpo: Qué falló en la investigación del caso 746/2009 ocupa 248 páginas de Jorge Muñoz. Se dirige a quien sigue casos reales y quiere revisar fallos de una investigación. Quien busque un thriller inventado encontrará un crimen real tratado como ensayo.",
+      "texto": "Jorge Muñoz reconstruye el caso 746/2009 para quien sigue el crimen de Marta del Castillo desde la investigación. El foco está en qué falló en un crimen sin cuerpo, no en una biografía de la víctima.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El caso 746/2009 se examina desde los fallos de su investigación, según anuncia Jorge Muñoz en el subtítulo. La ausencia del cuerpo de Marta del Castillo convierte cada grieta en una pregunta sobre cómo se instruyó el crimen. El Paseo Editorial lo clasifica como ensayo, con biografías y memorias e historia también citadas en su ficha.",
+      "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jorge Muñoz se publica en tapa blanda con 248 páginas, tamaño cómodo para llevar, anotar fechas y volver a pasajes del caso 746/2009. Marta del Castillo. Las grietas de un crimen sin cuerpo: Qué falló en la investigación del caso 746/2009 queda así como lectura de transporte y consulta. Para regalo, la cubierta es flexible.",
+      "texto": "248 páginas en castellano, en tapa blanda de El Paseo Editorial, es la presentación registrada el 2026-04-29 para Marta del Castillo. Las grietas de un crimen sin cuerpo: Qué falló en la investigación del caso 746/2009, de Jorge Muñoz, no consta en tapa dura, Kindle ni audiolibro. Quien lo busque por el ISBN 9788419188847 llegará a ese único volumen impreso, clasificado como ensayo.",
       "evidencias": [
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La historia secreta: La mayor investigación sobre las relaciones del ex presidente de México con el sistema criminal del narcotráfico (Estilo de vida), de Anabel Hernández, también parte de una investigación criminal. Aquí el centro es un caso concreto, el 746/2009, frente a las relaciones con el narcotráfico de aquel título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425372810"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42b98308d172d366",
+  "fuente_hash": "9a34ae759876174e",
   "origen": "meta-web"
 }

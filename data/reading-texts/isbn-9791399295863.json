@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791399295863",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien esté pensando en emprender y quiera contrastar consejos antes de lanzarse, con el enfoque directo de No te fíes del cuñado Antes de emprender de Gemma Cuena Gil. No encaja con quien busque ficción o un tratado fiscal, porque es un libro de economía de 244 páginas de Ediciones Ruser.",
+      "texto": "Gemma Cuena Gil habla a quien todavía no ha emprendido, como marca el Antes de emprender del título, y pone al cuñado como figura de advertencia. Ediciones Ruser lo clasifica en economía y empresa con 244 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en Tapa blanda, así que la lectura es en papel, con 244 páginas cómodas para anotar ideas de negocio. Al ser de Ediciones Ruser en tapa blanda, sirve como cuaderno de trabajo que se puede subrayar y llevar a reuniones.",
+      "texto": "Ediciones Ruser lo publica el 1 de noviembre de 2026 solo en tapa blanda y en castellano. Las 244 páginas de Gemma Cuena Gil no constan en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "365 Días para Emprender con Propósito: Una guía para emprender y vivir en la era de la inteligencia artificial organiza el emprendimiento en 365 Días y nombra la inteligencia artificial. No te fíes del cuñado Antes de emprender se sitúa antes de emprender y pone al cuñado en el título, a diferencia de Emprendimiento en la Región de Murcia: dinamismo y transformación: 20 años analizando la realidad emprendedora regional: 25 (Editum Emprender), acotado a la Región de Murcia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388376122",
+        "isbn-9791387717339"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62ed1bdaa04a2754",
+  "fuente_hash": "6fa5284fb5699a25",
   "origen": "meta-web"
 }

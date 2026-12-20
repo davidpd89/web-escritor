@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que lee cuentos populares en recopilaciones de varios autores. No es una novela continua: son relatos vinculados a Brasil, reunidos en 104 páginas por nueve autores.",
+      "texto": "Cuentos populares de Brasil reúne a José Mauro Brant, Ilan Brenman y otros autores en un libro infantil de relatos. Quien busca cuentos tradicionales de otro país para leer en voz alta encuentra aquí esa procedencia concreta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura, un formato que aguanta mejor el uso repetido y el paso de mano en mano. Sus 104 páginas lo hacen manejable para leer un cuento cada vez y dejarlo en la estantería infantil.",
+      "texto": "Cuentos populares de Brasil, con José Mauro Brant, Ilan Brenman y otros autores, sale en Diego PUN Ediciones en tapa dura con 104 páginas. Es el único formato disponible para estos relatos infantiles, sin Kindle. Quien quiera leerlos compartidos tendrá que usar ese volumen impreso en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de Grimm (Cuentos fantásticos), de Magela Ronda, comparte el cuento tradicional como base. Cuentos populares de Brasil viene de la tradición brasileña y de varios autores; el otro se ancla en los hermanos Grimm.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370344245"
       ]
     }
   ],

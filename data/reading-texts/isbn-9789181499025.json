@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en español de Londrain Libros; no encaja con quien espera novela o relato largo. La eterna feminidad es una obra de 117 páginas incluida en poesía y editada en tapa blanda por Kepler & Roses Editorial.",
+      "texto": "Poesía en castellano es lo que ofrece La eterna feminidad, firmada por Londrain Libros bajo el sello Kepler & Roses Editorial. Son 117 páginas en tapa blanda, publicadas el 13 de noviembre de 2026, pensadas para quien busca un poemario breve sin tramas extensas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "idioma",
         "numero_paginas",
         "formato_edicion",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 117 páginas manejables para subrayar y guardar. Al ser de Kepler & Roses Editorial en ese formato, resulta cómodo para llevar y para regalo sin depender de dispositivos.",
+      "texto": "Ciento diecisiete páginas integran la tapa blanda de La eterna feminidad, editada por Kepler & Roses Editorial. No figuran alternativas digitales ni de audio junto a esta edición del 13 de noviembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Algo referente al alma, de Carla Laredo se sitúa en el mismo registro lírico, pero cada poemario responde a una firma y un recorrido propios. Con Andamios invisibles, de Manuel Pinos Quílez comparte la brevedad poética, sin coincidencia acreditada en motivos ni en estructura de versos.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388122132",
+        "isbn-9788410241886"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "831fb4510734a6a8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

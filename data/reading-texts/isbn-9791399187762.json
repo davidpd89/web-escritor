@@ -4,34 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que quieran acercarse a Carilda Oliver Labra mediante una selección. No es para quien busque narrativa seguida, porque el volumen reúne poemas escogidos en 128 páginas.",
+      "texto": "Bibiana Collado Cabrera selecciona y prologa los poemas de Carilda Oliver Labra reunidos en Con gusto derramada. Rosita y Amparo Editores lo clasifica en Poesía y lo publica en castellano. Sus 128 páginas acotan la lectura a una selección breve, no a una obra completa.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "titulo",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de Rosita y Amparo Editores se distingue por la selección y el prólogo de Bibiana Collado Cabrera indicados en el título. Se publica en tapa blanda y en castellano, con 128 páginas.",
-      "evidencias": [
         "editorial",
-        "titulo",
-        "edicion",
+        "categorias",
         "idioma",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Rosita y Amparo Editores, así que la decisión no es entre formatos sino si encaja un volumen en papel de 128 páginas. Esa extensión permite leer la selección de Carilda Oliver Labra a ratos, volver al prólogo de Bibiana Collado Cabrera y llevarlo en un bolso sin cargar con un tomo grueso. Para regalar, conviene tener en cuenta que la cubierta flexible se marca con más facilidad en el transporte.",
+      "modulo": "esta_edicion",
+      "texto": "Rosita y Amparo Editores publica Con gusto derramada con selección y prólogo de Bibiana Collado Cabrera. Esa presentación distingue esta entrega de una recopilación sin aparato introductorio.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
         "titulo",
+        "editorial",
         "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "128 páginas en tapa blanda forman la única opción registrada de Rosita y Amparo Editores. Kindle y audiolibro no aparecen entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poemas de amor. Antología: Selección y prólogo de Elvira Sastre (Hispánica) comparte el formato de antología con prólogo, aplicado a Mario Benedetti. Señales Y Muestras: Prólogo de Manuel Rico (POESIA) presenta en cambio poemas de Ana Rossetti.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788420478043",
+        "isbn-9788492799039"
       ]
     }
   ],

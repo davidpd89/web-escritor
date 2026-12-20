@@ -1,28 +1,52 @@
 {
   "id": "isbn-9788411921077",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stakeholders y relación con ellos centran la propuesta de Gregorio Cristobal Carle para perfiles de empresa y comunicación corporativa. Quien busque narrativa o consejos personales generales no encontrará aquí ese enfoque, porque el tema es la comunicación de la empresa.",
+      "texto": "Profesionales que gestionan la comunicación con stakeholders encuentran respuestas concretas en Gregorio Cristobal Carle. Esic Editorial lo publica en Divulgación y lo clasifica en economía y empresa. Son 272 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Mejorar la relación con tus stakeholders es la cuestión que ordenan estas lecciones de comunicación de la empresa. Gregorio Cristobal Carle las presenta como respuestas, no como teoría abstracta. La colección Divulgación marca ese tono aplicado.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 272 páginas, la tapa blanda sirve para subrayar y consultar en el puesto de trabajo. Kindle conviene a quien quiere llevarlo en el móvil o leerlo en desplazamientos sin cargar el ejemplar de Esic Editorial.",
+      "texto": "272 páginas en tapa blanda y Kindle son las opciones de Lecciones para la comunicación de la empresa: Respuestas para mejorar la relación con tus stakeholders (Divulgación). Esic Editorial publica el impreso.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "GESTIÓN ECONÓMICA Y FINANCIERA DE LA EMPRESA: Fundamentos para mejorar la toma de decisiones (Libros profesionales de empresa), de David Borreguero Arias, comparte la empresa, pero desde la gestión económica y financiera. El caballero de la empresa andante, de Javier Santos, usa la figura del caballero andante.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399111125",
+        "isbn-9788411922869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac968bda6e40f6eb",
+  "fuente_hash": "4cb4e1c652425bd6",
   "origen": "meta-web"
 }

@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La otra memoria de la galleta maria es el asunto que anuncia Laura Sanz Corada en Galleteras. Quien busque ficción debe saber que el título habla de memoria.",
+      "texto": "Laura Sanz Corada titula su libro Galleteras: La otra memoria de la galleta maria. Quien busque la memoria de las galleteras tiene aquí 204 páginas con ese colectivo en el centro.",
       "evidencias": [
+        "autores",
         "titulo",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "204 páginas en tapa blanda de Caja Baja presentan Galleteras en un volumen manejable para leer y anotar. El papel facilita volver a pasajes de memoria e historia sin depender de una pantalla. Es la opción impresa disponible.",
+      "texto": "204 páginas en tapa blanda de Caja Baja es la única opción disponible. No hay Kindle ni audiolibro para Galleteras: La otra memoria de la galleta maria.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Isabel Zendal: La mujer que llevó la vacuna de la viruela al fin del mundo (Biblioteca de Historia), de María Lara, Laura Lara Martínez, también recupera a una mujer en la historia. Galleteras, de Laura Sanz Corada, se centra en un colectivo y en la galleta maria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387812447"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "573ce969dd6907b4",
+  "fuente_hash": "5d462e4f7364ba5c",
   "origen": "meta-web"
 }

@@ -4,36 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carmen Hernández. Notas biográficas: 134 (MAIOR), de Aquilino Cayuela, encaja con quien quiere conocer la vida de Carmen Hernández a partir de notas biográficas. No encaja con quien busca una novela, porque la editorial lo incluye en biografías y memorias.",
+      "texto": "Aquilino Cayuela dedica estas Notas biográficas a Carmen Hernández, en el número 134 de MAIOR. Biblioteca Autores Cristianos lo clasifica en biografías y memorias y en religión y espiritualidad. Sus 408 páginas indican una biografía extensa, no una semblanza breve.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 408 páginas permiten una lectura pausada y la consulta de los pasajes biográficos. Al ser el único formato disponible, es un volumen manejable para el estudio y la lectura en casa.",
+      "texto": "Carmen Hernández. Notas biográficas se ofrece en tapa dura y en tapa blanda con Biblioteca Autores Cristianos. La obra de Aquilino Cayuela suma 408 páginas en castellano. La decisión es solo de encuadernación dentro de MAIOR.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Hemingway 1937, de Aquilino Cayuela, Carmen Hernández. Notas biográficas comparte autor y enfoque biográfico, aunque cada libro retrata a una persona distinta. Quien busque otro retrato del mismo autor encontrará en ese título una vida y un contexto diferentes.",
+      "texto": "Hemingway 1937, también de Aquilino Cayuela, pone el foco en otra persona y en un año concreto. Corruptos. Los males de la vida pública: 9 (Instituto de Humanidades Ángel Ayala) abandona la nota biográfica por la vida pública.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388176104"
+        "isbn-9791388176104",
+        "isbn-9791387860639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e6e62dab42da33e",
+  "fuente_hash": "18b19be21cfe6d76",
   "origen": "meta-web"
 }

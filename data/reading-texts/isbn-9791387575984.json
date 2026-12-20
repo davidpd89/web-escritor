@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marie Bostwick firma una novela de 416 páginas para quien busca narrativa contemporánea con un club de lectura como eje. Quien prefiera una lectura breve o busque otro género encontrará aquí una extensión considerable.",
+      "texto": "El club de lectura de las mujeres rebeldes (GRANDES EMOCIONES). BESTSELLER DE THE NEW YORK TIMES - LA CONMOVEDORA NOVELA DE LA QUE TODOS HABLAN pertenece a la narrativa contemporánea de Marie Bostwick. El título sitúa a un club de lectura femenino en el centro de la propuesta, mientras que su extensión de 416 páginas apunta a una novela de recorrido amplio.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "416 páginas en tapa dura aguantan bien la relectura y el préstamo. Es el único formato disponible, así que la elección pasa por querer el ejemplar físico para conservarlo o regalarlo.",
+      "texto": "Newton Compton Editores publica este volumen en tapa dura, con 416 páginas en castellano. Es la encuadernación recogida para esta obra, cuya fecha de publicación editorial es el 22 de junio de 2026.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La joven de Santorini (HISTORIAS INOLVIDABLES), de Rose Alexander, es una referencia cercana dentro del catálogo de novelas. La diferencia identificable está en el planteamiento anunciado por los títulos: Marie Bostwick presenta un club de lectura de mujeres, mientras que Rose Alexander sitúa Santorini como referencia de su obra. Ambas figuran como libros independientes en el catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387575588"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "db601769dbdefe96",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

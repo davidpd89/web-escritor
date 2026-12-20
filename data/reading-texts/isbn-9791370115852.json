@@ -1,41 +1,43 @@
 {
   "id": "isbn-9791370115852",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien consulta el Código deontológico de la Abogacía Española en un texto de 38 páginas. No encaja con quien busca legislación procesal o civil, porque su ámbito es deontológico.",
+      "texto": "Abogacía Española centra este Código deontológico aprobado por el Pleno del Consejo General de la Abogacía Española el 6 de marzo de 2019. Es un texto legal basico de 38 páginas sobre esa norma profesional.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Colex consta en tapa blanda, con 38 páginas en castellano para llevar el Código deontológico de la Abogacía Española en una carpeta o en el bolsillo de una chaqueta. En papel se lee de una vez, se marca algún precepto y se guarda junto a otros textos legales básicos. No figura Kindle entre los formatos disponibles, algo menos relevante en un volumen tan breve.",
+      "texto": "Código deontológico de la Abogacía Española, de S.L. Editorial Colex, salió el 2025-01-01 con ISBN 9791370115852. Apenas suma 38 páginas en tapa blanda y en castellano, coherente con un código aprobado el 6 de marzo de 2019 y recogido como texto legal basico. Es, de largo, un volumen fino frente a otros códigos de Colex de varios centenares de páginas.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "isbn13",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Constitución Española y Ley Orgánica del Tribunal Constitucional: Contiene concordancias, modificaciones resaltadas e índices analíticos (texto legal basico), de S.L. Editorial Colex. Se diferencia por tratar la deontología de la Abogacía Española.",
+      "texto": "Código civil (ENCUADERNACIÓN CON ESPIRAL): Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico) comparte la colección texto legal basico. El Código deontológico de la Abogacía Española se diferencia por recoger una norma deontológica aprobada en 2019 y por su brevedad.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370115425"
+        "isbn-9791370116071"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7852ef8c1f24b0c",
+  "fuente_hash": "b1240a19a87b4947",
   "origen": "meta-web"
 }

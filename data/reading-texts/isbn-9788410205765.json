@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector infantil que busca Amistad historias: 45 (Cuentos de 5 minutos) de Nikos Yanopulosi, Igloo Books Ltd, Katherine J. Wright. Son 48 páginas en tapa dura pensadas para lecturas cortas de 5 minutos. No encaja con quien busque novela larga o ensayo para adultos.",
+      "texto": "Amistad historias: 45 (Cuentos de 5 minutos) reúne cuentos infantiles sobre la amistad, concebidos como lecturas breves de cinco minutos. Nikos Yanopulosi, Igloo Books Ltd y Katherine J. Wright firman esta obra, cuyo título la identifica con el número 45 de Cuentos de 5 minutos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura entre los formatos disponibles. Con 48 páginas, la edición en tapa dura de Estudio Didactico resiste el uso repetido y el préstamo entre hermanos. Es un volumen manejable para mesa baja y para regalo.",
+      "texto": "Las 48 páginas de Amistad historias: 45 (Cuentos de 5 minutos) se presentan en tapa dura. Estudio Didactico publica esta edición en castellano, dedicada a cuentos infantiles sobre la amistad y vinculada a la colección Cuentos de 5 minutos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "edicion",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bluey. Recopilatorio de cuentos - Más cuentos de 5 minutos: 6 cuentos en 1 solo libro (Cuentos infantiles), de Bluey, comparte con Amistad historias: 45 (Cuentos de 5 minutos) la estructura de relatos infantiles breves asociados a una duración de cinco minutos. El recopilatorio de Bluey reúne expresamente seis cuentos en un libro, mientras que la obra de Nikos Yanopulosi, Igloo Books Ltd y Katherine J. Wright se centra en historias de amistad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788448872069"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7fa8f4acac10d767",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

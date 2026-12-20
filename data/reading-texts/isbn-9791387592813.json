@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Roderick Beaton propone una nueva historia de Europa en 456 páginas, para quien lee historia general con calma. Quien busque una novela o un resumen breve de un solo país encontrará una escala mucho más amplia.",
+      "texto": "Roderick Beaton propone Europa: Una nueva historia, con Europa entera como objeto histórico. Quien busca una historia general de Europa, no de un país o un siglo, encuentra aquí ese alcance.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Europa: Una nueva historia: 116, de Roderick Beaton, consta de 456 páginas en tapa dura de Atico de los Libros y no figura en Kindle. Es un volumen para leer en casa, marcar capítulos y consultar el recorrido histórico con el ejemplar abierto; quien lea sobre todo en el móvil tendrá que asumir esa limitación de formato.",
+      "texto": "Atico de los Libros edita Europa: Una nueva historia: 116, de Roderick Beaton, en tapa dura con 456 páginas en castellano. El 116 del título y las 456 páginas definen un volumen histórico extenso, fechado el 25 de mayo de 2026. Entre los formatos recogidos solo está esa tapa dura de Atico de los Libros, sin Kindle ni audiolibro para Roderick Beaton.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asiria: Auge y caída del primer imperio del mundo: 114, de Eckart Frahm, se limita a Asiria como imperio concreto. Europa: Una nueva historia: 116 abarca Europa en conjunto y lo firma Roderick Beaton.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387592783"
       ]
     }
   ],

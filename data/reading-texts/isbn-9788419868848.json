@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigida a público juvenil interesado en fantasía y clásicos, esta propuesta de J.K. Rowling se sitúa en la serie Harry Potter y el Misterio del Príncipe (Harry Potter [edición ilustrada] 6): Edición de lujo totalmente ilustrada a color. El título la identifica como el n.º 6 dentro de esa línea ilustrada de Salamandra.",
+      "texto": "El título identifica Harry Potter y el Misterio del Príncipe como el n.º 6 de la edición ilustrada de Harry Potter. Esta obra de J.K. Rowling pertenece a la fantasía juvenil y se presenta como una entrega de la serie, no como una historia independiente.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se presenta como edición de lujo totalmente ilustrada a color en castellano bajo el sello Salamandra, con 432 páginas. Su fecha de publicación registrada es 2026-10-08 y se identifica con el ISBN 9788419868848.",
+      "texto": "Salamandra publica esta versión de Harry Potter y el Misterio del Príncipe como una edición de lujo totalmente ilustrada a color. Tiene 432 páginas, está encuadernada en tapa dura y su fecha de publicación editorial es 2026-10-08.",
       "evidencias": [
         "titulo",
         "editorial",
-        "idioma",
         "numero_paginas",
-        "fecha_publicacion",
-        "isbn13"
+        "edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición ilustrada a color de Salamandra solo figura en Tapa dura, con 432 páginas en castellano y fecha de publicación 2026-10-08. Corresponde al ISBN 9788419868848 y no incorpora variantes en Kindle ni en audiolibro.",
+      "texto": "Las 432 páginas de esta edición de Salamandra se presentan en tapa dura. El volumen corresponde a la versión de lujo ilustrada a color de Harry Potter y el Misterio del Príncipe, por lo que la encuadernación y el tratamiento gráfico forman parte de las características concretas de esta publicación.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "90be2c83ad1676d3",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

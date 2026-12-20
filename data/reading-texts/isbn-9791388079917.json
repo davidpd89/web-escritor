@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Ramón Rodrigálvarez firma Surcos malditos como novela histórica de 356 páginas. Quien prefiera historia documentada sin ficción o una lectura breve puede no encajar; quien busca pasado novelado tiene género y extensión claros.",
+      "texto": "Surcos malditos, de José Ramón Rodrigálvarez, pertenece a la novela histórica. Su título introduce una referencia a los surcos y a una condición maldita, mientras que su clasificación sitúa la narración en el ámbito de la ficción vinculada al pasado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Surcos malditos, de José Ramón Rodrigálvarez, alcanza 356 páginas de novela histórica y consta solo en tapa blanda de Exlibric. Ese tomo en papel encaja para leer en casa y guardar junto a otras novelas históricas; quien prefiera pantalla tendrá que asumir que no hay Kindle entre los formatos recogidos.",
+      "texto": "Surcos malditos tiene 356 páginas y encuadernación de tapa blanda. Exlibric publicó esta edición en castellano el 26 de febrero de 2026, con José Ramón Rodrigálvarez como autor de la novela histórica.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Tribunal De La Sangre, Ó, Los Secretos Del Rey: Novela Histórica... comparte con Surcos malditos su vinculación con la ficción histórica y el uso de un título que anuncia elementos inquietantes. Ramón Ortega y Frías sitúa su obra alrededor de un tribunal y los secretos de un rey, mientras que José Ramón Rodrigálvarez utiliza los surcos y una maldición como referencias principales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781021196316"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f5e36d8d6b257d2b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

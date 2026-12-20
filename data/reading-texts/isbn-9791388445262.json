@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rendirse o morir encaja con lectores habituales de ficción histórica que buscan una novela de recorrido amplio. Sus 446 páginas requieren mayor disponibilidad de tiempo que una narración breve, por lo que responde menos a quienes prefieren lecturas cortas.",
+      "texto": "Juan Miguel Villafruela Güemes plantea Rendirse o morir como novela histórica extensa, de 446 páginas. El título reduce el conflicto a dos salidas opuestas, rendirse o morir, sin nombrar a un protagonista ni a un lugar. Esa extensión lo sitúa entre las novelas históricas de lectura prolongada, no entre las entregas breves.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 446 páginas en castellano. La cubierta flexible permite prescindir de la rigidez de una encuadernación en tapa dura, aunque la extensión del volumen invita a distribuir la lectura en varias sesiones.",
+      "texto": "446 páginas en tapa blanda forman la edición de Rendirse o morir publicada por Exlibric en castellano. Juan Miguel Villafruela Güemes firma esta versión fechada el 2026-09-07. No figura Kindle ni audiolibro junto al ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dragut. Turgut Reis, de Antonio García Municio, centra su título en un nombre propio, mientras que Rendirse o morir lo centra en una decisión. Blanca de Davalillo, de Jesús María López-Davalillo, López de Torre, también nombra a su protagonista en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388445316",
+        "isbn-9791388445361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "112b45158b4c30c3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

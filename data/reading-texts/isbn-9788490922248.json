@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con la corona puesta, de María Alfonsa Nieto Rodríguez, se presenta como autoayuda dentro de Desarrollo personal en la edición de Trasantier. Encaja con quien busca autoayuda en castellano y no con quien busca novela, relato o ensayo académico.",
+      "texto": "Con la corona puesta responde a quienes buscan autoayuda firmada por María Alfonsa Nieto Rodríguez. Su propuesta de 278 páginas encaja con lectores interesados en el desarrollo personal de Trasantier publicada el 13 de noviembre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con la corona puesta está disponible en Tapa blanda y consta de 278 páginas en la edición de Trasantier. Ese formato en tapa blanda permite llevarlo, anotar y dejarlo a mano para consulta.",
+      "texto": "La edición impresa de Trasantier reúne 278 páginas en tapa blanda, con ISBN 9788490922248 y castellano como idioma de publicación. Su ficha de formatos disponibles registra exclusivamente Tapa blanda.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a «Abrazando cada desafío: Después de 690 noches sin dormir», de María del Carmen Zamora Z., Con la corona puesta comparte el enfoque de autoayuda de Trasantier. En cambio, el título de María del Carmen Zamora Z. ancla su relato en 690 noches sin dormir, mientras que este volumen se apoya en su edición de 278 páginas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789993929697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ce9d635f14ba4f1a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

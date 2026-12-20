@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan terror con fantasía y aventuras. El embrujo (Biblioteca Silvia Moreno-Garcia), de Silvia Moreno-García, suma 416 páginas, así que no es una lectura de una sola sentada para la mayoría. Quien evite el terror o prefiera una novela realista sin elementos fantásticos debería mirar otras opciones.",
+      "texto": "El embrujo se publica dentro de Biblioteca Silvia Moreno-Garcia, la colección que lleva el nombre de Silvia Moreno-García. Minotauro lo edita en castellano con 416 páginas, una extensión considerable para quien siga esa biblioteca y busque el título centrado en un embrujo.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace manejable un libro de 416 páginas para leer en casa y llevar en una bolsa. En Kindle se reduce el peso y se puede retomar en el móvil. El audiolibro cambia la experiencia a escucha, útil en desplazamientos o antes de dormir sin luz.",
+      "texto": "416 páginas en tapa blanda es la edición impresa de Minotauro para El embrujo (Biblioteca Silvia Moreno-Garcia). Constan además Kindle y audiolibro, así que Silvia Moreno-García queda disponible en papel, digital y audio con el mismo título.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El horror acecha, de Fran Moreno, comparte el campo semántico del horror que sugiere El embrujo. Difieren en autoría y en encuadre: Silvia Moreno-García va en Biblioteca Silvia Moreno-Garcia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399246902"
       ]
     }
   ],

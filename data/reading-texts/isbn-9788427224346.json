@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que lea humor en cómic y novela gráfica y prefiera avanzar con viñetas. El volumen de Suzanne Lang suma 88 páginas, una extensión asumible para leer por ratos y releer. Quien busque una historia larga en prosa o un texto sin dibujos encontrará otro tipo de lectura.",
+      "texto": "Gruñón - Gruñón recién exprimido (Serres), de Suzanne Lang, pertenece al ámbito del cómic infantil con humor y elementos relacionados con la autoayuda. El título mantiene a Gruñón como figura central y la colección Serres identifica esta edición.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor un libro infantil de 88 páginas que se abre, se comparte y se relee. Esa rigidez ayuda a mantener el tomo en buen estado en casa o en el aula. Para regalar a público infantil, el volumen se presenta como objeto más resistente que uno flexible.",
+      "texto": "Gruñón - Gruñón recién exprimido (Serres) se presenta en tapa dura, con 88 páginas en castellano. Molino publicó esta edición de Suzanne Lang en febrero de 2022. La encuadernación rígida corresponde al formato identificado para este volumen de la colección Serres.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Max Miau 1 - El superhéroe gatuno comparte con Gruñón - Gruñón recién exprimido (Serres) el protagonismo de personajes identificados por nombres expresivos dentro del cómic infantil. La obra de John Gallagher presenta a Max Miau como superhéroe, mientras que el título de Suzanne Lang gira alrededor de Gruñón y se vincula editorialmente con el humor y la autoayuda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427232488"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bf16b0ef8f62311b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

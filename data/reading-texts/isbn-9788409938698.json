@@ -1,29 +1,39 @@
 {
   "id": "isbn-9788409938698",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien reconoce que ya hace cosas con IA sin que nadie se lo haya pedido, con mánager que ve bloqueos en el equipo y con líderes que no saben por dónde empezar. No encaja con quien busca un recetario técnico de prompts, porque el texto prioriza mentalidades, personas y estructuras antes de repartir tareas.",
+      "texto": "Inés Hernández se dirige en el texto a quien ya usa IA en su equipo, al mánager que ve bloqueos y al líder que no sabe por dónde empezar. Su propuesta protoagéntica es entender el trabajo antes de delegarlo a la IA.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 124 páginas forman un cuaderno corto para tener a mano en reuniones y para subrayar estructuras de equipo. En Kindle, esas 124 páginas se consultan rápido en el móvil y permiten buscar términos como capas, mentalidades o protoagéntica.",
+      "texto": "124 páginas tiene el impreso en tapa blanda, y también hay Kindle. Esos dos formatos son los disponibles para Antes de que sean agentes: Un Modelo Operativo Para Los Humanos en la Era de la IA.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dirigir agentes de IA: Cómo delegar trabajo real, medir resultados y no perder el control pone el acento en delegar y medir. Antes de que sean agentes: Un Modelo Operativo Para Los Humanos en la Era de la IA insiste en lo previo: entender qué debe permanecer humano antes de repartir tareas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409965458"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "795b5f20d7e9229c",
+  "fuente_hash": "e4565774286d2421",
   "origen": "meta-web"
 }

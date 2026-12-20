@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Experticia encaja con lectores de narrativa contemporánea que prefieren el relato como forma literaria. Sus 98 páginas permiten abordar una obra de extensión reducida, frente a quienes buscan desarrollar una lectura prolongada de una novela extensa.",
+      "texto": "Relatos y narrativa contemporánea definen Experticia, obra de Irene Arrans en castellano. Con 98 páginas, encaja con quien prefiere lecturas breves y fragmentadas frente a una novela larga. Su extensión facilita terminarlo en pocas sesiones sin renunciar a una firma literaria actual.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "idioma",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de 98 páginas que se puede transportar con facilidad. Su extensión permite llevar el ejemplar en desplazamientos cotidianos sin el peso habitual de un volumen narrativo más largo.",
+      "texto": "Tapa blanda · Esdrujula Ediciones respalda la única variante registrada para Experticia, con 98 páginas y fecha de publicación del 2026-10-01. El ISBN 9791399232479 figura en castellano y carece de ediciones alternativas en tapa dura, digital o audio. Si se necesita lectura en pantalla o escucha, habrá que buscar fuera de este catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "titulo",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animal print, de Irene Cuevas, comparte la brevedad de un título sin subtítulo de serie, aunque sin el alcance de 98 páginas documentado para Experticia. Antología del microrrelato hispánico del siglo XXI en cuatro lenguas: 7 (Fractales), de Xaquín Núñez Sabarís, reúne voces múltiples y multilingües a diferencia de la firma única de Irene Arrans.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410352346",
+        "isbn-9788413204307"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "550a095a01c8e3df",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

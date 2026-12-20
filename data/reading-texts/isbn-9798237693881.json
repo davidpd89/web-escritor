@@ -1,27 +1,50 @@
 {
   "id": "isbn-9798237693881",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la astrología que buscan orientación mensual sobre sus relaciones, economía y proyectos personales. Su enfoque basado en horóscopos y rituales se aleja de lo que busca quien prefiere explicaciones científicas o asesoramiento financiero especializado.",
+      "texto": "Acuario concentra toda la guía de Alina a Rubi para 2027, con horóscopos mensuales sobre amor, trabajo, dinero y bienestar. También incluye rituales de prosperidad, protección, amor y renovación para acompañar decisiones del año.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Horóscopos mensuales y rituales de prosperidad, protección, amor y renovación estructuran el año. Las tendencias astrológicas se combinan con consejos prácticos para reflexionar sobre decisiones e intenciones.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 392 páginas de contenido astrológico para consultar a lo largo del año. El formato físico permite señalar las previsiones mensuales, subrayar los consejos y localizar los rituales que se quieran repetir.",
+      "texto": "Acuario 2027: Tu Guía de Horóscopos y Rituales, de Alina a Rubi, ocupa 392 páginas en Ediciones Rubi porque ordena horóscopos mensuales y rituales de prosperidad, protección, amor y renovación. Consta solo en tapa blanda en castellano, sin Kindle para consultar cada mes en digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El acompañamiento espiritual: La gracia puede más: 269 (Nueva Alianza) repensa el acompañamiento espiritual desde otro marco. Acuario 2027: Tu Guía de Horóscopos y Rituales, en cambio, ordena el año por horóscopos mensuales y rituales para Acuario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788430123155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72a34b066912388b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "12c982f4107d2f58",
+  "origen": "meta-web"
 }

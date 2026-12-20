@@ -1,28 +1,44 @@
 {
   "id": "isbn-9781955761437",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca religión y espiritualidad en un libro de 234 páginas de Winfield Bevins. El título, Marcas de un Movimiento, orienta hacia una reflexión sobre un movimiento religioso más que hacia una novela. Quien prefiera ficción o temas ajenos a la vida religiosa encontrará menos afinidad.",
+      "texto": "Winfield Bevins titula su libro Marcas de un Movimiento y lo publica The Wesley Heritage Foundation, Inc. Quien sigue la tradición vinculada a Wesley encuentra aquí un movimiento descrito por sus marcas, no una guía devocional genérica.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, cómoda para llevar sus 234 páginas a un grupo de lectura y anotar al margen. Su peso contenido facilita transportarla junto a una libreta o a otros materiales de estudio. Para uso frecuente habrá que cuidarla más que una encuadernación rígida, especialmente en las esquinas.",
+      "texto": "The Wesley Heritage Foundation, Inc edita Marcas de un Movimiento, de Winfield Bevins, en tapa blanda y en castellano. Tiene 234 páginas y fecha editorial de 2024-06-01, con ese sello, The Wesley Heritage Foundation, Inc, como editor. Kindle y audiolibro quedan fuera de los formatos disponibles, así que solo cabe el volumen impreso.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "\"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley se presenta como guía de estudio de las Obras de Wesley. Marcas de un Movimiento, de Winfield Bevins, plantea en cambio las marcas de un movimiento, con un enfoque menos atado a un texto de estudio concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781955761604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "110e85a1d0bf09df",
+  "fuente_hash": "7702337bc63d7d11",
   "origen": "meta-web"
 }

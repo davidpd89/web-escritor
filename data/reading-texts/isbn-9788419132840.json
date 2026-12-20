@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de Juan Villa de 352 páginas. Quien prefiera lecturas muy breves o géneros como el terror encontrará aquí una extensión y un planteamiento distintos.",
+      "texto": "Doñana ocupa un lugar central en la identidad de La novela de Doñana (Fuera de colección), de Juan Villa. La obra se presenta como narrativa contemporánea y pertenece al catálogo de Fundación José Manuel Lara. Su extensión de 352 páginas corresponde a una novela de mayor recorrido que los títulos breves de narrativa.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La novela de Doñana (Fuera de colección) se transporta con facilidad pese a sus 352 páginas. En Kindle se lleva en el móvil o en lector electrónico y permite leer sin cargar el volumen impreso.",
+      "texto": "La novela de Doñana (Fuera de colección), de Juan Villa, se publica en tapa blanda y también figura en Kindle. Fundación José Manuel Lara edita el volumen impreso con 352 páginas en castellano. Esta edición pertenece a Fuera de colección y está identificada con el ISBN 9788419132840.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La gente (Fuera de colección), de Felipe Benítez Reyes, comparte con La novela de Doñana (Fuera de colección) su identificación editorial como Fuera de colección. La diferencia más visible está en el foco anunciado por cada título: Juan Villa sitúa Doñana en primer plano, mientras que Felipe Benítez Reyes remite a un conjunto humano mediante La gente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419132710"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f805a9b7faf48c41",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

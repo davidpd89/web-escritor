@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que buscan una novela romántica ambientada en un contexto contemporáneo. Responde a gustos distintos de quienes prefieren romances históricos o historias amorosas desarrolladas dentro de universos fantásticos.",
+      "texto": "Ale Rubio presenta Si decido arriesgarme (Romántica Contemporánea) como romance contemporáneo, con una decisión de arriesgarse en el título. Sus 360 páginas dan espacio a una relación desarrollada en clave actual.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 360 páginas y ofrece un volumen físico para conservar en la biblioteca personal o regalar. Kindle permite continuar la lectura desde el móvil o un lector electrónico sin transportar el ejemplar y adaptar el tamaño de letra.",
+      "texto": "Esencia edita Si decido arriesgarme (Romántica Contemporánea) en tapa blanda con 360 páginas y también en Kindle. No hay audiolibro entre los formatos disponibles de Ale Rubio en esta ficha.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contigo ni en el ascensor (Romántica Contemporánea), de Nyxia S., comparte colección y tono de romance actual, pero sitúa el conflicto en un ascensor. Dime que me quede (Romántica Contemporánea), de Donna Kenci, formula en cambio una petición de permanencia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408322016",
+        "isbn-9788408318262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "078c219d79a171d5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

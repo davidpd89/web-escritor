@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "German, abuelo y farolillo: 0 (El gato leon) de Lunares Talí encaja con lectores que buscan una lectura muy breve, de 36 páginas, con figura de abuelo y un farolillo como eje. No encaja tanto si espera una novela extensa o una historia de instituto, porque su formato y extensión apuntan a álbum corto.",
+      "texto": "German, su abuelo y un farolillo son los elementos que nombra Lunares Talí en German, abuelo y farolillo: 0 (El gato leon). Está clasificado como Infantil y juvenil y tiene 36 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura. German, abuelo y farolillo: 0 (El gato leon) ofrece sus 36 páginas en cartoné de Editorial Rimpompante, más resistente al uso infantil y al regalo. Al ser tapa dura, no hay versión Kindle ni bolsillo para llevar en el móvil.",
+      "texto": "German, abuelo y farolillo: 0 (El gato leon), de Lunares Talí, se edita en tapa dura de Editorial Rimpompante con 36 páginas y fecha 2026-12-10. El único formato disponible es ese álbum breve en castellano, sin tapa blanda recogida.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Candy: 0 (El gato León) comparte la referencia a El gato León, pero centra el título en Candy. German, abuelo y farolillo: 0 (El gato leon) reúne a German, un abuelo y un farolillo, mientras El amigo más fiel pone el acento en la fidelidad de un amigo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388150227",
+        "isbn-9791388150364"
       ]
     }
   ],

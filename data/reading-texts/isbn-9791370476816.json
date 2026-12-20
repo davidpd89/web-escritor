@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791370476816",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para lectores de Derecho interesados en las cuestiones jurídicas de la reproducción póstuma analizadas por Marc-Abraham Puig Hernández. No encaja con quien busca una novela o un texto ajeno al análisis legal.",
+      "texto": "Marc-Abraham Puig Hernández plantea Incertidumbres sobre la reproducción póstuma como problema jurídico concreto en 186 páginas. Quien sigue debates legales sobre reproducción después de la muerte, y no derecho de familia en general, tiene aquí ese foco preciso. Lo publica Editorial Dykinson en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 186 páginas en Tapa blanda y edición de Editorial Dykinson, Incertidumbres sobre la reproducción póstuma ofrece una extensión contenida. Facilita la lectura seguida y el transporte diario en mochila o maletín.",
+      "texto": "186 páginas en tapa blanda de Editorial Dykinson componen la edición en castellano. No hay otro formato disponible para Incertidumbres sobre la reproducción póstuma.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafíos jurídicos en el sector agrario, de Lourdes Moreno Liso, comparte editorial y terreno jurídico, pero cambia la reproducción póstuma por el sector agrario. De pacientes a ciudadanos. Cuestiones actuales sobre el derecho a la salud, de Antonio Fayos Gardó, se centra en el derecho a la salud.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370477240",
+        "isbn-9791370476199"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "342c829356f12ef7",
-  "origen": "gemini-web"
+  "fuente_hash": "f70d43a94c749e39",
+  "origen": "meta-web"
 }

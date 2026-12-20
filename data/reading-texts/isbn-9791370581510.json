@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Cómic y novela gráfica que siguen a Brian K. Vaughan, Eduardo Risso y la cabecera Marvel must have. lobezno: logan. No encaja con quien evita el cómic en tapa dura o no quiere Aventuras centradas en Lobezno.",
+      "texto": "Quien busque a Lobezno fuera de una saga larga encuentra aquí Logan 1-3 completo, con Brian K. Vaughan y Eduardo Risso acreditados. El regreso a Hiroshima tras recuperar recuerdos perdidos orienta la lectura hacia su pasado, más que hacia una misión nueva del presente.",
       "evidencias": [
-        "categorias",
         "autores",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Hiroshima funciona como escenario y como memoria: fue uno de los primeros campos de batalla de Lobezno. Al volver con los recuerdos recuperados, lucha contra sus peores fantasmas en los tres números reunidos, Logan 1-3. Esa estructura breve concentra pasado y enfrentamiento en un solo arco.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, con 104 páginas en la edición de Panini Marvel. Ese acabado protege el lomo en estantería y resiste la relectura del tomo corto.",
+      "texto": "104 páginas en tapa dura componen el tomo Marvel must have. Lobezno: logan de Panini Marvel, fechado el 2026-12-10. No constan Kindle ni audiolibro; el impreso recoge íntegro Logan 1-3 de Brian K. Vaughan y Eduardo Risso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Los leones de Bagdad (DC Pocket), de Brian K. Vaughan: Los leones de Bagdad (DC Pocket), de Brian K. comparte autoría y formato de cómic y novela gráfica. Se diferencia porque cambia Lobezno por leones en un conflicto real y mantiene la edición en tapa dura de 104 páginas",
+      "texto": "Y, el último hombre: Libro uno (de 5) (3a edición) (Y, el último hombre (edición cartoné) O.C.) también lleva la firma de Brian K. Vaughan. Difiere en planteamiento seriado, mientras Lobezno concentra su regreso a Hiroshima en Logan 1-3.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410134317"
+        "isbn-9788417960384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a18974abbef236d0",
+  "fuente_hash": "afd8389cc1dbdd2f",
   "origen": "meta-web"
 }

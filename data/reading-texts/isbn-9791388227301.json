@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes prefieren lecturas breves de ciencia ficción encajan con Cumulus, un volumen de 80 páginas editado por Platero CoolBooks. No resulta adecuado para quien espere sagas extensas ni tratados técnicos. La autoría corresponde a Gustavo Liñán Cembrano.",
+      "texto": "Cumulus, de Gustavo Liñán Cembrano, se presenta entre misterio y ciencia ficción. Son 80 páginas, una extensión corta para ese cruce de géneros.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "autores"
+        "autores",
+        "sinopsis_editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato recogido para Cumulus, de Gustavo Liñán Cembrano. Sus 80 páginas permiten completarlo en una o dos sesiones y transportarlo sin apenas volumen. Queda descartada la opción de lectura en audiolibro o e-reader dentro de este catálogo.",
+      "texto": "Platero CoolBooks edita Cumulus en tapa blanda y en castellano. Gustavo Liñán Cembrano ocupa 80 páginas en ese volumen. Tapa blanda es el formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "titulo",
+        "formatos_disponibles",
+        "idioma",
         "autores",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Disolución (Ciencia Ficción) comparte la ciencia ficción señalada en su propio título, mientras Cumulus añade misterio. Blackout Europa sitúa su amenaza en Europa, un marco geográfico que Cumulus no nombra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409741489",
+        "isbn-9788445021941"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1162e1f96dc03633",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

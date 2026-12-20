@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de álbum ilustrado que buscan castillos y dragones en 32 páginas. El castillo del dragón, de David MacPhail, no encaja con quien quiere novela juvenil larga o texto sin apoyo visual.",
+      "texto": "David MacPhail firma El castillo del dragón, una entrega breve de 32 páginas publicada por Ediciones SM el 2026-10-15. Su extensión y temática fantástica lo sitúan en lectura infantil en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 32 páginas que resisten el uso repetido en casa o biblioteca. Ese cartoné aguanta mejor el pase de páginas que una rústica para este tipo de álbum.",
+      "texto": "Tapa dura es la única encuadernación disponible para El castillo del dragón, en una edición de Ediciones SM con ISBN 9788410552616. Sus 32 páginas en castellano se presentan bajo la referencia Tapa dura · Ediciones SM y fecha de publicación 2026-10-15, sin alternativa digital ni en rústica.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "isbn13",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El dragón comelotodo (Gira la rueda), de Anna MILBOURNE: El dragón comelotodo (Gira la rueda), de Anna MILBOURNE. comparte dragones y formato breve, pero incorpora mecanismo interactivo de rueda. Amanda Black - Escape Book: El castillo del Vizconde: ¡Un libro lleno de enigmas y acertijos para resolver! (Juan Gómez-Jurado y Bárbara Montes): Amanda Black - Escape Book: El castillo del Vizconde: ¡Un libro lleno de enigmas y acertijos para resolver! usa castillo como escenario, aunque se plantea como libro de enigmas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410269064",
+        "isbn-9781806070374"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8dcfd3210019be2a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

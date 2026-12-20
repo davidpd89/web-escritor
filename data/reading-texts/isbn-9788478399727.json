@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías, memorias e historia interesados en estampas de la guerra civil española. Sus 196 páginas apuntan a testimonio y memoria, no a una novela de época inventada. No encaja con quien busque ficción histórica ligera o lectura infantil sobre el periodo.",
+      "texto": "Estampas de la guerra civil española articula el testimonio de Tere Medina en torno a ese conflicto del siglo XX. Interesa a quienes leen memoria histórica en formato fragmentario más que un tratado cronológico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el único formato y hace manejables sus 196 páginas para leer, subrayar y llevar fuera de casa. Conviene si se quiere testimonio en papel sin un tomo pesado. No hay Kindle para leer en móvil.",
+      "texto": "Ediciones Torremozas reúne Sobre mis escombros: Estampas de la guerra civil española en una edición de 196 páginas en tapa blanda. La ficha en castellano corresponde al 2026-11-02 con ISBN 9788478399727.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La historia de Paco: Un niño de la Guerra Civil, de Mari Carmen Rejas-Martín, el relato de Tere Medina se presenta como estampas de memoria vinculadas al conflicto. Con Leverkus 2: Un cónsul inglés en la España de Franco durante la II Guerra Mundial (1939-1945), de William Leverkus, difiere al centrarse en la experiencia interior y no en la crónica diplomática.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388411366",
+        "isbn-9791399102345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e83443bc2118e9c",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

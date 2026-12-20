@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791259578907",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a los enigmas detectivescos que disfrutan examinando indicios e identificando culpables. Su propuesta participativa se diferencia de la lectura convencional de una novela policíaca, en la que la investigación avanza principalmente a través de los personajes.",
+      "texto": "Resolver casos inspirados en el universo de Agatha Christie define el trabajo de Sarah Dvojack en Agatha Christie. ¿Quién lo hizo? Resuelve los casos más famosos de la Reina del Crimen (FICCIÓN). Propone rastrear pistas y sospechosos en escenarios como el Nilo o el Orient Express en un recorrido de 64 páginas.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura presenta 64 páginas de entretenimiento detectivesco. La cubierta rígida protege el volumen durante las consultas repetidas que pueden requerir la observación de pistas y la resolución de los casos.",
+      "texto": "Encuadernada en tapa dura por Magazzini Salani aparece Agatha Christie. ¿Quién lo hizo? Resuelve los casos más famosos de la Reina del Crimen (FICCIÓN) desde el 2026-11-02. Suma 64 páginas en castellano con el ISBN 9791259578907.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 80 crímenes imposibles de resolver (FUERA DE ESCENA), de Gareth Moore y Laura Jayne Ayres, coincide en el juego detectivesco pero ancla sus escenas en referentes concretos de Agatha Christie. A diferencia de Crucicrímenes: Observa la escena del crimen. Completa el crucigrama. Resuelve el caso (Libro interactivo), de Javier Asensi, no apoya la resolución en crucigramas sino en el examen de pistas y sospechosos.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388015816",
+        "isbn-9791388220586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a12e07c3a10811c3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4f52acf625805f4d",
+  "origen": "gemini-web"
 }

@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en los relatos, la narrativa contemporánea y la incorporación de elementos fantásticos a la ficción. Su forma narrativa encaja menos con quienes buscan exclusivamente novelas extensas de argumento unitario.",
+      "texto": "Manuel Vilas aparece aquí con Zeta: 392 (Voces / Literatura), clasificado en Fantasía y Relatos. Las 376 páginas y la colección Voces / Literatura lo sitúan en la narrativa breve, no en la poesía de Una sola vida. Quien siga a Manuel Vilas por sus relatos tiene en Zeta un volumen amplio de piezas cortas.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 376 páginas de narrativa en un volumen de encuadernación flexible. El formato permite repartir la lectura en distintas sesiones, marcar pasajes y regresar a relatos concretos sin necesidad de releer el conjunto.",
+      "texto": "376 páginas en tapa blanda forman Zeta: 392 (Voces / Literatura), de Manuel Vilas, en Páginas de Espuma. La fecha indicada es 2026-09-09 y la edición está en castellano. El número 392 del título y las 376 páginas ayudan a no confundirlo con otros volúmenes de Voces / Literatura.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos completos: 395 (Voces / Literatura), de Hermanos Grimm, comparte colección y la forma de cuentos. Una sola vida: El nuevo libro de poesía del aclamado autor de «Ordesa», de Manuel Vilas, es poesía del mismo autor, no relatos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426407634",
+        "isbn-9788491043799",
+        "isbn-9788483933886"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1ab819da41d3b35b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

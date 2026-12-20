@@ -4,18 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía con romance en una novela extensa de 480 páginas. No encaja con quien prefiera una historia realista breve o sin componente romántico.",
+      "texto": "I. V. Marie firma Finales decadentes, novela de fantasía publicada por Umbriel. Sus 480 páginas marcan una lectura larga dentro de ese género, con los finales decadentes como reclamo del título.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ayuda a conservar un volumen de 480 páginas pensado para releer o regalar. No consta formato digital entre los disponibles, así que la lectura queda en el ejemplar físico.",
+      "texto": "Umbriel edita Finales decadentes en tapa dura, con 480 páginas. No figura en tapa blanda, Kindle ni audiolibro entre los formatos de I. V. Marie.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El trono de las pesadillas, de Kerri Maniscalco, comparte el imaginario de tronos y pesadillas propio de la fantasía oscura. Finales decadentes, de I. V. Marie, se presenta en 480 páginas en tapa dura de Umbriel.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387749255"
       ]
     }
   ],

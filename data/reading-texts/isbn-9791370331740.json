@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juego de espejos con el otro. se orienta a lectores adultos interesados en el ensayo y las cuestiones relacionadas con el poder y la política. Sus 156 páginas ofrecen una extensión contenida dentro de la no ficción. No responde a la búsqueda de una novela de intriga política ni de una obra narrativa centrada en personajes.",
+      "texto": "Juego de espejos con el otro. plantea un ensayo sobre el otro, firmado por Francisco Majuelos Martinez. Poder y política y ensayo son sus etiquetas en el catálogo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Juego de espejos con el otro. está disponible en tapa blanda, con 156 páginas en castellano. Es una edición física de Editorial Comares que permite consultar el texto y volver a pasajes concretos sin depender de un dispositivo electrónico. Su extensión facilita una lectura repartida en sesiones relativamente cortas.",
+      "texto": "Editorial Comares publica Juego de espejos con el otro., de Francisco Majuelos Martinez, en tapa blanda con 156 páginas. Comares figura en la edición en castellano, fechada el 1 de diciembre de 2026. No consta Kindle ni tapa dura entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "edicion",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Biopoder: 8 (Breves) comparte el terreno del poder con Juego de espejos con el otro. Fernando Oliván López lo nombra biopoder; Francisco Majuelos Martinez lo formula como juego de espejos con el otro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399279214"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5c6e3fb9b19a534a",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

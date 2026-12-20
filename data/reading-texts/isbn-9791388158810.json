@@ -1,43 +1,51 @@
 {
   "id": "isbn-9791388158810",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las figuras vinculadas al mundo artístico, particularmente en Sindo Garay. Sus 100 páginas ofrecen una lectura de extensión reducida para quienes prefieren acercarse a una personalidad concreta antes que abordar panoramas artísticos generales.",
+      "texto": "Sindo Garay es la figura que Mónica García Martínez coloca en el título y como eje del volumen. La editorial lo incluye en arte y diseño, en una edición en castellano de 100 páginas. Es una lectura centrada en un nombre propio, igual que otros títulos suyos dedicados a una persona.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 100 páginas en castellano, una extensión manejable para llevar el libro durante los desplazamientos. También permite completar la lectura en pocas sesiones sin reservar el tiempo que exige un volumen artístico más extenso.",
+      "texto": "Sindo Garay, de Mónica García Martínez, se edita en tapa blanda en Ceiba World Music, en castellano. El volumen tiene 100 páginas de arte y diseño y fecha editorial de 6 de diciembre de 2026. No hay Kindle ni audiolibro, así que la figura de Sindo Garay se sigue solo en esa edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "categorias",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carlos Gardel - la voz del tango y Manuel corona comparten con Sindo Garay la autoría de Mónica García Martínez. Los tres títulos centran la atención en personalidades diferentes, por lo que la elección depende de la figura cultural que interese conocer.",
+      "texto": "Manuel corona, de Mónica García Martínez, comparte autora, editorial Ceiba World Music y el patrón de título con nombre propio. Sindo Garay cambia la persona central y mantiene las 100 páginas en tapa blanda. La elección entre ambos depende de la figura que se quiera seguir, Manuel corona o Sindo Garay.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "autores",
+        "editorial",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9791388158872",
         "isbn-9791388158759"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c84691642ab6fb9d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3319b5d0e9d4dc7c",
+  "origen": "meta-web"
 }

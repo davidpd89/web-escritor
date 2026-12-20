@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Romance y fantasía ocupan 536 páginas de Beatrice Greemwood, una extensión para quien lee novelas largas. Quien evite las historias amorosas dentro de mundos fantásticos no encajará con esa combinación.",
+      "texto": "Pedimos sangre, no perdón, de Beatrice Greemwood, combina fantasía y romance dentro de la romantasy. El título presenta una oposición entre la sangre y el perdón, lo que introduce un motivo de confrontación en su identidad narrativa. Su clasificación sitúa la obra en el cruce entre elementos fantásticos y relaciones sentimentales.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kindle evita cargar con las 536 páginas y permite seguir en el móvil o en un lector. La tapa dura, en cambio, sirve mejor para conservarlo en la estantería o regalarlo.",
+      "texto": "Editorial Planeta ofrece Pedimos sangre, no perdón en tapa dura y Kindle. La edición impresa de Beatrice Greemwood tiene 536 páginas, está publicada en castellano y lleva el ISBN 9788408321675. La alternativa Kindle corresponde al formato electrónico de esta novela.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La serpiente y las alas de la noche (Edición Deluxe): 1, de Carissa Broadbent, permite comparar dos propuestas de fantasía vinculadas a imágenes de amenaza. Pedimos sangre, no perdón, de Beatrice Greemwood, anuncia una confrontación entre sangre y perdón, mientras que el título de Carissa Broadbent destaca una serpiente y unas alas asociadas a la noche. La obra de Beatrice Greemwood combina expresamente fantasía y romance.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408292487"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3c8ae97eddb3ee19",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

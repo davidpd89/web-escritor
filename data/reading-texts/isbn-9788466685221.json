@@ -1,36 +1,38 @@
 {
   "id": "isbn-9788466685221",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ernesto Ekaizer titula El rey al desnudo: El fraude (No ficción) un volumen de política y actualidad de 480 páginas. Quien busque novela o una biografía amable encontrará no ficción centrada en un fraude y en la figura del rey.",
+      "texto": "El fraude y el rey dan título a El rey al desnudo: El fraude (No ficción), de Ernesto Ekaizer, clasificado en política y actualidad. Son 480 páginas de no ficción fechadas el 2026-02-27 en Ediciones B.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El rey al desnudo: El fraude (No ficción), de Ernesto Ekaizer, suma 480 páginas de política y actualidad en tapa blanda de Ediciones B. En papel se siguen nombres y hechos con notas al margen; no figura Kindle para buscar un pasaje concreto en pantalla.",
+      "texto": "480 páginas en tapa blanda o Kindle son las dos vías de Ediciones B para El rey al desnudo: El fraude (No ficción), de Ernesto Ekaizer. La edición impresa fechada el 2026-02-27 marca la extensión de referencia frente al Kindle.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estado de golpe. Una historia de guerra sucia: 210 (Investigación) comparte autor, Ernesto Ekaizer, y terreno de investigación política. El rey al desnudo: El fraude (No ficción) apunta al rey y a un fraude, frente a la guerra sucia del otro título.",
+      "texto": "Estado de golpe. Una historia de guerra sucia: 210 (Investigación), de Ernesto Ekaizer, comparte autor e investigación política. El rey al desnudo: El fraude (No ficción) apunta al rey y al fraude; Estado de golpe. Una historia de guerra sucia: 210 (Investigación) apunta a la guerra sucia.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399081862"
@@ -39,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "647783e8dcdfd200",
+  "fuente_hash": "4e3ff5b3f9540199",
   "origen": "meta-web"
 }

@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con quien busca romance y un clásico de Charlotte Brontë en una edición de 632 páginas. no encaja con quien quiere una novela contemporánea breve o una lectura de pocas sesiones.",
+      "texto": "Charlotte Brontë pone a Jane Eyre como nombre y centro de la novela que Alfaguara publicó el 2024-02-15 en 632 páginas. Quien busca seguir a esa protagonista en una edición extensa en castellano encuentra aquí esa lectura.",
       "evidencias": [
-        "categorias",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "está en tapa dura y en Kindle, con 632 páginas de Jane Eyre, de Charlotte Brontë. la tapa dura conviene para conservarlo, prestarlo o regalarlo sin que el lomo sufra tanto. el Kindle evita cargar ese grosor y permite retomar la lectura en el móvil en ratos sueltos.",
+      "texto": "Jane Eyre se puede elegir en tapa dura de Alfaguara, con 632 páginas, o en Kindle. La edición impresa en castellano lleva fecha del 2024-02-15 y no incluye audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El profesor (Clásicos románticos), de Charlotte Brontë, comparte autora y colección de clásicos románticos en su título. Cumbres borrascosas (CLASICOS), de Emily Brontë, cambia de autora dentro de las hermanas Brontë, mientras Jane Eyre lleva el nombre de su protagonista.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370310493",
+        "isbn-9791399083491",
+        "isbn-9791399060812"
       ]
     }
   ],

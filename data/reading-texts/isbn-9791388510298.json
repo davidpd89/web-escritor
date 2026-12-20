@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791388510298",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de derecho, profesionales jurídicos y lectores interesados en las garantías procesales. Su materia específica queda alejada de los intereses de quien busca una introducción general al funcionamiento de la justicia.",
+      "texto": "Juristas y estudiantes de procesal encontrarán en El principio de legalidad procesal como garantía de seguridad jurídica. un estudio firmado por Fernando Gascón Inchausti. La obra se centra en el vínculo entre legalidad procesal y seguridad jurídica dentro del ámbito jurídico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 146 páginas en castellano. El ejemplar permite realizar consultas sobre la materia, incorporar anotaciones personales y marcar los pasajes utilizados durante el estudio.",
+      "texto": "Atelier Libros publica esta edición en tapa blanda con 146 páginas en castellano. El catálogo reúne la referencia bajo la mención Tapa blanda · Atelier Libros S.a., con fecha del 25 de octubre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Derecho Procesal Constitucional, de Ruben Hernandez Valle, el volumen de Fernando Gascón Inchausti acota el foco en la legalidad procesal y la seguridad jurídica. Con Hacia una más correcta delimitación de los procedimientos tributarios: mejoras técnicas para una mayor seguridad jurídica comparte el interés por la seguridad jurídica, aunque aquel se desplaza hacia los procedimientos tributarios.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798905044243",
+        "isbn-9791370477219"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d98a6460f8d46bfb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "77926ce37867efed",
+  "origen": "gemini-web"
 }

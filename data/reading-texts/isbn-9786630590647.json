@@ -1,27 +1,44 @@
 {
   "id": "isbn-9786630590647",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales interesados en relacionar la actividad física y recreativa con el desempeño en el trabajo. Su enfoque laboral lo aleja de las lecturas destinadas exclusivamente al entretenimiento o al entrenamiento deportivo.",
+      "texto": "El vínculo entre actividad físico-recreativa y rendimiento laboral centra este manual de Abisai M Ortega, Dalia C Morales y Ghilda M R Limón. Con 56 páginas, plantea el enfoque práctico de un texto formativo breve.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 56 páginas y resulta manejable para consultas breves durante la jornada laboral. Su extensión permite transportarla con facilidad y realizar anotaciones directamente sobre el papel.",
+      "texto": "Tapa blanda es la única presentación registrada para La actividad físico-recreativa: Un recurso para mejorar el rendimiento laboral en este catálogo. Editorial Academica Espanola publica esta edición de 56 páginas en español con ISBN 9786630590647.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Mejora del rendimiento deportivo I. Sueño, calzado, vestido, cuidado de la piel y sexualidad (Monografías de medicina deportiva), de Guillermo Barrallo Villar, este título lleva el rendimiento al entorno laboral. Con Desafíos para el gestor deportivo: dirección y estructura de la actividad física y el deporte, de Arturo Díaz Suárez coincide en el interés por la actividad física, pero aquí el foco está en el recurso recreativo dentro del trabajo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387710606",
+        "isbn-9788433009340"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b78f827a293c19b2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3f806102aeb9b4c9",
+  "origen": "gemini-web"
 }

@@ -1,26 +1,43 @@
 {
   "id": "isbn-9791388078620",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a abogados, asesores y responsables de equipos interesados en las consecuencias laborales de la inteligencia artificial. Su atención a la normativa y las decisiones empresariales lo diferencia de las lecturas centradas en la programación o el desarrollo tecnológico.",
+      "texto": "Estela Martín Estebaranz se dirige en su análisis a abogados, asesores y responsables de equipos. Trata el impacto de la IA en empleo, relaciones laborales y RRHH, con aspectos normativos y políticas corporativas.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 300 páginas en tapa blanda conforman un volumen de consulta profesional. El soporte físico permite realizar anotaciones y recuperar cuestiones relacionadas con la normativa laboral o las políticas empresariales durante el trabajo.",
+      "texto": "Estela Martín Estebaranz publica con La LEY 300 páginas en tapa blanda sobre relaciones laborales y RRHH. La edición en castellano lleva ISBN 9791388078620 y fecha 2026-12-28. No figura otra encuadernación para Cómo la IA está transformando las relaciones laborales y los RRHH.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "titulo",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lecciones de materias jurídicas en el ámbito de la auditoría comparte materias jurídicas, pero aplicadas a auditoría y no a RRHH. La función del secretario en el gobierno corporativo y familiar: 8 (Derecho, empresa familiar y deporte) se acerca al gobierno corporativo, sin el impacto de la IA en el empleo.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788446058335",
+        "isbn-9788418433917"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97e10eddfc0b66d6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d729e28458dadb64",
+  "origen": "meta-web"
 }

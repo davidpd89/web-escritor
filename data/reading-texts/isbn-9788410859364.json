@@ -1,27 +1,41 @@
 {
   "id": "isbn-9788410859364",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja o estudia el proceso judicial y quiere conocer el juicio (Post)verbal a través de la monografía de Antonio Jose Velez Toro. No encaja con quien busca un manual general de derecho o una introducción para lectores sin formación jurídica.",
+      "texto": "Antonio Jose Velez Toro centra El juicio (Post)verbal (Monografías) en ese procedimiento concreto. Su inclusión en Monografías marca una lectura jurídica especializada, no un manual general de proceso.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato adecuado para llevarlo a la biblioteca o al despacho y consultarlo junto a otros textos procesales. Sus 250 páginas lo hacen manejable para una lectura de estudio sin ser un código extenso.",
+      "texto": "Antonio Jose Velez Toro publica El juicio (Post)verbal (Monografías) en un tomo de Aranzadi de 250 páginas en tapa blanda. Esa edición en castellano es el único formato disponible, sin alternativa digital ni en audio.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tutela declarativa ordinaria: Proceso ordinario y Juicio verbal (Tratado de Jurisdicción Civil) abarca proceso ordinario y juicio verbal. El juicio (Post)verbal (Monografías) reduce el foco al juicio verbal con el matiz (Post) de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410856639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4f18af159b4a6a9",
+  "fuente_hash": "2150e62e9bf51f68",
   "origen": "meta-web"
 }

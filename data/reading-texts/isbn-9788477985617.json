@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788477985617",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Ruiz Soriano. Un pintor pleno del Barroco: 132 (Arte Hispalense) encaja con lectores interesados en la pintura barroca y en el estudio de artistas concretos. Su enfoque resulta menos adecuado para quienes buscan una introducción general a diferentes movimientos artísticos o aprender técnicas de pintura.",
+      "texto": "Juan Ruiz Soriano, presentado como pintor pleno del Barroco, es el centro del volumen de Álvaro Cabezas García y Jesús Porres Benavides. Quien siga la pintura barroca a través de monografías de artista encuentra aquí ese enfoque en un solo nombre.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "132 (Arte Hispalense) sitúa el estudio dentro de una serie numerada dedicada a ese ámbito. El planteamiento parte de Juan Ruiz Soriano y de su condición de pintor pleno del Barroco, según el propio título.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen de 164 páginas se presenta en tapa blanda, un formato práctico para alternar la lectura en casa con las consultas fuera de ella. El ejemplar físico permite subrayar pasajes y añadir anotaciones durante el estudio de la pintura barroca.",
+      "texto": "164 páginas componen el estudio en tapa blanda sobre Juan Ruiz Soriano, pintor pleno del Barroco. Álvaro Cabezas García y Jesús Porres Benavides lo firman dentro de 132 (Arte Hispalense). No consta Kindle ni audiolibro para esta monografía.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El escultor Alfonso Martínez (1612-1668): 131 (Arte Hispalense) es el título inmediatamente anterior en la misma serie y trata a un escultor. Este volumen pasa de la escultura a la pintura con Juan Ruiz Soriano y ocupa el número 132.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788477985525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8612a25f8be13ba8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "653f9144e41439db",
+  "origen": "meta-web"
 }

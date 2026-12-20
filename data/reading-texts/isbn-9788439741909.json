@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Ignacio Carnero firma una novela histórica de 272 páginas para quien prefiere ficción ambientada en el pasado. Quien busque narrativa contemporánea o un ensayo de historia tendrá aquí otro tipo de lectura.",
+      "texto": "Los fabuladores, de José Ignacio Carnero, se presenta como una novela vinculada a la ficción histórica y las aventuras. Su clasificación sitúa la lectura en el cruce entre narración y pasado histórico, con una orientación distinta de la historia académica. Random House publica esta obra en castellano.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el formato disponible para sus 272 páginas, manejable para leer de seguido o llevar en una bolsa. Al no figurar Kindle, la lectura queda ligada al ejemplar en papel.",
+      "texto": "Random House ofrece Los fabuladores en tapa blanda y Kindle. La edición impresa de la novela de José Ignacio Carnero tiene 272 páginas, está publicada en castellano y lleva el ISBN 9788439741909. Las dos opciones corresponden al mismo título, con una alternativa en papel y otra digital.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon, de Valerio Massimo Manfredi, comparte con Los fabuladores, de José Ignacio Carnero, su vinculación con la narrativa histórica y las aventuras. La diferencia identificable está en la presentación: el título de Valerio Massimo Manfredi señala una entrega numerada y una referencia a Amón, mientras que Los fabuladores se presenta sin numeración de serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786287897090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7979700751c9f1b7",
-  "origen": "meta-web"
+  "fuente_hash": "62553c41da91a056",
+  "origen": "copilot-web"
 }

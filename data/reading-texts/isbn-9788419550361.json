@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en la narrativa gráfica y el humor. Su presentación como cómic responde a una preferencia diferente de la de quienes buscan una novela convencional escrita exclusivamente en prosa.",
+      "texto": "Alicia Martín Santos titula Hecha a sí misma y lo ubica en Aristas Gráfica, el sello gráfico citado entre paréntesis. Aristas Martínez lo incluye en cómic y novela gráfica y también en novela juvenil. Son 208 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 208 páginas de narrativa gráfica. El soporte impreso permite consultar las viñetas y regresar a páginas anteriores sin utilizar un dispositivo electrónico.",
+      "texto": "Aristas Martínez lo publica en tapa blanda, con 208 páginas. No consta otro formato para Hecha a sí misma (Aristas Gráfica).",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Croqueta y Empanadilla en Japón (Novela gráfica), de Ana Oncina Tortosa, nombra Japón en el título. Hecha a sí misma nombra Aristas Gráfica y a Alicia Martín Santos como autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411616232"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1dc7245e3a2ff140",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

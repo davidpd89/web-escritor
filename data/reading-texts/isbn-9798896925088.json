@@ -1,30 +1,42 @@
 {
   "id": "isbn-9798896925088",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el derecho, el control judicial de las deportaciones y los conflictos entre las autoridades y los jueces federales. Sus 534 páginas encajan con una lectura de estudio o consulta, pero no con quien busque una novela sobre migración o una explicación breve de la actualidad internacional.",
+      "texto": "La deportación masiva de venezolanos en los EE. UU. articula la crónica de Allan R Brewer-Carías. También entran su envío a prisión en el salvador, la Ley de Enemigos y el acecho contra los Jueces Federales.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar en papel las 534 páginas de esta crónica jurídica. Por su extensión, resulta más apropiada para una lectura detenida o para mantener el volumen como material de consulta que para transportarlo constantemente. La edición pertenece a Editorial Juridica Venezolana International y está publicada en castellano.",
+      "texto": "534 páginas en tapa blanda reúne la crónica de Allan R Brewer-Carías sobre la deportacion masiva de venezolanos en los EE. UU. Editorial Juridica Venezolana International la publicó en castellano en 2025.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La constitución de 1999. Derecho constitucional venezolano. 5a Edición sirve como contraste institucional frente a esta crónica sobre deportaciones. Una obra ordena el marco constitucional venezolano; la otra sigue el control judicial de casos concretos en los EE. UU.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781685647100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5931dff8f29443a4",
-  "origen": "copilot-web"
+  "fuente_hash": "73ab72d5e43a3cc2",
+  "origen": "meta-web"
 }

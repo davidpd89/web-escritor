@@ -1,44 +1,48 @@
 {
   "id": "isbn-9798183027624",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tratado Completo de Programación se orienta a lectores interesados en la formación informática mediante una obra técnica de 634 páginas. Por su materia y extensión, responde a una necesidad de estudio diferente de la búsqueda de una introducción breve a la informática.",
+      "texto": "Programación es la materia del tratado de Eugenio Roque de Escobar, presentado como completo en el título. Editorial Regina lo incluye en ciencia y ensayo, con 634 páginas en castellano. La salida está fechada el 30 de octubre de 2026.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Regina contiene 634 páginas en castellano. Su extensión favorece un uso de sobremesa, junto al ordenador, donde el lector puede consultar el texto de programación y añadir anotaciones directamente sobre el papel.",
+      "texto": "634 páginas en tapa blanda forman la referencia 9798183027624 de Editorial Regina. Tratado Completo de Programación figura en castellano y con fecha 2026-10-30. Kindle y audiolibro no aparecen para el tratado de Eugenio Roque de Escobar.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "isbn13",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tratado Completo de Electrónica Libro I y Tratado Completo de Electrónica Libro II - comparten con Tratado Completo de Programación la autoría de Eugenio Roque de Escobar y el enfoque de tratado técnico. La diferencia reside en la materia estudiada: programación informática frente a electrónica.",
+      "texto": "Tratado Completo de Electrónica Libro I, de Eugenio Roque de Escobar, comparte autor y la fórmula Tratado Completo. La materia cambia de electrónica a programación, y este volumen no lleva Libro I ni Libro II en el título. Aquí son 634 páginas de Editorial Regina.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9798182963473",
-        "isbn-9798182990691"
+        "isbn-9798182963473"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e16f35d8b29ab695",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3cec2c497db7f5f5",
+  "origen": "meta-web"
 }

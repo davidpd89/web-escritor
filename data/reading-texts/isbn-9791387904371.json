@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en Gaza, el periodismo y las cuestiones relacionadas con el poder político. Sus 504 páginas responden a una búsqueda de lectura extensa, más que a la necesidad de una aproximación rápida a la actualidad internacional.",
+      "texto": "Mónica G. Prieto escribe sobre Gaza en El matadero: Gaza o la insoportable minuciosidad del mal (Crónica y Periodismo). El paréntesis del título lo presenta como crónica y periodismo, no como novela.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda facilita la anotación de pasajes y la consulta posterior de sus 504 páginas. En Kindle se puede buscar contenido dentro del texto y recuperar fragmentos concretos sin recorrer físicamente el volumen.",
+      "texto": "Debate publica el libro de Mónica G. Prieto en tapa blanda y Kindle. La edición impresa alcanza 504 páginas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mujer que aprendió a arder: Periodismo y República (1930-1933): 28 (Los Cuatro Vientos. Serie Mayor) sitúa el periodismo entre 1930 y 1933. El matadero: Gaza o la insoportable minuciosidad del mal (Crónica y Periodismo) concentra su crónica en Gaza.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388381348"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1d4dfc54002e352a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

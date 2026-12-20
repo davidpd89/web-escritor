@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca ensayo en castellano sobre tema taurino, como Mi escrito taurino de José Campos Cañizares. Quien no quiera ensayo taurino o prefiera otro género encontrará menos encaje.",
+      "texto": "Mi escrito taurino anuncia desde el posesivo una mirada personal de José Campos Cañizares sobre lo taurino. Sus 179 páginas se presentan como ensayo, con la argumentación por delante de cualquier trama novelesca.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 179 páginas en la edición de Letras de Almagre en castellano, publicada el 2026-11-10. Para Mi escrito taurino, de José Campos Cañizares, ese formato de ensayo breve facilita llevarlo, subrayar y volver a pasajes concretos. No figura en Kindle ni en otros soportes dentro de los formatos disponibles.",
+      "texto": "Mi escrito taurino, de José Campos Cañizares, se identifica con el ISBN 9788412972566 en su salida del 2026-11-10. Letras de Almagre lo edita en castellano como ensayo impreso en tapa blanda. El volumen reúne 179 páginas y no tiene contrapartida Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
+        "isbn13",
         "fecha_publicacion",
+        "editorial",
         "categorias",
+        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte de ingenio, Tratado de la Agudeza: 443 (Letras Hispánicas) también se presenta como tratado ensayístico, firmado por Baltasar Gracián. Mi escrito taurino se diferencia por su objeto taurino y por la firma de José Campos Cañizares.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437616155"
       ]
     }
   ],

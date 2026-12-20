@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde la basura: 10, de Oba es muerto, se sitúa en arte y diseño. Quien busca ese terreno tiene una pieza breve; quien espera poesía, historia rural o zarzuelas deberá mirar otros títulos.",
+      "texto": "Oba es muerto presenta Desde la basura: 10 dentro de arte y diseño. El número 10 del título lo sitúa en una serie numerada de Ediciones Fatcap, dato útil para quien sigue esa línea.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Oba es muerto aparece en Ediciones Fatcap con 144 páginas en tapa blanda y en castellano. Al ser un libro breve de arte y diseño, el papel favorece hojearlo, volver atrás y consultarlo por partes sin una lectura lineal obligada. Los formatos disponibles se quedan en esa edición física, sin alternativa para pantalla.",
+      "texto": "Ediciones Fatcap ofrece Desde la basura: 10, de Oba es muerto, en tapa blanda con 144 páginas en castellano. Su fecha es 2026-01-15 y no figura Kindle ni audiolibro para este número 10 situado en arte y diseño.",
       "evidencias": [
-        "autores",
         "editorial",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde el barrio: 7, de Anteno, repite la fórmula Desde y la numeración, como Desde la basura: 10. Cambia el punto de partida, barrio frente a basura, y también la firma, Anteno frente a Oba es muerto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788494901362"
       ]
     }
   ],

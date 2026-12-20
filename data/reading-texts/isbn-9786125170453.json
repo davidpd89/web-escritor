@@ -1,29 +1,45 @@
 {
   "id": "isbn-9786125170453",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o ejerce veterinaria y busca una experiencia concreta en control de salmonelosis en cuyes. No encaja si busca manual generalista, porque El guayabo en la medicina veterinaria: Experiencia en el control de la salmonelosis en cuyes es de Carlos Alberto Pineda Castillo y consta de 84 páginas centradas en ese caso.",
+      "texto": "El guayabo en la medicina veterinaria: Experiencia en el control de la salmonelosis en cuyes, de Carlos Alberto Pineda Castillo, se centra en el empleo del guayabo frente a una enfermedad concreta de los cuyes. Su enfoque interesa a estudiantes y profesionales de veterinaria que investigan la salmonelosis y las posibles aplicaciones de recursos vegetales en su control.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 84 páginas que se consultan rápido en campo o laboratorio. El formato impreso aguanta el uso con anotaciones y permite llevar el caso de Caduceus sin depender de pantalla.",
+      "texto": "El guayabo en la medicina veterinaria: Experiencia en el control de la salmonelosis en cuyes tiene 84 páginas en tapa blanda. Caduceus publica esta edición en castellano, fechada el 31 de agosto de 2026. El volumen de Carlos Alberto Pineda Castillo está identificado con el ISBN 9786125170453.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario De Medicina Veterinaria Práctica..., de Louis Valentin Delwart, comparte con El guayabo en la medicina veterinaria: Experiencia en el control de la salmonelosis en cuyes su orientación hacia la medicina veterinaria. El primero se presenta como un diccionario de consulta general, mientras que el segundo concentra su tema en el guayabo y el control de la salmonelosis en cuyes.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021231017"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c62aeb5e47a70c8a",
-  "origen": "meta-web"
+  "fuente_hash": "884b1b901d9a95db",
+  "origen": "copilot-web"
 }

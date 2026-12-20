@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela gráfica sobre vidas reales y quiere seguir la historia de Charity y Sylvia en viñetas. Sus 276 páginas piden una lectura tranquila, con atención al dibujo y al relato. No encaja con quien busca una novela solo en texto o una biografía convencional con aparato documental.",
+      "texto": "Charity y Sylvia (NOVELA GRAFICA), de Tillie Walden, pone a Charity y a Sylvia en el título de una novela gráfica de 276 páginas. La editorial lo incluye en cómic y novela gráfica y también consta en biografías y memorias.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, así que la elección es esa edición de Ediciones la Cúpula. Sus 276 páginas se prestan a leer en casa, marcar páginas y volver a mirar las viñetas. Para regalar, la tapa blanda resulta manejable y fácil de envolver.",
+      "texto": "276 páginas en tapa blanda forman Charity y Sylvia (NOVELA GRAFICA), de Tillie Walden, en Ediciones la Cúpula. No consta en tapa dura, Kindle ni audiolibro, así que la novela gráfica aparece solo en ese tomo impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kafka (NOVELA GRAFICA), de David Zane Mairowitz, centra el título en un solo nombre, Kafka. Charity y Sylvia (NOVELA GRAFICA), de Tillie Walden, reparte el título entre Charity y Sylvia, aunque ambos comparten la etiqueta NOVELA GRAFICA.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410264663"
       ]
     }
   ],

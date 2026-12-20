@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un Bardo a la deriva se dirige a lectores que disfrutan de la poesía y buscan una experiencia literaria distinta de la narrativa convencional. Encaja menos con quienes prefieren novelas construidas alrededor de una trama y unos personajes.",
+      "texto": "Un Bardo a la deriva, de Francisco Cuns, pertenece a la poesía y presenta la figura de un bardo asociada a la idea de deriva. Interesa a lectores que buscan expresión poética alrededor de esa imagen, con una extensión de 136 páginas. El título sitúa al bardo como referencia central de la obra.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Un Bardo a la deriva permite disponer de sus 136 páginas en un volumen fácil de transportar. El formato en papel facilita señalar versos, incorporar anotaciones y regresar a pasajes concretos durante la relectura.",
+      "texto": "Un Bardo a la deriva tiene 136 páginas en tapa blanda. Grupo Editorial Círculo Rojo publica esta edición en castellano, fechada el 31 de agosto de 2026. El volumen de Francisco Cuns lleva el ISBN 9791370604578.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la deriva (Eria), de Bartolomé Ferrando, comparte con Un Bardo a la deriva la imagen de la deriva como eje de sus títulos. La diferencia está en la figura que presenta cada uno: Francisco Cuns introduce expresamente a un bardo, mientras que A la deriva (Eria) concentra su referencia en la propia idea de deriva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1446baa880d4fde2",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

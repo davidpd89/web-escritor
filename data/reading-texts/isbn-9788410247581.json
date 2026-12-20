@@ -1,41 +1,46 @@
 {
   "id": "isbn-9788410247581",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el cine y en los volúmenes conmemorativos de la Coleccion aniversarios. Quim Casas, Jaime Iglesias y Ernesto Perez Moran firman un libro de 176 páginas sobre El maquinista de la general. No encaja con quien busque una novela ni con lectores infantiles.",
+      "texto": "Quim Casas, Jaime Iglesias y Ernesto Perez Moran firman este volumen del centenario de El maquinista de la general. Su lugar es Coleccion aniversarios, dentro de Notorious Ediciones, con una extensión de 176 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 176 páginas se conservan mejor para la consulta y el regalo. El formato da cuerpo a un libro del centenario pensado para tener en la estantería y volver a él con calma.",
+      "texto": "ISBN 9788410247581 identifica la salida en tapa dura de Notorious Ediciones. Son 176 páginas en castellano, dentro de Coleccion aniversarios. La fecha editorial registrada es 2026-11-23 y no figura Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
+        "isbn13",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "titulo",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Metropolis. El libro del centenario (Coleccion aniversarios) comparte el planteamiento conmemorativo y la autoría de Quim Casas, aunque se centra en otro título de la misma colección. El universo de cary Grant también reúne a Quim Casas con otros autores alrededor de una figura del cine. Quien quiera seguir en la misma colección tiene más recorrido en el título sobre Metropolis.",
+      "texto": "Metropolis. El libro del centenario (Coleccion aniversarios) comparte colección y a Quim Casas entre sus autores, también con un centenario en el título. Regreso al futuro. El libro del 40 aniversario (Coleccion aniversarios) mantiene la idea de aniversario, pero cambia el plazo señalado y no incluye a Quim Casas.",
       "evidencias": [
+        "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410247444",
-        "isbn-9788410247598"
+        "isbn-9788410247598",
+        "isbn-9788410247611"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40063d7e4c975dca",
+  "fuente_hash": "35c32db5823db69a",
   "origen": "meta-web"
 }

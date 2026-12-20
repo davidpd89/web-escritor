@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libera la fiera / Free the Beast está dirigido a lectores adultos que buscan obras de desarrollo personal con una vertiente relacionada con la familia. Su clasificación como autoayuda lo separa de la narrativa de ficción y de los libros dedicados exclusivamente a cuestiones técnicas de crianza.",
+      "texto": "Jorge Lozano H. titula Libera la fiera / Free the Beast un libro de 256 páginas de desarrollo personal y familia. La imagen de la fiera marca un tono directo para lectores adultos.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Libera la fiera / Free the Beast está disponible en tapa blanda, con 256 páginas en castellano y edición de Penguin Random House Grupo Editorial. El ejemplar físico permite mantener la lectura en papel y consultar de nuevo distintos pasajes sin recurrir a un lector electrónico.",
+      "texto": "256 páginas en tapa blanda publica Penguin Random House Grupo Editorial para Libera la fiera / Free the Beast, de Jorge Lozano H. También hay Kindle y audiolibro para este título bilingüe en castellano. No consta tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Quiúbole con la adultez / Whats Up With Adulthood? se centra en la adultez, frente a la fiera de Jorge Lozano H. Tribanas, de Olga González Domínguez, comparte el entorno de desarrollo personal y familia con un título mucho más breve.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073878920",
+        "isbn-9786073879422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "950f936db6f29abb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "87af91572cbda614",
+  "origen": "meta-web"
 }

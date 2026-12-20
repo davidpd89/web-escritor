@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de los clásicos y de las aventuras, en La dama errante (Zenda-Edhasa), de Pío Baroja. Sus 224 páginas corresponden a una novela de extensión media, distinta de un relato breve.",
+      "texto": "La dama errante (Zenda-Edhasa), de Pío Baroja, pertenece a la narrativa clásica de aventuras y también se relaciona editorialmente con la novela histórica. Su inclusión en Zenda-Edhasa la sitúa dentro de una colección de clásicos narrativos, con una orientación hacia lectores interesados en la literatura de aventuras.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de La dama errante (Zenda-Edhasa), de Pío Baroja, contiene las 224 páginas en castellano en un ejemplar de Editora y Distribuidora Hispano Americana. Ese ejemplar sirve para leer en papel en casa, prestar y dejar en la estantería. En Kindle, el mismo texto de 224 páginas se consulta en el móvil y se busca por palabras sin cargar con el ejemplar.",
+      "texto": "La dama errante (Zenda-Edhasa) cuenta con una edición en tapa blanda de 224 páginas y también figura en Kindle. Editora y Distribuidora Hispano Americana publica el volumen impreso en castellano, identificado con el ISBN 9788435055857.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "editorial",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Capitanes intrépidos (Zenda-Edhasa), de Rudyard Kipling, comparte con La dama errante (Zenda-Edhasa), de Pío Baroja, su pertenencia a la colección Zenda-Edhasa y su relación con la narrativa clásica de aventuras. La comparación reúne dos obras de autores distintos dentro de la misma línea editorial, con La dama errante vinculada además a la narrativa histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788435055840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "913b014c6c7b8436",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

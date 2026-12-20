@@ -1,30 +1,45 @@
 {
   "id": "isbn-9781915270948",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con parejas que quieren 50 juegos y 10 vales regalo para competir y salir de la rutina, tal como plantea Big Bee Bee en 114 páginas. No encaja con quien busca una novela larga o un ensayo, porque la obra de Bubbles Books Spain SL está en familia y crianza, tiempo libre y ocio y aficiones.",
+      "texto": "50 juegos y 10 vales regalo forman la propuesta de Big Bee Bee para parejas, reunida en 114 páginas. No se lee de corrido: se usa por retos, para competir, reír y salir de la rutina según anuncia el subtítulo. Bubbles Books Spain SL lo publica en castellano con fecha 2026-09-30.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 114 páginas en edición de Bubbles Books Spain SL. Ese tamaño cabe en un cajón de la mesilla, se abre bien para escribir los vales y se guarda como recuerdo compartido.",
+      "texto": "114 páginas tiene Bubbles Books Spain SL en tapa blanda, con los 50 juegos y los 10 vales regalo dentro del mismo volumen. Al ser un libro de retos para parejas de Big Bee Bee, el uso previsto pasa por esa presentación impresa en castellano. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía de supervivencia nupcial: Organiza tu boda paso a paso, planifica con método y celébralo a lo grande (Aprender hoy) también se dirige a parejas, pero hacia organizar una boda. Con ganas de ganarte se queda en retos y regalos para jugar en pareja.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387869793"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "019a67ca2a87d492",
+  "fuente_hash": "b25cd80c926c0841",
   "origen": "meta-web"
 }

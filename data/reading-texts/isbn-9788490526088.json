@@ -1,27 +1,43 @@
 {
   "id": "isbn-9788490526088",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales de enfermería que quieran estudiar el cuidado desde una teoría estructurada en 8 leyes. No encaja con quien busque una lectura ligera o un relato, porque el enfoque es formativo y teórico.",
+      "texto": "Quienes estudian o ejercen en enfermería encuentran en Teoría de la vulneración estructural del cuidado en enfermería: Las 8 leyes de Sánchez un planteamiento centrado en la vulneración estructural del cuidado. Josefina Auxiliadora Sánchez Castillo formula aquí un marco teórico vinculado a la práctica asistencial y a la formación técnica. El catálogo lo sitúa en Manuales y formación, con un enfoque distinto al de una crónica clínica cotidiana.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 460 páginas. Ese volumen pide un formato manejable para estudiar por partes, subrayar y volver a los capítulos de las leyes cuando haga falta.",
+      "texto": "Un volumen de 460 páginas en tapa blanda define la única edición registrada de Teoría de la vulneración estructural del cuidado en enfermería: Las 8 leyes de Sánchez. Ediciones Díaz de Santos publica esta tirada en castellano bajo el sello Ediciones Díaz de Santos, S.a. sin alternativas digitales o de audio en el catálogo.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Bacteriemia Zero: innovación y liderazgo de la enfermería en la prevención de infecciones en unidades de cuidados intensivos., centrada en protocolos de unidades de cuidados intensivos, Teoría de la vulneración estructural del cuidado en enfermería: Las 8 leyes de Sánchez plantea una formulación de ocho leyes sobre el cuidado. Con Antropología médica: Prácticas, narrativas y resistencias comparte el cruce con la salud, aunque aquí prima la estructura normativa de un manual frente a las narrativas culturales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413204055",
+        "isbn-9791388608346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b202f8dedc79c942",
-  "origen": "meta-web"
+  "fuente_hash": "c60861eca727bd9b",
+  "origen": "gemini-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410545014",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con facultativos de laboratorio hospitalario que deben implantar la norma ISO 15189:2022 en su día a día. No encaja con lectores que buscan microbiología clínica directa o narrativa, porque el título acota un manual de calidad.",
+      "texto": "Los facultativos de laboratorio hospitalario son los destinatarios expresos de este manual. Su contenido se centra en la aplicación práctica de la norma ISO 15189:2022 dentro de ese entorno profesional.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,27 +12,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda, con 56 páginas. El soporte en papel facilita consultar requisitos, marcar checklist y compartirlo en el servicio.",
+      "texto": "La aplicación práctica de ISO 15189:2022 al laboratorio hospitalario se presenta en un manual de 56 páginas en tapa blanda. Publicado por Monsalvez2007 en septiembre de 2026, reúne las aportaciones de nueve autores en un volumen escrito en castellano. Su extensión y temática corresponden a una publicación técnica centrada en una norma concreta.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Bioestadística aplicada al laboratorio clínico comparte equipo autoral de Lourdes González Muñoz y otros y el ámbito del laboratorio clínico, pero aquel aborda estadística y este gestión de calidad. Con Infecciones por bacilos gramnegativos multirresistentes en el paciente hematológico e inmunodeprimido coincide en público hospitalario, mas aquel trata infecciones y este normativa.",
+      "texto": "Bioestadística aplicada al laboratorio clínico comparte el ámbito de trabajo del laboratorio sanitario, aunque se especializa en el tratamiento estadístico. Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I centra su contenido en el estudio de casos clínicos, en lugar de la aplicación de una norma técnica.",
       "evidencias": [
         "afines_catalogo",
         "titulo"
       ],
       "enlaces": [
         "isbn-9788410544949",
-        "isbn-9788410545021"
+        "isbn-9788410544765"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "793c2927bb9ce4f4",
-  "origen": "meta-web"
+  "fuente_hash": "7c65d5769b6d8e1b",
+  "origen": "chatgpt-web"
 }

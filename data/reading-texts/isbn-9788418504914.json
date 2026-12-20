@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Que se vayan todos: 108, de Ramón Starc, pertenece a la narrativa contemporánea y tiene 295 páginas. Su clasificación encaja con lectores que buscan ficción literaria actual antes que obras de divulgación o manuales prácticos. Tampoco se presenta editorialmente como fantasía, ciencia ficción o novela histórica.",
+      "texto": "Ramón Starc firma Que se vayan todos: 108, una propuesta de Candaya para lectores adultos de narrativa actual. El número 108 del título y sus 295 páginas marcan una extensión media, sin indicación de serie.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 295 páginas de Que se vayan todos: 108 están disponibles en tapa blanda. Este formato permite leer el volumen en papel y transportarlo sin la rigidez de una cubierta dura. Candaya publica la edición en castellano, con una extensión superior a la de una novela corta.",
+      "texto": "Ramón Starc y Que se vayan todos: 108 se identifican en Candaya mediante el ISBN 9788418504914. El ejemplar, fechado el 2026-05-11, reúne 295 páginas en castellano y tapa blanda. No se consigna una versión Kindle ni una en audiolibro.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arterial: 105, de María José Galé Moyano, y Caer bajo tierra: 106, de Mariana Orantes, comparten la numeración visible tras los dos puntos. Que se vayan todos: 108 se distingue por una frase imperativa como título, frente a Arterial: 105 y Caer bajo tierra: 106.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418504860",
+        "isbn-9788418504877"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f29668c6d4628f4c",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

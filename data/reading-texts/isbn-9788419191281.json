@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en la magia presentada como grimorio, en 208 páginas ilustradas de AIGUADVALENCIA. Es un manual para hojear y consultar, no una novela con trama ni un tratado religioso tradicional. No encaja con quien busca ficción de brujas con personajes o una explicación académica de la religión.",
+      "texto": "Una bruja novata y un grimorio definen Manual de la bruja novata: Un grimorio para sacar la magia que hay en ti (No ficción ilustrados), de AIGUADVALENCIA. Está clasificado como juvenil y suma 208 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Alfaguara se maneja como un manual ilustrado de 208 páginas para hojear, marcar páginas y dejar a mano. En Kindle se lleva en el móvil y se consulta fuera de casa, pero se pierde parte del manejo físico propio de un grimorio. Si se va a usar como objeto de consulta, pesa más el papel; si se lee a ratos, la pantalla.",
+      "texto": "208 páginas en tapa blanda o Kindle ofrece Alfaguara para Manual de la bruja novata: Un grimorio para sacar la magia que hay en ti (No ficción ilustrados), de AIGUADVALENCIA. Salió en castellano el 2022-09-22. El impreso conserva la presentación de No ficción ilustrados indicada en el título; el Kindle traslada el grimorio a pantalla.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Palabra de bruja; cómo invocar y cultivar la magia creativa que hay dentro de ti: Crea tu grimorio para invocar y cultivar la magia creativa que hay dentro de ti, de Kate Belew, también propone crear un grimorio. Manual de la bruja novata se dirige en su título a una bruja novata.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387852207"
       ]
     }
   ],

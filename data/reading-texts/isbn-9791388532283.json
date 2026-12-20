@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde ya no existes encaja con lectores de narrativa contemporánea que buscan una obra de extensión contenida. Sus 166 páginas se ajustan menos a quienes prefieren novelas largas o buscan específicamente una lectura de no ficción.",
+      "texto": "Donde ya no existes, de Raquel Montiel, se clasifica en misterio y thriller y también en narrativa contemporánea. Sus 166 páginas en castellano lo dejan en una extensión corta para ese tipo de novela.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 166 páginas, una extensión que permite llevar el libro durante los desplazamientos cotidianos. La cubierta flexible favorece el manejo de un volumen relativamente breve durante sesiones de lectura fuera de casa.",
+      "texto": "Editorial Autografía publica Donde ya no existes únicamente en tapa blanda. El libro de Raquel Montiel suma 166 páginas, sin opción en Kindle registrada.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El efecto dominó (Saïda), de Sra Rosario Fernández Zúñiga, también se mueve en el misterio, pero su título sugiere una cadena de consecuencias. Amarte fue mi pecado, de Atxe Cercha, formula el conflicto en términos de amor y pecado, frente a la ausencia que anuncia Donde ya no existes.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388470868",
+        "isbn-9788409940745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6ee07ab349424ba4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

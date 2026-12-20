@@ -4,36 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mentira de la orquídea, de Donato Carrisi, se dirige a lectores adultos de thriller interesados en crímenes familiares, supervivientes y reconstrucciones de hechos. La desaparición violenta de una familia y la sospecha sobre su único superviviente la alejan de las lecturas que evitan la violencia y la tensión psicológica.",
+      "texto": "Familia C., casa de campo roja y una noche de agosto plantean La mentira de la orquídea, de Donato Carrisi. Tres hijos pequeños y dos padres desaparecen como familia, con un único superviviente como responsable aparente.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La mentira de la orquídea propone una lectura de suspense centrada en una tragedia familiar ocurrida en una casa de campo. Las sospechas recaen sobre el único superviviente y los indicios parecen apuntar hacia una explicación concreta. La tensión narrativa surge al cuestionar esa aparente certeza.",
+      "texto": "Secreto del autor, secreto del libro y secreto de quien lo lee enmarcan La mentira de la orquídea. Cada indicio parece alineado hacia una explicación, pero ese cierre se presenta como principio y no como final.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La mentira de la orquídea está disponible en tapa blanda y Kindle. La edición impresa reúne 396 páginas en un volumen físico; Kindle permite llevar esa misma obra en un lector electrónico o en el móvil. La elección depende de si se prefiere pasar páginas en papel o leer desde una pantalla.",
+      "texto": "396 páginas en tapa blanda forman La mentira de la orquídea, de Donato Carrisi, en Duomo Ediciones. También consta en Kindle; ambas opciones corresponden a la edición en castellano fechada el 2026-11-02, ISBN 9791388042485.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Muerte en la parroquia: 124 parte de un asesinato que rompe la paz, un arranque criminal comparable al de La mentira de la orquídea. Donato Carrisi lo traslada a una casa de campo roja y a la familia C., con un superviviente señalado.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387592660"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0512a704a51a9336",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

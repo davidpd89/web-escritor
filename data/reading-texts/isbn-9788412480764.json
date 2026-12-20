@@ -4,48 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que quieran una antología colectiva breve, de 104 páginas. No es la opción para quien busque una novela con una sola voz, porque firman Igor Zabala Lazcano, Arantza Moreno, Gina García y otros autores.",
+      "texto": "Igor Zabala Lazcano, Arantza Moreno, Gina García, José María Araus y Sonia Andújar figuran en la antología del taller de poesía de la Universidad Popular de Logroño. Si lloviera un bosque en el poema suma 104 páginas y la marca Off.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de poesía en formato antología, vinculada al taller de poesía de la Universidad Popular de Logroño. Son 104 páginas en tapa blanda para leer por piezas y volver a autores distintos, no una narración continuada.",
+      "texto": "Antología del taller de poesía de la Universidad Popular de Logroño con calambur define Si lloviera un bosque en el poema. Carmen Hierra Justa, Ana Cuaresma, Íker Gil Etayo y Petra Montalvo Baños muestran su autoría colectiva en 104 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda, ligera para llevar encima un libro de 104 páginas y leerlo en ratos cortos. Quien prefiera tapa dura para conservarlo o Kindle para el móvil no tiene esa opción en esta ficha.",
-      "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se acerca a ELIPSIS: Escribimos desde un rincón que no nombramos: 4 (off) porque comparten firmas como José Ignacio Ruiz, Ana Cuaresma y Arantza Moreno. Mi espina dorsal es un sauce, de Arantza Moreno, concentra la lectura en una sola autora frente a esta antología colectiva.",
+      "modulo": "que_formato_elegir",
+      "texto": "104 páginas en tapa blanda forman Si lloviera un bosque en el poema en Aloha. Publicado el 2023-08-22 en castellano, reúne a Igor Zabala Lazcano y otros dieciséis autores del taller citado.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ELIPSIS: Escribimos desde un rincón que no nombramos: 4 (off) comparte autores como José Ignacio Ruiz, Ana Cuaresma y Arantza Moreno. Si lloviera un bosque en el poema se vincula expresamente al taller de la Universidad Popular de Logroño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399022209",
-        "isbn-9791399269185"
+        "isbn-9791399022209"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25334023a02ee256",
+  "fuente_hash": "a3466f2cd9a93009",
   "origen": "meta-web"
 }

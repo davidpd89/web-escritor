@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ficción contemporánea breve, en 88 páginas de Jorge Alonso. No es para quien quiere una novela larga o un libro de no ficción.",
+      "texto": "Jorge Alonso titula Líneas paralelas: 52 una narrativa contemporánea de 88 páginas. La imagen de líneas que no se cruzan y el número 52 marcan el arranque.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Líneas paralelas: 52 solo consta en tapa blanda, sin Kindle ni audiolibro, en la edición de Pez de Plata. Con 88 páginas es fino para bolso, carpeta o bolsillo amplio, se lee de una sentada y se presta sin el cuidado que pide una tapa dura. Encaja si se quiere papel ligero para trayectos cortos; no encaja si se lee solo en el móvil o se escucha mientras se camina.",
+      "texto": "Pez de Plata publica Líneas paralelas: 52, de Jorge Alonso, en tapa blanda con 88 páginas. La edición en castellano tiene fecha de 2025-03-31. No consta Kindle, tapa dura ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hilo rojo de la felicidad, de Thais Alonso, comparte apellido Alonso y una imagen lineal, el hilo, con Líneas paralelas: 52. Epifanía, de Jorge Pol, comparte el nombre Jorge con Jorge Alonso, pero reduce el título a una sola palabra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419619921",
+        "isbn-9789893817841"
       ]
     }
   ],

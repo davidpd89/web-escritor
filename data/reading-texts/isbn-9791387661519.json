@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlos Peinado firma La ciudad aguja en 72 páginas clasificadas como cómic y novela gráfica y ciencia ficción, así que encaja con quien quiere imagen y relato breve de ese género. Quien busque una novela solo en texto, una saga larga o ciencia ficción sin dibujo queda fuera. Su extensión también lo deja corto para quien espera un volumen grueso de lectura continuada.",
+      "texto": "Carlos Peinado firma La ciudad aguja en Cósmica Editorial, dentro de cómic y novela gráfica y ciencia ficción. Quien busca ciencia ficción dibujada, con una ciudad en el título, tiene aquí esa combinación.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Carlos Peinado presenta La ciudad aguja en 72 páginas, cómic y novela gráfica solo en tapa blanda. Se lee de una sentada, se lleva plano en carpeta o mochila y ocupa poco junto a otros cómics. No consta Kindle para ampliar viñetas en pantalla ni tapa dura que proteja mejor esquinas y lomo. Para coleccionarlo, esa cubierta flexible pide guardarlo sin peso encima.",
+      "texto": "72 páginas en tapa blanda de Cósmica Editorial, en castellano, componen La ciudad aguja, de Carlos Peinado, entre cómic y novela gráfica y ciencia ficción. La publicación editorial consta el 13 de febrero de 2026, con ISBN 9791387661519 para el ejemplar impreso. Sin Kindle ni audiolibro, el cómic no tiene versión digital registrada.",
       "evidencias": [
-        "autores",
-        "titulo",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Gran Partida, de Felipe Bueno Palomino, aparece junto a La ciudad aguja entre los cómics cercanos. Carlos Peinado anuncia una ciudad aguja y ciencia ficción; Felipe Bueno Palomino anuncia una partida en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412439199"
       ]
     }
   ],

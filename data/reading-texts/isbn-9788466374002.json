@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan memorias personales firmadas por Príncipe Harry duque de Sussex. Sus 560 páginas piden tiempo y gusto por el relato biográfico extenso. Quien prefiera ficción, una biografía breve o solo titulares encontrará aquí una lectura larga en primera persona.",
+      "texto": "Príncipe Harry duque de Sussex firma En la sombra (Best Seller | Ficción), incluido en biografías y memorias. Quien busca un relato de vida extenso encuentra aquí 560 páginas en Penguin Bolsillo.",
       "evidencias": [
         "autores",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible, en edición de bolsillo pensada para llevarlo fuera de casa. Aun así, sus 560 páginas pesan para leer de pie o en trayectos cortos. Funciona mejor en sillón, cama o viaje largo con apoyo.",
+      "texto": "En la sombra (Best Seller | Ficción), de Príncipe Harry duque de Sussex, se ofrece como libro de bolsillo de Penguin Bolsillo en tapa blanda. Alcanza 560 páginas, con fecha 2025-01-09, y no consta en Kindle ni audiolibro pese a esa extensión.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "edicion",
-        "numero_paginas"
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mujer que soy (Best Seller | Ficción), de Britney Spears, comparte colección y terreno de memorias con En la sombra (Best Seller | Ficción). Se diferencia en la persona que firma y protagoniza el relato: Britney Spears frente a Príncipe Harry duque de Sussex.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466389068"
       ]
     }
   ],

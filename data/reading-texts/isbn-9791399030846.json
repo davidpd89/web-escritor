@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de extensión media, de 254 páginas, de Giuseppe Maria Villano. No encaja con quien busca ensayo, poesía o literatura infantil, porque Camino real se presenta dentro de la narrativa contemporánea.",
+      "texto": "Giuseppe Maria Villano firma Camino real como narrativa contemporánea en castellano. Sus 254 páginas sitúan la lectura en una novela de extensión media, sin serie indicada en el título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, práctica para leer y transportar sus 254 páginas. Es la edición de Grupo Editorial Traveler S.l. y no aparece alternativa en otro soporte.",
+      "texto": "Grupo Editorial Traveler S.l. publica Camino real únicamente en tapa blanda. Esa edición reúne las 254 páginas en un solo volumen en castellano.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Camino de vuelta (Historias de hoy), de Jero García, comparte con Camino real la referencia al camino en el título y el encuadre contemporáneo. Afterwork, de Laia Castel, desplaza ese foco hacia el tiempo posterior al trabajo que anuncia su título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387869885",
+        "isbn-9788467081282"
       ]
     }
   ],

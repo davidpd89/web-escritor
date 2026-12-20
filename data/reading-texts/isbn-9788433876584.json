@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de historia y biografías interesados en Boabdil. Quien busque ficción histórica encontrará un planteamiento distinto, firmado por Duque de San Pedro de Galatino.",
+      "texto": "Boabdil da título a esta obra del Duque de San Pedro de Galatino, incluida en Archivum. Quien busque una aproximación biográfica e histórica a esa figura tiene aquí el eje completo del libro.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Universidad de Granada es en tapa blanda. Sus 284 páginas se manejan bien para lectura continuada de Boabdil. (Archivum), subrayar pasajes y consultar en casa, y el formato flexible facilita llevarlo a una biblioteca o a clase.",
+      "texto": "Boabdil. (Archivum), del Duque de San Pedro de Galatino, se ofrece en tapa blanda de Editorial Universidad de Granada. Son 284 páginas en castellano y no hay una segunda encuadernación ni edición digital entre los formatos disponibles.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al-Mutamid de Sevilla: Un rey de leyenda (Otras narrativas), de José Pedro Gil Román, también gira en torno a un gobernante histórico identificado en el título. Boabdil. (Archivum) se distingue por la colección Archivum y por la autoría del Duque de San Pedro de Galatino.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410286511"
       ]
     }
   ],

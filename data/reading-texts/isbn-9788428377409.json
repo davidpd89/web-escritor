@@ -1,45 +1,47 @@
 {
   "id": "isbn-9788428377409",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa el módulo MP1782 en Agraria y busca el manual de Javier Rodrigo Agulló. No encaja con quien quiere novela, ensayo o lectura infantil, porque es un título de Manuales y formación de 154 páginas de Ediciones Paraninfo.",
+      "texto": "Agraria es la especialidad que determina el contenido de este manual de prevención de riesgos laborales. Javier Rodrigo Agulló firma una obra de nivel básico identificada como MP1782, centrada en la formación preventiva correspondiente a esa rama profesional.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en Tapa blanda, con 154 páginas pensadas para el estudio y la consulta en campo. MP1782. Nivel básico de Prevención de riesgos laborales - Agraria en este formato resulta ligero para transportar y cómodo para anotar.",
+      "texto": "Agraria cuenta con un volumen de 154 páginas en tapa blanda, publicado por Ediciones Paraninfo. Esta edición en castellano corresponde al ISBN 9788428377409 y tiene como fecha de publicación el 2026-09-09.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con MP 1782. Nivel básico de Prevención de riesgos laborales (Fabricación Mecánica), mantiene el mismo código MP 1782 y autor, Javier Rodrigo Agulló, pero orientado a Agraria. Frente a MP 1782. Nivel básico de Prevención de riesgos laborales (Química), cambia el ámbito productivo manteniendo la estructura de nivel básico.",
+      "texto": "MP1782. Nivel básico de Prevención de riesgos laborales - Imagen y Sonido pertenece al mismo módulo de formación preventiva y tiene el mismo autor, Javier Rodrigo Agulló. La diferencia entre ambos títulos es su especialización: Agraria en este libro e Imagen y Sonido en el otro.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788428377379",
-        "isbn-9788428377355",
-        "isbn-9788428377348",
-        "isbn-9788428377416"
+        "isbn-9788428377362",
+        "isbn-9788428377393",
+        "isbn-9788428377324",
+        "isbn-9788428377386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b71b077f74b2fbea",
-  "origen": "meta-web"
+  "fuente_hash": "31cdc97f67c3fb47",
+  "origen": "copilot-web"
 }

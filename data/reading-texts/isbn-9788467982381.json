@@ -4,33 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en la ciencia ficción con amenazas extraterrestres y situaciones de supervivencia. Puede resultar incómodo para quienes son sensibles a las deformaciones corporales o prefieren aventuras sin componentes de terror.",
+      "texto": "John, preso en Jericó y cada vez más débil, se deforma mientras el escuadrón de reconocimiento investiga a los alienígenas. El título lo identifica como el n.º 3 de MAD, de Yusuke Otori.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de ciencia ficción en la que el terror nace tanto de la transformación física como del peligro exterior. Alterna el deterioro corporal de John con una operación de reconocimiento destinada a esclarecer información sobre los alienígenas.",
+      "texto": "Transformación a monstruo y misión peligrosa avanzan en paralelo en Jericó. Las normas y códigos de honor del escuadrón condicionan cómo certificar la nueva información sobre los alienígenas.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 200 páginas en tapa blanda permiten repartir la lectura en sesiones relativamente breves. El formato impreso conserva la disposición de las viñetas y facilita volver a las escenas relacionadas con la transformación del protagonista.",
+      "texto": "200 páginas en castellano, en tapa blanda de Norma Editorial desde el 2026-11-06, forman MAD 03: 3, de Yusuke Otori. Este volumen con John preso en Jericó y el escuadrón de reconocimiento tras los alienígenas no consta en tapa dura ni en Kindle.",
       "evidencias": [
         "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "MAD 01: 1, de Yusuke Otori, es el arranque numerado frente a este tercer volumen con John en Jericó. Leerlo antes sitúa la deformación corporal y la misión del escuadrón en su serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467982367"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c29371e510fc0e71",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

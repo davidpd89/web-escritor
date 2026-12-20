@@ -1,32 +1,48 @@
 {
   "id": "isbn-9788468599403",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad que buscan una lectura breve de 82 páginas. No encaja con quien busca una novela o un libro infantil, porque Cristina Martínez Segura O. P. firma un texto de ese ámbito religioso.",
+      "texto": "Centrada en Religión y espiritualidad, Sentir el corazón de nuestra madre ofrece 82 páginas firmadas por Cristina Martínez Segura O. P.. Bubok Publishing lo publicó el 2026-10-01 en castellano con una extensión breve.",
       "evidencias": [
-        "autores",
+        "categorias",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sentir el corazón de nuestra madre solo consta en tapa blanda de Bubok Publishing, con 82 páginas en castellano de Cristina Martínez Segura O. P. Es un ejemplar breve para llevar en el bolso, leer por partes en un trayecto y subrayar pasajes de religión y espiritualidad sin cargar un tomo grueso. Para regalarlo o guardarlo como libro de consulta duradero, la cubierta flexible exige más cuidado que una tapa dura.",
+      "texto": "Con Tapa blanda como único formato registrado, Sentir el corazón de nuestra madre consta de 82 páginas en castellano. Pertenece al catálogo de Bubok Publishing bajo el ISBN 9788468599403.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "idioma",
+        "editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Cuando ya no está, de Cristina Martínez Segura O. P., conserva la misma autora pero se queda en una extensión más breve de 82 páginas frente a ese otro título. Respecto a Carta a Dios, de Jorge Javier Pérez, comparte la proximidad temática del catálogo con otro firmante.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788468599380",
+        "isbn-9788468598512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c92a50e1dfa4be6",
-  "origen": "meta-web"
+  "fuente_hash": "59c6a4e8d677832e",
+  "origen": "gemini-web"
 }

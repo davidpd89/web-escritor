@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucien Febvre ofrece en 224 páginas una reflexión historiográfica dirigida a quienes se interesan por el oficio del historiador y el ensayo crítico. Resulta menos adecuada para quien busca una narración cronológica ligera o una biografía episódica.",
+      "texto": "Combates por la historia, de Lucien Febvre, se clasifica en historia y ensayo. Editorial Ariel lo publica en 224 páginas, una extensión contenida para un libro que pone la historia en el centro del título.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda en Editorial Ariel reúne estas 224 páginas en un volumen manejable para seminarios, subrayados y consulta frecuente. Su tamaño equilibrado encaja tanto en el escritorio de estudio como en desplazamientos diarios.",
+      "texto": "Combates por la historia, de Lucien Febvre, sale en Editorial Ariel en castellano y en tapa blanda, con 224 páginas. Entre los formatos disponibles figura solo la tapa blanda, sin Kindle ni audiolibro para este libro clasificado en historia y ensayo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El amanecer de todo: Una nueva historia de la humanidad, de David Graeber, David Wengrow, anuncia una nueva historia de la humanidad. Combates por la historia, de Lucien Febvre, se titula como combate por la historia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440678"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0a7c4e6ec71e2ff1",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

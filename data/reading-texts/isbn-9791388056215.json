@@ -4,34 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que buscan un ensayo sobre la vida adulta a partir de una escena cotidiana como los domingos por la tarde. Encaja con quien disfruta de los apuntes breves; no encaja con quien espera una novela o un manual práctico.",
+      "texto": "Apuntes sobre la vida adulta anuncia el subtítulo de Ignacio Peyró, con los domingos por la tarde como pregunta inicial. Quien busque textos breves sobre esa etapa tiene 208 páginas en Libros del Asteroide.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata qué se hace con los domingos por la tarde como entrada a la vida adulta. El libro es Qué hacemos con los domingos por la tarde: Apuntes sobre la vida adulta (LIBROS DEL ASTEROIDE): 376, de Ignacio Peyró, publicado por Libros del Asteroide con 208 páginas y encuadrado en Ensayo.",
+      "texto": "La vida adulta se aborda como apunte, no como manual, desde una escena semanal concreta: qué hacer los domingos por la tarde. El número 376 acompaña al título dentro de LIBROS DEL ASTEROIDE.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Libros del Asteroide conserva las 208 páginas en un volumen de 19 de octubre de 2026 para lectura y anotación en papel. En Kindle mantiene el mismo texto de Ignacio Peyró para llevarlo en el móvil y localizar pasajes.",
+      "texto": "Ignacio Peyró reúne sus apuntes sobre la vida adulta en 208 páginas en tapa blanda de Libros del Asteroide, con versión en Kindle. No consta audiolibro para Qué hacemos con los domingos por la tarde, número 376 en el título.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
         "autores",
-        "titulo"
+        "titulo",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Barbarismos: 200 (Voces / Literatura), de Andrés Neuman, también trabaja piezas breves, pero su título apunta al lenguaje. Cuentos verdaderos (Hispánica), de Rosa Montero, se presenta como cuentos frente a los apuntes de Ignacio Peyró.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788483932001",
+        "isbn-9788420477671"
       ]
     }
   ],

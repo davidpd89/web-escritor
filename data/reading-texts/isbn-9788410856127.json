@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410856127",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Doble imposición entre España y Alemania es el convenio que estudia David Elvira Benito en 600 páginas. Quien busque fiscalidad interna general encontrará una monografía sobre ese convenio concreto.",
+      "texto": "España y Alemania son los dos países del Convenio de doble imposición que estudia David Elvira Benito. Sus 600 páginas en Monografías apuntan a quien trabaja esa doble imposición entre España y Alemania.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "600 páginas en tapa blanda funcionan como volumen de consulta en mesa para El Convenio de doble imposición entre España y Alemania (Monografías). Aranzadi lo recoge en ese formato.",
+      "texto": "600 páginas en tapa blanda componen el volumen de Aranzadi sobre España y Alemania. No hay más formatos disponibles para El Convenio de doble imposición entre España y Alemania (Monografías).",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "editorial"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curso de Derecho Bancario y de los Mercados de Valores (Manuales), de Francisco Uria Fernandez, se mueve en banca y mercados. El libro de David Elvira Benito se diferencia por centrarse en la doble imposición entre España y Alemania.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410857230"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14ae1d969736869b",
+  "fuente_hash": "bfd33ab83d59f401",
   "origen": "meta-web"
 }

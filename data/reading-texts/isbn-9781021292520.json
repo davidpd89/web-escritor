@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y en pensamientos, juicios y opiniones de Napoleón. Sus 154 páginas pueden no encajar con quien busca una biografía narrativa extensa o lectura juvenil.",
+      "texto": "Napoleón, sus acontecimientos, los hombres y las cosas ordenan el título atribuido a Bonaparte. Quien busca pensamientos, juicios y opiniones, y no una biografía seguida, cuenta con 154 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para Pensamientos, Juicios Y Opiniones De Napoleón: Sobre Los Acontecimientos, Los Hombres Y Las Cosas ..., de Bonaparte. Con 154 páginas, se presta a leer a fragmentos, subrayar juicios concretos y volver a una opinión sin recorrer todo el libro. Su tamaño ligero lo hace llevable, a diferencia de los volúmenes históricos de varios cientos de páginas.",
+      "texto": "154 páginas en tapa blanda forman Pensamientos, Juicios Y Opiniones De Napoleón: Sobre Los Acontecimientos, Los Hombres Y Las Cosas ..., atribuido a Bonaparte. Legare Street Press lo publicó en castellano el 2023-07-18 y es el único formato disponible.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Diario De La Isla De Santa Elena: Que Contiene Cuanto Dijo E Hizo Napoleón En El Espacio De Dieziocho Meses; Volume 5, ambos giran en torno a Napoleón. Uno recoge pensamientos y opiniones y el otro un diario de Dieziocho Meses en Santa Elena.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021298263"
       ]
     }
   ],

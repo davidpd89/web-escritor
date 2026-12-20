@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles que disfrutan de los cómics sobre brujería y conflictos relacionados con la magia. El enfrentamiento de Effie con el Consejo de Hechiceros introduce un desafío ligado a las consecuencias de sus actos, alejado de las historias infantiles de carácter exclusivamente cotidiano.",
+      "texto": "Effie afronta las consecuencias de sus acciones mágicas ante el Consejo de Hechiceros. El título lo identifica como el n.º 6 de Las brujas de brooklyn, de Sophie Escabasse. Es un cómic infantil de fantasía, así que el orden dentro de la serie importa antes de empezar por este volumen.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 272 páginas de narrativa gráfica. La cubierta rígida aporta protección durante las relecturas y facilita la conservación del volumen en una colección de cómics infantiles.",
+      "texto": "272 páginas en tapa dura tiene la edición de Edebé, en castellano, del cómic de Sophie Escabasse. No hay Kindle ni audiolibro para ¡Vuelven las brujas!, identificado en el título como el n.º 6 de Las brujas de brooklyn. Esa edición lleva el ISBN 9788468382968 y fecha de publicación 2026-11-04.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unfamiliar. La bruja cocinera: 1 (Cómic. Unfamiliar) también pone a una bruja en el centro de un cómic. ¡Vuelven las brujas! es ya la sexta entrega y lleva a Effie ante el Consejo de Hechiceros.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788468379173"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e4c0544224f4c276",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

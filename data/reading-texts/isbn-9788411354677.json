@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788411354677",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes adultos y profesionales interesados en los procesos técnicos relacionados con el hidrógeno verde. Su enfoque abarca desde la obtención hasta el aprovechamiento de este recurso energético, frente a las lecturas de divulgación científica general.",
+      "texto": "El hidrógeno verde centra este manual de Elsa Rubio Duce, con producción, almacenaje y aplicaciones como ejes del título ENAE0008. Sus 368 páginas apuntan a formación técnica sobre esa cadena completa, no a una introducción general a energías renovables.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 368 páginas dedicadas al hidrógeno verde. El soporte impreso permite subrayar conceptos técnicos, incorporar anotaciones y consultar el contenido durante sesiones de estudio.",
+      "texto": "368 páginas en castellano forman el impreso ENAE0008 de Avanza Editorial, fechado el 2026-10-27. Su encuadernación es tapa blanda y no aparece Kindle ni audiolibro. El ISBN 9788411354677 identifica esa edición concreta sobre hidrógeno verde.",
+      "evidencias": [
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Cultivo bajo abrigo-AGAJ002PO comparte autora, Elsa Rubio Duce, y formato de manual codificado. La diferencia está en el objeto: hidrógeno verde frente a cultivo bajo abrigo, mientras Manejo de maquinaria agrícola-AGAU40 se centra en maquinaria agrícola.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411354585",
+        "isbn-9788411354509"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b1ca5a3e077234b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ee9a838eb6f25166",
+  "origen": "meta-web"
 }

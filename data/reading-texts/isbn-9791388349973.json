@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791388349973",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales interesados en ampliar sus conocimientos sobre oncología. Por su temática científica y su orientación formativa, responde a necesidades de estudio especializado antes que a la búsqueda de una lectura narrativa o de entretenimiento.",
+      "texto": "Tópicos selectos de oncología I reúne a Ana Lilia Fletes Rayas y a otros autores en un volumen de oncología. El I del título lo identifica como primera entrega de esos tópicos selectos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 108 páginas en un volumen físico destinado a la lectura y consulta de contenidos científicos. Su extensión facilita incorporarlo al material de estudio, transportarlo y realizar anotaciones directamente sobre el papel.",
+      "texto": "Oncología I ocupa 108 páginas en tapa blanda, con autoría colectiva encabezada por Ana Lilia Fletes Rayas. Liberlibro.com A.c. lo publica en castellano, clasificado en Manuales y formación. El ISBN 9791388349973 identifica esta entrega fechada el 2026-12-01.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "categorias",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciencia de datos y propuestas para la accesibilidad (Monografías Maior) comparte autoría colectiva amplia, pero trata datos y accesibilidad frente a oncología. Eleutheria: La investigación temprana y de semilleros se centra en investigación temprana.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370408084",
+        "isbn-9791388349829"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e86495b7e7a840da",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a1781e46afc391bc",
+  "origen": "meta-web"
 }

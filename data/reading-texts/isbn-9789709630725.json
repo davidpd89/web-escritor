@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan Misterio y thriller en formato breve, con intriga contenida. No encaja con quien quiere novela extensa para adultos, porque Buscando lo Invisible de Alondra Chavarría tiene 164 páginas y está incluida en narrativa juvenil.",
+      "texto": "Novela juvenil es la adscripción editorial de Buscando lo Invisible, de Alondra Chavarría, con 164 páginas en castellano. Minuka Librostudio lo sitúa así para lectores jóvenes, y el título anuncia una búsqueda centrada en lo invisible. La extensión es la de una novela breve juvenil.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Buscando lo Invisible está en Tapa blanda y en Kindle. La tapa blanda de 164 páginas de Minuka Librostudio sirve para préstamo y regalo; en Kindle se lleva entero en el móvil y permite leer a oscuras.",
+      "texto": "Minuka Librostudio edita en castellano las 164 páginas de Buscando lo Invisible en tapa blanda. Kindle figura como alternativa para la novela juvenil de Alondra Chavarría. No consta audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La chica invisible, de Blue Jeans, comparte la palabra invisible en el título y el público juvenil. Buscando lo Invisible firma Alondra Chavarría y se presenta como búsqueda, no como retrato de una chica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408184782"
       ]
     }
   ],

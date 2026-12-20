@@ -4,25 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jodidas hormiguitas encaja con lectores de narrativa contemporánea que buscan una obra de extensión reducida. Sus 160 páginas permiten plantear una lectura en pocas sesiones, frente a quienes prefieren historias de mayor recorrido.",
+      "texto": "Apunta a lectores de ficción actual en castellano que sigan a David Rosa Gonzalez dentro de la narrativa contemporánea. Jodidas hormiguitas figura con fecha editorial 2026-11-16 bajo el sello Comitia Editorial Sl.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 160 páginas en castellano. Su extensión facilita llevar el ejemplar durante los desplazamientos diarios y permite distribuir la lectura en sesiones breves sin recurrir a un dispositivo electrónico.",
+      "texto": "La ficha de Jodidas hormiguitas, firmada por David Rosa Gonzalez, corresponde a una edición en tapa blanda de 160 páginas. Comitia Editorial Sl la publica en castellano con fecha 2026-11-16 y ISBN 9788412966589. Tampoco figuran edición en tapa dura, e-book ni audiolibro entre las opciones listadas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en la presencia del nombre David en el catálogo con El campo se despierta y El ciego que describía el mundo, aunque el primero remite a Víctor David López Díez y el segundo a David Martínez Álvarez (Rayden). A diferencia de esos títulos, Jodidas hormiguitas se edita en Comitia Editorial Sl con 160 páginas.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412245592",
+        "isbn-9788410257443"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3144776470ac39c3",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

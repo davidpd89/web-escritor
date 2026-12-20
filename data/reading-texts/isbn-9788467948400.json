@@ -1,39 +1,42 @@
 {
   "id": "isbn-9788467948400",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien aprende a dibujar manga y busca una entrega identificada en el título como 05 dentro de Como dibujar manga. No encaja con quien espera una historia con personajes, porque la propuesta es de técnica de dibujo.",
+      "texto": "Quien ya sigue Como dibujar manga encontrará aquí su entrega identificada en el título como el n.º 5: Tecnicas de dibujo manga 05: 5 (Como dibujar manga). La firman Ryosuke Takeuchi, MATSUMOTO y MORITA, y Norma Editorial la sitúa entre cómic y novela gráfica, arte y diseño. Su asunto declarado son las técnicas de dibujo manga, dentro de esa serie numerada.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, cómoda para abrirla junto al cuaderno de dibujo y consultar las 184 páginas por partes. Al ser papel, permite marcar páginas y volver a un ejercicio sin pantalla.",
+      "texto": "184 páginas componen el tomo impreso en tapa blanda y en castellano. No consta versión en Kindle ni en audiolibro entre los formatos citados. Para localizar exactamente esta salida sirven su fecha, 2024-10-25, y el ISBN 9788467948400.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Moriarty el patriota 19 comparte a Ryosuke Takeuchi, pero plantea una historia con Sherlock y Billy frente a McGinty. Apuntes de diseño de interiores: Principios básicos de escalas, espacios, colores y más también trabaja lo visual, aunque se centra en interiores y no en dibujo manga.",
+      "texto": "Técnicas de dibujo manga 2: Cánones y Proporciones (SIN COLECCION), de Hikaru Hayashi, comparte el aprendizaje del dibujo manga. Tecnicas de dibujo manga 05: 5 (Como dibujar manga) se diferencia por su numeración y por formar parte de Como dibujar manga.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467982534",
-        "isbn-9789587713718"
+        "isbn-9788467941944"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "549c77118f82b24c",
+  "fuente_hash": "166c3a804b1f7454",
   "origen": "meta-web"
 }

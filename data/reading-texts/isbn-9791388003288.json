@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gary Chudleigh y Daniel Coloma firman una entrega breve de misterio en viñetas, con el título identificado como el n.º 2. Quien busque una novela larga o una historia autoconclusiva en prosa encontrará aquí solo 24 páginas grapadas.",
+      "texto": "Every Last One 2 lleva las firmas de Gary Chudleigh y Daniel Coloma en Cartem Cómics, dentro de cómic y novela gráfica y misterio. El título lo identifica como el n.º 2, así que quien empiece por aquí entra en una serie ya iniciada. Sus 24 páginas grapadas lo sitúan como entrega breve, no como álbum extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "24 páginas en tapa blanda grapada se leen de una sentada y se guardan como una grapa de colección. No hay opción digital entre los formatos disponibles, así que la lectura pasa por el ejemplar físico.",
+      "texto": "Cartem Cómics lo edita grapado, con 24 páginas, y los formatos disponibles lo consigna en tapa blanda. Every Last One 2 no consta en Kindle.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ms. Tree 3. Un plato frío (Hard Case Crime), de Max Allan Collins y Terry Beatty, comparte cómic numerado y crimen en la colección. Every Last One 2 se diferencia por ser el n.º 2 según el título y por sus 24 páginas grapadas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388003172"
       ]
     }
   ],

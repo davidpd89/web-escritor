@@ -1,32 +1,40 @@
 {
   "id": "isbn-9781021298591",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga historia del derecho y quiere el reglamento para la policía de la ciudad de Guadalajara, expedido por el Supremo Gobierno. Quien busque normativa policial vigente, un manual de derecho administrativo actual o divulgación encontrará un documento histórico breve.",
+      "texto": "Guadalajara y su policía son el asunto del Reglamento Para La Policia De La Ciudad De Guadalajara: Expedido Por El Supremo Gobierno.... Sirve a quien busca esa norma local expedida por el Supremo Gobierno.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación es única: tapa blanda de Legare Street Press, en castellano. Reglamento Para La Policia De La Ciudad De Guadalajara: Expedido Por El Supremo Gobierno..., de Guadalajara (Mexico), tiene 40 páginas, así que se lee en una sesión y se guarda como un folleto. Para consultarlo basta con abrirlo por el artículo que interese, sin necesidad de un formato más resistente.",
+      "texto": "40 páginas en tapa blanda contienen el Reglamento Para La Policia De La Ciudad De Guadalajara. Legare Street Press lo editó en castellano el 2023-07-18. Es el único formato para esta norma expedida por el Supremo Gobierno.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Código Penal Del Estado De México... también recoge normativa de un ámbito territorial mexicano. La diferencia es que Guadalajara regula su policía mediante un reglamento, no un código penal estatal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021210913"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "704900ac8e0bc34a",
+  "fuente_hash": "5e37c30d90ca86d6",
   "origen": "meta-web"
 }

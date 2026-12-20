@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No/one de Brian Buccellato, Kyle Higgins, Geraldo Borges, Antonio Fuso, Mark Englert encaja con quien busca cómic y novela gráfica en la órbita de ciencia ficción y misterio y thriller. Su edición en tapa dura de 320 páginas de Norma Editorial lo sitúa para lector de viñeta, no para quien espera solo texto narrativo.",
+      "texto": "Brian Buccellato y Kyle Higgins firman No/one junto a Geraldo Borges, Antonio Fuso y Mark Englert, en un cómic y novela gráfica vinculado también a ciencia ficción. Sus 320 páginas marcan una lectura gráfica extensa, no un álbum breve.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, No/one presenta 320 páginas publicadas por Norma Editorial el 2026-10-23. Es el único formato entre los formatos disponibles, pensado para lectura en mesa y conservación en estantería.",
+      "texto": "Norma Editorial publica No/one en tapa dura, en castellano y con 320 páginas. Esa encuadernación es la única recogida en los formatos disponibles para el trabajo de Brian Buccellato y Kyle Higgins.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Encuentros cercanos, de Anabel Colazo, comparte vecindad gráfica con No/one, pero su título apunta a encuentros y no al juego de negación de No/one. Leviatán (edición integral) (Seinen) se distingue además por presentarse como edición integral, mientras No/one suma 320 páginas en tapa dura.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416400799",
+        "isbn-9791387962326"
       ]
     }
   ],

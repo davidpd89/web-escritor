@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una historia ambientada en Tokio y con una floristería como escenario. La novela de Yukihisa Yamamoto tiene 360 páginas y se sitúa en un comercio de barrio. No encaja con quien busca fantasía, relato breve o un libro infantil.",
+      "texto": "Yukihisa Yamamoto sitúa una pequeña floristería en Tokio dentro de GRANDES ÉXITOS DE ASIA. Neko Books publica la novela en castellano. Tokio y la floristería son las dos referencias que da el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 360 páginas resultan cómodas para leer en casa o llevar en el bolso. En Kindle se lleva entero en el móvil y permite avanzar en trayectos cortos. La tapa blanda conviene si se prefiere el papel; el Kindle, si se lee sobre todo fuera de casa.",
+      "texto": "Neko Books publica La pequeña floristería en Tokio, de Yukihisa Yamamoto, con ISBN 9788410427389 y 360 páginas en tapa blanda. GRANDES ÉXITOS DE ASIA identifica esta edición en castellano, fechada en 2026-04-15. Kindle es la alternativa; audiolibro no figura.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "isbn13",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bloom: volver a florecer (NARRATIVA GENERAL) comparte el florecer con la floristería de Yukihisa Yamamoto. Robbie Couch formula volver a florecer; Yamamoto localiza la floristería en Tokio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387595579"
       ]
     }
   ],

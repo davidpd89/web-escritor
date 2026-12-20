@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciclo de cine Japonés: Otros grandes cineastas, de Jesús Cortés, encaja con lectores de ensayo y arte y diseño que quieran ampliar el foco más allá de los nombres más citados del cine japonés. No encaja con quien busque manual técnico de rodaje o biografía única, porque plantea un ciclo de autores y consta de 152 páginas.",
+      "texto": "Ciclo de cine Japonés: Otros grandes cineastas se ocupa de otros grandes cineastas japoneses. Jesús Cortés lo escribe en 152 páginas, adscrito a ensayo y arte y diseño. Confluencias lo publica en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda y suma 152 páginas, formato ligero para llevar a la filmoteca, al aula o de viaje. La edición de Confluencias en tapa blanda permite anotar y releer sin peso.",
+      "texto": "Confluencias lo edita en tapa blanda de 152 páginas como formato único. No consta versión Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "John Ford (ESCRITOS SOBRE CINE DE MIGUEL MAROAS), de Miguel Marías, se centra en John Ford. Ciclo de cine Japonés: Otros grandes cineastas abarca en cambio a otros grandes cineastas japoneses.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399268997"
       ]
     }
   ],

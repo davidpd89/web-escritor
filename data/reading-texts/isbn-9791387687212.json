@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo interesados en nadadores de invierno y en el tiempo libre vinculado al agua fría. Quien busque ficción o una guía práctica paso a paso encontrará otro planteamiento en sus 224 páginas.",
+      "texto": "Ocho grados y los nadadores de invierno dan título y asunto al libro de Jordi Ballart Macabich. Clasificado en ensayo y ocio y aficiones, dedica 224 páginas a esos nadadores y a la temperatura que anuncia el título.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Ocho grados: Los nadadores de invierno resulta un ejemplar ligero de llevar para leer por capítulos fuera de casa, con 224 páginas en papel. Encaja mejor para lectura seguida y transporte diario que para dejarlo como volumen de consulta permanente. Es el único formato disponible, sin tapa dura ni edición digital.",
+      "texto": "224 páginas en tapa blanda suma Ocho grados: Los nadadores de invierno, de Jordi Ballart Macabich, en Barlin Libros. Se trata de una edición en castellano, entre ensayo y ocio y aficiones, fechada el 9 de septiembre de 2026. Ese impreso en tapa blanda es el único formato, con ISBN 9791387687212.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El árbitro / The Referee, de Augusto Cruz, comparte vecindad deportiva con Ocho grados. La diferencia es el centro: nadadores de invierno frente a la figura del árbitro que anuncia ese otro título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073877817"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59efc66993803328",
+  "fuente_hash": "957d15e404d65c34",
   "origen": "meta-web"
 }

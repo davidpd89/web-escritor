@@ -4,63 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores atraídos por textos históricos anotados y por el ensayo de Ignacio Méndez-Trelles Díaz; encaja peor con quien busca una lectura recreativa sin aparato crítico. Tiene 162 páginas y aparece bajo TEXTOS HISTÓRICOS Y CLÁSICOS.",
+      "texto": "Ignacio Méndez-Trelles Díaz firma esta traducción anotada de la séptima edición londinense, pensada para quienes buscan fuentes históricas y rituales de la masonería. Encaja con lectores de ensayo histórico que prefieren un texto breve, de 162 páginas, centrado en la tradición documental. Si buscas una síntesis divulgativa sin aparato textual, esta edición resulta más específica.",
       "evidencias": [
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Corresponde a una traducción anotada de la séptima edición londinense, editada en castellano por Editorial Masonica.es. Salió el 3 de diciembre de 2026 en tapa blanda con 162 páginas.",
+      "texto": "Editorial Masonica.es publica este volumen en castellano el 2026-12-03 con 162 páginas, encuadernación en tapa blanda e ISBN 9791388300400. Es el tercer título identificado como TEXTOS HISTÓRICOS Y CLÁSICOS en el catálogo de la editorial. La ficha de edición refleja el sello Tapa blanda · Editorial Masonica.es para esta tirada.",
       "evidencias": [
         "editorial",
-        "fecha_publicacion",
-        "formato_edicion",
         "idioma",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo"
+        "formato_edicion",
+        "isbn13",
+        "titulo",
+        "edicion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Se articula como traducción anotada de la séptima edición londinense, por lo que el trabajo gira en torno a un texto previo y a sus notas. La ficha lo sitúa en ensayo y el título lo asocia a TEXTOS HISTÓRICOS Y CLÁSICOS, dentro de la obra de Ignacio Méndez-Trelles Díaz. Conviene a quien busque aproximación documental más que una exposición libre sin aparato.",
+      "texto": "Tres golpes distintos: Traducción anotada de la séptima edición londinense: 3 (TEXTOS HISTÓRICOS Y CLÁSICOS) se aproxima a la masonería desde el texto anotado y su vínculo con la historia y la religión. La editorial sitúa la obra en ensayo dentro de su descripción, mientras el catálogo la agrupa en Historia y Religión y espiritualidad. Su extensión contenida permite leerla como pieza documental acotada.",
       "evidencias": [
-        "autores",
+        "titulo",
         "categorias",
         "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El catálogo recoge únicamente tapa blanda, un formato ligero para sus 162 páginas que facilita llevarlo y marcar anotaciones. No figura edición en tapa dura, Kindle ni audiolibro para comprar o escuchar en el móvil. Si el criterio principal es la portabilidad en papel, encaja con el uso previsto en la ficha.",
-      "evidencias": [
-        "edicion",
-        "formato_edicion",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda es el único formato disponible en esta publicación de Editorial Masonica.es, con 162 páginas en español. No hay alternativa en tapa dura, Kindle ni audiolibro en el catálogo actual. Para quien necesita consultar el texto anotado en papel, esta edición rústica cubre el recorrido completo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autoría con Atlas Masónico Universal: Una cartografía histórica y simbólica: 4 (LIBROS PRÁCTICOS), de Ignacio Méndez-Trelles Díaz, y con Enciclopedia de los ritos masónicos: Historia, estructura y simbolismo de 162 sistemas rituales: 4 (LIBROS PRÁCTICOS), de Ignacio Méndez-Trelles Díaz. A diferencia de esos repertorios amplios o del perfil biográfico de Personajes del Arte Real N.º 5: Wolfgang Amadè Mozart: 22, aquí pesa el trabajo de traducción anotada.",
+      "texto": "Atlas Masónico Universal: Una cartografía histórica y simbólica: 4 (LIBROS PRÁCTICOS), de Ignacio Méndez-Trelles Díaz comparte autor y marco masónico, pero privilegia la cartografía frente a la traducción anotada de Tres golpes distintos: Traducción anotada de la séptima edición londinense: 3 (TEXTOS HISTÓRICOS Y CLÁSICOS).",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9791388300356",
-        "isbn-9791388300387",
-        "isbn-9791388300301"
+        "isbn-9791388300356"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd40fa1a86af1203",
+  "fuente_hash": "3048a7d09cb72676",
   "origen": "gemini-web"
 }

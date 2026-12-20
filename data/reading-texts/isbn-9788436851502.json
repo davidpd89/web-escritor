@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciencia 5.0: Ciencia exponencial en la era de la IA (Ciencia Hoy), de Jorge Bravo Abad, encaja con quien quiere entender la ciencia actual en la era de la IA. No encaja con quien busque una novela o un manual técnico, porque la editorial lo incluye en ciencia y tiene 224 páginas de divulgación.",
+      "texto": "Jorge Bravo Abad escribe para quien quiere entender la ciencia exponencial en la era de la IA sin entrar en un manual técnico. Ciencia Hoy acoge esta divulgación científica de 224 páginas publicada por Ediciones Pirámide. La fecha editorial es el 16 de abril de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Ediciones Pirámide de Ciencia 5.0: Ciencia exponencial en la era de la IA (Ciencia Hoy), de Jorge Bravo Abad, deja subrayar y volver atrás en sus 224 páginas en castellano. En Kindle, ese mismo texto se lleva entero en el móvil para leer por capítulos fuera de casa. Si la lectura será en papel y con notas, la tapa blanda; si será en desplazamientos, el Kindle.",
+      "texto": "Ediciones Pirámide ofrece tapa blanda y Kindle para el libro de Jorge Bravo Abad sobre ciencia e IA. En papel son 224 páginas dentro de Ciencia Hoy. No consta audiolibro ni tapa dura entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia artificial y física: Un viaje compartido de descubrimientos: 16 (Física y ciencia para todos), también de Jorge Bravo Abad, se centra en la física. Ciencia 5.0 amplía el foco a la ciencia exponencial en la era de la IA.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410675353"
       ]
     }
   ],

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños de 4 a 8 años y a familias interesadas en compartir momentos de lectura. Sus 36 páginas encajan con quienes buscan cuentos breves, frente a lectores que ya prefieren novelas infantiles de mayor extensión.",
+      "texto": "¡Mira lo que hago! (Cuentos de 4 a 8 años), de Alejandra Melús, marca su franja en el propio título: de 4 a 8 años. Son cuentos en un volumen de 36 páginas de Durii Editorial. Esa extensión breve ayuda a decidir frente a álbumes o cuentos más largos para la misma edad.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura facilita la manipulación frecuente durante la lectura infantil y protege las páginas interiores. Con 36 páginas, permite organizar sesiones breves de lectura compartida en familia.",
+      "texto": "Durii Editorial publica ¡Mira lo que hago! (Cuentos de 4 a 8 años), de Alejandra Melús, en tapa dura de 36 páginas. La edición en castellano es del 2026-05-14 y solo consta ese formato. No hay Kindle para estos cuentos de 4 a 8 años.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bluey. Un cuento - Con amor de Bluey (Cuentos infantiles), de Bluey, es un cuento único de Bluey. Alejandra Melús reúne cuentos para 4 a 8 años bajo el gesto de ¡Mira lo que hago! (Cuentos de 4 a 8 años).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448865108",
+        "isbn-9788448869991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4bfc45d8cb1e20db",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

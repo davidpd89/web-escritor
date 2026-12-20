@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que leen relatos breves, por sus 80 páginas y su edición en tapa dura de Takatuka. Queda fuera quien busque un libro de preguntas y curiosidades o de juegos para preescolares.",
+      "texto": "Ulrich Hub titula Prohibido tirarse de bomba un libro infantil de 80 páginas, editado en castellano por Takatuka. La prohibición del título marca el conflicto visible y la fecha recogida es 2026-04-30.",
       "evidencias": [
+        "autores",
         "titulo",
+        "categorias",
         "numero_paginas",
+        "sinopsis_editorial",
         "editorial",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se puede elegir tapa dura, porque es el único formato disponible de esta edición de Takatuka. Esa encuadernación acompaña a un libro de 80 páginas pensado para lectores infantiles, fácil de sostener durante la lectura compartida y de guardar en la estantería infantil.",
+      "texto": "80 páginas reúne la tapa dura en castellano de Takatuka para Prohibido tirarse de bomba. Su ISBN 9791387718305 corresponde a esa encuadernación rígida fechada el 2026-04-30, única opción disponible.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aggie y el fantasma: Un álbum ilustrado sobre la convivencia y aprender a compartir (Àlbums Locomotora), de Matthew Forsythe, se presenta como álbum ilustrado sobre convivencia, frente a la prohibición de tirarse de bomba. Del revés 2. Voy a leer: Un cuento para leer solo, de Disney, se anuncia como cuento para leer solo y lleva el 2 en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387883249",
+        "isbn-9791387901479"
       ]
     }
   ],

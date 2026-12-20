@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance contemporáneo en una novela de 400 páginas de Antonio Hidalgo. El título lo identifica como el n.º 1 de Cerca de ti, así que quien prefiera una historia cerrada en un solo volumen puede notarlo.",
+      "texto": "Antonio Hidalgo abre con Tan cerca de ti (Cerca de ti 1) (Best Seller | Ficción) una serie identificada en el título como Cerca de ti 1. Es romance en castellano, pensado para empezar por este volumen antes que por entregas posteriores.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de bolsillo de Penguin Bolsillo. Con 400 páginas es un volumen para llevar y leer en papel, sin opción digital en esta ficha.",
+      "texto": "Penguin Bolsillo saca Tan cerca de ti (Cerca de ti 1) (Best Seller | Ficción) como libro de bolsillo en tapa blanda, con 400 páginas. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A dos metros de ti (Best Seller | Ficción), de Rachael Lippincott, comparte con Tan cerca de ti (Cerca de ti 1) (Best Seller | Ficción) la cercanía como eje del título y la misma colección Best Seller | Ficción. Difieren en autoría, Rachael Lippincott frente a Antonio Hidalgo, y en que Tan cerca de ti (Cerca de ti 1) (Best Seller | Ficción) se marca como inicio de Cerca de ti.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387871673"
       ]
     }
   ],

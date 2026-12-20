@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vladimir (Premio Lumen 2023) (Narrativa) encaja con lectores adultos que disfrutan del misterio con elementos de ciencia ficción y narrativa contemporánea. Leticia Martin firma una novela de 184 páginas, por lo que no encaja con quien busca un ensayo ni con quien espera una historia larga y coral.",
+      "texto": "Leticia Martin es la autora de Vladimir, identificado en el título con el Premio Lumen 2023. La novela tiene 184 páginas y se sitúa entre misterio, narrativa contemporánea y ciencia ficción.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 184 páginas se leen con comodidad y se llevan sin peso; en Kindle se lleva entero en el móvil. La edición de Lumen ofrece esas dos opciones, sin tapa dura ni audiolibro.",
+      "texto": "184 páginas en tapa blanda tiene Vladimir en la edición de Lumen, identificada con el Premio Lumen 2023 en el título. Kindle es la otra opción disponible para la novela de Leticia Martin, sin audiolibro registrado.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Expediente Hermes: Premio Minotauro 2025 (Ciencia Ficción), de Sabino Cabeza Abuín, comparte el componente de ciencia ficción y un premio en el título. Animal colonial (Hispánica), de Rodrigo Rey Rosa, se presenta en la colección Hispánica frente a Narrativa en Vladimir.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788445022450",
+        "isbn-9791387846251"
       ]
     }
   ],

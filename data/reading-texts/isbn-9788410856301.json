@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788410856301",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Derecho foral aragonés e identidad de los aragoneses guían las 464 páginas de Rafael Bernad Mainar. Quien busque derecho civil general sin arraigo territorial encontrará un estudio centrado en ese ordenamiento foral.",
+      "texto": "Rafael Bernad Mainar vincula el derecho foral aragonés con la identidad de los aragoneses en 464 páginas. Quien estudie ese derecho foral tiene aquí el planteamiento ya en el título de Aranzadi.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rafael Bernad Mainar desarrolla en 464 páginas El derecho foral aragonés, sello de identidad de los aragoneses, recogido por Aranzadi en tapa blanda. Es un volumen para consultar en mesa, subrayar y dejar marcadores en los apartados que se vayan a reutilizar. Llevarlo a diario exige cargar casi medio millar de páginas, por lo que su uso más cómodo es el estudio en un sitio fijo.",
+      "texto": "464 páginas en tapa blanda forman el volumen de Aranzadi sobre derecho foral aragonés. Es el único formato disponible para El derecho foral aragonés, sello de identidad de los aragoneses.",
       "evidencias": [
-        "autores",
         "numero_paginas",
-        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Democracia en tensión, de Alejandro Canonico, se sitúa en otro debate jurídico y político. Frente a ese título afín, Rafael Bernad Mainar se concentra en el derecho foral aragonés y los aragoneses.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410856288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9583ac77e4158d97",
+  "fuente_hash": "e4756ca33544a3d2",
   "origen": "meta-web"
 }

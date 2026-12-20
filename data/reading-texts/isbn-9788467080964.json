@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cookies sin drama, de Gisela Cruz Prim, encaja con lectores interesados en la repostería y, en particular, en preparar cookies. Sus 184 páginas ofrecen una extensión propia de un libro de cocina para consultar, no de una narración de ficción. Su temática resulta menos afín a quienes buscan cocina salada o platos principales.",
+      "texto": "Las cookies dan título a Cookies sin drama, de Gisela Cruz Prim. Editorial Espasa lo incluye en cocina.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 184 páginas de Cookies sin drama se presentan en tapa blanda, en una edición en castellano de Editorial Espasa. Este formato permite consultar el libro sobre una superficie de trabajo y volver a sus páginas durante la preparación de recetas. Su extensión es inferior a la de un volumen culinario de consulta más amplio.",
+      "texto": "Cookies sin drama, de Gisela Cruz Prim, sale solo en tapa blanda. Editorial Espasa lo edita con 184 páginas y fecha del 15 de abril de 2026. No hay Kindle ni audiolibro para este título de cocina.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "edicion",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cookies y rolls demasie (Cocina), de Marc Escursell, añade rolls a las cookies en su propio título. Bikinis creativos. Edición tapa blanda: Los mejores sándwiches del mundo (Cocina), de Joan Gurguí, se va a los sándwiches. Cookies sin drama se queda en cookies y lo firma Gisela Cruz Prim.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788448045999",
+        "isbn-9788448045975"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e2a5a39fed3a02c",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

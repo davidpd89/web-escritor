@@ -1,39 +1,54 @@
 {
   "id": "isbn-9788434435360",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la economía del arte contemporáneo y en las casas de subastas, como dice el subtítulo. Sus 336 páginas piden interés por el mercado del arte; no encaja con quien busque una novela.",
+      "texto": "Don Thompson examina la economía del arte contemporáneo y las casas de subastas. Quien sigue precios como el tiburón de 12 millones de dólares encuentra aquí ese mercado explicado en 336 páginas.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Precios del arte contemporáneo y funcionamiento de las casas de subastas forman el terreno de Don Thompson. El tiburón de 12 millones de dólares pone cifra y ejemplo a esa economía, publicada por Editorial Ariel el 2022-05-25.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda mantiene manejables sus 336 páginas para leer y subrayar en casa o llevar en una bolsa. Es un formato práctico para consulta por capítulos y para prestarlo sin el peso de un tomo rígido.",
+      "texto": "336 páginas en tapa blanda edita Editorial Ariel con ISBN 9788434435360, fechado el 2022-05-25. Esa presentación en castellano es la única registrada para El tiburón de 12 millones de dólares, sin Kindle disponible.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a El abecedario del coleccionista: Claves para orientarse en el mercado del arte (Abecedarios), de Ezio Pagano, por el mercado del arte. Se diferencia de Cómo crear y consolidar tu propia marca de joyería, de Jose Luis Fettolini, porque aquí el foco está en subastas y arte contemporáneo.",
+      "texto": "El abecedario del coleccionista: Claves para orientarse en el mercado del arte (Abecedarios) orienta a quien colecciona. El tiburón de 12 millones de dólares se diferencia por analizar casas de subastas y economía del arte contemporáneo con Don Thompson.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410650534",
         "isbn-9788410288065"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cf6d37a83b3b288",
+  "fuente_hash": "67428f9c30290ab5",
   "origen": "meta-web"
 }

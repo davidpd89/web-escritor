@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788448272128",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el arte y en la figura de Pepa L. Poquet, en un libro de Antoni Pinent y Josep-Vicent Mascarell. Sus 200 páginas no lo convierten en una lectura de una sentada breve ni en una novela.",
+      "texto": "Pepa L. Poquet: Traçar-Ordenar-Construir, firmado por Antoni Pinent y Josep-Vicent Mascarell, resulta útil para quienes buscan referencias de arquitectura y diseño centradas en el trazo y la construcción. El volumen se vincula con el trabajo de Generalitat Valenciana y reúne 200 páginas de contenido especializado en castellano.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, un formato práctico para un volumen de 200 páginas que se vaya a leer y consultar. Si se conserva junto a otros libros de arte, conviene evitar que la cubierta flexible se doble en los bordes.",
+      "texto": "Generalitat Valenciana publica este título únicamente en tapa blanda, con una extensión de 200 páginas en castellano. Su edición corresponde al sello Generalitat Valenciana bajo el ISBN 9788448272128, con fecha de publicación prevista para 2027-01-01.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a En algún lugar. Txema Rodríguez, de Paz Puente Greene, Txema Rodríguez: En algún lugar., Pepa L. Poquet: Traçar-Ordenar-Construir pone el acento en ordenar y construir desde el título, mientras el catálogo también incluye Joana Vasconcelos: Floración, de Instituto Valenciano de Arte Moderno: Joana Vasconcelos: Floración, de Instituto Valenciano de Arte Moderno. Ambos referentes comparten el anclaje en la creación visual, pero cada ficha responde a un recorte propio de autoría o institución.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448272012",
+        "isbn-9788448271954"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab8d1732c6ffad78",
-  "origen": "meta-web"
+  "fuente_hash": "80029e83361291ea",
+  "origen": "gemini-web"
 }

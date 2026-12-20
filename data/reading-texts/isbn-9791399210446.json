@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las ciudades de Concha Alós: 3 (Trazos) se dirige a lectores interesados en la literatura biográfica y el ensayo. Por su orientación hacia la no ficción, encaja menos con quienes buscan una novela de aventuras o una historia de evasión.",
+      "texto": "Amparo Ayora del Olmo aborda en Las ciudades de Concha Alós: 3 (Trazos) el cruce entre biografía y ensayo sobre Concha Alós; el título lo identifica como el n.º 3. Vincle Editorial lo publica en castellano el 2026-11-16 con 140 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 140 páginas en castellano. Su extensión permite llevar el ejemplar durante los desplazamientos y consultar pasajes concretos sin manejar un volumen demasiado extenso.",
+      "texto": "Tapa blanda · Vincle Editorial reúne las 140 páginas de Las ciudades de Concha Alós: 3 (Trazos) en una única presentación. No figuran otros formatos para el ISBN 9791399210446.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En relación con Carmen Martín Gaite (1925-2025) Un paradigma de mujer de letras (Serie Conmemorativa, XXI), de José Teruel Benavente, coincide en la revisión crítica de una escritora española. Se separa de Fernando Pessoa: La reconstrucción: 78 (Periplos), de Manuel Moya al centrarse en la figura de Concha Alós y no en la reconstrucción de Pessoa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410911475",
+        "isbn-9788419969200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "89d397f3a3664979",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

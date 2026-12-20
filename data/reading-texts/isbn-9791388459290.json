@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de los cómics humorísticos donde las capacidades sobrenaturales forman parte de la vida cotidiana de personajes jóvenes. Su planteamiento se aleja de las preferencias de quienes buscan fantasía centrada en grandes conflictos épicos o historias completamente realistas.",
+      "texto": "Mitsuru Si centra Yuru days 03 en el día a día de chicos con poderes sobrenaturales, con fantasía y humor como rasgos clasificados. Es cómic de 144 páginas y su numeración 03 indica continuidad dentro de la serie.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda utiliza el formato Bunko y contiene 144 páginas en castellano. Esta presentación compacta facilita llevar el cómic durante los desplazamientos y dedicarle sesiones de lectura fuera de casa, además de ocupar poco espacio en una colección física.",
+      "texto": "Arechi publica Yuru days 03 solo en tapa blanda, en edición bunko según consta en la ficha editorial. El tomo en castellano suma 144 páginas, lleva ISBN 9791388459290 y fecha 2026-10-29.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bug ego vol. 04 y Bienvenidos a pandemonia ofrecen otros cómics del catálogo para contrastar. Yuru days 03 se define por la convivencia diaria de chicos con poderes sobrenaturales, frente a esos títulos sin ese planteamiento en el nombre.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388487484",
+        "isbn-9788412992472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b38335f9b4f830df",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1195e94ad1206ab8",
+  "origen": "meta-web"
 }

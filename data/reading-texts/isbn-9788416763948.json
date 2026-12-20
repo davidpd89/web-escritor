@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Sócrates leído en cómic y novela gráfica de Francesco Barilli. Con 160 páginas, queda lejos de un tratado filosófico extenso solo en texto.",
+      "texto": "Sócrates es el personaje que da título a la obra de Francesco Barilli publicada por La Otra H el 2025-03-25. Quien busca ese nombre en una obra dibujada, y no en un ensayo firmado por otro autor, encuentra aquí esa combinación de personaje, autor y editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sócrates, de Francesco Barilli, consta en tapa blanda y Kindle, con 160 páginas. En papel es un volumen manejable para leer el cómic seguido, prestarlo o guardarlo junto a otros títulos del autor; en Kindle se lleva en pantalla y se lee fuera de casa sin cargar el ejemplar. La elección depende de si se prefiere pasar páginas físicas o leer en dispositivo.",
+      "texto": "160 páginas tiene la tapa blanda de Sócrates publicada por La Otra H. El mismo título de Francesco Barilli también está en Kindle, así que la elección queda entre esa edición impresa de 160 páginas y la versión en Kindle.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vincent Van Gogh: La tristeza durará para siempre, de Francesco Barilli, comparte autor con Sócrates pero cambia el personaje del título a Vincent Van Gogh. Aristóteles, de Alecos Papadatos, pone a Aristóteles como título y cambia de autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416763900",
+        "isbn-9791388003332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "504ffa1cb8b0cb25",
+  "fuente_hash": "06c64adc7cf27eb5",
   "origen": "meta-web"
 }

@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las historias de hadas, los poderes mágicos y la amistad entre protagonistas. La presencia de un monstruo y una trampa introduce situaciones de peligro que lo alejan de los cuentos centrados exclusivamente en experiencias cotidianas.",
+      "texto": "Winx Club sitúa en Winx Club: Vuelve la magia. Una magia especial: Cuento una misión en la que Bloom, Flora y el resto de hadas enfrentan una trampa de las Trix. Encaja con público infantil que busca una historia breve de magia y amistad centrada en el grupo.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 32 páginas en tapa dura permiten alternar la lectura autónoma con la acompañada por un adulto. La cubierta rígida protege el volumen durante las relecturas y facilita su conservación junto a otros cuentos infantiles.",
+      "texto": "Treinta y dos páginas reúne la edición en tapa dura de Planeta Junior, concebida como cuento de extensión corta. No figura alternativa digital ni de audio en este catálogo, por lo que la lectura se resuelve en ese volumen rígido.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Winx Club: Vuelve la magia. ¡A todo volumen!: Cuento mantiene el mismo formato de cuento y el universo de las Winx, pero cambia el episodio concreto frente a la trampa de las Trix de este título. En cambio, Winx Club: Vuelve la magia. Un hada nueva en Alfea: Narrativa desplaza el foco hacia el inicio en Alfea y una lectura más extensa que la del cuento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408330196",
+        "isbn-9788408330233",
+        "isbn-9788408330219"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f670125a1476e577",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

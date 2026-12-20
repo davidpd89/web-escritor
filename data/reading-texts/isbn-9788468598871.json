@@ -1,32 +1,34 @@
 {
   "id": "isbn-9788468598871",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren apuntes breves y variados con base económica, como Apuntes multidisciplinarios de Román Jiménez Vera y otros. No encaja con quien espera una novela o un tratado centrado en un único sector.",
+      "texto": "Román Jiménez Vera, Eloisa Mendoza Vázquez, José Adolfo Pérez De la Rosa y Arturo Magaña Contreras firman Apuntes multidisciplinarios. Quien busca apuntes de varios campos, sin una disciplina única en el título, tiene 221 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 221 páginas en la edición de Bubok Publishing. Ese formato permite subrayar y llevarlo en la mochila, y la extensión intermedia facilita consultarlo por temas sin ser un volumen pesado.",
+      "texto": "Apuntes multidisciplinarios, firmado por Román Jiménez Vera, Eloisa Mendoza Vázquez, José Adolfo Pérez De la Rosa y Arturo Magaña Contreras, está en tapa blanda con Bubok Publishing. Reúne 221 páginas, con fecha editorial 2026-10-01 y sin otro formato disponible.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Ciencia e Innovación Multidisciplinarias, de Román Jiménez Vera, Arturo Magaña Contreras y otros, que se centra en ciencia e innovación, Apuntes multidisciplinarios amplía el espectro desde la economía. Comparten autoría y carácter colectivo, pero el primero mira a la práctica científica y el segundo a claves económicas.",
+      "texto": "Ciencia e Innovación Multidisciplinarias comparte autores y el adjetivo multidisciplinarias. Apuntes multidisciplinarios se presenta como apuntes, mientras aquel título nombra ciencia e innovación.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788468598840"
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b486741013c9706",
+  "fuente_hash": "0c31337dc5fb785b",
   "origen": "meta-web"
 }

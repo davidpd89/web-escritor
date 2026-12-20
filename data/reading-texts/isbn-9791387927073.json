@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tierra o Luna. Parte 1, de Jade Khoo y Rubén Lardín, encaja con lectores adultos a los que les gustan la ciencia ficción y la novela gráfica. No encaja con quien busque una novela sin dibujos o una historia cerrada en un solo tomo, porque es la primera parte de un cómic de 296 páginas.",
+      "texto": "Jade Khoo y Rubén Lardín firman Tierra o Luna. Parte 1 (Sillón Orejero), y el título lo identifica como Parte 1. Astiberri Ediciones lo incluye en cómic y novela gráfica y ciencia ficción.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, y sus 296 páginas se benefician de un formato que protege el dibujo y aguanta la relectura. El tomo funciona bien para leer en casa y como regalo para lectores de cómic.",
+      "texto": "296 páginas componen la tapa dura en castellano de Astiberri Ediciones para Tierra o Luna. Parte 1 (Sillón Orejero). Su ISBN 9791387927073 corresponde a esa Parte 1 en Sillón Orejero, fechada el 2026-04-30.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sucesos críticos variados. Vol. 1 (Sillón Orejero), de Eric Zawadzki, Óscar Palmer, Deniz Camp, comparte Sillón Orejero y el 1, pero anuncia sucesos críticos variados frente a Tierra o Luna. Parte 1 (Sillón Orejero). El eternauta 1969, de Héctor Germán Oesterheld, Alberto Breccia, lleva 1969 en el título y cambia la alternativa Tierra o Luna por El eternauta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387927189",
+        "isbn-9788418897047"
       ]
     }
   ],

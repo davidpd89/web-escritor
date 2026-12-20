@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano con Una librera como amiga (GRANDES EMOCIONES), de Faith Hogan. La edición en tapa dura de Newton Compton Editores con 384 páginas lo sitúa como novela de largo medio para lectura en casa.",
+      "texto": "Faith Hogan sitúa Una librera como amiga (GRANDES EMOCIONES) en la narrativa contemporánea, con una librera como eje del título. Quien busca una novela extensa tiene aquí 384 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, Una librera como amiga (GRANDES EMOCIONES) mantiene las 384 páginas y aguanta mejor el uso continuado en estantería. Es el formato recogido para esta edición de Newton Compton Editores.",
+      "texto": "Newton Compton Editores ofrece Una librera como amiga (GRANDES EMOCIONES), de Faith Hogan, únicamente en tapa dura. Son 384 páginas en castellano de narrativa contemporánea, sin otro formato en la lista de disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La pequeña biblioteca de los recuerdos (GRANDES EMOCIONES), de Kate Storey, comparte colección y un espacio ligado a los libros, aunque su título apunta a los recuerdos. Anna Karénina (VINTAGE), de Lev Tolstói, se separa por autor y por colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410080607",
+        "isbn-9791388015878"
       ]
     }
   ],

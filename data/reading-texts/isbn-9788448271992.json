@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en textos para escena de Isabel Martí Piera, como indica el título Fes-me un lloc: 31 (Textos en escena). Sus 112 páginas no encajan con quien busque una novela larga o un libro de fotografías.",
+      "texto": "Isabel Martí Piera publica teatro en Fes-me un lloc: 31 (Textos en escena). El título lo identifica como el n.º 31 de Textos en escena, con 112 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Generalitat Valenciana, con 112 páginas de Isabel Martí Piera. Al ser breve y flexible, Fes-me un lloc: 31 (Textos en escena) se puede llevar a ensayos o clases, abrirlo sobre la mesa y marcar intervenciones sin cargar un tomo pesado. No consta tapa dura para conservarlo en estantería ni Kindle o audiolibro para consultarlo en pantalla o de oído.",
+      "texto": "Generalitat Valenciana lo ofrece en tapa blanda con 112 páginas. Solo consta ese formato disponible.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los días lentos: 36 (Textos en escena), de Lola Blasco Mena, comparte colección Textos en escena con otro número y autora. El narciso en su opinión, de Guillén de Castro, también es teatro sin esa colección en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448272036",
+        "isbn-9788448271916"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57c2e88f0bfcfd30",
+  "fuente_hash": "66359be693c31d5b",
   "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en una historia contemporánea sobre un trabajador al que confunden con un periodista. El banquetista: Crónica de un parásito, de Geling Yan, sigue ese giro inesperado en la vida de Dong Dan. No encaja con quien busque un libro infantil o una lectura centrada en un misterio criminal.",
+      "texto": "Dong Dan protagoniza este relato satírico cuando lo confunden con un periodista tras su paso como trabajador en reserva de una fábrica. La historia de Geling Yan gira en torno a ese equívoco y al giro inesperado que provoca en su rutina.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato cómodo para una lectura seguida. Sus 300 páginas se llevan bien en la mochila o en el bolso sin ocupar demasiado. También resulta adecuado para subrayar o marcar pasajes durante la lectura.",
+      "texto": "Editorial Más Al Este publica El banquetista: Crónica de un parásito en tapa blanda, con 300 páginas en castellano. Su fecha de publicación es 2026-11-02 y figura bajo el ISBN 9791399130836.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Adversaria del villano, de Hannah Nicole Maehrer, el título de Geling Yan parte de un enredo cotidiano ligado a una fábrica y al periodismo. Con Hacerse mayor es una mierda (Cómic | Novela gráfica), de Filipa Beleza, comparte presencia en el catálogo sin compartir el formato de viñetas de esa obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388108327",
+        "isbn-9788494980893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cd372298b5a32107",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

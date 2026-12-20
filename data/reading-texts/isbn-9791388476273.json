@@ -1,29 +1,47 @@
 {
   "id": "isbn-9791388476273",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apunta a quien reúne la colección de Eme Moragues y busca el volumen de the Big bands II; el título lo identifica como Vol. L. No es para quien quiere una historia general de las big bands fuera de esta serie, porque son 89 páginas enmarcadas en arte y diseño.",
+      "texto": "The Big bands II llega en el Vol. L de Eme Moragues, clasificado en Arte y diseño. Quien sigue ese bloque tiene aquí la segunda parte, ya en el volumen cincuenta, publicado por El Séptimo Cielo el 2026-10-01. Para ordenarlo importan tanto el II final como la L del volumen.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 89 páginas según la edición de El Séptimo Cielo. En tapa blanda resulta manejable para consulta y para completar la serie en la estantería.",
+      "texto": "89 páginas suma El Séptimo Cielo en tapa blanda para the Big bands II. La ficha no recoge otro formato para el Vol. L.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical eme moragues: Vol. XLIX + the Big bands I precede a este tomo y Obra musical eme moragues: Vol.Li + the Big bands III lo continúa. Los tres comparten bloque, autor y orden de partes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388476297",
+        "isbn-9791388476303",
+        "isbn-9791388476310",
+        "isbn-9791388476266",
+        "isbn-9791388476280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f48cd3ee37a991f0",
+  "fuente_hash": "c058199244bce5ab",
   "origen": "meta-web"
 }

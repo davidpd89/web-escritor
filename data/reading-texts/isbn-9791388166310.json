@@ -1,34 +1,51 @@
 {
   "id": "isbn-9791388166310",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue propuestas de arte y diseño e historia y busca Crónicas de un Tránsito, de Felipe SEGUIN OSORIO, publicado por Aache,editorial en castellano. No encaja con quien espera fantasía, terror o poesía, porque se mueve en historia, arte y diseño y tiene 206 páginas en tapa blanda.",
+      "texto": "Crónicas de un Tránsito, firmado por Felipe SEGUIN OSORIO, se dirige a lectores interesados en el cruce entre arte, diseño e historia. Publicado por Aache,editorial en castellano, reúne 206 páginas con fecha editorial del 2026-11-01.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 206 páginas en la edición de Aache,editorial, formato útil para consulta y subrayado. Crónicas de un Tránsito, de Felipe SEGUIN OSORIO, no figura en esta ficha en tapa dura, Kindle ni audiolibro para lectura en móvil o escucha.",
+      "texto": "Tapa blanda es la única opción del catálogo para Crónicas de un Tránsito, sin variantes en tapa dura, Kindle ni audiolibro. Esta tirada de Felipe SEGUIN OSORIO reúne 206 páginas en castellano bajo el ISBN 9791388166310. La ficha de Aache,editorial fija su fecha de publicación el 2026-11-01.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "GERMINAL: Diseño de Guerrilla coincide en el interés por el diseño y su memoria, mientras que Crónicas de un Tránsito articula su recorrido como crónicas bajo Aache,editorial. Gustavo Pedroza: 6 (Iberoamérica Gráfica. Maestros) prioriza la monografía gráfica de un creador, con un planteamiento distinto al de Felipe SEGUIN OSORIO.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419555588",
+        "isbn-9788419555632"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52f99ca24e6b7ca4",
-  "origen": "meta-web"
+  "fuente_hash": "0ad62c5987f41d33",
+  "origen": "gemini-web"
 }

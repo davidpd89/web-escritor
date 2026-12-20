@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la industria del videojuego y en las historias que la formaron. Tras la cortina de la industria del videojuego: Una serie de historias que dieron forma al mayor arte del mundo, de Pablo Fernandez-Vega Padilla, es un ensayo de 260 páginas, no una guía para jugar ni una novela.",
+      "texto": "La industria del videojuego es el centro de Tras la cortina de la industria del videojuego: Una serie de historias que dieron forma al mayor arte del mundo, de Pablo Fernandez-Vega Padilla. Es un ensayo construido como serie de historias según su subtítulo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Sugaar Editorial es en tapa blanda y reúne 260 páginas de ensayo sobre la industria del videojuego. Ese grosor se lleva en una mochila o en un bolso grande y permite subrayar y marcar páginas durante la lectura. Al ser el único formato disponible, quien prefiera leer en el móvil o escuchar el texto tendrá que buscar otra edición.",
+      "texto": "Sugaar Editorial presenta 260 páginas en tapa blanda. Tras la cortina de la industria del videojuego: Una serie de historias que dieron forma al mayor arte del mundo no consta en otro formato.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Critical Play: Una forma radical de diseñar juegos, de Mary Flanagan, comparte el interés por los juegos con Tras la cortina de la industria del videojuego: Una serie de historias que dieron forma al mayor arte del mundo. Mary Flanagan anuncia diseñar juegos, mientras Pablo Fernandez-Vega Padilla se sitúa tras la cortina de la industria del videojuego.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412890747"
       ]
     }
   ],

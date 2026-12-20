@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción y narrativa contemporánea dispuestos a una novela larga. Kys, de Tatiana Tolstaia, tiene 400 páginas, por lo que no encaja con quien busca una lectura breve o juvenil.",
+      "texto": "Tatiana Tolstaia firma 400 páginas clasificadas en ciencia ficción bajo el título Kys. Una sola palabra nombra un volumen extenso, sin subtítulo que lo explique. Esa brevedad del título contrasta con la longitud de la novela.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kys, de Tatiana Tolstaia, consta solo en tapa blanda en la edición de Malas Tierras Editorial. Sus 400 páginas forman un volumen grueso, más cómodo para sesiones largas en casa que para llevarlo a diario en el bolso. Al no constar Kindle, no hay opción de aligerar esa extensión leyéndolo en pantalla.",
+      "texto": "400 páginas en tapa blanda forman Kys, de Tatiana Tolstaia, en Malas Tierras Editorial. La salida en castellano, fechada el 2025-09-03, lleva el ISBN 9791399035704. Esta novela de ciencia ficción no tiene versión registrada en Kindle, audiolibro ni tapa dura.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984 (Áncora & Delfín), de George Orwell, comparte el campo de la ciencia ficción con Kys. George Orwell titula con un año, mientras Tatiana Tolstaia titula con la palabra Kys. Ninguno de los dos títulos nombra a un protagonista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788423365050"
       ]
     }
   ],

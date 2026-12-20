@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Enríquez Román firma en Pier Paolo Pasolini: Una biografía sentimental una lectura pensada para quienes buscan biografías y memorias centradas en una figura concreta. Con 350 páginas y publicación del 2026-04-07, encaja mejor con lectores habituados a perfiles literarios que con quienes prefieren ficción o manuales técnicos.",
+      "texto": "La vida de Pier Paolo Pasolini es el centro de esta biografía sentimental escrita por Javier Enríquez Román. El enfoque anunciado por el subtítulo introduce una dimensión personal en el retrato biográfico. Su clasificación en biografías y memorias y arte y diseño la sitúa entre las lecturas sobre figuras vinculadas a la creación artística.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "fecha_publicacion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Viejo Topo distribuye Pier Paolo Pasolini: Una biografía sentimental únicamente en Tapa blanda, con 350 páginas. Es una opción directa para estantería o consulta en papel cuando no se busca edición electrónica ni audio.",
+      "texto": "El Viejo Topo publica Pier Paolo Pasolini: Una biografía sentimental en tapa blanda, con 350 páginas en castellano. Esta edición de Javier Enríquez Román lleva el ISBN 9788410328747. Es el formato recogido para esta biografía sentimental.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antoni Gaudí, vida y obra (Biografía), de Armand Puig, comparte con Pier Paolo Pasolini: Una biografía sentimental el interés por reconstruir la vida de una figura vinculada al arte. El primero anuncia un recorrido por la vida y la obra de Antoni Gaudí, mientras que Javier Enríquez Román identifica su aproximación a Pier Paolo Pasolini como sentimental. La diferencia está en el enfoque biográfico declarado por cada título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387833732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b63c0e8972dc145",
-  "origen": "gemini-web"
+  "fuente_hash": "174fe8743c3c3af8",
+  "origen": "copilot-web"
 }

@@ -4,49 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los primeros lectores son el público de este libro de cartón de Édouard Manceau. La pregunta sobre cómo conseguir un beso que plantea el título permite situar la lectura en el ámbito de las muestras de afecto.",
+      "texto": "Orientado a bebés y lectores iniciales, ¿Cómo se consigue un beso? (Édouard Manceau) plantea la búsqueda de un beso para mamá. La propuesta de Édouard Manceau consta de 10 páginas con trazos y contrastes cromáticos.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Kókinos publica este ejemplar en castellano bajo el sello Libro de cartón · Editorial Kókinos, con ISBN 9791387686611. Su fecha de publicación es el 17 de febrero de 2027 e incorpora esquinas redondeadas.",
+      "evidencias": [
+        "editorial",
+        "idioma",
         "edicion",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "¿Cómo se consigue un beso? (Édouard Manceau) permite plantear en voz alta la pregunta que da nombre al libro durante la lectura compartida. El beso puede servir como punto de partida para conversar con el pequeño lector sobre las muestras de cariño.",
+      "texto": "Funciona como un juego compartido en voz alta mientras se pasa de una página a otra. Las ilustraciones marcadas sirven de apoyo visual para acompañar el recorrido hasta conseguir un beso.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Kókinos presenta este título de Édouard Manceau en un libro de cartón de 10 páginas. El volumen pertenece al formato de tapa dura y está publicado en castellano.",
+      "texto": "Tapa dura es la única opción disponible en el catálogo para ¿Cómo se consigue un beso? (Édouard Manceau). Reúne 10 páginas en un formato cartonado y manejable de Editorial Kókinos.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "titulo",
+        "numero_paginas",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¿Cómo se consigue un beso? (Édouard Manceau) y A dormir (Abrazalibro), de Susaeta Ediciones, presentan desde sus títulos situaciones cercanas a la infancia. El primero plantea una pregunta relacionada con el afecto, mientras que el segundo centra su título en el momento de dormir.",
+      "texto": "Frente a Libro sonoro (Hervé Tullet), centrado en sonidos dibujados a mano y trazos, aquí el foco recae en la escena afectiva hacia mamá. Con Buenas noches, osito comparte el terreno de la rutina breve para los más pequeños, pero prescinde del motivo del sueño.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370340629"
+        "isbn-9791387686529",
+        "isbn-9791370344306"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bf7a7e392fca151",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e513e39415d22454",
+  "origen": "gemini-web"
 }

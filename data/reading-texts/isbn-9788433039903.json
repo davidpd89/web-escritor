@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La búsqueda de lo esencial orienta En busca de lo esencial: 254 (Serendipity), de Manuel Coronado Castillo, hacia lectores adultos interesados en desarrollo personal. Su adscripción editorial a la autoayuda, la psicología y el ensayo lo diferencia de la narrativa de ficción. No es la elección más ajustada para quien necesite un manual académico especializado en psicología.",
+      "texto": "Manuel Coronado Castillo plantea buscar lo esencial en el número 254 de Serendipity. Su lector es quien sigue esa colección de autoayuda y psicología buscando una orientación personal concreta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En busca de lo esencial: 254 (Serendipity) reúne 256 páginas en una edición de tapa blanda publicada por Desclée de Brouwer. El formato físico permite interrumpir la lectura y retomar apartados durante una consulta personal. Su extensión sitúa el volumen por encima de un folleto breve y permite organizar la lectura en varias sesiones.",
+      "texto": "Desclée de Brouwer presenta En busca de lo esencial en tapa blanda y 256 páginas, como número 254 de Serendipity. No hay alternativa en otro formato para esta edición de Manuel Coronado Castillo. Su publicación editorial es 2026-03-02.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Así es la ansiedad: 256 (Serendipity) comparte colección y se concentra en la ansiedad, mientras Manuel Coronado Castillo titula su búsqueda en torno a lo esencial. Abecedario emocional (Serendipity): 252 ordena lo emocional como abecedario, un planteamiento distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433040015",
+        "isbn-9788433039699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f5bb1edd6d980a4b",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

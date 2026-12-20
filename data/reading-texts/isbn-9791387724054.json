@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de romance que buscan una novela larga, de 432 páginas, de Hannah Cowan, publicada por Montena en castellano. La extensión pide tiempo y ganas de seguir una historia sentimental con calma. Quien prefiera un relato breve o un género distinto puede no encontrar aquí lo que busca.",
+      "texto": "Amor sin riendas (Lo más visto), de Hannah Cowan, se sitúa en romance y novela juvenil según Montena. La colección Lo más visto aparece en el propio título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Montena en castellano solo se ofrece en tapa blanda, con 432 páginas. Ese grosor se nota en la mano y en el bolso, por lo que se lee con más comodidad en casa o en trayectos largos. La tapa blanda lo hace manejable para marcar el punto de lectura y retomarlo en sesiones cortas.",
+      "texto": "432 páginas en tapa blanda reúne Amor sin riendas (Lo más visto). Montena ofrece ese formato en castellano.",
       "evidencias": [
-        "editorial",
-        "idioma",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Black & Blue: No debí retarlo (Lo más visto), de Ariana Godoy, comparte la colección Lo más visto con Amor sin riendas (Lo más visto). Duérmete, niña (Lo más visto), de Mia Sheridan, también lleva esa marca, con otro título y otra autora.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387724153",
+        "isbn-9788410050914"
       ]
     }
   ],

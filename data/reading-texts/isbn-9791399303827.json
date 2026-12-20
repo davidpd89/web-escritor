@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de las novelas históricas combinadas con elementos de misterio. Sus 538 páginas se ajustan menos a quienes buscan una narración breve o prefieren aproximarse al pasado mediante textos exclusivamente documentales.",
+      "texto": "Recorridos por la historia acoge El arcón del diablo, de Santiago Blasco, y el título lo identifica como el n.º 2. Novela histórica y misterio se cruzan en una extensión de 538 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reduce el peso que supondría una encuadernación rígida para una novela de 538 páginas. Por su extensión, el ejemplar físico permite distribuir la lectura en numerosas sesiones y utilizar un marcapáginas para retomarla.",
+      "texto": "538 páginas en tapa blanda publica Tinta y Seda S.l. para El arcón del diablo: 2 (Recorridos por la historia). Esa es la única encuadernación registrada para Santiago Blasco en este título.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El anillo de Boabdil, de Antonio de Rosa, comparte con El arcón del diablo el recurso a un objeto en el título. Santiago Blasco añade la marca Recorridos por la historia y la numeración 2, ausentes en el título de Antonio de Rosa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399180701"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cda27a40170a51cc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

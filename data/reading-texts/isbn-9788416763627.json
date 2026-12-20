@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren acercarse a Mary Shelley en cómic y biografía, en 136 páginas de Alessandro Di Virgilio. La lectura combina dibujo y relato de una vida, así que pide gusto por las viñetas y por las semblanzas. No encaja con quien busque solo texto corrido, una novela sin dibujos o una lectura infantil.",
+      "texto": "Alessandro Di Virgilio firma Mary Shelley: El sueño eterno: 0, un cómic centrado en Mary Shelley. Sus 136 páginas lo sitúan como volumen gráfico breve sobre una autora nombrada en el título.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en papel, con 136 páginas. Así las páginas dibujadas se ven a tamaño físico, se hojean con facilidad y el volumen breve se guarda bien junto a otros cómics. No consta opción para leerlo en pantalla.",
+      "texto": "136 páginas en tapa blanda recogen Mary Shelley: El sueño eterno: 0, de Alessandro Di Virgilio. La Otra H lo publicó el 2021-09-07 en castellano como cómic y novela gráfica en un solo formato impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angela Davis: 0, de Mel Zohar, comparte el esquema de nombre propio seguido de 0 en el título. Mary Shelley: El sueño eterno: 0 añade un subtítulo, El sueño eterno, que el otro volumen no muestra.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416763665"
       ]
     }
   ],

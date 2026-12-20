@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788409924509",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja o se forma en Manuales y formación y necesita un texto centrado en Tratamiento del dolor de espalda de origen musculoesquelético: Del diagnóstico al intervencionismo regenerativo con ozonoterapia, PRP y técnicas mínimamente invasivas, de Omar González Salgado. No encaja con quien busca una lectura general sobre salud sin enfoque clínico musculoesquelético.",
+      "texto": "Omar González Salgado escribe sobre dolor de espalda de origen musculoesquelético, del diagnóstico al intervencionismo regenerativo. Quien trabaje ese tratamiento con ozonoterapia y PRP encuentra aquí su recorrido.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Diagnóstico, ozonoterapia, PRP y técnicas mínimamente invasivas forman la secuencia que anuncia el título. Su uso es seguir ese paso del diagnóstico al intervencionismo regenerativo.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 204 páginas se prestan al subrayado y a la consulta en mesa, con edición de Omar González Salgado en castellano. En Kindle, esas mismas 204 páginas se llevan en el móvil para repasar el diagnóstico y las técnicas mínimamente invasivas fuera de casa.",
+      "texto": "204 páginas en tapa blanda y versión Kindle componen los formatos disponibles. La edición impresa la firma Omar González Salgado como editorial.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ejercicio terapeutico en el tratamiento del dolor comparte el tratamiento del dolor como objeto. Aquel pone el acento en ejercicio terapéutico, mientras Omar González Salgado va del diagnóstico a ozonoterapia, PRP y técnicas mínimamente invasivas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413825601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f2e350c5e9729de",
+  "fuente_hash": "ddf756f4fe4915b1",
   "origen": "meta-web"
 }

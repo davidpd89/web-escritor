@@ -1,54 +1,58 @@
 {
   "id": "isbn-9788420462721",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la literatura de viajes y en Portugal desde la mirada de José Saramago. Sus 776 páginas y su edición ilustrada con fotografías lo distinguen de una guía breve destinada únicamente a organizar desplazamientos.",
+      "texto": "Lectores de José Saramago que quieren recorrer Portugal en prosa, no con rutas prácticas, encuentran 776 páginas ilustradas con fotografías. Alfaguara publicó Viaje a Portugal el 2022-06-16 dentro de Hispánica.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Alfaguara se distingue por incorporar fotografías, tal como señala su título. Publicada en tapa dura el 16 de junio de 2022, reúne 776 páginas en castellano dentro de la colección Hispánica.",
+      "texto": "Fotografías y colección Hispánica distinguen esta entrega de Alfaguara frente a ediciones sin ilustrar de Viaje a Portugal. José Saramago firma un volumen de 776 páginas fechado el 2022-06-16, ISBN 9788420462721.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con 776 páginas y fotografías. Su encuadernación rígida favorece la conservación y la consulta de las imágenes, aunque el volumen resulta menos cómodo de transportar que un libro de menor extensión.",
+      "texto": "776 páginas en tapa dura componen el ejemplar ilustrado con fotografías de Alfaguara. Su ISBN 9788420462721 corresponde a esa presentación en castellano de José Saramago, única entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "isbn13",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De este mundo y del otro | Las maletas del viajero (Contemporánea | Narrativa) comparte la autoría de José Saramago y la temática viajera. Mientras este título se presenta dentro de la narrativa contemporánea, la obra dedicada a Portugal combina la literatura de viajes con una edición ilustrada mediante fotografías.",
+      "texto": "El viaje de mi padre (Hispánica), de Julio Llamazares, comparte colección Hispánica y tema de viaje. Viaje a Portugal se diferencia por la autoría de José Saramago y por sus fotografías.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466359870"
+        "isbn-9788420479279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f048fe99b49be800",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0feb88ce6109254f",
+  "origen": "meta-web"
 }

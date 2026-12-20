@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren conocer la vida profesional de un bombero contada por Juan José Palomo Fernández. No encaja con quien busque una novela inventada, porque la editorial lo incluye en biografías y memorias.",
+      "texto": "Un bombero con vértigo es el centro de estas memorias de Juan José Palomo Fernández, clasificadas en biografías y memorias. El contraste entre el oficio de bombero y el vértigo define la experiencia personal que anuncia el título. Diversidad Literaria lo publica en castellano el 2026-10-22.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer las 112 páginas de Memorias de un bombero con vértigo de una sentada. La edición es de Diversidad Literaria en castellano.",
+      "texto": "Memorias de un bombero con vértigo, de Juan José Palomo Fernández, se publica en Diversidad Literaria únicamente en tapa blanda. El volumen en castellano suma 112 páginas y se clasifica en biografías y memorias, con fecha 2026-10-22. No hay Kindle ni audiolibro que permitan leer estas memorias en otro soporte.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atrevi2: Emprendedores en primera persona, de Manuel Fernández, reúne voces de emprendedores. Memorias de un bombero con vértigo se concentra en cambio en Juan José Palomo Fernández y en su oficio de bombero.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789569986949"
       ]
     }
   ],

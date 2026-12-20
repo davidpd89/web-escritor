@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer poesía de autoras de la generación del 27 y busca una antología temática. No encaja con quien busca novela o estudio histórico extenso, porque Las Sinsombrero: Poesía de las mujeres de la generación del 27: 50 (Colección Inversa) reúne poemas en 206 páginas.",
+      "texto": "Las Sinsombrero: Poesía de las mujeres de la generación del 27: 50 (Colección Inversa) reúne versos vinculados a la generación del 27 bajo la firma de Averso Poesía. Su ficha pertenece a Poesía y lleva fecha editorial del 2026-10-15.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 206 páginas en edición de Averso Poesía. Ese formato permite marcar poemas y conservar la edición en estantería, más estable que la lectura solo en pantalla.",
+      "texto": "Las Sinsombrero: Poesía de las mujeres de la generación del 27: 50 (Colección Inversa), firmado por Averso Poesía, figura únicamente en Tapa blanda con 206 páginas en es. La ficha lo detalla como Tapa blanda · Averso Poesía, publicado el 2026-10-15 con ISBN 9791388327421 y adscrito a Poesía. Si buscas lectura en papel dentro de Colección Inversa, esta edición concentra todo el volumen sin variantes digitales ni de tapa dura en el catálogo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "edicion",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Antología final: 282, de Varios autores, esta antología acota el recorte a las mujeres de la generación del 27, y se distancia de Antología de la poesía taiwanesa contemporánea (Ediciones Especiales), de Luisa Shu-Ying Chang, Luisa Cheng-Fan Chen, centrada en otro ámbito geográfico y temporal. Ambas aparecen listadas como afines en el catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387745615",
+        "isbn-9788412931075"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6c24f12938f1bbb8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

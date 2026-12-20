@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve, en 152 páginas de Elena Mesa. Quien prefiera novelas extensas o de género muy marcado encontrará aquí una propuesta más corta y abierta.",
+      "texto": "Sé morir, de Elena Mesa, se presenta como narrativa contemporánea y también como novela juvenil en la clasificación editorial. Su título en primera persona marca el tono de partida para quien busque una novela breve.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Editorial Tránsito convierte sus 152 páginas en un libro ligero, fácil de llevar y de marcar con lápiz al releer. En Kindle, Sé morir queda en el móvil para leer en trayectos cortos y retomar justo donde se dejó. Quien subraye mucho preferirá el papel; quien lea fuera de casa, la versión digital.",
+      "texto": "Editorial Tránsito lo da en tapa blanda con 152 páginas y también en Kindle. La diferencia está entre el impreso de 152 páginas y la lectura digital de Sé morir.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madelaine antes del alba, de Sandrine Collette, pone un nombre propio al frente, frente al verbo de Sé morir. Riesgo para la salud, de Mathilde Forget, desplaza el foco hacia la salud ya desde el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399017120",
+        "isbn-9791399070156"
       ]
     }
   ],

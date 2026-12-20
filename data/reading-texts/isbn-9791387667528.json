@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791387667528",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La astrología humanista y la relación entre metales y personalidad delimitan el público de La fuerza sanadora de los metales: Astrología humanista y el quinto pilar de la personalidad (ENIGMAS Y CONSPIRACIONES). Es una lectura para adultos interesados en enfoques espirituales y astrológicos. No responde a quien busque un manual clínico de tratamientos médicos ni una introducción científica a la metalurgia.",
+      "texto": "La fuerza sanadora de los metales: Astrología humanista y el quinto pilar de la personalidad (ENIGMAS Y CONSPIRACIONES) une metales, astrología humanista y personalidad. Josep Guarch lo desarrolla en 480 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 480 páginas de La fuerza sanadora de los metales: Astrología humanista y el quinto pilar de la personalidad (ENIGMAS Y CONSPIRACIONES) pueden leerse en tapa blanda o Kindle. La tapa blanda facilita la consulta física y el uso de marcadores; Kindle permite llevar el volumen completo en un lector electrónico o en el móvil. Ambos formatos ofrecen distintas formas de acceder al mismo título de Josep Guarch.",
+      "texto": "Josep Guarch aparece en Luciérnaga CAS con tapa blanda y Kindle como formatos disponibles. La fuerza sanadora de los metales alcanza 480 páginas en la edición impresa en castellano. Su fecha es 2026-03-18 y su ISBN, 9791387667528.",
       "evidencias": [
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "autores"
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo descifrar tu personalidad: Astrología, eneagrama, tarot y otras herramientas espirituales y psicológicas para conocerte mejor (Somos B), de AstroSomething, también une astrología y personalidad. La fuerza sanadora de los metales añade los metales y el quinto pilar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466684620"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dffd378d223c9ead",
-  "origen": "copilot-web"
+  "fuente_hash": "ce22de74b56f71a5",
+  "origen": "meta-web"
 }

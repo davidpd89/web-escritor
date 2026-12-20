@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788411680486",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes y lectores que necesitan comprender los fundamentos técnicos de la navegación aérea. Su atención a los procedimientos operativos, las comunicaciones y la regulación del espacio aéreo responde a necesidades formativas más que al interés recreativo por la aviación.",
+      "texto": "José Antonio Calvo ordena su materia desde la cartografía hasta los satélites, pasando por electromagnetismo, tránsito aéreo remoto y aeronaves no tripuladas. Las referencias normativas citadas son OACI y EASA, en ámbitos nacional, europeo y global.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 282 páginas para el estudio de la navegación aérea. El ejemplar físico permite anotar conceptos técnicos y consultar de nuevo los apartados dedicados a procedimientos, comunicaciones o normativa aeronáutica.",
+      "texto": "UAM Ediciones incluye Fundamentos de Navegación Aérea: 18 (Postgrado), de José Antonio Calvo, en tapa blanda. La edición en castellano tiene 282 páginas y fecha editorial 2026-11-16.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Seguridad en la aviación. De la gestión de riesgos al impacto ambiental (Alfaomega) comparte el campo de la aviación, pero se orienta a riesgos e impacto ambiental. Fundamentos de Navegación Aérea: 18 (Postgrado) se centra en cartografía, electromagnetismo, espacio aéreo y vigilancia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426742810"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61852bc5f9175d3a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b46f9237aaabd031",
+  "origen": "meta-web"
 }

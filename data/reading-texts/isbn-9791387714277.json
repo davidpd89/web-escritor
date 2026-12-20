@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La figura de Lucrecia Borgia sitúa El mirto y el puñal: La novela de Lucrecia Borgia en el terreno de la ficción histórica centrada en personajes reconocibles. Sus 640 páginas y su temática encajan con lectores adultos interesados en novelas históricas extensas, pero menos con quienes buscan una lectura breve o ambientaciones contemporáneas.",
+      "texto": "Juanjo Braulio pone a Lucrecia Borgia como reclamo de El mirto y el puñal, subtitulado La novela de Lucrecia Borgia. Istoría lo clasifica en narrativa contemporánea y novela histórica. Son 640 páginas, una extensión larga para seguir a ese personaje nombrado.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 640 páginas de El mirto y el puñal: La novela de Lucrecia Borgia pueden leerse en tapa dura o Kindle. La edición física de Istoría ofrece una encuadernación rígida para conservar el volumen en la biblioteca o regalarlo; Kindle permite transportar toda la novela en un dispositivo sin cargar con el peso del libro.",
+      "texto": "640 páginas salen en tapa dura con Istoría y también en Kindle. El volumen impreso es esa edición en castellano de El mirto y el puñal.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El misterio de la pintora rebelde, de Chiara Montani, nombra a una pintora rebelde y un misterio. El mirto y el puñal nombra a Lucrecia Borgia en su subtítulo, así que el personaje histórico anunciado cambia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387714376"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4e5409537491d260",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

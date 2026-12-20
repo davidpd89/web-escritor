@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El recuerdo perfecto se dirige a lectores de narrativa romántica contemporánea que buscan una lectura centrada en las relaciones sentimentales. Sus 408 páginas ofrecen una extensión distinta de la que buscan quienes prefieren relatos amorosos breves.",
+      "texto": "Xavier Rush, veterinario, y Samantha protagonizan una cita que choca con una crisis familiar que impide empezar una relación. Quien busque romance contemporáneo con distancia y tiempo como obstáculos tiene aquí ese conflicto.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Xavier Rush aparece como veterinario con una gatita en brazos y mete la pata al hablar, hasta admitir su error ante Samantha. Una cita aparentemente interminable choca después con la crisis familiar de ella. Distancia y tiempo impiden que ambos olviden aquella noche.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un ejemplar físico de 408 páginas para leer en casa o regalar. La versión Kindle permite llevar el libro completo en el móvil o en un lector electrónico sin cargar con el volumen impreso.",
+      "texto": "408 páginas en tapa blanda de Contraluz forman El recuerdo perfecto, de Abby Jimenez. Kindle es la alternativa disponible.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "All your perfects, de Colleen Hoover, arranca con Quinn encontrando al amor de su vida ante la puerta de su prometido. Samantha y Xavier Rush, en cambio, ya han tenido su cita y deben afrontar la crisis familiar y la distancia.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410391833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "414bb6ca746b4ebc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1cf947a39272dd09",
+  "origen": "meta-web"
 }

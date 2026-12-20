@@ -4,35 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia de la medicina y el papel de las mujeres en acontecimientos históricos. Su enfoque biográfico responde mejor a quienes desean conocer una trayectoria personal que a quienes buscan un manual sobre vacunación.",
+      "texto": "Atrae a quien busca la trayectoria de Isabel Zendal en una obra firmada por María Lara y Laura Lara Martínez. Sekotia la edita en castellano con 208 páginas y fecha del 17 de marzo de 2026.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro aborda la figura de Isabel Zendal y su participación en la difusión de la vacuna contra la viruela. María Lara y Laura Lara Martínez sitúan esta contribución sanitaria en el terreno de la biografía histórica, con la protagonista como eje del relato.",
+      "texto": "El traslado de la vacuna de la viruela centra Isabel Zendal: La mujer que llevó la vacuna de la viruela al fin del mundo (Biblioteca de Historia). Conecta con el público biográfico e histórico por su relato sobre el seguimiento sanitario de aquella expedición.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Sekotia reúne 208 páginas en castellano. Su extensión permite abordar la trayectoria biográfica en varias sesiones de lectura y llevar el ejemplar durante desplazamientos sin cargar con un volumen especialmente extenso.",
+      "texto": "Conviene elegir esta edición en tapa blanda si buscas un volumen de 208 páginas en castellano firmado por María Lara y Laura Lara Martínez. Sekotia no registra alternativa en tapa dura ni edición digital para este título, asociado al ISBN 9791387812447. La publicación data del 2026-03-17 dentro de la colección Biblioteca de Historia, encuadrada en biografías y memorias e historia.",
       "evidencias": [
+        "formatos_disponibles",
+        "edicion",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles",
         "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
+        "titulo",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Juan sebastian elcano: El buque, el hombre y el legado de su gesta (Biblioteca de Historia), de Agustín R. Rodríguez González, comparte colección y enfoque biográfico-histórico, pero gira en torno a otra figura. Frente a Galleteras: La otra memoria de la galleta maria: 40, de Laura Sanz Corada, se aparta de la memoria industrial para centrarse en la expedición vacunal.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387713133",
+        "isbn-9791387812911"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a1f697a26710269b",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -1,31 +1,44 @@
 {
   "id": "isbn-9791388279225",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Ocio y aficiones que quieren un libro de Temas de Hoy para elegir entre 6.400 solteros. No encaja con quien busca una novela larga con trama histórica, ya que son 224 páginas de juego participativo.",
+      "texto": "El planteamiento de La pareja ideal para Emma: ¿Serás capaz de encontrar al pretendiente perfecto entre los 6.400 solteros más cotizados? (Voces de hoy) atrae a quien disfruta con propuestas de entretenimiento centradas en la selección de pretendientes. Elizabeth Godwin firma este volumen de 224 páginas en Temas de Hoy, publicado el 2026-09-23. Dentro del sello Voces de hoy, combina el juego de búsqueda con un marco de época.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 224 páginas en la edición de Temas de Hoy. Ese tamaño se lleva en bolso, se subraya y se presta, sin necesidad de versión digital para este título.",
+      "texto": "La única opción es Tapa blanda, correspondiente a la edición de Temas de Hoy en castellano. Reúne 224 páginas con encuadernación flexible identificada como tapa blanda. No figuran alternativas digitales ni en audio para este título.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Murdle: La universidad del crimen: Gradúate con honores y conviértete en el gran experto en deducción (Voces de hoy), de G. T. Karber, que gira en torno a la deducción criminal, este título plantea elegir pareja entre 6.400 solteros. Con El reto madre: 80 desafíos para jugar con tu madre y compartir algo más que ADN (Voces de hoy), de Varios autores, coincide en pertenecer a Voces de hoy y en el formato lúdico, pero cambia la dinámica de pareja familiar por un reto de selección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387869779",
+        "isbn-9791387869939"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1d4f5344823a64f",
-  "origen": "meta-web"
+  "fuente_hash": "49481680a891593d",
+  "origen": "gemini-web"
 }

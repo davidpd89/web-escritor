@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue series de investigación con inspector protagonista y casos cerrados en cada entrega. El título lo identifica como el n.º 3, así que encaja mejor si ya conoce a inspector Castro o si busca misterios breves de 110 páginas; no es para quien quiere una novela larga y autoconclusiva sin continuidad.",
+      "texto": "Juanjo Romero presenta un caso del inspector Castro en Más noches que la luna, identificado en el título como 3 de La cambra. Es misterio en 110 páginas, una extensión breve para una novela de inspector.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda. Con 110 páginas en tapa blanda de Lletra Impresa Edicions, pesa poco y se lee en una tarde, útil para llevar o para préstamo. Al ser la edición de noviembre de 2026, conserva el formato original previsto por la editorial.",
+      "texto": "Lletra Impresa Edicions publica Más noches que la luna: Un caso dels inspector Castro: 3 (La cambra) solo en tapa blanda. Son 110 páginas en castellano, con ISBN 9791399125481 y fecha 2026-11-03. Kindle, audiolibro y tapa dura quedan fuera de los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "idioma",
+        "isbn13",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caso: El novato: Serie del inspector Paco López, de José Hernández Mondéjar, también gira en torno a un inspector, Paco López frente a Castro. Además, aquel título anuncia a un novato, mientras Más noches que la luna se identifica como el caso 3 de La cambra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399322002"
       ]
     }
   ],

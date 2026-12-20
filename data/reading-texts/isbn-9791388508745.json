@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una lectura breve de historia en castellano, con 64 páginas publicadas en octubre de 2026. Quienes esperen un tratado extenso o una novela larga encontrarán aquí una obra contenida.",
+      "texto": "Lines y Cinín Rodríguez Blanco firman Montearenas: El monte de los gigantes, clasificado en historia. Sus 64 páginas concentran el asunto en Montearenas y en el monte de los gigantes del subtítulo. Diversidad Literaria lo publica en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "fecha_publicacion"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura disponible en tapa blanda, una encuadernación ligera para sus 64 páginas. Resulta práctica para llevar en mochila o leer de una sentada sin el peso de una edición voluminosa.",
+      "texto": "Diversidad Literaria SL edita Montearenas: El monte de los gigantes solo en tapa blanda. Son 64 páginas en castellano de Lines y Cinín Rodríguez Blanco. No figuran Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "edicion",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Retazos de la historia de Tinajo en el siglo XX, de María Inmaculada Rodríguez Fernández, acota su historia a Tinajo y al siglo XX. Montearenas: El monte de los gigantes acota la suya a Montearenas y a los gigantes del subtítulo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388508882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d8cc89fc43087dd2",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

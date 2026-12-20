@@ -1,10 +1,19 @@
 {
   "id": "isbn-9781956218527",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan afrontar el miedo y las dificultades personales desde sus creencias cristianas. Quienes prefieren un acercamiento exclusivamente psicológico encontrarán una perspectiva basada en la enseñanza bíblica y la confianza religiosa.",
+      "texto": "Recorridos bíblicos frente al temor sostienen NO TEMAS: La Paz de Dios para Navegar las Tormentas de la Vida, dirigido a lectores que buscan apoyo pastoral. Sam Polson apoya su propuesta en décadas de ministerio en West Park Baptist Church, en Knoxville, Tennessee.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La aplicación práctica de las Escrituras ante crisis vitales y episodios como la pandemia de COVID-19 centra el argumento. El enfoque es exhortativo y devocional, ligado a la experiencia de congregación.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,16 +21,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 158 páginas y permite alternar la lectura continuada con sesiones breves de reflexión personal. El soporte impreso facilita marcar pasajes y añadir anotaciones junto al texto.",
+      "texto": "Únicamente en tapa blanda y con 158 páginas se presenta la edición de Climbing Angel Publishing (ISBN 9781956218527). Va en castellano y consta con fecha de publicación del 2026-11-01 para NO TEMAS: La Paz de Dios para Navegar las Tormentas de la Vida, de Sam Polson.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto al corazón quebrantado comparte con NO TEMAS: La Paz de Dios para Navegar las Tormentas de la Vida el acompañamiento ante el golpe emocional, si bien el libro de Sam Polson parte de un recorrido bíblico frente al temor. A diferencia de Espiritualidad hermética e imaginación histórica: Los estados alterados del conocimiento en la antigüedad tardía: 178 (Imaginatio vera), no aborda los estados alterados del conocimiento en la antigüedad tardía sino la respuesta pastoral ante la crisis.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798295716331",
+        "isbn-9791399218015"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abd63a3200f00d8b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1775e9e0a681f89d",
+  "origen": "gemini-web"
 }

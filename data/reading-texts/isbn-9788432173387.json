@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poliquetos (Poesía. Adonáis), de Jorge Ortega Marcos, concentra su lectura en 62 páginas de poesía de Ediciones Rialp. Quien quiera una historia con personajes y desenlace o un ensayo con tesis desarrollada no tiene aquí ese tipo de recorrido.",
+      "texto": "Jorge Ortega Marcos titula Poliquetos este libro de Poesía. Adonáis, publicado por Ediciones Rialp en castellano. Con 62 páginas, es el volumen más breve entre los de poesía citados en su entorno de catálogo. La editorial lo incluye únicamente en poesía.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "62 páginas convierten la tapa blanda en un poemario ligero para llevar encima, abrir por cualquier parte y releer en sesiones cortas. Para regalar o conservar junto a otros títulos de Poesía. Adonáis, el ejemplar impreso de Ediciones Rialp es la opción disponible.",
+      "texto": "62 páginas en tapa blanda es la única presentación registrada de Poliquetos, con ISBN 9788432173387. La edición en castellano se publicó el 2 de marzo de 2026. No figura Kindle, audiolibro ni tapa dura para este poemario breve.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "titulo",
-        "editorial"
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los geranios descosíos (Poesía. Adonáis), de Rocío Angulo Dorado, comparte colección con Poliquetos. La diferencia está en título y autoría: Rocío Angulo Dorado frente a Jorge Ortega Marcos. También puede compararse con Oración de la lluvia (Poesía. Adonáis), de Carmen María López, otro título de la misma colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788432173417",
+        "isbn-9788432173356"
       ]
     }
   ],

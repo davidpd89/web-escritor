@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensar con Prompts: Una crítica de la razón generativa se orienta a lectores adultos interesados en la filosofía y el análisis crítico de la razón generativa. Jianwei Xun desarrolla esta propuesta en una obra de 176 páginas; por su planteamiento ensayístico, encaja menos con quien busca ficción o instrucciones prácticas para utilizar herramientas digitales.",
+      "texto": "Jianwei Xun plantea una crítica de la razón generativa a partir de los prompts. Pensar con Prompts se sitúa entre ensayo y filosofía, para quien quiere examinar esa forma de pensar y no solo usarla.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pensar con Prompts: Una crítica de la razón generativa se publica en tapa blanda y tiene 176 páginas. La edición de Editorial Rosamerón permite leer en papel, subrayar conceptos y regresar a los argumentos de un ensayo filosófico sin depender de una pantalla.",
+      "texto": "Editorial Rosamerón ofrece 176 páginas en tapa blanda. Es el único formato disponible, sin versión Kindle ni audiolibro en la ficha de formatos.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una teoría crítica de la inteligencia artificial- rústica (Ensayo) comparte el gesto crítico ante la inteligencia artificial. Pensar con Prompts estrecha el foco a los prompts y a la razón generativa, mientras el otro título anuncia una teoría más general.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388019685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cc445f68f0aee3ba",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi vida en verso encaja con lectores interesados en la poesía de orientación personal, sugerida por su propio título. Se aparta de las preferencias de quienes buscan una historia desarrollada mediante la prosa narrativa.",
+      "texto": "Mi vida en verso anuncia desde el título una escritura poética vinculada a la vida de José María García Martínez. Son 130 páginas de poesía en castellano, una extensión media para un poemario. La editorial lo incluye en poesía, sin presentarlo como novela ni como memorias en prosa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física consta de 130 páginas en tapa blanda. Este formato permite señalar los versos que susciten interés, volver a ellos en distintas sesiones y conservar anotaciones junto al texto.",
+      "texto": "Editorial Numancia publica Mi vida en verso solo en tapa blanda, con ISBN 9791388477546. Esa única edición, fechada el 2026-11-03, reúne 130 páginas en castellano. Tapa dura, Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "12708bf544382d36",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

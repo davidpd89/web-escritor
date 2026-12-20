@@ -1,41 +1,47 @@
 {
   "id": "isbn-9788448271817",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el arte y en las publicaciones dedicadas a Regina de Miguel. Su orientación artística e institucional responde a intereses diferentes de quienes buscan una narración de ficción o un manual de técnicas de diseño.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 260 páginas y prescinde del peso adicional de una cubierta rígida. El formato permite manejar el volumen durante las consultas y conservarlo junto a otras publicaciones artísticas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Joana Vasconcelos: Floración y Regina de Miguel: Aguas intoxicadas comparten la autoría institucional del Instituto Valenciano de Arte Moderno y su dedicación al ámbito artístico. Cada publicación centra la atención en una artista diferente, lo que permite distinguirlas según el interés del lector por sus respectivas propuestas.",
+      "texto": "Regina de Miguel: Aguas intoxicadas, atribuido a Instituto Valenciano de Arte Moderno, encaja con quien busca monografías de arte y diseño de extensión media. Consta de 260 páginas y vio la luz el 2026-11-16 bajo Generalitat Valenciana. Resulta coherente para lectores habituales de las publicaciones de Instituto Valenciano de Arte Moderno.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editado por Generalitat Valenciana en Tapa blanda, Regina de Miguel: Aguas intoxicadas reúne 260 páginas. Solo figura disponible en Tapa blanda en castellano, con ISBN 9788448271817.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En diálogo con Joana Vasconcelos: Floración, de Instituto Valenciano de Arte Moderno, Regina de Miguel: Aguas intoxicadas mantiene el mismo marco institucional pero suma 260 páginas frente a la monografía de aquella obra. Frente a José Segrelles: El ilustrador fantástico, de Consorci de Museus de la Comunitat Valenciana, cambia tanto la entidad responsable como el perfil de la obra.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788448271954"
+        "isbn-9788448271954",
+        "isbn-9788448271978"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5cbd933d65445039",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8eafd1d75698579e",
+  "origen": "gemini-web"
 }

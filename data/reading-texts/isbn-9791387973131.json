@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cicatrices encaja con lectores juveniles de romance que aceptan una novela de 448 páginas de Eva Mayro, publicada por Montena. La extensión exige varias sesiones y una trama amorosa sostenida, no un relato corto para una tarde. No encaja con quien busca misterio sin romance, fantasía o una lectura infantil.",
+      "texto": "Eva Mayro firma Cicatrices, incluida en romance, narrativa contemporánea y novela juvenil por Montena. Quien busca romance juvenil de Eva Mayro tiene 448 páginas en castellano, una extensión amplia para ese cruce. La fecha de publicación es 2026-10-01.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
         "editorial",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Montena da el ejemplar físico de Cicatrices, con 448 páginas que se leen mejor en casa o en un sillón que de pie en transporte. En Kindle, la novela de Eva Mayro cabe en el móvil y permite retomar la lectura en pausas sin cargar el volumen. Conviene papel para guardar o prestar, y pantalla para leer a diario fuera de casa.",
+      "texto": "Montena ofrece Cicatrices, de Eva Mayro, en tapa blanda con 448 páginas y también en Kindle. La edición impresa en castellano lleva fecha 2026-10-01 y se identifica con el ISBN 9791387973131. No figura audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marfil (Enfrentados 1), de Mercedes Ron, se identifica con Enfrentados 1 entre paréntesis. Cicatrices, de Eva Mayro, se presenta con un título de una sola palabra y sin número de serie en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388222078"
       ]
     }
   ],

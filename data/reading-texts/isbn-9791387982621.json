@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que ya reconoce a Caperucita Roja y con lecturas compartidas sobre el bosque. No es la opción para quien busque un texto largo, porque el libro de Ariel Lois tiene 36 páginas.",
+      "texto": "Ariel Lois pone a Caperucita Roja ante un bosque que la necesita en Caperucita Roja, el bosque te necesita: 0 (El planeta imaginario). Son 36 páginas infantiles de Babidi-bú, en El planeta imaginario. Quien busca un cuento breve con Caperucita Roja y el bosque como conflicto tiene aquí esa combinación.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, con 36 páginas. Ese acabado protege mejor Caperucita Roja, el bosque te necesita: 0 (El planeta imaginario) en manos infantiles y en lecturas repetidas en casa o en clase.",
+      "texto": "36 páginas en tapa dura componen la edición de Babidi-bú de Caperucita Roja, el bosque te necesita: 0 (El planeta imaginario). Salió en castellano el 9 de marzo de 2026. Los formatos disponibles se limitan a esa tapa dura.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Maia, memorias de una mustang marismeña: 0 (El planeta imaginario) comparte colección, aunque su protagonista es una mustang marismeña. Cuando tuve que decir adiós: Una historia sobre el duelo: 0 (LA MIRADA DE DANIEL) se diferencia por centrarse en el duelo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388537363",
+        "isbn-9791388310898"
       ]
     }
   ],

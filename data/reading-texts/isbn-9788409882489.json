@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias interesados en el perdón como tema de autoayuda. No encaja con quien espera una novela o un manual técnico, porque el libro de Boni Martínez está incluido en autoayuda y biografías y memorias.",
+      "texto": "El perdón centra La Asignatura de la Vida, de Boni Martínez, en un tema de autoayuda tratado en 180 páginas. También figura entre biografías y memorias, así que combina reflexión personal y experiencia vital.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en tapa blanda, edición de Bonifacio Martínez González en castellano con 180 páginas y fecha 2026-10-15. El formato blando de La Asignatura de la Vida: El perdón, de Boni Martínez, facilita subrayar y llevarlo en bolso. Con 180 páginas, se lee por capítulos breves y se guarda sin ocupar mucho espacio.",
+      "texto": "Bonifacio Martínez González firma una edición en tapa blanda de 180 páginas. No aparece Kindle ni audiolibro entre los formatos de La Asignatura de la Vida: El perdón.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprendiendo a crecer desde la magia interior comparte el enfoque de crecimiento con el libro de Boni Martínez. Aquí el eje nombrado es el perdón, mientras aquel título pone el acento en la magia interior.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399265217"
       ]
     }
   ],

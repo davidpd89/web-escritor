@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano el tema de No estamos solos: OVNIS / Not For Disclosure: UFOs desde el ensayo, con un volumen de 344 páginas de Penguin Random House Grupo Editorial. No encaja con quien quiere novela o reportaje periodístico breve, porque la edición se presenta en tapa blanda y la editorial la incluye en Ensayo.",
+      "texto": "Jonathan Caplan centra No estamos solos: OVNIS / Not For Disclosure: UFOs en el debate sobre los OVNIS a lo largo de 344 páginas. La propuesta encaja con quien sigue el tema desde el ensayo editado por Penguin Random House Grupo Editorial.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "editorial",
         "categorias",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo Tapa blanda, en tapa blanda de 344 páginas. Ese soporte permite subrayar, prestar y conservar, sin alternativa en Kindle o audiolibro en el listado de este título.",
+      "texto": "Tapa blanda es el formato disponible para No estamos solos: OVNIS / Not For Disclosure: UFOs, con 344 páginas en castellano. La edición corresponde a Penguin Random House Grupo Editorial y figura con fecha 2027-01-19.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La teoría sintérgica / The Syntergic Theory (Biblioteca Jacobo Grinberg), de Jacobo Grinberg-Zylberbaum, No estamos solos: OVNIS / Not For Disclosure: UFOs delimita su asunto desde el primer título. Con 1966. El año del nacimiento del rock / 1966. The Year Rock Was Born, de Alberto Blanco se aparta del eje musical para centrarse en el planteamiento de Jonathan Caplan.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073842471",
+        "isbn-9786073842242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b06a803351f5d1fe",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

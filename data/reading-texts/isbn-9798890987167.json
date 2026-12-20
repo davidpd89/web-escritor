@@ -1,10 +1,10 @@
 {
   "id": "isbn-9798890987167",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que trabajan en empresas y quieren entender cómo se llevan las decisiones a la práctica. El libro de Larry Bossidy y Ram Charan se centra en la ejecución en los negocios. Quien busque fiscalidad o normativa concreta encontrará otro enfoque en este catálogo.",
+      "texto": "La ejecución de decisiones y tareas en el ámbito empresarial es el tema de El arte de la ejecución en los negocios / Execution: The Discipline of Getting Things Done. Larry Bossidy y Ram Charan centran la obra en la disciplina necesaria para llevar las decisiones a la práctica dentro de los negocios.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, una opción manejable para leer y anotar en el trabajo. Sus 330 páginas se prestan a la consulta por capítulos y a llevarlo en la bolsa o la mochila. Como edición en castellano de PRH Grupo Editorial, sirve también para regalar a quien gestiona equipos.",
+      "texto": "El arte de la ejecución en los negocios / Execution: The Discipline of Getting Things Done tiene una edición de 330 páginas en tapa blanda publicada por PRH Grupo Editorial. El libro de Larry Bossidy y Ram Charan está escrito en castellano y se identifica mediante el ISBN 9798890987167.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coaching Ejecutivo Aumentado: Del criterio humano a la ejecución: liderazgo, conversaciones e inteligencia artificial para decisiones de alto impacto (IKONO Alta Dirección), de Javier Mendoza, comparte con El arte de la ejecución en los negocios / Execution: The Discipline of Getting Things Done el interés por convertir las decisiones empresariales en acciones. Javier Mendoza incorpora liderazgo, conversaciones e inteligencia artificial, mientras que Larry Bossidy y Ram Charan sitúan la disciplina de ejecución como asunto central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798901961940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "409f5bbb4162fc5a",
-  "origen": "meta-web"
+  "fuente_hash": "899f023352640b8d",
+  "origen": "copilot-web"
 }

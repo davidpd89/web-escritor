@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las 672 páginas de Twisted Lies (Serie Twisted, 4) (Novela), de Ana Huang, corresponden a una novela romántica de extensión considerable. Encaja con lectores adultos que buscan dedicar tiempo a una narración sentimental larga, pero menos con quienes prefieren novelas cortas o géneros alejados del romance. El título lo identifica como el n.º 4 de la serie Twisted.",
+      "texto": "Twisted Lies (Serie Twisted, 4) (Novela) cierra el recorrido numerado que muestra la Serie Twisted de Ana Huang. Sus 672 páginas lo sitúan como lectura para quien ya ha pasado por las entregas anteriores.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Booket presenta Twisted Lies (Serie Twisted, 4) (Novela) como libro de bolsillo en tapa blanda. Sus 672 páginas permiten una lectura prolongada en papel, con la posibilidad de volver a pasajes anteriores sin utilizar dispositivos electrónicos. El formato de bolsillo favorece el transporte frente a presentaciones de mayor tamaño, aunque la extensión añade volumen.",
+      "texto": "Seiscientas setenta y dos páginas forman el libro de bolsillo publicado por Booket. La única opción registrada es la tapa blanda en castellano.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "editorial",
         "edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Twisted Hate (Serie Twisted, 3) (Novela) es la entrega inmediatamente anterior de Ana Huang. Twisted Love (Serie Twisted, 1) (Novela) permite volver al inicio de la Serie Twisted y comparar el punto de partida con este cuarto volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408322368",
+        "isbn-9788408322344",
+        "isbn-9786073947947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0bce041eba2f6b0e",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

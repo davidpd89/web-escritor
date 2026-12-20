@@ -1,30 +1,53 @@
 {
   "id": "isbn-9791388349515",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en la evolución futura de las economías regionales y en los estudios económicos de largo plazo. Su orientación temática y sus 436 páginas lo diferencian de los manuales breves de gestión empresarial y de las novelas ambientadas en el mundo financiero.",
+      "texto": "Economías regionales hacia 2050 reúnen a diecinueve autores encabezados por Alberto Damián Flores Araujo. Son 436 páginas de economía y empresa para quien siga ese horizonte temporal.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Economías regionales con horizonte en 2050 son el objeto de El futuro de las economías regionales hacia 2050. Lo firman diecinueve autores, de Alberto Damián Flores Araujo a Vidal Salazar Solan, en 436 páginas. La materia asignada es economía y empresa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 436 páginas en castellano, publicadas por Liberlibro.com A.c. Por su extensión, el ejemplar físico permite señalar apartados y consultar nuevamente cuestiones económicas sin tener que recorrer todo el volumen de forma consecutiva.",
+      "texto": "436 páginas en tapa blanda en castellano publica Liberlibro.com A.c. para este volumen colectivo sobre economías regionales. La fecha editorial es 2026-10-09. No existe tapa dura, Kindle ni audiolibro como alternativa.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
         "editorial",
-        "categorias"
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafíos de la economía: una perspectiva sectorial (Sociedad y Ciencias Sociales) también aborda economía desde varios autores. Este volumen se orienta al futuro regional hacia 2050 y aquel a una perspectiva sectorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491597223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89e9cf379c6b931e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f5bba0c15322b006",
+  "origen": "meta-web"
 }

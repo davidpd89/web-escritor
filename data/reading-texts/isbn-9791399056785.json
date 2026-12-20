@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En el divan del psicoanalista me tumbo a leer Ciencia ficción: 14 (México Ultramarino), de Andrés Plascencia, pertenece al género poético y tiene 96 páginas. Su título introduce referencias al psicoanálisis y a la ciencia ficción, pero su clasificación corresponde a poesía. No responde a quien busca un manual clínico de psicoanálisis ni una novela convencional de ciencia ficción.",
+      "texto": "En el divan del psicoanalista me tumbo a leer Ciencia ficción: 14 (México Ultramarino) es una publicación poética de Andrés Plascencia. Su título reúne referencias al psicoanálisis, la lectura y la ciencia ficción, y lo identifica como el n.º 14 de México Ultramarino.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 96 páginas convierten En el divan del psicoanalista me tumbo a leer Ciencia ficción: 14 (México Ultramarino) en el volumen más breve de esta selección poética. Editorial Ultramarina C&d lo publica en tapa blanda, una encuadernación flexible que facilita llevarlo durante los desplazamientos. También permite consultar fragmentos sin necesidad de utilizar una pantalla.",
+      "texto": "Con 96 páginas y encuadernación de tapa blanda, En el divan del psicoanalista me tumbo a leer Ciencia ficción: 14 (México Ultramarino) tiene una extensión breve. Editorial Ultramarina C&d publicó el volumen de Andrés Plascencia en castellano el 19 de febrero de 2026.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bazar de estados fallidos: 13 (México Ultramarino) comparte con En el divan del psicoanalista me tumbo a leer Ciencia ficción: 14 (México Ultramarino) la colección poética México Ultramarino. Karim Hauser utiliza una referencia política en su título, mientras que Andrés Plascencia combina psicoanálisis y ciencia ficción como motivos expresamente nombrados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399056761"
       ]
     }
   ],

@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788448641054",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en la relación entre gastronomía, turismo y economía de los destinos insulares. Su enfoque temático se distingue del que buscan quienes necesitan exclusivamente un recetario o una guía práctica para organizar sus vacaciones.",
+      "texto": "Destinos insulares, gastronomía y turismo definen el ámbito de C. Leon y D. Celis. Su inclusión editorial en economía lo orienta a estudio o trabajo sobre gestión turística, no a recetario ni guía de viaje.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 252 páginas y permite alternar la lectura con anotaciones sobre gastronomía y turismo. El soporte físico facilita señalar pasajes y volver a ellos durante posteriores sesiones de estudio.",
+      "texto": "252 páginas en tapa blanda de Mcgraw-hill Interamericana de España forman el volumen de C. Leon y D. Celis sobre gastronomía y turismo insular. Su clasificación editorial en economía acompaña a esa única presentación impresa disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Turismo y Eventos Deportivos: Gestión, Impacto y Sostenibilidad en los Destinos comparte gestión de destinos, pero se centra en eventos deportivos frente a la gastronomía insular de C. Leon y D. Celis. People-First Tourism plantea otro enfoque turístico, sin el recorte insular del título comparado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388210709",
+        "isbn-9791387985318"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c87bdd1efcce7056",
-  "origen": "chatgpt-web"
+  "fuente_hash": "50b1b156760525a9",
+  "origen": "meta-web"
 }

@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791399061932",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Antonio Fernández Bravo trata el conocimiento en La sonrisa del conocimiento, clasificado editorialmente como ensayo y con 244 páginas. Encaja con quien lee ensayo adulto y acepta esa extensión media; no con quien busca un manual técnico de una profesión, un libro de texto con ejercicios o narrativa. Tampoco sirve a quien quiera una lectura muy breve.",
+      "texto": "José Antonio Fernández Bravo firma La sonrisa del conocimiento, incluido por Grupo Mayeutica Conpa SL en ensayo. El conocimiento aparece en el título como eje, sin referencia a un temario ni a una oposición concreta. Son 244 páginas en castellano para una lectura ensayística adulta.",
       "evidencias": [
         "autores",
         "titulo",
+        "editorial",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "José Antonio Fernández Bravo reúne 244 páginas en La sonrisa del conocimiento, en tapa blanda y Kindle. El papel se lleva en mochila, se subraya y se deja abierto en la mesa para volver a un pasaje. Kindle evita cargar el volumen y permite retomarlo en el móvil fuera de casa. Quien tome notas visibles tiene ventaja con papel; quien lea en desplazamientos, con Kindle.",
+      "texto": "La sonrisa del conocimiento, de José Antonio Fernández Bravo, suma 244 páginas en castellano en tapa blanda de Grupo Mayeutica Conpa SL. Kindle figura como segunda opción disponible, sin tapa dura ni audiolibro. El ISBN de esta edición es 9791399061932 y su fecha editorial, el 13 de febrero de 2026.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Herramientas para la gestión de riesgos: La contribución de la información y el conocimiento al análisis de riesgos y la resiliencia organizacional también pone el conocimiento en el centro. Se diferencia porque ese título lo vincula a riesgos y resiliencia organizacional, frente a la sonrisa del título de José Antonio Fernández Bravo.",
+      "evidencias": [
         "titulo",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788490525807"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f813d1d4924382e",
+  "fuente_hash": "b5aeeacaf1d65ce6",
   "origen": "meta-web"
 }

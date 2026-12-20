@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que lee álbumes breves, con una pregunta sobre Martina como punto de partida. Sus 40 páginas no encajan con quien busque una novela juvenil o una historia larga por capítulos.",
+      "texto": "¿Qué le pasa a Martina? pregunta por Martina en un libro infantil de Kevin Henkes, con autoayuda también citada por Editorial Entredos. Son 40 páginas fechadas el 20 de marzo de 2026. Esa extensión breve lo sitúa en lectura infantil compartida o autónoma inicial.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única edición disponible es la de Editorial Entredos en tapa dura y en castellano. Para un libro infantil de 40 páginas de Kevin Henkes, ese encuadernado aguanta mejor abrirlo del todo, pasarlo de mano en mano y guardarlo de pie sin que se doble la cubierta. Si se busca para leer en pantalla o para llevar varios títulos en poco espacio, este formato no ofrece esa opción.",
+      "texto": "40 páginas en tapa dura y castellano forman ¿Qué le pasa a Martina?, de Kevin Henkes, en Editorial Entredos. La fecha es 20 de marzo de 2026. Tapa blanda, Kindle y audiolibro quedan fuera.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
         "idioma",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El apagón, de Luis Amavisca y Francesc Rovira, comparte brevedad infantil con ¿Qué le pasa a Martina? Kevin Henkes centra el título en Martina; Luis Amavisca y Francesc Rovira lo centran en un apagón.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387834982"
       ]
     }
   ],

@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791387667542",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nathalie d'Arc escribe sobre el Ser y la sombra dentro de religión y espiritualidad, para lector adulto de ese terreno. Quien busque novela, historia académica o un devocional con tarjetas encontrará planteamientos distintos.",
+      "texto": "Nathalie d'Arc plantea La esencia del Ser reside en la sombra (PREVENIR Y SANAR) desde la religión y la espiritualidad. Quien busca ese enfoque sobre el Ser y la sombra, en la colección PREVENIR Y SANAR, tiene 288 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "288 páginas se pueden leer en tapa blanda para subrayar o en Kindle para llevarlas en el móvil. El papel conviene si se vuelve a pasajes marcados; el Kindle gana cuando se lee en desplazamientos.",
+      "texto": "Luciérnaga CAS ofrece La esencia del Ser reside en la sombra (PREVENIR Y SANAR) en tapa blanda y en Kindle. La edición impresa citada tiene 288 páginas; el Kindle es la alternativa digital de los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas a mi alma (PREVENIR Y SANAR), de Luis Dorrego, comparte colección con La esencia del Ser reside en la sombra (PREVENIR Y SANAR). Difieren en la forma anunciada, cartas al alma frente a una reflexión sobre el Ser y la sombra, y en la autoría.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387667764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8726612039ca3c41",
+  "fuente_hash": "7fa6d0f100b15a57",
   "origen": "meta-web"
 }

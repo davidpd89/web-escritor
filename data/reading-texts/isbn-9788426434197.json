@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan relatos breves de Virginia Woolf en la línea de los clásicos. Sus 144 páginas piden una lectura pausada, no una novela larga ni una historia de aventuras.",
+      "texto": "La vida de Violet (Narrativa) corresponde a lectores adultos interesados en los relatos de Virginia Woolf. La obra figura entre la fantasía, el humor y la narrativa breve, con Violet como figura identificada en el título. Su planteamiento combina esas referencias literarias dentro de un volumen de 144 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única edición disponible es la tapa blanda de Lumen, en castellano. Con 144 páginas, es un volumen ligero para leer en casa y para llevar en el bolso sin que ocupe demasiado. Su brevedad también lo hace cómodo para una lectura de un par de tardes.",
+      "texto": "La vida de Violet (Narrativa) puede elegirse en tapa blanda o Kindle. La edición impresa de Lumen tiene 144 páginas y está publicada en castellano desde mayo de 2026. El volumen de Virginia Woolf lleva el ISBN 9788426434197.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "titulo"
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La casa encantada y otros cuentos (Contemporánea | Narrativa), también de Virginia Woolf, comparte autora y formato breve de relatos. La marca en la pared (Otras Latitudes), de la misma autora, se diferencia por presentarse como un texto más concentrado en una sola pieza.",
+      "texto": "Violet: Tres historias: 340 (Voces/ Literatura) es la comparación más directa con La vida de Violet (Narrativa), porque ambas obras de Virginia Woolf identifican a Violet en el título. La primera anuncia expresamente tres historias y pertenece a Voces/ Literatura, mientras que la segunda se presenta bajo la denominación Narrativa y está publicada por Lumen. La diferencia verificable está en la estructura anunciada y la presentación editorial.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466373562",
-        "isbn-9791387922764"
+        "isbn-9788483933879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d63d7a75ce87286",
-  "origen": "meta-web"
+  "fuente_hash": "053aa5983567db32",
+  "origen": "copilot-web"
 }

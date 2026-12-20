@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en las aventuras vinculadas a lugares reales, con Barcelona y la Costa Brava como referencias geográficas. Su planteamiento narrativo se distingue del de una guía turística destinada a organizar desplazamientos.",
+      "texto": "De Barcelona a la Costa Brava marca el recorrido de (Historias) Bajo cero: De Barcelona a la Costa Brava: 28 (Narrativa), de Juan Vallejo Llanos. El título lo identifica como el n.º 28 y lo sitúa en clave de aventuras juveniles.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sua Edizioak publica esta narración juvenil de aventuras en tapa blanda, con 192 páginas en castellano. Su extensión permite distribuir la lectura en sesiones cortas durante las vacaciones o los desplazamientos. Quienes tengan interés en los escenarios geográficos de la obra pueden marcar las páginas relacionadas con Barcelona y la Costa Brava para consultarlas posteriormente.",
+      "texto": "Sua Edizioak edita (Historias) Bajo cero: De Barcelona a la Costa Brava: 28 (Narrativa), de Juan Vallejo Llanos, en tapa blanda de 192 páginas. Es una edición en castellano fechada el 2026-05-13 y los formatos disponibles se reducen a ese impreso. El n.º 28 del título ayuda a distinguirlo dentro de Narrativa.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Catorce lunas: 246 (Narrativa), de Paz Martín-Pozuelo, comparte colección con el libro de Juan Vallejo Llanos. Aquí el rasgo distintivo es el trayecto de Barcelona a la Costa Brava anunciado en el título, frente al n.º 246 de Catorce lunas: 246 (Narrativa).",
+      "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388263545"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "48e188436697bacb",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

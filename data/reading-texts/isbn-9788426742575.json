@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788426742575",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interfaces gráficas con LVGL y ESP32: Desarrollo práctico para sistemas embebidos (INFORMATICA), de Tomás Domínguez Mínguez, encaja con quien desarrolla sistemas embebidos y quiere crear interfaces gráficas con LVGL y ESP32. No encaja con quien busca informática general o programación sin hardware, por su foco práctico en sistemas embebidos.",
+      "texto": "Desarrollo práctico de interfaces gráficas sobre LVGL y ESP32 firmado por Tomás Domínguez Mínguez, pensado para ingenieros y programadores de sistemas embebidos. Marcombo lo publicó el 2026-10-03 con 352 páginas orientadas a la implementación técnica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Interfaces gráficas con LVGL y ESP32: Desarrollo práctico para sistemas embebidos (INFORMATICA) tiene 352 páginas útiles para tener al lado del ordenador y la placa. Ese único formato de Marcombo permite marcar ejemplos y llevarlo al taller sin depender de pantalla.",
+      "texto": "Marcombo distribuye este manual en Tapa blanda con 352 páginas en castellano, sin alternativa en tapa dura, Kindle ni audiolibro. La ficha identifica el volumen como edición impresa única.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Desarrollo de agentes de IA con Claude Code (INFORMATICA), de Eden Marco, el libro de Tomás Domínguez Mínguez baja al hardware embebido y al renderizado LVGL en 352 páginas. Con CriterIA: Piense antes de pedirle a la IA (INFORMATICA), de Camilo Chacón Sartori se separa en el propósito: aquí prima la ejecución en ESP32 sobre la reflexión de uso.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426742698",
+        "isbn-9788426742483"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17d70bd01060b0d6",
-  "origen": "meta-web"
+  "fuente_hash": "bbcdfe75d4e49e68",
+  "origen": "gemini-web"
 }

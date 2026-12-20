@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la filosofía y en el ensayo que quieran el pensamiento de Georg Lukács. Sus 364 páginas piden una lectura pausada y un interés previo por el autor. No encaja con quien busque una biografía al uso ni con lectores infantiles.",
+      "texto": "Pensamiento vivido, de Georg Lukács, se sitúa en el ámbito de la filosofía y el ensayo, con un título que vincula la reflexión intelectual con la experiencia. Su orientación resulta pertinente para lectores interesados en el pensamiento filosófico y en las relaciones entre las ideas y la vida.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer sus 364 páginas en sesiones sucesivas. La edición de Ápeiron Ediciones permite subrayar y volver atrás en el razonamiento. No hay en esta ficha otra opción de formato entre la que elegir.",
+      "texto": "Las 364 páginas de Pensamiento vivido se presentan en tapa blanda bajo el sello Ápeiron Ediciones. El volumen de Georg Lukács está publicado en castellano, lleva el ISBN 9791399184501 y tiene fecha de publicación editorial 2026-07-13.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diarios: 1 (Eidos), de Ralph Waldo Emerson, permite comparar distintas formas de relacionar pensamiento y experiencia personal. Mientras el título de Ralph Waldo Emerson identifica una escritura diarística, Pensamiento vivido, de Georg Lukács, presenta esa relación desde una denominación filosófica más amplia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788494425202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f2c260e8ef1bfe04",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

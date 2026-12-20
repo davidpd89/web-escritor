@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de manga que siguen series por entregas y ya conocen el formato. Quien busque una historia completa en un solo tomo deberá esperar a los siguientes números, pues este es el n.º 07.",
+      "texto": "Reimp! nº 07/20: 7 (Manga Seinen) pertenece a una serie de manga de Naoko Matsuda identificada como seinen. El título señala que se trata del número 7 de 20, un dato relevante para quien sigue la colección y quiere localizar este volumen concreto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,20 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Planeta Cómic sale en tapa blanda, con 192 páginas en castellano. Ese formato es el habitual para seguir una colección por números, guardar este n.º 07 en orden y releerlo sin cuidar un tomo delicado. Al ser el único formato, la compra se decide por si se quiere completar la serie en papel y mantenerla ordenada en la estantería.",
+      "texto": "Planeta Cómic presenta el número 7 de Reimp! en tapa blanda, con 192 páginas en castellano. Esta edición conserva en su título la identificación Manga Seinen y la numeración 07/20, que permite distinguirla de otros volúmenes de la serie.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Creo que nuestro hijo es gay nº 05: 5 (Manga Seinen) y Reimp! nº 07/20: 7 (Manga Seinen) comparten la identificación Manga Seinen y su pertenencia a series numeradas. El título de Okura remite a una cuestión familiar relacionada con la identidad, mientras que el de Naoko Matsuda se identifica por su numeración dentro de Reimp!.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411612272"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "606022d01319f532",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

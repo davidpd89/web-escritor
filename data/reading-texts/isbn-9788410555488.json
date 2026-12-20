@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi primera enciclopedia de dinosaurios, de Emmanuelle Kecir-Lepetit, encaja con lectores de infantil que quieren una aproximación de 22 páginas a los dinosaurios en formato enciclopedia. No encaja con quien busca un atlas extenso o una historia novelada de dinosaurios.",
+      "texto": "Los dinosaurios son el tema de Mi primera enciclopedia de dinosaurios, de Emmanuelle Kecir-Lepetit, una obra de consulta infantil. Su presentación como primera enciclopedia la vincula al acercamiento inicial de los niños a estos animales, dentro de una publicación de 22 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 22 páginas de Mi primera enciclopedia de dinosaurios aguantan la consulta repetida y se sostienen abiertas para ver imágenes. Al ser la única presentación en Ediciones SM en tapa dura, sirve para estantería infantil y para regalo que se hojea muchas veces.",
+      "texto": "Mi primera enciclopedia de dinosaurios tiene 22 páginas y encuadernación en tapa dura. Ediciones SM publica esta obra de Emmanuelle Kecir-Lepetit en castellano, con fecha del 15 de octubre de 2026 y el ISBN 9788410555488. La edición reúne el contenido sobre dinosaurios en un volumen infantil de consulta.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enciclopedia del océano, de Camilla de la Bédoyère, comparte con Mi primera enciclopedia de dinosaurios el formato conceptual de una enciclopedia dedicada a un tema natural. La primera centra su contenido en el océano; Emmanuelle Kecir-Lepetit presenta una primera aproximación enciclopédica a los dinosaurios destinada al público infantil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410553903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "799b307bce072443",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

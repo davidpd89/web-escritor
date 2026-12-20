@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles en un libro breve de 36 páginas de Serenella Quarello, con Héctor en el título. No encaja con quien busca preguntas y respuestas o un libro de juegos.",
+      "texto": "Serenella Quarello presenta a Héctor en Héctor o el lado optimista de la vida (SIN COLECCION), clasificado como Infantil y juvenil. Son 36 páginas, una extensión propia de álbum o cuento breve infantil. El optimismo ante la vida es el eje que anuncia el título, con Héctor como personaje central.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Tres Tigres Tristes es en tapa dura y es el único formato disponible para las 36 páginas de Serenella Quarello. La cubierta rígida aguanta mejor el uso infantil, el hojeo repetido y la lectura compartida que una tapa blanda. No consta versión digital, así que no hay opción de leerlo en una tableta.",
+      "texto": "36 páginas en tapa dura forman Héctor o el lado optimista de la vida (SIN COLECCION), de Serenella Quarello. Tres Tigres Tristes lo publicó en castellano el 1 de octubre de 2022. La encuadernación rígida y la paginación corta definen un álbum infantil breve.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pequeño emocionario instantáneo (ALBUMES ILUSTRADOS), de Gastón Hauviller, anuncia un emocionario en su título. Cuando te vas (SIN COLECCION), también de Gastón Hauviller, comparte la indicación SIN COLECCION con Héctor o el lado optimista de la vida.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412112689",
+        "isbn-9788412347036"
       ]
     }
   ],

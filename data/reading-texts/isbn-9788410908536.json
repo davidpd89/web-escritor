@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788410908536",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a adultos que desean iniciarse en la obtención de información mediante fuentes humanas y comprender las dificultades personales asociadas a esa actividad. Su planteamiento reúne cuestiones de inteligencia y psicología interpersonal, por lo que responde a intereses formativos antes que a la búsqueda de una novela de espionaje.",
+      "texto": "Quienes buscan un manual práctico sobre reclutamiento de fuentes humanas encuentran en HUMINT para principiantes: cómo conseguir que la gente hable: Lo que nadie te cuenta sobre reclutar fuentes humanas, sobrevivir al proceso y no volverte loco una obra de 386 páginas. Lucky B. M. vincula el volumen a Manuales y formación y Poder y política.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 386 páginas y permite realizar anotaciones durante el estudio de la captación de fuentes humanas. La versión Kindle facilita la búsqueda de términos, el subrayado digital y la consulta desde dispositivos electrónicos, funciones útiles cuando la lectura tiene una finalidad formativa.",
+      "texto": "Dos ediciones figuran para este título de Editorial Letra Minúscula: Tapa blanda y Kindle. La versión impresa en castellano reúne 386 páginas, mientras que el formato electrónico permite acceder al texto de Lucky B. M. sin el ejemplar físico.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Decidir en segundos: El conocimiento invisible detrás del trabajo policial, de Gerardo E. Robaina Pacheco: Decidir en segundos: El conocimiento invisible detrás del trabajo policial, de Gerardo E. comparte el enfoque operativo, aunque HUMINT para principiantes se centra en el reclutamiento. Cuentoterapia social: El cuento como herramienta en la intervención social y la relación de ayuda, de Marian López Muñoz: Cuentoterapia social: El cuento como herramienta en la intervención social y la relación de ayuda, de Marian López Muñoz contrasta por su marco de ayuda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409911356",
+        "isbn-9788409930005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f52683adde28c178",
-  "origen": "chatgpt-web"
+  "fuente_hash": "71c7ddec39a433b0",
+  "origen": "gemini-web"
 }

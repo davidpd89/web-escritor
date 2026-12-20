@@ -4,18 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee versos en sesiones cortas y busca un volumen de 66 páginas de Aurora Báez Boza. No encaja con quien espera una historia larga con personajes y capítulos, porque su extensión pide una lectura pausada y breve.",
+      "texto": "Contra Aurora Revólver/Las espigas y la espigadora: 6 (Saltamontes) junta dos títulos en un solo volumen de Aurora Báez Boza. Son 66 páginas de Editorial Ultramarina C&d dentro de Saltamontes, una medida muy breve para poesía.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 66 páginas se leen de una sentada y se transportan sin el peso de un volumen grueso. No consta Kindle, así que para leerlo en el móvil habría que buscar otra edición distinta de esta.",
+      "texto": "66 páginas en tapa blanda es la edición de Editorial Ultramarina C&d para Aurora Báez Boza. El libro en castellano no registra Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yeguas Cyberpunk cavalgando salvajemente: Diez años del ciclo Nuevas Miradas: 7 (Saltamontes) comparte Saltamontes, pero reúne a Iván Vergara, Diego Ernesto Solar y Carlos Ramírez Kobra. Cancionero: 28, de Patricio Contreras Navarrete, cambia de colección anunciada y de autor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399228403",
+        "isbn-9788412861679"
       ]
     }
   ],

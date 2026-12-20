@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Esgaña-pobres: Estudio De Una Pasión..., de Narcís Oller, encaja con quien busca una novela centrada en el estudio de una pasión. Con 204 páginas, permite una lectura de ficción concentrada, no un tratado ni un libro de consulta.",
+      "texto": "Narcís Oller presenta El Esgaña-pobres: Estudio De Una Pasión... como estudio de una pasión encarnada en El Esgaña-pobres. La editorial lo sitúa en narrativa contemporánea y en castellano. Son 204 páginas centradas en esa figura y en esa pasión.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Esgaña-pobres: Estudio De Una Pasión..., de Narcís Oller, solo está disponible en tapa blanda, y esa única opción encaja con su extensión de 204 páginas: un volumen ligero para leer seguido, marcar pasajes y releer. La edición de Legare Street Press en castellano, publicada el 2023-07-18, se maneja bien en casa y fuera, sin el peso de un tomo de consulta.",
+      "texto": "Fechada el 2023-07-18, la edición de Legare Street Press con ISBN 9781021245823 es en tapa blanda. Contiene 204 páginas en castellano de Narcís Oller. No figura otra presentación entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "fecha_publicacion",
+        "editorial",
+        "isbn13",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alborada: Novela Original se declara novela original en el subtítulo. El Esgaña-pobres: Estudio De Una Pasión... se declara estudio de una pasión, así que el enfoque anunciado pasa de la novela a una pasión concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021259585"
       ]
     }
   ],

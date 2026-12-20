@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve de 128 páginas firmada por Luna Etxegarate. La mención a familia y crianza apunta a lectores interesados en vínculos familiares. No encaja con quien espera ensayo, manual o novela extensa.",
+      "texto": "Luna Etxegarate concentra La Hija de la vergüenza en 128 páginas de narrativa contemporánea. La edición de Luna Etxegarate;s.l. se fecha el 2027-01-10 y también se vincula a familia y crianza en su descripción editorial. Quien busca ficción actual breve, con ese cruce entre vergüenza y ámbito familiar sugerido por el título, tiene una lectura corta y cerrada.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias",
+        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda con 128 páginas según la edición de Luna Etxegarate;s.l. Ese tamaño cabe en bolso y se lee en pocas sentadas. No aparece en otros formatos.",
+      "texto": "128 páginas componen la única edición constatada de La Hija de la vergüenza, con tapa blanda. Luna Etxegarate;s.l. la publica en castellano el 2027-01-10. No constan Kindle ni audiolibro, de modo que las 128 páginas de Luna Etxegarate se leen en este volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ama de casa (Narrativa), de Maria Roig, comparte el terreno de la narrativa señalada en su título. La Hija de la vergüenza se diferencia por su título centrado en la vergüenza y por la autoría de Luna Etxegarate.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426424785"
       ]
     }
   ],

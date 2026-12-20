@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Velocidad De Los Mapas encaja con lectores adultos interesados en la expresión poética y en títulos que admiten una interpretación figurada. Sus 88 páginas ofrecen una extensión contenida para quienes prefieren detenerse en el lenguaje literario antes que seguir una trama narrativa prolongada.",
+      "texto": "Velocidad De Los Mapas, de José Gabarre, pertenece a la poesía y utiliza una imagen que relaciona velocidad y representación del espacio. El título convierte los mapas en una referencia poética vinculada al movimiento. Su planteamiento corresponde a lectores interesados en la creación literaria basada en imágenes espaciales.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Pregunta Ediciones contiene 88 páginas en tapa blanda y está escrita en castellano. Su reducido volumen resulta manejable para leer fuera de casa, dedicar sesiones breves a la poesía o conservar el ejemplar con anotaciones personales para futuras relecturas.",
+      "texto": "Las 88 páginas de Velocidad De Los Mapas se presentan en tapa blanda. Pregunta Ediciones publica esta edición de José Gabarre en castellano, identificada con el ISBN 9791388386015. El volumen corresponde a la obra poética anunciada bajo ese título.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
         "idioma",
-        "formatos_disponibles"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la deriva (Eria), de Bartolomé Ferrando, comparte con Velocidad De Los Mapas, de José Gabarre, el uso de imágenes relacionadas con el desplazamiento. El primero introduce la idea de deriva, mientras que el segundo relaciona la velocidad con los mapas. La diferencia está entre un movimiento sin rumbo anunciado y una referencia a la representación del espacio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387753757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e9a31b50f8e35a85",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

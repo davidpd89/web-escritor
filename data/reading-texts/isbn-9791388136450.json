@@ -4,31 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que disfrutan de los enigmas temporales, las bibliotecas mágicas y los conflictos relacionados con la memoria. Se distancia de la fantasía épica centrada en batallas, pues el peligro surge del control institucional sobre los recuerdos.",
+      "texto": "Lisavet Levy, de once años en 1938, queda atrapada en una biblioteca encantada en El libro de las horas perdidas: Libro del año (Éxitos literarios). Hayley Gelfuso cruza su historia con Amelia Duquesne, de dieciséis años en 1965.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina fantasía especulativa, suspense y romance mediante dos líneas temporales situadas en 1938 y 1965. El elemento sobrenatural convierte los recuerdos de los fallecidos en documentos que pueden conservarse o destruirse, de modo que la investigación del pasado adquiere consecuencias políticas.",
+      "texto": "Recuerdos de personas fallecidas guardados en libros y agentes del gobierno que destruyen volúmenes sostienen el conflicto. Amelia Duquesne busca un libro de recuerdos ligado a su tío Ernest, entre suspense, romance, historia y magia.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece 416 páginas en una edición física apropiada para conservar o regalar. Kindle permite llevar la novela completa en un dispositivo móvil y ajustar el tamaño de letra durante las sesiones de lectura.",
+      "texto": "416 páginas en tapa dura, ISBN 9791388136450 y fecha 2026-11-11 identifican El libro de las horas perdidas: Libro del año (Éxitos literarios) en Ediciones Maeva. Kindle es la alternativa para Hayley Gelfuso y su biblioteca encantada de recuerdos. Lisavet Levy en 1938 y Amelia Duquesne en 1965 se alternan igual en impreso o en digital.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "fecha_publicacion",
+        "titulo",
+        "editorial",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casa de tierra y sangre (Ciudad Medialuna 1) (Best Seller | Ficción) se presenta como inicio de saga, con el título identificado como Ciudad Medialuna 1. El libro de las horas perdidas: Libro del año (Éxitos literarios) se organiza entre 1938 y 1965, con Lisavet Levy y Amelia Duquesne unidas por un libro de recuerdos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466396073"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d595c5aef1ddff67",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bc30eb1c99f2e2d0",
+  "origen": "meta-web"
 }

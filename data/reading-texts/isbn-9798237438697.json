@@ -1,10 +1,10 @@
 {
   "id": "isbn-9798237438697",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca recuerdos personales que abarcan cinco décadas contados por Maria Clemente. No encaja con quien busque una guía práctica de aficiones, pues Cinco décadas, mil recuerdos es un relato de memoria personal.",
+      "texto": "Cinco décadas y mil recuerdos resumen el arco temporal que propone Maria Clemente. Quien disfrute rememorando un periodo largo de vida encontrará esa escala de cincuenta años en el título.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,16 +12,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 154 páginas se leen con calma y sirven para regalo o para anotar al margen. En Kindle, el mismo texto de Cinco décadas, mil recuerdos se lleva entero en el móvil para retomar la lectura en cualquier momento.",
+      "texto": "Bokar Editorial ofrece tapa blanda y Kindle para sus 154 páginas. La elección es entre el ejemplar impreso de Bokar Editorial y la edición Kindle.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuaderno Golden Blackie Books. Vol. 6: Para personas experimentadas se presenta como cuaderno para personas experimentadas. Cinco décadas, mil recuerdos, en cambio, organiza su propuesta alrededor de los recuerdos de cinco décadas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387748371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c5200c2283b6621",
+  "fuente_hash": "b5b8c1f3e514a37d",
   "origen": "meta-web"
 }

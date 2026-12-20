@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un libro sobre Felipe II firmado por Manuel Rivero Rodríguez. Sus 352 páginas lo alejan de quien quiera ficción histórica o una introducción de pocas páginas.",
+      "texto": "Manuel Rivero Rodríguez escribe Felipe II (El libro de bolsillo - Historia), situado entre biografías y memorias e historia. Quien busque una figura histórica concreta, Felipe II, tiene aquí ese foco en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Felipe II (El libro de bolsillo - Historia) se conserva mejor en la estantería y para consultas repetidas. En Kindle se leen sus 352 páginas en el móvil sin llevar el tomo de Alianza Editorial.",
+      "texto": "Manuel Rivero Rodríguez firma las 352 páginas en castellano que Alianza Editorial publica en tapa dura, con ISBN 9791370092207. Kindle consta como alternativa digital para Felipe II (El libro de bolsillo - Historia). No hay tapa blanda registrada, pese a que El libro de bolsillo - Historia forma parte del título.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "editorial",
+        "formato_edicion",
+        "isbn13",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Azaña. Los que le llamábamos don Manuel: Prólogo de Elvira Lindo (Historia), de Josefina Carabias, también pone un nombre propio al frente. Felipe II (El libro de bolsillo - Historia) se diferencia por la figura elegida y por la colección El libro de bolsillo - Historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788432244414"
       ]
     }
   ],

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles interesados en la amistad y las relaciones con otros niños. Sus 36 páginas permiten una lectura breve, individual o acompañada, frente a las historias infantiles de mayor extensión.",
+      "texto": "Hacer amigos es la aventura de La aventura de hacer amigos (LA MIRADA DE DANIEL), de Azucena Batalloso Solís. Sus 36 páginas lo sitúan como cuento infantil breve sobre ese vínculo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 36 páginas en castellano. La cubierta rígida protege el interior durante las lecturas compartidas y facilita su conservación en una biblioteca infantil.",
+      "texto": "36 páginas en tapa dura contienen la historia de hacer amigos de Azucena Batalloso Solís. Babidi-bú la ordena en LA MIRADA DE DANIEL y la ofrece en castellano como álbum breve. No consta tapa blanda, Kindle ni audiolibro para este título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Siempre conmigo (LA MIRADA DE DANIEL) comparte colección con La aventura de hacer amigos (LA MIRADA DE DANIEL). Uno habla de compañía constante y el otro de iniciar amistades, dos momentos distintos de la relación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388537264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "199af5fcb6eb5117",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f0fa93f6727d4642",
+  "origen": "meta-web"
 }

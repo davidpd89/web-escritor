@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de los apuntes y cavilaciones de un sociólogo y de una voz protestona, como anuncia el propio título. Con 200 páginas, no encaja con quien busque una novela o un manual sistemático.",
+      "texto": "Apuntes y cavilaciones de un sociólogo protestón marca el tono de Marditoh roedoreh: Apuntes y cavilaciones de un sociólogo protestón: 01 (No ficción), firmado por José Luis Palacios Gómez. La ficha lo sitúa en Ensayo y el título lo identifica como el primer volumen de su serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en castellano, con 200 páginas y edición de Letrame. Ese volumen se presta a la lectura por apuntes de Marditoh roedoreh: Apuntes y cavilaciones de un sociólogo protestón: 01 (No ficción), de José Luis Palacios Gómez, con pausas entre cavilaciones y vuelta atrás para releer un pasaje. Al no haber Kindle ni audiolibro entre los formatos disponibles, quien quiera leer en el móvil o escuchar tendrá que recurrir a la edición impresa.",
+      "texto": "Doscientas páginas reúne el ejemplar de Marditoh roedoreh: Apuntes y cavilaciones de un sociólogo protestón: 01 (No ficción) en Tapa blanda. Publicado por Letrame el 2026-11-05 en castellano, es la única modalidad de los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Conflicto, de Luis Bodoque Gómez: Conflicto, de Luis Bodoque Gómez., esta obra comparte el registro de no ficción con «Mia» no es la culpa: 01 (No ficción), de Marco Antonio Heredia Núñez. A diferencia de ese título sobre un caso concreto, el volumen de José Luis Palacios Gómez se presenta como apuntes sociológicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788468592442",
+        "isbn-9791370631611"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c077d82e0488ba97",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

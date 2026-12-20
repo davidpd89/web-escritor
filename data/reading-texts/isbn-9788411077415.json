@@ -4,21 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea de John Irving en una novela extensa de 480 páginas. Quien prefiera lecturas breves o busque otro género encontrará aquí una extensión considerable para una sola obra.",
+      "texto": "La reina Esther (Andanzas), de John Irving, pertenece a Andanzas y a la narrativa contemporánea. Tusquets Editores lo publica en castellano el 8 de abril de 2026. Con 480 páginas, exige una lectura larga frente a otros títulos de Andanzas citados en el catálogo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La reina Esther (Andanzas) se maneja como un volumen de 480 páginas para leer en casa o llevar en bolsa. En Kindle, esa misma extensión se lleva en el móvil o en el lector sin cargar con el libro impreso.",
+      "texto": "480 páginas en tapa blanda componen la edición de Tusquets Editores de La reina Esther (Andanzas). Kindle es la alternativa registrada para John Irving en castellano. No constan tapa dura ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Suzuran (Andanzas), de Aki Shimazaki, y Una joven en Tokio (Andanzas), también de Aki Shimazaki, comparten Andanzas con La reina Esther (Andanzas). Frente a Tokio en ese segundo título, John Irving pone en portada a Esther y alcanza 480 páginas. La coincidencia es de colección, no de autoría ni de escenario nombrado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788411074476",
+        "isbn-9788411076098"
       ]
     }
   ],

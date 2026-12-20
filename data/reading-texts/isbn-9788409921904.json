@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788409921904",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o acompaña afasia y necesita la dimensión psicológica, familiar, social y rehabilitadora que anuncia Afasia .Volumen II: Dimensión psicológica, familiar, social y rehabilitadora, de Ernesto Luis García y García. No encaja si busca narrativa o autoayuda general, porque es un volumen de psicología y manual formativo.",
+      "texto": "Las dimensiones psicológica, familiar, social y rehabilitadora de la afasia son el centro de Afasia .Volumen II, de Ernesto Luis García y García. Su enfoque corresponde al interés por las consecuencias de la afasia en la persona, su entorno y la rehabilitación, dentro de los ámbitos de la psicología y la formación especializada. El título identifica expresamente esta obra como el volumen II.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La tapa blanda, con 150 páginas, sirve para anotar y dejar en consulta; el Kindle permite llevar las 150 páginas en el móvil y buscar términos durante la intervención.",
+      "texto": "Elbg@editores ofrece Afasia .Volumen II: Dimensión psicológica, familiar, social y rehabilitadora en tapa blanda y Kindle. La edición impresa tiene 150 páginas, está escrita en castellano y lleva el ISBN 9788409921904. Ambos formatos corresponden a una obra centrada en las dimensiones psicológica, familiar, social y rehabilitadora de la afasia.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AFASIA: Fundamentos históricos, neurobiológicos y evolución clínica del lenguaje, también de Ernesto Luis García y García, es la referencia más próxima por compartir el estudio de la afasia. Ese título se centra en los fundamentos históricos y neurobiológicos y en la evolución clínica del lenguaje. Afasia .Volumen II: Dimensión psicológica, familiar, social y rehabilitadora desplaza la atención hacia las repercusiones psicológicas, familiares y sociales, además de la rehabilitación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409921201"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e83b34db6aca7fe",
-  "origen": "meta-web"
+  "fuente_hash": "6ec81210f64b5244",
+  "origen": "copilot-web"
 }

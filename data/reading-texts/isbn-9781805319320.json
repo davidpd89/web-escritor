@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y familias que hablan de la vergüenza al crecer, tema que anuncia el título de Anna MILBOURNE. No encaja con quien busca aventuras largas, porque tiene 24 páginas.",
+      "texto": "Anna MILBOURNE trata la vergüenza dentro de La gran aventura de crecer para público infantil. El tema se nombra en el título, Me da (un poco de) vergüenza, sin convertirlo en aventura de ficción.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Me da (un poco de) vergüenza (La gran aventura de crecer), de Anna MILBOURNE, solo consta en tapa dura de Ediciones Usborne, edición de 2024 con 24 páginas. La cubierta rígida aguanta la lectura repetida con niños, el préstamo entre familias y el uso como regalo infantil. No constan Kindle ni audiolibro, así que se lee en papel y en compañía.",
+      "texto": "Ediciones Usborne presenta Me da (un poco de) vergüenza (La gran aventura de crecer) en tapa dura y con 24 páginas. Anna MILBOURNE firma este álbum breve en castellano, publicado el 2024-02-21, centrado en la vergüenza infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "fecha_publicacion",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los abrazos de papá (¡Me encantan los abrazos!), de Anna MILBOURNE, comparte autora y formato infantil breve. Aquel título se centra en los abrazos, mientras Me da (un poco de) vergüenza pone el foco en esa emoción concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781836062134"
       ]
     }
   ],

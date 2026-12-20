@@ -1,28 +1,44 @@
 {
   "id": "isbn-9788410473515",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige principalmente a profesionales sanitarios y estudiantes interesados en el manejo del dolor pélvico crónico desde la medicina física y la rehabilitación. Su planteamiento como manual de atención al paciente responde a necesidades de formación profesional, frente a las de quien busca divulgación general sobre salud.",
+      "texto": "Dolor pélvico crónico abordado desde la Medicina Física y Rehabilitación define el alcance de Manual de manejo del paciente con dolor pélvico crónico desde un punto de vista de la Medicina Física y Rehabilitación. Elena Villalobos Baeza y Ana Isabel Borobia Perez plantean una consulta técnica breve de 72 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 72 páginas, una extensión que facilita su transporte y consulta durante la formación sanitaria. El formato impreso permite marcar apartados y añadir anotaciones para posteriores consultas.",
+      "texto": "Canal Estrategia Editorial S.l. ofrece esta edición en español únicamente en tapa blanda, con 72 páginas. El catálogo no recoge alternativas en tapa dura, e-book ni audio para el ISBN 9788410473515.",
       "evidencias": [
+        "edicion",
+        "idioma",
         "formatos_disponibles",
         "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Ejercicio terapeutico en el tratamiento del dolor, de Alexandra Alonso Sal, José Luis Alonso Pérez, Andrés Quevedo García, este manual acota el foco anatómico al dolor pélvico crónico. Con Efectividad del tratamiento del dolor lumbar mediante gimnasia abdominal hipopresiva, de Alicia Mata Gómez, Paula Pérez García, difiere al priorizar el manejo rehabilitador frente a un estudio de efectividad lumbar.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388608506",
+        "isbn-9788413825601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15e9a2d092782dea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a6ed7e5bc611dee8",
+  "origen": "gemini-web"
 }

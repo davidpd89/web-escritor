@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a los intereses de lectores de ensayo vinculados al arte y al diseño. Por su naturaleza ensayística, se ajusta menos a quienes buscan una historia de ficción o un manual de técnicas artísticas.",
+      "texto": "César Manrique ocupa el centro de La palabra encendida, título que lo identifica como el n.º 29 de Vanguardia clásica. Quien busca ensayo vinculado a César Manrique encuentra autor y colección señalados desde la cubierta.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 110 páginas en tapa blanda permiten disponer de un volumen de extensión reducida. El soporte físico facilita el subrayado de pasajes y la consulta posterior durante una relectura.",
+      "texto": "César Manrique protagoniza el n.º 29 de Vanguardia clásica en un tomo en tapa blanda de 110 páginas de Ardora Ediciones. La palabra encendida se ofrece solo en papel y en castellano, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cantar sin permiso: Una escena en transformación, de Toni Castarnado, también se mueve en el ensayo cultural contemporáneo del catálogo. La palabra encendida se distingue por girar en torno a César Manrique dentro de Vanguardia clásica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387694944"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9ca40e7a8d0418ef",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una cara conocida: 32, de Darío Vilas Couselo, combina terror y misterio y thriller en 256 páginas para lectores adultos. Quien busque romance, humor o una historia sin amenaza no encontrará ese planteamiento; quien lea género en sesiones cortas tiene aquí una extensión media.",
+      "texto": "Darío Vilas Couselo firma Una cara conocida: 32 para lectores adultos de misterio y terror. El título juega con el reconocimiento de una cara, un punto de partida propio del suspense.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "256 páginas en tapa blanda de Insólita Editorial se sostienen bien en casa y caben en mochila para leer fuera. No figura Kindle entre los formatos disponibles, así que la lectura en pantalla queda descartada; el papel, en cambio, facilita prestar Una cara conocida: 32 tras terminarlo.",
+      "texto": "256 páginas en tapa blanda forman Una cara conocida: 32 en la edición de Insólita Editorial. Darío Vilas Couselo consta en castellano con fecha 2026-02-23 en ese único formato, sin Kindle ni audiolibro recogidos para el número 32 del título.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
+        "edicion",
+        "titulo",
         "editorial",
-        "titulo"
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Días oscuros: 52 (Noches Negras), de Thomas Olde Heuvelt, comparte el clima oscuro asociado al misterio y al terror. Una cara conocida: 32, de Darío Vilas Couselo, se diferencia por centrar el título en una cara reconocible y por llevar el número 32.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412682045",
+        "isbn-9791387690397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd6f949e1e1060f3",
+  "fuente_hash": "8f284715c9af370f",
   "origen": "meta-web"
 }

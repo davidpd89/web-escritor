@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un libro de autoayuda en castellano, firmado por Beatriz lopez davia. Quien prefiera ficción o un manual técnico no encontrará aquí ese tipo de lectura.",
+      "texto": "Elegirse como experiencia transformadora: La magia de vivir, de Beatriz lopez davia, aborda la decisión de priorizarse como parte de un proceso de transformación personal. El título relaciona esa elección con la manera de vivir, dentro de un planteamiento centrado en el desarrollo personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, una edición de Independently Published con 222 páginas. Esa extensión la hace manejable para leer en casa o llevar en la mochila sin depender de una pantalla.",
+      "texto": "Independently Published edita Elegirse como experiencia transformadora: La magia de vivir en tapa blanda, con 222 páginas en castellano. La publicación de Beatriz lopez davia está fechada el 27 de junio de 2026 y corresponde a la presentación impresa recogida para la obra.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde hoy me elijo: 100 lecciones para recuperar tu valor y ponerte en primer lugar, de Camille M., comparte con Elegirse como experiencia transformadora: La magia de vivir el interés por la elección personal y la prioridad concedida a uno mismo. La diferencia está en la estructura anunciada: Camille M. organiza su propuesta alrededor de 100 lecciones, mientras que Beatriz lopez davia presenta el acto de elegirse como una experiencia transformadora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798245542300"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b7faef5ba714795f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

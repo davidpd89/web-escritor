@@ -1,28 +1,48 @@
 {
   "id": "isbn-9788498748246",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido tanto a quienes empiezan a practicar el ganchillo como a aficionados con experiencia que buscan nuevos modelos de animales. Su contenido se centra en confeccionar figuras y prendas intercambiables, en lugar de desarrollar proyectos de decoración o ropa para personas.",
+      "texto": "Quince animales de 23 a 25 cm estructuran este recetario de ganchillo de Christine Maria Sonnenschein, con explicaciones paso a paso y fotografías. Incluye prendas intercambiables entre figuras como la conejita Frida, el unicornio Emily y el león Louis.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne los 15 proyectos en 144 páginas. El formato impreso permite consultar las fotografías y las instrucciones mientras se trabaja con el hilo, además de regresar a los modelos de prendas para crear nuevas combinaciones.",
+      "texto": "Acompañado de 144 páginas en castellano y encuadernación de tapa blanda, este ejemplar de Editorial el Drac no dispone de alternativa digital ni en audio. La referencia figura con ISBN 9788498748246 y fecha editorial 2026-11-12, pensada para consultar los 15 proyectos sobre la mesa de trabajo.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En relación con Bolsos y accesorios de rafia: 22 proyectos tejidos a ganchillo, de Little Lion, comparte la técnica del ganchillo pero cambia los complementos de rafia por muñecos de 23 a 25 cm. Respecto a Prendas de vestir (Hecho a mano): Guía completa paso a paso para crear tu propia ropa (Manualidades DK), de Alison Smith, no se centra en confección de indumentaria humana sino en figuras con prendas intercambiables.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780241856819",
+        "isbn-9788498748215"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4dbdc2a722a1afb2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "edc9ad903ac0c7db",
+  "origen": "gemini-web"
 }

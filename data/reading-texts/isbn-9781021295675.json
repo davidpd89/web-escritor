@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y en datos recogidos para varios estudios. Sus 512 páginas pueden no encajar con quien busca una narración seguida, ficción o una lectura breve.",
+      "texto": "Volumes 3-4 reúne Datos Para Varios Estudios, Recogidos, Volumes 3-4..., de Agustin Barroso. Quien busca varios estudios recogidos, y no una historia de un solo territorio, asume 512 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para Datos Para Varios Estudios, Recogidos, Volumes 3-4..., de Agustin Barroso, publicado por Legare Street Press. Con 512 páginas, el papel sirve para consultar por partes, dejar pestañas y anotar referencias junto a cada apartado. No es un libro para llevar encima a diario, sino para tenerlo abierto en la mesa mientras se contrastan datos.",
+      "texto": "512 páginas en tapa blanda ocupan Datos Para Varios Estudios, Recogidos, Volumes 3-4..., de Agustin Barroso, en Legare Street Press. La edición en castellano del 2023-07-18 es el único formato disponible para reunir esos Volumes 3-4.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Huelva Ilustrada: Breve Historia ..., el contraste está entre varios estudios recogidos y una breve historia de Huelva. Uno anuncia pluralidad de estudios y el otro un lugar concreto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021292537"
       ]
     }
   ],

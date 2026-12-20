@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía juvenil en cómic y novela gráfica y quiere empezar una serie de Konoshimaruka. No encaja con quien evita el primer tomo de una colección o no disfruta del manga fantástico en tapa blanda.",
+      "texto": "Fantasmas sin Imagen 01, de Konoshimaruka, pertenece al cómic fantástico juvenil; el título lo identifica como el n.º 01. La referencia a los fantasmas sitúa su propuesta dentro de una temática sobrenatural, presentada en formato de novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda. Con 200 páginas es un tomo introductorio que entra en cualquier balda de Editorial Ivrea y se transporta sin peso.",
+      "texto": "Fantasmas sin Imagen 01 tiene 200 páginas en tapa blanda. Editorial Ivrea publica esta edición de Konoshimaruka en castellano, con el ISBN 9791388450396 y fecha del 22 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Iruma-Kun, En el Instituto Demoniaco 19, de Osamu Nishi, comparte con Fantasmas sin Imagen 01 el interés por elementos sobrenaturales dentro del manga. El primero identifica un instituto demoníaco como escenario, mientras que la obra de Konoshimaruka utiliza los fantasmas como referencia central y se presenta como un cómic fantástico juvenil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388450389"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1640ed0cf928a945",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

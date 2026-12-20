@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cosas que no quise contarme, de Leonor Pineda, pertenece a la narrativa contemporánea y se orienta a lectores de ficción de este género. Con 344 páginas, ofrece una extensión propia de una novela antes que de un relato breve. Su clasificación la diferencia de las obras presentadas específicamente como fantasía, terror o ensayo histórico.",
+      "texto": "Leonor Pineda publica Cosas que no quise contarme con Atlantis Ediciones, en 344 páginas. Quien siga la narrativa contemporánea en castellano encontrará una novedad fechada el 27 de febrero de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cosas que no quise contarme reúne 344 páginas en tapa blanda, bajo el sello Atlantis Ediciones. El ejemplar físico permite leer la obra en papel, prestarla y conservarla en una biblioteca personal. Su extensión supone una lectura más larga que la de un libro de relatos breves, aunque se mantiene reunida en un único volumen.",
+      "texto": "Atlantis Ediciones ofrece Cosas que no quise contarme en tapa blanda. Son 344 páginas en esa única presentación disponible, sin Kindle ni audiolibro entre los formatos citados.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aquí cazaron indios, de James Galvin, figura como lectura afín a Cosas que no quise contarme. Ambos se comparan dentro del catálogo, aunque el de Leonor Pineda suma 344 páginas y sale con Atlantis Ediciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399108842"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b2100ed8846eabf9",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

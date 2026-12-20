@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance en castellano de Elena Poniatowska dentro de narrativa contemporánea. No encaja con quien evita historias centradas en ruptura sentimental y vínculos afectivos.",
+      "texto": "La ruptura (Best Seller | Ficción), de Elena Poniatowska, se clasifica en romance y también aparece vinculada a narrativa contemporánea. Penguin Bolsillo la edita en castellano con 304 páginas. El título anuncia una ruptura como centro de la novela.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La ruptura (Best Seller | Ficción) consta en tapa blanda con 304 páginas, formato de bolsillo que cabe en bolso y resiste la lectura diaria. No hay edición en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "Penguin Bolsillo publica La ruptura (Best Seller | Ficción), de Elena Poniatowska, como libro de bolsillo en tapa blanda. Son 304 páginas en castellano y no consta Kindle ni audiolibro para esta edición. La opción registrada es ese impreso de bolsillo de Penguin Bolsillo.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
+        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Paseo de la reforma (edición 30 aniversario) / Paseo de la Reforma (30th Anniversary Edition), también de Elena Poniatowska, se presenta como edición de aniversario. La ruptura (Best Seller | Ficción) se presenta en cambio con la marca Best Seller | Ficción y 304 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9786073879453"
       ]
     }
   ],

@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788413739397",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen Poder y política y Economía y empresa y quieren una lectura de 432 páginas sobre el capitalismo. No encaja con quien busca ficción o una guía breve, porque Capitalismo del contrato social de José Antonio Torrealday Llona se mueve en el ensayo político-económico.",
+      "texto": "Ensayo largo de 432 páginas firmado por José Antonio Torrealday Llona que vincula capitalismo y contrato social. Encaja con lectores dispuestos a sostener un desarrollo extenso sobre poder, política y economía.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Capitalismo del contrato social está disponible en Tapa blanda, que es el formato que consta en los formatos disponibles. Con 432 páginas en edición de Bod - Books On Demand, la tapa blanda permite subrayar y llevarlo en la mochila sin añadir peso innecesario.",
+      "texto": "Bod - Books On Demand distribuye Capitalismo del contrato social únicamente en tapa blanda, con 432 páginas fechadas el 2026-10-31. Sin edición Kindle ni audiolibro en el catálogo, toda la extensión se lee en ese ejemplar físico.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En diálogo con Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global, de Laleh Khalili, Capitalismo del contrato social sitúa el debate en el pacto social y alcanza 432 páginas. También se distingue de Señuelos de libertad, capitalismo y otras falacias (Ensayos), de José Antonio Nieto, José López Riopedre, Pedro Tomé, al ser una obra de un solo autor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388179693",
+        "isbn-9788410424647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6bcd553d26d6d51c",
-  "origen": "meta-web"
+  "fuente_hash": "b643bcbd72acc883",
+  "origen": "gemini-web"
 }

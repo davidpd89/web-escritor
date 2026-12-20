@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige al público infantil interesado en lecturas centradas en personajes y relaciones entre hermanas. Sus 248 páginas permiten plantear una lectura repartida en varias sesiones, frente a los libros infantiles destinados a momentos de lectura muy breves.",
+      "texto": "BETTINA da nombre a esta entrega de Cuatro hermanas, de Malika Ferdjoukh. Está clasificado como infantil y suma 248 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 248 páginas y ofrece una encuadernación rígida para proteger el volumen durante las sucesivas sesiones de lectura. Es un formato pensado para conservar el ejemplar físico, prestarlo o entregarlo como regalo.",
+      "texto": "Blackie Books lo edita en tapa dura, con 248 páginas. Cuatro hermanas: BETTINA no aparece en tapa blanda ni en Kindle.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cuento de Peter Conejo, de Beatrix Potter, se presenta como cuento centrado en Peter Conejo. Cuatro hermanas: BETTINA nombra a Bettina dentro de un grupo de cuatro hermanas y alcanza 248 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388154362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "901a5dfa5c7e449f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

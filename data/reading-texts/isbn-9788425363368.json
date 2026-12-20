@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de desarrollo personal y ocio y tiempo libre que quieren un libro corto sobre bienestar y vida sana. No encaja con quien busca narrativa o un manual técnico, porque Doce estaciones del alma: Tu vida comienza cuendo te animas a ser tú es reflexión personal.",
+      "texto": "Dafne Schilling plantea Doce estaciones del alma desde la idea de animarse a ser uno mismo. El subtítulo lo sitúa en Bienestar, salud y vida sana, con un enfoque de autoayuda y salud.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Grijalbo publicó Doce estaciones del alma: Tu vida comienza cuendo te animas a ser tú (Bienestar, salud y vida sana) el 2022-07-07 en castellano y tapa blanda. Dafne Schilling firma un volumen de 208 páginas, la presentación que figura para esta obra.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles",
         "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, la edición de Grijalbo en castellano con 208 páginas de Dafne Schilling. Doce estaciones del alma: Tu vida comienza cuendo te animas a ser tú cabe en bolso y permite subrayar por ser de Desarrollo personal. Al ser tapa blanda, se presta a lectura por estaciones y a llevarlo fuera de casa.",
+      "modulo": "lecturas_afines",
+      "texto": "Dormir en calma: Un viaje hacia el descanso, la relajación y el bienestar, de Paula Camargo Salgado, se centra en el descanso, mientras Doce estaciones del alma gira en torno a ser uno mismo. El límite te lo pones tú (Crecimiento personal), de Alex Roca Campillo, comparte el terreno del crecimiento personal con un planteamiento distinto desde su título.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "autores",
-        "titulo",
-        "categorias"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388508578",
+        "isbn-9788425356841"
       ]
     }
   ],

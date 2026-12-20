@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paulino Masip escribe a un español emigrado en 148 páginas de ensayo, para quien se interesa por el exilio y la carta como forma. Quien busque ficción o un manual práctico actual no encajará con este planteamiento.",
+      "texto": "Paulino Masip adopta la forma de cartas en Cartas a un español emigrado: 80 (Biblioteca del Exilio). El destinatario emigrado y Biblioteca del Exilio sitúan la lectura en la experiencia del exilio.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "148 páginas de Paulino Masip en tapa blanda de Editorial Renacimiento forman un volumen que se lleva a una clase, se subraya y se relee por cartas sin cargar un tomo grueso. Cartas a un español emigrado: 80 (Biblioteca del Exilio) se ofrece solo en ese formato, así que quien lee en pantalla tendrá que pasar al papel para seguir el hilo del exilio.",
+      "texto": "Editorial Renacimiento publica Cartas a un español emigrado: 80 (Biblioteca del Exilio) únicamente en tapa blanda. Son 148 páginas, sin edición en tapa dura, Kindle o audiolibro entre los formatos indicados.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
         "titulo",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La lucha de clases en Francia de 1848 a 1850: 65 (Biblioteca Histórica) comparte el interés por textos de pensamiento con trasfondo histórico. Cartas a un español emigrado: 80 (Biblioteca del Exilio), de Paulino Masip, se organiza como cartas a un emigrado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387939632"
       ]
     }
   ],

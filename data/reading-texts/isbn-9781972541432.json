@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias interesados en trayectorias donde el éxito se mide por abrir camino a otros. No encaja con quien busca ficción o un manual técnico, porque el foco es la experiencia personal.",
+      "texto": "Uno Más - De Par en Par define el éxito más valioso como el que abre caminos para otros. Manuel Par lo firma dentro de biografías y memorias, con 178 páginas en castellano. El centro está en esa trayectoria personal ligada a abrir caminos, según el subtítulo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 178 páginas aguantan el subrayado y el préstamo. En Kindle se lleva entero en el móvil para lecturas intermitentes. La edición es de Editorial Escritores Latinos en castellano.",
+      "texto": "Uno Más - De Par en Par: El éxito más valioso es el que abre caminos para otros., de Manuel Par, está en tapa blanda y en Kindle en Editorial Escritores Latinos. La edición impresa en castellano suma 178 páginas de biografías y memorias, con fecha editorial de 5 de diciembre de 2026. El audiolibro no figura, así que la alternativa al papel es la lectura en Kindle.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Consentido de Dios: Una historia de vida, fe y caminos inesperados, de César Díaz Rodríguez, une vida y fe en su subtítulo. Uno Más - De Par en Par, de Manuel Par, pone el éxito en abrir caminos para otros.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798982642424"
       ]
     }
   ],

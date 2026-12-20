@@ -1,45 +1,46 @@
 {
   "id": "isbn-9781021301284",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia derecho civil y quiere el tratado de Robert Joseph Pothier sobre el contrato de compra y venta. Quien busque legislación vigente, un manual de contratos actuales o un libro de divulgación jurídica encontrará un tratado histórico y doctrinal.",
+      "texto": "Compra y venta, como contrato singular, es el centro del Tratado Del Contrato De Compra Y Venta de Robert Joseph Pothier. Sus 340 páginas permiten seguir ese contrato sin mezclarlo con beneficencia ni seguros. Lo busca quien compara los tratados de Pothier contrato a contrato.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press sale en tapa blanda y en castellano, sin otra opción. Tratado Del Contrato De Compra Y Venta, de Robert Joseph Pothier, tiene 340 páginas, un grosor manejable para estudiar por apartados y consultar un contrato concreto. Se puede llevar a clase o a la biblioteca sin que pese como un código completo.",
+      "texto": "340 páginas en tapa blanda contienen el tratado de compra y venta de Robert Joseph Pothier. Legare Street Press lo publicó en castellano el 2023-07-18. Es el único formato registrado para esta edición jurídica.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tratado Del Contrato De Aseguracion O Seguros, de Robert Joseph Pothier, es del mismo autor y del mismo género de tratado, pero sobre el contrato de aseguración o seguros. Tratado Del Contrato De Compra Y Venta, de Robert Joseph Pothier, trata en cambio la compra y venta.",
+      "texto": "Tratado De Los Contratos De Beneficencia, de Robert Joseph Pothier, comparte autor y método de aislar una clase de contrato. La diferencia es el objeto jurídico: beneficencia frente a compra y venta. Tratado Del Contrato De Aseguracion O Seguros añade el tercer término de comparación, los seguros.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781021229274"
+        "isbn-9781021229274",
+        "isbn-9781021300133"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "598f247dd5d2cc97",
+  "fuente_hash": "57cb7e2edf64d433",
   "origen": "meta-web"
 }

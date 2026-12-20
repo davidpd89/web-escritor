@@ -1,29 +1,46 @@
 {
   "id": "isbn-9780829769197",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de religión y espiritualidad que buscan un texto largo de Ann Voskamp y se sienten interpelados por el subtítulo Encuentra la vida que siempre soñaste. Sus 400 páginas piden lectura pausada, por partes, con tiempo para subrayar y volver sobre pasajes, no una consulta rápida. No encaja con quien espera una novela con trama y personajes, un manual breve de consejos o una lectura infantil. Tampoco sirve igual a quien quiera terminar un libro en una o dos sentadas.",
+      "texto": "Ann Voskamp firma Hacedor de caminos: Encuentra la vida que siempre soñaste, clasificado en religión y espiritualidad y ensayo. Vida Publishers lo edita en castellano con 400 páginas.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece solo en tapa blanda, en la edición de Vida Publishers, sin opción en pantalla entre los formatos disponibles. Sus 400 páginas forman un volumen grueso para subrayar y leer por partes en casa, con la cubierta flexible facilitando abrirlo sobre una mesa. Para llevarlo a diario conviene contar con espacio en la bolsa y con el peso propio de esa extensión.",
+      "texto": "Tapa blanda · Vida Publishers es la edición registrada para 9780829769197, con fecha 2022-05-17. Kindle, audiolibro y tapa dura no figuran entre los formatos disponibles de esa edición. 9780829769197 deja por tanto una sola vía de lectura, la impresa en tapa blanda.",
       "evidencias": [
+        "edicion",
+        "isbn13",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis), de Julia Kristeva, comparte fe como término central con la espiritualidad de Ann Voskamp. Julia Kristeva une psicoanálisis y fe, frente al camino y la vida soñada de Hacedor de caminos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425454462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45e2b1c94c2cd796",
+  "fuente_hash": "b45a6c027e0730f6",
   "origen": "meta-web"
 }

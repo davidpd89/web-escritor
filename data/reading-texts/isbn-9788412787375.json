@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las serpientes españolas y en una aproximación breve, de 58 páginas. Quien busque ficción o un tratado extenso encontrará un enfoque distinto, firmado por numerosos autores.",
+      "texto": "Aitana Barriuso, Marta Canós y otros autores firman Serpientes españolas en 58 páginas. Quien busque una obra breve sobre serpientes españolas tiene aquí esa extensión y esa autoría colectiva.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda las serpientes españolas desde la divulgación científica. La autoría compartida por Aitana Barriuso, Marta Canós y otros especialistas marca un enfoque colectivo en solo 58 páginas.",
-      "evidencias": [
-        "titulo",
-        "categorias",
         "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, y con 58 páginas resulta un cuadernillo ligero para llevar en la mochila o consultar antes de una salida al campo. La edición de Ahe no busca el peso ni la rigidez de un manual de estantería, sino una lectura breve sobre serpientes españolas que se puede terminar y repasar sin cargar un volumen grueso. Para quien lo quiera guardar junto a guías de naturaleza, ocupará poco espacio.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Serpientes españolas delimita su asunto por especie y territorio en el propio título. La autoría es colectiva, con Aitana Barriuso, Marta Canós, Albert Carné, Alicia Castillo y otros nombres firmando el volumen. Ahe lo incluye en Divulgación científica y lo fecha el 2026-09-30.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Ahe publica Serpientes españolas en tapa blanda, con 58 páginas en castellano. Es el único formato disponible, sin tapa dura, Kindle ni audiolibro. Quien quiera ese contenido breve sobre serpientes españolas lo tendrá en ese impreso de 58 páginas.",
+      "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tiempo y el clima de Aragón al alcance de todos también acerca un tema de ciencia a un público amplio. Cambia el objeto, clima de Aragón frente a serpientes españolas, y el territorio tratado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484654810"
       ]
     }
   ],

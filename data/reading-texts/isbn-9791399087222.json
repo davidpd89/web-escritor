@@ -1,29 +1,51 @@
 {
   "id": "isbn-9791399087222",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en economía, comportamiento del consumidor y en por qué tomamos decisiones poco racionales. No encaja con quien busque un manual de economía con modelos formales, porque Rory Sutherland defiende interpretar la racionalidad de otra manera y recurrir a lo bello, lo extravagante y lo absurdo.",
+      "texto": "Pastas de dientes con rayas e invitaciones de boda sirven a Rory Sutherland para cuestionar decisiones lógicas. Quien trabaja en comportamiento del consumidor encuentra ejemplos de deseos inconscientes frente a hojas de Excel.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rayas en la pasta de dientes, invitaciones de boda ostentosas y frascos de perfume sirven para discutir decisiones que no siguen cálculo lógico. Rory Sutherland traslada esa irracionalidad a economía, finanzas y comportamiento del consumidor, donde deseos inconscientes pesan más que una hoja de Excel.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato cómodo para un ensayo de 368 páginas que se lee por capítulos. Permite marcar ejemplos y retomar los argumentos sobre decisiones y deseos inconscientes.",
+      "texto": "Pasta de dientes con rayas, invitaciones de boda y frascos de perfume llenan las 368 páginas en tapa blanda de Innecesaria Ediciones SL, en castellano desde el 26 de octubre de 2026. ALQUIMIA de Rory Sutherland consta solo en ese impreso, sin Kindle ni audiolibro consignados. Sus ejemplos sobre economía, finanzas y comportamiento del consumidor se leen por tanto únicamente en papel.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La falsa ilusión del éxito (Imprescindibles): Cómo el optimismo socava las decisiones ejecutivas mira sesgos en directivos. ALQUIMIA amplía el foco a perfumes, bodas y pasta de dientes para defender ideas sin sentido aparente.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418053399"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01b4baadb432404b",
+  "fuente_hash": "11f1c50a5a838850",
   "origen": "meta-web"
 }

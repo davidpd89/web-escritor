@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores aficionados a las aventuras fantásticas y a las historias vinculadas con dragones. Sus 546 páginas requieren mayor dedicación que un relato breve, por lo que responde menos a quienes prefieren lecturas cortas o ficción de ambientación realista.",
+      "texto": "Slamina: El silencio de los dragones, de María Aguilar García, plantea fantasía y aventuras en 546 páginas. La extensión y los dragones del subtítulo marcan una novela larga de ese territorio.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 546 páginas en castellano. El formato permite distribuir la lectura en sesiones sucesivas y utilizar un marcapáginas para retomar la historia, aunque su extensión supone mayor volumen en el equipaje que el de una novela corta.",
+      "texto": "Slamina: El silencio de los dragones alcanza 546 páginas en tapa blanda editada por María Aguilar García. La propia María Aguilar García firma esa edición en castellano, única entre los formatos disponibles, sin Kindle ni audiolibro para una novela de esa extensión.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Huida de Peiram: Hijo del Eco Libro 1, de Tavi García, comparte la fantasía de aventura con nombre propio en el título. Se diferencia porque se identifica como Libro 1, mientras Slamina se subtitula El silencio de los dragones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399242034"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7e9cc2c5e08e071e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

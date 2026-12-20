@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enrique Florescano firma este volumen de Historia centrado en la tradición del México antiguo. Encaja con quien busca una lectura breve de 176 páginas sobre ese periodo, y no con quien espera ficción o un tratado exhaustivo.",
+      "texto": "Los dioses y héroes del México antiguo son el tema de Dioses y héroes del México antiguo / Gods and Heroes of Ancient Mexico, de Enrique Florescano. La obra pertenece al ámbito histórico y centra su atención en las figuras divinas y heroicas de ese periodo. Su enfoque permite acercarse a las tradiciones del México antiguo a través de sus protagonistas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para Dioses y héroes del México antiguo / Gods and Heroes of Ancient Mexico, un volumen en castellano de 176 páginas publicado el 2026-04-21 por Penguin Random House Grupo Editorial. Esta encuadernación encaja si buscas consultar capítulos concretos, subrayar referencias o llevarlo en un bolso sin apenas peso. No existe edición en Kindle para leer en pantalla ni versión en audiolibro para escuchar en desplazamientos.",
+      "texto": "Penguin Random House Grupo Editorial publica Dioses y héroes del México antiguo / Gods and Heroes of Ancient Mexico en tapa blanda. Esta edición en castellano tiene 176 páginas y lleva el ISBN 9786073864640. Su fecha de publicación es 2026-04-21 y corresponde al formato impreso.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
         "idioma",
+        "isbn13",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nosotras también contamos. Mujeres célebres del México Antiguo / We Matter Too: Famous Women of Ancient Mexico comparte con Dioses y héroes del México antiguo / Gods and Heroes of Ancient Mexico el interés por las figuras del México antiguo. La diferencia está en sus protagonistas: la primera obra se centra en mujeres célebres, mientras que Enrique Florescano dedica la suya a dioses y héroes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073879088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "132cd6700d460218",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

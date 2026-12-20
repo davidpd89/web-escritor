@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve, en la voz de Javier Serena. Quien necesite una novela larga o un relato de no ficción encontrará aquí una lectura más corta y concentrada.",
+      "texto": "Papeles de un verano, de Javier Serena, es narrativa contemporánea de 144 páginas publicada por Almadia Aljosan S.r.l.u. Papeles y un verano acotan el asunto a una estación concreta, en una extensión breve de 144 páginas frente a novelas largas. Quien busque una lectura corta de Javier Serena tiene esa medida cerrada.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 144 páginas resultan fáciles de llevar y de terminar en pocas sesiones. En Kindle, Papeles de un verano se lleva entero en el móvil y permite leerlo sin cargar con el ejemplar físico.",
+      "texto": "Almadia Aljosan S.r.l.u. publica Papeles de un verano, de Javier Serena, en tapa blanda y en Kindle. El impreso suma 144 páginas en castellano, frente a la versión digital de esta narrativa contemporánea breve. No consta audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El fin del verano, de Natalia Trigo, comparte el verano, pero lo lleva a su fin. Papeles de un verano, de Javier Serena, lo vincula a unos papeles, y Las vidas de Elena, de María Fasce, lo desplaza hacia Elena y sus vidas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399109764",
+        "isbn-9791399109726"
       ]
     }
   ],

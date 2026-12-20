@@ -1,40 +1,50 @@
 {
   "id": "isbn-9781021274403",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en los procedimientos consulares y en la documentación de cancillería. Su contenido de casos prácticos y modelos administrativos responde a una consulta especializada, no a quien busca una novela o una introducción general a las relaciones internacionales.",
+      "texto": "Consulados de España y cancillería consular definen el lector de Plácido de Jove. Su Guía Práctica incluye un apéndice con casos prácticos y modelos para asuntos importantes de una cancillería consular.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Legare Street Press publicó esta edición en castellano el 2023-07-18, en tapa blanda y con 178 páginas. El volumen conserva en su título la referencia a un apéndice de casos prácticos y modelos para asuntos importantes de una cancillería consular.",
+      "texto": "Guía Práctica Para Los Consulados De España, de Plácido de Jove y Hevia (Vizconde de Ca, sale en Legare Street Press en castellano. El apéndice con casos prácticos y modelos para una cancillería consular es el rasgo anunciado en el título.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, con 178 páginas de texto en castellano. Permite consultar sobre papel los casos prácticos y modelos consulares mencionados en el título, además de señalar los apartados utilizados con mayor frecuencia.",
+      "texto": "178 páginas en tapa blanda componen la Guía Práctica Para Los Consulados De España. Legare Street Press la publicó el 2023-07-18, con Plácido de Jove entre los autores.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho Diplomático: Curso. Negociaciones Diplomáticas, Congresos, Extradicción (sic), Reglamento Y Convenciones Consulares, Politica General, Y Arbitraje... amplía el campo a congresos y arbitraje. Esta guía se concentra en consulados de España y modelos de cancillería consular.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021297556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e71ea7a567e0844",
-  "origen": "chatgpt-web"
+  "fuente_hash": "65ae23a2ff14943d",
+  "origen": "meta-web"
 }

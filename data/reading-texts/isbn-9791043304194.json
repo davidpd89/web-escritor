@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue cómic y novela gráfica de narrativa contemporánea en castellano y conoce la serie de Nikaido Ko; el título lo identifica como el n.º 5. No encaja con quien busca novela solo en texto o quiere empezar sin lecturas previas de la serie.",
+      "texto": "Contigo bajo la lluvia, 5 (Seinen - Contigo bajo la lluvia) pertenece a una serie de manga de narrativa contemporánea. El título lo identifica como el n.º 5 de Contigo bajo la lluvia, por lo que resulta relevante para lectores que siguen las entregas de Nikaido Ko en orden.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, con 144 páginas que en este formato protegen mejor el dibujo y el lomo en estantería. Esa edición de Pika Ediciones resulta práctica para guardar la colección ordenada.",
+      "texto": "Contigo bajo la lluvia, 5 (Seinen - Contigo bajo la lluvia) se publica en tapa dura, con 144 páginas. Pika Ediciones presenta esta edición en castellano de Nikaido Ko, identificada con el ISBN 9791043304194.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contigo bajo la lluvia, 4 (Seinen - Contigo bajo la lluvia) es la comparación más directa con Contigo bajo la lluvia, 5 (Seinen - Contigo bajo la lluvia), porque ambos títulos pertenecen a la misma serie de Nikaido Ko. El primero se identifica con el n.º 4 y el segundo con el n.º 5, una diferencia decisiva para seguir la numeración de las entregas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791043304187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bc400305fc0dfe16",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

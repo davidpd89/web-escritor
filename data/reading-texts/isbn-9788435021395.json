@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brian W. Aldiss firma con Invernáculo (Nebulae) una propuesta pensada para quienes buscan ciencia ficción especulativa con pulso de aventura y 384 páginas. No encaja con quien prefiera relatos breves ni con lectores que busquen realismo cotidiano sin componentes de ciencia ficción.",
+      "texto": "Invernáculo (Nebulae), de Brian W. Aldiss, pertenece a la ciencia ficción con elementos de aventuras. La obra figura dentro de Nebulae, una identificación editorial que permite situarla en una línea de ficción especulativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única opción registrada para Invernáculo (Nebulae), de Brian W. Aldiss, en esta edición de Editora y Distribuidora Hispano Americana. Sus 384 páginas encajan bien en una mochila o estantería de bolsillo, aunque no ofrece lectura en móvil ni escucha en audiolibro.",
+      "texto": "Invernáculo (Nebulae) tiene una edición de 384 páginas en tapa blanda publicada por Editora y Distribuidora Hispano Americana, S.a. El volumen de Brian W. Aldiss está escrito en castellano y se identifica mediante el ISBN 9788435021395.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, ofrece una comparación con Invernáculo (Nebulae) por su relación con asuntos propios de la ficción especulativa. El primero anuncia una búsqueda de la inmortalidad, mientras que Brian W. Aldiss presenta una obra de ciencia ficción y aventuras cuyo título remite a un espacio de cultivo protegido.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798951264879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "efa533be0dfaa067",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

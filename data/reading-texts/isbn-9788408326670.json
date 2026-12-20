@@ -1,28 +1,47 @@
 {
   "id": "isbn-9788408326670",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una guía visual de supervivencia al aire libre firmada por Dave Canterbury, con interés por el bushcraft práctico. No encaja con quien espera una novela o un ensayo de historia; es un manual incluido en Ocio y tiempo libre.",
+      "texto": "Supervivencia ilustrada y guía visual son las dos claves de Bushcraft ilustrado: Una guía visual (SUPERVIVENCIA), de Dave Canterbury. Geoplaneta lo incluye en salud, tiempo libre y lo publica en castellano. Son 252 páginas, con SUPERVIVENCIA destacada en el propio título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, las 252 páginas de Bushcraft ilustrado: Una guía visual (SUPERVIVENCIA) se consultan y transportan mejor al campo y aguantan el uso repetido. En Kindle, el mismo contenido se lleva en el móvil para consulta rápida.",
+      "texto": "Dave Canterbury y Geoplaneta editan Bushcraft ilustrado: Una guía visual (SUPERVIVENCIA) en tapa dura, en castellano y con 252 páginas, ISBN 9788408326670. Kindle aparece como alternativa registrada. No constan tapa blanda ni audiolibro, y la fecha editorial es 2026-10-14.",
       "evidencias": [
+        "autores",
+        "editorial",
         "titulo",
+        "edicion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "isbn13",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de supervivencia urbana comparte supervivencia con Bushcraft ilustrado: Una guía visual (SUPERVIVENCIA). Uno la califica de urbana; el otro se anuncia como guía visual ilustrada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408319290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf529415bbfeddda",
+  "fuente_hash": "cd8d26600c523e48",
   "origen": "meta-web"
 }

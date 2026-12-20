@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror y relatos que aceptan un volumen de 388 páginas firmado por Jordan Peele. Quien evite el terror o busque una novela única encontrará otro planteamiento.",
+      "texto": "Jordan Peele firma Ahí fuera gritando (Terror), incluido en ensayo y terror. Quien busque terror firmado por Jordan Peele y con ese cruce ensayístico tiene aquí la referencia.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura da consistencia a sus 388 páginas y aguanta bien la relectura por relatos. Es un formato más de casa y de regalo que de bolsillo.",
+      "texto": "Ahí fuera gritando (Terror) sale en Minotauro con tapa dura. Son 388 páginas, con publicación el 2024-10-16 y texto en castellano. No hay tapa blanda ni otro soporte entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dagón y otros relatos, de Tomás Hijo y H. P. Lovecraft, anuncia relatos en el propio título. Ahí fuera gritando (Terror), de Jordan Peele, se diferencia por su clasificación también en ensayo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445019856"
       ]
     }
   ],

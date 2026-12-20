@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan relatos de narrativa contemporánea en un volumen de 156 páginas. Se aleja de las preferencias de quienes buscan una novela extensa o una lectura de carácter divulgativo.",
+      "texto": "Reciclando el olvido: 1 (Ficción) reúne piezas breves de Paca Manzanares Sánchez bajo el sello de Letrame. Conviene a quienes buscan historias cortas de ficción contemporánea antes que una novela lineal. Su presencia en el catálogo se apoya en la brevedad de cada entrega.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite disfrutar de sus 156 páginas en un volumen manejable. Su extensión facilita llevarlo durante los desplazamientos y alternar la lectura con otras obras.",
+      "texto": "Letrame S.l. edita este volumen en tapa blanda con 156 páginas en castellano. Solo consta esa presentación en el catálogo, por lo que no hay alternativa digital o en tapa dura que comparar. El registro indica publicación el 2026-11-10.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "13 Elefantes Rosados coincide en el terreno del relato breve, aunque Reciclando el olvido: 1 (Ficción) se presenta como volumen individual de Paca Manzanares Sánchez. Frente a obras corales como Cudernos de medusa volumen III, aquí la voz narrativa se concentra en una sola autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789801883333",
+        "isbn-9788494704352"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "094d057924f38ee0",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

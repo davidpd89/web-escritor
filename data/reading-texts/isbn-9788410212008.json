@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de poesía que busquen un libro breve, de 102 páginas, de Emma Cadenas. Quien prefiera una novela con trama seguida encontrará poemas, no capítulos narrativos.",
+      "texto": "Muñeca Rota pertenece a la poesía y está firmado por Emma Cadenas. El título utiliza la imagen de una muñeca rota como referencia expresiva, por lo que su presentación se apoya en una figura concreta. La obra tiene 102 páginas y corresponde a lectores adultos interesados en la creación poética.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Muñeca Rota, de Emma Cadenas, consta en tapa blanda, con 102 páginas fáciles de llevar y de abrir por cualquier poema para releerlo sin seguir un orden cerrado. Su brevedad lo hace manejable en una bolsa pequeña y permite subrayar versos o marcar páginas para volver a ellos.",
+      "texto": "Muñeca Rota se publica en tapa blanda, con 102 páginas. La Consentida Editorial lanzó esta edición de Emma Cadenas en castellano en enero de 2024, identificada mediante el ISBN 9788410212008.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colores que me pintaron comparte con Muñeca Rota el empleo de una imagen material como elemento central del título poético. Irene Aliaga utiliza los colores y la acción de pintar, mientras que Emma Cadenas recurre a una muñeca rota. Ambas denominaciones permiten comparar sus recursos expresivos, aunque cada una parte de una imagen diferente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410212695"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "48f72ce1e1d657c2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

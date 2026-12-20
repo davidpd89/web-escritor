@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción y aventuras que quieren una novela de 296 páginas de Carla Costa. Quien busque un ensayo, pese a aparecer esa palabra en la descripción editorial, debe fijarse en la clasificación de ciencia ficción.",
+      "texto": "Ardora, de Carla Costa, combina Aventuras y Ciencia ficción en 296 páginas. El título de una sola palabra no nombra planeta, nave ni protagonista, así que la pista de género viene de esa doble clasificación. Quien busca aventura con ciencia ficción en castellano y una extensión de 296 páginas puede contrastar esa combinación antes de elegir.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Titanium Editorial es en tapa blanda, con 296 páginas. Es un volumen medio de ciencia ficción y aventuras para lectura continuada, fácil de sostener y de llevar sin formato rígido. No se ofrece tapa dura para regalo ni Kindle para pantalla en esta ficha.",
+      "texto": "Titanium Editorial publica Ardora, de Carla Costa, en tapa blanda de 296 páginas. Salió el 2024-11-21 en castellano. Los formatos disponibles incluyen solo esa tapa blanda, sin edición en Kindle ni en tapa dura.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de un pirata espacial: La esquirla del vacío, de Héctor Peña Manterola, anuncia pirata espacial en el título, un guiño claro a la ciencia ficción de Ardora. Carla Costa no desvela escenario en su título de una palabra, frente al diario espacial de aquel.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412967210"
       ]
     }
   ],

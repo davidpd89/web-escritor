@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788419755995",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Daño cerebral adquirido: Voces, procesos y trabajo social, de Verónica Olmedo Vega, encaja con quien trabaja o se forma en trabajo social y quiere conocer voces y procesos ligados al daño cerebral adquirido. No encaja con quien busca una novela o una lectura de divulgación general sin enfoque profesional.",
+      "texto": "Daño cerebral adquirido: Voces, procesos y trabajo social, de Verónica Olmedo Vega, se orienta a lectores interesados en la intervención social relacionada con el daño cerebral adquirido. El título reúne tres ejes: las voces vinculadas a esta realidad, los procesos y el trabajo social. Su clasificación corresponde al ámbito de los manuales y la formación.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,20 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de NAU Llibres de Daño cerebral adquirido: Voces, procesos y trabajo social, de Verónica Olmedo Vega, publicada el 2026-08-16. Sus 238 páginas en castellano permiten consultarlo por secciones y subrayar en papel durante el estudio o el trabajo. Quien necesite un manual para tener a mano en sesiones de trabajo social encontrará en la tapa blanda el formato adecuado; no hay versión Kindle para llevarlo en el móvil.",
+      "texto": "Daño cerebral adquirido: Voces, procesos y trabajo social se publica en tapa blanda, con 238 páginas. NAU Llibres es la editorial de esta edición en castellano. El volumen reúne bajo ese título el daño cerebral adquirido y su relación con los procesos de trabajo social.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Voces desde la Investigación: Desafíos en Salud, Educación y Trabajo Social, de Gabriela Pérez Aranda, Sinuhé Estrada Carmona y Liliana García Reyes, comparte con Daño cerebral adquirido: Voces, procesos y trabajo social el interés por la salud y el trabajo social. La diferencia está en el alcance: Daño cerebral adquirido se concentra en una condición concreta y sus procesos, mientras que Voces desde la Investigación incorpora también la educación y presenta desafíos en varios ámbitos.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789569817731"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9df4cf6c16c431b2",
-  "origen": "meta-web"
+  "fuente_hash": "a3470651fd59f6d6",
+  "origen": "copilot-web"
 }

@@ -1,31 +1,39 @@
 {
   "id": "isbn-9791387583644",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terersa Llamazares Prieto estudia la toponimia de Caboalles de Abajo y Caboalles de Arriba, en Laciana, durante 434 páginas. Quien no tenga interés por esos lugares o busque una lectura general encontrará un trabajo muy localizado.",
+      "texto": "Caboalles de Abajo y Caboalles de Arriba, en Laciana, son el objeto de esta toponimia de Terersa Llamazares Prieto. Sus 434 páginas se dirigen a quien estudia los nombres de ese territorio concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Toponimia de Caboalles de Abajo y Caboalles de Arriba (Laciana), de Terersa Llamazares Prieto, tiene 434 páginas en tapa dura de Publicaciones Universidad de León. Esa cubierta protege un volumen de consulta repetida, pensado para abrirlo sobre una mesa y volver a topónimos concretos de Caboalles de Abajo y Caboalles de Arriba. Sin Kindle, quien necesite buscar nombres en el móvil o llevar la obra a Laciana tendrá que transportar el tomo físico y marcar las páginas a mano.",
+      "texto": "Publicaciones Universidad de León lo edita en tapa dura con 434 páginas. No figuran tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas de la desertificación de España (Monografías) también estudia un territorio, pero a escala de España y sobre desertificación. Toponimia de Caboalles de Abajo y Caboalles de Arriba (Laciana) reduce el foco a dos localidades y a sus nombres.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788497179249"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "776305a2f3297b21",
+  "fuente_hash": "395d54d2ab857e1e",
   "origen": "meta-web"
 }

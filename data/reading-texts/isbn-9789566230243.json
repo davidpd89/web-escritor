@@ -1,30 +1,45 @@
 {
   "id": "isbn-9789566230243",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "88 prácticas reales y efectivas para ser una empresa cliente céntrica, de Matías Cristi Cisternas, encaja con lectores adultos vinculados a empresa. No encaja con quien busque lectura de ocio o ficción.",
+      "texto": "Matías Cristi Cisternas reúne en el título 88 prácticas para una empresa cliente céntrica, en 510 páginas de economía y empresa. El número de prácticas marca un uso de consulta por apartados.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de EDP SUD de 510 páginas. Para consultar las 88 prácticas de Matías Cristi Cisternas en papel y marcar apartados de trabajo resulta manejable en el escritorio, aunque su extensión lo hace poco práctico para llevarlo a diario.",
+      "texto": "510 páginas en tapa blanda reúnen las 88 prácticas de Matías Cristi Cisternas en EDP SUD. El título completo es 88 prácticas reales y efectivas para ser una empresa cliente céntrica, en castellano y con fecha de 2025-03-27. No consta Kindle para consultar esas prácticas en digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acelera tu funnel b2b con IA: Inteligencia artificial aplicada a la captación, conversión y retención de clientes (Libros profesionales de empresa) también trata de clientes, pero desde la captación con IA. El libro de Matías Cristi Cisternas ordena el tema en 88 prácticas para ser una empresa cliente céntrica.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411922784"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b869befd3525051",
+  "fuente_hash": "3a95e07efc18f10a",
   "origen": "meta-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Philip Kerr una novela de misterio dentro de Serie Negra de RBA Libros. No encaja con quien quiere infantil, juvenil o romance ligero, porque la colección y la temática apuntan a lector adulto de thriller.",
+      "texto": "Pálido criminal (Serie Negra), de Philip Kerr, pertenece a la narrativa de misterio para adultos. Su inclusión en Serie Negra lo sitúa entre las lecturas de intriga criminal, con una extensión de 352 páginas en la edición de RBA Libros.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 352 páginas lo hacen cómodo para lectura en casa y fácil de guardar en estantería de género negro. Es el único formato disponible en esta edición, sin alternativa en dura o digital aquí.",
+      "texto": "Pálido criminal (Serie Negra) se publica en tapa blanda, con 352 páginas en castellano. RBA Libros presenta esta edición de Philip Kerr con el ISBN 9788491876533, dentro de Serie Negra.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Réquiem alemán (Serie Negra), de Philip Kerr, comparte con Pálido criminal (Serie Negra) la pertenencia a Serie Negra y la orientación hacia la intriga. Réquiem alemán aparece descrita como un thriller histórico, mientras que Pálido criminal se presenta como una obra de misterio, sin que su clasificación concrete una ambientación histórica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370315801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9fa2e18b876b0a85",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

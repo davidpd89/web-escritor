@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para familias que esperan o acaban de recibir un bebé y quieren un álbum ilustrado corto para leer en voz alta. Bienvenido, bebé: Un libro muy tierno para dar la bienvenida a un nuevo bebé y celebrar el amor que lo rodea: 15 (Álbumes ilustrados) no encaja con quien busque una guía extensa de crianza, son 32 páginas de Jane Chapman.",
+      "texto": "Álbumes ilustrados marca el tono de Bienvenido, bebé: Un libro muy tierno para dar la bienvenida a un nuevo bebé y celebrar el amor que lo rodea: 15 (Álbumes ilustrados), firmado por Jane Chapman. El título lo identifica como el n.º 15 y la ficha lo sitúa en infantil y familia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura en Editorial el Pirata, un formato que aguanta el uso repetido de sus 32 páginas en manos pequeñas. Como tapa dura, queda mejor para regalo de nacimiento que una edición digital.",
+      "texto": "Tapa dura es el formato de esta edición de Editorial el Pirata en castellano, con 32 páginas. No constan alternativas como rústica o digital dentro de los formatos disponibles para este ISBN.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Este no era el plan: Un cuento tierno y divertido sobre la amistad, los imprevistos y la magia de cambiar de planes: 17 (Álbumes ilustrados), de Jane Chapman comparte la misma autora y el enfoque de cuento ilustrado, aunque gira en torno a la amistad y los imprevistos en lugar de la llegada de un bebé. En cambio, Corazón Crece, El. Enzo Tiene Una Hermanita: 5 | CUENTO interactivo con SOLAPAS para gestionar los celos de manera respetuosa cuando llega un nuevo hermanito., de Marta Prada aborda la llegada de un hermano con solapas interactivas, sin el mismo reparto autoral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387948214",
+        "isbn-9788410252585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "408f82e667bb2b49",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

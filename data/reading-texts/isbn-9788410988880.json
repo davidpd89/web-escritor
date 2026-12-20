@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que buscan una novela de Clemence Michallon dentro de Serie Negra. Quien prefiera romance, fantasía o literatura juvenil encontrará aquí un género distinto, centrado en el suspense.",
+      "texto": "Al otro lado del paraíso, de Clemence Michallon, pertenece a Serie Negra y se clasifica en misterio y thriller. RBA Libros lo publica en 336 páginas, una extensión propia de novela de misterio dentro de esa serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 336 páginas se leen como novela de bolsillo amplia para casa o transporte. En Kindle, ese mismo texto se lleva en el móvil o el lector electrónico sin cargar el volumen físico.",
+      "texto": "RBA Libros ofrece Al otro lado del paraíso (Serie Negra) en tapa blanda y en Kindle. La edición impresa en castellano suma 336 páginas, frente a la alternativa en Kindle dentro de Serie Negra.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alta tensión (Serie Negra), de Harlan Coben, comparte Serie Negra con Al otro lado del paraíso (Serie Negra), de Clemence Michallon. Este título se clasifica en misterio y thriller y tiene 336 páginas en RBA Libros; el contraste visible está en los títulos, tensión frente a paraíso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410989931"
       ]
     }
   ],

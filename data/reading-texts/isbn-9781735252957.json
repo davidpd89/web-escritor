@@ -1,40 +1,48 @@
 {
   "id": "isbn-9781735252957",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un libro religioso centrado en conocer a quien guía, firmado por Stephen E. Canup. Sus 270 páginas dan para lectura pausada y subrayado, no para una consulta de minutos. Quien prefiera ficción, historia general o autoayuda sin marco religioso encontrará otro enfoque.",
+      "texto": "Conociendo El Que Te Guía, de Stephen E. Canup, desarrolla su propuesta en 270 páginas, bastante más que un folleto breve. Lo publica Freedom In Jesus Prison Ministries en castellano, con fecha 2024-12-05. El título pone el acento en conocer a quien guía, sin nombrar la cárcel como sí hace otro libro del autor.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda sirve para subrayar, llevarlo a reuniones y volver a pasajes marcados de sus 270 páginas. En Kindle se lee en el móvil sin cargar el tomo y resulta práctico para ratos cortos. Si se va a compartir o anotar en grupo, el papel da más juego.",
+      "texto": "270 páginas se ofrecen en tapa blanda y también en Kindle para Conociendo El Que Te Guía. La edición impresa corresponde a Freedom In Jesus Prison Ministries, en castellano y con fecha 2024-12-05. Stephen E. Canup firma ambas presentaciones y no consta audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Religión de la Casa de la Cárcel por compartir autor, Stephen E. Canup, y marco religioso. Conociendo El Que Te Guía se diferencia por poner el foco en conocer a esa guía, mientras el otro título remite a la cárcel. Elegir uno u otro depende de si interesa más la relación personal o el contexto carcelario anunciado.",
+      "texto": "Religión de la Casa de la Cárcel, también de Stephen E. Canup, sitúa la religión en la cárcel desde el título. A la mesa con Jesús | Softcover | At the Table with Jesus: 66 días para acercarte a Cristo y fortalecer tu fe organiza su propuesta en 66 días.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9781735252926"
+        "isbn-9781735252926",
+        "isbn-9780829771541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89f320dbe06d0227",
+  "fuente_hash": "d4539df1268ff88e",
   "origen": "meta-web"
 }

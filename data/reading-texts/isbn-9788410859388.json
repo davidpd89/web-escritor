@@ -1,29 +1,54 @@
 {
   "id": "isbn-9788410859388",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ejerce o se prepara para la defensa penal y quiere trabajar las técnicas argumentativas y oratorias en sala. Quien busque un código, un manual de derecho sustantivo o una introducción general al proceso penal no encontrará aquí ese contenido.",
+      "texto": "Juristas y litigantes interesados en la retórica forense hallan en La Defensa Penal: Técnicas Argumentativas y Oratorias (Estudios y Comentarios) un manual de 224 páginas. Alessandro Traversi centra el volumen en recursos de argumentación y oratoria aplicados al proceso penal. Aranzadi publica la obra en castellano dentro de Manuales y formación y Derecho.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Técnicas argumentativas y oratorias articulan el contenido de La Defensa Penal: Técnicas Argumentativas y Oratorias (Estudios y Comentarios) bajo la colección Estudios y Comentarios. El volumen de Alessandro Traversi reúne 224 páginas publicadas el 2026-06-28. Sirve como consulta técnica sobre el discurso de defensa en sede penal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 224 páginas se llevan con facilidad a clase, al despacho o a la sala y permiten releer los pasajes sobre argumentación antes de una intervención. Al ser el único formato disponible, la elección se centra en ese ejemplar en papel.",
+      "texto": "Aranzadi comercializa esta edición de 224 páginas únicamente en Tapa blanda. El ejemplar corresponde al ISBN 9788410859388 y no incorpora formatos Kindle ni audiolibro. Su extensión contenida facilita el repaso de esquemas argumentativos.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Derecho Penal Canónico y Protección de menores: Análisis crítico y sistemático: Claves jurídicas y procesales (Estudios), de Deibi Jesus Diaz Matheus, este libro prioriza la oratoria y la defensa penal frente al análisis canónico-procesal. Con Retos del derecho penal y de la criminología ante los desafíos del cambio climático (Estudios), de Ana I Perez Machio, Miren Odriozola Gurr, difiere en que enfoca la argumentación en sala en lugar de problemas criminológicos y ambientales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410856974",
+        "isbn-9788410857056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b58cc4ec86caad70",
-  "origen": "meta-web"
+  "fuente_hash": "6ad9f08416def3aa",
+  "origen": "gemini-web"
 }

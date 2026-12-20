@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles aficionados al manga que buscan actividades de entretenimiento relacionadas con este medio. Su orientación recreativa lo diferencia de los volúmenes destinados a seguir una historia mediante capítulos o episodios consecutivos.",
+      "texto": "Luke Clover plantea El Libro Antiaburrimiento: Especial Manga / The Anti-Boredom Activity Book. Manga Edition para público infantil y juvenil interesado en el manga. Sus 160 páginas corresponden a un libro de actividades, no a una novela gráfica continuada.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 160 páginas en castellano. El soporte físico facilita la manipulación del cuaderno durante las actividades y permite repartir su utilización entre distintos momentos de ocio sin recurrir a dispositivos electrónicos.",
+      "texto": "Luke Clover firma este Especial Manga de 160 páginas pensado como libro de actividades. Solo puede elegirse en tapa blanda, en castellano y con fecha del 2027-01-26. No aparece una versión en tapa dura entre los formatos disponibles.",
       "evidencias": [
+        "autores",
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro antiaburrimiento. Especial videojuegos: Un libro perfecto para alejar a niños y niñas de las pantallas mantiene la fórmula antiaburrimiento de Luke Clover, pero cambia el manga por los videojuegos. El libro antiaburrimiento. Especial manga: Un libro perfecto para alejar a niños y niñas de las pantallas es la referencia más cercana por tema.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408271864",
+        "isbn-9788408271871"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "41bf1e6817dd2529",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de literatura dramática y personas interesadas en las artes escénicas. Su pertenencia al teatro lo diferencia de las obras destinadas a quienes buscan una narración convencional en prosa.",
+      "texto": "Sigo estando aquí / Fake lleva el número 289 y la marca Teatro junto al nombre de Claudine Galea. Sus 166 páginas corresponden a un texto dramático, no a una novela con ese título doble. Fake, tras la barra, forma parte del título completo.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 166 páginas en un volumen manejable para la lectura individual o el trabajo con textos teatrales. El papel permite marcar intervenciones y añadir anotaciones relacionadas con la interpretación.",
+      "texto": "Claudine Galea suma 166 páginas en tapa blanda en Ediciones Antígona. Sigo estando aquí / Fake: 289 (Teatro) se presenta con ese número y esa marca en el título. No hay Kindle ni tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El aguante: 270 (Teatro) comparte numeración teatral y brevedad de título con Sigo estando aquí / Fake: 289 (Teatro). La diferencia visible está en el título doble de Claudine Galea, con Fake tras la barra. Aquel se anuncia con una sola palabra, El aguante, y el número 270.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410060616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dfe4da074c37c763",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

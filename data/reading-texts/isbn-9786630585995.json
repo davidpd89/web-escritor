@@ -1,32 +1,41 @@
 {
   "id": "isbn-9786630585995",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita Nefrostomía convencional. Uropatía obstructiva de causa oncológica como material breve de consulta de 52 páginas. Queda fuera de quien busca divulgación general o narrativa.",
+      "texto": "Nefrostomía convencional y uropatía obstructiva de causa oncológica delimitan el asunto clínico de Arian Pupo Peña. Es un texto especializado, centrado en ese procedimiento y esa causa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nefrostomía convencional. Uropatía obstructiva de causa oncológica solo aparece en Tapa blanda dentro de Editorial Academica Espanola. Con 52 páginas de Arian Pupo Peña, se deja anotar en márgenes, guardar en el bolsillo de la bata y consultar entre turnos sin depender de conexión.",
+      "texto": "Nefrostomía convencional. Uropatía obstructiva de causa oncológica, de Arian Pupo Peña, va en tapa blanda. Editorial Academica Espanola publica 52 páginas en castellano sobre ese procedimiento y esa causa oncológica. Es la única presentación recogida, sin Kindle.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aturdimiento miocárdico neurogénico: Revisión de la evidencia actual en Pediatría comparte el carácter clínico especializado. Cambian órgano y población: pediatría y miocardio frente a uropatía obstructiva de causa oncológica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786630527643"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "889ac4d18e0c3663",
+  "fuente_hash": "fd013d7b6295b1cf",
   "origen": "meta-web"
 }

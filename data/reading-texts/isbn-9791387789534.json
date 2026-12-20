@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diálogo de las lenguas (Euroamericana), de José Higuera Rubio, encaja con lectores adultos interesados en filosofía y en ensayo. Quien busque una novela, un manual práctico o una lectura ligera no encontrará aquí ese tipo de libro.",
+      "texto": "Diálogo de las lenguas (Euroamericana), de José Higuera Rubio, se orienta a lectores de filosofía interesados en la relación entre las lenguas y el pensamiento. El título sitúa el diálogo lingüístico como asunto central y vincula la obra con Euroamericana. Guillermo Escolar Editor publica este trabajo en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para leer sus 286 páginas con calma y subrayar. Esa edición en castellano de Guillermo Escolar Editor se guarda bien en la estantería junto a otros ensayos.",
+      "texto": "Diálogo de las lenguas (Euroamericana) cuenta con una edición de 286 páginas en tapa blanda. Guillermo Escolar Editor publica el volumen de José Higuera Rubio en castellano, con fecha editorial de mayo de 2026. La encuadernación corresponde a esta obra filosófica de la colección Euroamericana.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Transformaciones del capitalismo contemporáneo (Euroamericana), de Paloma Martínez Matías, comparte con Diálogo de las lenguas (Euroamericana) su pertenencia a Euroamericana y su orientación hacia el análisis de cuestiones conceptuales. La diferencia está en el objeto de estudio anunciado: Paloma Martínez Matías se centra en el capitalismo contemporáneo, mientras que José Higuera Rubio sitúa las lenguas y su diálogo en primer plano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387789671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "332462fde8e533f7",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

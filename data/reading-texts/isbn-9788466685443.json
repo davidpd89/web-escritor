@@ -1,28 +1,53 @@
 {
   "id": "isbn-9788466685443",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la cultura visual y en cómo el diseño condiciona las decisiones cotidianas. Encaja menos con quienes buscan un manual profesional de diseño gráfico, pues su enfoque parte de anécdotas y curiosidades.",
+      "texto": "El diablo viste de Helvetica explica cómo las decisiones de diseño gráfico influyen en objetos, señales y situaciones cotidianas. Elena López utiliza ejemplos como las papeletas electorales, la señal de stop y la tipografía Comic Sans para mostrar consecuencias prácticas de elecciones visuales aparentemente pequeñas.",
       "evidencias": [
-        "edad_recomendada",
-        "categorias",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Elena López examina la relación entre diseño gráfico, comportamiento y vida cotidiana mediante anécdotas y casos concretos. Entre ellos figuran los cambios históricos de la señal de stop, la influencia de una papeleta electoral mal diseñada y el posible papel de Comic Sans en la facilidad de lectura. También aborda el diseño de objetos de consumo y entornos sanitarios.",
+      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda con solapas reúne 216 páginas y permite conservar el libro como referencia física. El formato Kindle facilita la lectura durante desplazamientos y evita llevar otro volumen en el bolso o la mochila.",
+      "texto": "El diablo viste de Helvetica se publica en tapa blanda con solapas y también figura en Kindle. La edición impresa de Ediciones B tiene 216 páginas en castellano, con el ISBN 9788466685443.",
       "evidencias": [
+        "titulo",
+        "edicion",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diseño asistido por IA: Guía práctica de inteligencia artificial para creativos (TÍTULOS ESPECIALES) comparte con El diablo viste de Helvetica el interés por el diseño y sus aplicaciones. Anna María López López centra su obra en el uso de inteligencia artificial por profesionales creativos; Elena López examina las consecuencias del diseño gráfico mediante ejemplos como las papeletas electorales, las señales de tráfico y Comic Sans.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788441552890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b93356bdc0d4867",
-  "origen": "chatgpt-web"
+  "fuente_hash": "30abfc16e3178ad5",
+  "origen": "copilot-web"
 }

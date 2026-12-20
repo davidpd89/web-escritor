@@ -4,29 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Besos, chao encaja con lectores de narrativa contemporánea que buscan una obra de extensión reducida. Sus 176 páginas responden mejor a esa preferencia que a la búsqueda de una lectura extensa.",
+      "texto": "Claire-Louise Bennett firma Besos, chao en 176 páginas de narrativa contemporánea para Malas Tierras Editorial. Quien busca una lectura breve de esta autora, fechada el 2026-05-27 en castellano, encuentra una extensión contenida y un título de despedida que marca el tono desde la portada.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Besos, chao se presenta en tapa blanda, con 176 páginas en castellano, bajo el sello de Malas Tierras Editorial. Su extensión reducida permite llevar el volumen en un bolso o una mochila durante los desplazamientos cotidianos. Como ejemplar físico de narrativa contemporánea, también permite conservar la obra de Claire-Louise Bennett en una biblioteca personal, prestarla o regalarla.",
+      "texto": "176 páginas únicamente en tapa blanda dejan Besos, chao sin alternativa en Kindle ni audiolibro. Malas Tierras Editorial lo fecha el 2026-05-27, en castellano y con código 9791399035759, de modo que la elección pasa por aceptar ese ejemplar impreso breve.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caja 19, de Claire-Louise Bennett, es la comparación directa por autora con Besos, chao. Besos, chao se separa por sus 176 páginas y por su fecha de 2026-05-27 en Malas Tierras Editorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412782721"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "44c32f51e9e188b1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

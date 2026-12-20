@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras protagonizadas por criaturas fantásticas y prefieren historias breves. Sus 80 páginas se ajustan menos a quienes buscan novelas extensas con mundos fantásticos complejos.",
+      "texto": "Charlotte Habersack abre con una carrera bajo la nieve tras un Yeti el n.º 1 que identifica el título ¡Atrapa a ese - Yeti! Una carrera bajo la nieve: 1 (Ficción Kids). Son 80 páginas de aventuras infantiles en Ficción Kids, con fantasía y terror en su clasificación editorial. Quien empieza una serie corta de persecución y nieve encuentra aquí la primera entrega.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 80 páginas y resulta manejable para llevar en la mochila o leer fuera de casa. El formato Kindle permite acceder a la historia desde un dispositivo compatible sin transportar el ejemplar físico.",
+      "texto": "Molino publica 80 páginas en tapa blanda y también Kindle para ¡Atrapa a ese - Yeti! Una carrera bajo la nieve: 1 (Ficción Kids), de Charlotte Habersack. La edición en castellano, fechada el 21 de mayo de 2026, mantiene la brevedad del n.º 1 en ambos soportes. No hay audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡Atrapa a ese - Slime! ¡Un monstruo muy viscoso! (Ficción Kids), de Charlotte Habersack, cambia la nieve y el Yeti por un monstruo viscoso. La fórmula ¡Atrapa a ese se repite en ambos títulos de la misma autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427255470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4d4a2d186da56681",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

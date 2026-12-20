@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En diciembre llegaban las brisas (Hispánica), de Marvel Moreno, encaja con quien busca narrativa contemporánea en castellano y dispone de tiempo para una lectura extensa. Quien prefiera libros breves o relatos infantiles no encontrará aquí ese formato.",
+      "texto": "En diciembre llegaban las brisas (Hispánica), de Marvel Moreno, pertenece a la narrativa contemporánea. Es una novela de 464 páginas publicada por Alfaguara dentro de Hispánica, destinada a lectores adultos interesados en este ámbito literario y en obras de extensión considerable.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, En diciembre llegaban las brisas (Hispánica), de Marvel Moreno, presenta sus 464 páginas en castellano en la edición de Alfaguara. El volumen conviene a quien lee narrativa contemporánea en casa, por capítulos, con el libro a mano durante varios días. Su grosor lo hace más cómodo en la mesilla que en un bolsillo, así que funciona mejor como lectura tranquila que como libro de trayecto.",
+      "texto": "Las 464 páginas de En diciembre llegaban las brisas (Hispánica) se presentan en una edición de tapa blanda de Alfaguara. El volumen está publicado en castellano y forma parte de Hispánica. La fecha editorial de esta edición de Marvel Moreno es el 18 de junio de 2026.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En diciembre llegaban las brisas (Hispánica) y Bariloche (Hispánica) pertenecen a la misma colección de narrativa contemporánea. La primera es una obra de Marvel Moreno publicada en 464 páginas, mientras que la segunda lleva la firma de Andrés Neuman y sitúa una referencia geográfica concreta en su título.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "categorias",
-        "idioma",
-        "edicion"
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420403663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "22f4f5a1dc4fbac1",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,37 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Puentes en Toledo centran Más de tres puentes en Toledo para quien se interesa por ingeniería y ciudad. Quien busque ciencia general sin lugar concreto encontrará un tema local en 156 páginas.",
+      "texto": "Toledo y sus puentes históricos centran Más de tres puentes en Toledo, de Varios autores. Colegio de Ing. de Caminos lo publica desde el diálogo entre historia, ingeniería y patrimonio.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Julio Porres Martín-Cleto puso el foco en 1993 sobre Alcántara y San Martín, además del ya desaparecido Baño de la Cava. Textos posteriores de otros autores amplían el panorama toledano hacia construcciones más recientes y su papel patrimonial.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Puentes en Toledo se consultan en 156 páginas en tapa blanda de Colegio de Ing. de Caminos, formato transportable para llevarlo a casa o sobre el terreno. No figura Kindle entre los formatos, así que no hay lectura en el móvil.",
+      "texto": "156 páginas en castellano dedica Colegio de Ing. de Caminos a los puentes de Toledo, desde Alcántara y San Martín hasta otros más recientes. La fecha editorial es el 21 de diciembre de 2026 y la única presentación es tapa blanda.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Eclipses. La Sombra de un gigante, de Varios autores, comparte autoría colectiva y divulgación. Más de tres puentes en Toledo se fija en puentes y en Toledo; el otro se fija en eclipses.",
+      "texto": "Madrid.: Retrato de una ciudad. (Libros de Autor) también retrata una ciudad, Madrid, con fotógrafos. Díalogos de escultura ibérica: El Musée du Louvre en el Museo Arqueológico Nacional trata escultura ibérica, mientras Más de tres puentes en Toledo sigue la evolución de los puentes toledanos.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370468712"
+        "isbn-9788480036818",
+        "isbn-9791387960476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e819554991a40567",
+  "fuente_hash": "ccef256e2631b7e4",
   "origen": "meta-web"
 }

@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788491657330",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ione Buyst dedica 252 páginas al secreto de los ritos, dentro de Dossiers CPL según indica el título. Encaja con quien se pregunta por el sentido de esos ritos y quiere una lectura seguida sobre el tema. Quien busque espiritualidad sin ritos, o una novela, mirará hacia otros títulos.",
+      "texto": "Ione Buyst escribe El secreto de los ritos: 166 (Dossiers CPL), dentro de religión y espiritualidad. Quien se interesa por los ritos y por la colección Dossiers CPL tiene aquí el número 166, con 252 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Centre de Pastoral Litúrgica edita 252 páginas en tapa blanda, un grosor manejable para leer por partes, marcar pasajes y transportar el libro sin rigidez. Sirve tanto para lectura en casa como para llevarlo a una sesión de estudio. Solo consta ese formato físico.",
+      "texto": "252 páginas en tapa blanda reúne El secreto de los ritos: 166 (Dossiers CPL), de Ione Buyst, en Centre de Pastoral Litúrgica. El 166 identifica su lugar en Dossiers CPL y la publicación editorial es el 9 de febrero de 2026. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Palabra de Dios y año litúrgico. Las lecturas bíblicas en la Eucaristía: 167 (Dossiers CPL) es el número siguiente en Dossiers CPL y se centra en las lecturas bíblicas en la Eucaristía. El secreto de los ritos: 166 (Dossiers CPL) se diferencia por ocuparse de los ritos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491657675"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41a5157da1cd09c3",
+  "fuente_hash": "3d0f4f687515b36a",
   "origen": "meta-web"
 }

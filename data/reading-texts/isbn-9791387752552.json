@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el romance y en los clásicos, en una edición ilustrada de Fiodor Mijaïlovich Dostoevskiï. Con 128 páginas, no encaja con quien busca una novela romántica contemporánea larga.",
+      "texto": "Noches Blancas, de Fiodor Mijaïlovich Dostoevskiï, llega en Clásicos ilustrados con 128 páginas. Quien busque ese título en una edición ilustrada y breve tiene aquí esa presentación concreta.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
         "numero_paginas"
@@ -14,12 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción es la tapa dura de Editorial Alma, adecuada para conservar una edición ilustrada de 128 páginas y para regalarla. No figura formato digital entre los disponibles para leer en el móvil.",
+      "texto": "128 páginas en tapa dura de Editorial Alma forman la única edición disponible. Al ser Clásicos ilustrados, el impreso en tapa dura es el formato que recoge las ilustraciones anunciadas.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "titulo",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jugador (SEXTO PISO ILUSTRADO), de Fiodor Mijaïlovich Dostoevskiï, también es un título ilustrado del mismo autor. La diferencia es la obra y la colección: Noches Blancas en Clásicos ilustrados frente a El jugador en SEXTO PISO ILUSTRADO.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388051043",
+        "isbn-9788412804638"
       ]
     }
   ],

@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las matemáticas desde una perspectiva divulgativa. Su temática encaja con quienes buscan ampliar su cultura científica, frente a quienes necesitan contenidos especializados en otras disciplinas o materiales de ficción.",
+      "texto": "Viajes al país de las matemáticas, de Denis van Waerebeke, se centra en la divulgación de las matemáticas. Su planteamiento corresponde a una lectura sobre esta disciplina científica, dentro de la colección editorial de Blume (naturart). El interés principal está en las matemáticas como materia de conocimiento.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una cubierta rígida que protege las 288 páginas del volumen durante su conservación y consulta. Es un formato adecuado para incorporar a una biblioteca personal de divulgación matemática, regalar o conservar como ejemplar de lectura recurrente.",
+      "texto": "Las 288 páginas de Viajes al país de las matemáticas se presentan en tapa dura. Blume publica esta edición en castellano, con fecha editorial de 2026-10-01. El volumen de Denis van Waerebeke está identificado con el ISBN 9791388454134.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La biblioteca del matemático comparte con Viajes al país de las matemáticas el interés por las matemáticas como materia central. Dos ramas, una única ciencia: Física y Matemáticas amplía ese ámbito al relacionar expresamente las matemáticas con la física. El libro de Denis van Waerebeke mantiene las matemáticas como referencia exclusiva de su título, mientras que el de Sara Benito Benito Pascual incorpora otra disciplina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023279",
+        "isbn-9781291166309"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d38e36eab1d1ed68",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

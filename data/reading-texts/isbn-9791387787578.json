@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de romance que ya siguen a Sara Cate o buscan una novela larga de ese género. Sus 400 páginas piden tiempo de lectura continuada; no encaja con quien prefiera historias breves o ajenas al romance.",
+      "texto": "Convénceme (Phoebe) es el título de Sara Cate en Ediciones Pàmies, con Phoebe destacada entre paréntesis. Sus 400 páginas apuntan a una novela de romance extensa, no a una lectura breve de una sentada corta. Quien ya sigue los títulos con Phoebe en Ediciones Pàmies reconoce esa marca antes de abrirlo.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Convénceme (Phoebe), de Sara Cate, está disponible en tapa blanda en la edición en castellano de Ediciones Pàmies. Con 400 páginas, la cubierta flexible reduce el peso frente a una encuadernación rígida y facilita llevarlo para leer en trayectos o por sesiones. A cambio, las esquinas y el lomo aguantan peor el uso continuado en el bolso y las relecturas.",
+      "texto": "Ediciones Pàmies edita Convénceme (Phoebe), de Sara Cate, en tapa blanda y en castellano. El volumen alcanza 400 páginas, así que el grosor acompaña a una novela larga de romance. Kindle y audiolibro quedan fuera de los formatos disponibles en 2026.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
         "formatos_disponibles",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Condéname (Phoebe), de Sara Cate, comparte autora y la referencia a Phoebe en el título. Amor intenso (Phoebe), de Louise Bay, mantiene esa referencia, pero cambia la autoría y el título pasa de Convénceme a Amor intenso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387787844",
+        "isbn-9791387787592"
       ]
     }
   ],

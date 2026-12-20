@@ -1,39 +1,42 @@
 {
   "id": "isbn-9791388038921",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca participar en vez de seguir una trama cerrada, resolviendo desafíos sobre sueños que se vuelven pesadillas. Quien prefiera una novela lineal, sin ordenar piezas ni buscar elementos falsos, encontrará aquí otro tipo de propuesta.",
+      "texto": "Ordenar escenas alteradas y detectar cabos sueltos define la propuesta de Vortibooks: Expediente Pesadilla. David Velasco convierte cada reto en una prueba de observación en la que el lector decide el desenlace del sueño al completar el enigma.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y tiene 224 páginas, un formato manejable para volver atrás, comparar páginas y anotar soluciones. Para regalarlo o llevarlo de un sitio a otro, ese tamaño facilita consultarlo sin pantalla.",
+      "texto": "Con 224 páginas en tapa blanda, la edición de Vergara es la única disponible para Vortibooks: Expediente Pesadilla. Permite girar el libro al resolver los desafíos en castellano, una mecánica pensada para el ejemplar impreso.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Vortibooks: Expediente Nexus, también de David Velasco y presentado como librojuego. Frente a ese título, Vortibooks: Expediente Pesadilla centra sus desafíos en pesadillas y sueños que el lector reconstruye.",
+      "texto": "En relación con Vortibooks: Expediente Nexus, de David Velasco mantiene el espíritu de librojuego interactivo, si bien sustituye la agencia NEXUS por pesadillas que se transforman en sueños. Frente a Crucicrímenes: Observa la escena del crimen. Completa el crucigrama. Resuelve el caso (Libro interactivo), de Javier Asensi, prescinde del crucigrama policial para centrarse en la lógica onírica.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388038914"
+        "isbn-9791388038914",
+        "isbn-9791388220586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68924bfdb7a4c800",
-  "origen": "meta-web"
+  "fuente_hash": "cc961aaf2d1bcf2f",
+  "origen": "gemini-web"
 }

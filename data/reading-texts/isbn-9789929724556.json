@@ -4,20 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que prefieren relatos breves y un volumen corto de Giovanni Orozco, con 92 páginas. No encaja con quien busca una novela larga o una lectura juvenil con una trama única.",
+      "texto": "Funeral y otros cuentos (Colección Voluta) reúne relatos de Giovanni Orozco en un volumen de 92 páginas. Cazam Ah lo publicó en castellano el 2023-12-05 dentro de la Colección Voluta. Quien busca cuentos breves de un solo autor, con Funeral como pieza que abre el título, tiene aquí esa propuesta concreta.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y en Kindle, con 92 páginas. La tapa blanda permite leer los cuentos en papel y llevar un volumen muy ligero; el Kindle permite llevarlo entero en el móvil y leerlo por cuentos sueltos. La elección depende de si se prefiere el papel o la pantalla.",
+      "texto": "Cazam Ah fechó el 2023-12-05 esta entrega de la Colección Voluta en castellano. El impreso en tapa blanda de Giovanni Orozco suma 92 páginas. La alternativa registrada es Kindle, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El dulce aroma del pan: (y otras vidas enfundadas en cuentos) (Colección Voluta) comparte colección y forma de cuentos con Giovanni Orozco. Cuerpos de estaciones (Colección Voluta) mantiene la Colección Voluta, mientras Funeral y otros cuentos (Colección Voluta) pone Funeral al frente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789929724532",
+        "isbn-9789929724792"
       ]
     }
   ],

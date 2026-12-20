@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que quieren consultar un atlas de la Tierra Media como obra de referencia. Quien busque una novela de aventuras encontrará un volumen de Karen Wynn Fonstad para consultar, no un relato.",
+      "texto": "Tierra Media sitúa el atlas de Karen Wynn Fonstad como guía de referencia, no como novela. Quien consulta ese mundo tiene aquí 216 páginas de Minotauro, en una edición en castellano fechada el 2025-11-12. Su encuadre editorial también lo acerca a aventuras, fantasía, novela juvenil y relatos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura de Minotauro, un formato útil para un atlas de 216 páginas que se abre para consultar y se cierra para guardar. La rigidez protege las páginas al apoyarlo en una mesa junto a otros libros de referencia. No hay edición digital entre los formatos disponibles para ampliar mapas en pantalla.",
+      "texto": "216 páginas en tapa dura componen Atlas de la Tierra Media, de Karen Wynn Fonstad, en Minotauro. La edición en castellano lleva fecha 2025-11-12 y es la única entre los formatos disponibles. No hay tapa blanda, Kindle ni audiolibro para comparar con este atlas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un diccionario de Tolkien (Biblioteca J. R. R. Tolkien) comparte colección y referencia a Tolkien, pero ordena el saber como diccionario frente al atlas. Cristal oscuro. Bestiario: La guía definitiva de las criaturas de Thra. (NeoPerson Club) cambia de mundo y se ocupa de criaturas de Thra.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445016817",
+        "isbn-9788419509437"
       ]
     }
   ],

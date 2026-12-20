@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca una historia global del capitalismo en profundidad, con 1408 páginas de Sven Beckert en Editorial Crítica. No es una lectura rápida para quien necesita una introducción breve, por su extensión y su inclusión en historia.",
+      "texto": "Sven Beckert firma una obra extensa de 1408 páginas centrada en la historia del capitalismo dentro de la Serie Mayor. Quien busque una panorámica amplia sobre procesos económicos globales encontrará un volumen de largo aliento publicado por Editorial Crítica.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
+        "titulo",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, las 1408 páginas aguantan mejor la consulta prolongada y el peso del volumen de Editorial Crítica. En Kindle, evita cargar con el tomo y permite búsquedas internas del texto.",
+      "texto": "Editorial Crítica publica Capitalismo: Una historia global (Serie Mayor) en tapa dura con 1408 páginas y también en Kindle. La edición impresa fija el volumen físico de la Serie Mayor, mientras que Kindle ofrece la alternativa digital del mismo título.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "formato_edicion",
-        "editorial"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte enfoque económico y extensión de gran escala con La riqueza y la pobreza de las naciones: Por qué algunas son tan ricas y otras tan pobres (Serie Mayor), de David S. Landes, también integrado en la Serie Mayor. A diferencia de 1929: La historia de la mayor crisis del capitalismo en el siglo XX, de Andrew Ross Sorkin, centrado en un episodio de crisis del siglo XX, este título plantea un recorrido histórico más amplio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491999096",
+        "isbn-9791387904548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a61b2fe9953b4eec",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

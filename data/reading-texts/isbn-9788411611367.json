@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen el manga shonen de aventuras y fantasía y que ya conocen a Dai y su grupo. No encaja con quien busque una historia autoconclusiva, porque el título lo identifica como el n.º 07 dentro de una serie de 25 volúmenes.",
+      "texto": "Manga Shonen acoge Dragon Quest The Adventure of Dai nº 07/25: 7 (Manga Shonen), de Koji Inada. El título lo identifica como el n.º 7 dentro de una serie de 25, así que no es el arranque. Sus 272 páginas lo hacen un tomo grueso de cómic juvenil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, el formato habitual de la colección Manga Shonen de Planeta Cómic. Sus 272 páginas se leen por entregas y se guardan junto a los demás volúmenes de la serie.",
+      "texto": "Planeta Cómic lo sirve en castellano con dos opciones: tapa blanda o Kindle. No figura audiolibro entre los formatos disponibles para este tomo de Koji Inada.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es Dragon Quest The Adventure of Dai nº 06/25: Los discípulos de Aván I: 6 (Manga Shonen), de Koji Inada, Riku Sanjo, el volumen anterior de la misma serie y con los mismos personajes. También se puede situar junto a Dragon Quest The Adventure of Dai nº 09/25: 9 (Manga Shonen), de Koji Inada, que continúa la historia más adelante, por lo que conviene no empezar por él si se sigue el orden.",
+      "texto": "Dragon Quest The Adventure of Dai nº 06/25: Los discípulos de Aván I: 6 (Manga Shonen), de Koji Inada y Riku Sanjo, es el tomo anterior en la numeración. Dragon Quest The Adventure of Dai nº 09/25: 9 (Manga Shonen) continúa después del n.º 7.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788491747116",
         "isbn-9788411613286",
         "isbn-9791387780906",
-        "isbn-9791387920838",
-        "isbn-9791387920852"
+        "isbn-9791387920852",
+        "isbn-9791387920838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6cc835bea946fbc6",
+  "fuente_hash": "0ebfe2f9aced38db",
   "origen": "meta-web"
 }

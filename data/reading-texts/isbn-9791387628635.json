@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nilo (Premis Universitat de València d'Escriptura de Creació) encaja con lectores que buscan narrativa contemporánea en una edición breve en castellano. Sus 28 páginas permiten terminar la lectura en una sesión corta. Por su extensión, se aleja de lo que busca quien prefiere novelas largas, con espacio para desarrollar varias tramas.",
+      "texto": "Nilo, de María Luisa Armiñana Sanmiguel, se presenta vinculado a Premis Universitat de València d'Escriptura de Creació. Sus 28 páginas lo acercan a una lectura breve dentro de la narrativa contemporánea.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nilo (Premis Universitat de València d'Escriptura de Creació) se presenta en tapa blanda, con encuadernación grapada y 28 páginas. Es una edición física de extensión reducida, fácil de transportar y guardar sin ocupar el espacio de un volumen largo. Su formato permite leer la obra completa sin manejar un libro voluminoso.",
+      "texto": "Nilo (Premis Universitat de València d'Escriptura de Creació), de María Luisa Armiñana Sanmiguel, es un grapado de Edicions 96 S.l. de solo 28 páginas, fechado el 2026-12-11. Aunque los formatos disponibles lo recogen como tapa blanda, la edición se describe como grapado en castellano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "edicion",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A pesar de todo, yo comparte el terreno narrativo, con un título en primera persona frente al Nilo de María Luisa Armiñana Sanmiguel. Ama de casa (Narrativa) anuncia una protagonista definida por ese papel, mientras Nilo (Premis Universitat de València d'Escriptura de Creació) se identifica por su vínculo con esos premios.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388508554",
+        "isbn-9788426424785"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "988f4da15396f724",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

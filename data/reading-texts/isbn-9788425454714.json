@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788425454714",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren estudiar conceptos del psicoanálisis en un texto de psicología de 240 páginas. No encaja con quien busque ficción o consejos generales sin base teórica.",
+      "texto": "Enseñanza de 7 conceptos cruciales del psicoanálisis (Biblioteca de Psicoanálisis), de Juan David Nasio, está orientado a adultos que estudian los fundamentos del psicoanálisis. Su enfoque formativo se organiza alrededor de 7 conceptos y pertenece a Biblioteca de Psicoanálisis, con una clasificación que combina psicología y formación.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en una edición de 240 páginas pensada para lectura y consulta. Es el formato a elegir para subrayar, llevarlo a clase o tenerlo junto a otros libros de estudio.",
+      "texto": "Enseñanza de 7 conceptos cruciales del psicoanálisis (Biblioteca de Psicoanálisis) cuenta con 240 páginas en tapa blanda. Herder Editorial publica esta edición de Juan David Nasio en castellano, con fecha del 23 de marzo de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Introducción clínica al psicoanálisis lacaniano: Teoría y técnica (Biblioteca de Psicoanálisis), de Bruce Fink, comparte con Enseñanza de 7 conceptos cruciales del psicoanálisis (Biblioteca de Psicoanálisis) el estudio del psicoanálisis dentro de la misma colección. Bruce Fink anuncia una introducción clínica centrada en teoría y técnica, mientras Juan David Nasio estructura su enseñanza alrededor de 7 conceptos fundamentales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425453953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79bdddb29aed7126",
-  "origen": "meta-web"
+  "fuente_hash": "d589cbdc745c47df",
+  "origen": "copilot-web"
 }

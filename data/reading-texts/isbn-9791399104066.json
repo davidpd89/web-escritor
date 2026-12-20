@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Averroes, presentado como sabio cordobés que iluminó Europa, ocupa las 175 páginas de Andres Martinez Lorca con el marco de 900 años 1126-2026. Encaja con quien quiere acercarse a una figura del pensamiento desde su vida y su época. Quien busque filosofía sin anclaje biográfico e histórico puede preferir otro título.",
+      "texto": "Andres Martinez Lorca presenta a Averroes como el sabio cordobés que iluminó Europa, en el marco 900 años 1126-2026. Averroes. El sabio cordobés que iluminó Europa. 900 años 1126-2026 une vida, historia y filosofía.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Utopia Editorial edita 175 páginas en tapa blanda, un volumen ligero para leer fuera de casa y terminar en pocas sesiones. La flexibilidad ayuda a llevarlo en bolso o mochila sin el peso de una tapa dura. No hay opción en Kindle entre los formatos disponibles.",
+      "texto": "175 páginas en rústica componen la salida de Utopia Editorial del 2026-02-06, con ISBN 9791399104066. Andres Martinez Lorca queda en ese único ejemplar impreso en castellano, sin descarga asociada.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "autores",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marco Aurelio: El emperador estoico, de Donald J. Robertson, comparte el retrato de un pensador, pero lo define como emperador estoico. Sócrates. Un hombre de nuestro tiempo, de Paul Johnson, acerca a Sócrates al presente desde su subtítulo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430628940",
+        "isbn-9788417703202"
       ]
     }
   ],

@@ -1,26 +1,44 @@
 {
   "id": "isbn-9788425921704",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos del ámbito jurídico interesados en la Constitución, la justicia y el Estado de derecho. Es un libro homenaje a Pablo Lucas Murillo de la Cueva, por lo que no encaja con quien busca una introducción breve o divulgación general.",
+      "texto": "Luis Maria Diez Picazo figura como autor de Constitución, justicia y Estado de derecho: Libro homenaje a Pablo Lucas Murillo de la Cueva (Fuera de colección). Son 898 páginas en castellano, incluidas en derecho. La extensión y el carácter de homenaje definen el volumen.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda pese a sus 898 páginas, así que es un volumen grueso para consultar en mesa o despacho. No consta edición en Kindle, por lo que no ofrece la búsqueda y el transporte propios de la lectura digital.",
+      "texto": "898 páginas en tapa blanda edita Centro de Estudios Politicos y Constitucionales. Constitución, justicia y Estado de derecho: Libro homenaje a Pablo Lucas Murillo de la Cueva (Fuera de colección) no tiene Kindle ni audiolibro entre los formatos disponibles. Está en castellano, con fecha editorial 2026-11-20.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estudios sobre Parlamento y Constitución: Homenaje a Piedad García-Escudero: 6 (Derecho Constitucional Europeo) también es un homenaje, pero a Piedad García-Escudero y sobre Parlamento y Constitución. La neutralidad del Estado en el sistema constitucional español: Realidad normativa y apariencia jurisprudencial (Estudios) se acota a la neutralidad del Estado, frente al homenaje a Pablo Lucas Murillo de la Cueva.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788434031685",
+        "isbn-9788410856240"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3df2998ed9f659d",
+  "fuente_hash": "5a38620203625cb4",
   "origen": "meta-web"
 }

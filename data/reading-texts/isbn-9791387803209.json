@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791387803209",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes de informática y lectores interesados en aprender programación en Java. Por su temática técnica y sus 652 páginas, encaja menos con quienes buscan una introducción breve a la informática general.",
+      "texto": "Santiago Higuera de Frutos centra el manual en Programación en Java, dentro de INFORMATICA Y TELECOMUNICACIONES. Sus 652 páginas indican un recorrido amplio de formación, no una introducción breve al lenguaje.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 652 páginas en un volumen físico que permite subrayar contenidos y marcar apartados de consulta. Su extensión favorece un uso de escritorio durante las sesiones de estudio y programación.",
+      "texto": "Ibergarceta Publicaciones lo publica en tapa blanda con 652 páginas. Programación en Java (INFORMATICA Y TELECOMUNICACIONES) no aparece en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Análisis multivariante de datos: Aplicaciones con Python también trabaja con un lenguaje, Python, pero aplicado al análisis de datos. Excel + Power BI + IA. Casos prácticos de administración, contabilidad y ventas (Informática) se orienta a casos de administración y ventas, lejos del objeto Java de Santiago Higuera de Frutos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387803063",
+        "isbn-9791388573149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39c72409a6f9e5e1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0edbc3f746a74f59",
+  "origen": "meta-web"
 }

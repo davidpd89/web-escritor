@@ -1,34 +1,45 @@
 {
   "id": "isbn-9783741939259",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que buscan un libro sobre Gauguin (LOS GRANDES MAESTROS DEL ARTE), de Armelle Femelat. Quien prefiera ficción o una lectura corta encontrará aquí 288 páginas de arte y diseño en castellano.",
+      "texto": "Gauguin protagoniza el volumen de LOS GRANDES MAESTROS DEL ARTE firmado por Armelle Femelat. Con 288 páginas, atiende a quien busca una monografía de ese pintor dentro de la serie de Konemann.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gauguin (LOS GRANDES MAESTROS DEL ARTE), de Armelle Femelat, está en tapa dura en la edición en castellano de Konemann. Con 288 páginas, es un libro para consultar en casa por tramos y conservarlo con el resto de arte y diseño, más que para leerlo de corrido fuera. La tapa dura también lo hace más sencillo de envolver y entregar como regalo.",
+      "texto": "Armelle Femelat firma Gauguin (LOS GRANDES MAESTROS DEL ARTE) en tapa dura de Konemann, con 288 páginas en castellano. La fecha editorial del 17 de marzo de 2026 acompaña a una monografía de arte y diseño sin versión digital citada. Quien busque a Gauguin en esta serie lo tendrá en ese único tomo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "formatos_disponibles",
         "editorial",
-        "sinopsis_editorial",
         "numero_paginas",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Max Liebermann (LOS GRANDES MAESTROS DEL ARTE), de Daniel Kiecol, aplica la misma serie a otro maestro. Berthe morisot (LOS GRANDES MAESTROS DEL ARTE), de Joséphine Bindé, permite comparar monografías de artistas distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9783741939297",
+        "isbn-9783741939426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d01ae3cf690dbfb",
+  "fuente_hash": "2a5fe8e81a9cf5c9",
   "origen": "meta-web"
 }

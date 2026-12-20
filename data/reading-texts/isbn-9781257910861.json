@@ -4,39 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en la soledad como motivo literario y que prefieren volúmenes de extensión reducida. Sus 58 páginas de composición poética responden a una experiencia distinta de la que ofrece una novela desarrollada mediante personajes y acontecimientos.",
+      "texto": "Soledad como motivo y poemario como forma definen CANTOS A LA SOLEDAD de Jorge Banda. Quien busca poesía reunida en torno a ese tema, en un volumen de 58 páginas, tiene aquí la propuesta. La brevedad del conjunto marca una lectura poética concentrada.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de CANTOS A LA SOLEDAD Poemario publicada por Lulu Press el 22 de noviembre de 2011 presenta la obra de Jorge Banda en castellano, con 58 páginas y encuadernación en tapa blanda. Su extensión corresponde a un volumen poético breve dedicado a la soledad, adecuado para quienes buscan leer composiciones de un mismo autor sin recurrir a una antología extensa. El ejemplar se identifica mediante el ISBN 9781257910861.",
+      "texto": "Lulu Press publicó esta edición el 2011-11-22 en castellano en tapa blanda. Jorge Banda firma CANTOS A LA SOLEDAD Poemario. Sello, fecha y autor identifican esta presentación del poemario.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias",
-        "isbn13"
+        "fecha_publicacion",
+        "idioma",
+        "edicion",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 58 páginas en tapa blanda, el poemario ocupa poco espacio y permite llevarlo durante desplazamientos cotidianos. Su extensión facilita tanto la lectura completa en un periodo breve como la relectura pausada de composiciones individuales.",
+      "texto": "58 páginas forman CANTOS A LA SOLEDAD Poemario en Lulu Press, en tapa blanda desde 2011-11-22. Jorge Banda consta únicamente en ese impreso breve en castellano, con ISBN 9781257910861. Kindle y audiolibro no figuran entre los formatos disponibles para el poemario.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cantos Pastorales..., de Alexander Pope, comparte la palabra cantos, pero es pastoral frente a la soledad de Jorge Banda. Poemas a mujeres, de Jaime Moreda Santamaría, cambia el motivo hacia las mujeres.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021290861",
+        "isbn-9781312293434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "acba96f1dfa8c851",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

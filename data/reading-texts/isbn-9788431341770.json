@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Divulgación - Clínica Universidad de los Andes interesados en el lenguaje de la fertilidad y la sexualidad como dimensión de la persona. No encaja con quien busca un tratado clínico extenso, porque El lenguaje de la fertilidad humana de Jose Antonio Arraztoa Valdivielso tiene 172 páginas y tono divulgativo.",
+      "texto": "Fertilidad humana y sexualidad desde la perspectiva de Clínica Universidad de los Andes articulan la propuesta de Jose Antonio Arraztoa Valdivielso. Sus 172 páginas combinan divulgación biológica con un enfoque doctrinal sobre la apertura a la vida.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El lenguaje de la fertilidad humana aparece en Tapa blanda, que es el único formato recogido. Son 172 páginas publicadas por Ediciones Universidad de Navarra, S.a., un volumen ligero que se lee en dos tardes y cabe en cualquier bolso.",
+      "texto": "Tapa blanda define la única edición disponible de El lenguaje de la fertilidad humana (Divulgación - Clínica Universidad de los Andes). Ediciones Universidad de Navarra, S.a. publica este volumen en castellano con 172 páginas y fecha 2026-10-30.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El lenguaje de las hormonas: Descubre lo que tu cuerpo intenta decirte a través de sus señales (SALUD Y BIENESTAR), de Saira Hameed, este título centra la fisiología en la fertilidad y la dimensión antropológica de la pareja. Con Cuando las hormonas se desmadran: Descubre por qué su equilibrio es clave para tu bienestar físico y emocional (Vivir Mejor), de Miriam Al Adib Mendiri, comparte el interés por el cuerpo femenino, pero evita el formato de consulta sobre trastornos concretos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788413445878",
+        "isbn-9791387662608"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5b2fb6aea66f55fd",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

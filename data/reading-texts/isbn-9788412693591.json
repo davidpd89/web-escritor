@@ -4,36 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia y ensayo interesados en la mirada de un historiador médico, como anuncia el título. No encaja con quien busca ficción o una lectura breve, porque son 277 páginas en tapa blanda de Urgoiti Editores.",
+      "texto": "Quienes rastrean la historiografía científica y médica en lengua española encontrarán en La mirada de un historiador médico: De Cajal a Francisco Hernández: 41 un estudio de Germán Somolinos D´Ardois y Leoncio López-Ocón Cabrera. Se ajusta a lectores de historia y ensayo interesados en trayectorias intelectuales.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "edicion",
-        "editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda el recorrido que marca el subtítulo, De Cajal a Francisco Hernández: 41, desde la mirada de un historiador médico. El enfoque es el de historia y ensayo, con autoría de Germán Somolinos D´Ardois y Leoncio López-Ocón Cabrera.",
+      "texto": "El recorrido temático enlaza a Cajal con Francisco Hernández desde la perspectiva de un historiador médico, en una entrega numerada como 41. Urgoiti Editores publica el volumen en castellano el 16 de marzo de 2026.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de Urgoiti Editores de 277 páginas. Ese formato conviene para leerlo y subrayarlo en papel; no consta aquí una opción para leer en el móvil o escuchar.",
+      "texto": "Urgoiti Editores publica La mirada de un historiador médico: De Cajal a Francisco Hernández: 41 en tapa blanda y castellano, con 277 páginas fechadas el 16 de marzo de 2026. No se registra alternativa en tapa dura, formato electrónico ni audiolibro en el catálogo. Para quien priorice el volumen impreso de extensión media, esta edición reúne el único soporte disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin, este libro acota su recorrido a la historiografía médica entre Francisco Hernández y Cajal. Respecto a Elogio de la guerra., de Fernando Pasquín Agero, se aleja del análisis de conflictos bélicos para centrarse en figuras de la medicina.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5801aa7e0a3863f3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

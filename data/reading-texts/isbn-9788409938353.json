@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve de Paco Pujante y una lectura de 86 páginas que se resuelve en una tarde; Un ejercicio de escritura se mueve en ese marco de ejercicio literario. No encaja tanto con quien espera un ensayo extenso o una novela larga, porque su extensión y su inclusión en narrativa contemporánea apuntan a ficción corta.",
+      "texto": "Un ejercicio de escritura, de Paco Pujante, se clasifica como narrativa contemporánea y la editorial también lo vincula al ensayo. Con 86 páginas, su título anuncia un texto breve centrado en escribir, distinto de una novela larga con trama extensa o de un manual con ejercicios pautados.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 86 páginas de Un ejercicio de escritura, de Paco Pujante, se llevan y se prestan con facilidad; en Kindle se lee entero en el móvil y permite subrayar el texto corto. Ambos formatos recogen la misma edición en castellano, sin cambios de contenido entre uno y otro.",
+      "texto": "Entre tapa blanda y Kindle se reparte Un ejercicio de escritura, de Paco Pujante, sin tapa dura ni audiolibro. La edición impresa en castellano tiene 86 páginas, fecha del 2 de diciembre de 2026 e ISBN 9788409938353, frente a la lectura digital en Kindle.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "idioma",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Semillas de naranjo, de Daniel Bolmart, se identifica por una imagen vegetal, frente al ejercicio de escritura que nombra el título de Paco Pujante. Los dos son títulos cortos, pero uno remite a semillas y el otro a escribir.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409870585"
       ]
     }
   ],

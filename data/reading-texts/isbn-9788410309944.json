@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "César Vallejo reúne aquí su Poesía Completa en Biblioteca de Clásicos Contemporáneos, con 448 páginas. No encaja con quien busca una antología breve o narrativa, porque el volumen apuesta por reunir poesía en extensión.",
+      "texto": "César Vallejo reúne su obra en Poesía Completa (Biblioteca de Clásicos Contemporáneos), dentro de Biblioteca de Clásicos Contemporáneos. La condición de poesía completa lo diferencia de un poemario suelto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "448 páginas en tapa dura de Editorial Pre-Textos aguantan mejor la consulta repetida y el regalo. Para leer en trayectos cortos pesa más que un volumen ligero, así que rinde sobre todo en casa.",
+      "texto": "Editorial Pre-Textos sacó Poesía Completa (Biblioteca de Clásicos Contemporáneos) en tapa dura el 31 de diciembre de 2025. Son 448 páginas en castellano con la poesía completa de César Vallejo. Los formatos disponibles no incluyen Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El rayo que no cesa (Clásicos contemporáneos) comparte el marco de clásicos contemporáneos con Poesía Completa (Biblioteca de Clásicos Contemporáneos). La diferencia es de alcance: un título concreto frente a la poesía completa de César Vallejo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467082104",
+        "isbn-9788466360395"
       ]
     }
   ],

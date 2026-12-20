@@ -1,33 +1,35 @@
 {
   "id": "isbn-9791388586613",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita formación reglada sobre seguridad de datos personales con código ADGD345PO (v2), firmado por Paloma Martínez Ramón y Avanza Editorial. No encaja con quien busca narrativa o ensayo divulgativo general, porque es un manual de 198 páginas encuadrado en derecho.",
+      "texto": "Quienes necesiten un manual vinculado al código ADGD345PO (v2) sobre seguridad de datos personales encontrarán aquí una referencia técnica en castellano. Está firmado por Paloma Martínez Ramón y Avanza Editorial, con publicación fechada el 15 de octubre de 2026. Su planteamiento responde a contenidos formativos y normativos antes que a lectura recreativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda de 198 páginas, formato pensado para estudio con subrayado y para llevar a clase. Al ser un manual con referencia normativa, el papel permite marcar apartados y volver a ellos durante el curso sin depender de batería.",
+      "texto": "Solamente figura Tapa blanda, con 198 páginas editadas por Ediciones Playa Blanca. La ficha lo registra como Tapa blanda · Ediciones Playa Blanca bajo el ISBN 9791388586613. No constan ediciones en Kindle ni en audiolibro dentro de los datos del catálogo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "edicion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Gestión de la PRL en Pymes y MicroPymes-SEAD097PO (v2), de Francisco Javier Moreno Arrebola, Avanza Editorial, que trata prevención laboral, Novedades en la seguridad de los datos personales-ADGD345PO (v2) aborda protección de datos dentro de la misma colección formativa. Con Procedimientos generales sobre seguridad vial-TMVI0024, de Alejandro Téllez Aragón, Avanza Editorial, comparte estructura de curso, pero cambia por completo el ámbito jurídico.",
+      "texto": "Frente a Gestión de la PRL en Pymes y MicroPymes-SEAD097PO (v2), de Francisco Javier Moreno Arrebola, Avanza Editorial, comparte la lógica de manual codificado para pymes, aunque cambia el ámbito de prevención laboral por la protección de datos. Con Procedimientos generales sobre seguridad vial-TMVI0024, de Alejandro Téllez Aragón, Avanza Editorial, se diferencia en el objeto regulatorio: tráfico frente a privacidad.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791388586835",
@@ -37,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd30841376a620ba",
-  "origen": "meta-web"
+  "fuente_hash": "8fff1b12372b74e8",
+  "origen": "gemini-web"
 }

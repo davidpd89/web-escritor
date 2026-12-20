@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores pequeños que empiezan a leer en casa o en el aula con un libro corto y manejable. No encaja con quien busque una lectura larga, porque Cigoñino: 0 (LA CASITA ESDRÚJULA), de Susana Espinola Fernández, tiene 40 páginas.",
+      "texto": "Cigoñino, de Susana Espinola Fernández, pertenece a LA CASITA ESDRÚJULA y se clasifica como infantil y juvenil e infantil. Babidi-bú lo deja en 40 páginas en castellano, extensión de álbum breve para primeros lectores.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
+        "editorial",
+        "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura en la edición de Babidi-bú, un formato que resiste la lectura repetida y el uso en casa o en el aula. Con 40 páginas en castellano, se lee en una sentada y se guarda con facilidad en una mochila o en una estantería baja.",
+      "texto": "Susana Espinola Fernández sale en Babidi-bú solo en tapa dura con Cigoñino, de LA CASITA ESDRÚJULA. Son 40 páginas infantiles en castellano, sin tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El oso Peposo: 0 (La casita esdrújula) comparte colección y numeración con Cigoñino: 0 (LA CASITA ESDRÚJULA). La diferencia está en el protagonista anunciado: un oso llamado Peposo frente a Cigoñino.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388310911"
       ]
     }
   ],

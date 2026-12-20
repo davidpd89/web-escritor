@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de fantasía y romance que aceptan una novela larga de 595 páginas de Tarik K. Montoro. Quien busque una historia breve o sin componente romántico encontrará otra cosa.",
+      "texto": "En esta vida y en la otra, de Tarik K. Montoro, apareció el 2024-12-18 en Editorial Letra Minúscula y alcanza 595 páginas. Fantasía, Romantasy y Romance son las tres etiquetas que lo sitúan, así que el componente romántico no es accesorio frente al mundo fantástico. Quien busque una novela extensa con esa mezcla tiene aquí una lectura de largo recorrido, no un relato breve.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Letra Minúscula ofrece En esta vida y en la otra en tapa blanda y en Kindle, con ISBN 9788410901308 para la edición impresa. Las 595 páginas pesan en la decisión: el papel da el volumen completo de Tarik K. Montoro y el Kindle evita cargar ese grosor. No hay tapa dura ni audiolibro entre las opciones recogidas.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "isbn13",
         "numero_paginas",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 595 páginas en papel; en Kindle se lleva la misma novela en el móvil o el lector. El Kindle aligera el transporte y la tapa blanda sirve para quien prefiere ejemplar físico.",
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas de Sophixia comparte el ámbito de la fantasía con En esta vida y en la otra. La diferencia señalada aquí es el peso del romance junto a la fantasía en la obra de Tarik K. Montoro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409952557"
       ]
     }
   ],

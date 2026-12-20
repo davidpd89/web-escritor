@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la reflexión filosófica sobre el erotismo. Su planteamiento ensayístico se aleja de las novelas eróticas y de los manuales prácticos sobre sexualidad.",
+      "texto": "El erotismo (Contemporánea) trata el erotismo como materia de reflexión filosófica y ensayística. Georges Bataille firma una obra centrada en ese concepto, por lo que su enfoque responde al interés por examinar el erotismo desde el pensamiento y no únicamente como asunto narrativo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Austral Editorial contiene 352 páginas en castellano. La encuadernación flexible permite transportarla y consultar distintos pasajes durante una lectura de estudio.",
+      "texto": "El erotismo (Contemporánea) tiene 352 páginas en tapa blanda. Austral Editorial publica esta edición en castellano, fechada en junio de 2026, con el texto de Georges Bataille integrado en la presentación identificada como Contemporánea.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma"
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Erotismo / Erotism es la comparación más directa con El erotismo (Contemporánea), ya que ambos títulos corresponden a Georges Bataille y comparten el erotismo como asunto central. La diferencia identificable está en la presentación: uno incorpora Erotism al título y el otro pertenece a Contemporánea, en una edición de Austral Editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786076393031"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "84ff383345b10dc1",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

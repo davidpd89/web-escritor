@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Uep! Mis aventuras en el campo (No Ficción), de Miquel Montoro, encaja con lectores juveniles que disfrutan de las memorias y del tiempo libre en el campo. Sus 256 páginas permiten una lectura por episodios, sin exigir una trama continuada. Quien busque ficción con personajes inventados encontrará aquí un relato en primera persona.",
+      "texto": "Miquel Montoro cuenta en Uep! Mis aventuras en el campo (No Ficción) su experiencia fuera de la ciudad. Editorial Planeta lo ubica en juvenil y en biografías y memorias.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La tapa blanda, de Editorial Planeta, sirve para leer en casa y conservar el ejemplar. El Kindle permite llevar sus 256 páginas en el móvil y leer en trayectos cortos.",
+      "texto": "256 páginas tiene el impreso en tapa blanda de Editorial Planeta. Kindle es la otra vía para Uep! Mis aventuras en el campo (No Ficción), sin audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Campeonas (No Ficción), de Sara Gutiérrez Alcaraz, comparte la etiqueta No Ficción entre paréntesis. Por miedo a decepcionar: Una historia de superación, fútbol y vida (No Ficción), de Robin Le Normand, gira en torno al fútbol, frente al campo de Miquel Montoro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408287346",
+        "isbn-9788408318811"
       ]
     }
   ],

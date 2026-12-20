@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410544895",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personal de laboratorio, farmacia y medicina interesado en inmunomoduladores y su impacto en la infección. No encaja con quien busca una guía divulgativa sobre defensas o tratamientos generales.",
+      "texto": "Los estudiantes y profesionales sanitarios interesados en farmacología e inmunología tienen aquí una materia delimitada: la inmunomodulación farmacológica durante las infecciones. El interés del manual reside en la relación entre los nuevos medicamentos que modifican la respuesta inmunitaria y los procesos infecciosos.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,27 +12,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda. Con 63 páginas, se lee de una sentada y sirve como apunte rápido para repasar antes de una guardia.",
+      "texto": "Con 63 páginas, Efecto de los nuevos fármacos inmunomoduladores en la infección presenta su contenido en un volumen de tapa blanda. La publicación en castellano corresponde a Monsalvez2007 S.l., con fecha del 28 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bioestadística aplicada al laboratorio clínico comparte buena parte del equipo autoral y el perfil de manual de laboratorio, pero se ocupa de estadística y no de inmunomoduladores. Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I también coincide en autores y en enfoque clínico, aunque trabaja a partir de casos y no sobre fármacos concretos.",
+      "texto": "Vacunas. La ciencia de anticiparse a la infección comparte el interés por la respuesta inmunitaria ante los agentes infecciosos, pero centra su materia en la prevención mediante vacunas. Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I amplía la perspectiva hacia el estudio clínico de los microorganismos, mientras que este manual delimita su atención a los efectos farmacológicos.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410544949",
+        "isbn-9788410544758",
         "isbn-9788410544765"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed0f2fbc6db17b9a",
-  "origen": "meta-web"
+  "fuente_hash": "123831c90ea22f3e",
+  "origen": "chatgpt-web"
 }

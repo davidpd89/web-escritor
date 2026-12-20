@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388402227",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes de enfermería que trabajan con niños con diabetes mellitus tipo 1 y necesitan pautas de educación y autocontrol, con Enfermería pediátrica en diabetes mellitus tipo 1: educación y autocontrol de María de los Ángeles Martínez Graus. No encaja con quien busque un manual de enfermería general, porque el tema es pediátrico y específico.",
+      "texto": "Diabetes mellitus tipo 1 en edad pediátrica, con educación y autocontrol, marca el contenido de este manual de María de los Ángeles Martínez Graus. El destinatario profesional es quien trabaja en enfermería pediátrica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,29 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para consultar sus 88 páginas en clase, en prácticas o en la consulta. Funciona como guía de apoyo para educar a pacientes y familias, no como tratado extenso.",
+      "texto": "Palmito Books lo edita en tapa blanda con 88 páginas en castellano. No hay otra versión entre los formatos disponibles para Enfermería pediátrica en diabetes mellitus tipo 1: educación y autocontrol.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Enfermería en salud mental: intervención en depresión, ansiedad y riesgo suicida, de María de los Ángeles Martínez Graus, este libro comparte autoría y enfoque de cuidados enfermeros, pero se centra en la diabetes pediátrica. Frente a Atención enfermera en salud sexual y reproductiva de la mujer, de María de los Ángeles Martínez Graus, el público y el área de cuidados cambian por completo.",
+      "texto": "Enfermería en salud mental: intervención en depresión, ansiedad y riesgo suicida comparte autora y mirada enfermera, pero trata depresión, ansiedad y riesgo suicida. Aquí el eje es pediátrico y metabólico: diabetes mellitus tipo 1, educación y autocontrol.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388402210",
         "isbn-9791388402173"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "233b268d8f6c702b",
+  "fuente_hash": "7658830e7e0d8ed6",
   "origen": "meta-web"
 }

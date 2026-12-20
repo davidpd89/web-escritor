@@ -1,28 +1,50 @@
 {
   "id": "isbn-9788410264021",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que lee cómic y novela gráfica y se mueve bien entre fantasía y aventuras. Sus 88 páginas, firmadas por MAX, permiten terminarlo en pocas sesiones y volver a hojearlo. Quien busque una novela larga solo de texto o una historia realista encontrará otro tipo de propuesta.",
+      "texto": "Turpín da nombre a La biblioteca de Turpín, el cómic y novela gráfica de MAX publicado por Brufalo en la Cupula el 2024-05-30. Quien sigue la obra gráfica de MAX en castellano tiene aquí un título centrado en Turpín y en una biblioteca, no una novela en prosa.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, útil para proteger un cómic de 88 páginas que se hojea, se presta y se relee. Esa encuadernación aguanta mejor el uso infantil y también lo hace más presentable como regalo. A cambio, ocupa más que una edición flexible si se lleva en una mochila pequeña.",
+      "texto": "MAX aparece en tapa dura con La biblioteca de Turpín: Brufalo en la Cupula lo edita en castellano con 88 páginas, dentro de cómic y novela gráfica. La ficha de edición dice Tapa dura · Brufalo en la Cupula, con fecha 2024-05-30. Quien busque tapa blanda, Kindle o audiolibro no tiene esas opciones entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "edicion",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bardín el superrealista: ED. 30o aniversario (Novela grafica) también es de MAX y se presenta como novela gráfica, como La biblioteca de Turpín. La diferencia visible está en el personaje del título, Bardín frente a Turpín, y en que Bardín el superrealista: ED. 30o aniversario (Novela grafica) se anuncia como edición de aniversario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410264625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "168f69d76f35eee7",
+  "fuente_hash": "0f7e3cfb5d859c2e",
   "origen": "meta-web"
 }

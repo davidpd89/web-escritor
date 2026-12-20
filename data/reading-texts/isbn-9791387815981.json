@@ -1,32 +1,45 @@
 {
   "id": "isbn-9791387815981",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con docentes que quieren llevar la poesía al aula con recursos y proyectos, en un manual de 107 páginas de Celia Barrio. Habitar la palabra: Recursos, proyectos y experiencias para llevar la poesía al aula. no encaja con quien busca poemario para leer o novela.",
+      "texto": "Llevar la poesía al aula mediante recursos, proyectos y experiencias es el planteamiento de Habitar la palabra, de Celia Barrio. Sar Alejandria Ediciones lo publica en castellano el 2026-10-23, con 107 páginas de manual.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 107 páginas de Sar Alejandria Ediciones en castellano. La tapa blanda permite tenerlo a mano en clase, marcar actividades y fotocopiar fichas de trabajo.",
+      "texto": "Sar Alejandria Ediciones ofrece Habitar la palabra en tapa blanda con 107 páginas. Es el único formato disponible, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion",
-        "idioma"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dirigir para la vida: Experiencias en la dirección de colegios (Astrolabio Educación), de Ronald Bown S., trata la dirección de colegios. Habitar la palabra, de Celia Barrio, se centra en recursos y proyectos de poesía para el aula.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788431341701"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebb0847084a6256b",
+  "fuente_hash": "788f115db7b96c12",
   "origen": "meta-web"
 }

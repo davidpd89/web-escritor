@@ -1,27 +1,40 @@
 {
   "id": "isbn-9788490425855",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por el Campus Universitario de Tafira y por su optimización presente y futura. No es una lectura general de ocio: lo firman Vicente Ángel Mirallave Izquierdo y Flora Pescador Monagas y lo edita Universidad de las Palmas de Gran Canaria.",
+      "texto": "Vicente Ángel Mirallave Izquierdo y Flora Pescador Monagas reúnen opiniones cruzadas sobre el Campus Universitario de Tafira. El foco es su optimización presente y futura, en 108 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, en una edición de 108 páginas. Es un volumen manejable para consulta y traslado; no figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Universidad de las Palmas de Gran Canaria lo publica en tapa blanda, con 108 páginas. Opiniones cruzadas para la optimización presente y futura del Campus Universitario de Tafira: 1 no figura en Kindle.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Patrimonio Universitario: Gestión, Conservación e Investigación (Patrimonio UGR) comparte lo universitario, pero habla de patrimonio, gestión y conservación. Este título se limita al Campus Universitario de Tafira y a opiniones cruzadas sobre su optimización.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788433875716"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5b35da4f180db6a",
+  "fuente_hash": "51f287c804308a90",
   "origen": "meta-web"
 }

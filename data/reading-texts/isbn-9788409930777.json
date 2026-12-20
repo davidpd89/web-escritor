@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788409930777",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a personas que quieren iniciarse en la costura a máquina sin conocimientos previos. Los proyectos y las explicaciones progresivas responden a las necesidades del principiante, más que a las de quien busca formación especializada en costura avanzada.",
+      "texto": "Aprender a coser a máquina desde 0 es el punto de partida de Marta Pérez Díaz. Quien no ha usado antes una máquina encuentra aquí el nivel inicial que anuncia el título, con proyectos pensados para principiantes.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Proyectos y técnicas paso a paso articulan el contenido en 162 páginas. El recorrido sirve para practicar la costura a máquina siguiendo instrucciones ordenadas, no como repertorio de patrones sueltos.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las instrucciones junto a la máquina de coser y anotar los avances de cada proyecto en sus 162 páginas. Kindle facilita llevar la guía en un dispositivo electrónico y revisar las técnicas sin transportar el ejemplar físico.",
+      "texto": "162 páginas en tapa blanda es la versión impresa de Marta Pérez Díaz. También figura Kindle, de modo que la elección es entre ese volumen físico y la lectura digital del mismo manual.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bolsos y accesorios de rafia: 22 proyectos tejidos a ganchillo, de Little Lion, comparte el trabajo manual por proyectos. Aquí la técnica es coser a máquina desde 0, mientras que aquel título se centra en tejer rafia a ganchillo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788498748215"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "208f122a1c991118",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a4ebee071b0d22c6",
+  "origen": "meta-web"
 }

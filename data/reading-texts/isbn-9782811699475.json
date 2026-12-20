@@ -4,35 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Galaxias, 1 (Shônen - Galaxias) se dirige al público juvenil aficionado al manga de aventuras, los poderes fantásticos y los conflictos entre personajes perseguidos y figuras de autoridad. Su naturaleza de cómic lo diferencia de las novelas de fantasía escritas íntegramente en prosa.",
+      "texto": "Geo y Nereid buscan al legendario explorador Yuri Holst, presunto asesino del rey Dragón, mientras huyen de los caballeros dragones acusados de rebelión. El título lo identifica como el n.º 1 de Galaxias, de Ao Hatesaka. Su mundo mezcla dragones e humanos en una estirpe con poderes prodigiosos.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es un manga de aventuras fantásticas que combina la exploración de un mundo habitado por seres con ascendencia dracónica y una trama de persecución. La búsqueda de un explorador relacionado con un presunto asesinato introduce un componente de misterio dentro de la aventura.",
+      "texto": "Dragones e humanos cruzados han dado una estirpe con poderes prodigiosos, y los caballeros dragones persiguen a Geo y Nereid por rebelión. Aventura y fantasía se combinan en formato Shônen.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 192 páginas y está orientada a la lectura en papel. La encuadernación rígida protege el volumen durante las relecturas y facilita su conservación como parte de una colección de manga.",
+      "texto": "Pika Ediciones publica 192 páginas en tapa dura como único formato, sin Kindle ni audiolibro. Galaxias, 1 (Shônen - Galaxias), de Ao Hatesaka, se compra en ese volumen impreso en castellano, publicado el 2026-11-05.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
         "titulo",
-        "categorias"
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Orient. Samurai Quest, 11 (Shônen - Orient) anuncia la batalla final por la liberación de la isla de Awaji. Galaxias, 1 (Shônen - Galaxias) empieza en cambio la búsqueda de Yuri Holst con Geo y Nereid huyendo de los caballeros dragones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791043309649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "63c2c0808d6a9d24",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

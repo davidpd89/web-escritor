@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para todas las almas vivas se dirige a lectores que buscan poesía en castellano y prefieren libros de extensión reducida. Sus 66 páginas permiten alternar la lectura con otras obras, frente a quienes buscan una narración extensa con personajes y argumento.",
+      "texto": "Roxana Fusaru firma Para todas las almas vivas, incluido por Postdata Ediciones en poesía y publicado en castellano. El destinatario que nombra el título son las almas vivas, sin colección ni numeración que lo sitúe en una serie. Su fecha de publicación es 2026-10-22.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta práctica para llevar consigo un libro de poesía de 66 páginas. La edición impresa permite marcar versos, anotar impresiones y recuperar determinados pasajes sin recorrer todo el volumen.",
+      "texto": "Para todas las almas vivas, de Roxana Fusaru, sale en Postdata Ediciones solo en tapa blanda. Son 66 páginas en castellano, dentro de poesía, con publicación el 2026-10-22. Al no figurar Kindle ni audiolibro, la decisión se reduce a aceptar ese impreso breve de 66 páginas o buscar otro título.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En silencio, un cuerpo en guerra, de Sheila Calonge, pone el acento en un cuerpo en guerra y en el silencio. Para todas las almas vivas, de Roxana Fusaru, desplaza ese foco hacia las almas vivas que nombra su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399177541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "db164e09cbbd2c8e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

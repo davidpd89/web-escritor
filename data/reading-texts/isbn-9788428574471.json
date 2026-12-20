@@ -1,29 +1,53 @@
 {
   "id": "isbn-9788428574471",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ora, interioriza y actúa resume el subtítulo de Conecta contigo para encontrarte con Él: Ora, interioriza y actúa (Materiales litúrgico-pastorales). Con 186 páginas, atiende a quien busca oración e interiorización y no a quien quiere un viacrucis breve.",
+      "texto": "Juan Ignacio Villar Cabello plantea este volumen para quienes buscan materiales litúrgico-pastorales centrados en la oración, la interiorización y la acción. Su propuesta parte del título Conecta contigo para encontrarte con Él: Ora, interioriza y actúa (Materiales litúrgico-pastorales), publicado por Editorial San Pablo el 16 de febrero de 2026. Quien espere un tratado académico extenso o una novela no encontrará aquí ese registro.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La práctica litúrgico-pastoral articulada en tres verbos —orar, interiorizar y actuar— vertebra el contenido de Conecta contigo para encontrarte con Él: Ora, interioriza y actúa (Materiales litúrgico-pastorales). Editorial San Pablo edita el texto en castellano con una extensión de 186 páginas. El enfoque se mantiene en la aplicación pastoral sin añadir desarrollos históricos ajenos a la ficha.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Conecta contigo para encontrarte con Él: Ora, interioriza y actúa (Materiales litúrgico-pastorales), de Juan Ignacio Villar Cabello, suma 186 páginas en tapa blanda de Editorial San Pablo. La cubierta flexible facilita abrirlo a diario, subrayar y anotar sin cargar un volumen rígido. Quien lo use en grupo agradecerá ese manejo sencillo frente a una edición de estantería.",
+      "texto": "Tapa blanda · Editorial San Pablo reúne las 186 páginas de esta edición en castellano fechada el 16 de febrero de 2026. Es el único formato disponible en el catálogo para este título. No figuran variantes en tapa dura, Kindle ni audiolibro.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conecta contigo para encontrarte con Él: Ora, interioriza y actúa (Materiales litúrgico-pastorales) comparte el terreno de los materiales litúrgicos con Viacrucis para acompañar a Jesús (Materiales litúrgico-pastorales), de Juan Antonio Carrera. Ambos textos se orientan a la práctica de oración, aunque el primero abarca tres ejes (orar, interiorizar y actuar) y el segundo se ciñe al vía crucis. Frente a Respirar Salmos: Invitaciones para orar en tiempo de Cuaresma y Pascua (Materiales litúrgico pastorales), de Dolores Aleixandre, María Dolores López Guzmán, no acota su recorrido a un tiempo litúrgico concreto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428575010",
+        "isbn-9788428575065"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca6e94eb703b780e",
-  "origen": "meta-web"
+  "fuente_hash": "10d7b2671c0fe535",
+  "origen": "gemini-web"
 }

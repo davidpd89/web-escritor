@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a lectores juveniles que busquen romance y una lectura de ocio y tiempo libre en castellano. Su extensión de 400 páginas en edición de Montena encaja con quien quiera una historia larga antes que un relato breve. No es la elección adecuada para quien prefiera ensayo, divulgación o no ficción.",
+      "texto": "Reach out, de Alexandra Monet, entra en romance juvenil con 400 páginas en Montena. La extensión lo sitúa entre las novelas juveniles largas de romance, sin tomo numerado en el título.",
       "evidencias": [
+        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Reach out se ofrece únicamente en tapa blanda, un formato flexible para 400 páginas. La edición de Montena resulta cómoda para transportar en mochila o bolso durante desplazamientos.",
+      "texto": "Reach out llega de Montena en tapa blanda y en castellano, con 400 páginas de Alexandra Monet. Al no figurar Kindle ni audiolibro, la decisión se reduce a ese volumen impreso de romance juvenil.",
       "evidencias": [
         "titulo",
         "editorial",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Breathe Out (Silver Springs 1), de Alexandra Monet, comparte autora con Reach out y el título lo identifica como el n.º 1 de Silver Springs. Reach out no lleva serie ni número en su título, así que la comparación es por autora y romance, no por orden de lectura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387924430"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6e307deef9e0b438",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

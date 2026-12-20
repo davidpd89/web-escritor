@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788491925392",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La transformación del diccionario impreso al digital es el objeto de De la lexicografía impresa a la lexicografía digital: evolución estructural del diccionario: 104 (Lingüística Iberoamericana). Su enfoque especializado se relaciona con el estudio de la lingüística y la organización de los diccionarios. Quien busque un diccionario para consultar definiciones encontrará una investigación sobre su estructura y evolución, no una obra de consulta léxica convencional.",
+      "texto": "Érika Vega Moreno estudia el paso de la lexicografía impresa a la lexicografía digital y la evolución estructural del diccionario. El título lo identifica como el n.º 104 de Lingüística Iberoamericana.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 235 páginas de De la lexicografía impresa a la lexicografía digital: evolución estructural del diccionario: 104 (Lingüística Iberoamericana) se presentan en tapa blanda. La edición en castellano de Iberoamericana Editorial Vervuert, S.l. permite estudiar en papel una materia centrada precisamente en la evolución hacia los soportes digitales. El formato físico facilita anotar y consultar pasajes durante el trabajo académico.",
+      "texto": "235 páginas en tapa blanda recogen De la lexicografía impresa a la lexicografía digital: evolución estructural del diccionario: 104 (Lingüística Iberoamericana), de Érika Vega Moreno. Iberoamericana Editorial Vervuert, S.l. publica en castellano el volumen identificado por el título como el n.º 104 de Lingüística Iberoamericana. Su fecha editorial es 2026-02-17 y el formato disponible es la tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "idioma"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anónimos y lingüística forense: Manual esencial para la identificación de la autoría comparte el terreno lingüístico, pero busca identificar autorías y no la estructura del diccionario. Humanidades digitales y análisis estilístico: 4 (Lingüística y comunicación) coincide en lo digital, aunque su foco es el análisis estilístico frente a la lexicografía de Érika Vega Moreno.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388084164",
+        "isbn-9788466939072"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f785b3a8571a52e",
-  "origen": "copilot-web"
+  "fuente_hash": "66403ce810b8a523",
+  "origen": "meta-web"
 }

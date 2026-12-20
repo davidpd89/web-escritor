@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una obra de consulta sobre Tolkien firmada por David Day y no una novela para seguir de principio a fin. Sus 288 páginas se prestan a buscar entradas concretas; quien prefiera una historia cerrada encontrará aquí otro tipo de lectura.",
+      "texto": "Un diccionario de Tolkien está pensado para lectores adultos interesados en consultar contenidos relacionados con Tolkien. David Day firma esta obra de referencia, publicada por Minotauro y vinculada a la fantasía y las aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 288 páginas para consultar sobre la mesa o llevar en la mochila. Al no figurar otro formato entre los disponibles, la elección queda entre comprarlo en papel o esperar a otra edición.",
+      "texto": "Un diccionario de Tolkien (Biblioteca J. R. R. Tolkien) tiene 288 páginas en tapa blanda. Minotauro publicó esta edición de David Day en castellano en marzo de 2025, con ISBN 9788445016817.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas de la Tierra Media (Biblioteca J. R. R. Tolkien) comparte con Un diccionario de Tolkien (Biblioteca J. R. R. Tolkien) su pertenencia a la misma colección y su función como obra de referencia. Karen Wynn Fonstad presenta un atlas centrado en la Tierra Media, mientras que David Day organiza su propuesta como diccionario, por lo que ambos títulos ofrecen formas distintas de consultar el universo de Tolkien.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445017135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "11820c2c8ad3c6d8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

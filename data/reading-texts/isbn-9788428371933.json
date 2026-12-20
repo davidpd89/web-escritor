@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788428371933",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en edificación y obra civil y necesita base en prevención de riesgos, con 268 páginas de José María Palomino Granados. No encaja con quien busca ficción o biografía, porque Prevención de riesgos laborales en construcción (Edificación y Obra Civil) es un manual de formación.",
+      "texto": "Construcción es el ámbito de esta prevención de riesgos laborales de José María Palomino Granados. El paréntesis Edificación y Obra Civil delimita a quién se dirige el contenido formativo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 268 páginas editadas por Ediciones Paraninfo. Ese formato permite subrayar normativa y llevar el manual a obra o a clase sin añadir rigidez.",
+      "texto": "268 páginas reúne el volumen de Ediciones Paraninfo en tapa blanda. Ese formato es el único que consta como disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "MP 1782. Nivel básico de Prevención de riesgos laborales (Fabricación Mecánica) trata también prevención de riesgos laborales, pero aplicada a Fabricación Mecánica. MP1782. Nivel básico de Prevención de riesgos laborales - Energía y Agua cambia de nuevo el sector, frente a construcción y Edificación y Obra Civil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788428377379",
+        "isbn-9788428377409",
+        "isbn-9788428377362",
+        "isbn-9788428377393",
+        "isbn-9788428377324"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d2bb998ee64c87e",
+  "fuente_hash": "fc76ed3f74f4b3cb",
   "origen": "meta-web"
 }

@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que buscan un thriller con la Inspectora Erica Sands como referencia en el título. Sus 370 páginas dejan fuera a quien prefiera una lectura infantil o una historia sin investigación policial.",
+      "texto": "Inspectora Erica Sands protagoniza el thriller que anuncia Gregg Dunnett en el subtítulo. La Fuga: Un thriller frenético con un final impactante (Inspectora Erica Sands) gira en torno a esa fuga.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 370 páginas se leen en papel sin el peso de una edición rígida. En Kindle, el mismo texto se lleva en el móvil o en un lector para leer fuera de casa.",
+      "texto": "370 páginas tiene el volumen en tapa blanda de Old Map Books, publicado el 2024-05-13 con ISBN 9781912835669. Kindle acompaña a La Fuga: Un thriller frenético con un final impactante (Inspectora Erica Sands) en castellano. Audiolibro no figura entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "titulo",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El final se escribe solo (THRILLER Y MISTERIO), de Evelyn Clarke, comparte el terreno del thriller y el misterio. Gregg Dunnett lo concreta en la Inspectora Erica Sands y una fuga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387595500"
       ]
     }
   ],

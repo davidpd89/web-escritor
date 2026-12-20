@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788428377416",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las industrias alimentarias son el ámbito de aplicación de MP 1782. Nivel básico de Prevención de riesgos laborales - Industrias Alimentarias. Javier Rodrigo Agulló trata una materia de formación profesional destinada a lectores adultos interesados en la prevención laboral de ese sector. No es un libro de recetas, nutrición ni divulgación sobre alimentación.",
+      "texto": "Industrias Alimentarias es el ámbito profesional al que se dedica este manual de prevención de riesgos laborales. Javier Rodrigo Agulló desarrolla el nivel básico identificado como MP 1782, por lo que su contenido se centra en la formación preventiva de ese sector.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,22 +13,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 150 páginas de MP 1782. Nivel básico de Prevención de riesgos laborales - Industrias Alimentarias se presentan en tapa blanda. Ediciones Paraninfo ofrece así un manual físico que puede utilizarse durante el estudio y conservarse para consultas posteriores. Su extensión permite organizar la lectura por sesiones sin depender de un dispositivo electrónico.",
+      "texto": "Las 150 páginas de MP 1782. Nivel básico de Prevención de riesgos laborales - Industrias Alimentarias se presentan en tapa blanda. Ediciones Paraninfo publica esta edición en castellano, identificada con el ISBN 9788428377416.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "categorias"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "MP 1782. Nivel básico de Prevención de riesgos laborales (Fabricación Mecánica) comparte autor y nivel de formación con MP 1782. Nivel básico de Prevención de riesgos laborales - Industrias Alimentarias. Javier Rodrigo Agulló firma ambos manuales, aunque sus títulos delimitan sectores diferentes: fabricación mecánica e industrias alimentarias. La materia común es la prevención de riesgos laborales; el contexto de aplicación permite diferenciarlos.",
+      "texto": "MP 1782. Nivel básico de Prevención de riesgos laborales (Fabricación Mecánica) trata el mismo nivel de formación preventiva y también está firmado por Javier Rodrigo Agulló. Mientras el volumen de Industrias Alimentarias delimita su materia a ese sector, el de Fabricación Mecánica la sitúa en otra rama profesional.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788428377379"
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "749a4bfd6fccb2ff",
+  "fuente_hash": "656b642bee95a65d",
   "origen": "copilot-web"
 }

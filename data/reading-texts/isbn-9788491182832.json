@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren un libro de salud sobre iridología, con el iris como eje según anuncia Iridologia: El iris refleja la salud. Lo firma Dr Josep Lluis Berdonces y lo publica RBA Integral en 320 páginas, extensión de lectura pausada. No encaja con quien busque nutrición práctica, ejercicio pautado o consejos breves de bienestar.",
+      "texto": "La iridología es el asunto central de Iridologia: El iris refleja la salud, de Dr Josep Lluis Berdonces. El libro se ocupa de la relación que esta práctica establece entre el aspecto del iris y la salud, dentro del ámbito del bienestar. Su enfoque corresponde al estudio de la iridología, no a una prueba diagnóstica validada.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, un formato cómodo para marcar pasajes y volver a ellos en casa durante una lectura de 320 páginas. No es un libro de bolsillo para llevar a diario sin pensar en el peso. Quien lo lea por partes y lo deje en mesa o estantería lo aprovechará mejor que quien busque lectura en el móvil.",
+      "texto": "Las 320 páginas de Iridologia: El iris refleja la salud se presentan en tapa blanda. RBA Integral publica esta edición en castellano, con ISBN 9788491182832 y fecha de publicación 2025-06-18.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tratado de fitoterapia: La salud con las plantas medicinales comparte con Iridologia: El iris refleja la salud el interés por prácticas relacionadas con la salud. El libro de Josep Lluís Berdonces Serra trata las plantas medicinales, mientras que el de Dr Josep Lluis Berdonces se centra en la interpretación del iris.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387520915"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4130f6114b4f0ec0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

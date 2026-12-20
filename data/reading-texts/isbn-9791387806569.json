@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en castellano y busca un poemario breve para leer poco a poco. No encaja con quien busca novela, relato o un libro para niños, porque De entre sonidos, de David García Lamela, es poesía.",
+      "texto": "David García Lamela firma De entre sonidos, un título que pone los sonidos en primer plano. Quien busque poesía contemporánea en castellano tiene aquí un poemario breve y autónomo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De entre sonidos, de David García Lamela, solo se ofrece en tapa blanda y en castellano, con 106 páginas de poesía. Esa extensión cabe en una lectura repartida en varias sesiones cortas y el formato blando pesa poco para llevarlo en bolso o mochila. Quien quiera releer poemas sueltos lo tendrá a mano sin abrir un volumen grande, y quien busque otro formato tendrá que esperar a otra edición.",
+      "texto": "David García Lamela publica De entre sonidos el 2026-10-26, con ISBN 9791387806569. Editorial Poesía Eres Tú lo edita en castellano con 106 páginas en tapa blanda, y no consta Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "autores",
-        "formatos_disponibles",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13",
+        "editorial",
         "idioma",
         "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al irse la luz (POESIA), de José Manuel García Gil, comparte el terreno poético señalado en su propio título. De entre sonidos se diferencia por organizar su identidad alrededor de los sonidos y por la autoría de David García Lamela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412885439"
       ]
     }
   ],

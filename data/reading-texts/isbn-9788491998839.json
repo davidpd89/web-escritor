@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores curiosos por la vida de las hormigas y por la divulgación de ciencia en 232 páginas. Quien espera una guía práctica de campo o un relato de ficción sobre insectos no encontrará ese enfoque en el libro de Edward O. Wilson.",
+      "texto": "Edward O. Wilson dedica Historias del mundo de las hormigas (Drakontos) al mundo de las hormigas. Son 232 páginas en la colección Drakontos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 232 páginas se llevan con facilidad para leer por capítulos sobre el mundo de las hormigas. En Kindle, el mismo texto se lleva entero en el móvil o en el lector para consultar durante el desplazamiento.",
+      "texto": "Drakontos presenta Historias del mundo de las hormigas (Drakontos), de Edward O. Wilson, en tapa blanda y Kindle. Editorial Crítica lo registra como Tapa blanda · Editorial Crítica, ISBN 9788491998839, con 232 páginas en castellano. Es divulgación científica fechada el 6 de mayo de 2026, sin audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "isbn13",
         "numero_paginas",
-        "titulo"
+        "categorias",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ocho cerditos: Reflexiones sobre historia natural (Drakontos), de Stephen Jay Gould, y Agujeros negros (Drakontos), de Stephen Hawking, comparten la colección Drakontos. Edward O. Wilson se distingue por dedicar Historias del mundo de las hormigas (Drakontos) a las hormigas. Frente a historia natural y agujeros negros, su objeto es mucho más concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491999188",
+        "isbn-9788491998754"
       ]
     }
   ],

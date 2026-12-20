@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Timothy Zahn firma Star Wars. Heredero del Imperio: Edición de luxe (novela) (Star Wars: Novelas), de ciencia ficción. Quien sigue ese universo tiene una novela de 464 páginas; quien busca una historia independiente breve no encaja.",
+      "texto": "Timothy Zahn firma Heredero del Imperio dentro de Star Wars: Novelas. Edición de luxe y novela quedan declaradas en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Timothy Zahn firma Star Wars. Heredero del Imperio: Edición de luxe (novela) (Star Wars: Novelas), con 464 páginas en Tapa dura de Planeta Cómic. El formato encaja con guardarlo junto a otros volúmenes de Star Wars: Novelas, regalarlo o releerlo sin castigar tanto el lomo. Para transporte diario resulta voluminoso; su sitio natural es la estantería y la lectura en casa.",
+      "texto": "Planeta Cómic publica 464 páginas en tapa dura. Star Wars. Heredero del Imperio no lista Kindle.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars. High Republic III: El ojo de la oscuridad (novela) (Star Wars: Novelas) comparte Star Wars: Novelas con Heredero del Imperio. George Mann nombra High Republic III; Timothy Zahn nombra al heredero del Imperio.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411617147"
       ]
     }
   ],

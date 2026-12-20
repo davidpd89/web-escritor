@@ -4,27 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Javier Sáez de Ibarra publica Trenviajeros: 52 en Menoscuarto Ediciones, en castellano, con 184 páginas y publicación editorial el 2026-04-06. La editorial la incluye en narrativa contemporánea y novela juvenil, no en fantasía, misterio ni novela histórica. Quien busque una novela larga de género o una saga con varios tomos encontrará aquí una extensión de 184 páginas y otro encuadre. Tampoco es un ensayo ni un libro de poesía.",
+      "texto": "Javier Sáez de Ibarra titula Trenviajeros a esta obra numerada como 52. La referencia a viajeros en tren orienta la lectura hacia ese desplazamiento colectivo que sugiere la palabra compuesta.",
       "evidencias": [
-        "autores",
         "titulo",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "fecha_publicacion",
-        "sinopsis_editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "184 páginas en tapa blanda de Menoscuarto Ediciones, en castellano, forman el único formato disponible de Trenviajeros: 52. Al no constar Kindle ni audiolibro, quien lo lea fuera de casa llevará el ejemplar en papel en una bolsa o mochila. Su extensión permite acabarlo, marcar páginas y prestarlo sin cargar un tomo de novela extensa, y para regalarlo solo existe esta edición física.",
+      "texto": "Menoscuarto Ediciones publica Trenviajeros: 52 en tapa blanda con 184 páginas. No aparecen otros formatos para esta edición.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "titulo"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un día de fiebre: 53, de Rubén Abella, lleva una numeración inmediata a la de Trenviajeros: 52. La diferencia visible está en el motivo del título: fiebre durante un día frente a viajeros en tren.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419964458"
       ]
     }
   ],

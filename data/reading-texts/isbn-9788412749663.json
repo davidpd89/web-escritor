@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo y filosofía atraídos por pensar mundos por venir en fragmentos. Encaja menos con quien busque un tratado continuo, porque el subtítulo anuncia fragmentos.",
+      "texto": "Mundos por venir: Fragmentos de un texto futuro: 16, de Miguel Ángel Baixauli, se sitúa entre la filosofía y el ensayo. El título relaciona la idea de mundos futuros con una presentación fragmentaria del texto. Su clasificación incluye reflexión filosófica y escritura ensayística.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mundos por venir: Fragmentos de un texto futuro: 16 está en tapa blanda, con 188 páginas que se leen bien a ratos, en fragmentos, y se pueden subrayar para volver sobre una idea. No hay otro formato disponible, así que la lectura es en papel y se presta a dejarlo a mano para retomarlo. Su brevedad lo hace manejable para llevarlo encima sin cargar un volumen grueso.",
+      "texto": "Mundos por venir: Fragmentos de un texto futuro: 16 cuenta con 188 páginas encuadernadas en tapa blanda. La Documental Edicions publica el volumen de Miguel Ángel Baixauli en castellano, con fecha editorial de 2026-09-30. La edición corresponde al ISBN 9788412749663.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caos y Orden comparte con Mundos por venir: Fragmentos de un texto futuro: 16 un planteamiento titular basado en conceptos abstractos. Antonio Escohotado contrapone caos y orden, mientras que Miguel Ángel Baixauli introduce la idea de mundos futuros mediante fragmentos. Esta última obra pertenece al ámbito del ensayo filosófico y destaca expresamente su organización fragmentaria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781730958878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8bb60ed431ea555b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

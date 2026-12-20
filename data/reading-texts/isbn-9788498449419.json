@@ -1,32 +1,47 @@
 {
   "id": "isbn-9788498449419",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en arte y diseño que quieren un volumen colectivo en castellano firmado por Sara Bravo, Elena Bulet i Llopis, Luca Gaetano Pira, Meghan Mathews. No encaja con quien busca novela o ensayo narrativo, porque Kbr. Flama 2026 (Sin coleccion) es un proyecto visual de 124 páginas.",
+      "texto": "Los interesados en las publicaciones artísticas de Fundacion Mapfre encontrarán en Kbr. Flama 2026 (Sin coleccion) una obra de autoría colectiva. El volumen reúne las aportaciones de Sara Bravo, Elena Bulet i Llopis, Luca Gaetano Pira y Meghan Mathews.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Kbr. Flama 2026 (Sin coleccion) reúne 124 páginas en castellano editadas por Fundacion Mapfre, un tamaño que se abre bien para ver imágenes y se guarda fácil en estantería. Al estar solo en ese formato disponible, esa edición es la vía para consultarlo en papel.",
+      "texto": "Fundacion Mapfre reúne en un volumen de 124 páginas el trabajo artístico de Sara Bravo, Elena Bulet i Llopis, Luca Gaetano Pira y Meghan Mathews. Kbr. Flama 2026 (Sin coleccion) presenta esta publicación colectiva en tapa blanda y en castellano, con fecha de salida del 12 de octubre de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
+        "autores",
         "editorial",
-        "formato_edicion",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Itinerarios XXXI: Elena Aitzkoa, Sahatsa Jauregi, Mar Reykjavik, Naomi Rincón-Gallardo, Inmaculada Salinas, Lorenzo Sandoval comparte con Kbr. Flama 2026 (Sin coleccion) el planteamiento colectivo dentro del ámbito artístico. La diferencia reside en los participantes de cada proyecto, con equipos de autores distintos y aportaciones reunidas bajo sus respectivas iniciativas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399011043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d65d25679f0cdd9",
-  "origen": "meta-web"
+  "fuente_hash": "ca39ac8cd08f3245",
+  "origen": "chatgpt-web"
 }

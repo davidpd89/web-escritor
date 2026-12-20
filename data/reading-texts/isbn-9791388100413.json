@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que siguen Dragon Ball SD nº 11 (Manga Shonen) de Naho Ohishi y conocen a sus personajes. No encaja con quien busque el primer tomo, porque el título lo identifica como el n.º 11.",
+      "texto": "Dragon Ball SD nº 11 (Manga Shonen), de Naho Ohishi, pertenece a una serie de manga juvenil de aventuras. El título lo identifica como el n.º 11, de modo que su numeración resulta relevante para lectores que siguen Dragon Ball SD y buscan una entrega concreta.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 192 páginas resultan ligeras para leer en casa o llevarlas de viaje. En Kindle se lleva entero en el móvil y ocupa menos sitio que el tomo físico.",
+      "texto": "Planeta Cómic publica Dragon Ball SD nº 11 (Manga Shonen) en tapa blanda, con 192 páginas en castellano, y también ofrece Kindle. La edición impresa corresponde al ISBN 9791388100413; ambas opciones permiten elegir entre el volumen físico y la versión digital de esta entrega de Naho Ohishi.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dragon Quest: The Hero Avan and the Dark Lord of Hellfire nº 08: 8 (Manga Shonen) comparte con Dragon Ball SD nº 11 (Manga Shonen) el formato de manga shonen y su vinculación con las aventuras. La obra de Riku Sanjo y Yusaku Shibata anuncia un enfrentamiento entre un héroe y un señor oscuro, mientras que la de Naho Ohishi pertenece a Dragon Ball SD; sus títulos las identifican como los números 8 y 11.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387919993"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a270e4e1ee970b66",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

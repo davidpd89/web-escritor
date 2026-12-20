@@ -4,35 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de poesía moderna interesados en la experimentación con la gramática, la tipografía y las posibilidades expresivas del lenguaje. Su extensión y sus alteraciones de las convenciones poéticas encajan menos con quienes buscan una antología breve de versos de estructura tradicional.",
+      "texto": "Edward Estlin Cummings reúne en este volumen más de novecientos poemas marcados por rupturas tipográficas y alteraciones sintácticas. Conviene a lectores dispuestos a afrontar experimentación formal y desplazamientos visuales en el verso.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Poesía completa reúne en castellano toda la producción poética de E. E. Cummings, con más de novecientos poemas. La disposición de las palabras sobre la página, las modificaciones gramaticales y las rupturas sintácticas forman parte del significado de los textos, por lo que su lectura requiere atención tanto al contenido como a la composición visual.",
+      "texto": "Poesía completa presenta por primera vez en español la trayectoria de E. E. Cummings entre 1894 y 1962. La lectura se apoya en el contraste entre disposición gráfica, juegos gramaticales y tradición lírica.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 1216 páginas, una extensión que favorece su uso como volumen de consulta y lectura pausada en casa. El soporte impreso permite examinar la distribución tipográfica de los poemas, comparar composiciones y señalar pasajes sin depender de los ajustes de visualización de una pantalla.",
+      "texto": "Tapa blanda · Poesía identifica la única edición disponible de Poesía completa, un volumen de 1216 páginas en castellano con ISBN 9791388051128. Reúne más de novecientos poemas de E. E. Cummings en un solo tomo fechado el 2026-10-26, sin alternativa en tapa dura, Kindle o audiolibro en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología reúne por primera vez la obra completa de Antonio Cano, pero no trabaja la desestructuración tipográfica de E. E. Cummings. El buen suceso (La Cruz del Sur) busca sencillez y naturalidad, un registro distinto al del volumen de Poesía completa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370140908",
+        "isbn-9791388054549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9f0eaad2a53a6bf9",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

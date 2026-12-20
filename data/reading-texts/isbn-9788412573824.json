@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía y busca un libro breve de Natalia Velasco Urquiza. No encaja con quien busque una novela o un ensayo extenso, porque Las hembras se incluye en poesía y consta de 78 páginas.",
+      "texto": "Las hembras reúne poesía de Natalia Velasco Urquiza en un volumen breve. Su extensión de 78 páginas lo sitúa como lectura poética concentrada, sin estructura de novela ni de ensayo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Dieciséis reúne las 78 páginas de Las hembras, de Natalia Velasco Urquiza, un libro de poesía que se lee en una sentada y se relee poema a poema. Solo se ofrece en tapa blanda, un formato ligero para llevar en el bolso y para tenerlo a mano en casa.",
+      "texto": "78 páginas en tapa blanda forman la edición de Editorial Dieciséis de Las hembras, de Natalia Velasco Urquiza, fechada el 2022-09-24. Es un poemario breve en castellano y la única opción registrada es ese impreso, sin tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amarilis, de Natalia Litvinova, comparte con Las hembras el terreno de la poesía breve firmada por una autora. Frente a ese título, el de Natalia Velasco Urquiza se distingue por su título plural y por las 78 páginas de Editorial Dieciséis.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788433946782"
       ]
     }
   ],

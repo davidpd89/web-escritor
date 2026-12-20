@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea y relatos que acepten un cruce con el ensayo. Quien busque únicamente ciencia ficción puede no encontrar aquí una propuesta centrada solo en ese género.",
+      "texto": "Angélica Quiñónez titula su libro Hijas de eva / Eva's Daughters, con la referencia a Eva repetida en español y en inglés. Lumen lo publicó el 2025-07-22 como ciencia ficción de 176 páginas. Esa extensión y esa clasificación lo separan de una novela extensa de ciencia ficción.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hijas de eva / Eva's Daughters, de Angélica Quiñónez, está en tapa blanda de Lumen, con 176 páginas. Ese grosor permite llevarlo en trayectos, marcar páginas y volver atrás cuando el texto se mueve entre ensayo, narrativa contemporánea y relatos. Quien prefiera ajustar la letra en un lector electrónico tendrá que valorar que los formatos disponibles recogen solo el papel.",
+      "texto": "Hijas de eva / Eva's Daughters, de Angélica Quiñónez, lleva el ISBN 9786073856249 en la edición en tapa blanda de Lumen del 2025-07-22. Son 176 páginas en castellano clasificadas como ciencia ficción. La ausencia de Kindle, audiolibro y tapa dura deja una sola vía: ese impreso de Lumen.",
       "evidencias": [
         "titulo",
         "autores",
+        "isbn13",
         "formatos_disponibles",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agente del tiempo, de Brenda Peynado, anuncia un agente y el tiempo como elementos centrales. Hijas de eva / Eva's Daughters, en cambio, organiza su título alrededor de Eva y sus hijas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412931457"
       ]
     }
   ],

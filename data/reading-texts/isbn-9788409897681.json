@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corrientes: Crónicas del Agua y la Destrucción encaja con lectores que disfrutan de la combinación de fantasía y aventuras en obras extensas. Sus 432 páginas se ajustan menos a quienes buscan una historia corta o prefieren narraciones de carácter realista.",
+      "texto": "Agua y destrucción marcan las crónicas de Corrientes, de Charles Furudo, entre fantasía y aventuras. Quien lee fantasía extensa tiene aquí 432 páginas con ese conflicto anunciado en el subtítulo.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 432 páginas de Corrientes: Crónicas del Agua y la Destrucción se presentan en tapa blanda, con una cubierta flexible. Es un formato físico que permite distribuir una lectura extensa entre varias jornadas y conservar el volumen en la biblioteca personal.",
+      "texto": "Charles Furudo firma Corrientes: Crónicas del Agua y la Destrucción en la edición en tapa blanda de Carlos Pérez Fernández. El volumen de fantasía y aventuras tiene 432 páginas en castellano y no ofrece Kindle ni audiolibro.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Ascendente Roto: Las crónicas de Séverine Rhoswen comparte con Corrientes la forma de crónicas de fantasía. Corrientes se distingue por poner el agua y la destrucción en su subtítulo, frente al nombre propio Séverine Rhoswen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409948000"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6fa419f7fa1fd811",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

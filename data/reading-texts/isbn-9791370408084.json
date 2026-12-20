@@ -1,43 +1,42 @@
 {
   "id": "isbn-9791370408084",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos con interés académico o profesional en la ciencia de datos y la accesibilidad. Su carácter de monografía especializada lo diferencia de las novelas juveniles y de los libros de iniciación general a la tecnología.",
+      "texto": "Ciencia de datos y accesibilidad articulan esta monografía colectiva encabezada por Francisca Ramón Fernández. Se inscribe en Monografías Maior y reúne a numerosos autores, entre ellos Marco Antonio Chávez Aguayo y Javier Plaza Penadés.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 398 páginas y permite consultar físicamente los contenidos de esta monografía. Su extensión y su enfoque especializado favorecen una lectura por apartados y la revisión de cuestiones relacionadas con la ciencia de datos y la accesibilidad.",
+      "texto": "398 páginas en tapa blanda ocupa Ciencia de datos y propuestas para la accesibilidad, en Monografías Maior. Editorial Tirant Lo Blanch lo publica en castellano con autoría colectiva encabezada por Francisca Ramón Fernández. Es un volumen académico extenso y blando, sin tapa dura ni Kindle entre los formatos recogidos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "editorial",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuestiones actuales del Derecho espacial (Monografías) comparte con esta obra el carácter monográfico, el ámbito jurídico y la participación de Javier Plaza Penadés. Se diferencian por su objeto de estudio: una trata el derecho espacial y la otra relaciona la ciencia de datos con propuestas para la accesibilidad.",
+      "texto": "Evaluación ambiental y transición energética: conflictos, garantías y perspectivas (Monografías Maior) comparte Monografías Maior con Ciencia de datos y propuestas para la accesibilidad, pero trata medio ambiente y energía. Cuestiones actuales del Derecho espacial (Monografías) desplaza el objeto al Derecho espacial.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410859487"
+        "isbn-9788410859487",
+        "isbn-9791370593216"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "562ed64cd1fe1aab",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a09f5607f7b86fd4",
+  "origen": "meta-web"
 }

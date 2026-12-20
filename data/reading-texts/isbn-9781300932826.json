@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía interesados en un poemario de Elvin Dominici, de 202 páginas, editado por Lulu.com. Es una extensión amplia para leer poemas sueltos y volver a ellos en días distintos. Quien busque narrativa, ensayo o un libro infantil encontrará otro género y otra forma de lectura.",
+      "texto": "Elvin Dominici titula Jardin de mis Amores un libro clasificado en poesía por Lulu.com. El jardín y los amores del título marcan su imagen central, sin subtítulo que la acote. Quien lea poesía amorosa puede decidir por esa imagen y por la autoría de Elvin Dominici.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jardin de mis Amores se ofrece solo en tapa blanda, en la edición de Lulu.com. Con 202 páginas, la cubierta flexible permite leer poemas sueltos, marcar páginas y llevarlo sin un volumen rígido. No figura Kindle entre los formatos disponibles, así que la lectura es en papel.",
+      "texto": "Jardin de mis Amores ocupa 202 páginas en Lulu.com. La edición es del 2024-10-17, en castellano y en tapa blanda. Es el único formato disponible para este poemario de Elvin Dominici.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciudad de amores, de Alejandro Ordorica Saavedra, comparte la palabra amores en el título. Jardin de mis Amores, de Elvin Dominici, cambia la ciudad por el jardín como espacio poético.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786078738809"
       ]
     }
   ],

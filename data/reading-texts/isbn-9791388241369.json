@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfrutan de aventuras y pequeñas chispas de magia con retos con los que pueden identificarse, y con padres que buscan herramientas para autoestima y confianza. El libro de Miguel de Lucas tiene 180 páginas; no encaja con quien busca ensayo técnico para adultos.",
+      "texto": "Niños y familias que buscan relatos breves sobre autoestima y confianza encuentran en Tú eres todo lo que necesitas para hacer magia una obra de Miguel de Lucas. Sus 180 páginas plantean situaciones y retos pensados para acompañar el crecimiento emocional de los más pequeños.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda de 180 páginas de Universo de Letras sirve para leer juntos y regalar; el Kindle permite llevar las 180 páginas en el móvil y retomar cada historia corta.",
+      "texto": "Dos opciones figuran en el catálogo para Tú eres todo lo que necesitas para hacer magia: tapa blanda y Kindle. La edición de Universo de Letras, fechada el 2026-10-29 en castellano, concentra 180 páginas en papel.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Mis amigos del cielo (Pequelibros), de Equipo San Pablo, concebido como libro-objeto en acordeón y cartón, Tú eres todo lo que necesitas para hacer magia organiza sus 180 páginas como un volumen convencional. Con Eres lo que piensas: (no lo que piensas que eres) (Crecimiento personal), de Miguel de Lucas, comparte autor, pero cambia el registro hacia la psicología aplicada a adultos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418011641",
+        "isbn-9788428575713"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2d22fbad09eebf1a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

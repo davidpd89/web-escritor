@@ -1,40 +1,44 @@
 {
   "id": "isbn-9798995434061",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad que buscan un ensayo breve de 212 páginas. No encaja con quien busque novela, relato o un texto dirigido a menores, porque la obra se presenta como ensayo.",
+      "texto": "La construcción invisible es el concepto central que identifica El Shamir: El principio de la construcción invisible. Conrado Milanes firma un ensayo situado en el ámbito de la religión y la espiritualidad, destinado a lectores interesados en reflexiones sobre estas cuestiones.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 212 páginas se llevan con facilidad y se consultan sin pantalla. En Kindle, el mismo texto se lee entero en el móvil y ocupa menos espacio en casa.",
+      "texto": "El Shamir: El principio de la construcción invisible tiene una edición de Athena Ediciones en tapa blanda de 212 páginas, escrita en castellano. Kindle aparece como segunda opción de formato para este título de Conrado Milanes.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Templo Interior, de Conrado Milanes, comparte autor y terreno de reflexión con El Shamir: El principio de la construcción invisible, de Conrado Milanes. La forma que transforma: Estructura, autoridad y transmisión en la tradición iniciática, de Conrado Milanes, también es del mismo autor, pero su título apunta a la estructura y la transmisión dentro de una tradición.",
+      "texto": "El Shamir: El principio de la construcción invisible puede ponerse en relación con La forma que transforma: Estructura, autoridad y transmisión en la tradición iniciática, también de Conrado Milanes. Ambos títulos remiten a principios de construcción o transformación, pero el segundo concreta su interés en la estructura, la autoridad y la transmisión dentro de la tradición iniciática.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798993881195",
         "isbn-9798995434085"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7f9007c95db2083",
-  "origen": "meta-web"
+  "fuente_hash": "afbfc52d0f43a955",
+  "origen": "copilot-web"
 }

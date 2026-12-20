@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788416415236",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado al alumnado del ciclo formativo de grado superior de Laboratorio Clínico y Biomédico que necesita estudiar análisis bioquímico. Su vinculación con una titulación concreta lo diferencia de los libros de divulgación sobre bioquímica destinados a lectores con curiosidad científica general.",
+      "texto": "Análisis Bioquímico (CFGS LABORATORIO CLÍNICO Y BIOMÉDICO) identifica en su título el ciclo al que se vincula. Sus 240 páginas desarrollan esa materia de laboratorio clínico y biomédico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 240 páginas y ofrece un soporte físico para trabajar los contenidos de análisis bioquímico durante el curso. Permite subrayar conceptos, incorporar anotaciones personales y mantener el material de consulta junto a los apuntes durante las sesiones de estudio.",
+      "texto": "Análisis Bioquímico (CFGS LABORATORIO CLÍNICO Y BIOMÉDICO) ocupa 240 páginas en castellano, fechadas el 2026-10-30. Editorial Altamar lo encuaderna en tapa blanda y no añade Kindle al manual del ciclo citado.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bioestadística aplicada al laboratorio clínico comparte el laboratorio clínico, pero su materia es la bioestadística. Análisis capilar (CFGM PELUQUERÍA Y COSMETICA CAPILAR) también lleva siglas de ciclo en el título, aunque CFGM y peluquería lo apartan del análisis bioquímico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410544949",
+        "isbn-9788415309130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1acc0d106e6e4506",
-  "origen": "chatgpt-web"
+  "fuente_hash": "25622a0876ccb2d0",
+  "origen": "meta-web"
 }

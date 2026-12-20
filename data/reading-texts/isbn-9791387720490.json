@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y thriller que buscan una novela de 230 páginas de Trinidad Begines Gómez. Quien busque romance, fantasía o un libro infantil no encontrará aquí ese planteamiento.",
+      "texto": "Trinidad Begines Gómez sitúa La luna en el valle en el misterio y thriller. La lectura apunta a quien sigue una intriga contemporánea firmada por una sola autora.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La luna en el valle, de Trinidad Begines Gómez, se ofrece en tapa blanda en la edición de Platero Editorial. Sus 230 páginas forman un volumen flexible para leer en casa, en transporte o antes de dormir sin cargar una cubierta rígida. La elección es sencilla porque los formatos disponibles se limitan a ese ejemplar físico en castellano.",
+      "texto": "230 páginas tiene la tapa blanda de Platero Editorial identificada con el ISBN 9791387720490. La luna en el valle sale en castellano solo en ese soporte, sin Kindle, audiolibro ni tapa dura. Su fecha editorial, 1 de diciembre de 2025, corresponde a esa misma edición.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el bosque de abedules, de Francisco Valderas Jara, comparte el peso del paisaje en el título con La luna en el valle. Cambia la autoría y cambia el elemento central: bosque de abedules frente a valle y luna.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388065651"
       ]
     }
   ],

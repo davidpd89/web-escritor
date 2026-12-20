@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788436241143",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes universitarios que necesitan introducirse en la termodinámica estadística mediante la resolución de problemas. Su orientación académica lo diferencia de los libros destinados a lectores que buscan divulgación científica general.",
+      "texto": "Introducción a la termodinámica estadística mediante problemas (GRADO), de Pedro Luis García Ybarra y José Luis Castillo Gimeno, enseña esta materia científica a través de la resolución de problemas. Su identificación como material de GRADO sitúa el enfoque en la formación universitaria, con una metodología basada en ejercicios aplicados a la termodinámica estadística.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El manual cuenta con 432 páginas en tapa blanda. El soporte físico facilita mantener el texto abierto junto a un cuaderno mientras se trabaja con los problemas de termodinámica estadística.",
+      "texto": "Introducción a la termodinámica estadística mediante problemas (GRADO) se presenta en tapa blanda, con 432 páginas en castellano. Uned publica este volumen de Pedro Luis García Ybarra y José Luis Castillo Gimeno como material de formación universitaria, con una extensión amplia dedicada al trabajo mediante problemas y fecha editorial de julio de 2026.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estadística aplicada con inteligencia artificial (CIENCIAS SOCIALES Y JURÍDICAS), de Alfonso García Pérez, comparte con Introducción a la termodinámica estadística mediante problemas (GRADO) el uso de herramientas matemáticas en contextos especializados. La diferencia está en su aplicación: Alfonso García Pérez relaciona estadística e inteligencia artificial en las ciencias sociales y jurídicas, mientras que Pedro Luis García Ybarra y José Luis Castillo Gimeno trabajan la termodinámica estadística mediante problemas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436283242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b16802ef2c8415a5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a266a6453b46bc79",
+  "origen": "copilot-web"
 }

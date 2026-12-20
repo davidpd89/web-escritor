@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Derecho Al Silencio (SIN COLECCION) aborda el silencio desde el derecho, con Francisco José Ojuelos Gómez y Bartomeu Rosselló i Boeres. Sus 238 páginas lo sitúan como monografía jurídica, no como manual general.",
+      "texto": "Derecho Al Silencio (SIN COLECCION) aborda el derecho al silencio en un texto jurídico de Francisco José Ojuelos Gómez y Bartomeu Rosselló i Boeres. Sus 238 páginas lo sitúan como obra especializada de Editorial Amarante, publicada el 2021-03-01.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "238 páginas forman el volumen en tapa blanda de Editorial Amarante. Esa es la presentación recogida para Derecho Al Silencio (SIN COLECCION), sin variante en Kindle ni audiolibro.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Formación Jurídica y Extrasanitaria para el Grado en Nutrición humana y Dietética (LIBROS TECNICOS Y DE CONSULTA) comparte a Francisco José Ojuelos Gómez, pero se orienta a Nutrición humana y Dietética. Derecho Al Silencio (SIN COLECCION) se centra en el silencio.",
+      "texto": "Frente a Formación Jurídica y Extrasanitaria para el Grado en Nutrición humana y Dietética (LIBROS TECNICOS Y DE CONSULTA), también de Francisco José Ojuelos Gómez, este título se centra en el silencio y no en un grado concreto. Ausencias y absentismo laboral. Claves jurídicas, preventivas y de gestión empresarial desplaza el foco hacia el absentismo laboral.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788412798494"
+        "isbn-9788412798494",
+        "isbn-9791388510045"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "149e96998a9da95c",
   "origen": "meta-web"

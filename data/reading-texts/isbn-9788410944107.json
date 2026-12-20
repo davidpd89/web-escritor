@@ -4,31 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que quieren aprender a interpretar obras de arte sin comenzar por un estudio académico de la materia. Las comparaciones con fenómenos mediáticos actuales y el tratamiento humorístico de personajes históricos lo alejan de los manuales centrados en la memorización de fechas.",
+      "texto": "¡Vaya cuadro de historia!: El arte tiene algo que contar enseña a interpretar obras artísticas mediante sus códigos visuales y su contexto histórico. Mr. Gonar utiliza comparaciones con Elon Musk y los programas de telerrealidad para explicar comportamientos de emperadores, papas y personajes relacionados con el arte.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro explica los movimientos artísticos y los códigos que permiten interpretar las obras más allá de su apariencia. Utiliza episodios relacionados con emperadores, papas y escándalos históricos para conectar la producción artística con el poder, la reputación y las convenciones sociales.",
+      "texto": "Mr. Gonar explica los movimientos artísticos a través de sus claves visuales y de las historias que rodean a las obras. Su enfoque incorpora episodios de poder, escándalos y estrategias de comunicación, con referencias al marketing de los papas y a las ambiciones de los emperadores. El contenido se presenta a todo color.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 160 páginas a todo color, una característica relevante en un libro dedicado a interpretar obras artísticas. El soporte impreso permite alternar la lectura de las explicaciones con la observación de los elementos visuales y realizar consultas posteriores.",
+      "texto": "¡Vaya cuadro de historia!: El arte tiene algo que contar figura en tapa blanda, con 160 páginas y contenido a todo color. La Esfera de los Libros publica esta edición en castellano, identificada con el ISBN 9788410944107.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Breve historia del arte (ARTE HISTORIA) y ¡Vaya cuadro de historia!: El arte tiene algo que contar explican movimientos artísticos y ayudan a interpretar sus obras. Susie Hodge sigue una perspectiva histórica desde la prehistoria hasta la actualidad; Mr. Gonar recurre a comparaciones con Elon Musk, el marketing y los escándalos para explicar las relaciones entre arte y poder.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416965021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3cd8d8e3ebfb8058",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

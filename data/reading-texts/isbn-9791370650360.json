@@ -1,30 +1,40 @@
 {
   "id": "isbn-9791370650360",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita entender el procedimiento administrativo común previsto en la Ley 39/2015, de 1 de octubre. Entendiendo el procedimiento administrativo común. Paso a paso: Guía práctica para conocer en detalle el procedimiento administrativo común previsto en la Ley 39/2015, de 1 de octubre, de Departamento de Documentación Iberley, es un manual breve de 182 páginas, no un tratado doctrinal.",
+      "texto": "Tramitar un expediente exige conocer el procedimiento administrativo común de la Ley 39/2015, de 1 de octubre. La guía práctica lo explica en detalle, fase a fase. Es base previa a cualquier recurso contencioso posterior.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda. Con 182 páginas se lleva bien en mochila y permite consulta rápida, en edición de Colex en castellano.",
+      "texto": "182 páginas en tapa blanda explican el procedimiento administrativo común previsto en la Ley 39/2015, de 1 de octubre. Colex lo publica en castellano el 2026-09-18. Departamento de Documentación Iberley lo firma.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El procedimiento contencioso-administrativo en la práctica. Paso a paso: Análisis normativo y jurisprudencial sobre el procedimiento contencioso-administrativo regulado en la LJCA ya está en sede judicial. Este se queda en la Ley 39/2015, de 1 de octubre, en fase administrativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370651589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c1db708493031dc",
+  "fuente_hash": "636d075d06a02048",
   "origen": "meta-web"
 }

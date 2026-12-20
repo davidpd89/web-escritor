@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las gobernadoras, de Cruz Sánchez de Lara, pertenece a la novela histórica y cuenta con 536 páginas. Su género y extensión encajan con lectores adultos interesados en ficción de ambientación histórica y narraciones largas; quien busque un ensayo histórico o una lectura breve encontrará un planteamiento distinto.",
+      "texto": "Cruz Sánchez de Lara firma Las gobernadoras como novela histórica de 536 páginas en Editorial Espasa. Quien busca ficción histórica extensa, con gobernadoras como referencia central del título, tiene aquí esa propuesta. La publicación editorial data del 27 de mayo de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 536 páginas se ofrecen en tapa dura y Kindle. La edición física de Las gobernadoras, publicada por Editorial Espasa, permite conservar un volumen encuadernado en tapa dura o regalarlo; Kindle evita transportar el libro y permite leerlo desde un dispositivo compatible.",
+      "texto": "Editorial Espasa encuaderna en tapa dura las 536 páginas de Cruz Sánchez de Lara y ofrece además Kindle. Las gobernadoras no tiene aquí versión en tapa blanda. Audiolibro tampoco figura entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El silencio de la reina comparte con Las gobernadoras el protagonismo femenino ligado al poder que sugieren reina y gobernadoras. La hija del mar: Hijas de leyenda también pone a una hija en el título, pero desplaza el foco hacia el mar y la leyenda.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081589",
+        "isbn-9788467081527"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fb2e27f3ae53097d",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

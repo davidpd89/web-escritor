@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 400 páginas, Twisted Love (Serie Twisted, 1) (Novela), de Ana Huang, ofrece una extensión menor que otras novelas largas del género romántico. El título la identifica como el n.º 1 de Twisted, una referencia útil para quien quiera comenzar por el volumen así numerado. No encaja con lectores que busquen una obra centrada en un género distinto del romance.",
+      "texto": "Ana Huang abre la Serie Twisted con Twisted Love (Serie Twisted, 1) (Novela), pensado para empezar la serie desde el principio. Su encuadre es el romance contemporáneo en una novela de 400 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 400 páginas de Twisted Love (Serie Twisted, 1) (Novela) están encuadernadas en tapa blanda, dentro de la edición de bolsillo de Booket. Su cubierta flexible permite abrir y transportar el volumen sin el peso añadido de una cubierta rígida. La publicación está en castellano y corresponde a una presentación física de la novela de Ana Huang.",
+      "texto": "Cuatrocientas páginas componen el libro de bolsillo de Booket en castellano. La ficha recoge únicamente tapa blanda para esta edición.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Twisted Games (Serie Twisted, 2) (Novela) sigue a este inicio y mantiene a Ana Huang como autora. Twisted Hate (Serie Twisted, 3) (Novela) ocupa el lugar siguiente, por lo que la comparación útil aquí es el orden dentro de la Serie Twisted.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408322351",
+        "isbn-9788408322368",
+        "isbn-9786073947947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6d0e3338253f6d6f",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

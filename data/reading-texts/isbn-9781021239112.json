@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un episodio histórico concreto, el sitio y rendición de La Habana en 1762. Son 78 páginas firmadas por De La Lobo y Jacobo Pezuela y; quien prefiera un panorama amplio encontrará un foco más estrecho.",
+      "texto": "El sitio y la rendición de La Habana en 1762 son el asunto de Sitio Y Rendicion De La Habana En 1762, de De La Lobo y Jacobo Pezuela y. La obra se centra en un episodio histórico delimitado por una ciudad, un acontecimiento militar y un año concreto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda, edición de Legare Street Press en castellano, para las 78 páginas de Sitio Y Rendicion De La Habana En 1762 de De La Lobo y Jacobo Pezuela y. Es un volumen breve y ligero, fácil de llevar, terminar en pocas sesiones y releer entero para fijar el episodio. Por su poca extensión encaja bien como lectura de estudio junto a otros materiales, sin ocupar apenas espacio.",
+      "texto": "Las 78 páginas de Sitio Y Rendicion De La Habana En 1762 corresponden a una edición en tapa blanda. Legare Street Press publicó el volumen en castellano el 18 de julio de 2023, con el ISBN 9781021239112.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "idioma",
-        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte Universal De La Guerra, de Raimondo Montecuccoli, comparte con Sitio Y Rendicion De La Habana En 1762 el ámbito militar, pero plantea la guerra como materia general, mientras que la obra sobre La Habana se concentra en un sitio y una rendición fechados en 1762. El Base Ball En La Habana, Matanzas Y Cardenas, de Muro y Raoul Diez y, también incluye La Habana, aunque trata el béisbol en varias ciudades.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021241269",
+        "isbn-9781021170354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b601f8bb05983fa",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

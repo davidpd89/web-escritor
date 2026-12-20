@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La muerte de la autora (Éxitos literarios), de Nnedi Okorafor, encaja con quienes buscan ciencia ficción y prefieren una lectura de cierta extensión. Sus 488 páginas la alejan de las obras breves; tampoco responde a quien busca específicamente una novela realista ajena a los elementos propios del género.",
+      "texto": "Nnedi Okorafor firma La muerte de la autora dentro de Éxitos literarios. Ediciones Maeva lo incluye en ensayo, relatos y ciencia ficción, con 488 páginas. Es un volumen largo y con esa triple ubicación editorial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 488 páginas de La muerte de la autora (Éxitos literarios) están publicadas en tapa blanda por Maeva Ediciones. Este formato permite mantener el volumen en una biblioteca física, volver a fragmentos anteriores y continuar la lectura sin depender de una pantalla. El texto está editado en castellano.",
+      "texto": "488 páginas en tapa blanda suman La muerte de la autora en Maeva Ediciones. Ese impreso es el formato citado para Nnedi Okorafor dentro de Éxitos literarios. Quien lo elige asume un volumen largo en papel, en castellano.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "titulo",
+        "sinopsis_editorial",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Binti: Fuego sagrado, de Nnedi Okorafor, comparte autora con La muerte de la autora. Eidolónica, de Luis Carlos Barragán, y La casa de la rosa: 46 (Noches Negras), de Arkady Martine, cambian de firma. Este volumen se distingue además por sus 488 páginas en Éxitos literarios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412571738",
+        "isbn-9786289679991",
+        "isbn-9791387690441"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9dbc52fb00979391",
-  "origen": "copilot-web"
+  "fuente_hash": "98fb42a09dd37d70",
+  "origen": "meta-web"
 }

@@ -4,15 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en la memoria familiar, la identidad y el vínculo emocional con los lugares de origen. Se aleja de lo que busca quien prefiere una novela de viajes con una trama definida, pues aborda el regreso a las raíces mediante descripciones poéticas y reflexiones personales.",
+      "texto": "Atlanta, Tarragona, el Mediterráneo y Lleida trazan el regreso a las raíces de Jaime María Ferrán en su quinto poemario. La lectura de La Odisea de Homero acompaña ese desplazamiento.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Travesía: 630 propone una lectura poética del regreso a los orígenes familiares, con el paisaje como punto de partida para explorar los recuerdos. Las estancias en Tarragona y Lleida se entrelazan con reflexiones históricas y artísticas. La lectura de La Odisea de Homero aporta una perspectiva literaria desde la que interpretar la experiencia del retorno.",
+      "texto": "Paisajes, historia, naturaleza y arte se tiñen de retorno y nostalgia en Travesía: 630. El pueblo rural del padre en la provincia de Lleida concentra la búsqueda familiar.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
@@ -20,16 +20,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 94 páginas del poemario en un volumen de extensión reducida. Su formato físico permite alternar sesiones breves de lectura con la relectura de poemas y realizar anotaciones sobre el propio ejemplar.",
+      "texto": "94 páginas en tapa blanda forman Travesía: 630, de Jaime María Ferrán, en Valparaíso Ediciones. Está fechado el 2026-11-03, en castellano y sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Raíces sin tierra: Versos de una odisea existencial recoge un regreso a las raíces y una odisea del retorno. Travesía: 630 concreta ese retorno entre Atlanta y Cataluña, con La Odisea de Homero como lectura paralela.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388599392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a7b462fce0cfbd48",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

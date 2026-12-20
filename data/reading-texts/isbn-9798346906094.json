@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que quieren reducir la dependencia del móvil con un programa de 30 días. No encaja con quien busque una novela o un texto sin propuesta práctica sobre redes sociales.",
+      "texto": "Un programa de 30 días para reducir la dependencia del móvil es el centro del libro de Claudio de Castro sobre adicción a las redes sociales. El título lo sitúa en Libros para Jóvenes que dejan Huella y lo llama Prisioneros Digitales. Son 140 páginas dirigidas a ese público juvenil.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, con 140 páginas, en la edición de Independently Published de Claudio de Castro. Ese formato permite seguir en papel el programa de 30 días para reducir la dependencia del móvil, marcar avances y volver a las páginas ya leídas. Su brevedad facilita llevarlo encima durante ese mes de trabajo.",
+      "texto": "140 páginas en tapa blanda ocupa el programa de 30 días de Claudio de Castro. La edición de Independently Published es en castellano, con fecha 2024-11-13. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "formatos_disponibles",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amigos mejores: Construye amistades sanas, suelta las que no lo son y cura las heridas del pasado (GROU) también trabaja hábitos y relaciones en clave práctica. Aquí el centro es la adicción a las redes sociales y un programa de 30 días, no la amistad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419501820"
       ]
     }
   ],

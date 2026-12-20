@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La combinación de misterio e historia sitúa El libro de Miguel, de Jaime Rodríguez, entre las lecturas de intriga para adultos. Con 392 páginas y una clasificación editorial que también incluye narrativa contemporánea, responde mejor a quien busca una novela de misterio que a quien necesita una obra histórica de carácter académico.",
+      "texto": "El libro de Miguel, de Jaime Rodríguez, combina la narrativa de misterio con una vinculación temática a la historia. Sus 392 páginas pertenecen a una obra clasificada también como narrativa contemporánea, con Miguel como figura expresamente mencionada en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 392 páginas de El libro de Miguel están disponibles en tapa blanda y Kindle. La edición impresa de Editorial Espasa permite leer y conservar el volumen en papel; la versión Kindle facilita transportarlo completo en un dispositivo, especialmente cuando se lee fuera de casa.",
+      "texto": "El libro de Miguel cuenta con una edición de 392 páginas en tapa blanda publicada por Editorial Espasa. La novela de Jaime Rodríguez también aparece en Kindle, que constituye su alternativa de lectura digital frente al volumen impreso en castellano.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El regreso de Moriarty: 1 comparte con El libro de Miguel el interés por el misterio y por una figura individual destacada en el título. Jack Anderson presenta el regreso de Moriarty en una obra cuyo título la identifica como el n.º 1, mientras que Jaime Rodríguez sitúa a Miguel como referencia central y combina misterio con elementos históricos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467082241"
       ]
     }
   ],

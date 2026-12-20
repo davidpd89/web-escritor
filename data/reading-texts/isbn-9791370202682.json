@@ -4,35 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de las historias detrás de las palabras y del trabajo de quienes cuidan y ordenan nuestra lengua, como propone La RAE para lectores curiosos: Historias, secretos y curiosidades de la Real Academia y de quienes cuidan y ordenan nuestra lengua (Ensayo). No encaja con quien busca en María José Solano un manual normativo para resolver dudas gramaticales al momento.",
+      "texto": "Lectores interesados en la historia institucional y las anécdotas vinculadas al idioma español tienen en María José Solano una guía de 200 páginas. La RAE para lectores curiosos: Historias, secretos y curiosidades de la Real Academia y de quienes cuidan y ordenan nuestra lengua (Ensayo) combina divulgación y memoria.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la Real Academia desde anécdotas, secretos y curiosidades, poniendo el foco en la institución y en quienes cuidan y ordenan nuestra lengua. El enfoque es de ensayo divulgativo, que Almuzara publica en castellano dentro de guías y referencia, historia y ensayo.",
+      "texto": "María José Solano reúne historias, secretos y curiosidades sobre la Real Academia y sobre quienes cuidan y ordenan la lengua. Almuzara inscribe sus 200 páginas en la órbita de guías y referencia, historia y ensayo, publicadas en castellano el 26 de mayo de 2026.",
       "evidencias": [
+        "autores",
         "titulo",
         "editorial",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, con 200 páginas que se prestan a la lectura por bloques y al subrayado. La edición en tapa blanda de Almuzara resulta cómoda para llevar y consultar sin necesidad de Kindle.",
+      "texto": "Almuzara pone en circulación La RAE para lectores curiosos solo en Tapa blanda, con una extensión de 200 páginas en castellano. Esta tirada del 2026-05-26 se identifica con el ISBN 9791370202682 y no ofrece alternativas en tapa dura ni en Kindle.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e6607bc92b1e356b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

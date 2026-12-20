@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791388243035",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita una introducción breve a la mediación en España desde derecho y poder y política. La implantación de la Mediación en España, de Aldona Ziaja, es un texto de estudio, no narrativa. No encaja con quien busque una guía práctica extensa de cocina o crianza.",
+      "texto": "Aldona Ziaja estudia La implantación de la Mediación en España en 104 páginas. El enfoque jurídico y político interesa a quien trabaja o se forma en mediación dentro del marco español.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 104 páginas se leen de una sentada y se anotan para clase. En Kindle se lleva en el móvil y permite buscar términos jurídicos rápido. Ambos recogen la misma edición de Universo de Letras en castellano.",
+      "texto": "Universo de Letras edita La implantación de la Mediación en España en tapa blanda y Kindle. Con 104 páginas, el impreso es breve y el Kindle reproduce ese mismo texto jurídico sin encuadernación.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho, justicia y sostenibilidad económica (Estudios), de Alicia Gonzalez Navarro, comparte el ámbito jurídico con el libro de Aldona Ziaja. Su alcance es más amplio, pues abarca justicia procesal, concursal, empresarial e internacional frente al foco en la mediación en España.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370610616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e73fa0cf59ba46e",
+  "fuente_hash": "266b866a97990e4b",
   "origen": "meta-web"
 }

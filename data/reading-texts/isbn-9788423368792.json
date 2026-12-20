@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de novela histórica interesados en Sefarad y en la historia de un pueblo, en 344 páginas de Alfred Bosch. Quien prefiera narrativa contemporánea sin marco histórico buscará otro título.",
+      "texto": "Sefarad y la historia de un libro único articulan la novela de Alfred Bosch en Áncora & Delfín. Quien busca una aventura de todo un pueblo en clave histórica tiene aquí ese planteamiento, no una historia contemporánea.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir entre tapa dura y Kindle: la tapa dura aguanta mejor el regalo y la estantería, y el Kindle evita cargar con 344 páginas. La elección depende de si se prioriza el objeto o la portabilidad.",
+      "texto": "344 páginas tiene el volumen de Ediciones Destino en tapa dura. También consta en Kindle, de modo que la elección es entre ese impreso de 344 páginas y la edición digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Malavecina (Áncora & Delfín), de Martí Gironell, comparte colección con Atiende, Sefarad: La historia de un libro único. La aventura de todo un pueblo (Áncora & Delfín), pero el centro aquí es Sefarad y un libro único. Con nadie: Vida y destino del general Campins (Áncora & Delfín), de Lorenzo Silva, se anuncia como vida y destino del general Campins, frente a la aventura de todo un pueblo de Alfred Bosch.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788423369577",
+        "isbn-9788423370634"
       ]
     }
   ],

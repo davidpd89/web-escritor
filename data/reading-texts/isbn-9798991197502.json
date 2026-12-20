@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras y lectores infantiles y con quien lee en voz alta antes de dormir, como sugiere Buenas noches Nux. Sus 38 páginas lo alejan de quien busca una novela infantil larga por capítulos.",
+      "texto": "Karina Berihuete firma Buenas noches Nux, libro infantil de 38 páginas publicado por Rio Editores el 2024-07-24. El saludo nocturno y el nombre Nux centran el título. Su brevedad lo sitúa en una lectura corta antes de dormir.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 38 páginas, en la edición de Rio Editores de Buenas noches Nux, de Karina Berihuete. Al ser ligero, se sostiene bien al leer en voz alta en la cama y se guarda o se lleva en una bolsa sin ocupar como un álbum grande. Es el único formato disponible, así que no hay tapa dura para un uso más intensivo en manos infantiles.",
+      "texto": "38 páginas en tapa blanda forman Buenas noches Nux, de Karina Berihuete, en la edición de Rio Editores de 2024-07-24. El libro infantil va en castellano y los formatos disponibles se limitan a Tapa blanda. Para el momento de buenas noches que anuncia el título, la opción es ese impreso corto.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "edicion",
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Buenas noches, bosque: Un cuento tierno infantil con rimas para dormir, ideal para bebés y niños pequeños (Buenas Noches, Naturaleza), de Emily Johnson, comparte el buenas noches inicial. Buenas noches Nux nombra a Nux, mientras aquel nombra el bosque y anuncia rimas para dormir.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9783912159028"
       ]
     }
   ],

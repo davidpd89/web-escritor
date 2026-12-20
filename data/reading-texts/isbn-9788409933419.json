@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee ensayo y filosofía y busca reflexiones sobre habitar en castellano. ¿Dónde están las llaves?: Reflexiones sobre cómo habitar, de Aruca Gómez, con 302 páginas, pide calma; no encaja si se busca novela de trama o guía técnica paso a paso.",
+      "texto": "¿Dónde están las llaves?: Reflexiones sobre cómo habitar plantea una lectura de ensayo y filosofía centrada en la idea de habitar. Aruca Gómez firma un texto de 302 páginas que encaja con lectores interesados en el pensamiento reflexivo más que en una trama narrativa. La edición corre a cargo de Araceli Gómez García.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda. Con 302 páginas en tapa blanda, la edición de Araceli Gómez García permite subrayado y lectura por capítulos.",
+      "texto": "Tapa blanda es el único formato recogido para ¿Dónde están las llaves?: Reflexiones sobre cómo habitar. La edición de Araceli Gómez García reúne 302 páginas en castellano, publicada el 2026-10-23.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cinistetranomicon: De las estoas, de Francisco Rodríguez López: Cinistetranomicon: De las estoas, de Francisco Rodríguez López., ¿Dónde están las llaves?: Reflexiones sobre cómo habitar comparte el pulso especulativo de la filosofía, aunque se articula como una reflexión unitaria sobre habitar. Con Despierta, humanidad, de Fernando Varela de Ugarte: Despierta, humanidad, de Fernando Varela de Ugarte. se acerca en la inquietud por el sentido, pero mantiene un anclaje explícito en la pregunta por el espacio y la estancia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388010590",
+        "isbn-9788410907355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "828cea07ef28f5f4",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

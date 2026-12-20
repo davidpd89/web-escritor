@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para padres y educadores que buscan una guía sobre adolescencia feliz, con 294 páginas en castellano de Sr Ángel Crespo. No es ficción ni manual escolar para adolescentes, sino texto para adultos que crían y educan.",
+      "texto": "Padres y educadores son el destinatario explícito de Adolescencia feliz: Guía para padres y educadores inquietos, firmado por Sr Ángel Crespo. La obra se centra en la etapa adolescente desde el acompañamiento familiar.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, con 294 páginas que permiten subrayar y llevar a reuniones con familias. La edición de Ángel Crespo Ortega se maneja como libro de consulta en casa, sin versión dura ni digital listada.",
+      "texto": "Con 294 páginas, Adolescencia feliz: Guía para padres y educadores inquietos se publica en tapa blanda bajo Ángel Crespo Ortega. La edición figura fechada el 2026-10-02 en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de No, porque te quiero: Preparar la adolescencia con amor, paciencia y límites. Crianza activa. 9-12 años, de Nora Kurtin, el título acota el enfoque a la adolescencia sin fijar esa franja en el encabezamiento. Con Adictos a las pantallas (Padres e hijos), de Rafa Guerrero, comparte el eje familiar aunque no el recorte temático del enunciado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448049089",
+        "isbn-9791387520861"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "85a05f16e2a82ba8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

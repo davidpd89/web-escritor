@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La temperatura de la igualdad: 166 (Anaquel de Poesía), de A. Miguel García Corral, encaja con quien sigue poesía actual en colecciones específicas. Con 92 páginas en tapa blanda, no encaja con quien busca una novela extensa o un libro de instrucciones.",
+      "texto": "Anaquel de Poesía sitúa este título de A. Miguel García Corral dentro de una colección numerada de poesía. Quien sigue esa colección encontrará aquí el volumen identificado en el título como 166.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La temperatura de la igualdad: 166 (Anaquel de Poesía) está en Tapa blanda, con 92 páginas fáciles de manejar y de guardar. La edición de Cuadernos del Laberinto en ese formato funciona bien para lectura en trayectos cortos y para regalo.",
+      "texto": "Cuadernos del Laberinto publica La temperatura de la igualdad: 166 (Anaquel de Poesía) en tapa blanda. Son 92 páginas y no figuran Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte de podar el silencio: 167 (Anaquel de Poesía), de Daniel Bolado, continúa la numeración de la misma colección. Frente a ese volumen, este es el 166 y lo firma A. Miguel García Corral, no Daniel Bolado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387751500"
       ]
     }
   ],

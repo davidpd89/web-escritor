@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788409944798",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara la venta de su empresa o quiere entender cómo maximizar su valor, que es el foco de Ready4Exit: Una guía práctica para preparar la venta de tu empresa y/o maximizar su valor de Diego Gutiérrez Zarza. No encaja con quien busca ficción o fiscalidad general, porque la editorial la incluye en economía y la obra se centra en la transmisión empresarial.",
+      "texto": "Preparar la venta de una empresa es el asunto central de Ready4Exit: Una guía práctica para preparar la venta de tu empresa y/o maximizar su valor, de Diego Gutiérrez Zarza. Su planteamiento práctico se orienta también a maximizar el valor de esa empresa antes de la operación.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 307 páginas se consultan bien como manual de trabajo y para anotar pasos de la preparación de venta. En Kindle, de los formatos disponibles, se lleva entero en el móvil para revisar el proceso fuera de la oficina.",
+      "texto": "Kindle acompaña a la versión impresa en tapa blanda, que suma 307 páginas y lleva el ISBN 9788409944798. Diego Gutiérrez Zarza figura también como editorial, con fecha de publicación 2026-11-10 y texto en castellano.",
       "evidencias": [
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gestión del fracaso: Guía práctica para personas emprendedoras (Empresa y Gestión) comparte el enfoque práctico aplicado a la empresa, aunque se centra en el fracaso emprendedor. Ready4Exit: Una guía práctica para preparar la venta de tu empresa y/o maximizar su valor, en cambio, pone el foco en preparar una venta y maximizar el valor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436851526"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3764688962ed22c4",
+  "fuente_hash": "5eb0294a69ec7a06",
   "origen": "meta-web"
 }

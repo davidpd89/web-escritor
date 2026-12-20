@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica centrada en Recaredo, en 312 páginas de Juan Perez-Foncea. Recaredo, el rey que forjo spania anuncia desde el título un personaje real y un marco de formación política, así que el interés está en ese pasado y no en la actualidad. No encaja con quien prefiera historia contemporánea, narrativa actual o un ensayo sin trama novelesca.",
+      "texto": "Recaredo, presentado como el rey que forjo spania, protagoniza la novela histórica de Juan Perez-Foncea. El interés está en ese personaje y en la formación de spania que anuncia el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Almuzara se lee en papel como un volumen manejable de 312 páginas para sesiones largas en casa. En Kindle se lleva Recaredo, el rey que forjo spania en el móvil, se amplía la letra y se retoma en trayectos sin cargar el ejemplar. Para regalar o prestar, manda el papel; para leer fuera, manda el digital.",
+      "texto": "Recaredo, el rey que forjo spania, de Juan Perez-Foncea, suma 312 páginas en tapa blanda con Almuzara y fecha 2026-10-13. También figura en Kindle esta novela histórica. La elección queda entre el impreso en tapa blanda y la versión digital, sin tapa dura ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La tierra de Álvar Fáñez (Novela histórica) comparte el marco histórico, pero su figura de referencia es Álvar Fáñez. Recaredo, el rey que forjo spania pone en cambio a Recaredo en el centro, según anuncia su título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416392056"
       ]
     }
   ],

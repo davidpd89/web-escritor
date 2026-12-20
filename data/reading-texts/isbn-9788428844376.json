@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un cuento para ti (Fuera de Colección) encaja con familias que buscan una lectura infantil personalizada y de orientación cristiana. La participación de quien prepara el regalo forma parte de la experiencia, por lo que se aleja de los cuentos convencionales y de las lecturas sin contenido religioso.",
+      "texto": "Un cuento para ti (Fuera de Colección), de Elena Andrés Suarez, está concebido para completarse con el nombre de quien lo recibe y con marcas de género en el texto. Su extensión de 36 páginas y su enfoque en familia y reflexión religiosa encajan en la lectura compartida.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 36 páginas y está concebida para personalizarse por escrito antes de regalarla. El ejemplar permite incorporar el nombre de su destinatario tanto en la cubierta como en el interior y adaptar determinados adjetivos.",
+      "texto": "Un cuento para ti (Fuera de Colección) cuenta con 36 páginas en tapa blanda editadas por PPC Editorial. Incorpora líneas de subrayado amarillo y espacios en portada para anotar nombres propios.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formato_edicion",
+        "editorial",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Rita Bumbum 5 - Rita Bumbum busca canguro: ¡URGENTE! (Primeras lecturas), de Míriam Tirado, que figura como quinta entrega de una serie, Un cuento para ti (Fuera de Colección) se plantea como pieza personalizable. Tampoco comparte el planteamiento de No quiero dormir, de David Navalón Bernabéu, centrado en la falta de sueño de Isabel.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388363061",
+        "isbn-9791399178531"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2cd83de7c05e0675",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

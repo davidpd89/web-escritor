@@ -1,31 +1,44 @@
 {
   "id": "isbn-9789878038469",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para estudiantes y profesionales de la voz que necesitan una introducción al entrenamiento y rehabilitación que cita el título. No es un libro de narrativa ni de divulgación general, porque consta de 200 páginas y se encuadra en ensayo según la editorial Premisa, con enfoque formativo.",
+      "texto": "Rodrigo Maximiliano Jerez ordena Vocologia aplicada vol. 3 - introduccion al entrenamiento y rehabilitacion de la como tercer volumen de vocologia aplicada. Premisa lo clasifica en Manuales y formación, con entrenamiento y rehabilitacion como promesa del subtítulo.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias",
         "editorial",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, que en 200 páginas facilita tenerlo a mano en clase o en estudio. Al ser de Premisa en tapa blanda, aguanta el uso con marcadores y notas al margen.",
+      "texto": "200 páginas en tapa blanda tiene Vocologia aplicada vol. 3 - introduccion al entrenamiento y rehabilitacion de la en Premisa. Rodrigo Maximiliano Jerez consta solo en ese impreso en castellano, fechado el 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Deficiencia auditiva e implante coclear en niños. Rehabilitacion auditiva comparte el terreno de la rehabilitación, pero aplicado a deficiencia auditiva e implante coclear en niños. Vocologia aplicada vol. 3 - introduccion al entrenamiento y rehabilitacion de la se orienta a la vocologia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781409256571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e23c74cfe892839a",
+  "fuente_hash": "59cc8a1fad1a6f4d",
   "origen": "meta-web"
 }

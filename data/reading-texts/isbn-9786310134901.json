@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las memorias de temática médica y el componente de fantasía definen el perfil de De Médicos y Locos, todos tenemos un poco. Volumen 1.: Memorias Clínicamente Sospechosas. La referencia a lo clínicamente sospechoso apunta a una perspectiva alejada del relato médico estrictamente documental; quien busque una obra sanitaria de carácter técnico encontrará un planteamiento distinto.",
+      "texto": "Andres Luciano Nicolas Martinuzzi presenta De Médicos y Locos, todos tenemos un poco. Volumen 1.: Memorias Clínicamente Sospechosas. como unas memorias vinculadas a médicos y locos. El título lo identifica como Volumen 1.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 276 páginas se presentan en tapa blanda, en una edición en castellano de Editorial AM. Es un volumen físico de extensión intermedia que puede transportarse sin recurrir a dispositivos de lectura. La identificación como Volumen 1 forma parte del título y permite reconocer esta entrega al buscarla en papel.",
+      "texto": "276 páginas en tapa blanda recogen De Médicos y Locos, todos tenemos un poco. Volumen 1.: Memorias Clínicamente Sospechosas., de Andres Luciano Nicolas Martinuzzi. Editorial AM publica en castellano este Volumen 1 con fecha editorial de 2026-02-17. Entre los formatos disponibles aparece solo la tapa blanda.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "titulo"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crowntide (Lightlark 4) (Sin límites) es el cuarto volumen de Lightlark, mientras Andres Luciano Nicolas Martinuzzi abre un Volumen 1 de memorias clínicas. Desértica (SIN COLECCION), de Alba Quintas Garciandia, no anuncia médicos ni memorias en su título, a diferencia de De Médicos y Locos, todos tenemos un poco. Volumen 1.: Memorias Clínicamente Sospechosas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387741273",
+        "isbn-9788419472298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "91d25a30aaef4fb9",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

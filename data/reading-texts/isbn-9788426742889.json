@@ -1,31 +1,36 @@
 {
   "id": "isbn-9788426742889",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales, estudiantes y usuarios que necesitan mejorar sus peticiones a herramientas de inteligencia artificial generativa. Su enfoque práctico responde a problemas de comunicación con estas herramientas, más que al interés por su funcionamiento técnico interno.",
+      "texto": "Profesionales, estudiantes, docentes y creadores que reciben respuestas genéricas de la IA tienen aquí ocho principios para dar contexto. Camilo Chacón Sartori trabaja intención, límites, división de tareas y detección de respuestas falsas.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 76 páginas en tapa blanda permiten abordar el método en sesiones breves de lectura. El ejemplar físico también sirve como material de consulta junto al ordenador mientras se ponen en práctica los principios y ejemplos del libro.",
+      "texto": "Marcombo limita GuÍA. Dele contexto a la IA a la tapa blanda, en castellano y con 76 páginas. Camilo Chacón Sartori queda así en un volumen breve fechado el 2026-11-05, sin Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y ámbito temático con CriterIA: Piense antes de pedirle a la IA (INFORMATICA). Mientras ese título plantea la reflexión previa a formular una petición, este manual desarrolla específicamente cómo aportar contexto, establecer límites y comprobar las respuestas obtenidas.",
+      "texto": "CriterIA: Piense antes de pedirle a la IA (INFORMATICA), también de Camilo Chacón Sartori, se sitúa antes de formular la petición. GuÍA. Dele contexto a la IA se ocupa de construir, proporcionar y mantener el contexto durante la conversación con la IA.",
       "evidencias": [
+        "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788426742483"
@@ -34,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9c09464efd989e8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0e264acad6260646",
+  "origen": "meta-web"
 }

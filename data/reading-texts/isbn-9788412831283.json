@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio con componente de terror, según indica el título de Iván Mendoza Marrodán. Quien evite el terror o busque una investigación sin ese tono puede preferir otra lectura.",
+      "texto": "Iván Mendoza Marrodán firma un volumen que el título lo identifica como el n.º 3 de Los perfiles de una moneda, dentro de Terror. Quien siga esa serie y busque misterio tiene aquí la entrega señalada en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda encaja con una lectura corta e intensa: 188 páginas de Iván Mendoza Marrodán que se pueden terminar en dos o tres sesiones. Al ser papel, se presta bien a quien también lea misterio y terror y se guarda junto a otros tomos breves. Su tamaño contenido lo hace cómodo para llevarlo en un bolso o dejarlo en la mesilla.",
+      "texto": "188 páginas en tapa blanda forman la edición de Con Pluma y Píxel de Los perfiles de una moneda: 3 (Terror), de Iván Mendoza Marrodán. La fecha 2025-09-10 y el ISBN 9788412831283 corresponden a ese impreso en castellano. Tapa blanda es el formato que figura para este n.º 3 de Terror.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "autores",
-        "titulo"
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Codex Umbrarum, de Petra Bienvenido, comparte el terreno oscuro que sugiere el paréntesis Terror de Los perfiles de una moneda: 3. Balas de plata / Silver Bullets, de Élmer Mendoza, se diferencia ya en el título bilingüe y en la autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073861656",
+        "isbn-9791388290022"
       ]
     }
   ],

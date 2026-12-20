@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Amélie Nothomb en una novela corta, de 144 páginas, situada por Circe Ediciones en narrativa contemporánea y romance. Es una elección de lectura concentrada en un solo título, Atentado (Narrativa (Circe)), no el inicio de una serie larga. No encaja con quien busca no ficción, una novela histórica extensa o un libro para público infantil.",
+      "texto": "Atentado (Narrativa (Circe)) pertenece a la narrativa contemporánea de Amélie Nothomb y también aparece relacionado con el romance en su clasificación editorial. El título sitúa un atentado como referente explícito de la obra, publicada dentro de la línea Narrativa de Circe Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, fácil de llevar para leer en desplazamientos. Sus 144 páginas permiten terminar Atentado (Narrativa (Circe)) sin cargar con un volumen voluminoso.",
+      "texto": "Las 144 páginas de Atentado (Narrativa (Circe)) están encuadernadas en tapa blanda. Circe Ediciones publicó esta edición en castellano el 2026-03-18, identificada con el ISBN 9788477653288.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Higiene Del Asesino (Narrativa) comparte con Atentado (Narrativa (Circe)) la autoría de Amélie Nothomb y la presencia de la violencia en sus respectivos títulos. La diferencia está en el referente concreto: Higiene Del Asesino alude a una figura individual, mientras que Atentado nombra una acción violenta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788477653271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a6a8154cec234eb3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

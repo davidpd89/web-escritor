@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410544901",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con residentes de Análisis Clínicos Bioquímica que necesitan consultar hematología, reproducción y biología molecular durante su formación. No encaja con lectores generales ni con quien busque una introducción divulgativa a la ciencia.",
+      "texto": "Hematología, Reproducción y Biología Molecular son las materias que reúne el volumen 3 de la guía de Fernando Manuel Cabrera Hurtado. Su orientación hacia residentes de Análisis Clínicos y Bioquímica sitúa el contenido en el ámbito de la formación sanitaria especializada, con tres áreas de estudio identificadas desde el título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,19 +13,22 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 62 páginas en la bata o en la mochila y consultarlo en el laboratorio. Su brevedad lo orienta a la consulta rápida más que a la lectura prolongada.",
+      "texto": "Las 62 páginas de Guía del residente de Análisis Clínicos Bioquímica. Volumen 3 Hematología, Reproducción y Biología Molecular se presentan en tapa blanda. Monsalvez2007 publica este volumen en castellano, con una extensión delimitada para las tres materias que figuran en su título.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Forma serie con Guía del Residente de Análisis Clínicos/Bioquímica 4: Genética del cáncer, Microbiología y Citogenética, del mismo autor, Fernando Manuel Cabrera Hurtado. Comparten destinatario y estructura de guía para residentes, mientras este volumen 3 cubre hematología, reproducción y biología molecular y el cuarto aborda genética del cáncer, microbiología y citogenética.",
+      "texto": "Guía del Residente de Análisis Clínicos/Bioquímica 4: Genética del cáncer, Microbiología y Citogenética pertenece al mismo ámbito formativo y comparte autor con el volumen 3. La diferencia está en las materias: el volumen 3 reúne Hematología, Reproducción y Biología Molecular, mientras que el título del volumen 4 identifica Genética del cáncer, Microbiología y Citogenética.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788410544833"
@@ -34,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef3137b163e1751a",
-  "origen": "meta-web"
+  "fuente_hash": "3773fb07b5a81e32",
+  "origen": "copilot-web"
 }

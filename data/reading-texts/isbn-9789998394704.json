@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en libros breves y busca la voz de Aleyda Quevedo Rojas. No encaja con quien espera novela o relato largo, porque La calma furiosa consta de 80 páginas y la editorial la incluye en poesía.",
+      "texto": "La calma furiosa, de Aleyda Quevedo Rojas, es un libro de poesía construido sobre la tensión entre calma y furia del título. Su extensión breve concentra esa propuesta en un solo volumen.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es Tapa blanda de Editorial Ojo de Cuervo en castellano, con 80 páginas de La calma furiosa, de Aleyda Quevedo Rojas, publicada el 10 de noviembre de 2026. El formato en tapa blanda pesa poco, se abre con comodidad para anotar y se guarda en bolso o mochila. Con 80 páginas, se lee en dos ratos y permite volver a poemas sueltos sin cargar un tomo grueso.",
+      "texto": "80 páginas suma La calma furiosa, de Aleyda Quevedo Rojas, en tapa blanda, ISBN 9789998394704. Editorial Ojo de Cuervo lo publica en castellano con fecha 2026-11-10. Es un volumen de poesía y la única presentación recogida es esa impresa, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas",
         "titulo",
         "autores",
+        "editorial",
         "fecha_publicacion",
-        "formato_edicion",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo referente al alma, de Carla Laredo, comparte el espacio poético y un título centrado en el alma. La calma furiosa, de Aleyda Quevedo Rojas, contrapone en cambio calma y furia desde el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388122132"
       ]
     }
   ],

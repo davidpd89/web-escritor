@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Nereidas: 41 (Bromelia), de Iliaria Palleschi, en cómic y novela gráfica con base de Fantasía y Juvenil. No encaja con quien espera un ensayo o narrativa solo en texto sin ilustración secuencial.",
+      "texto": "Nereidas: 41 (Bromelia), de Iliaria Palleschi, combina la clasificación de fantasía con el formato de cómic y novela gráfica para público juvenil. Su pertenencia a Bromelia identifica la colección editorial, mientras que el componente fantástico define el ámbito narrativo de la obra.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, sus 160 páginas se leen de una sentada y pesan poco para llevar. Ese formato es el habitual para esta colección de Liana Editorial y deja las páginas a la vista.",
+      "texto": "Liana Editorial publica Nereidas: 41 (Bromelia) en tapa blanda, con 160 páginas en castellano. Esta edición de Iliaria Palleschi pertenece a la colección Bromelia y lleva el ISBN 9788410158474.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La novia maldita y el cazador de demonios, 8 (Shojo - La novia maldita), de Yuma Midori, comparte con Nereidas: 41 (Bromelia) el tratamiento gráfico de elementos fantásticos. El título de Yuma Midori plantea una relación entre una novia maldita y un cazador de demonios dentro del manga shojo, mientras que Iliaria Palleschi presenta su obra fantástica en la colección Bromelia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791043306747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "30fa5573a23e391c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

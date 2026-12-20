@@ -1,39 +1,51 @@
 {
   "id": "isbn-9788408266532",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a viajeros que desean organizar desplazamientos por Argentina y Uruguay mediante itinerarios, cartografía y orientación práctica. Su finalidad es preparar y consultar recorridos, en lugar de ofrecer una narración literaria sobre ambos países.",
+      "texto": "Isabel Albiston, Cathy Brown, Gregor Clark, Alex Egerton y Michael Grosberg firman la guía conjunta de Argentina y Uruguay. Sus 632 páginas en Guías de País Lonely Planet sirven a quien prepara ambos países en un mismo viaje.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Argentina y Uruguay 8 combina rutas detalladas, las mejores experiencias, mapas y consejos de expertos. Anna Kaminski, Carolyn McCarthy, Anja Mutic y Adam Skolnick completan el equipo de Guías de País Lonely Planet.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 632 páginas de información turística y cartográfica. El formato impreso permite consultar mapas y anotar itinerarios sobre el papel, aunque su extensión implica transportar un volumen considerable durante los desplazamientos.",
+      "texto": "632 páginas en tapa blanda forman Argentina y Uruguay 8 de Geoplaneta. Publicado el 2023-08-30 en castellano, el volumen reúne a Isabel Albiston y otros ocho autores.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bolivia 2: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte colección, planteamiento turístico y la participación de Michael Grosberg. La diferencia reside en la cobertura geográfica: aquella guía se concentra en Bolivia y este volumen reúne información sobre Argentina y Uruguay.",
+      "texto": "Argentina y Uruguay 7 (Guías de País Lonely Planet) cubre los mismos dos países con idéntico equipo de autores. Argentina y Uruguay 8 es la entrega posterior, fechada en 2023-08-30.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "fecha_publicacion"
       ],
       "enlaces": [
-        "isbn-9788408311720"
+        "isbn-9788408193678"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15ffa259604de50b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "47e12a96f8943cc4",
+  "origen": "meta-web"
 }

@@ -1,29 +1,40 @@
 {
   "id": "isbn-9781952328961",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Ocio y tiempo libre para adultos y quiere un juego de pareja con consigna sexi, como propone ¿Verdad o reto?: Un juego sexi de elecciones traviesas de J.R. James en 109 páginas. No encaja con quien espera narrativa juvenil, novela histórica o un manual técnico, porque su estructura es de retos y elecciones breves.",
+      "texto": "J.R. James plantea ¿Verdad o reto?: Un juego sexi de elecciones traviesas como juego de elecciones traviesas. Verdad o reto marca la dinámica anunciada en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 109 páginas de ¿Verdad o reto?: Un juego sexi de elecciones traviesas se consultan y se pasan de mano en mano durante el juego. En Kindle, dentro de los formatos disponibles, queda a mano en el móvil para jugar sin llevar el libro físico.",
+      "texto": "109 páginas tiene el impreso de Love & Desire Press en tapa blanda. Kindle acompaña a la tapa blanda entre los formatos de ¿Verdad o reto?: Un juego sexi de elecciones traviesas.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con ganas de ganarte. Retos y regalos para parejas.: Libro de retos en pareja: 50 juegos y 10 vales regalo para competir, reír y salir de la rutina también se organiza con retos, en ese caso para parejas. J.R. James centra su propuesta en verdad o reto y elecciones traviesas, sin los vales regalo citados en Con ganas de ganarte. Retos y regalos para parejas.: Libro de retos en pareja: 50 juegos y 10 vales regalo para competir, reír y salir de la rutina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781915270948"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c1a36b457db4460",
+  "fuente_hash": "406fd2eb2c9e263b",
   "origen": "meta-web"
 }

@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores que disfrutan acumulando conocimientos por curiosidad y entretenimiento, independientemente de su utilidad cotidiana. Se aleja de las necesidades de quien busca un manual especializado o respuestas aplicables a problemas concretos.",
+      "texto": "Don Voorhees reúne las cosas menos importantes que nunca necesitaras saber, según el subtítulo en castellano. Quien busca datos prescindibles encuentra aquí ese planteamiento desde el título.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El enfoque gira alrededor de conocimientos cuya importancia práctica es secundaria. Don Voorhees convierte esa aparente falta de utilidad en el criterio temático de una obra vinculada al entretenimiento y la curiosidad intelectual.",
+      "texto": "Información inútil es el eje declarado de El Libro Esencial de Informacíon inútil. El subtítulo en inglés, the Most Unimportant Things You'll Never Need to Know, refuerza ese enfoque de datos sin necesidad práctica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 288 páginas de lectura recreativa en castellano. Su extensión permite alternar sesiones breves de lectura con otras actividades de ocio, además de conservar el ejemplar para futuras consultas por curiosidad.",
+      "texto": "Penguin Publishing Group publicó en 2012 las 288 páginas en tapa blanda de Don Voorhees. La lista de formatos se limita a esa encuadernación en castellano. El subtítulo en inglés, the Most Unimportant Things You'll Never Need to Know, acompaña al título principal.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
+        "autores",
+        "formatos_disponibles",
         "sinopsis_editorial",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calendario agricultura biodinámica 2027: El original desde hace 65 años. ofrece un calendario agrícola, frente a los datos inútiles de Don Voorhees. Sé el humano que tu perro necesita. Cuida su salud, alimentación y bienestar (Estilo de vida) trata el cuidado del perro, un uso práctico distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425362989",
+        "isbn-9788418919619"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6ceedd7a1270fb80",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

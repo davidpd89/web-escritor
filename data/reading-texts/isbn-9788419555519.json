@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja o se interesa por el arte y el diseño y quiere una lectura breve de Pepe Serra, con 118 páginas. No encaja con quien busque un manual técnico de diseño ni con quien prefiera una obra de ficción.",
+      "texto": "Pepe Serra formula Yo no soy creativo en primera persona, y Experimenta lo incluye en arte y diseño. Quien busque un título sobre creatividad formulado como negación, y no como manual de técnicas, encuentra aquí ese planteamiento ya en la cubierta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 118 páginas que se leen en poco tiempo y se consultan con facilidad. Ese formato conviene para llevar el ejemplar de Experimenta y para releer pasajes concretos sobre creatividad y diseño.",
+      "texto": "Experimenta publica Yo no soy creativo, de Pepe Serra, en castellano y en tapa blanda, con 118 páginas, el 29 de abril de 2026. No consta Kindle ni audiolibro, así que la única vía registrada es ese volumen breve en papel.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 historias breves sobre diseño, de Cristóbal Páez, anuncia cien piezas breves centradas en el diseño, mientras que GERMINAL: Diseño de Guerrilla, de Felipe Ibáñez, nombra el diseño de guerrilla en el subtítulo. Yo no soy creativo, de Pepe Serra, se diferencia de ambos porque su título es una frase en primera persona sobre la creatividad y no lleva la palabra diseño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419555588",
+        "isbn-9788419555601"
       ]
     }
   ],

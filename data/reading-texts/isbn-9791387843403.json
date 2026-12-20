@@ -1,40 +1,56 @@
 {
   "id": "isbn-9791387843403",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con autores que necesitan una guía corta para plantear la traducción de su propio libro. No encaja con quien busca un tratado extenso de traductología o un manual general de escritura.",
+      "texto": "Ramón Somoza se dirige a autores que afrontan la traducción de su propio libro, como declara Cómo traducir tu libro: Una pequeña guía para autores. Sus 76 páginas y su clasificación en Manuales y formación indican una guía breve y práctica, no un tratado extenso de traductología.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es tapa blanda de Editorial Dragón, en castellano, publicada el 2026-10-03, con 76 páginas. Cómo traducir tu libro: Una pequeña guía para autores, de Ramón Somoza, se presenta como guía breve para autores, no como antología ni como obra colectiva.",
+      "texto": "Editorial Dragón publica en castellano esta guía de Ramón Somoza con fecha editorial 2026-10-03. Reúne 76 páginas en tapa blanda y también consta en Kindle, con ISBN 9791387843403.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "formato_edicion",
+        "idioma",
+        "autores",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 76 páginas se consultan rápido y sirven para anotar dudas de traducción. En Kindle, el mismo texto en castellano queda a mano en el móvil mientras se trabaja con el manuscrito.",
+      "texto": "76 páginas componen la versión impresa en tapa blanda de Editorial Dragón para Cómo traducir tu libro. La alternativa registrada es Kindle; no consta audiolibro ni tapa dura para Ramón Somoza.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De Enrique Wanton a Ramón López Soler: Refundaciones novelescas al español entre la Ilustración y el Romanticismo (1769-1845): 319 (Biblioteca Filológica Hispana) también trata la traducción al español. Javier Muñoz de Morales Galiana estudia refundaciones novelescas históricas, mientras Ramón Somoza ofrece una guía breve para autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387745196"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8952babcc96d406c",
+  "fuente_hash": "57dd974b3eddd43d",
   "origen": "meta-web"
 }

@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de misterio que ya conocen los volúmenes anteriores y llegan al título identificado como 3, de 432 páginas. Empezar aquí sin los números previos puede dejar fuera contexto de la secuencia.",
+      "texto": "Bobby March vivirá para siempre: 3, de Alan Parks, es misterio y thriller y el título lo identifica como el n.º 3. Quien siga la serie tiene aquí la entrega posterior a las numeradas 1 y 2 en el catálogo afín.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de bolsillo, pensada para leer en papel sin el volumen de una cubierta rígida. Con 432 páginas, sigue siendo un libro grueso para llevar en un bolso pequeño.",
+      "texto": "432 páginas en libro de bolsillo de Maxi-tusquets forman Bobby March vivirá para siempre: 3, de Alan Parks. La misma ficha recoge también Kindle, así que hay impreso y digital para esta entrega de misterio. La tapa blanda corresponde a la edición de bolsillo en castellano de 2023.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "edicion",
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Hijos de febrero: 2, de Alan Parks, este título avanza un número en la secuencia que marcan ambos nombres. Muerte en abril: 4 sería la comparación siguiente si se sigue esa misma numeración.",
+      "texto": "Enero sangriento: 1, de Alan Parks, es el n.º 1 según su título, anterior a Bobby March vivirá para siempre: 3. Hijos de febrero: 2, también de Alan Parks, ocupa el n.º 2 y mantiene el patrón de meses en los títulos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788411070560",
-        "isbn-9788411073899"
+        "isbn-9788490668993",
+        "isbn-9788411070560"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "281c49eb71673db6",
+  "fuente_hash": "c9033acd9e35eec6",
   "origen": "meta-web"
 }

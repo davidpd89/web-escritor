@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Morgan Elizabeth centra Princesa Pasajera en el romance, con 376 páginas para quien busca una relación como eje de la lectura. Quien evite ese género o prefiera relatos sueltos no encontrará aquí su terreno.",
+      "texto": "Morgan Elizabeth firma Princesa Pasajera, un título que combina princesa y pasajera en una misma figura. Quien busque una lectura articulada en torno a esa protagonista tiene aquí 376 páginas de Vera. La publicación está fechada el 23 de marzo de 2026.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "376 páginas en tapa blanda resultan manejables para leer en trayectos y guardar en un bolso grande. No hay Kindle ni tapa dura entre los formatos disponibles, así que todo pasa por esta edición en papel.",
+      "texto": "Vera publica Princesa Pasajera únicamente en tapa blanda y en castellano. El libro suma 376 páginas y no figura en tapa dura, Kindle ni audiolibro entre los formatos disponibles. Su fecha editorial indicada es el 23 de marzo de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corazón indomable, de Nerea Cabaleiro, comparte el foco romántico sugerido por su título, centrado en un corazón que no se doma. Princesa Pasajera, de Morgan Elizabeth, se diferencia por colocar a una princesa pasajera como imagen central. En un caso manda el corazón y en el otro, la condición de pasajera.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410479395"
       ]
     }
   ],

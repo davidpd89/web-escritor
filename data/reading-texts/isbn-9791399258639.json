@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esperanza encaja con lectores interesados en los relatos de aventuras y fantasía de extensión contenida. Sus 190 páginas se ajustan menos a quienes buscan una narración fantástica de largo recorrido.",
+      "texto": "Esperanza, de Txema Sanz, encaja con quien busca una lectura breve de 190 páginas vinculada a la narrativa contemporánea. El título no señala orden de serie y su fecha de publicación es 2026-11-17.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de un ejemplar físico de 190 páginas para conservar o regalar. La edición Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de la letra.",
+      "texto": "Tapa blanda y Kindle son las dos opciones disponibles para Esperanza, con 190 páginas en la edición impresa de Servicios de Escritura Jphc. La publicación figura en castellano bajo el ISBN 9791399258639.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El Peregrino Camanita: Novela Legendaria..., de Carlos Gjellerup, Karl Gjellerup, Esperanza comparte el marco de catálogo en castellano, aunque aquella se presenta como novela legendaria. Con La gata Christie y el misterio de la Estrella de Navidad, de Candela Nuño Gómez, Ángel Nuño López, la diferencia visible en el título apunta a un planteamiento de misterio navideño.",
+      "evidencias": [
+        "titulo",
+        "idioma",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021246585",
+        "isbn-9788409883790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "573f26fc9f299fc2",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

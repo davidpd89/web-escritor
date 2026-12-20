@@ -1,30 +1,55 @@
 {
   "id": "isbn-9788425454288",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para quien ya sigue la línea de Javier Melloni en religión y espiritualidad; no encaja con lectores que prefieran narrativa o divulgación ajena a este ámbito. Son 160 páginas publicadas en castellano por Herder Editorial. El título lo identifica como el n.º II de la serie.",
+      "texto": "Voces de la mística II (Fuera de Colección) continúa la recopilación de escritos espirituales de Javier Melloni mediante una segunda antología. Su lectura interesa a quienes buscan conocer distintas interpretaciones de la experiencia mística, desde las tradiciones antiguas de la India hasta el pensamiento de Thich Nhat Hanh.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Voces de la mística II (Fuera de Colección) aborda la trascendencia mediante una comparación de perspectivas separadas por siglos y tradiciones. Javier Melloni organiza por antigüedad escritos vinculados a las Upanishads, Platón, Hildegarda de Bingen y Thich Nhat Hanh. El conjunto procede de sus colaboraciones en El Ciervo y permite examinar cómo distintas voces interpretan la experiencia mística.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda mantiene un volumen contenido de 160 páginas, cómodo para regalar o llevar en el bolso. El formato Kindle permite leerlo en el móvil y conservar ambos volúmenes sin ocupar espacio físico.",
+      "texto": "Herder Editorial publica Voces de la mística II (Fuera de Colección) en tapa blanda, con 160 páginas en castellano. También figura en formato Kindle, que ofrece una versión digital de esta segunda antología de Javier Melloni.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Voces de la mística I: Invitación a la contemplación (Fuera de Colección) precede a Voces de la mística II (Fuera de Colección) dentro del proyecto antológico de Javier Melloni. Ambas reúnen escritos sobre experiencias espirituales de distintas épocas, pero el segundo volumen incorpora un recorrido específico desde las Upanishads hasta Thich Nhat Hanh, con textos procedentes de El Ciervo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425454271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "451c3499b896a9ba",
-  "origen": "gemini-web"
+  "fuente_hash": "3cc078c384f0b8eb",
+  "origen": "copilot-web"
 }

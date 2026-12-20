@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía y aventuras vinculadas a Machu Picchu, Perú, en una novela de 218 páginas de Otoniel Rios. Quien prefiera relatos sin elementos fantásticos o lecturas mucho más extensas encontrará aquí una propuesta distinta.",
+      "texto": "Machu Picchu, Perú, es el lugar que identifica la aventura fantástica de Illari: la séptima maravilla: Machu Picchu, Perú, de Otoniel Rios. La obra combina fantasía y aventuras, con elementos de ciencia ficción en su clasificación editorial, y toma como referencia un enclave geográfico concreto.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 218 páginas en un volumen manejable para leer en casa o llevar en la mochila. El Kindle evita el peso del papel y permite leer en el móvil o en un lector electrónico.",
+      "texto": "Illari: la séptima maravilla: Machu Picchu, Perú puede adquirirse en tapa blanda o Kindle. La edición impresa de Editorial Independiente S.a.c.s. tiene 218 páginas en castellano y está identificada con el ISBN 9786125214874; Kindle es la alternativa de lectura digital.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas de un viaje por la Atlántida, de Héctor Belmar Garrido, comparte con Illari: la séptima maravilla: Machu Picchu, Perú el interés por una aventura vinculada a un lugar de resonancias extraordinarias. La diferencia está en el escenario identificado: Otoniel Rios utiliza Machu Picchu, Perú, mientras que Héctor Belmar Garrido sitúa la referencia geográfica de su obra en la Atlántida.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388449482"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "600111295808aa5d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

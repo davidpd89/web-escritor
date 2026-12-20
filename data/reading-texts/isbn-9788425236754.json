@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que trabajan con color y quieren un manual con más de 2.500 ejemplos de esquemas cromáticos. Quien busque una lectura narrativa o teórica sin ejemplos visuales encontrará una herramienta de consulta de 304 páginas.",
+      "texto": "Naomi Kuno reúne más de 2.500 ejemplos de esquemas cromáticos en Combinaciones De Color: Un manual con más de 2.500 ejemplos de esquemas cromáticos. Su uso es de consulta de combinaciones, según anuncia el propio subtítulo.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Combinaciones De Color se consulta en papel para comparar esquemas cromáticos lado a lado entre sus 304 páginas. El formato físico facilita abrirlo junto al trabajo y volver a un ejemplo concreto de los más de 2.500 anunciados. Es el único formato disponible, sin edición digital para ampliar las muestras en pantalla.",
+      "texto": "304 páginas en tapa blanda reúnen los más de 2.500 ejemplos de esquemas cromáticos de Combinaciones De Color: Un manual con más de 2.500 ejemplos de esquemas cromáticos. Naomi Kuno firma la edición de Editorial GG en castellano, fechada el 2026-09-07. No consta Kindle, así que la consulta de esos ejemplos se hace en el volumen impreso.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas operativo de nuevos hábitats domésticos, de María José Pizarro Juanas, Oscar Rueda Jiménez, se ocupa de hábitats domésticos y no de esquemas cromáticos. Guía para identificar a los animales, monstruos y seres fantásticos en el arte medieval., de Lorenzo de la Plaza Escudero, Dolores Herrero Ferrio, José M.ª Martínez Murillo, identifica figuras del arte medieval frente a las combinaciones de Naomi Kuno.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437650661",
+        "isbn-9788472072954"
       ]
     }
   ],

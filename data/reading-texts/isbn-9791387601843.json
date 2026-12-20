@@ -4,32 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela contemporánea en castellano de Sonoko Machida para leer con calma. Quien prefiera un thriller o un relato breve puede encontrar sus 352 páginas demasiado pausadas para ese plan.",
+      "texto": "La tienda junto al mar (VR), de Sonoko Machida, pertenece a la narrativa contemporánea y sitúa una tienda cercana al mar como referencia principal. El título combina un establecimiento comercial con una localización costera, lo que identifica el espacio anunciado de la obra. Su presentación corresponde a ficción contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de VR Europa, con 352 páginas y publicación del 15 de junio de 2026, se lee con comodidad en casa y se presta sin preocuparse tanto por el desgaste como un volumen delicado. En Kindle, ese mismo texto de Sonoko Machida en castellano viaja entero en el móvil y deja hueco en la bolsa para el resto del día. Quien vaya a subrayar o releer pasajes concretos puede preferir el papel; quien lea en transporte o por la noche, la versión digital.",
+      "texto": "VR Europa publica La tienda junto al mar (VR) en tapa blanda, con 352 páginas, y también ofrece Kindle. La edición impresa en castellano lleva el ISBN 9791387601843. Ambas opciones corresponden a la obra de Sonoko Machida.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "formatos_disponibles"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arena, Eucaliptos y Hierro, de Valentino Llegada, comparte con La tienda junto al mar (VR), de Sonoko Machida, el uso de referencias materiales y espaciales para identificar la obra. La diferencia está en el elemento dominante: Valentino Llegada reúne arena, eucaliptos y hierro, mientras que Sonoko Machida sitúa una tienda junto al mar. El título de Sonoko Machida concreta además un establecimiento como referencia central.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780578103440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "94ab7528465fe44d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

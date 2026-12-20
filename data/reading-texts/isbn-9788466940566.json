@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788466940566",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en monografías de artista contemporáneo dentro de arte y diseño, con 293 páginas de recorrido. No encaja con quien busca ficción narrativa o un libro práctico, porque se trata de un volumen centrado en César Fernández Arias.",
+      "texto": "César Fernández Arias centra este volumen de Ediciones Complutense, clasificado en Arte y diseño. Son 293 páginas en castellano dedicadas a ese nombre propio. Su lector es quien estudia arte y diseño y busca material específico sobre César Fernández Arias.",
       "evidencias": [
         "titulo",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda con 293 páginas, un tamaño que equilibra reproducción de obra y lectura en mesa. Ese soporte facilita hojear, marcar y transportar frente a un formato de mayor peso.",
+      "texto": "Ediciones Complutense publica César Fernández Arias en tapa blanda como único formato, sin Kindle ni audiolibro. El volumen suma 293 páginas en castellano bajo el ISBN 9788466940566. La fecha editorial indicada es 2026-10-08.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cristina de Suecia (Creadoras del Prado: artistas y promotoras), de Manuel Arias Martínez, también parte de un nombre propio, pero dentro de Creadoras del Prado. César Fernández Arias se presenta sin colección en el título, y Historia nocturna de la arquitectura abarca la arquitectura en general.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388205545",
+        "isbn-9791387634711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cff809f4f7cf56a9",
+  "fuente_hash": "dfe48a06fd92a0c9",
   "origen": "meta-web"
 }

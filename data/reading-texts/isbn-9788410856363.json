@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788410856363",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Información y datos en procesos y procedimientos sancionadores ocupan 800 páginas de Ignacio Colomer Hernandez y Juan Alejandro. Quien busque una visión breve del derecho sancionador encontrará una obra de consulta extensa.",
+      "texto": "El uso de información y datos en los procesos y procedimientos sancionadores es el eje de Nuevos retos en el uso de la información y los datos en los procesos y en los procedimientos sancionadores. Ignacio Colomer Hernandez y Juan Alejandro firman una obra para lectores adultos interesados en los problemas jurídicos derivados del tratamiento de datos en la actividad sancionadora.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ignacio Colomer Hernandez y Juan Alejandro reúnen 800 páginas sobre información y datos en procesos y procedimientos sancionadores, recogidas en tapa dura por Aranzadi. La cubierta rígida protege un volumen pensado para abrirse muchas veces en la mesa y consultar apartados sin que se deteriore el lomo. Transportarlo a diario resulta menos práctico por su extensión; su uso natural es la consulta continuada en un puesto fijo.",
+      "texto": "Nuevos retos en el uso de la información y los datos en los procesos y en los procedimientos sancionadores reúne 800 páginas en tapa dura. Aranzadi publicó esta edición en castellano el 28 de febrero de 2026, con Ignacio Colomer Hernandez y Juan Alejandro como autores.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Análisis de impacto normativo y administración pública: generar conocimiento para la calidad y efectividad del derecho (Estudios) comparte con Nuevos retos en el uso de la información y los datos en los procesos y en los procedimientos sancionadores el interés por la información aplicada a la actuación administrativa. Julia Carceller Stella estudia el conocimiento utilizado para evaluar normas, mientras que Ignacio Colomer Hernandez y Juan Alejandro se centran en los datos empleados en procesos sancionadores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410784963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45a2d916a619428d",
-  "origen": "meta-web"
+  "fuente_hash": "ee0954b5056dc864",
+  "origen": "copilot-web"
 }

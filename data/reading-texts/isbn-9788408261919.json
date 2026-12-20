@@ -4,21 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las olas del tiempo perdido (Autores Españoles e Iberoamericanos) encaja con quien sigue la narrativa contemporánea en castellano de Sandra Barneda. No encaja con quien busque relatos breves, porque es una novela de 512 páginas.",
+      "texto": "Sandra Barneda publica Las olas del tiempo perdido (Autores Españoles e Iberoamericanos) en Editorial Planeta, clasificada en Narrativa contemporánea. Son 512 páginas, una extensión que exige reservar tiempo para una novela larga, no para una lectura breve. La colección Autores Españoles e Iberoamericanos y la fecha, 2022-09-21, la sitúan entre la narrativa en castellano reciente de Planeta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura y en Kindle. La tapa dura de Editorial Planeta, con 512 páginas, aguanta mejor la relectura y el préstamo; en Kindle permite llevar la novela completa en el móvil.",
+      "texto": "Tapa dura de 512 páginas y Kindle son las dos presentaciones de Las olas del tiempo perdido (Autores Españoles e Iberoamericanos), de Sandra Barneda. Editorial Planeta la publicó en castellano el 2022-09-21. Quien elija papel asume un tomo rígido de más de quinientas páginas; quien elija Kindle lee esa novela contemporánea en digital.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Reír al viento (Best Seller | Ficción), de Sandra Barneda, comparte autora y un título ligado al viento. Lo inexplicable (Autores Españoles e Iberoamericanos), de Clara Sánchez, comparte colección, pero su título apunta a lo inexplicable.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466330244",
+        "isbn-9788408320425"
       ]
     }
   ],

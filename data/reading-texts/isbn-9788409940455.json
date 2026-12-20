@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige especialmente a personas a partir de los 40 años interesadas en mejorar su salud desde una perspectiva que abarque más aspectos que la alimentación y la actividad física. Encaja menos con quienes buscan exclusivamente un recetario o una rutina de entrenamiento.",
+      "texto": "A partir de los 40 marca el público de Tu salud es mucho más que nutrición y ejercicio. Dra. Dora Navarro Torné propone claves para mejorar la salud más allá de nutrición y ejercicio.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 162 páginas y permite anotar o subrayar cuestiones relacionadas con el cuidado personal. Kindle facilita la consulta desde el móvil y permite adaptar el tamaño de letra a las preferencias del lector.",
+      "texto": "162 páginas en tapa blanda es la edición de Dora, en castellano. También hay Kindle, así que se elige entre impreso y digital. El impreso de Dra. Dora Navarro Torné lleva el ISBN 9788409940455.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cortisol, la hormona del estrés: 20 claves para liberarte de su control (Gastronomía y Nutrición) se centra en una hormona concreta. Tu salud es mucho más que nutrición y ejercicio amplía el foco a la salud a partir de los 40.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387775445"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4284940a6947e865",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

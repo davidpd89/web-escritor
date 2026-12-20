@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un texto de Desarrollo personal y Psicología centrado en autoayuda, familia y crianza, firmado por Julia Martínez. No encaja con quien espera ficción o un manual extenso, ya que consta de 218 páginas en tapa blanda de Editorial Letra Minúscula.",
+      "texto": "Quienes buscan lecturas de desarrollo personal y psicología en un volumen de 218 páginas encuentran Veneno de terciopelo, de Julia Martínez. El catálogo lo vincula además a autoayuda y familia y crianza en la referencia editorial de Editorial Letra Minúscula.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
         "editorial",
+        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 218 páginas permiten leer, subrayar y prestar con facilidad la edición de Editorial Letra Minúscula. En Kindle, el mismo contenido de 218 páginas se lleva entero en el móvil y ocupa menos espacio.",
+      "texto": "Editorial Letra Minúscula edita Veneno de terciopelo en tapa blanda de 218 páginas y en Kindle, ambos en castellano. El ejemplar físico concentra las 218 páginas en rústica, mientras que Kindle aporta la versión digital sin mención de audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "edicion"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Abrir en caso de...: Tu guía para las vueltas y giros inesperados de la vida (Autoconocimiento), de Julie Smith, el libro de Julia Martínez coincide en el interés por el autoconocimiento y el acompañamiento. Se aparta de Acompañar es cuidar: Sostener en la enfermedad, llorar la pérdida y estar en los momentos difíciles, de Dra. Elia Martínez, al no centrarse explícitamente en el duelo clínico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410467712",
+        "isbn-9788411192873"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b345053c0630775b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

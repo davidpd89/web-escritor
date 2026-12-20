@@ -4,34 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las consecuencias económicas y políticas de la inteligencia artificial, especialmente en la propiedad del conocimiento y su explotación comercial. Encaja menos con quienes buscan aprender a programar modelos de lenguaje o utilizar aplicaciones mediante instrucciones prácticas.",
+      "texto": "Xavier Nueno se dirige a quien sigue el debate sobre bibliotecas, suscripciones e inteligencia artificial. Su punto de partida es cómo el saber acumulado se convierte en mercancía.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La revuelta de los copistas examina cómo el conocimiento colectivo se transforma en un recurso comercial controlado por empresas tecnológicas. Relaciona el trabajo histórico de quienes organizaban los fondos documentales con los conflictos actuales sobre inteligencia artificial, derechos de autor y acceso público a los modelos de lenguaje. Su enfoque es político e histórico, antes que técnico.",
+      "texto": "Copistas, bibliotecarios, archiveros y programadores aparecen como la fuerza que ordenó la información durante siglos. También entran los litigios de autores y editoriales frente a empresas de inteligencia artificial.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 336 páginas facilita una lectura de estudio con anotaciones manuscritas y referencias entre distintos pasajes del ensayo. Kindle permite buscar términos concretos, guardar fragmentos sobre inteligencia artificial y recuperar las anotaciones realizadas durante la lectura.",
+      "texto": "Editorial Anagrama publica 336 páginas en tapa blanda y también Kindle, en castellano y con fecha editorial 2026-10-21. No consta audiolibro entre los formatos disponibles de La revuelta de los copistas, de Xavier Nueno. El impreso es la edición citada sobre bibliotecas, suscripciones e inteligencia artificial.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando la IA sea más inteligente que nosotros: Qué será de nuestro trabajo, de nuestra identidad y cómo daremos sentido a nuestra vida pregunta por el trabajo y la identidad ante las máquinas. La revuelta de los copistas se concentra en bibliotecas, privatización del saber y litigios por la inteligencia artificial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788423441532"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "904bb605f8c79e3d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

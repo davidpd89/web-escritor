@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una obra contemporánea de Fran López Galán en 256 páginas. Quien prefiera novela de género o una lectura muy breve puede no encajar con esta extensión.",
+      "texto": "También fuimos silencio, de Fran López Galán, se presenta como narrativa contemporánea y suma 256 páginas en Grijalbo. La editorial también lo relaciona con ensayo y con familia y crianza, además del silencio compartido del título. Esa combinación apunta a una novela donde lo familiar tiene peso propio.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "También fuimos silencio en tapa blanda, con 256 páginas, se lee en papel sin mucho peso y se presta con facilidad. En Kindle se lleva en el móvil para avanzar en trayectos o alternarlo con otros títulos de Fran López Galán. El papel conviene para subrayar; la pantalla, para no cargar el ejemplar.",
+      "texto": "256 páginas en tapa blanda forman la edición impresa de También fuimos silencio, de Fran López Galán, en Grijalbo. Está en castellano, fechada el 2024-05-23 y registrada con el ISBN 9788425368004. La misma obra consta también en Kindle.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El verano en que desaparecieron los ciervos, de Fran López Galán, comparte autor con También fuimos silencio. Aquel se sitúa en un verano y en la desaparición de los ciervos; este se centra en el silencio de un nosotros.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425376184"
       ]
     }
   ],

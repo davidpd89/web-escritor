@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en la cerveza y las bebidas espirituosas dentro del ámbito gastronómico. Su temática específica resulta menos adecuada para quienes buscan recetarios centrados en la preparación de platos o la alimentación cotidiana.",
+      "texto": "Cerveza y bebidas espirituosas delimitan el tema de Manuel Domínguez Somonte en Asociación de Ingeniería y Diseño Asistido. Tiempo libre y cocina son sus ámbitos editoriales en 36 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 36 páginas, una extensión reducida para una publicación dedicada a las bebidas. Su formato físico permite conservarla junto a otros libros de gastronomía y consultarla sin recurrir a dispositivos electrónicos.",
+      "texto": "36 páginas en papel blando forman el volumen en castellano de Manuel Domínguez Somonte. Asociación de Ingeniería y Diseño Asistido lo fecha el 2026-11-24, con ISBN 9788494307980. Cerveza y bebidas espirituosas no consta en Kindle, audiolibro ni tapa dura.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "idioma",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cocina de maría pilar: Recetas tradicionales de comida casera, de María Pilar De Areízaga Iglesias, se centra en recetas tradicionales caseras. Manuel Domínguez Somonte se centra en cambio en cerveza y bebidas espirituosas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388183027"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1eaf5ecf2e0ba455",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

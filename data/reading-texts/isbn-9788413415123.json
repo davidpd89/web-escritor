@@ -4,37 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes y adultos interesados en los relatos gráficos y las obras de autoría colectiva. Se aleja de las preferencias de quienes buscan una novela extensa en prosa escrita por una única persona.",
+      "texto": "Diecinueve firmas reunidas en Voces que cuentan (novela gráfica): Una antología apuntan a lectores interesados en relatos breves ilustrados con enfoque juvenil y biográfico. Almudena Grandes, María Hesse, Leticia Dolera y Amaral figuran entre quienes participan en esta compilación. La propuesta encaja con quienes buscan un volumen coral de 144 páginas en castellano.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura en formato de antología gráfica, con aportaciones de escritoras e ilustradoras como Almudena Grandes, María Hesse y Agustina Guerrero. Su estructura permite abordar las distintas contribuciones por separado, sin exigir una lectura continuada de las 144 páginas.",
+      "texto": "Antología de cómic y novela gráfica publicada por Planeta Cómic el 16 de febrero de 2022, estructurada como conjunto de piezas breves. Combina la etiqueta de relatos con las referencias a biografías y memorias que recoge la editorial. Su extensión de 144 páginas la sitúa en un formato contenido dentro del catálogo.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar las 144 páginas de esta antología gráfica en una edición física destinada también al regalo. Kindle facilita su transporte y la lectura en dispositivos electrónicos, aunque el tamaño de la pantalla condiciona la apreciación de las ilustraciones.",
+      "texto": "Tapa dura y Kindle son las dos opciones registradas para Voces que cuentan (novela gráfica): Una antología en el catálogo. La edición impresa de Planeta Cómic corresponde a tapa dura con 144 páginas en castellano. Quien priorice el acceso digital cuenta con la variante Kindle del mismo título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escalera interior (Biblioteca Almudena Grandes), de Almudena Grandes comparte autoría con una de las firmas de Voces que cuentan (novela gráfica): Una antología, aunque se centra en la trayectoria individual de esa autora. Croqueta y Empanadilla en Japón (Novela gráfica), de Ana Oncina Tortosa se aproxima por el medio gráfico y la presencia de Ana Oncina Tortosa, pero sigue una línea narrativa acotada frente a la antología coral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411077774",
+        "isbn-9788411616232"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "25b5d55aa9977363",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

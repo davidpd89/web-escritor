@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en biografías y memorias centradas en una niñez marcada por heridas abiertas. Quien busque una novela de ficción o un relato extenso encontrará aquí solo 76 páginas.",
+      "texto": "Crónica de una Niñez: Caminos cruzados entre heridas abiertas, de Kaparryn Ro, se presenta como biografía y memorias. El subtítulo sitúa el relato en una niñez marcada por heridas abiertas, en 76 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Crónica de una Niñez: Caminos cruzados entre heridas abiertas, de Kaparryn Ro, se vende en tapa blanda en la edición de Independently Published fechada el 2025-07-22. Con 76 páginas, cabe en un bolso pequeño, se lee en una tarde y se presta sin el peso de un tomo de memorias extenso. La elección es sencilla porque los formatos disponibles se limitan a esa tapa blanda, sin alternativa en pantalla para leer en el móvil.",
+      "texto": "Crónica de una Niñez: Caminos cruzados entre heridas abiertas, de Kaparryn Ro, corresponde al ISBN 9798313021973 en tapa blanda. Independently Published lo fechó el 2025-07-22 con 76 páginas en castellano, dentro de biografías y memorias. No existe alternativa en tapa dura, Kindle o audiolibro para esta crónica breve.",
       "evidencias": [
         "titulo",
         "autores",
+        "isbn13",
         "formatos_disponibles",
         "editorial",
         "fecha_publicacion",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Consentido de Dios: Una historia de vida, fe y caminos inesperados también anuncia una historia de vida, pero añade la fe como eje. Crónica de una Niñez: Caminos cruzados entre heridas abiertas pone el centro en la niñez y las heridas abiertas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798982642424"
       ]
     }
   ],

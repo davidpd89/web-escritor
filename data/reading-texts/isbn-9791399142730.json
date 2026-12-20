@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791399142730",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de derecho, profesionales de la administración pública y lectores interesados en la organización constitucional del gobierno local. La especialización temática y sus 876 páginas responden mejor a necesidades de estudio y consulta que a una primera aproximación divulgativa a las instituciones públicas.",
+      "texto": "El volumen I de Autonomía local, democracia y organización territorial. Volumen I: El gobierno local en el sistema constitucional: 51 (Serie Claves del Gobierno Local) responde al estudio jurídico del gobierno local dentro del sistema constitucional. Tomàs Font i Llovet, Alfredo Galán Galán y Marc Vilalta Reixach articulan esta obra extensa para consulta especializada en Derecho.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 876 páginas en tapa blanda, este volumen tiene una extensión más adecuada para la consulta en un escritorio que para la lectura durante desplazamientos. El soporte físico permite señalar pasajes sobre autonomía local y organización territorial para recuperarlos durante el estudio o el trabajo profesional.",
+      "texto": "Con 876 páginas, la edición en tapa blanda de Fundación Democracia y Gobierno Local concentra todo el volumen en un único formato impreso disponible. Su fecha de publicación es 2026-11-25 y se edita en castellano.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho Constitucional Español (II): Participación política, organización constitucional y territorial del estado coincide con Autonomía local, democracia y organización territorial. Volumen I: El gobierno local en el sistema constitucional: 51 (Serie Claves del Gobierno Local) en el tratamiento de la arquitectura territorial. Frente a ese enfoque panorámico, este título acota el análisis al gobierno local y su encaje constitucional.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788479917012"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa7c4da5d788c60e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "60e15093f8600368",
+  "origen": "gemini-web"
 }

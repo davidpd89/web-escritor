@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Relatos breves ligados a salud contados por alergólogos y enfermeras que dan voz a pacientes. No encaja si espera un tratado clínico extenso, porque Tengo Alergia: Alergólogos y enfermeras dan su voz a los pacientes (Historias con vida) de Gabriel Gastaminza Lasarte reúne historias en 148 páginas.",
+      "texto": "Las experiencias de pacientes con alergia, presentadas a través de alergólogos y enfermeras, son el centro de Tengo Alergia: Alergólogos y enfermeras dan su voz a los pacientes (Historias con vida). Gabriel Gastaminza Lasarte propone una lectura para adultos interesados en relatos relacionados con la atención sanitaria y las enfermedades alérgicas.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en Tapa blanda, con 148 páginas firmadas por Gabriel Gastaminza Lasarte. Es un tamaño breve que se presta a lecturas por historias sueltas y a llevar en bolso.",
+      "texto": "Las 148 páginas de Tengo Alergia: Alergólogos y enfermeras dan su voz a los pacientes (Historias con vida) se publican en tapa blanda. Ediciones Universidad de Navarra, S.a. presenta esta edición en castellano, identificada con el ISBN 9788431341572.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología del microrrelato hispánico del siglo XXI en cuatro lenguas: 7 (Fractales) comparte con Tengo Alergia: Alergólogos y enfermeras dan su voz a los pacientes (Historias con vida) el interés por la narración breve. La antología de Xaquín Núñez Sabarís reúne microrrelatos en cuatro lenguas, mientras Gabriel Gastaminza Lasarte centra sus historias en pacientes con alergia y en la perspectiva del personal sanitario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788413204307"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "29688a5eaca7f277",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

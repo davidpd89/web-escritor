@@ -4,34 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a pequeños lectores que empiezan a interesarse por su propio crecimiento. Su orientación hacia el desarrollo personal infantil lo distingue de los cuentos que se eligen principalmente por sus aventuras o conflictos fantásticos.",
+      "texto": "Crecimiento y cambio centran Me encanta crecer (Álbumes ilustrados), un álbum infantil de 30 páginas firmado por Alexandra Garibal. La ficha lo vincula a infantil y autoayuda en castellano.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se presta a la lectura acompañada y a conversar sobre lo que significa hacerse mayor. El adulto puede aprovechar las ilustraciones para formular preguntas y relacionar el contenido con las experiencias cotidianas del niño.",
+      "texto": "Treinta páginas en libro de cartón permiten comentar el proceso de crecer con calma a lo largo de varias lecturas. Editorial Luis Vives (edelvives) edita el ejemplar en español con fecha del 15 de abril de 2026.",
       "evidencias": [
-        "titulo",
         "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura tiene 30 páginas de cartón, adecuadas para la manipulación infantil. Su encuadernación favorece las lecturas repetidas y permite que el pequeño participe pasando las páginas durante la lectura compartida.",
+      "texto": "Tapa dura es el único formato recogido para Me encanta crecer (Álbumes ilustrados), resuelto como libro de cartón de 30 páginas. Editorial Luis Vives publica esta edición en castellano el 2026-04-15.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de La granja de Fran (Álbumes ilustrados), de Townhouse Publishing, este título triplica la extensión hasta las 30 páginas y gira en torno a crecer. Comparten álbum ilustrado y sello de Editorial Luis Vives, pero difieren en duración y eje temático.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788414065891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f79a3b971ac19c69",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

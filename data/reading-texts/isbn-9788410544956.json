@@ -1,43 +1,47 @@
 {
   "id": "isbn-9788410544956",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personal de laboratorio y formación sanitaria interesado en cáncer hereditario. No encaja con quien busca novela o guía general de salud, porque es un texto de 51 páginas de Manuales y formación.",
+      "texto": "Genética clínica del cáncer hereditario reúne el trabajo de nueve autores, entre ellos Mireia García López, Carlos Jiménez González y Alicia Hita Ruiz. Publicado el 2026-09-15 en castellano, responde a quienes consultan manuales y formación centrados en ese campo clínico. Sus 51 páginas delimitan una síntesis breve frente a tratados extensos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, en edición Tapa blanda · Monsalvez2007 S.l., de 51 páginas. Es Genética clínica del cáncer hereditario, de Monsalvez2007. Al ser breve, la tapa blanda se maneja con una mano en el laboratorio, se puede anotar y guardar junto a otros manuales de la misma serie.",
+      "texto": "Tapa blanda es la única encuadernación registrada para Genética clínica del cáncer hereditario, a cargo de Monsalvez2007 S.l. Reúne 51 páginas en castellano bajo el ISBN 9788410544956, sin alternativa digital ni cubierta rígida.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "edicion",
         "numero_paginas",
-        "titulo",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se alinea con Autoinmunidad: Mecanismos, Fisiopatología y Autoanticuerpos en la práctica clínica y con Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico, que comparten autores como Mireia García López y Carlos Jiménez González. Este título se centra en genética del cáncer hereditario, los afines en autoinmunidad y neoplasias mieloproliferativas.",
+      "texto": "Disruptores endocrinos, de Moisés Ruiz Mendieta, María Ángeles Torregrosa Hernández, Alicia Hita Ruiz, Sara Requena López, Nuria Morales Madrid, Nico Agostino La Franca, Carlos Jiménez González, Luis Cánovas García, Isabel Nieto Chacón comparte equipo de firmas con Genética clínica del cáncer hereditario, pero se centra en exposición endocrina. Autoinmunidad: Mecanismos, Fisiopatología y Autoanticuerpos en la práctica clínica, de Alicia Hita Ruiz, aborda mecanismos inmunitarios frente al enfoque genético de este título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410545007",
-        "isbn-9788410544925"
+        "isbn-9788410544970",
+        "isbn-9788410545007"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba5c87ec48bb5724",
-  "origen": "meta-web"
+  "fuente_hash": "797404100ece4361",
+  "origen": "gemini-web"
 }

@@ -1,39 +1,43 @@
 {
   "id": "isbn-9791387761813",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que disfrutan resolviendo misterios por su cuenta y prefieren participar activamente en la lectura. Sus 25 casos de orientación cozy responden a un interés distinto del de quienes buscan una novela policiaca convencional para seguir una investigación sin intervenir en ella.",
+      "texto": "Dr. Gareth Moore y Laura Jayne Ayres proponen 25 casos en un libro interactivo de misterios cute & cozy. El título los anuncia como adorables, un tono que marca la resolución frente a crímenes más sombríos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 25 casos en 128 páginas y permite alternar la lectura con la resolución de los misterios. La edición física facilita volver a páginas anteriores durante cada investigación y distribuir el entretenimiento en sesiones independientes.",
+      "texto": "128 páginas en tapa blanda, en castellano y con fecha editorial de 2026-06-03, componen la edición de Lunwerg Editores. Los 25 casos de Dr. Gareth Moore y Laura Jayne Ayres solo están en ese formato, sin Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "80 crímenes imposibles de resolver (FUERA DE ESCENA) comparte con este libro la propuesta de resolver misterios mediante la participación del lector. Se diferencian en la cantidad y el enfoque de los casos: aquel plantea 80 crímenes, mientras que este reúne 25 misterios de orientación cozy.",
+      "texto": "El club del Misterio 2 - La coartada perfecta: Más de 70 acertijos y un caso por resolver (Inspiración) concentra más de 70 acertijos en un caso. Misterios cute & cozy reparte la resolución entre 25 casos.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388015816"
+        "isbn-9786073861854",
+        "isbn-9788403526426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "346d2fcc0fa41518",
-  "origen": "chatgpt-web"
+  "fuente_hash": "28dd1b5b7e7a5b42",
+  "origen": "meta-web"
 }

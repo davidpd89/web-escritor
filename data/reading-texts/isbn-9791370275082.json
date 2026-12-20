@@ -1,19 +1,21 @@
 {
   "id": "isbn-9791370275082",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a trabajadores y estudiantes que necesitan aprender a utilizar barredoras industriales en entornos profesionales. Su contenido se centra en maquinaria especializada y prevención laboral, por lo que responde a necesidades distintas de las de una guía de limpieza doméstica.",
+      "texto": "Manejar barredoras industriales es la tarea que ordena este manual SSC_A_3116_02 de Elsa Rubio Duce. Sirve a quien debe clasificar barredoras, preparar la zona, conectar el equipo y aplicar criterios de ergonomía y salud laboral.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 74 páginas en tapa blanda permiten utilizar el manual como material de consulta durante la formación profesional. El ejemplar físico facilita anotar procedimientos de mantenimiento y señalar las comprobaciones necesarias antes de utilizar la maquinaria.",
+      "texto": "IC Editorial publica estas 74 páginas únicamente en tapa blanda. El volumen recoge la Unidad 1, de selección y puesta a punto, y la Unidad 2, de mantenimiento, seguridad y ergonomía.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
@@ -21,12 +23,11 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y temática profesional con SSC_A_3116_01. Identificación de los procedimientos de limpieza industrial y tratamiento de suelos. SSC_C_003_3B, de Elsa Rubio Duce. Mientras aquel aborda la identificación de procedimientos y tratamientos, este manual se concentra en el funcionamiento, mantenimiento y manejo seguro de las barredoras industriales.",
+      "texto": "SSC_A_3116_01. Identificación de los procedimientos de limpieza industrial y tratamiento de suelos. SSC_C_003_3B trata la identificación previa de procedimientos y suelos. Este SSC_A_3116_02 pasa a la operación concreta de barrido con maquinaria industrial, sus conexiones y su mantenimiento.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370274801"
@@ -35,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a99e6df41619934",
-  "origen": "chatgpt-web"
+  "fuente_hash": "021a3626d272a9c2",
+  "origen": "meta-web"
 }

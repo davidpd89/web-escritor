@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El misterio contado mediante una novela gráfica es el principal atractivo temático de La séptima función del lenguaje (Novela gráfica). Sus 168 páginas ofrecen una narración visual para lectores interesados en ese género, mientras que quienes busquen un ensayo sobre el lenguaje o una biografía documental encontrarán una propuesta editorial distinta. La obra reúne a Laurent Binet, Xavier Bétancourt, Olivier Perret y Paul Bona.",
+      "texto": "Laurent Binet, Xavier Bétancourt, Olivier Perret y Paul Bona firman La séptima función del lenguaje como novela gráfica. El lenguaje es el centro que anuncia el título para quien lee misterio en viñetas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
         "autores",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La séptima función del lenguaje (Novela gráfica) tiene 168 páginas y se presenta en tapa dura. Esta encuadernación resulta práctica para conservar una novela gráfica en una biblioteca personal y para regalar un ejemplar físico. Planeta Cómic publica esta edición en castellano, por lo que la elección se centra en el libro impreso y su presentación.",
+      "texto": "La séptima función del lenguaje (Novela gráfica), firmada por Laurent Binet, Xavier Bétancourt, Olivier Perret y Paul Bona, sale en Planeta Cómic solo en tapa dura. Son 168 páginas en castellano, publicadas el 2026-02-25, sin tapa blanda ni Kindle para esta novela gráfica de misterio.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
+        "autores",
         "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "From Hell (nueva edición) (Biblioteca Alan Moore), de Alan Moore y Eddie Campbell, es novela gráfica de otro equipo frente a los cuatro autores de La séptima función del lenguaje. Catorce De Julio (COMICS Y NOVELAS GRAFICAS), de Bastien Vives, pone una fecha en el título en lugar del lenguaje.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411611398",
+        "isbn-9788418320057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2158601354f0ef60",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

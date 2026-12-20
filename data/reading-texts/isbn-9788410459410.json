@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788410459410",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia de la música metal y su dimensión cultural. Sus 480 páginas plantean una lectura extensa, más próxima a la divulgación musical que a una introducción breve al género.",
+      "texto": "El Metal y su historia ocupan El poder del Metal. Una historia muy Heavy (Música), de Miguel de Lys. Quien busca un recorrido histórico por ese género musical se encuentra con 480 páginas en castellano, dentro de la colección Música.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 480 páginas dedicadas a la historia del metal. Su encuadernación permite alternar la lectura continuada con sesiones de consulta y marcar pasajes de interés para recuperarlos posteriormente.",
+      "texto": "Redbook publica El poder del Metal. Una historia muy Heavy (Música) solo en tapa blanda. Son 480 páginas para esta historia del Metal firmada por Miguel de Lys, sin Kindle registrado.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia del Jazz - 30 Aniversario Edición Rústica (Música), de Frank Tirro, hace un recorrido histórico comparable, pero sobre el Jazz. John Williams (Música), de Conrado Xalabarder, se centra en una sola figura, frente al género completo que anuncia El poder del Metal. Una historia muy Heavy (Música).",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410459298",
+        "isbn-9788410459366"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f44f2c1d59ab7ce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e87300d1441d73bd",
+  "origen": "meta-web"
 }

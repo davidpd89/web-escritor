@@ -4,33 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Volverás a Región (Hispánica), de Juan Benet, se orienta a lectores adultos de clásicos y narrativa contemporánea. Con 336 páginas, ofrece una extensión intermedia dentro de la narrativa en papel; no responde a la búsqueda de literatura infantil ni de un libro especialmente corto.",
+      "texto": "Volverás a Región (Hispánica) se dirige a lectores de ficción literaria que buscan una narración experimental sobre las consecuencias de la guerra civil y la posguerra. Juan Benet sitúa la historia en Región, un territorio imaginario donde la derrota, la pérdida y la ruina condicionan el relato.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Región funciona como un espacio ficticio marcado por las consecuencias de la guerra, más que como un escenario histórico convencional. En Volverás a Región (Hispánica), Juan Benet rompe con las formas narrativas de su época para explorar la descomposición de ese territorio y las pérdidas asociadas a su pasado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alfaguara recupera Volverás a Región (Hispánica) con motivo del centenario del nacimiento de Juan Benet. Esta edición incorpora un prólogo de Eduardo Mendoza, dos textos de los herederos del autor, reseñas históricas de Rafael Conte y Pere Gimferrer y un mapa de Región dibujado por el propio Benet.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Volverás a Región (Hispánica) puede elegirse en tapa blanda o Kindle. La edición física de Alfaguara tiene 336 páginas y permite conservar el volumen en papel; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro.",
+      "texto": "Volverás a Región (Hispánica) se ofrece en tapa blanda y Kindle. La versión impresa de Alfaguara tiene 336 páginas en castellano y está fechada el 18 de febrero de 2027; Kindle es la alternativa digital para acceder a esta novela de Juan Benet.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Camino de Región (Hispánica) es la referencia más cercana a Volverás a Región (Hispánica), ya que ambos pertenecen a Juan Benet. Comparten la vinculación con los clásicos y la narrativa contemporánea, pero son títulos distintos. La comparación permite seguir leyendo al mismo autor sin cambiar de ámbito literario.",
+      "texto": "Camino de Región (Hispánica) permite seguir la formación literaria de Juan Benet a través de novelas juveniles recuperadas, mientras que Volverás a Región (Hispánica) presenta el territorio imaginario de Región como escenario de una narración sobre la derrota. La relación entre ambas obras pasa por El guarda, identificado como antecedente de Volverás a Región.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387975616"
@@ -39,6 +59,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5c9f6d35eb5a339",
-  "origen": "chatgpt-web"
+  "fuente_hash": "12e6b3a4bf36964f",
+  "origen": "copilot-web"
 }

@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "384 páginas de romance de Isabel Arias en Amigos, nada más (Autores Españoles e Iberoamericanos) apuntan a lectoras y lectores adultos de novela sentimental extensa. La edición en castellano de Editorial Planeta también se vincula a narrativa contemporánea, no a misterio ni a ensayo. Quien prefiera relatos breves o una historia infantil encontrará otra extensión y otro centro temático.",
+      "texto": "Amigos, nada más sitúa a Isabel Arias en Autores Españoles e Iberoamericanos dentro del romance. El título plantea el límite de la amistad y las 384 páginas marcan una novela extensa para ese conflicto.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "autores",
         "titulo",
-        "sinopsis_editorial",
-        "editorial"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta ofrece Amigos, nada más (Autores Españoles e Iberoamericanos) en tapa dura y Kindle. La tapa dura aguanta mejor el regalo; Kindle evita cargar con 384 páginas.",
+      "texto": "Isabel Arias publica Amigos, nada más (Autores Españoles e Iberoamericanos) en tapa dura y en Kindle con Editorial Planeta. El volumen impreso suma 384 páginas; el Kindle ofrece la misma novela de romance en digital.",
       "evidencias": [
-        "editorial",
+        "autores",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nuestro último verano en la isla (Autores Españoles e Iberoamericanos), de Abril Camino, comparte colección con Amigos, nada más. Isabel Arias se diferencia porque su título formula la relación como amistad y nada más.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408282341"
       ]
     }
   ],

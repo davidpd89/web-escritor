@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren una novela corta, de 136 páginas. Quien busque una saga extensa o fantasía encontrará aquí otra escala y otro tono.",
+      "texto": "París era mentira, de Pablo Calero García, es narrativa contemporánea breve, de 136 páginas. Quien busca una novela corta con París en el título y la mentira como anuncio central encaja con esa extensión.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "París era mentira, de Pablo Calero García, tiene 136 páginas en tapa blanda en la edición de Platero Editorial. Ese tamaño hace manejable una novela breve de narrativa contemporánea para leer fuera de casa, meterla en la mochila y terminarla en pocas sesiones sin cargar un volumen grueso. Es el único formato disponible, por lo que no cabe llevarla solo en el móvil como Kindle.",
+      "texto": "Platero Editorial lo publica en tapa blanda con 136 páginas. No consta Kindle ni audiolibro, solo ese impreso en castellano.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "categorias",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mentira que nos separa (Verdades y mentiras), de Laura Grey, comparte la mentira en el título, pero París era mentira sitúa esa mentira en París. El libro de los sueños perdidos (Narrativa), de Marcos García de Blas, anuncia sueños perdidos, un eje distinto del enunciado por Pablo Calero García.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388122323",
+        "isbn-9788409960910"
       ]
     }
   ],

@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica interesados en la conspiración golpista que dio origen a la guerra civil española. Con 482 páginas de Fermin Javier Goñi Miguel, no es la opción de quien busque una lectura corta o alejada del siglo XX.",
+      "texto": "Fermin Javier Goñi Miguel centra El hombre de la Leica en la conspiración golpista que dio origen a la guerra civil española. Quien busca novela histórica sobre ese origen concreto tiene aquí 482 páginas en Popular.",
       "evidencias": [
-        "categorias",
+        "autores",
         "titulo",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de FCE de España está únicamente en tapa blanda, con 482 páginas de novela histórica sobre la conspiración previa a la guerra civil española. Para una lectura larga, la tapa blanda reduce peso y facilita llevarlo en una bolsa, pero el grosor aconseja leerlo en sesiones con el libro apoyado; quien busque Kindle para consultar nombres o leer en el móvil no lo tiene entre los formatos disponibles.",
+      "texto": "FCE de España publica El hombre de la Leica: La conspiración golpista que dio origen a la guerra civil española (Popular) en tapa blanda. El volumen suma 482 páginas en castellano, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Línea de fuego (edición 90º aniversario Guerra Civil) (Hispánica), de Arturo Pérez-Reverte, también remite a la Guerra Civil, pero como edición aniversario. Velódromo de Invierno (Popular), de Juana Salabert Gonzalez, comparte colección Popular y cambia de autora y de escenario titular.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387846916",
+        "isbn-9788437508450"
       ]
     }
   ],

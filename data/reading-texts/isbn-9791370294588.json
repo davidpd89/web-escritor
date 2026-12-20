@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las biografías que incorporan recursos propios de la novela y en historias vinculadas a Aquitania y Jaén. Se ajusta menos a quienes buscan una biografía estrictamente documental o prefieren la ficción desvinculada del género biográfico.",
+      "texto": "El Noveno Maginés: De Aquitania a Jaén: 1 (Biografía Novelada), de Lola Ozáez Gutiérrez, plantea una narración biográfica cuyo recorrido anunciado va de Aquitania a Jaén. La denominación Biografía Novelada indica un tratamiento narrativo de la materia biográfica. El título lo identifica con el número 1.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda resulta práctica para llevar el libro durante desplazamientos y leer fuera de casa. Sus 196 páginas permiten manejar un volumen de extensión moderada sin recurrir a una edición digital.",
+      "texto": "El Noveno Maginés: De Aquitania a Jaén: 1 (Biografía Novelada) tiene 196 páginas y se publica en tapa blanda. Letrame firma esta edición en castellano de la obra de Lola Ozáez Gutiérrez. El ejemplar lleva el ISBN 9791370294588.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo la sombra del Vesubio: Vida de Plinio: 120 (Biblioteca de Ensayo / Serie mayor), de Daisy Dunn, comparte con El Noveno Maginés: De Aquitania a Jaén: 1 (Biografía Novelada) el interés por reconstruir una trayectoria personal. La diferencia está en el planteamiento anunciado: Lola Ozáez Gutiérrez identifica su obra como biografía novelada y señala un recorrido de Aquitania a Jaén, mientras que Daisy Dunn presenta una vida de Plinio vinculada al Vesubio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418708459"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cba92fb961e214db",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

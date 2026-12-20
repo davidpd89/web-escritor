@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Notos (Edición en español): 7 (Rosa de los Vientos (Edición en Español)), de Germaine de Saint-Preux, encaja con quien busca relatos dentro de aventuras y fantasía. Quien busque una novela histórica extensa no lo encontrará aquí, porque consta de 130 páginas.",
+      "texto": "Notos: 7 (Rosa de los Vientos), de Germaine de Saint-Preux, combina aventuras, fantasía y narrativa contemporánea en 130 páginas. El título lo identifica como el n.º 7 de Rosa de los Vientos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda, con 130 páginas en la edición de Germaine de Saint-preux. Con 130 páginas, la blanda resulta manejable para una lectura en una sentada.",
+      "texto": "Notos: 7 (Rosa de los Vientos) consta en tapa blanda de Germaine de Saint-preux, con ISBN 9798233416880 y fecha 2026-07-22. Germaine de Saint-Preux firma las 130 páginas en castellano, y no figuran Kindle ni audiolibro entre los formatos.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "isbn13",
+        "fecha_publicacion",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), de María Rubio, comparte la estructura de relatos cortos pero cambia el registro hacia el humor infantil. Con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, coincide en el formato de relatos y se diferencia por temática y autoría.",
+      "texto": "Todos los cuentos, de Gabriel García Márquez, y Notos: 7 (Rosa de los Vientos) comparten el terreno del relato breve. Notos: 7 (Rosa de los Vientos) se diferencia por su inserción numerada en Rosa de los Vientos y por la mezcla de aventuras y fantasía.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427256774",
-        "isbn-9788409929177"
+        "isbn-9788439748540"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a6ae7afab6bec18",
+  "fuente_hash": "e686584bcecb945c",
   "origen": "meta-web"
 }

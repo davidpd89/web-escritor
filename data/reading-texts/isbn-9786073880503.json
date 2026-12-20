@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Regalo del mar / Gift from the Sea se dirige a lectores adultos interesados en el ensayo y en obras de no ficción de extensión breve. Sus 120 páginas permiten abordar el texto sin dedicarle el tiempo que exige un ensayo extenso. No responde a la búsqueda de una novela con personajes y una trama de ficción.",
+      "texto": "Regalo del mar / Gift from the Sea pertenece al ensayo y está firmado por Anne Morrow Lindbergh. Su extensión de 120 páginas lo sitúa entre las obras breves de este género, con una edición en castellano publicada por Penguin Random House Grupo Editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Regalo del mar / Gift from the Sea está disponible en tapa blanda, con 120 páginas en castellano. Es una edición física de extensión reducida que puede transportarse y consultarse sin depender de un dispositivo electrónico. La publica Penguin Random House Grupo Editorial.",
+      "texto": "El formato de Regalo del mar / Gift from the Sea es tapa blanda, con 120 páginas. Esta publicación de Penguin Random House Grupo Editorial se presenta en castellano y corresponde a la edición identificada con el ISBN 9786073880503.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "editorial"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "I want to believe. Mis encuentros con Billy Meier / I Want to Believe. My Encounters with Billy Meier comparte con Regalo del mar / Gift from the Sea la presentación de un título bilingüe dentro de la no ficción. Julio Rojas anuncia una obra centrada en sus encuentros con Billy Meier, mientras que Anne Morrow Lindbergh firma un ensayo cuyo título remite al mar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073882538"
       ]
     }
   ],

@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de las aventuras con humor en cómic y quieren un pack de Natacha para leer seguido. No encaja con quien busque una novela de aventuras en prosa ni una historia de humor sin viñetas.",
+      "texto": "Pack - natacha reúne cómic de aventuras y humor firmado por Walthéry, Mittéï, Étienne Borgers, Seron y Jidéhem. Las 300 páginas en formato pack apuntan a quien sigue a natacha y quiere varias entregas reunidas, no un álbum suelto breve.",
       "evidencias": [
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 300 páginas de Pack - natacha aguantan la relectura y el uso compartido mejor que una edición blanda, porque el pack reúne mucho material en un solo volumen. La edición de Plan B Publicaciones, en castellano, se guarda con facilidad en la estantería y funciona como regalo completo. Es la presentación recogida para esta edición, sin otra alternativa entre los formatos disponibles.",
+      "texto": "Plan B Publicaciones edita Pack - natacha en tapa dura, con 300 páginas. No consta tapa blanda ni edición digital.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "sinopsis_editorial"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casacas azules 2011 - 2013, de Raoul Cauvin, Willy Lambil, recopila cómic acotado por los años 2011 - 2013. Pack - natacha, firmado por Walthéry, Mittéï, Étienne Borgers, Seron y Jidéhem, se presenta como pack de 300 páginas sin fechas en el título y con humor entre sus etiquetas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419740694"
       ]
     }
   ],

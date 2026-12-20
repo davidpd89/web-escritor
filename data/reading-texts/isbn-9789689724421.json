@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Ingeniería Militar en la Historia de México, de José Pérez Naranjo, se centra en una materia histórica concreta: la ingeniería militar vinculada a México. Sus 150 páginas pueden interesar a lectores adultos que investigan historia militar o aspectos técnicos del pasado. Por su temática, encaja menos con quienes buscan una novela bélica o instrucciones prácticas de ingeniería.",
+      "texto": "La Ingeniería Militar en la Historia de México, de José Pérez Naranjo, se centra en el recorrido histórico de la ingeniería militar en México. Sus 150 páginas permiten seguir el tema en un volumen breve editado por Editorial Transdigital.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Ingeniería Militar en la Historia de México tiene 150 páginas y puede leerse en tapa blanda o Kindle. La edición impresa permite conservar un ejemplar físico y consultarlo junto a otros libros de historia; Kindle facilita llevarlo en un lector electrónico o en el móvil. Ambas opciones corresponden a una obra relativamente breve dentro de la lectura histórica.",
+      "texto": "Editorial Transdigital ofrece La Ingeniería Militar en la Historia de México en tapa blanda, con 150 páginas, y en formato Kindle. La edición impresa con ISBN 9789689724421 fija la paginación de referencia, mientras que Kindle aporta la alternativa digital del mismo título.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, La Ingeniería Militar en la Historia de México acota el foco a la ingeniería militar y no a una revisión de mitos históricos. Con A la sombra de Quetzalcóatl / In the Shadow of Quetzalcoatl: Zelia Nuttall and the Search For Mexico's Ancient Civilizations, de Merilee Grindle, comparte el marco mexicano, pero se aparta de la biografía intelectual sobre civilizaciones antiguas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073848442",
+        "isbn-9786073865951"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2a43a3a85e0dd49d",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

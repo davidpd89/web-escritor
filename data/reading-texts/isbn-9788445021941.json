@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la ciencia ficción que también disfrutan de los planteamientos de misterio y suspense. Con 384 páginas, encaja menos con quienes buscan relatos especulativos breves o historias de intriga exclusivamente realistas.",
+      "texto": "Nicholas Binge firma Disolución (Ciencia Ficción) en Minotauro, novela adulta donde la especulación se cruza con la intriga. Sus 384 páginas en castellano marcan una lectura extensa. La fecha editorial es el 22 de julio de 2026.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Minotauro publica esta obra de 384 páginas en tapa blanda y en castellano. La cubierta flexible facilita su transporte durante desplazamientos y permite afrontar una lectura de extensión media repartida en varias jornadas, sin la rigidez propia de una encuadernación en tapa dura.",
+      "texto": "Minotauro publica Disolución (Ciencia Ficción) en tapa blanda, con 384 páginas en castellano. Nicholas Binge firma esta edición del 22 de julio de 2026. Kindle y audiolibro no acompañan a la tapa blanda.",
       "evidencias": [
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles"
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Última Línea de Datos: una Novela de Misterio, Suspenso y Ciencia Ficción comparte con Disolución (Ciencia Ficción) el cruce entre intriga y especulación. Blackout Europa, de José María Palazón Molina, sitúa su título en Europa, mientras Nicholas Binge titula su novela con una disolución.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798232407117",
+        "isbn-9788409741489"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b12eb8eab15a555a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

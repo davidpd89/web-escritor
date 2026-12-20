@@ -1,28 +1,54 @@
 {
   "id": "isbn-9788408318880",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hamburgo De cerca 2, de Barbara Woolsey, encaja con quien prepara una escapada corta a Hamburgo y quiere moverse a pie con rutas y mapas. No encaja con quien busque una novela o una guía de un país entero.",
+      "texto": "Barbara Woolsey firma en Hamburgo De cerca 2: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet) una guía compacta para planificar una estancia corta. Sus 160 páginas en Geoplaneta concentran rutas a pie y mapas. Encaja con viajeros que preparan un itinerario urbano concreto en Hamburgo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas a pie, mapas y selecciones de lugares en Hamburgo estructuran esta guía publicada el 29 de abril de 2026. Barbara Woolsey prioriza la consulta rápida para escapadas dentro de Guías De cerca Lonely Planet. Geoplaneta edita el volumen en castellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 160 páginas caben en una mochila y se consultan durante las rutas a pie. La presencia de mapas hace que el ejemplar físico resulte práctico para orientarse en la calle.",
+      "texto": "Geoplaneta comercializa Hamburgo De cerca 2: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet) únicamente en Tapa blanda. La edición cuenta con 160 páginas en castellano e ISBN 9788408318880. No consta edición Kindle ni audiolibro en este catálogo.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bangkok de cerca 2: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet), de Barbara Woolsey, replica el formato de escapada breve pero cambia de continente y ciudad. Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), con participación de Barbara Woolsey, amplía la escala a todo el país.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408231509",
+        "isbn-9788408288367"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6d87ab8bb436fbf",
-  "origen": "meta-web"
+  "fuente_hash": "15f919bab61bad4a",
+  "origen": "gemini-web"
 }

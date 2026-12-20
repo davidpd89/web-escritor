@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en mejorar la vista de forma natural, como anuncia Dr. William Horacio Bates. Quien busque un tratado de oftalmología o ficción no encaja con ese planteamiento.",
+      "texto": "Dr. William Horacio Bates propone mejorar la vista de forma natural y dejar las gafas, como anuncia Tira tus gafas y usa tus ojos: La forma natural de mejorar la vista. (Salud natural). Es una lectura de salud natural, no una novela ni un tratado de óptica académica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tira tus gafas y usa tus ojos: La forma natural de mejorar la vista. (Salud natural), de Dr. William Horacio Bates, viene en tapa blanda de Ediciones Librería Argentina, con 212 páginas para consultar y volver a un apartado sin depender de una pantalla. El papel facilita dejar el libro abierto mientras se practica lo leído. No hay Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Tira tus gafas y usa tus ojos: La forma natural de mejorar la vista. (Salud natural), de Dr. William Horacio Bates, se publica en tapa blanda de Ediciones Librería Argentina (ela). La edición en castellano tiene 212 páginas, ISBN 9788499502670 y fecha 2025-10-15. No consta Kindle, audiolibro ni tapa dura dentro de Salud natural.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "formatos_disponibles",
+        "edicion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las Flores de Bach: Un nuevo método curativo.: Libérate a ti mismo, Los doce curadores y otros remedios: 25 (SALUD NATURAL) comparte la colección de salud natural. Tira tus gafas y usa tus ojos: La forma natural de mejorar la vista. (Salud natural) se centra en la vista, no en remedios florales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788499502595"
       ]
     }
   ],

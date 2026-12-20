@@ -4,41 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Textos recobrados 1956-1986 (Hispánica) se dirige a lectores adultos interesados en los escritos de Jorge Luis Borges y en recopilaciones que abarcan distintas etapas de un autor. Su clasificación editorial incluye historia, relatos y materiales biográficos, por lo que se aleja de una novela con una única trama.",
+      "texto": "Interesa a lectores atraídos por la etapa de madurez de Jorge Luis Borges, marcada por la pérdida de la visión, las conferencias y su paso por la Biblioteca Nacional argentina. Funciona mejor para quien busque el oficio de lector y las intervenciones públicas del autor entre 1956 y 1986.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Alfaguara edita Textos recobrados 1956-1986 (Hispánica) en 368 páginas con fecha del 28 de enero de 2027. Compila artículos, prólogos, epílogos, cartas, reseñas, entrevistas, encuestas y discursos dispersos en diarios, revistas, libros y folletos.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido cronológico cruza lecturas sobre Cervantes, Dante, Whitman, la literatura inglesa y la poesía gauchesca con la realidad política. El enfoque expone rectificaciones, cambios de juicio y persistencias de Jorge Luis Borges como lector.",
+      "evidencias": [
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Textos recobrados 1956-1986 (Hispánica) reúne 368 páginas en castellano, publicadas por Alfaguara. Es la opción física para conservar o consultar el volumen; Kindle permite leerlo en un dispositivo compatible sin transportar el ejemplar impreso.",
+      "texto": "Disponible en Tapa blanda de 368 páginas por Alfaguara y en Kindle, Textos recobrados 1956-1986 (Hispánica) reúne el mismo archivo de piezas breves en ambos soportes. La opción impresa fija la paginación de 368 páginas y Kindle añade la versión electrónica.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Textos recobrados 1956-1986 (Hispánica) puede compararse con Conferencias reunidas: 1960-1985 (Hispánica), también de Jorge Luis Borges. Ambos reúnen materiales del mismo autor, aunque el segundo se identifica específicamente como una colección de conferencias. Frente a Textos recobrados. 1931-1955 (Hispánica), la diferencia más clara está en los periodos señalados por sus títulos.",
+      "texto": "Frente a Textos recobrados: 1919-1929 (Hispánica), de Jorge Luis Borges, este volumen cambia el arranque ultraísta por el balance tardío y el reconocimiento internacional. Con Conferencias reunidas: 1960-1985 (Hispánica), de Jorge Luis Borges, comparte el tramo final, pero amplía el foco hacia cartas, prólogos y reseñas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387846640",
-        "isbn-9791388364044"
+        "isbn-9791388364020",
+        "isbn-9791387846640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "829993bc125096f9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6a7e142c4011cfe8",
+  "origen": "gemini-web"
 }

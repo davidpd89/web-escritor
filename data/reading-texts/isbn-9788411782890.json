@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788411782890",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Literatura y cine son los dos temas que identifican Agenda Literaria 2027: Literatura y cine, de Marta Salís. Por su condición de agenda temática, encaja con adultos que buscan un artículo de papelería relacionado con esas aficiones. No responde a quien busca una novela, un ensayo cinematográfico o una historia completa para leer de principio a fin.",
+      "texto": "Marta Salís firma Agenda Literaria 2027: Literatura y cine, una agenda de Alba Editorial para 2027. Su rasgo propio es unir el uso de agenda con literatura y cine, no con deporte ni con tareas del hogar. Quien quiere organizar 2027 con referencias literarias y cinematográficas tiene aquí esa combinación en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato de Agenda Literaria 2027: Literatura y cine, con 184 páginas y edición de Alba Editorial. La encuadernación rígida resulta práctica para una agenda que se consulta y manipula repetidamente durante el año indicado en el título. Es una opción física para llevar en el bolso o mantener sobre el escritorio.",
+      "texto": "Alba Editorial publica Agenda Literaria 2027: Literatura y cine, de Marta Salís, en tapa dura, con 184 páginas. Es el único formato disponible, en castellano. La fecha de publicación indicada es 2026-10-07, antes del año 2027 que nombra el título.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agenda para entrenar: Go to the gym, de Diana Soto, también es una agenda, pero orientada al entrenamiento. Marta Salís dedica la suya a 2027 y a la literatura y el cine. La diferencia práctica está en el contenido que acompaña a la agenda: gimnasio frente a literatura y cine.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786526625262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1f787e62a680caa",
-  "origen": "copilot-web"
+  "fuente_hash": "ef9d77fab35b65a6",
+  "origen": "meta-web"
 }

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arché: 175 (Ærea) encaja con lectores habituales de poesía en castellano que buscan ampliar sus lecturas con diferentes voces literarias. Sus 102 páginas permiten una lectura pausada, distinta de la experiencia que busca quien prefiere una trama novelesca.",
+      "texto": "Javier Gato publica Arché: 175 (Ærea), poemario de 102 páginas editado por RIL Editores. Ærea y la numeración 175 identifican su lugar editorial. El término Arché da el centro conceptual anunciado en el título.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Arché: 175 (Ærea) se presenta en tapa blanda, en una edición de RIL Editores de 102 páginas en castellano. Por su extensión y encuadernación, resulta manejable para llevar en el bolso o la mochila y leer durante los desplazamientos. El formato impreso también permite marcar poemas, subrayar versos y anotar interpretaciones personales durante la relectura, usos especialmente vinculados a la lectura de poesía.",
+      "texto": "RIL Editores publica Arché: 175 (Ærea) en tapa blanda de 102 páginas. Ese volumen de Javier Gato es el único formato disponible. No figura Kindle ni tapa dura.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde aún respira tu nombre, de Javier Imaz Fandos, formula su título como una frase sobre un nombre. Arché: 175 (Ærea) se reduce a Arché, y Bella,amarga,imperfecta, de Arantxa Fernández Álvarez, encadena tres calificativos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388234170",
+        "isbn-9791399219883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "46f1b163be7ae96b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Romance que quieren una novela larga en castellano; ¿Que usted quiere qué?, de Josep Monge, ofrece 682 páginas en tapa blanda dentro de narrativa contemporánea, romance. No encaja con quien busca manual, poesía o lectura infantil breve, por género y extensión.",
+      "texto": "Extensión de 682 páginas sitúa a ¿Que usted quiere qué? de Josep Monge en un recorrido largo de romance y narrativa contemporánea. Encaja con quien busca un desarrollo amplio antes que una novela breve.",
       "evidencias": [
-        "categorias",
+        "numero_paginas",
         "titulo",
         "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 682 páginas de ¿Que usted quiere qué? piden lectura en casa y marcapáginas, no bolsillo. Al ser el único formato disponible, no hay versión Kindle para llevarlo entero en el móvil ni audiolibro.",
+      "texto": "Tapa blanda define la única edición disponible de ¿Que usted quiere qué?, con 682 páginas publicadas por Editorial Letra Minúscula. El catálogo no registra versión en tapa dura ni en e-reader.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "formato_edicion"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de No siempre llueve en París, de Isabel Plantinet, este volumen no sitúa su reclamo en una ciudad europea concreta. Frente a Match Point: El amor es un juego que nadie quiere perder (Matchstories Romántica Contemporánea), de Katherine Reilly, se aleja del marco deportivo explícito del subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410908185",
+        "isbn-9788427055131"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0bee9739167c19ef",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

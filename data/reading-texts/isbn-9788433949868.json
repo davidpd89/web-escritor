@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en alternar textos narrativos con piezas de reflexión ensayística. La combinación de relatos y ensayos lo distingue de las obras destinadas a quienes prefieren seguir una única trama novelesca de principio a fin.",
+      "texto": "Hanif Kureishi reúne relatos y ensayos en ¿Qué ha pasado?: Relatos y ensayos (Argumentos). La mezcla de ambos géneros breves define la lectura, dentro de la colección Argumentos de Editorial Anagrama.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 216 páginas y permite alternar la lectura en casa con los desplazamientos. El soporte físico facilita marcar los distintos relatos y ensayos para volver a ellos en posteriores lecturas.",
+      "texto": "Biografías y memorias y ensayo conviven en la clasificación editorial de Hanif Kureishi, cuyo impreso suma 216 páginas. Editorial Anagrama lo coloca en Argumentos, en tapa blanda y en castellano, con ISBN 9788433949868. La fecha 2026-06-10 corresponde a esa única presentación, sin Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aquí me paro (Hispánica), de Javier Marías, figura entre los afines de ¿Qué ha pasado?: Relatos y ensayos (Argumentos). El de Hanif Kureishi anuncia relatos y ensayos en el subtítulo, mientras el de Javier Marías se identifica por la colección Hispánica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387975449"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f3a403e17202b524",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

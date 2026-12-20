@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gerda Raidt trata la basura como asunto infantil en 96 páginas, con título bilingüe en castellano e inglés. No sirve igual a quien busque un cuento de personajes o lectura para adultos.",
+      "texto": "Gerda Raidt plantea la basura como tema central en un libro infantil de 96 páginas. El enfoque es de divulgación, centrado en esa cosa molesta que anuncia el título, no en una historia con protagonista.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "96 páginas infantiles de Gerda Raidt sobre la basura resisten en tapa dura el paso de mano en mano en casa o en clase. El formato físico facilita mirar las páginas con una persona adulta al lado, comentar el asunto y volver a una ilustración o dato sin pasar por una pantalla.",
+      "texto": "Lóguez Ediciones publica Basura: Todo Sobre La Cosa Mós Molesta Del Mundo/ Everything About the Most Troubling Thing in the World en tapa dura. Son 96 páginas y no consta otra opción entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "autores",
         "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Cuánto Calor Es Un Grado Más: ¿Qué pasa con el cambio climático? (Lector Joven) comparte el acercamiento divulgativo a un problema ambiental. Aquí el eje es la basura de Gerda Raidt; allí, el cambio climático y el grado de calor del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412052183"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c7a908e7a0d7995",
+  "fuente_hash": "fc51901ee7f2daaf",
   "origen": "meta-web"
 }

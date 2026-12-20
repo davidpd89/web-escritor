@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los millones se dirige a lectores adultos que disfrutan del humor integrado en una obra narrativa. Encaja menos con quienes prefieren los libros de consejos prácticos o buscan textos humorísticos independientes para leer de manera salteada.",
+      "texto": "Los millones lleva la firma de Santiago Lorenzo y se presenta como narrativa contemporánea. Blackie Books lo edita en castellano con ese título centrado en una cantidad de dinero.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kindle facilita la lectura durante los desplazamientos sin necesidad de transportar el libro impreso. La alternativa en tapa blanda consta de 240 páginas y permite conservar un ejemplar físico, prestarlo o regalarlo.",
+      "texto": "Blackie Books publica 240 páginas en tapa blanda de Los millones. Kindle consta además como formato disponible.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los asquerosos es el título afín del mismo Santiago Lorenzo, también con artículo y sustantivo en plural. La diferencia visible está en el sustantivo elegido, asquerosos frente a millones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388154744"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5ef90163b2e34cc4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El olvido del fuego: 33, de Javier Moro, es una obra de poesía en castellano de 106 páginas. Su género y extensión responden a quien busca una lectura poética relativamente breve, que puede distribuirse en varias sesiones. No corresponde a quien espera una novela con una trama narrativa extensa ni a quien busca un ensayo sobre el fuego.",
+      "texto": "El olvido del fuego: 33, de Javier Moro, pertenece a la poesía. Su título relaciona el olvido con el fuego y lo identifica mediante el número 33, referencias que permiten situarlo entre las publicaciones poéticas de Editorial Ultramarina C&d.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 106 páginas y encuadernación en tapa blanda, El olvido del fuego: 33 ofrece un volumen físico de extensión contenida. La edición de Editorial Ultramarina C&d resulta manejable para llevarla en el bolso o consultar pasajes durante desplazamientos. Su cubierta flexible favorece el transporte frente a una presentación rígida.",
+      "texto": "El olvido del fuego: 33 reúne 106 páginas en formato de tapa blanda. Editorial Ultramarina C&d publicó este volumen de Javier Moro en castellano el 19 de febrero de 2026, con una extensión inferior a la de otros títulos poéticos de su catálogo.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "edicion"
+        "autores",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bazar de estados fallidos: 13 (México Ultramarino) comparte con El olvido del fuego: 33 la publicación bajo Editorial Ultramarina C&d y la identificación numérica. Karim Hauser introduce una referencia política mediante los estados fallidos, mientras que Javier Moro construye su título alrededor del olvido y el fuego.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399056761"
       ]
     }
   ],

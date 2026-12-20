@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escritoras e imaginación literaria del siglo XIX ocupan las 750 páginas de Sandra M. Gilbert y Susan Gubar. Quien estudie literatura tiene un ensayo extenso; quien busque lectura breve o ficción quedará fuera por extensión y género.",
+      "texto": "Sandra M. Gilbert y Susan Gubar estudian a las escritoras y la imaginación literaria del siglo XIX. Es una lectura de ensayo para quien busca ese periodo y esa mirada sobre autoras.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "750 páginas en Tapa blanda pesan en la decisión sobre La loca del desván: Las escritoras y la imaginación literaria del siglo XIX (Pétalos), de Sandra M. Gilbert y Susan Gubar. En papel se consulta por partes, con marcas y notas para volver a un capítulo concreto; para llevarlo a diario o leer en transporte, ese volumen único resulta incómodo y no consta edición digital que lo aligere.",
+      "texto": "Sandra M. Gilbert y Susan Gubar firman un volumen de 750 páginas en tapa blanda, en Pétalos, con fecha 2026-01-22. La editorial indicada es Ensayo y los formatos disponibles se limitan a tapa blanda.",
       "evidencias": [
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "autores"
+        "fecha_publicacion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Opiniones que no sostengo: Artículos 1913: 180 (Nuevo Ensayo) reúne artículos de Gilbert Keith Chesterton, mientras Sandra M. Gilbert y Susan Gubar firman un estudio sobre escritoras del siglo XIX. Comparten el ensayo, pero difieren en autoría y objeto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413392639"
       ]
     }
   ],

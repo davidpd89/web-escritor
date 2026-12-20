@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una aventura de misterio en la que desaparece la figura del Monumento a los Fueros y aparecen el león Pampilón junto a Siria y Saira Garay. No encaja con quien quiere thriller adulto, porque la editorial lo incluye en aventuras e infantil y el foco está en las Hijas de Iruña y en mujeres de distintas épocas.",
+      "texto": "La misteriosa dama de los Fueros plantea una investigación infantil por las calles de Pamplona. Pampilón, Siria y Saira Garay intentan averiguar por qué ha desaparecido la figura que coronaba el Monumento a los Fueros, con ayuda de las Hijas de Iruña. La historia combina un enigma urbano con el conocimiento de mujeres vinculadas al pasado de la ciudad.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial",
@@ -13,24 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 192 páginas en castellano de Ediciones Eunate y fecha de publicación 2026-11-18. Con ese volumen, se lleva en la mochila y permite releer pistas sobre el Monumento a los Fueros y el recorrido con el león Pampilón junto a Siria y Saira Garay. La editorial lo incluye en aventuras e infantil, pensado para lectura por capítulos cortos.",
+      "texto": "Las 192 páginas de La misteriosa dama de los Fueros se publican en tapa blanda. Ediciones Eunate edita la aventura de Idoia Saralegui San Sebastián en castellano, con fecha del 18 de noviembre de 2026. El volumen forma parte de las historias de Planeta Pamplona.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
         "idioma",
-        "categorias",
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los BuscaPistas 7 - El caso del trofeo desaparecido (Jóvenes lectores) comparte con La misteriosa dama de los Fueros una investigación desencadenada por la desaparición de un objeto. Teresa Blanch y José Ángel Labari sitúan el enigma alrededor de un trofeo, mientras Idoia Saralegui San Sebastián convierte la ausencia de una figura monumental en una búsqueda por Pamplona vinculada a su historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788490431603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6eda9cacf66f684b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

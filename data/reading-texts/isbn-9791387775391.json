@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una visión general de la Medicina China Tradicional orientada a vivir en salud. No encaja si espera una novela o una obra de ficción, porque Prof. Liu Zheng firma un título incluido en salud y bienestar.",
+      "texto": "Vivir en salud resume la propuesta de Prof. Liu Zheng para quien busca una visión general de la Medicina China Tradicional. Es una edición X aniversario, actualizada y ampliada, dentro de Salud y Bienestar.",
       "evidencias": [
         "titulo",
-        "autores",
-        "idioma",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Medicina China Tradicional. Edición X aniversario. Actualizada y ampliada: Vivir en salud (Salud y Bienestar) suma 352 páginas para subrayar y consultar en mesa. En Kindle ocupa menos y se lleva entero en el móvil para repasar fuera de casa.",
+      "texto": "352 páginas en tapa blanda de Oberon conviven con la opción Kindle en esta edición X aniversario, actualizada y ampliada. No consta audiolibro para Vivir en salud, de Prof. Liu Zheng. La decisión queda entre el impreso de Salud y Bienestar y la lectura digital.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de comer, nutrir y sanar con la Medicina China (Salud y Bienestar) comparte autor, Prof. Liu Zheng, y colección. La diferencia está en el alcance: aquel se centra en la dietoterapia y este presenta la Medicina China Tradicional en conjunto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387775421"
       ]
     }
   ],

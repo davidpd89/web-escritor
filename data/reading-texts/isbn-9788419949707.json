@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788419949707",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apunta a seguidores del dibujo de autor y del cómic europeo interesados en el trabajo a lápiz de Andrés Guinaldo; no encaja con quien busque una novela ilustrada con desarrollo narrativo extenso. Su planteamiento visual se centra en el oficio gráfico más que en una trama convencional.",
+      "texto": "El arte a lápiz de Andrés Guinaldo, dentro de Comics europeos, es el contenido que anuncia el título. Quien dibuja cómic o sigue la obra de Andrés Guinaldo tiene aquí su trabajo a lápiz reunido.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 96 páginas protegen mejor el trazo y facilitan hojear láminas sin forzar el lomo, lo que lo hace apto para colección y regalo. Por su formato físico, no es la opción más cómoda para leer en movilidad.",
+      "texto": "The pencil art OF Andrés Guinaldo (Comics europeos) se presenta en tapa dura con 96 páginas en Tengu Ediciones, desde el 23 de noviembre de 2026. Su ISBN 9788419949707 corresponde a esa encuadernación rígida en castellano, sin tapa blanda ni Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blade runner 2019 integral: 1 cuenta una historia en Los Ángeles del futuro con dibujo de Andrés Guinaldo entre sus autores. The pencil art OF Andrés Guinaldo (Comics europeos) reúne su arte a lápiz, no una narración.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467986167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9091d2cbc640d9a0",
-  "origen": "gemini-web"
+  "fuente_hash": "8d4f9312dcdc5078",
+  "origen": "meta-web"
 }

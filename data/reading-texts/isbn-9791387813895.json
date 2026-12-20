@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los testimonios personales sobre salud mental y trastornos alimentarios. Su perspectiva autobiográfica responde a intereses distintos de los de quien busca un manual clínico de diagnóstico y tratamiento.",
+      "texto": "Un diario sobre un trastorno alimentario es la base de Estoy aquí, de Maria Crivillé. El subtítulo Todo lo que le conté a mi diario sobre mi trastorno alimentario define un relato personal de 267 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 267 páginas en papel, marcar pasajes y volver a ellos durante la lectura. La edición Kindle facilita llevar el libro en el móvil o en un lector electrónico y ajustar el tamaño de letra.",
+      "texto": "Plataforma Editorial ofrece Estoy aquí en tapa blanda, con 267 páginas, y también en Kindle. Las dos opciones recogen el diario de Maria Crivillé sobre su trastorno alimentario.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tiempo de renacer: Hay vida tras la depresión | PLATAFORMA, de Aurora Bellés, comparte el relato personal tras una experiencia de salud mental, la depresión. Estoy aquí, de Maria Crivillé, se escribe como diario sobre un trastorno alimentario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388080562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2b442ba569ee4d9b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

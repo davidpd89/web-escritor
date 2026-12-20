@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia la historia de los judíos en España a partir de los apuntes de Pelegrín Casabó Y Pagés. No encaja con quien busque una novela sobre ese periodo, porque La España Judía: Apuntes Para La Verdadera Historia De Los Judíos En España... se presenta como apuntes para la historia.",
+      "texto": "La historia de los judíos en España es el tema de La España Judía: Apuntes Para La Verdadera Historia De Los Judíos En España..., de Pelegrín Casabó Y Pagés. Su planteamiento como apuntes históricos lo vincula con el estudio de la presencia judía en España y con el interés por las relaciones entre historia y religión.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de Legare Street Press, con 216 páginas. Ese formato se presta a la lectura por apuntes y a la consulta, y su extensión permite abordarla en pocas sesiones.",
+      "texto": "Legare Street Press publicó La España Judía: Apuntes Para La Verdadera Historia De Los Judíos En España... en tapa blanda, con 216 páginas en castellano. Esta edición de Pelegrín Casabó Y Pagés corresponde al ISBN 9781021229526.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La España Judía: Apuntes Para La Verdadera Historia De Los Judíos En España... comparte el interés por las relaciones entre religión e historia con De La Influencia Del Cristianismo En El Derecho Civil De Los Romanos..., de Troplong. Pelegrín Casabó Y Pagés centra su obra en los judíos en España, mientras que Troplong examina, según su título, la influencia del cristianismo en el derecho civil romano. La diferencia principal está en la comunidad religiosa y el ámbito histórico estudiados.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021251329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d3caf6ab0bf56f33",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

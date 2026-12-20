@@ -1,30 +1,48 @@
 {
   "id": "isbn-9791399277982",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan Religión y espiritualidad en castellano en un texto breve de Logos Ediciones. No encaja con quien quiere novela o ensayo laico, porque Heridos en su cuerpo se incluye en religión y espiritualidad y tiene 98 páginas.",
+      "texto": "Heridos en su cuerpo, de Annie González, pertenece al ámbito de la religión y la espiritualidad. Su título relaciona las heridas con el cuerpo y presenta esa cuestión como referencia central de una obra breve, de 98 páginas, publicada por Logos Ediciones.",
       "evidencias": [
-        "categorias",
-        "editorial",
-        "numero_paginas",
         "titulo",
-        "idioma"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 98 páginas, según los formatos disponibles. Esa extensión corta en tapa blanda facilita la lectura seguida y el transporte, sin otras ediciones en tapa dura o digital recogidas aquí.",
+      "texto": "Heridos en su cuerpo se publica en tapa blanda, con 98 páginas en castellano. Logos Ediciones presenta esta obra de Annie González, fechada el 15 de octubre de 2026 e identificada con el ISBN 9791399277982.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viaje espiritual de tu vida, de Juan E: Piccoli, comparte con Heridos en su cuerpo su pertenencia al ámbito de la espiritualidad. El primero utiliza la idea de un recorrido vital espiritual, mientras que Annie González concentra su título en las heridas corporales, con una obra clasificada dentro de religión y espiritualidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399277968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "654b345ecf38c279",
-  "origen": "meta-web"
+  "fuente_hash": "63832ac350a369d2",
+  "origen": "copilot-web"
 }

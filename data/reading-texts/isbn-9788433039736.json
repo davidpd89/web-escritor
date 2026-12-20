@@ -1,40 +1,46 @@
 {
   "id": "isbn-9788433039736",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en psicología y en la pregunta que plantea el título sobre cómo somos realmente. Con 352 páginas, no encaja con quien busque una guía breve o una novela.",
+      "texto": "A los cuatro vientos coloca Como somos realmente? (A los cuatro vientos): 126 en el puesto 126 de su serie, con Javier Urra Portillo desde la psicología. Las 352 páginas publicadas por Desclée de Brouwer en 2025 piden una lectura pausada de ensayo psicológico, no una consulta rápida.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Desclée de Brouwer, así que la decisión es si ese papel encaja con el uso previsto. Sus 352 páginas se subrayan y se transportan mejor que un volumen rígido del mismo grosor, pero la cubierta se marca antes si se consulta a diario. Para dejarlo en casa y volver a él con frecuencia, conviene guardarlo sin apretarlo entre libros más pesados.",
+      "texto": "9788433039736 marca la tapa blanda de Desclée de Brouwer para el número 126 de A los cuatro vientos. El volumen en castellano llega a 352 páginas y carece de versión Kindle o en audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "isbn13",
         "formatos_disponibles",
         "editorial",
+        "titulo",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Bobadas, de Javier Urra Portillo y Cristina González Reche, por compartir a Javier Urra Portillo y el terreno de la psicología cotidiana. Se diferencia en la autoría, aquí en solitario, y en la pregunta central del título.",
+      "texto": "Duelo e inteligencia artificial (A los cuatro vientos): 123, de José Carlos Bermejo Higuera, comparte colección A los cuatro vientos. Como somos realmente? (A los cuatro vientos): 126, de Javier Urra Portillo, desplaza el foco del duelo a cómo somos.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788426741622"
+        "isbn-9788433039545"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7401e97f2fba38d9",
+  "fuente_hash": "2ada41e211a26b09",
   "origen": "meta-web"
 }

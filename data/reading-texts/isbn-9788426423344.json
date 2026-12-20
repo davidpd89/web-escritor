@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la ciencia y el clima desde el ensayo y la divulgación. Sus 464 páginas reúnen varias voces, así que no encaja con quien busque un manual técnico o una novela.",
+      "texto": "El clima es el tema de El libro del clima (Ensayo), firmado por Greta Thunberg y Varios autores en Lumen. Sus 464 páginas y su clasificación en divulgación científica lo plantean como volumen colectivo y extenso sobre el clima, fechado el 2022-11-03.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "categorias",
-        "autores"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 464 páginas se prestan a leer por secciones y consultar capítulos concretos. Es la única opción disponible y conviene a quien avance poco a poco y vuelva sobre los temas.",
+      "texto": "464 páginas en tapa blanda forman la edición de Lumen de El libro del clima (Ensayo), de Greta Thunberg y Varios autores, fechada el 2022-11-03. Solo consta ese impreso en castellano, sin Kindle ni audiolibro para este volumen de divulgación científica.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuántica: 23, de Varios autores, comparte la autoría colectiva y el terreno científico. El libro del clima (Ensayo) se diferencia porque nombra a Greta Thunberg y se centra en el clima.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399089080"
       ]
     }
   ],

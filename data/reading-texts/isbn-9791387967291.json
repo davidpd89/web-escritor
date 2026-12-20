@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un ensayo sobre la machosfera con trabajo de campo encubierto, como propone Hombres de cristal; un viaje de incógnito al interior de la machosfera: 4003 (Ecos del presente) de James Bloodworth. No encaja con quien espere ficción o un manual técnico, pues la editorial lo incluye en ensayo.",
+      "texto": "James Bloodworth entra de incógnito en la machosfera en Hombres de cristal; un viaje de incógnito al interior de la machosfera: 4003 (Ecos del presente). Quien sigue el ensayo sobre política y actualidad tiene aquí esa inmersión como punto de partida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hombres de cristal; un viaje de incógnito al interior de la machosfera: 4003 (Ecos del presente) de James Bloodworth está en Tapa blanda, con 344 páginas de Ned Ediciones que facilitan el subrayado y la lectura prolongada. Ese soporte favorece la lectura en papel sin depender de batería.",
+      "texto": "344 páginas tiene Hombres de cristal; un viaje de incógnito al interior de la machosfera: 4003 (Ecos del presente), de James Bloodworth, en la edición en tapa blanda de Ned Ediciones. Salió el 2026-10-20 en castellano dentro de Ecos del presente y no consta en Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colonialismo digital: Por una crítica hacker-fanoniana, de Deivison Faustino y Walter Lippold, comparte la mirada crítica contemporánea, aunque su objeto es el colonialismo digital. Cuba no existe: Historia crítica de la Revolución (ENSAYO), de José Antonio García Simón, también se anuncia como ensayo crítico, pero centrado en Cuba.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399306408",
+        "isbn-9791399182019"
       ]
     }
   ],

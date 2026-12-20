@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791370402143",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales que analizan convenios para evitar la doble imposición en transporte marítimo y aéreo y necesitan un texto de 564 páginas de Carlos Cabrera Carretero. No encaja con quien busque una introducción breve o una novela, porque requiere manejo previo de normativa tributaria internacional y lectura técnica sostenida.",
+      "texto": "La aplicación de los convenios para evitar la doble imposición internacional a las actividades marítimas y aéreas es la especialidad jurídica que desarrolla Carlos Cabrera Carretero. El estudio pertenece a Temática Tirant Tributario y se centra en la fiscalidad internacional de esos dos sectores, con los convenios como instrumento jurídico principal.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 564 páginas permiten consulta con marcadores y subrayado; en Kindle, ese mismo texto de Editorial Tirant Lo Blanch se lleva entero en el móvil para búsquedas rápidas.",
+      "texto": "Las 564 páginas de la edición de Editorial Tirant Lo Blanch se presentan en tapa blanda, mientras que Kindle figura como alternativa digital. Ambas opciones corresponden al estudio de Carlos Cabrera Carretero publicado dentro de Temática Tirant Tributario, dedicado a la doble imposición internacional en los ámbitos marítimo y aéreo.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Valuación de Empresas e Intangibles. Aspectos fiscales y financieros (Derecho tributario y fiscal -México-) comparte con la obra de Carlos Cabrera Carretero el estudio especializado de cuestiones tributarias. Ismael Bustamante Sámano relaciona la valoración empresarial y de intangibles con sus aspectos fiscales y financieros, mientras que Carlos Cabrera Carretero examina los convenios internacionales para evitar la doble imposición en las actividades marítimas y aéreas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370596477"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f821fb317d45da0",
-  "origen": "meta-web"
+  "fuente_hash": "e2272f1888e1fc5a",
+  "origen": "copilot-web"
 }

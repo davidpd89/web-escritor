@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Víbora en el puño (SIN COLECCION), de Hervé Bazin, se dirige a lectores adultos interesados en la narrativa literaria. Sus 256 páginas permiten abordar una obra de extensión moderada, pero su clasificación como narrativa contemporánea la aleja de las guías prácticas y los libros de divulgación. Tampoco se presenta como una lectura infantil.",
+      "texto": "Víbora en el puño (SIN COLECCION), de Hervé Bazin, pertenece a la narrativa contemporánea. La imagen de una víbora sostenida en el puño da al título una referencia concreta de amenaza y confrontación, aunque la clasificación editorial se limita a situar la obra dentro de la ficción contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la opción de lectura para Víbora en el puño (SIN COLECCION), con 256 páginas en castellano. La edición de Editorial Contraseña permite conservar el volumen en papel y consultarlo sin depender de un dispositivo electrónico. Por su extensión, resulta más manejable que una novela de gran formato y varios centenares de páginas adicionales.",
+      "texto": "Editorial Contraseña publica Víbora en el puño (SIN COLECCION) en tapa blanda, con 256 páginas en castellano. La edición de Hervé Bazin tiene fecha de publicación 2022-11-10. El volumen aparece identificado como SIN COLECCION dentro de esta presentación editorial.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "edicion"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bestias (SIN COLECCION), de Joyce Carol Oates, permite comparar Víbora en el puño (SIN COLECCION) con otra obra cuyo título recurre a una imagen animal de carácter amenazante. Joyce Carol Oates utiliza el término colectivo Bestias, mientras que Hervé Bazin concentra la imagen en una víbora y un puño. Ambas aparecen identificadas como SIN COLECCION.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412421538"
       ]
     }
   ],

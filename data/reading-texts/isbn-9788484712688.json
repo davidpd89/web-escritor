@@ -1,31 +1,32 @@
 {
   "id": "isbn-9788484712688",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector interesado en Arte y diseño que busca el volumen Ximo Michavila. Centenario (1926-2026) de Juan Manuel Bonet Planes sobre el centenario del artista. No encaja con quien busque novela o manual práctico.",
+      "texto": "Ximo Michavila. Centenario (1926-2026) gira en torno a la efeméride del centenario (1926-2026) bajo la firma de Juan Manuel Bonet Planes. Cuenta con 284 páginas editadas por Fundación Bancaja en castellano desde el 2026-11-16.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ximo Michavila. Centenario (1926-2026) solo está en Tapa blanda, con 284 páginas en castellano editadas por Fundación Bancaja. El formato impreso sostiene la lectura de texto y láminas propia de un catálogo de Arte y diseño.",
+      "texto": "El catálogo recoge Ximo Michavila. Centenario (1926-2026) en tapa blanda, a cargo de Fundación Bancaja, con un total de 284 páginas. No figuran otras encuadernaciones ni soportes electrónicos en formatos disponibles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "titulo",
         "editorial",
-        "categorias"
+        "numero_paginas"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1749307f3eef2d0",
-  "origen": "meta-web"
+  "fuente_hash": "589b151d0d2d3409",
+  "origen": "gemini-web"
 }

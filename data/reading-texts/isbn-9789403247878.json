@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con los más pequeños que quieren acompañar a bomberos en rescates y jugar a encender y apagar luces soplando. No encaja si busca lectura con muchas páginas, porque consta de 12 páginas y está pensado para leer antes de ir a dormir.",
+      "texto": "Con 12 páginas, La magia de las luces - un dia con los bomberos propone a los más pequeños una escena vinculada a la rutina de acostarse. BALLON plantea rescates de bomberos pensados para acompañar el momento previo a dormir.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 12 páginas de La magia de las luces - un dia con los bomberos aguantan la manipulación y el juego de luces en cada escena. Al estar solo en ese formato, sirve para ritual nocturno y para dejar en la mesilla sin que se doble.",
+      "texto": "Ballon edita este título en tapa dura de 12 páginas, con escenas pensadas para soplar suavemente y encender o apagar luces. No dispone de tapa blanda, Kindle ni audiolibro en el catálogo.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La magia de las luces - un dia con los bomberos comparte mecánica interactiva de luces y rutina nocturna con La magia de las luces - el baile de las princesas, de BALLON, pero sustituye la búsqueda de la corona por el parque de bomberos. En Manualidades con tijeras-los animales (El libro de manualidades para los más pequeños), de BALLON, desaparece la secuencia de luces para centrarse en el corte.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789403247854",
+        "isbn-9789403236322"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1b4dcc0a53158edb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

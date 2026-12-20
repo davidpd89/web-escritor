@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ensayo interesados en el cuerpo, tema que nombra El cuerpo perfecto / The Perfect Body, de Ana Lilia Pérez. No encaja con quien busque una novela o un libro de cocina práctica, aunque la editorial lo incluye también en autoayuda y cocina.",
+      "texto": "El cuerpo perfecto / The Perfect Body, de Ana Lilia Pérez, se presenta como ensayo y también se incluye en autoayuda y cocina. Esa triple ubicación ayuda a situarlo: no es solo un texto sobre el cuerpo, sino una lectura de 320 páginas entre ensayo, autoayuda y cocina.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Penguin Random House Grupo Editorial lo ofrece en Tapa blanda, en castellano y con 320 páginas, por lo que El cuerpo perfecto / The Perfect Body, de Ana Lilia Pérez, se lee como un ensayo de extensión media. En papel permite anotar al margen y localizar después los pasajes marcados sobre el cuerpo, la autoayuda o la cocina que menciona la clasificación editorial. Para transportarlo a diario pesa más que un libro breve, así que encaja mejor en lectura en casa o en sesiones largas fuera.",
+      "texto": "Penguin Random House Grupo Editorial edita El cuerpo perfecto / The Perfect Body en castellano y en tapa blanda, con 320 páginas. Entre los formatos disponibles figura únicamente la tapa blanda, así que la decisión no pasa por Kindle ni audiolibro.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo mentir en internet / How to Lie on the Internet, de Adrián Chávez, comparte el título bilingüe y el tono de ensayo sobre un fenómeno cotidiano. Aquí el centro es el cuerpo; en el título de Adrián Chávez, internet.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073865210"
       ]
     }
   ],

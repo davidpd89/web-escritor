@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791370201883",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en arte, patrimonio y religión, con un volumen de 344 páginas firmado por Rafael Moreno Rodríguez y María Jesús Cala Carrillo. El asunto de las costaleras lo orienta hacia la cultura cofrade y su representación. No encaja con quien busque una novela, una guía breve o una lectura infantil.",
+      "texto": "Las costaleras constituyen el tema específico de Costaleras (Arte y patrimonio), de Rafael Moreno Rodríguez y María Jesús Cala Carrillo. El libro sitúa esta figura vinculada a las tradiciones religiosas dentro del ámbito del arte y el patrimonio. Su enfoque relaciona una práctica concreta con el patrimonio cultural y religioso.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, pese a sus 344 páginas, por lo que resulta más manejable para consultar por capítulos que un volumen rígido del mismo grosor. Conviene para lectura de estudio en casa y para llevarlo a una charla o visita relacionada. Como regalo, la cubierta flexible protege menos si se va a consultar a menudo.",
+      "texto": "Costaleras (Arte y patrimonio) cuenta con 344 páginas en tapa blanda. Almuzara publica esta edición en castellano de Rafael Moreno Rodríguez y María Jesús Cala Carrillo. El volumen está identificado con el ISBN 9791370201883.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Semana Santa de León (Arte y patrimonio), de Jorge Revenga, comparte con Costaleras (Arte y patrimonio) el interés por las manifestaciones religiosas y su dimensión patrimonial. La diferencia está en el alcance: Jorge Revenga se centra en la Semana Santa de León, mientras que Rafael Moreno Rodríguez y María Jesús Cala Carrillo sitúan a las costaleras como objeto principal de su libro. Ambos títulos pertenecen al ámbito del arte y el patrimonio religioso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370201890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61e072b35d2e403e",
-  "origen": "meta-web"
+  "fuente_hash": "be2d07409a7bb471",
+  "origen": "copilot-web"
 }

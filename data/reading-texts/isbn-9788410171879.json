@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida en el campo se dirige a lectores adultos interesados en los cuentos realistas y en las condiciones de vida de las comunidades rurales. Sus historias de pobreza, muerte y conflictos sociales se apartan de las narraciones infantiles y de las lecturas centradas en aventuras ligeras.",
+      "texto": "Campesinos, pastores, mineros, pescadores, exsoldados y segadores sicilianos pueblan los cuentos de Giovanni Verga. Honor, dignidad, erotismo y resignación marcan esas vidas y muertes retratadas sin artificio. La vida en el campo data de 1880 según la información editorial.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Giovanni Verga reúne cuentos realistas protagonizados por campesinos, pescadores, mineros y trabajadores afectados por la pobreza. Las historias exploran las pasiones humanas, las dificultades materiales y los conflictos relacionados con el honor y la dignidad, incorporando expresiones del habla popular.",
+      "texto": "1880 es la fecha que acompaña a La vida en el campo, cuentos de verismo sobre sicilianos pobres. Giovanni Verga atiende al habla sencilla y contiene la emoción al contar vidas y muertes. D’Annunzio, Pirandello y Deledda aparecen citados entre quienes recibieron su influencia.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de La vida en el campo contiene 152 páginas, una extensión que permite alternar sus cuentos con otras lecturas. Kindle ofrece una opción digital para leer los relatos desde un dispositivo electrónico sin transportar el ejemplar físico.",
+      "texto": "Editorial Periférica reúne 152 páginas en tapa blanda para La vida en el campo, de Giovanni Verga. Kindle aparece también entre los formatos disponibles para estos cuentos sicilianos. Campesinos, mineros y pescadores forman parte del reparto de esos relatos.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos completos: 15 (Clásicos), de Francisco Nieva, comparte el cuento como forma, con lo cotidiano vuelto inquietante. Anatomía del miedo reúne más de 80 cuentos donde la normalidad se desmorona ante lo macabro, frente a los sicilianos de Giovanni Verga.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786316730589",
+        "isbn-9791387624606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "22422ec1f8b36002",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,26 +1,52 @@
 {
   "id": "isbn-9788423440511",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que invierten en valor y buscan un método para encontrar ideas de inversión. No encaja con quien busque una novela o una introducción general a la economía, porque se centra en las inversiones en valor.",
+      "texto": "Inversores y lectores de economía interesados en la inversión en valor tienen aquí un manual de John Mihaljevic publicado dentro de la Colección de libros de inversión Value School. El manual de ideas: Un método probado para encontrar las mejores inversiones en valor (Colección de libros de inversión Value School) se clasifica en economía y empresa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 432 páginas aguantan la consulta repetida y el uso como libro de referencia. En Kindle se lleva entero en el móvil para consultarlo fuera de casa.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El método de búsqueda de inversiones en valor centra este volumen de 432 páginas editado por Deusto. Su publicación editorial en castellano está fechada el 20 de mayo de 2026 dentro de la rama económica de la editorial.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Deusto pone en circulación estos 432 páginas en tapa dura y en Kindle. Quien estudie la inversión en valor puede elegir entre la encuadernación rígida en papel o el archivo digital Kindle.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mientras que Economía básica: Un manual de economía escrito desde el sentido común, de Thomas Sowell, ofrece una introducción general a la economía, John Mihaljevic se concreta en localizar inversiones en valor. Frente a Rompe las reglas: Cómo seleccionar las mejores acciones del futuro y crear riqueza duradera, de David Gardner, este título se apoya en el marco de la Colección de libros de inversión Value School.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423440627",
+        "isbn-9788423440825"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f137f82f8fa6006",
-  "origen": "meta-web"
+  "fuente_hash": "3cba473841696af9",
+  "origen": "gemini-web"
 }

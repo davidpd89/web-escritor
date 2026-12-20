@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en las relaciones entre las especies desde una perspectiva que combina ciencia y filosofía. Su extensión de 480 páginas responde menos a las preferencias de quienes buscan una introducción breve o una lectura exclusivamente narrativa.",
+      "texto": "Donna Haraway firma Cuando se encuentran las especies (Sendas), entre ensayo y filosofía. Quien siga el encuentro entre especies como problema de pensamiento tiene ese eje en el título.",
       "evidencias": [
+        "autores",
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 480 páginas y permite realizar anotaciones directamente sobre el papel durante la lectura. Kindle facilita la consulta de una obra de esta extensión mediante búsquedas internas, marcadores digitales y ajustes del tamaño de letra.",
+      "texto": "480 páginas en tapa blanda componen Cuando se encuentran las especies (Sendas) en Alianza Editorial, en castellano. También está en Kindle, alternativa en pantalla a ese volumen extenso de Donna Haraway. La fecha editorial recogida es 2026-10-08 y no consta audiolibro.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "idioma",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antropología del cerebro: Conciencia, cultura y libre albedrío (Ensayo) se centra en cerebro, conciencia y cultura. Cuando se encuentran las especies (Sendas) se centra en el encuentro entre especies.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388054129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "83ac41db2a3dd5e2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

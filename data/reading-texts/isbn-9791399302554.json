@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para quienes siguen debates históricos y políticos en 296 páginas de la mano de Dino Pacio Lindín. Quienes busquen narrativa de evasión o lecturas breves quedarán fuera de su propuesta.",
+      "texto": "Juventud radical, de Dino Pacio Lindín, se presenta como ensayo y también se clasifica en historia y política y actualidad. Juventud y radicalidad son los dos términos que definen el asunto anunciado en el título. Ondina Ediciones lo publica en 296 páginas, extensión amplia para desarrollar esa tesis.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
+        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 296 páginas en un formato tradicional para lectura pausada en escritorio o estantería. No ofrece alternativa en Kindle ni audiolibro para quienes leen en pantalla o escuchan.",
+      "texto": "296 páginas en tapa blanda componen Juventud radical, de Dino Pacio Lindín. Ondina Ediciones lo edita en castellano el 2026-11-09. No aparece tapa dura, Kindle ni audiolibro como alternativa a ese impreso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuba no existe: Historia crítica de la Revolución (ENSAYO), de José Antonio García Simón, comparte la forma de ensayo con una tesis en el título. Dino Pacio Lindín anuncia Juventud radical; José Antonio García Simón anuncia una historia crítica de la Revolución.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399182019"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9cef566e28b5ef8b",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

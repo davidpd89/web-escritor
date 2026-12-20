@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para seguidores de cómic y novela gráfica de terror que ya lean Feral (Salvajes) 04. Petcity: 4, de Brad Simpson, Tony Fleecs, Trish Forstner, Tone Rodriguez. El título lo identifica como el n.º 4, así que no encaja como entrada independiente si no se conocen las entregas anteriores.",
+      "texto": "Feral (Salvajes) 04. Petcity: 4, de Brad Simpson, Tony Fleecs, Trish Forstner, Tone Rodriguez, el título lo identifica como el n.º 4. Quien sigue Feral (Salvajes) debe situar Petcity en ese cuarto lugar de la serie.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,11 +13,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda con 136 páginas según la edición de Norma Editorial. El rústica permite seguir la serie sin aumentar mucho el lomo en estantería y facilita la lectura seguida del arco Petcity.",
+      "texto": "Norma Editorial presenta las 136 páginas en tapa blanda. No figura tapa dura, Kindle ni audiolibro para Feral (Salvajes) 04. Petcity: 4.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cadáveres exquisitos 03: 3, de James Tynion Iv, Che Grayson, Adam Gorham, Michael Walsh, Jordie Bellaire, comparte la numeración de volumen y la autoría múltiple. Feral (Salvajes) 04. Petcity: 4 se diferencia por el n.º 4 y el subtítulo Petcity.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467982923"
       ]
     }
   ],

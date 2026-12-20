@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de ciencia ficción interesados en la exploración de escenarios futuros y mundos hipotéticos. Sus 192 páginas permiten abordar una lectura de extensión moderada, distinta de las novelas de gran recorrido o de las obras de divulgación científica.",
+      "texto": "La idea de un mundo sin eureka sitúa El Concilio del futuro: un mundo sin eureka entre las lecturas de ciencia ficción que plantean sociedades futuras diferentes de la actual. Alejandro Gutiérrez Bolívar combina en el título la referencia a un concilio con la ausencia de esa expresión asociada a los descubrimientos, delimitando así el concepto que identifica su obra.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 192 páginas y ofrece un volumen de extensión moderada para transportar durante desplazamientos. El soporte físico permite leer sin dispositivos electrónicos y conservar el ejemplar junto a otras obras de ciencia ficción.",
+      "texto": "El Concilio del futuro: un mundo sin eureka tiene una edición de 192 páginas en tapa blanda. Punto Rojo Libros publica esta novela de Alejandro Gutiérrez Bolívar en castellano, identificada con el ISBN 9791388580277.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elysia. La máquina y el sueño comparte con El Concilio del futuro: un mundo sin eureka el interés por conceptos que relacionan tecnología e imaginación dentro de la ficción especulativa. Héctor Díez Gutiérrez contrapone una máquina y un sueño en su título, mientras que Alejandro Gutiérrez Bolívar plantea un futuro caracterizado por la ausencia de hallazgos expresada mediante la palabra eureka.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388529177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ca5dc78807204f43",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

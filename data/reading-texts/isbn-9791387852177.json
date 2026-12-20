@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la mitología, las criaturas sobrenaturales y las representaciones del mundo forestal. Su planteamiento enciclopédico responde a una búsqueda de información temática, no a la de una novela fantástica con argumento y personajes.",
+      "texto": "Jason Lancaster ordena seres mágicos y mitológicos entre los árboles para quien busca consultarlos por nombre. Su planteamiento de guía sirve a lectores de criaturas del bosque, no a quien sigue una narración continuada.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda las criaturas mitológicas vinculadas al entorno forestal mediante una organización alfabética. El componente ilustrado complementa su planteamiento como obra de consulta sobre seres sobrenaturales.",
+      "texto": "Criaturas del bosque ordenadas de la A a la Z: ese es el mapa de Jason Lancaster para seres mágicos y mitológicos entre los árboles. El carácter ilustrado de la enciclopedia hace que la consulta combine nombre, imagen y lugar en el alfabeto. No sigue a un protagonista ni una trama, sino un repertorio que se recorre por entradas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 128 páginas en castellano. Su extensión contenida y su organización alfabética favorecen las consultas puntuales y el manejo del ejemplar durante la lectura.",
+      "texto": "128 páginas en tapa blanda, publicadas por Hestia el 2026-03-06, forman la única opción recogida. Al tratarse de una enciclopedia ilustrada de la A a la Z, ese formato concentra texto e ilustración en el mismo volumen. La lista de formatos no incluye Kindle ni audiolibro para Jason Lancaster.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El libro de la brujería (Magia y misterio) (Enciclopedia visual), de Semra Haksever, este título limita su repertorio a criaturas entre los árboles. Ambos usan un formato enciclopédico, pero aquí manda la ordenación de la A a la Z.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780241837832"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "938770e6ec9f7343",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

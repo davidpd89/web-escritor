@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca poesía y relatos reunidos por Varios autores encuentra aquí un volumen de 250 páginas. No encaja con quien quiere una sola novela seguida ni con quien evita las antologías.",
+      "texto": "Fandanguillos dan título a El libro de los Fandanguillos (OTRAS COLECCIONES), de Varios autores, clasificado en poesía, relatos y arte y diseño. Editorial Séneca lo publica con 250 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de los Fandanguillos (OTRAS COLECCIONES), de Varios autores, suma 250 páginas y solo consta en tapa blanda según la edición de Editorial Séneca. Ese formato permite abrirlo por una pieza, marcarla y volver luego sin cargar un tomo rígido. Para regalar a quien lee poesía y relatos, el papel deja hojear antes de decidir por dónde empezar.",
+      "texto": "Editorial Séneca ofrece El libro de los Fandanguillos (OTRAS COLECCIONES) en tapa blanda, con 250 páginas en castellano. No figuran Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poetas de luces: Los toros y la Generación del 27 (Taurología) comparte la autoría colectiva y el interés poético, aunque su título lo liga a los toros. La traición de tenesoya y otros relatos se acerca por el relato breve, sin el componente de arte y diseño señalado para este libro.",
+      "texto": "La traición de tenesoya y otros relatos, de Varios autores, comparte relatos y autoría colectiva con El libro de los Fandanguillos (OTRAS COLECCIONES). Este título añade poesía y arte y diseño a su clasificación, frente al foco en relatos de La traición de tenesoya y otros relatos.",
       "evidencias": [
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791370206611",
         "isbn-9791370205478"
       ]
     }

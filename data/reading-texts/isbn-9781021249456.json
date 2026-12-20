@@ -1,29 +1,41 @@
 {
   "id": "isbn-9781021249456",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia historia de la medicina y busca el Florilegio Medicinal de Juan De Esteyneffer, presentado como obra de medicinas y cirugía impresa en Mexico en 1713. Sus 346 páginas piden una lectura de consulta, no una lectura rápida. No encaja con quien necesita consejo médico actual ni con quien busca un manual sanitario de hoy.",
+      "texto": "Medicinas y cirujia, impresas en Mexico en 1713, definen el interés de Juan De Esteyneffer en este florilegio. Quien estudia esa primera obra sobre esta ciencia impresa en Mexico encuentra aquí su epitome.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press es en tapa blanda, con 346 páginas en castellano. Ese tamaño conviene para consultar en casa por partes, con marcas en las páginas que interesen. No consta en Kindle ni en audiolibro, y no es un libro ligero para llevar en el bolsillo.",
+      "texto": "346 páginas en tapa blanda recogen el Florilegio Medicinal de Juan De Esteyneffer en la edición en castellano de Legare Street Press, de 2023-07-18. No hay Kindle ni audiolibro entre los formatos disponibles para esa obra de medicinas y cirujia impresa en Mexico en 1713.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gaceta Médica De México, Volume 4... comparte el ámbito médico mexicano. Florilegio Medicinal: O, Brevo Epitome De Las Medicinas Y Cirujia La Primera Obra Sobre Esta Ciencia Impresa En Mexico En 1713 se presenta como epitome de medicinas y cirujia ligado a 1713.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021251626"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3e748f5088c9ab2",
+  "fuente_hash": "3c2421cfcbb96cb4",
   "origen": "meta-web"
 }

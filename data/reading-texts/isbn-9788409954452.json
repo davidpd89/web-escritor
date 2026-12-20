@@ -4,23 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de narrativa romántica contemporánea interesados en las relaciones sentimentales. Por su género, responde a una búsqueda distinta de la de quienes prefieren historias centradas en investigaciones criminales o aventuras fantásticas.",
+      "texto": "Luz de Aurora plantea en En visto cinco años a solo dos metros de distancia. Es Romance, incluido en narrativa contemporánea, con 394 páginas en castellano. Esa combinación de tiempo y proximidad define la novela frente a romances sin esa medida en el título.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 394 páginas y permite disfrutar de la lectura en papel durante varias sesiones. La edición Kindle evita transportar el volumen físico y permite ajustar el tamaño de letra durante la lectura en dispositivos compatibles.",
+      "texto": "394 páginas en tapa blanda o versión en Kindle ofrece En visto de Luz de Aurora. Esther Polo Márquez edita en castellano esta novela de Romance fechada el 2026-12-01. El ISBN de la edición impresa es 9788409954452.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mundo entre nosotros (Lo más visto), de Juan Arcones, pone un mundo entre dos frente a los dos metros de Luz de Aurora. Black & Blue: No debí retarlo (Lo más visto), de Ariana Godoy, introduce un reto en su subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387724153",
+        "isbn-9791387924478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "caa0576687752991",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,26 +1,46 @@
 {
   "id": "isbn-9791388608247",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la ejecución de una nave agropecuaria, ya sea por trabajo, estudio o proyecto. No encaja con quien busque una lectura de ocio o una introducción general a la agricultura.",
+      "texto": "Manual técnico de Javier Busto Granda centrado en la construcción y puesta a punto de una nave agropecuaria. Responde a quienes buscan formación aplicada sobre ejecución de instalaciones ganaderas o agrícolas en castellano. Publicado por Palmito Books el 2026-11-20, reúne el contenido en 152 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para consultar en obra o en despacho. Con sus 152 páginas, permite llevarlo encima y revisar apartados concretos sin cargar con un volumen pesado.",
+      "texto": "Tapa blanda es la única edición recogida para Ejecución de nave agropecuaria, editada por Palmito Books, S.l. El volumen cuenta con 152 páginas en español, sin alternativa en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Atención enfermera al paciente con enfermedad de Parkinson: movilidad, seguridad y calidad de vida, de María de los Ángeles Martínez Graus, este título desplaza el foco desde el cuidado clínico hacia la obra agropecuaria. También difiere de Brecha digital en el acceso al sistema sanitario, de Cintia Irene Nieva Rodríguez, al tratar la ejecución física de una nave en lugar de problemas de acceso comunitario.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388402180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f52dee1d1e3d29f",
-  "origen": "meta-web"
+  "fuente_hash": "feeffd52a3674eea",
+  "origen": "gemini-web"
 }

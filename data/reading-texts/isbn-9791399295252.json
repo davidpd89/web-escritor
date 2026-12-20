@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Warbirds 03. b-25 mitchell - tormenta sobre tokyo encaja con lectores adultos interesados en el cómic de temática histórica y militar. Su título remite a la aviación y a un escenario bélico relacionado con Tokyo. No responde a la búsqueda de un estudio académico extenso ni de una biografía personal.",
+      "texto": "Warbirds 03. b-25 mitchell - tormenta sobre tokyo centra el tomo en el b-25 mitchell y en tokyo, según su título. Richard D. Nolane y Vladimir Aleksic firman este número 03 de Warbirds.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Warbirds 03. b-25 mitchell - tormenta sobre tokyo se presenta en tapa dura y tiene 56 páginas. La encuadernación rígida ofrece protección para conservar el volumen y consultarlo repetidamente. Es una edición en castellano de Cascaborra Ediciones, con una extensión más breve que la habitual en una novela histórica extensa.",
+      "texto": "Cascaborra edita Warbirds 03 en tapa dura de 56 páginas, con Richard D. Nolane y Vladimir Aleksic. Salió en diciembre de 2026 en castellano, con ISBN 9791399295252 y sin otra presentación.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "idioma"
+        "autores",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pack los sitios de zaragoza agrupa sitios de zaragoza en un pack, frente al tomo suelto Warbirds 03. b-25 mitchell - tormenta sobre tokyo. Danubio rojo nombra el Danubio, mientras Richard D. Nolane y Vladimir Aleksic sitúan su título sobre tokyo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399295238",
+        "isbn-9791399175837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1c26c4e189028974",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

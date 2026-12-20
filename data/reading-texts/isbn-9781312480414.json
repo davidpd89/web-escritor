@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Princessa Vieja, de Maya Ponte, encaja con quien busque una lectura breve de fantasía y aventuras. No encaja con quien quiera una novela larga, porque tiene 47 páginas y se lee en una sentada.",
+      "texto": "La Princessa Vieja, de Maya Ponte, reúne las referencias editoriales de fantasía, aventuras y relatos. Con 47 páginas, plantea una extensión breve para quien busca una obra de estos ámbitos, aunque su descripción editorial no permite concretar personajes, conflicto ni ambientación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en una edición de 47 páginas fácil de llevar en la mochila o el bolso. Ese formato basta para una lectura corta de fantasía y aventuras sin cargar con un volumen grueso.",
+      "texto": "Las 47 páginas de La Princessa Vieja se publicaron en tapa blanda por Lulu.com. Esta edición en castellano, con ISBN 9781312480414, corresponde a una obra de Maya Ponte que la editorial sitúa entre la fantasía, las aventuras y los relatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Princessa Vieja comparte el ámbito fantástico con Magic Animals 1. El poder del amuleto, de Susanna Isern y Carles Dalmau. La diferencia comprobable es que Magic Animals 1. El poder del amuleto se identifica como una entrega numerada, mientras que La Princessa Vieja no lleva numeración de serie en su título. El primero menciona un amuleto; el segundo, una princesa vieja.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408271833"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "31c126a9bfc4ae80",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano firmada por Luciano Albarrán Romero. No encaja con quien espera una novela o un ensayo extenso, porque Mudanza de Maleta consta de 150 páginas y la editorial la incluye en poesía.",
+      "texto": "Mudanza de Maleta, de Luciano Albarrán Romero, es poesía en 150 páginas, con la mudanza y la maleta como imágenes del título. La lectura es por poemas, no por una trama continuada de novela.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 150 páginas manejables para subrayar y llevar. Ese formato de Lulu.com funciona para lectura reposada y para tener el ejemplar a mano, no para escucha.",
+      "texto": "150 páginas en tapa blanda componen Mudanza de Maleta, de Luciano Albarrán Romero, publicado por Lulu.com el 2022-12-28. Es una edición de poesía en castellano, recogida sin Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la noche, de Ugo Foscolo, acota su motivo a la noche. 120 poemas para Pablo de Rokha reúne 120 poemas dedicados a Pablo de Rokha, frente a la mudanza de maleta de Luciano Albarrán Romero.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781312778887",
+        "isbn-9791370332082"
       ]
     }
   ],

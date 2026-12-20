@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y thriller que buscan una novela extensa de Yrsa Sigurdardóttir dentro de la narrativa contemporánea. No encaja con quien busque una historia autoconclusiva breve, porque el título lo identifica como el n.º 2 de una serie.",
+      "texto": "Áncora & Delfín sitúa El castigo: 2 (Áncora & Delfín), de Yrsa Sigurdardóttir, como el título lo identifica como el n.º 2. Son 512 páginas de misterio, una lectura larga dentro de esa colección. Conviene tener presente esa numeración antes de empezarlo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 512 páginas permiten una lectura pausada en casa y una conservación sencilla en la estantería. En Kindle se lleva entero en el móvil, y en audiolibro se puede seguir la trama mientras se hacen otras tareas.",
+      "texto": "Áncora & Delfín presenta El castigo: 2 (Áncora & Delfín), de Yrsa Sigurdardóttir, en tapa blanda, Kindle y audiolibro. Ediciones Destino lo registra como Tapa blanda · Ediciones Destino, ISBN 9788423370023, con 512 páginas en castellano. El título lo identifica como el n.º 2 y su fecha editorial es el 6 de mayo de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "isbn13",
+        "numero_paginas",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta que te quedes: 2 (Áncora & Delfín), de Manuel Marlasca, comparte colección y numeración con El castigo: 2 (Áncora & Delfín). Yrsa Sigurdardóttir firma este volumen, frente a Manuel Marlasca en el afín.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423369812"
       ]
     }
   ],

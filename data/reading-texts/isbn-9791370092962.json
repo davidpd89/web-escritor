@@ -1,28 +1,49 @@
 {
   "id": "isbn-9791370092962",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano, Inge Kloepfer, se orienta a lectores adultos de biografías y memorias con interés por el arte y el diseño. Quien espere una novela o un manual técnico encontrará un planteamiento distinto en sus 248 páginas.",
+      "texto": "Kent Nagano e Inge Kloepfer ordenan el relato en 10 lecciones en mi vida: Lo que de verdad importa. Alianza Editorial lo sitúa entre biografías y memorias y desarrollo personal, en 248 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 248 páginas quedan en una edición más resistente para regalar o conservar. En Kindle, el mismo texto se lee en pantalla y evita cargar el volumen físico.",
+      "texto": "Alianza Editorial combina tapa dura y Kindle para 10 lecciones en mi vida: Lo que de verdad importa, de Kent Nagano e Inge Kloepfer. El ISBN 9791370092962 reúne 248 páginas en castellano, con fecha 2026-09-03. Tapa blanda y audiolibro quedan fuera de estas memorias ordenadas en diez lecciones.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "isbn13",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Creatívoros: El arte de crear sin pedir permiso, de Penélope Haro, comparte el interés por crear. Kent Nagano e Inge Kloepfer lo formulan como 10 lecciones en mi vida, desde una trayectoria personal.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798901962015",
+        "isbn-9788425370717"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f58df3b477703f5",
+  "fuente_hash": "74cebf0204afd46d",
   "origen": "meta-web"
 }

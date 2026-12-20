@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y con quien busca un libro corto, de 26 páginas, titulado Puedo Ser Fuerte (I Can Be). Quien necesite una historia larga o lectura juvenil encontrará una extensión muy distinta.",
+      "texto": "Puedo Ser Fuerte (I Can Be), de Arielle DeMarco, se incluye en infantil y suma 26 páginas. Su título en castellano y en inglés orienta a familias que buscan un libro infantil breve con esa doble referencia.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Little Mermaid es el único formato y encaja con la lectura compartida de un álbum infantil de 26 páginas. Se puede llevar a la escuela o de visita sin que pese en la mochila y se abre bien para mirar las páginas con un adulto. No hay opción digital para leerlo en tableta.",
+      "texto": "Puedo Ser Fuerte (I Can Be), de Arielle DeMarco, consta únicamente en tapa blanda de Little Mermaid. Es una edición infantil de 26 páginas en castellano, fechada el 2025-01-06, sin tapa dura, Kindle ni audiolibro entre las opciones.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Federico Garcia Lorca (Cuando los Grandes Eran Pequeños / When The Greatest Were Little) comparte el guiño bilingüe del título con Puedo Ser Fuerte (I Can Be). Se diferencia porque aquel nombra a Federico Garcia Lorca y una serie, mientras este se centra en ser fuerte.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073946889"
       ]
     }
   ],

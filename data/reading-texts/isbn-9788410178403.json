@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Última escala: 366, de Marta San Miguel Flores, se sitúa entre la novela histórica y la narrativa contemporánea. Sus 232 páginas ofrecen una extensión intermedia para quien busca ficción vinculada a esos ámbitos. Por su orientación editorial, responde menos a quien busca manuales de historia, ensayos documentales o literatura fantástica.",
+      "texto": "Marta San Miguel Flores firma Última escala: 366, incluida en novela histórica y también vinculada en su presentación a narrativa contemporánea. El número 366 acompaña a esa última escala del título. Son 232 páginas publicadas por Libros del Asteroide.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Última escala: 366 cuenta con 232 páginas en tapa blanda, un formato físico manejable para leer durante desplazamientos o en casa. La edición de Libros del Asteroide está publicada en castellano y reúne toda esa extensión en un único volumen de papel.",
+      "texto": "Libros del Asteroide lo edita en tapa blanda, en castellano. Última escala: 366 suma 232 páginas en ese único formato.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A orillas del destino: Cuando no se olvida el camino (Vidas pasadas), de Isabel Casco, pone el acento en el destino y el camino. Última escala: 366, de Marta San Miguel Flores, lo pone en una escala y en el número 366.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409930098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6dd26e7f4bbcc462",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

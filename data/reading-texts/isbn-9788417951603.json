@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere orientarse antes o después de leer a Tolkien sin enfrentarse a un estudio largo: Matthew Townend firma una breve introducción a la Tierra Media en 200 páginas. Es una opción de ensayo para lectores adultos que buscan contexto y una puerta de entrada ordenada. No encaja con quien busca directamente una novela de fantasía, una aventura narrada o un libro infantil ilustrado.",
+      "texto": "Matthew Townend ofrece una breve introducción a la Tierra Media en Tolkien. Breve introducción a la Tierra Media. Quien se acerque a Tolkien desde el ensayo tiene Tierra Media nombrada en portada.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda funciona como libro de consulta breve para subrayar y volver a pasajes concretos. En Kindle se transporta con facilidad y permite buscar términos en el móvil o en el lector.",
+      "texto": "Tolkien. Breve introducción a la Tierra Media, de Matthew Townend, aparece en tapa blanda de Editorial Alfabeto con 200 páginas y también en Kindle. El ISBN 9788417951603 identifica el impreso en castellano fechado el 2025-09-17, incluido en ensayo y ciencia ficción. Kindle es el segundo formato listado junto a esa tapa blanda de 200 páginas sobre la Tierra Media.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "isbn13",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cántico de la Tierra (Ensayo), de Stefano Mancuso, comparte ensayo y la palabra Tierra en el título. Conflicto, de Luis Bodoque Gómez, se diferencia por un título de una palabra sin referencia a Tolkien ni a Tierra Media.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468592442",
+        "isbn-9791388019845"
       ]
     }
   ],

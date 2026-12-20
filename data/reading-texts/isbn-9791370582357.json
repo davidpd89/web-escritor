@@ -4,36 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que combinan su interés por la fantasía con las aventuras narradas mediante viñetas. El título lo identifica como el n.º 26, por lo que encaja menos con quienes buscan iniciarse en una colección desde su primera entrega.",
+      "texto": "El título lo identifica como el n.º 26 de la serie de Yoshifumi Tozuka, un punto muy avanzado de la trama donde Andy regresa al campo de batalla. Pensado para lectores juveniles que siguen la historia y quieren asistir al inicio de Ragnarök.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Manga de acción, fantasía y aventuras en el que todos los camaradas se reúnen para preparar el enfrentamiento definitivo. El detonante de este tomo de Undead unluck 26 es la absorción de las reglas absolutas por parte de Sun.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 192 páginas en tapa blanda permiten alternar la lectura en casa con los desplazamientos habituales. La encuadernación bunko resulta práctica para reunir numerosos volúmenes de una misma colección sin el espacio adicional de las cubiertas rígidas.",
+      "texto": "Panini Comics edita Undead unluck 26 en tapa blanda (bunko) en castellano, con una extensión de 192 páginas. Es el único formato listado y su fecha de salida editorial es el 2026-12-17.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "edicion",
+        "numero_paginas",
+        "fecha_publicacion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Agentes de las cuatro estaciones. la danza de la primavera 05 por su presentación en entregas numeradas. La diferencia está en la autoría: Yoshifumi Tozuka firma este volumen, mientras que la otra colección corresponde a Nappa Komatsuda y Kana Akatsuki Suoh.",
+      "texto": "Comparte la naturaleza de manga de combate de larga duración con Bleach bestseller 35, de Tite Kubo, si bien aquí el arco gira en torno a los preparativos contra Sun y el Ragnarök. En cambio, Magical girl dandelion 01, de Kaeru Mizuho, marca un punto de inicio en su primera entrega, mientras que este volumen de Yoshifumi Tozuka sitúa al lector en pleno clímax de la serie.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370582272"
+        "isbn-9791370582326",
+        "isbn-9791370584078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "784f53be18d0dfc2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "93c28f8891d4098a",
+  "origen": "gemini-web"
 }

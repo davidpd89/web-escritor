@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la vida y la obra de Jaime Gil de Biedma y en la biografía literaria. Quien busque una novela o una lectura breve puede encontrarlo denso, porque consta de 544 páginas.",
+      "texto": "La vida de Jaime Gil de Biedma es el centro de Jaime Gil de Biedma: Retrato de un poeta (Tiempo de Memoria), de Miguel Dalmau Soler. La obra pertenece al ámbito biográfico y presenta al poeta como figura principal del estudio. Su inclusión en Tiempo de Memoria sitúa el libro dentro de una colección de orientación memorialística.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para un libro de 544 páginas que se lee en sesiones sucesivas. La edición de Tusquets Editores en tapa blanda resulta práctica para llevarlo y consultarlo sin el peso de una edición de mayor formato.",
+      "texto": "Tusquets Editores ofrece Jaime Gil de Biedma: Retrato de un poeta (Tiempo de Memoria) en tapa blanda y Kindle. La edición impresa de Miguel Dalmau Soler tiene 544 páginas en castellano y lleva el ISBN 9788411077750. Kindle constituye la alternativa digital a esta edición biográfica.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diarios 1956-1985 (Narrativa), de Jaime Gil de Biedma, comparte con Jaime Gil de Biedma: Retrato de un poeta (Tiempo de Memoria) el interés por la vida del poeta. La diferencia es la perspectiva: los diarios están firmados por Jaime Gil de Biedma y delimitados al periodo 1956-1985, mientras que Miguel Dalmau Soler presenta un retrato biográfico escrito por otra persona.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426432483"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d04ad6557765b34b",
-  "origen": "meta-web"
+  "fuente_hash": "0f9a2417cbac8c16",
+  "origen": "copilot-web"
 }

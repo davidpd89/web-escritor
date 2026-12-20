@@ -4,26 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca aventuras y ciencia ficción firmada por M. R. Carey. No encaja con quien quiere solo narrativa contemporánea o ensayo sin elementos de aventuras.",
+      "texto": "Planeta forajido (Runas) sigue a Bess, una profesora que termina convertida en forajida y heroína tras conocer la manipulación a la que ha sido sometida. La novela de M. R. Carey combina ciencia ficción y aventuras con una historia marcada por la violencia, las pérdidas personales y la lucha de su protagonista contra quienes han condicionado su vida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La transformación de Bess estructura Planeta forajido (Runas) como una historia de descubrimiento y reacción ante una realidad manipulada. Wakeful Slim, el arma que lleva consigo, conserva parte de su anterior propietario muerto, un elemento que introduce una dimensión extraña en el conflicto personal de la protagonista.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Planeta forajido (Runas) está en Tapa blanda y Kindle. Con 464 páginas, la blanda de Alianza Editorial funciona para lectura seguida en casa y el Kindle para llevar las 464 páginas en el móvil y retomar en trayectos.",
+      "texto": "Alianza Editorial ofrece Planeta forajido (Runas) en tapa blanda y Kindle. La edición impresa tiene 464 páginas en castellano, mientras que Kindle constituye la alternativa digital para leer esta novela de M. R. Carey.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "DIECISIETE. Corazón de robot comparte con Planeta forajido (Runas) una trama de ciencia ficción en la que el conocimiento del mundo impulsa las acciones de sus protagonistas. En la obra de Elisabeth Kamakawiwoole, Diecisiete intenta encontrar a la humanidad desaparecida; en la de M. R. Carey, Bess pasa de profesora a forajida después de conocer la manipulación que ha sufrido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419514875"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd154e4b11a6a2a9",
-  "origen": "meta-web"
+  "fuente_hash": "0a1c0eb9357f79ee",
+  "origen": "copilot-web"
 }

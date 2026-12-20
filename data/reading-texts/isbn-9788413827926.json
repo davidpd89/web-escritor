@@ -1,27 +1,41 @@
 {
   "id": "isbn-9788413827926",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudiantes y profesionales de enfermería psiquiátrica y de la salud mental tienen aquí el manual de Daniel Román Sánchez y Jesús Rodríguez Pinto. Quien busca psicología general o autoayuda queda fuera de ese enfoque profesional.",
+      "texto": "Psiquiátrica y salud mental definen el ámbito de enfermería que firman Daniel Román Sánchez y Jesús Rodríguez Pinto. Elsevier lo clasifica en Manuales y formación y en ciencia. La edición en castellano se fecha el 15 de febrero de 2026.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Enfermería psiquiátrica y de la salud mental, de Daniel Román Sánchez y Jesús Rodríguez Pinto, consta en tapa blanda y Kindle. El papel sirve para estudio en mesa, subrayado y consulta con el libro abierto; Kindle permite llevarlo en el móvil a clase o a prácticas sin cargar el volumen. La elección depende de si prima anotar o transportar.",
+      "texto": "Elsevier publica Enfermería psiquiátrica y de la salud mental en Tapa blanda. Kindle es el segundo formato recogido.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "autores",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enfermería en salud mental: intervención en depresión, ansiedad y riesgo suicida se acerca a Enfermería psiquiátrica y de la salud mental por enfermería y salud mental. Su título concreta depresión, ansiedad y riesgo suicida, temas no nombrados en el título principal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388402173"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7156d893a512c10c",
+  "fuente_hash": "c4da3c9da3786b77",
   "origen": "meta-web"
 }

@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El bárbaro encaja con quienes disfrutan de la fantasía en formato de cómic y buscan una lectura de extensión reducida. Sus 96 páginas responden menos a las preferencias de quienes buscan novelas fantásticas extensas desarrolladas exclusivamente mediante texto.",
+      "texto": "El bárbaro del título concentra la propuesta de Enrique V. Vegas en una sola figura. Quien ya siga a Enrique V. Vegas y quiera un relato articulado alrededor de ese bárbaro encontrará aquí ese planteamiento directo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El bárbaro se presenta en tapa dura con 96 páginas. La cubierta rígida aporta protección durante el almacenamiento y las consultas posteriores, una característica útil para quienes conservan sus cómics en una colección.",
+      "texto": "96 páginas en castellano forman El bárbaro, de Enrique V. Vegas, en la edición de Enrique Vegas. Su encuadernación es tapa dura y su fecha editorial es 2026-03-19. Ese tomo breve y rígido contiene completo al bárbaro que da título a la obra.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El bárbaro comparte autoría con Espiderman (Los cabezones de Enrique V. Vegas) y Los cabezones de la galaxias, ambos de Enrique V. Vegas. Los títulos permiten distinguir sus respectivos referentes temáticos: la fantasía bárbara, los superhéroes y las referencias galácticas.",
+      "texto": "Los cabezones de la galaxias, de Enrique V. Vegas, comparte autor y desplaza la escena a la galaxia. Espiderman (Los cabezones de Enrique V. Vegas) se presenta dentro de Los cabezones de Enrique V. Vegas frente al bárbaro solitario del título.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410390584",
-        "isbn-9791388074431"
+        "isbn-9791388074431",
+        "isbn-9788410390584"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa95c22207014cbe",
-  "origen": "chatgpt-web"
+  "fuente_hash": "61b4734556b3ba90",
+  "origen": "meta-web"
 }

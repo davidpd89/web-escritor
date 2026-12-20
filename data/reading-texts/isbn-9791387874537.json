@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387874537",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la gestión empresarial y quiere entender la segunda revolución digital desde la perspectiva que propone Antoni Garrell Guiu. No encaja con quien busca ficción o manuales de otra materia, porque La segunda revolución digital: una nueva era para la humanidad (Gestión empresarial) se incluye en economía y empresa.",
+      "texto": "La segunda revolución digital: una nueva era para la humanidad (Gestión empresarial) trata la transformación digital desde una perspectiva empresarial. Antoni Garrell Guiu relaciona este cambio tecnológico con una nueva etapa para la humanidad. Su enfoque corresponde a lectores interesados en la evolución digital y sus implicaciones para la gestión de empresas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda dentro de los formatos disponibles, con 226 páginas en la edición de Marge Books. Ese formato facilita subrayar y llevarlo a reuniones, y su extensión permite leerlo en pocos trayectos.",
+      "texto": "Las 226 páginas de La segunda revolución digital: una nueva era para la humanidad (Gestión empresarial) se presentan en tapa blanda. Marge Books publica esta edición de Antoni Garrell Guiu en castellano, con el ISBN 9791387874537. El volumen pertenece al ámbito de la gestión empresarial y está dedicado a la revolución digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(FCOI05) Gestión y apoyo a la transformación digital en la empresa, de María José Rivas, comparte con La segunda revolución digital: una nueva era para la humanidad (Gestión empresarial) el interés por los cambios tecnológicos en las organizaciones. El primero se centra en gestionar y apoyar la transformación digital dentro de la empresa; el segundo amplía el enfoque hacia una nueva era digital y sus implicaciones empresariales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334696"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b80cc44aec58d936",
-  "origen": "meta-web"
+  "fuente_hash": "05d0709c59827e9f",
+  "origen": "copilot-web"
 }

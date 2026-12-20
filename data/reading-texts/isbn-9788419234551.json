@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a lectores atraídos por Biografías y memorias y Arte y diseño que deseen un recorrido de 368 páginas escrito por Tom Doyle; sobra para quienes busquen ficción pura o una ficha rápida. La presencia de Kate Bush en el título delimita el foco temático del volumen.",
+      "texto": "Kate Bush recibe 50 miradas en Running UP that hill: 50 miradas a Kate Bush: 24 (BIHOTZA). Tom Doyle firma un volumen para quien quiere acercarse a Kate Bush desde múltiples enfoques.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el formato disponible para Running UP that hill: 50 miradas a Kate Bush: 24 (BIHOTZA), una opción sólida para conservar sus 368 páginas o regalarlo en Liburuak. No figura en Kindle ni en audiolibro, de modo que no permite lectura en e-reader ni escucha.",
+      "texto": "Tom Doyle aparece en tapa dura, con 368 páginas en castellano, en la edición de Liburuak publicada el 16 de marzo de 2026. Running UP that hill: 50 miradas a Kate Bush: 24 (BIHOTZA) consta solo en ese formato, sin Kindle ni audiolibro entre los formatos disponibles. Las 50 miradas a Kate Bush y el 24 dentro de BIHOTZA explican un volumen extenso en tapa dura, distinto de una biografía breve en tapa blanda.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No lo diría si no fuese cierto: Memorias de mi vida, mi música y The Dream Syndicate (BIHOTZA) comparte la colección BIHOTZA y el interés por una trayectoria musical. Steve Wynn escribe sus memorias, mientras Tom Doyle reúne 50 miradas a Kate Bush.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419234803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ee47a680da62d6ea",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

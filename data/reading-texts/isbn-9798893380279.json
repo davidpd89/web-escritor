@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Muegano encaja con lectores infantiles y familias que buscan una lectura breve relacionada con el ámbito familiar. Sus 40 páginas responden menos a las preferencias de quienes buscan historias extensas o libros dirigidos a lectores adultos.",
+      "texto": "Los Muegano es una obra infantil de Jaque Jours vinculada editorialmente también a la familia y la crianza. Su título identifica a Los Muegano como referencia central, dentro de una propuesta de lectura infantil relacionada con el entorno familiar.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor las 40 páginas durante el uso frecuente y permite conservar el libro para sucesivas lecturas compartidas. Kindle facilita el acceso al contenido desde dispositivos electrónicos sin necesidad de llevar el ejemplar físico.",
+      "texto": "Los Muegano ofrece tapa dura y Kindle. La edición impresa de Transit Books tiene 40 páginas en castellano y está fechada el 18 de junio de 2026. Kindle constituye la alternativa digital de esta obra infantil de Jaque Jours.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mamá y papá sueñan con un bichito de luz: 2 (Los libros del viaje del Bichito de Luz) comparte con Los Muegano su vinculación con la lectura infantil y las referencias familiares. Judit Franch presenta una historia identificada con mamá, papá y un bichito de luz, mientras Jaque Jours centra su título en Los Muegano. La primera anuncia expresamente figuras familiares y una numeración; la segunda utiliza una denominación colectiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417193010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dbdabcf4f9e57ef6",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

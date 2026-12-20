@@ -1,31 +1,42 @@
 {
   "id": "isbn-9789569817731",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un manual en castellano sobre salud, educación y trabajo social, como propone Voces desde la Investigación: Desafíos en Salud, Educación y Trabajo Social. No encaja con quien busca novela; está firmado por Gabriela Pérez Aranda, Sinuhé Estrada Carmona y Liliana García Reyes y consta de 216 páginas.",
+      "texto": "Salud, Educación y Trabajo Social son los tres ámbitos de investigación que reúne este volumen de Gabriela Pérez Aranda, Sinuhé Estrada Carmona y Liliana García Reyes. Sus 216 páginas se dirigen al trabajo investigador en esos campos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Voces desde la Investigación: Desafíos en Salud, Educación y Trabajo Social se ofrece en Tapa blanda, con 216 páginas. Ese formato permite subrayar, llevar marcas y consultar capítulos sueltos en clase o en prácticas.",
+      "texto": "Editorial Cuadernos de Sofia publica Voces desde la Investigación: Desafíos en Salud, Educación y Trabajo Social solo en tapa blanda. La edición en castellano, de Gabriela Pérez Aranda, Sinuhé Estrada Carmona y Liliana García Reyes, tiene 216 páginas y fecha del 21 de noviembre de 2026.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Daño cerebral adquirido: Voces, procesos y trabajo social, de Verónica Olmedo Vega, comparte el trabajo social y la palabra voces. Voces desde la Investigación: Desafíos en Salud, Educación y Trabajo Social amplía el foco a salud y educación además de trabajo social.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419755995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8dad9558d8a99a1c",
+  "fuente_hash": "9996076f09b9ad44",
   "origen": "meta-web"
 }

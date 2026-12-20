@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias y desarrollo personal que quieran una historia personal en primera persona como La vida que encontré, de Yessi Morel. No encaja con quien busca novela de misterio o ensayo académico, por el enfoque autobiográfico que señala la editorial.",
+      "texto": "La vida que encontré, de Yessi Morel, se orienta a lectores de experiencias personales relacionadas con el desarrollo vital. Su clasificación como biografías y memorias vincula la obra con el relato de una vida, mientras que la orientación hacia el desarrollo personal introduce una dimensión reflexiva. El título destaca la idea de encontrar una forma de vida.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Letra Minúscula, con 204 páginas, funciona para lectura seguida y para anotar. En Kindle esas 204 páginas se llevan en el móvil y permiten consultar el relato en cualquier momento.",
+      "texto": "La vida que encontré puede elegirse en tapa blanda o Kindle. La edición impresa de Editorial Letra Minúscula tiene 204 páginas y está publicada en castellano. Kindle constituye la alternativa digital de la obra de Yessi Morel, mientras que la extensión indicada corresponde al volumen en papel.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "edicion",
-        "titulo"
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ser mamá y otras formas de perderse, de Paola Dimcheva, comparte con La vida que encontré el interés por las experiencias personales y la relación con la propia identidad. Paola Dimcheva sitúa la maternidad y la sensación de perderse en el título, mientras que Yessi Morel utiliza la idea de encontrar una vida. La diferencia está en esas perspectivas de pérdida y descubrimiento personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409896073"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "306100d49776f705",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

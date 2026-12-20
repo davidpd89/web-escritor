@@ -1,30 +1,45 @@
 {
   "id": "isbn-9798183094237",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Psicología de la Voz: En las Relaciones Humanas se orienta a lectores interesados en la relación entre la voz y la interacción humana. Su clasificación editorial en psicología y ensayo la distingue de una novela; tampoco responde a quien busque específicamente una guía de psiquiatría clínica.",
+      "texto": "El estudio sobre la voz en los vínculos de Malisa Migues, La Psicología de la Voz: En las Relaciones Humanas, está pensado para quien busca un enfoque de psicología aplicada a la comunicación interpersonal. Su edición en castellano consta de 206 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Psicología de la Voz: En las Relaciones Humanas tiene una edición en tapa blanda de 206 páginas. Es una opción física para leer y consultar pasajes sobre el tema, con una extensión intermedia. El libro está publicado en castellano por Malisa Migues.",
+      "texto": "Un ejemplar en tapa blanda de 206 páginas define la oferta actual de La Psicología de la Voz: En las Relaciones Humanas, editada por Malisa Migues. Su aparición consta en noviembre de 2026.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Amar sin ansiedad: Cómo pasar de la inseguridad a la calma en tus relaciones (Autoayuda y superación), La Psicología de la Voz: En las Relaciones Humanas focaliza la atención en el componente vocal de Malisa Migues. Con respecto a Entre saber y actuar: Procrastinación, evitación y el camino de la comprensión a la experiencia, prioriza la interacción verbal frente a la regulación de la evitación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408317562",
+        "isbn-9788409939206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b8808385943d775",
-  "origen": "copilot-web"
+  "fuente_hash": "6980e1950ecb1165",
+  "origen": "gemini-web"
 }

@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos y narrativa contemporánea que buscan una novela larga de Andréi Biely en castellano. No encaja con quien prefiera una lectura breve o actual en tono ligero.",
+      "texto": "Andréi Biely firma Petersburgo (Contemporánea | Narrativa), clasificado en clásicos y narrativa contemporánea. Penguin Bolsillo lo publica en castellano con 448 páginas y Petersburgo como referencia del título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Petersburgo (Contemporánea | Narrativa), de Andréi Biely, solo se ofrece en tapa blanda. La edición es el libro de bolsillo de Penguin Bolsillo, en castellano, con 448 páginas. Esa extensión pide una lectura por capítulos y un ejemplar de fondo, más cómodo en casa que como lectura rápida en el móvil.",
+      "texto": "Penguin Bolsillo presenta Petersburgo (Contemporánea | Narrativa), ISBN 9788466373265, como libro de bolsillo en tapa blanda. Andréi Biely ocupa 448 páginas en castellano en esa edición, sin Kindle ni audiolibro entre los formatos disponibles. Su fecha editorial registrada es 2026-04-30.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "isbn13",
+        "edicion",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crimen y castigo: Ediciones icónicas, de Fiódor M. Dostoievski, anuncia crimen y castigo como eje del título. Petersburgo (Contemporánea | Narrativa), de Andréi Biely, se identifica por el nombre Petersburgo y por la colección Contemporánea | Narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491057314"
       ]
     }
   ],

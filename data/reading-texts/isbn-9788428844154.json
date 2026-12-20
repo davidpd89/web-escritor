@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788428844154",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere estudiar Magnifica humanitas de León XIV con comentarios y actividades para cada capítulo. Quien busque una novela encontrará una obra de Herminio Otero Martínez pensada para el trabajo personal y en grupo, con esquemas, canciones y oraciones.",
+      "texto": "Magnifica humanitas de León XIV se ofrece completa, con presentación y comentarios de Herminio Otero Martínez. Quien quiera trabajarla en grupo o en solitario encuentra propuestas por capítulo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La custodia de la persona en el tiempo de la inteligencia artificial es el eje declarado en el subtítulo. Cada capítulo incluye esquemas, canciones para comentar y oraciones, además de pautas personales y de grupo.",
       "evidencias": [
         "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de PPC Editorial con 208 páginas. Para trabajar Magnifica humanitas por capítulos, con esquemas, canciones y oraciones, resulta ligera para llevar a encuentros en grupo y anotar pautas personales. No hay opción en Kindle ni en tapa dura entre los formatos disponibles.",
+      "texto": "208 páginas tiene PPC Editorial para La magnífica humanidad: La custodia de la persona en el tiempo de la inteligencia artificial (Escuela del Papa León XIV). Consta solo en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "León XIV y la inteligencia artifical: Magnifica humanitas: claves para la era digital (ALÉTHEIA), de Rafael Lazcano González, también trata Magnifica humanitas. Este volumen se distingue por incluir el texto completo de la encíclica y propuestas de trabajo por capítulo.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788428576079"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29ae2dfee2762fb7",
+  "fuente_hash": "8490c82d3b357636",
   "origen": "meta-web"
 }

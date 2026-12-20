@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren reflexionar sobre las relaciones afectivas sin perder su propio criterio. No encaja con quien busque una novela, porque Amar sin perderte se publica como desarrollo personal.",
+      "texto": "Elisheba plantea Amar sin perderte como libro de desarrollo personal y autoayuda de 166 páginas. El título une el amor con no perderse a uno mismo, y esa tensión marca su tema central. La editorial lo incluye en autoayuda, no en narrativa romántica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, adecuado para sus 166 páginas y para una lectura pausada con marcas y anotaciones. El papel resulta práctico para volver a los pasajes que más interesen.",
+      "texto": "Grupo Editorial Círculo Rojo edita Amar sin perderte únicamente en tapa blanda. Son 166 páginas en castellano, con ISBN 9791370670993 y fecha 2026-11-03. No aparecen tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el alma guía el corazón camina, de Amparo Blanco, pone alma y corazón en el título, mientras Amar sin perderte formula una advertencia sobre perderse al amar. Café con sal, de Esther Vega Alonso, usa en cambio una imagen cotidiana y breve como título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370671020",
+        "isbn-9791370671587"
       ]
     }
   ],

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788413685700",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las preguntas de Jesús durante su Pasión guían ¿Por qué me has abandonado? Las preguntas de Jesús durante su Pasión (Albor), de Luis Miguel Bravo. Quien busque narrativa de ficción o espiritualidad no cristiana encontrará un marco distinto.",
+      "texto": "Las preguntas de Jesús durante su Pasión constituyen el asunto central de ¿Por qué me has abandonado? Las preguntas de Jesús durante su Pasión (Albor). Luis Miguel Bravo sitúa la reflexión religiosa en ese episodio concreto de la vida de Jesús. El interrogante del título introduce la cuestión del abandono dentro del relato de la Pasión.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Por qué me has abandonado? Las preguntas de Jesús durante su Pasión (Albor), de Luis Miguel Bravo, suma 288 páginas en tapa blanda. Sirve para subrayar preguntas concretas, dejar notas y regresar a capítulos señalados; quien busque buscar palabras en pantalla no tiene Kindle entre los formatos disponibles.",
+      "texto": "¿Por qué me has abandonado? Las preguntas de Jesús durante su Pasión (Albor) tiene 288 páginas en tapa blanda. Ediciones Palabra publica el volumen de Luis Miguel Bravo en castellano. Esta edición está identificada con el ISBN 9788413685700.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Pasión de Jesús para jóvenes cofrades: La Semana Santa de Sevilla, paso a paso, de Aurora López Güeto, comparte con ¿Por qué me has abandonado? Las preguntas de Jesús durante su Pasión (Albor) el interés por la Pasión de Jesús. La diferencia es el enfoque: Aurora López Güeto la relaciona con la Semana Santa de Sevilla y los jóvenes cofrades, mientras que Luis Miguel Bravo se centra en las preguntas pronunciadas por Jesús durante su Pasión.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410286696"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b41e3aea4990f1c",
-  "origen": "meta-web"
+  "fuente_hash": "9f8273720736facc",
+  "origen": "copilot-web"
 }

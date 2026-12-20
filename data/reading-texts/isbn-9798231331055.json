@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de thriller tecnológico y ciencia ficción que prefieren una extensión corta, de 110 páginas. No encaja con quien busca una novela larga de misterio sin componente tecnológico.",
+      "texto": "Marcelo Palacios plantea Horizontes de Banda Ancha como thriller tecnológico en 110 páginas. La brevedad marca una lectura de suspense concentrada en la tecnología que anuncia el subtítulo.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda deja Horizontes de Banda Ancha: un Thriller Tecnológico en un ejemplar breve de 110 páginas, fácil de llevar y de terminar en pocas sesiones. Al ser el único formato que consta, no hay opción digital para leerlo en el móvil ni audiolibro para escucharlo. Quien busque un thriller corto en papel lo tendrá a mano para trayectos; quien prefiera pantalla deberá tener en cuenta esa limitación antes de comprarlo.",
+      "texto": "110 páginas en tapa blanda resumen la oferta de Editorial Independiente para Horizontes de Banda Ancha. Marcelo Palacios aparece con ISBN 9798231331055 y fecha 2025-08-13. Ese thriller tecnológico no consta en Kindle ni en audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Última Línea de Datos: una Novela de Misterio, Suspenso y Ciencia Ficción, del mismo autor, Marcelo Palacios. Horizontes de Banda Ancha: un Thriller Tecnológico se diferencia por presentarse como thriller tecnológico y constar de 110 páginas.",
+      "texto": "Última Línea de Datos: una Novela de Misterio, Suspenso y Ciencia Ficción también es de Marcelo Palacios y combina datos con suspense. Horizontes de Banda Ancha se define en cambio como thriller tecnológico.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9798232407117"
@@ -36,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3baa22753113a66a",
+  "fuente_hash": "4acca091d645af28",
   "origen": "meta-web"
 }

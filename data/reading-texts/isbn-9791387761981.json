@@ -4,45 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan poesía contemporánea de Gilraen Eärfalas. No encaja con quien busque narrativa o relatos, porque la editorial lo incluye en poesía y consta de 200 páginas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda en la edición de Lunwerg Editores, un formato que se abre bien para releer poemas sueltos y marcar versos. Sus 200 páginas permiten leerlo por bloques, sin seguir un orden estricto de principio a fin. Al ser en castellano y de tapa blanda, se lleva con comodidad para leer unos poemas en casa y otros fuera.",
+      "texto": "Quienes lean poesía contemporánea en castellano y prefieran un volumen contenido encontrarán en Desfibrilador (Poesia) un libro de 200 páginas. Gilraen Eärfalas firma esta entrega en Lunwerg Editores, vinculada también a relatos en la clasificación de la editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
         "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Lunwerg Editores dispone de Tapa blanda, Kindle y Audiolibro para este poemario de 200 páginas publicado el 10 de junio de 2026. La edición impresa en tapa blanda fija la extensión de referencia frente a las opciones en Kindle y audiolibro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con El Corazón del Monstruo: La Perturbadora Historia del Origen de Madame Bistró / The Monster's Heart: The Origin of Madame Bistró la autoría de Gilraen Eärfalas. Se diferencia en el género: Desfibrilador (Poesia) es poesía, mientras la otra obra es narrativa.",
+      "texto": "A diferencia de El Corazón del Monstruo: La Perturbadora Historia del Origen de Madame Bistró / The Monster's Heart: The Origin of Madame Bistró, de Gilraen Eärfalas, que desarrolla una trama de fantasía y romance en torno a Madame Bistró, este volumen concentra su recorrido en 200 páginas de poesía. Con 100 poemas para matar el tiempo, de Manuel Vivanco, comparte el terreno poético, sin el cruce narrativo de aquel título.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073951173"
+        "isbn-9786073951173",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e550be9dee2f7cb1",
-  "origen": "meta-web"
+  "fuente_hash": "7604b49f6dc34dcc",
+  "origen": "gemini-web"
 }

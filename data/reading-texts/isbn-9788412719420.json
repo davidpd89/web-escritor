@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Siempre es bueno verte, de Sergio de los Reyes, encaja con quien busca una novela de aventuras en castellano y de extensión media. Quien prefiera un relato breve o un género distinto no encontrará aquí ese planteamiento.",
+      "texto": "Siempre es bueno verte, de Sergio de los Reyes, pertenece a la narrativa de aventuras, con una vinculación editorial adicional a la narrativa contemporánea. Su clasificación temática la orienta hacia lectores adultos interesados en obras que combinan esas vertientes narrativas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Siempre es bueno verte, de Sergio de los Reyes, circula en tapa blanda y en Kindle dentro de la edición de Fabula Nova, publicada el 16 de mayo de 2023. La tapa blanda, con 328 páginas, funciona para leer en casa, dejar el libro a otra persona y volver a un capítulo sin depender de la batería. El Kindle recoge ese mismo texto de aventuras en el móvil, útil para seguir la lectura en el transporte o en un viaje sin cargar con el volumen en papel.",
+      "texto": "Siempre es bueno verte puede adquirirse en tapa blanda o Kindle. La edición impresa de Fabula Nova tiene 328 páginas y está publicada en castellano; Kindle constituye la alternativa digital de la obra de Sergio de los Reyes.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Audaces del destino: Aventuras de tres almas ineludibles comparte con Siempre es bueno verte su vinculación con la narrativa de aventuras. La obra de José Ángel Fuentes Canuesco anuncia expresamente tres personajes unidos por el destino, mientras que el título de Sergio de los Reyes destaca el reencuentro como referencia temática, sin identificar protagonistas concretos.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399091243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ef0b9a4415647e7d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

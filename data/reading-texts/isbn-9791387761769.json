@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee narrativa contemporánea y novela histórica de Luísa Sobral y busca una novela de 224 páginas. No encaja con quien espera un libro de familia y crianza práctico, porque la obra se presenta como narrativa, aunque la editorial la relaciona con ese ámbito.",
+      "texto": "Luísa Sobral firma No todos los árboles mueren de pie, marcado como Narrativa en el título. Lunwerg Editores lo incluye en familia y crianza, narrativa contemporánea y novela histórica, con 224 páginas. Esa triple ubicación editorial es el dato a tener en cuenta antes de elegirlo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 224 páginas aguantan mejor la relectura y el regalo; la edición es de Lunwerg Editores. En Kindle se lleva entero en el móvil para leer la novela sin cargar con el volumen en papel.",
+      "texto": "Lunwerg Editores edita No todos los árboles mueren de pie en tapa dura con 224 páginas. También hay Kindle de la novela de Luísa Sobral. No figura tapa blanda ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El silencio de la reina, de Fiona Davis, y El misterio de las hermanas Flowers, de Michelle Collins Anderson, figuran entre los afines de No todos los árboles mueren de pie. Frente a esos títulos con reina y hermanas, este se reconoce por los árboles y por Luísa Sobral. Lunwerg Editores lo edita además con 224 páginas en tapa dura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410479371",
+        "isbn-9788467081589"
       ]
     }
   ],

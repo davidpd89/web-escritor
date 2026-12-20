@@ -1,31 +1,42 @@
 {
   "id": "isbn-9791399142525",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara una estancia corta y quiere una guía manejable como Nueva York: 6 (¡Buen viaje!), de Catherine Lacey. La editorial lo clasifica en viajes y su edición es en tapa blanda. No encaja con quien busca una novela ambientada en la ciudad o un ensayo urbano extenso.",
+      "texto": "Catherine Lacey firma Nueva York: 6 (¡Buen viaje!), un libro de viajes centrado en Nueva York y numerado como 6 dentro de ¡Buen viaje!. Son 144 páginas, una extensión breve para acercarse a esa ciudad desde la colección. Quien ya siga ¡Buen viaje! puede situarlo por ese número; quien llegue por Nueva York lo identifica por el título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nueva York: 6 (¡Buen viaje!) está disponible en Tapa blanda, con 144 páginas en la edición de La Línea del Horizonte Ediciones. El formato blando y corto cabe en una riñonera y resiste el uso en calle y metro. Su extensión permite consultarlo sobre la marcha sin cargar peso.",
+      "texto": "144 páginas en tapa blanda componen Nueva York: 6 (¡Buen viaje!). La Línea del Horizonte Ediciones no cita Kindle ni tapa dura.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas desde Estambul: 3 (Meridianos) también mira a una ciudad, Estambul, en forma de cartas de Lady Mary Wortley Montagu. Catherine Lacey titula directamente Nueva York: 6 (¡Buen viaje!), dentro de otra colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399142549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "120c4ed6e187a588",
+  "fuente_hash": "25736ca0496dc3bb",
   "origen": "meta-web"
 }

@@ -4,28 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El médico rural, de Felipe Trigo, encaja con quien lee clásicos y narrativa contemporánea en castellano. No encaja con quien busque guía práctica o divulgación actual, porque es una novela de 350 páginas editada como clásico.",
+      "texto": "El médico rural sigue a Esteban, un recién licenciado que comienza a ejercer en un pueblo junto a Jacinta y su hijo. La novela de Felipe Trigo se centra en los conflictos entre la responsabilidad profesional, las relaciones sociales y las decisiones personales del protagonista.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La primera urgencia de Esteban consiste en atender al guarda de Palomas poco después de instalarse en el pueblo. La ausencia de botica complica su trabajo, mientras que el peso de los favores y la reputación condiciona sus decisiones. Felipe Trigo construye el conflicto alrededor de los límites que el joven médico está dispuesto a aceptar para ejercer su profesión.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, la edición de Editorial Balduque S.l. en tapa blanda. Con 350 páginas da para una lectura de varios días sin ser un volumen pesado.",
+      "texto": "El médico rural tiene una edición de 350 páginas en tapa blanda, publicada en castellano por Editorial Balduque. El volumen de Felipe Trigo está identificado con el ISBN 9791399337662 y corresponde a la publicación editorial de enero de 2027.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un puñado de luz (La noche polar) comparte con El médico rural la llegada de un protagonista a un lugar donde debe enfrentarse a circunstancias vinculadas con su historia personal o profesional. En la novela de Ginés Torres Salinas, un joven traductor investiga el pasado de su abuelo, fallecido durante el rodaje de un spaghetti western; en la de Felipe Trigo, Esteban afronta los problemas inmediatos de ejercer la medicina en un pueblo sin botica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410002524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f3a749388d58848",
-  "origen": "meta-web"
+  "fuente_hash": "179052c5efe09834",
+  "origen": "copilot-web"
 }

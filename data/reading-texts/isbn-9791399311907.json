@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que disfrutan de la ficción histórica combinada con elementos de misterio. Sus 409 páginas requieren una dedicación mayor que la de una novela breve y su título lo identifica como el n.º 1 de El legado del tiempo. No responde a la búsqueda de un ensayo histórico documental.",
+      "texto": "Miguel Tarín sitúa Esperanza en París dentro de El legado del tiempo, entre novela histórica y misterio, con 409 páginas. El título lo identifica como el n.º 1, así que París marca el arranque de esa serie para quien la empieza.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
         "numero_paginas"
@@ -13,17 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para conservar el volumen como parte de una colección. La edición en tapa blanda, de 409 páginas, resulta más flexible durante la lectura. Kindle permite llevar la novela en un dispositivo electrónico sin transportar el ejemplar físico.",
+      "texto": "Lacruz Editorial da a elegir tapa dura, tapa blanda o Kindle en Esperanza en París: 1 (El legado del tiempo), de Miguel Tarín. La referencia impresa es de 409 páginas en castellano, extensión larga para decidir encuadernación o pantalla.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "titulo",
+        "autores",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arcón del diablo: 2 (Recorridos por la historia), de Santiago Blasco, comparte historia y numeración de serie con Esperanza en París: 1 (El legado del tiempo). Miguel Tarín sitúa la esperanza en París, mientras Santiago Blasco titula desde un arcón del diablo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399303827"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dca5e0b84f479d1a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

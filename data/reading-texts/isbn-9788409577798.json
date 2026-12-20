@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Señales De Amor Desde El Cielo: Historia De Una Luchadora Valiente encaja con lectores adultos interesados en biografías y memorias y en historias de superación familiar. No encaja con quien busque una novela ni con quien prefiera un ensayo sin componente personal.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 202 páginas de Señales De Amor Desde El Cielo: Historia De Una Luchadora Valiente, firmado por Mar Sánchez Molino, se prestan a leer con marcas y pausas, en casa o para prestar el ejemplar. En Kindle, ese mismo relato de biografías y memorias, con su lado de familia y crianza, viaja entero en el móvil y permite retomar un capítulo corto en trayectos sin cargar el libro.",
+      "texto": "La historia de una luchadora valiente constituye el eje de Señales De Amor Desde El Cielo: Historia De Una Luchadora Valiente, de Mar Sánchez Molino. La obra pertenece a las biografías y memorias, con una temática que también se relaciona editorialmente con la familia y la crianza.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Señales De Amor Desde El Cielo: Historia De Una Luchadora Valiente cuenta con una edición de 202 páginas en tapa blanda, publicada por Mar Sánchez Molino en castellano el 26 de diciembre de 2023. También figura en Kindle, como alternativa de lectura electrónica al ejemplar impreso identificado con el ISBN 9788409577798.",
+      "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Creadora de vidas: Lo que aprendi cuando todo ardio, de Christian Molina Venegas, comparte con Señales De Amor Desde El Cielo: Historia De Una Luchadora Valiente el interés por experiencias vitales marcadas por la adversidad. La primera anuncia un aprendizaje tras una situación de pérdida; Mar Sánchez Molino presenta una historia de lucha personal vinculada a las señales de amor desde el cielo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789564252452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b48b1a3e5f767e7e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

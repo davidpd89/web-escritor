@@ -1,32 +1,44 @@
 {
   "id": "isbn-9798905044250",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga poder y derecho a través de la obra de Jose Rafael Pocaterra y firma Flavia Pesci Feltri. Son 412 páginas situadas en derecho e historia, así que no es para quien busca manual práctico o ficción.",
+      "texto": "Jose Rafael Pocaterra es la obra a través de la cual Flavia Pesci Feltri examina poder y derecho. Derecho e historia enmarcan el volumen de Editorial Juridica Venezolana International.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Poder Y Derecho a Través de la Obra de Jose Rafael Pocaterra de Flavia Pesci Feltri está en Tapa blanda de Editorial Juridica Venezolana International con 412 páginas. Las 412 páginas en tapa blanda facilitan la anotación al margen y la consulta por capítulos, y al ser el único formato disponible no existe opción en digital o tapa dura para este estudio.",
+      "texto": "412 páginas en papel blando publica Editorial Juridica Venezolana International en castellano. El ISBN 9798905044250 lleva fecha editorial de 2026-11-24. Flavia Pesci Feltri no aparece aquí en Kindle, audiolibro ni tapa dura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Violaciones del derecho a la defensa en el procedimiento sancionatorio venezolano, también de Flavia Pesci Feltri, aborda un procedimiento sancionatorio concreto. Poder Y Derecho a Través de la Obra de Jose Rafael Pocaterra aborda en cambio poder y derecho desde la obra de Jose Rafael Pocaterra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798905290305"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "028f28be4d09a47c",
+  "fuente_hash": "0af8ce339207d5f7",
   "origen": "meta-web"
 }

@@ -4,31 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en la independencia femenina, las diferencias de clase y las condiciones laborales en la industria textil. El componente sentimental comparte espacio con los conflictos profesionales y sociales, por lo que se distancia de las novelas centradas exclusivamente en el romance.",
+      "texto": "Londres, 1887: Eleanor Hamilton llega a capataz en Jefferson Textile Company tras sacrificarse entre máquinas y humo. Odile y Jacques Jeffereson heredan la fábrica tras morir sus padres. Quien busca saga femenina con amor, amistad y sueños en ese entorno tiene aquí ambos frentes.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela histórica de protagonismo femenino ambientada en el Londres de 1887. El entorno industrial permite abordar las diferencias sociales desde dos posiciones distintas: la de una trabajadora que asciende dentro de la fábrica y la de una heredera que asume responsabilidades empresariales.",
+      "texto": "Eleanor Hamilton y Odile Jeffereson cruzan caminos entre fábrica textil y aristocracia londinense. Amores inesperados, peligro de traición e injusticia de su tiempo tensan esa relación. Ninguna piensa ceder el lugar que le pertenece, según plantea Naomi López.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 480 páginas, una extensión que permite repartir la novela en numerosas sesiones de lectura. Kindle facilita llevarla durante desplazamientos sin cargar con el volumen físico y permite adaptar el tamaño de la letra a las preferencias del lector.",
+      "texto": "480 páginas en tapa blanda o Kindle ofrece Ediciones B dentro de Grandes novelas. Naomi López sitúa la acción en Londres, 1887, y la edición se fecha el 2026-11-12. Tapa dura y audiolibro no aparecen entre las opciones.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde mueren los sueños se sitúa en Stuttgart, 1933, lejos del Londres, 1887 de Eleanor Hamilton. Las chicas de la fábrica (Grandes novelas) centra el conflicto en Jefferson Textile Company y en Odile como heredera.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409961627"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b31642cdd7451d4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

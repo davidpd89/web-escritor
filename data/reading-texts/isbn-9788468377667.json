@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan un cómic de aventuras breve, de 92 páginas, firmado por Atolonia. El título lo identifica como el n.º 3 de Las diminutas aventuras de abril, así que quien prefiera empezar una serie por el principio puede tenerlo en cuenta.",
+      "texto": "3. La fiesta de la amistad (Cómic. Las diminutas aventuras de abril), de Atolonia, pertenece al cómic infantil de aventuras y gira en torno a una fiesta relacionada con la amistad. El título lo identifica como el n.º 3 de Las diminutas aventuras de abril, un dato útil para situar esta entrega dentro de la serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, un formato que protege bien un cómic de 92 páginas pensado para releer y prestar. Para llevarlo en una mochila infantil ocupa poco por su extensión, aunque la cubierta rígida pesa más que una blanda.",
+      "texto": "3. La fiesta de la amistad (Cómic. Las diminutas aventuras de abril) tiene 92 páginas y se publica en tapa dura. Esta edición de Edebé, firmada por Atolonia, está disponible en castellano y lleva fecha del 18 de marzo de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pablo y splash. Vacaciones en Roma: 3 (Cómic. Pablo y splash), de Sheena Dempsey, comparte con 3. La fiesta de la amistad (Cómic. Las diminutas aventuras de abril) el formato de cómic y su identificación como entrega numerada. La diferencia está en el asunto anunciado: Atolonia sitúa su historia en una fiesta de la amistad, mientras Sheena Dempsey presenta unas vacaciones en Roma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468377148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "04544e7e5d0bbd73",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

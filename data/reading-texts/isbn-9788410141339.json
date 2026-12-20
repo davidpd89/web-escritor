@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Invisibles: 87 pertenece a la narrativa contemporánea y está firmado por Natalia Déleva. Sus 192 páginas lo sitúan entre las novelas de extensión contenida para lectores adultos interesados en ficción contemporánea. No responde a quien busca específicamente un manual, una obra histórica documental o una lectura infantil.",
+      "texto": "Invisibles: 87, de Natalia Déleva, pertenece a la narrativa contemporánea. La obra se presenta como ficción literaria en castellano y su título incorpora el número 87, que forma parte de la identificación del volumen.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Invisibles: 87 tiene 192 páginas y se publica en tapa blanda. El formato permite leer la obra de Natalia Déleva en papel y conservarla en una biblioteca personal. La edición está en castellano y pertenece al sello Narrativa.",
+      "texto": "Invisibles: 87 tiene una edición en tapa blanda de 192 páginas, publicada por Narrativa. El libro de Natalia Déleva está escrito en castellano, lleva el ISBN 9788410141339 y tiene como fecha de publicación el 23 de septiembre de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "idioma",
-        "editorial"
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las palabras de la noche (Narrativa), de Natalia Ginzburg, permite situar Invisibles: 87 junto a otra obra de narrativa literaria. Ambas pertenecen al ámbito narrativo, pero Natalia Déleva presenta un título centrado en la invisibilidad, mientras que Natalia Ginzburg introduce las palabras y la noche como referencias de su obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788426432711"
       ]
     }
   ],

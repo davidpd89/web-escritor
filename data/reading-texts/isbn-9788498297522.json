@@ -1,31 +1,45 @@
 {
   "id": "isbn-9788498297522",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el relato personal de Jordi Cruz Gómez sobre seguir siendo uno mismo con párkinson. Sus 192 páginas no encajan con quien busque un manual médico o una guía clínica de tratamiento.",
+      "texto": "Jordi Cruz Gómez titula su libro No soy párkinson: O cómo seguir siendo uno mismo, en biografías y memorias. El párkinson y la identidad personal marcan su planteamiento desde el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Ediciones Desnivel, con 192 páginas de Jordi Cruz Gómez en castellano. Ese grosor se lleva bien en mochila o bolso, permite subrayar pasajes de No soy párkinson: O cómo seguir siendo uno mismo y prestarlo sin el peso de un volumen rígido. Para leer en el móvil o escuchar no consta Kindle ni audiolibro, así que la decisión es papel flexible o esperar a otra edición.",
+      "texto": "Jordi Cruz Gómez publica sus memorias en tapa blanda con 192 páginas en Ediciones Desnivel. El ISBN 9788498297522 identifica la edición en castellano fechada el 2026-12-28. No soy párkinson: O cómo seguir siendo uno mismo no tiene otra encuadernación recogida.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "isbn13",
         "idioma",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi motor interior: No sé cómo terminará mi historia, pero en sus páginas nunca leerás que me rendí (No ficción), de Carlos Tatay, comparte relato personal de resistencia. Alpinismo de secano: La esencia de la escalada natural, de Eduard Sallent Vilanova, se centra en escalada natural y no en párkinson.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788498297461",
+        "isbn-9788466685115"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4870886ff620bd8",
+  "fuente_hash": "9ac631d42fd0d732",
   "origen": "meta-web"
 }

@@ -1,34 +1,35 @@
 {
   "id": "isbn-9791388608421",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va dirigido a profesionales sanitarios de urgencias pediátricas y lectores interesados en la evaluación del programa Emergency Crisis Resource Management de la Sociedad Española de Medicina de Urgencias y Emergencias. No encaja con quien busca ficción ni divulgación generalista. Alba Mira Sánchez firma este texto breve de 40 páginas en castellano.",
+      "texto": "Profesionales sanitarios de urgencias pediátricas son el colectivo evaluado por Alba Mira Sánchez en este programa. Quien trabaja en urgencias y sigue la formación Emergency Crisis Resource Management tiene aquí su efectividad examinada en 40 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, en una edición de Palmito Books, S.l. con 40 páginas. Ese formato breve resulta práctico para consulta puntual o archivo en carpeta de trabajo. No dispone de versión Kindle ni audiolibro.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "En el catálogo figura junto a Cuidados de la urostomía en pacientes cistectomizados por cáncer de vejiga, también de Alba Mira Sánchez. Ambos comparten autoría y brevedad clínica, pero Evaluación de la efectividad del programa Emergency Crisis Resource Management de la Sociedad Española de Medicina de Urgencias y Emergencias en profesionales sanitarios de urgencias pediátricas. se centra en la gestión de crisis en urgencias pediátricas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Evaluación de la efectividad del programa Emergency Crisis Resource Management de la Sociedad Española de Medicina de Urgencias y Emergencias en profesionales sanitarios de urgencias pediátricas., de Alba Mira Sánchez, sale en tapa blanda de Palmito Books, S.l. Son 40 páginas en castellano, fechadas el 26 de noviembre de 2026, en un único formato disponible.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuidados de la urostomía en pacientes cistectomizados por cáncer de vejiga, de Alba Mira Sánchez, comparte autora y brevedad clínica. Este libro evalúa un programa de la Sociedad Española de Medicina de Urgencias y Emergencias, frente al cuidado de la urostomía que trata aquel.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388608414"
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75430efc21aec04d",
-  "origen": "gemini-web"
+  "fuente_hash": "d78089d8fda59da6",
+  "origen": "meta-web"
 }

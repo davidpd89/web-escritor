@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El secreto de los cipreses encaja con lectores interesados en el misterio dentro de la narrativa contemporánea. Sus 256 páginas ofrecen una extensión intermedia para quienes prefieren este género frente a la fantasía o la ficción histórica.",
+      "texto": "Seguidores del misterio y el thriller que prefieren tramas contenidas cuentan con El secreto de los cipreses, de 256 páginas. Vicky Fernández firma esta entrega catalogada el 2026-11-01.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 256 páginas en castellano. Su encuadernación flexible facilita llevar el libro durante los desplazamientos y alternar las sesiones de lectura fuera de casa con las domésticas.",
+      "texto": "Publicado el 2026-11-01 por Milmadres, El secreto de los cipreses se limita a una edición impresa de 256 páginas en castellano con cubierta blanda. Bajo el ISBN 9791399239102 no figuran alternativas en tapa dura, formato digital ni audio.",
       "evidencias": [
+        "fecha_publicacion",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El secreto del rey cuervo, que suena a fantasía oscura por su título, El secreto de los cipreses figura en misterio y thriller con 256 páginas. Con Salvaje comparte la etiqueta de suspense en el catálogo, pero difiere en extensión y firma autoral.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9780107202644",
+        "isbn-9788412781243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5e621e4f21f73a5c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

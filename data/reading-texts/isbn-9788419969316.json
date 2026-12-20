@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo e historia interesados en una lectura de nuestro tiempo firmada por Luis De León Barga. No encaja con quien busca ficción breve, porque son 344 páginas de no ficción.",
+      "texto": "Excesos femeninos y delirios masculinos se enfrentan ya en Excesos femeninos. Delirios masculinos: Una lectura de nuestro tiempo: 31 (Siglo XX). Luis De León Barga propone leer nuestro tiempo desde ese contraste entre lo femenino y lo masculino.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, una opción ligera para leer y anotar fuera de casa. Las 344 páginas hacen que esa encuadernación resulte más cómoda de transportar que una tapa dura.",
+      "texto": "Fórcola Ediciones publica 344 páginas en tapa blanda. No hay Kindle ni audiolibro entre los formatos de Excesos femeninos. Delirios masculinos: Una lectura de nuestro tiempo: 31 (Siglo XX).",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Condenadas al olvido: Breviario de escritoras del Romanticismo: 82 (Periplos) trata escritoras del Romanticismo, mientras Luis De León Barga titula su lectura con excesos femeninos y delirios masculinos. Ambas obras ponen lo femenino en el título, con periodos y enfoques distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419969330"
       ]
     }
   ],

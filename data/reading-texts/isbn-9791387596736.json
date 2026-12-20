@@ -4,34 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mestra se dirige a lectores interesados en las reinterpretaciones mitológicas y en los conflictos entre responsabilidad familiar y libertad individual. Sus 80 páginas encajan menos con quienes buscan una novela fantástica extensa centrada en grandes aventuras.",
+      "texto": "Ochenta páginas ilustradas devuelven a Madeline Miller a la ficción después de Circe, con Mestra como protagonista. La hija del rey de Tesalia puede transformarse en cualquier ser imaginable por don de Poseidón, capacidad que pone al servicio de un padre castigado por Deméter con hambre insaciable.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra propone una reinterpretación ilustrada de un mito antiguo mediante un relato fantástico. La capacidad de transformación de Mestra funciona como elemento sobrenatural de un conflicto centrado en los límites de la entrega familiar y las consecuencias de la dependencia.",
+      "texto": "Un padre maldecido por Deméter con un hambre insaciable pone a Mestra ante la disyuntiva de seguir sosteniéndolo o romper sus cadenas. El conflicto nace de usar su poder de transformación para alimentar esa voracidad.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura presenta un relato ilustrado de 80 páginas en un volumen breve que puede conservarse o regalarse. Kindle permite completar la lectura en un dispositivo electrónico sin necesidad de transportar el ejemplar físico.",
+      "texto": "Adn Editorial Grupo Anaya edita Mestra en tapa dura, con 80 páginas, y también en Kindle. Al tratarse de un relato ilustrado, el impreso en tapa dura es la versión donde esa presentación forma parte del objeto de 80 páginas.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aftermyth 1. Penelope y la prueba de los dioses también parte de la mitología griega, pero sigue el destino de una chica en un mundo regido por esas leyes. Una conspiración de monstruos encantadores (Los habitantes del aire) reúne historias cortas ilustradas a todo color, mientras Mestra concentra un solo mito en 80 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388204272",
+        "isbn-9788408324102"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8ffba71df8e8f26b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teresa Ramos Chano plantea Quiero ser un robot en solo 32 páginas, pensado para una lectura infantil corta y compartida. Quien ya lee novelas largas lo terminará en una sentada y quizá busque más recorrido.",
+      "texto": "Teresa Ramos Chano formula Quiero ser un robot como un deseo en primera persona: querer ser un robot. Con 32 páginas de Picarona, es una lectura muy breve para compartir con peques en una sola sesión. La publicación está fechada el 23 de marzo de 2026.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "32 páginas en tapa dura aguantan mejor las manos pequeñas, las caídas y las relecturas seguidas. Es el único formato disponible, así que el regalo y el uso en casa pasan por esa cubierta rígida.",
+      "texto": "Picarona publica Quiero ser un robot únicamente en tapa dura y en castellano. Son 32 páginas en esa encuadernación, sin versión en tapa blanda, Kindle o audiolibro entre los formatos disponibles. La fecha de publicación indicada es el 23 de marzo de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yo soy yo (Torre Naranja), de Gabriela Peyron, coincide en poner la identidad en el centro del título, con ese yo repetido. Quiero ser un robot, de Teresa Ramos Chano, concreta la cuestión en el deseo de convertirse en robot. Uno afirma quién se es y el otro imagina ser otra cosa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786071302052"
       ]
     }
   ],

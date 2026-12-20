@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Julio Y El Video Porno (El norte), de Agustín Zaragozá Granell, encaja con lectores jóvenes que atraviesan dudas sobre vínculos, cuerpo e identidad en el instituto. No encaja con lectores pequeños, porque el conflicto arranca con un vídeo sexual que le muestran sin aviso y con la presión de un grupo que intimida.",
+      "texto": "Julio Y El Video Porno (El norte), de Agustín Zaragozá Granell, sigue a un protagonista que duda entre ceder ante el grupo de Javi o mantener sus valores tras ver un vídeo pornográfico. Plantea un conflicto de amistad, acoso e identidad junto a Laura y Nico.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 80 páginas se leen de una sentada y se llevan con facilidad en la mochila. El formato único disponible hace que la elección sea sencilla: es una edición manejable para leer en casa o en el colegio.",
+      "texto": "Algar publica esta entrega de 80 páginas en castellano en tapa blanda, con fecha editorial de 2026-11-18. El catálogo no recoge edición en tapa dura ni versión electrónica para este ISBN.",
       "evidencias": [
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Me llamo Goa - Edición especial estuche (incluye Me llamo Goa, ¡Qué fuerte, Goa! y un poster exclusivo) (Libros para adolescentes), de Míriam Tirado comparte el tránsito adolescente y el peso del entorno, pero aquí la trama arranca con un episodio concreto de acoso y sexualidad. Respecto a LUNA 3 - La luna roja, de Marina Aguirre, el conflicto es más cotidiano y escolar que fantástico.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410050594",
+        "isbn-9791387994334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "764837f82c2223c7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

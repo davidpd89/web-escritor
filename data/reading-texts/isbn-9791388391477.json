@@ -4,32 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía y relatos que buscan lecciones poéticas de vida en torno a nacer, amar, apegarse, entonar y sobrevolar la naturaleza. No encaja con quien espera una novela con trama lineal, porque Vuela, extraña alma de Emilio Arnaiz López propone seis capítulos vitales con diez textos por capítulo.",
+      "texto": "Seis capítulos vitales con diez textos por capítulo mezclan poemas y relatos de Emilio Arnaiz López. Nacer y renacer, amar y desamar o apegarse y desapegarse marcan las dualidades.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura poética y narrativa breve, organizada en seis dualidades vitales. Son poemas luminosos y relatos atrevidos de estilo personal, dedicados a hijos y buenos amigos, con 118 páginas en tapa blanda según la edición de Editorial Cuadranta.",
+      "texto": "Seis dualidades ordenan diez textos por capítulo entre poemas y relatos de Emilio Arnaiz López. Tras nacer, amar y apegarse llegan la música como motor, la naturaleza como hogar y el paso de lo visible a lo invisible.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 118 páginas que invitan a la lectura pausada y al regalo. Al no existir en Kindle, la tapa blanda es la que permite subrayar poemas y prestar el libro.",
+      "texto": "118 páginas en tapa blanda de Editorial Cuadranta contienen los seis capítulos de Vuela, extraña alma. Es el cuarto libro de Emilio Arnaiz López y consta solo en ese formato impreso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jardín de los sentidos también combina poemas y relatos sobre sentimientos y recuerdos. Vuela, extraña alma los ordena en seis dualidades, de nacer y renacer a lo visible e invisible.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388477560"
       ]
     }
   ],

@@ -4,35 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía y romance en una novela extensa de 544 páginas. Quien prefiera historias contemporáneas sin elementos fantásticos o lecturas cortas puede dejarlo para otro momento.",
+      "texto": "Alexandria Warwick abre sus vientos con El viento del Norte, fantasía y romance de 544 páginas en Faeris. La editorial lo incluye también en novela juvenil, además de señalarlo como romantasy. El Norte del título lo separa de los otros puntos cardinales de la autora.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta más ligera para manejar sus 544 páginas en el día a día. El formato Kindle evita cargar ese volumen y permite seguir leyendo en el móvil.",
+      "texto": "544 páginas en tapa blanda forman la edición impresa de El viento del Norte, de Alexandria Warwick, en Faeris. Está en castellano, fechada el 2024-05-30 y registrada con el ISBN 9788419988164. La obra consta también en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es El viento del Oeste, de Alexandria Warwick, porque comparte autoría y la línea de títulos sobre vientos. También puede mirarse El viento del Este, de Alexandria Warwick, aunque ese se describe como autoconclusivo y mezcla Rapunzel con Psique y Cupido.",
+      "texto": "El viento del Oeste y El viento del Sur, de Alexandria Warwick, comparten con El viento del Norte autora y serie de puntos cardinales. Cada título cambia el viento que lo encabeza: Norte frente a Oeste y Sur.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388108433",
-        "isbn-9788419988669"
+        "isbn-9788419988669",
+        "isbn-9791388108167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "376ce573266c7f9f",
+  "fuente_hash": "b2c98329f66dca5b",
   "origen": "meta-web"
 }

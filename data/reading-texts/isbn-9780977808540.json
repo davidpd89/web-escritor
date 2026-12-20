@@ -4,35 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia de América que prefieren acercarse al pasado mediante acontecimientos asociados a fechas concretas. Su planteamiento conmemorativo encaja menos con quienes buscan una narración histórica continua o una obra de ficción.",
+      "texto": "William J Federer recuerda eventos notables de América según el día en que ocurrieron. Esa organización diaria define la consulta de MINUTO AMERICANO, publicado por Amerisearch en 2007. Historia y religión y espiritualidad son las materias editoriales asociadas al volumen.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "William J Federer aborda acontecimientos relevantes de la historia americana tomando como referencia las fechas en que sucedieron. Este planteamiento permite relacionar los días del calendario con episodios del pasado, dentro de un marco temático que también comprende la religión y la espiritualidad.",
+      "texto": "América y la importancia de sus eventos notables forman la materia anunciada por William J Federer. El día en que ocurrieron aporta el criterio temporal para ordenarlos. MINUTO AMERICANO resume ese planteamiento en el título principal de 2007.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Amerisearch reúne 416 páginas en castellano. El formato impreso permite marcar acontecimientos y fechas concretas para recuperarlos en consultas posteriores, sin necesidad de mantener una lectura consecutiva.",
+      "texto": "Amerisearch editó en 2007 las 416 páginas en tapa blanda de William J Federer. La lista de formatos se limita a esa encuadernación en castellano. MINUTO AMERICANO lleva además el subtítulo sobre eventos notables de América.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
+        "autores",
+        "formatos_disponibles",
+        "sinopsis_editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Santos que construyeron America: Como fundaciones sagradas dieron forma a 200 años de historia americana comparte América e historia, con fundaciones sagradas como eje. Los mitos del Nuevo Mundo: Simbolismo y mitología de los pueblos indígenas de América (El velo de Isis) se centra en simbolismo y mitología indígena.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413055626",
+        "isbn-9781300605386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "231aaa77acd295e6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,31 +1,41 @@
 {
   "id": "isbn-9781021220820",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La antropología criminal es la materia de La Antropología Criminal..., de Javier Francotte, Federico Oloriz y Jerónimo Vida. Sus 386 páginas encajan con lectores adultos interesados en el estudio de la criminalidad desde una perspectiva formativa, pero no con quienes buscan una novela policíaca o un relato de investigación criminal.",
+      "texto": "Antropología criminal reúne las firmas de Javier Francotte, Federico Oloriz y Jerónimo Vida en La Antropología Criminal... Atiende a quien busca ese enfoque sobre el crimen con tres autores, no un manual de retórica ni de oratoria. Las 386 páginas dan un desarrollo amplio a esa materia.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 386 páginas de La Antropología Criminal... se presentan en tapa blanda y en castellano. Legare Street Press publica esta edición física, que permite consultar el contenido por secciones y mantener el volumen en una biblioteca de estudio, sin necesidad de utilizar un lector electrónico.",
+      "texto": "386 páginas forman el volumen en tapa blanda de Legare Street Press. La fecha editorial registrada es 2023-07-18.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compendio De Retórica Y Poética, Ó, Nociones Elementales De Literatura... trata literatura, no antropología criminal. Elocuencia É Improvisacion: Arte De La Oratoria se desplaza a la oratoria.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021238528",
+        "isbn-9781021224729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df15a6cc841327a5",
-  "origen": "copilot-web"
+  "fuente_hash": "cb3516a4147ae5f7",
+  "origen": "meta-web"
 }

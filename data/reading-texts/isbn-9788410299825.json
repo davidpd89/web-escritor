@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una extensión media, de 224 páginas. Quien prefiera un manual o una novela muy larga encontrará en Todo empieza con la sangre (Hispánica), de Aixa de la Cruz, otro tipo de libro.",
+      "texto": "Aixa de la Cruz abre Todo empieza con la sangre (Hispánica) con la sangre como punto de partida, en 224 páginas. La colección Hispánica sitúa el libro en narrativa contemporánea en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Todo empieza con la sangre (Hispánica), de Aixa de la Cruz, se ofrece en tapa blanda con Alfaguara, con 224 páginas manejables para el bolso, la mochila o la mesilla. Es una extensión media de narrativa contemporánea que en papel se presta y se marca sin depender de un dispositivo. Al no constar Kindle entre los formatos disponibles, quien prefiera leer en pantalla no tiene esa opción en la edición de 2025-03-27.",
+      "texto": "Alfaguara edita Todo empieza con la sangre (Hispánica), de Aixa de la Cruz, en tapa blanda. El tomo suma 224 páginas en castellano y fecha de 2025-03-27. No figura Kindle ni audiolibro dentro de Hispánica para este título.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sangre de horchata (Hispánica), de Luisa Castro, comparte colección y la palabra sangre con Todo empieza con la sangre (Hispánica). La diferencia está en el complemento: horchata allí, un comienzo aquí, con Aixa de la Cruz como autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420464015"
       ]
     }
   ],

@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "I AM a hero. Integral 04: 4 encaja con lectores de cómic de terror que buscan una edición integral de Kengo Hanazawa. El título lo identifica como el n.º 4 y sus 688 páginas lo alejan de quien prefiera tomos cortos o lecturas sin terror.",
+      "texto": "Kengo Hanazawa reúne I AM a hero en un integral que el título identifica como el n.º 4. El terror en cómic y novela gráfica y el carácter integral definen esta entrega de Norma Editorial. Es una pieza de serie recopilada, pensada para seguir I AM a hero en volúmenes integrales.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "I AM a hero. Integral 04: 4 está disponible en tapa blanda, en castellano y publicado por Norma Editorial. Sus 688 páginas concentran mucho contenido en un solo volumen, pensado más para leer en casa y conservar que para llevar a diario.",
+      "texto": "688 páginas alcanza I AM a hero. Integral 04: 4 en tapa blanda de Norma Editorial. Su extensión es la propia de un volumen integral, muy por encima de un tomo corriente de la serie.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "I AM a hero. Integral 07: 7, de Kengo Hanazawa, continúa el mismo formato integral en una entrega posterior. Chainsaw man 21, de Tatsuki Fujimoto, también es cómic seriado, pero no se presenta como integral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467974959",
+        "isbn-9788467982114"
       ]
     }
   ],

@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en encuentros inesperados y situaciones rodeadas de misterio. Se aleja de las preferencias de quienes buscan ficción histórica o aventuras fantásticas.",
+      "texto": "Cuatro desconocidos y una invitación inesperada articulan la propuesta de Amelia Ireland. Quien busca una cita a las siete en punto como motor narrativo encuentra aquí ese planteamiento en 400 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 400 páginas en papel y conservar el ejemplar en la biblioteca personal. La edición Kindle facilita llevar la lectura en el móvil o en un dispositivo electrónico sin cargar con el volumen físico.",
+      "texto": "400 páginas tiene El club de las siete en punto en el ejemplar de VR con cubierta flexible. Kindle es la segunda vía registrada para leer a Amelia Ireland, mientras que el audiolibro no figura. Entre papel y pantalla se decide, por tanto, esta novela de cuatro desconocidos y una invitación inesperada.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caviar caducado, de Ana Alcolea, comparte vecindad narrativa contemporánea en el catálogo. Frente a ese título, El club de las siete en punto se define por los cuatro desconocidos y la invitación inesperada del subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419766984"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "94c3d5feddf61181",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

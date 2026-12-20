@@ -1,42 +1,49 @@
 {
   "id": "isbn-9788409933587",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de economía y empresa que siguen la serie Beyond the Channels: La activación de José Javier Nicolás Tejedor y quieren un volumen extenso de 522 páginas. No encaja con quien busque narrativa o iniciación breve, porque el texto se encuadra en manuales y exige base previa del tema.",
+      "texto": "Con 522 páginas, Beyond the Channels: La activación está pensado para quienes consultan material técnico de economía y formación en castellano. José Javier Nicolás Tejedor firma esta entrega publicada el 2026-11-11 como continuación del ciclo Beyond the Channels.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 522 páginas de Beyond the Channels: La activación aguantan mejor el uso de consulta y el subrayado. En Kindle, ese mismo volumen se lleva entero en el móvil y permite buscar términos de economía sobre la marcha.",
+      "texto": "Beyond the Channels: La activación se ofrece en tapa blanda y Kindle. La edición impresa de Jose Javier Nicolás Tejedor reúne 522 páginas en castellano, mientras que Kindle aporta la alternativa digital del mismo título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Beyond the Channels: Los canales, de José Javier Nicolás Tejedor, mantiene autoría y enfoque, pero este es La activación dentro de la misma serie. Respecto a Beyond the Channels: Los cimientos, de José Javier Nicolás Tejedor, comparte colección y materia, con diferencia de etapa temática dentro del proyecto.",
+      "texto": "Junto a Beyond the Channels: Los canales, de José Javier Nicolás Tejedor, conserva la misma firma y continuidad de serie con respecto a las 522 páginas de Beyond the Channels: La activación. En cambio, Coaching Ejecutivo Aumentado: Del criterio humano a la ejecución: liderazgo, conversaciones e inteligencia artificial para decisiones de alto impacto (IKONO Alta Dirección), de Javier Mendoza, desplaza el enfoque hacia el liderazgo ejecutivo y la inteligencia artificial.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788409933570",
-        "isbn-9788409918768"
+        "isbn-9788409918768",
+        "isbn-9798901961940"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57e13f4e6c9be3de",
-  "origen": "meta-web"
+  "fuente_hash": "cc7e06bd567b63c3",
+  "origen": "gemini-web"
 }

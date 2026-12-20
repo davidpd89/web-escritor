@@ -1,42 +1,47 @@
 {
   "id": "isbn-9791387743703",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a profesionales del derecho y lectores que necesitan consultar modelos de documentos procesales penales. Su carácter instrumental responde a necesidades distintas de las de quien busca una introducción teórica al derecho penal.",
+      "texto": "Los formularios para actuaciones judiciales penales constituyen el contenido de esta obra de Aranzadi LA LEY. Su orientación práctica responde al trabajo de profesionales del derecho que necesitan modelos relacionados con las disposiciones generales del procedimiento penal.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de La LEY permite trabajar con los formularios impresos y señalar aquellos que requieren consultas posteriores. Con 584 páginas, resulta un volumen más apropiado para mantener en una mesa de trabajo que para transportar a diario.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 584 páginas de Formularios de la Práctica Procesal Penal: Disposiciones Generales se presentan en tapa blanda. La LEY edita este volumen de Aranzadi LA LEY en castellano, con fecha del 28 de diciembre de 2026 e ISBN 9791387743703.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Formularios de la Práctica Procesal Penal: Recursos comparte autoría y orientación documental, pero se especializa en los recursos procesales. Formularios Civiles: Actos, Negocios Jurídicos y Contratos mantiene el planteamiento práctico mediante modelos, trasladándolo al ámbito civil y contractual.",
+      "texto": "Formularios Civiles: Actos, Negocios Jurídicos y Contratos comparte con Formularios de la Práctica Procesal Penal: Disposiciones Generales la estructura de colección de modelos jurídicos de Aranzadi LA LEY. El primero ofrece formularios para formalizar actos y contratos civiles; el segundo reúne modelos relacionados con disposiciones generales y actuaciones judiciales del ámbito penal.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388078828",
-        "isbn-9791388078835",
-        "isbn-9791388078811"
+        "isbn-9791388078835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21c74f93e11d9470",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f032587bcd3309df",
+  "origen": "copilot-web"
 }

@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores pequeños que empiezan con álbumes ilustrados de 32 páginas, por su formato breve y manejable. No encaja con quien busque una novela larga o una lectura autónoma extensa.",
+      "texto": "Melike Günyüz centra El pequeño lapicero en un lapicero pequeño, en un álbum infantil de 32 páginas. Esa brevedad lo hace una lectura corta frente a novelas infantiles por capítulos.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
         "categorias"
@@ -13,13 +14,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, El pequeño lapicero protege sus 32 páginas del uso repetido en casa o en el aula y se presenta bien como regalo. La edición de La Maleta Ediciones en castellano es breve y manejable para manos pequeñas, y no hay otra presentación disponible para elegir.",
+      "texto": "Melike Günyüz firma las 32 páginas que La Maleta Ediciones publica en tapa dura el 2026-09-01. El pequeño lapicero sale en castellano y sin versión en tapa blanda, Kindle o audiolibro.",
       "evidencias": [
-        "titulo",
+        "autores",
         "numero_paginas",
         "editorial",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pequeño narval (Acaríciame y verás...) comparte el protagonismo de un personaje pequeño y el formato de álbum infantil. El pequeño lapicero se diferencia porque su protagonista es un lapicero, no un animal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370343057"
       ]
     }
   ],

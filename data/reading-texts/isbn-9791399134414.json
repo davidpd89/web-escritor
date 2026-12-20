@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cartas de Ciudad Reloj encaja con lectores interesados en el ensayo vinculado al arte y al ocio. Su orientación hacia la no ficción lo diferencia de las novelas de aventuras o fantasía que alguien podría asociar inicialmente con su título.",
+      "texto": "Roberto Barragán Pineda firma Cartas de Ciudad Reloj como ensayo vinculado a arte y diseño y a ocio y aficiones. Sus 272 páginas lo sitúan en una lectura adulta de no ficción, no en una guía breve de actividades.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 272 páginas y proporciona una cubierta rígida que protege el volumen durante su conservación y consulta. Es un formato pensado para quienes prefieren mantener el ejemplar físico en su biblioteca o entregarlo como regalo.",
+      "texto": "Games Tribune Publishing, S.l. publica Cartas de Ciudad Reloj únicamente en tapa dura. Esa única opción reúne 272 páginas en castellano, con fecha editorial del 2026-12-17.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sketching en la ciudad: Herramientas y técnicas para el artista urbano comparte el interés por el entorno urbano y el arte, pero Toby Haseler lo plantea como herramientas y técnicas. Cartas de Ciudad Reloj, de Roberto Barragán Pineda, se presenta como ensayo y no como manual de dibujo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788498748222"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4fb1bd7ba95ca3ee",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

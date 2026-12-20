@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 3 años, La bruja Pelusa, 2. Pelusa y el gran festival de invierno (Castellano - A PARTIR DE 3 AÑOS - ÁLBUMES - Otros álbumes), de Sibylline, se orienta a quienes disfrutan de los álbumes infantiles con brujas y fantasía. Sus 56 páginas corresponden a una lectura de extensión breve. Por edad y formato, encaja menos con lectores que buscan novelas juveniles extensas.",
+      "texto": "A partir de 3 años se sitúa Pelusa y el gran festival de invierno, identificado en el título como La bruja Pelusa, 2. Sibylline lo presenta como álbum en castellano, con el festival de invierno como eje nombrado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El álbum de Sibylline se ofrece en tapa dura y cuenta con 56 páginas en castellano. Su encuadernación rígida permite manipularlo durante las lecturas compartidas y conservarlo en una biblioteca infantil. La extensión es compatible con sesiones de lectura breves para el público indicado a partir de los 3 años.",
+      "texto": "Pelusa y el gran festival de invierno llega como álbum en tapa dura de Editorial Bruño. Son 56 páginas en castellano para La bruja Pelusa, 2, con A PARTIR DE 3 AÑOS indicado en el título. No figuran Kindle ni tapa blanda entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sofía, la ratona bruja (Álbumes ilustrados) comparte bruja protagonista y formato de álbum ilustrado. Pelusa actúa en un gran festival de invierno y su título marca A PARTIR DE 3 AÑOS; Sofía es una ratona bruja según su propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414073254"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1b171a63bebd5f54",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

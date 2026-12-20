@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo que no se ve (Novela) de Andrea Zambrano encaja con quien busca Misterio y thriller con 432 páginas y lectura continuada. No encaja si se quiere solo romance sin intriga, porque la editorial lo incluye en misterio, narrativa contemporánea, romance con peso del misterio.",
+      "texto": "Lo que no se ve (Novela), de Andrea Zambrano, combina el misterio con elementos de narrativa contemporánea y romance. Su planteamiento editorial reúne esas tres vertientes dentro de una novela de 432 páginas, dirigida a lectores interesados en historias donde la intriga convive con las relaciones personales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lo que no se ve (Novela) está en Tapa blanda y en Kindle. En tapa blanda, sus 432 páginas de Roca Editorial se sostienen bien para sesiones largas; en Kindle se lleva completo y se puede ajustar letra para leer de noche.",
+      "texto": "Roca Editorial publica Lo que no se ve (Novela) en tapa blanda y Kindle. La edición impresa tiene 432 páginas en castellano, mientras que Kindle ofrece una versión digital de esta novela de Andrea Zambrano. La extensión indicada corresponde al volumen en papel.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La academia (Novela de intriga), de David G. Puertas, comparte con Lo que no se ve (Novela) su orientación hacia la intriga narrativa. La academia identifica expresamente una institución como referencia de su título, mientras que Andrea Zambrano plantea el misterio alrededor de aquello que permanece fuera de la vista y lo combina con elementos de romance y narrativa contemporánea.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425365805"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9382abcb605a1c09",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

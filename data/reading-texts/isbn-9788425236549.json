@@ -1,41 +1,46 @@
 {
   "id": "isbn-9788425236549",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a personas interesadas en el juego como actividad vinculada al arte y al diseño. Su planteamiento como cuaderno de juego responde a una búsqueda distinta de la lectura de novelas o de los tratados teóricos sobre arte.",
+      "texto": "Sophie Cure y Aurélien Farina abren Cuaderno de juego con Constelaciones: Cuaderno de juego: 1. Arte y diseño y ocio y aficiones enmarcan un cuaderno de 40 páginas en castellano. El título lo identifica como el n.º 1, con las constelaciones como motivo.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de cubierta blanda y encuadernación grapada contiene 40 páginas. Su extensión reducida facilita el manejo del cuaderno sobre una mesa de trabajo y su transporte para realizar actividades fuera de casa.",
+      "texto": "Editorial GG presenta Constelaciones: Cuaderno de juego: 1 grapado, con 40 páginas en castellano. Sophie Cure y Aurélien Farina firman ese cuaderno. Figura en tapa blanda entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
+        "titulo",
         "edicion",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alianzas: Cuaderno de juego: 2 comparte autoría con Constelaciones: Cuaderno de juego: 1 y presenta el mismo planteamiento editorial de cuaderno de juego. Los títulos los identifican como el número 2 y el número 1, respectivamente, y distinguen sus propuestas mediante los conceptos de alianzas y constelaciones.",
+      "texto": "Alianzas: Cuaderno de juego: 2 continúa Cuaderno de juego con alianzas, mientras Constelaciones: Cuaderno de juego: 1 parte de las constelaciones. Aprende a dibujar animales en 50 modelos. Guías de dibujo paso a paso se centra en dibujar animales modelo a modelo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788425236556"
+        "isbn-9788425236556",
+        "isbn-9788410650640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4eb20eccad3de828",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5fc087c977ebec0f",
+  "origen": "meta-web"
 }

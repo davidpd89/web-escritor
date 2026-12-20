@@ -1,28 +1,47 @@
 {
   "id": "isbn-9791387970499",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El naufragio de la humanidad encaja con lectores interesados en el ensayo y la reflexión desde una perspectiva psicológica. Su planteamiento se aleja de lo que busca quien prefiere una novela o una lectura exclusivamente recreativa.",
+      "texto": "La humanidad naufraga en el título de Kintto Lucas, clasificado en poesía. Son 120 páginas en castellano, aunque la editorial también lo vincula con psicología y ensayo. Esa doble adscripción lo sitúa entre poemario y reflexión.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física presenta 120 páginas en tapa blanda y está escrita en castellano. Su extensión permite distribuir la lectura del ensayo en sesiones breves, con la posibilidad de marcar fragmentos y añadir anotaciones al margen.",
+      "texto": "Pensodromo 21 encuaderna en tapa blanda las 120 páginas de Kintto Lucas. La publicación editorial corresponde a diciembre de 2026. El naufragio de la humanidad no figura en Kindle ni en audiolibro.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "autores",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pruebas de haber vivido desplaza la mirada hacia la experiencia vivida, mientras Kintto Lucas habla de la humanidad en conjunto. Para siempre fue para siempre se apoya en la repetición temporal, sin la imagen de naufragio de este título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409954988",
+        "isbn-9791388292194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c9c5124bfaf3fc8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "47616953c8478473",
+  "origen": "meta-web"
 }

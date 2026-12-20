@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quo Vadis? (Clásicos para jóvenes), de Henryk Sienkiewicz, llega en 274 páginas dentro de una colección dirigida a jóvenes. Quien busque una novela contemporánea breve o una lectura adulta de narrativa actual no tiene aquí ese encuadre editorial.",
+      "texto": "Quo Vadis? (Clásicos para jóvenes), de Henryk Sienkiewicz, se presenta como una novela histórica destinada al público juvenil. La edición pertenece a Clásicos para jóvenes, una identificación que sitúa esta versión dentro de la lectura de clásicos para ese público. Ediciones Rialp publica el título en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "274 páginas en tapa blanda forman un clásico para jóvenes manejable para leer por capítulos en casa o en el instituto. Kindle permite llevar Quo Vadis? en el móvil o en un lector sin cargar el volumen de Ediciones Rialp.",
+      "texto": "Quo Vadis? (Clásicos para jóvenes) se ofrece en tapa blanda y Kindle. La edición impresa de Ediciones Rialp tiene 274 páginas en castellano y corresponde al ISBN 9788432173325. Kindle permite acceder digitalmente a esta versión de la obra de Henryk Sienkiewicz.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "editorial"
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Guerra de las dos rosas. Estirpe (EDICION BESTSELLER), de Conn Iggulden, comparte con Quo Vadis? (Clásicos para jóvenes) su vinculación con la novela histórica. La diferencia está en la identificación de cada obra: Conn Iggulden sitúa su título alrededor de la Guerra de las dos rosas, mientras que Henryk Sienkiewicz aparece en una edición de Clásicos para jóvenes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417128180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d9a3e654c9543c3b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

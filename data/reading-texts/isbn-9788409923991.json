@@ -1,44 +1,49 @@
 {
   "id": "isbn-9788409923991",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de enigmas de lógica y misterio firmados por Javier Asensi y quiere resolver 85 casos breves; la editorial lo incluye en tiempo libre. No encaja con quien busca novela negra lineal, porque son 206 páginas de retos sueltos.",
+      "texto": "Ochenta y cinco enigmas de lógica vinculados a escenas de crimen marcan la propuesta de Javier Asensi. Responde a quienes buscan retos breves de deducción sin trama extensa ni desarrollo de personajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda; con 206 páginas, la edición de Crimoku se hojea y se anota a mano. No hay edición en Kindle ni audiolibro listada para este título.",
+      "texto": "La encuadernación en tapa blanda de Crimoku: 85 nuevos enigmas de lógica y misterio reúne 206 páginas en castellano (ISBN 9788409923991) bajo el sello Crimoku. Publicada el 2026-09-27, esta edición no dispone de versiones en tapa dura, ebook ni audiolibro. Para resolver los 85 enigmas de lógica y misterio de Javier Asensi en el propio ejemplar, el impreso es la única opción del catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y mecánica con Crucicrímenes: Observa la escena del crimen. Completa el crucigrama. Resuelve el caso (Libro interactivo), de Javier Asensi. Crimoku: 85 nuevos enigmas de lógica y misterio, de Javier Asensi, reúne 85 enigmas en 206 páginas sin crucigrama.",
+      "texto": "Con Crucicrímenes: Observa la escena del crimen. Completa el crucigrama. Resuelve el caso (Libro interactivo) comparte autor y planteamiento de investigación, pero Crimoku: 85 nuevos enigmas de lógica y misterio se centra en acertijos lógicos en lugar de crucigramas. Respecto a Murdle: Muchos más crímenes por resolver: 100 acertijos nuevos para agudizar tu lógica y desenmascarar al asesino (Voces de hoy), reúne 85 enigmas frente a los 100 acertijos de la obra de G. T. Karber.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388220586"
+        "isbn-9791388220586",
+        "isbn-9791387869953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f78187957089995a",
-  "origen": "meta-web"
+  "fuente_hash": "060bbdac5b0c61e3",
+  "origen": "gemini-web"
 }

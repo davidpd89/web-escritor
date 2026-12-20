@@ -1,41 +1,46 @@
 {
   "id": "isbn-9788409671052",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas adultas interesadas en la creatividad y el arte que buscan una lectura práctica y breve, de 161 páginas. Quien busque una novela o un manual técnico extenso no encontrará ese formato aquí.",
+      "texto": "Desarrolla tu creatividad en 1' plantea sesiones breves, como indica el propio título de Sra Arantxa Ferrer Carrasco. Son 161 páginas catalogadas en ocio y aficiones y en arte y diseño. Txto Editorial lo publicó en castellano el 2024-11-15.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 161 páginas, en la edición de Txto Editorial. Para un libro de creatividad y arte que se consulta sobre una mesa mientras se trabaja en papel, ese formato permite abrirlo y moverlo sin la rigidez de una tapa dura. No hay Kindle entre los formatos disponibles para consultarlo en el móvil fuera del espacio de trabajo.",
+      "texto": "161 páginas en tapa blanda tiene Desarrolla tu creatividad en 1' en Txto Editorial. La edición en castellano tiene fecha 2024-11-15. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Arte en 15 minutos. Dibujo a tinta: Aprende a dibujar con tinta y plumilla en seis pasos o menos, de Anna Tromop, por el enfoque práctico y breve que anuncian ambos títulos. Frente a Aprende a dibujar personajes en 50 modelos. Guías de dibujo paso a paso, este libro pone el acento en desarrollar la creatividad.",
+      "texto": "Arte en 15 minutos. Dibujo a tinta: Aprende a dibujar con tinta y plumilla en seis pasos o menos comparte el trabajo en tiempos cortos. Aquí el foco es la creatividad en 1', no una técnica concreta como la tinta y la plumilla.",
       "evidencias": [
         "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410650664",
         "isbn-9788425236266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10f2315a7de48436",
+  "fuente_hash": "f530b270fbd0f0c2",
   "origen": "meta-web"
 }

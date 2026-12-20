@@ -1,29 +1,41 @@
 {
   "id": "isbn-9781021288042",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren instrucción para grabar en cobre, a buril, al aguafuerte y al humao, como anuncia Manuel De Rueda. No encaja con quien busca historia del arte sin práctica de grabado.",
+      "texto": "Manuel De Rueda enseña a grabar en cobre a buril, al aguafuerte y al humao en 292 páginas. Quien practica grabado y quiere esos tres procedimientos nombrados en el título encuentra aquí su instrucción. Es técnica de taller, no historia del arte en general.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 292 páginas de instrucción para grabar en cobre, a buril, al aguafuerte y al humao, de Manuel De Rueda. Tenerlo en papel permite dejarlo abierto junto a la mesa de trabajo y consultar un paso sin tocar una pantalla con las manos ocupadas. Para estudiar la técnica lejos del taller, su extensión también permite leerlo por capítulos.",
+      "texto": "292 páginas reúne la instrucción en tapa blanda de Legare Street Press. Se ofrece en castellano en un único formato.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Figurines de moda: Patrones para ilustración de moda, de F. Volker Feyerabend, enseña patrones para ilustrar moda. Manuel De Rueda instruye en cambio en grabar en cobre a buril, al aguafuerte y al humao. Ambos son manuales de oficio, pero uno dibuja figurines y el otro trabaja la plancha.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425222139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10a7de0e674bb30e",
+  "fuente_hash": "6248ff21cae6a887",
   "origen": "meta-web"
 }

@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escribir la herencia, de Concepción Andrada, se resuelve en solo 56 páginas, una lectura breve centrada en la herencia que anuncia el título. Encaja con quien lee por piezas y acepta cerrar el libro en una sentada; no con quien necesite argumento, personajes continuos o un volumen para varios días.",
+      "texto": "Concepción Andrada publica poesía en 56 páginas, dentro de Ærea. Quien busca un poemario breve titulado Escribir la herencia: 159 (Ærea) tiene esa extensión reducida frente a volúmenes más largos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "56 páginas en Tapa blanda de RIL Editores forman un cuadernillo ligero para bolso, mesilla o regalo con nota manuscrita. Se relee entero sin esfuerzo y se marca a lápiz; al no figurar formato digital, quien lea solo en pantalla tendrá que asumir el ejemplar físico.",
+      "texto": "Escribir la herencia: 159 (Ærea), de Concepción Andrada, se fecha el 2026-02-12 en RIL Editores. El poemario suma 56 páginas en tapa blanda en castellano, dentro de Ærea como número 159. No constan Kindle ni audiolibro para esta edición breve de poesía.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "categorias",
         "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El baile de la naranja: 158 (Ærea), de Carmen Hernández Zurbano, comparte la colección Ærea y la numeración inmediata. Escribir la herencia: 159 (Ærea) se diferencia por el tema de la herencia que anuncia Concepción Andrada en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410248830"
       ]
     }
   ],

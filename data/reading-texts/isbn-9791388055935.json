@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado al público juvenil que disfruta del manga con componentes humorísticos. El título lo identifica como el n.º 11, de modo que encaja especialmente con lectores que siguen la colección y menos con quienes buscan un cómic independiente.",
+      "texto": "Yuki Suenaga y Takamasa Moue firman Akane banashi, vol. 11 como cómic juvenil con humor, pensado para quien sigue la serie por orden. Su numeración lo sitúa antes del vol. 12 y el tomo alcanza 192 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 192 páginas en castellano. Su presentación física permite conservar la composición de las viñetas sobre el papel e incorporar el volumen a una colección ordenada por numeración.",
+      "texto": "192 páginas en tapa blanda forman Akane banashi, vol. 11 en Milky Way Ediciones, único formato disponible en castellano. Lleva ISBN 9791388055935, con fecha editorial 2026-08-27, anterior a la del tomo siguiente de la serie.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Akane banashi, vol. 12 continúa la numeración de Yuki Suenaga y Takamasa Moue justo después de este tomo. TÚ y yo somos polos opuestos, vol 8 permite comparar con otra serie de cómic numerada del catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495113",
+        "isbn-9791388495076"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e4e5aa1d25e1585",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

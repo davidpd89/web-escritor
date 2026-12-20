@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con seguidores del romance en cómic y novela gráfica que ya leen a Kai Ikada y buscan continuar la serie. No encaja con quien no sigue colecciones largas ni disfruta del manga romántico juvenil.",
+      "texto": "Hokkaido Gals are Super Adorable 10, de Kai Ikada, es un manga romántico juvenil; el título lo identifica como el n.º 10. La obra pertenece a una serie y está clasificada como cómic y novela gráfica, con el romance como componente temático.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda. Sus 200 páginas lo mantienen en el estándar de Editorial Ivrea, fácil de guardar junto al resto de la colección y de llevar.",
+      "texto": "Hokkaido Gals are Super Adorable 10 se publica en tapa blanda, con 200 páginas en castellano. Editorial Ivrea presenta este volumen de Kai Ikada con el ISBN 9791388450921 y fecha de publicación del 22 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hokkaido Gals are Super Adorable 09, de Kai Ikada, pertenece a la misma serie que Hokkaido Gals are Super Adorable 10 y comparte su orientación hacia el romance en formato manga. Los títulos identifican respectivamente los números 09 y 10, una diferencia relevante para seguir la numeración de los volúmenes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388450914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e56f1ef0ce1ccfb5",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,43 +1,44 @@
 {
   "id": "isbn-9788418607820",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la liturgia mensual y busca el número de enero de 2027 con 432 páginas de Religión y espiritualidad. No encaja con quien busca ficción o ensayo laico, porque es una publicación devocional de MAGNIFICAT, Pablo Cervera Barranco y Pierre Marie Dumont.",
+      "texto": "Quienes siguen la liturgia y la oración diaria encontrarán en Magnificat enero 2027: N°278 un volumen de 432 páginas firmado por MAGNIFICAT, Pablo Cervera Barranco y Pierre Marie Dumont. Su publicación fechada el 2026-11-06 se enmarca en la práctica devocional de inicio de año.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 432 páginas pensadas para uso diario durante el mes. Esa edición en tapa blanda de Magnificat resulta ligera para llevar en bolso y dejar marcada en casa.",
+      "texto": "Tapa blanda es el único formato de Magnificat enero 2027: N°278 en el catálogo, con 432 páginas editadas por Magnificat. La edición mantiene la encuadernación en rústica publicada el 2026-11-06.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Magnificat FEBRERO 2027: n°279 es el número siguiente de la misma cabecera y mismos autores, MAGNIFICAT, Pablo Cervera Barranco, Pierre Marie Dumont, por lo que cambia mes pero mantiene estructura y uso. Devocionario: Oraciones de ayer, hoy y siempre comparte autor, Pablo Cervera Barranco, y ámbito de oración, pero no es un misal mensual sino un compendio devocional.",
+      "texto": "Magnificat FEBRERO 2027: n°279 comparte autoría con MAGNIFICAT, Pablo Cervera Barranco y Pierre Marie Dumont, por lo que funciona como continuación cronológica inmediata del mismo ciclo mensual. Devocionario: Oraciones de ayer, hoy y siempre, de Jaime Socías Piarnau y Pablo Cervera Barranco, reúne fórmulas de oración con un enfoque antológico distinto al número fechado de enero.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399091786",
-        "isbn-9788418607837"
+        "isbn-9788418607837",
+        "isbn-9791399091786"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22f064a29b20e70f",
-  "origen": "meta-web"
+  "fuente_hash": "2a5aab787292a5a0",
+  "origen": "gemini-web"
 }

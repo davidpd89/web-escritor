@@ -4,24 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "SImplísimo Airfryer (Cocina) está dirigido a personas interesadas en cocinar con una freidora de aire. Su especialización responde a las necesidades de quienes utilizan este electrodoméstico, frente a quienes buscan libros centrados en otras técnicas culinarias.",
+      "texto": "Airfryer es el aparato central de SImplísimo Airfryer (Cocina), de J.-F. Mallet, un libro de cocina de 176 páginas publicado por Libros Cúpula. Quien cocina con Airfryer encuentra aquí un volumen dedicado solo a ese uso, en castellano. Su fecha editorial es el 29 de abril de 2026.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 176 páginas en un volumen físico destinado a la consulta culinaria. La rigidez de las cubiertas aporta protección durante el almacenamiento y el manejo frecuente del libro en la cocina.",
+      "texto": "176 páginas en tapa dura de Libros Cúpula es la única presentación de SImplísimo Airfryer (Cocina), de J.-F. Mallet. Es una edición en castellano fechada el 29 de abril de 2026. Kindle y audiolibro no figuran entre sus formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cookies y rolls demasie (Cocina), de Marc Escursell, se limita a cookies y rolls, frente al Airfryer de J.-F. Mallet. Bikinis creativos. Edición tapa blanda: Los mejores sándwiches del mundo (Cocina) se centra en sándwiches y consta en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448045999",
+        "isbn-9788448045975"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "91e7c83891c3f624",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,43 +1,42 @@
 {
   "id": "isbn-9788448271978",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Segrelles: El ilustrador fantástico se dirige a lectores adultos interesados en ilustración, artistas y publicaciones de arte. Sus 300 páginas y la edición de Consorci de Museus de la Comunitat Valenciana lo distinguen de una novela fantástica, aunque el título emplee ese adjetivo.",
+      "texto": "José Segrelles aparece calificado en el título como El ilustrador fantástico. El Consorci de Museus de la Comunitat Valenciana firma un volumen de Generalitat Valenciana centrado en esa figura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "José Segrelles: El ilustrador fantástico está editado en tapa blanda y tiene 300 páginas. Esta presentación permite mantener el volumen como referencia física sobre el ilustrador y consultarlo junto a otros libros de arte y diseño.",
+      "texto": "300 páginas componen José Segrelles: El ilustrador fantástico en tapa blanda. Generalitat Valenciana lo publica en castellano.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "José Segrelles: El ilustrador fantástico comparte autoría institucional con Joan Verdú. Life in Dailyland, de Consorci de Museus de la Comunitat Valenciana. Ambos títulos identifican a una figura artística, pero el primero destaca expresamente la ilustración fantástica y el segundo utiliza una denominación diferente para presentar a Joan Verdú. La relación principal entre ambos es su procedencia institucional y su ámbito artístico.",
+      "texto": "Joan Verdú. Life in Dailyland comparte Consorci de Museus de la Comunitat Valenciana, aunque su título nombra a Joan Verdú. En algún lugar. Txema Rodríguez desplaza el foco a Txema Rodríguez.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788448271947"
+        "isbn-9788448271947",
+        "isbn-9788448272012"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2da28f94f627c7bb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "682cd280c7970fda",
+  "origen": "meta-web"
 }

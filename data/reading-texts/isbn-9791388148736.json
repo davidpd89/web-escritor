@@ -4,29 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo que el toldero no te dice...: (porque tiene prisa) encaja con lectores adultos interesados en economía y ensayo. Quien busque ficción o una guía práctica paso a paso encontrará un enfoque distinto, en 264 páginas.",
+      "texto": "Lo que el toldero no te dice...: (porque tiene prisa) reúne 264 páginas de ensayo, economía y empresa y biografías y memorias firmadas por Vicente Pacheco Carrasco. Uno Editorial publica la edición en castellano fechada el 2026-10-22.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lo que el toldero no te dice...: (porque tiene prisa), de Vicente Pacheco Carrasco, se ofrece en tapa blanda y en Kindle. El papel conviene si se va a subrayar, doblar esquinas o volver a pasajes sobre economía durante la lectura de sus 264 páginas. Kindle encaja mejor para llevarlo en el móvil, buscar términos dentro del texto y leer en ratos sueltos sin cargar el ejemplar de Uno Editorial.",
+      "texto": "Tapa blanda · Uno Editorial define la edición impresa de 264 páginas en castellano para Lo que el toldero no te dice...: (porque tiene prisa). Entre los formatos disponibles figuran Tapa blanda y Kindle, con el ISBN 9791388148736.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "categorias",
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "titulo",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Branding con criterio: Una novela-ensayo que, como brújula de arena, nos interpela (TEMATICOS), de Cristián Saracco, comparte la veta de ensayo del catálogo con Lo que el toldero no te dice...: (porque tiene prisa), pero adopta la fórmula de novela-ensayo. Auge y caída de las leyes generales del capitalismo (ENSAYO), de Daron Acemoglu y James A. Robinson, se sitúa en el ámbito económico sin el enfoque de Vicente Pacheco Carrasco.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412818772",
+        "isbn-9791399168648"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bbd1db7453882012",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

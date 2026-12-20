@@ -1,31 +1,40 @@
 {
   "id": "isbn-9791399321722",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ferrol en las novelas de Guillermo Llorca se dirige a lectores adultos interesados en la representación de Ferrol dentro de la obra novelística de Guillermo Llorca. Aurora Vázquez Aneiros firma este volumen de 136 páginas. Por el enfoque anunciado en su título, encaja menos con quien busque una novela independiente centrada en una trama de ficción.",
+      "texto": "Ferrol en las novelas de Guillermo Llorca, de Aurora Vázquez Aneiros, pone una ciudad y un novelista en el centro. Quien sigue la obra de Guillermo Llorca o el Ferrol literario encuentra ese cruce en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ferrol en las novelas de Guillermo Llorca tiene una edición en tapa blanda de 136 páginas. Su extensión relativamente breve facilita la consulta física y el transporte frente a volúmenes más extensos. Publicaciones Arenas edita el libro en castellano.",
+      "texto": "136 páginas en tapa blanda de Publicaciones Arenas forman la edición en castellano. Es el único formato disponible.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tierras de Almería, de José Navarro Ballesteros, también titula con un territorio, pero sin un novelista asociado como Guillermo Llorca. Cultura herida, de Cristina Moreiras Menor, plantea un tema cultural sin ciudad en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370331726",
+        "isbn-9788412637359"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78ad88b7e29a47e0",
-  "origen": "copilot-web"
+  "fuente_hash": "059e6003771087fa",
+  "origen": "meta-web"
 }

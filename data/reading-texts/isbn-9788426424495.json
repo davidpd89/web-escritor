@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que buscan terror en una novela de 216 páginas de Virginia Feito. Quien prefiera evitar ese género o busque una historia larga tendrá que mirar hacia otro título.",
+      "texto": "Virginia Feito sitúa Victorian Psycho (Narrativa) en un marco victoriano anunciado desde el propio título, con una figura psicopática como centro. Quien busca una ficción de 216 páginas construida alrededor de ese personaje y ese periodo tiene aquí el volumen de Lumen.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lumen es solo en tapa blanda, así que la elección es entre leerla en papel o no leerla en otro soporte de esta ficha. Sus 216 páginas forman un volumen corto para llevar en el bolso, leer en trayectos y terminar en pocas sesiones sin el peso de una novela larga. Para regalar a un lector de terror, la tapa blanda resulta menos rígida que una edición de coleccionista.",
+      "texto": "Victorian Psycho (Narrativa), de Virginia Feito, solo consta en tapa blanda de Lumen. Tiene 216 páginas en castellano y fecha 2025-01-09, sin edición en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elizabeth (Narrativa), de Ken Greenhall, comparte la etiqueta Narrativa entre paréntesis con Victorian Psycho (Narrativa). Se diferencia en el título: un nombre propio, Elizabeth, frente a Victorian Psycho, y en la autoría de Virginia Feito.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426432797"
       ]
     }
   ],

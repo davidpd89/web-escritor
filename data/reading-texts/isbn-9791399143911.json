@@ -4,27 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jordi Pujolà firma una novela juvenil de 316 páginas para quien busca narrativa contemporánea dirigida a jóvenes. Quien prefiera fantasía o una lectura infantil breve encontrará otro tono y otra extensión.",
+      "texto": "Un chico islandés da título y protagonista a la novela juvenil de Jordi Pujolà, de 316 páginas. Ediciones Camelot la incluye en narrativa contemporánea y novela juvenil, con ilustración artística. El origen islandés del chico es el rasgo distintivo frente a otras novelas juveniles del catálogo.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jordi Pujolà firma una novela juvenil de 316 páginas en libro de bolsillo y tapa blanda, único formato disponible. Ese tamaño se lleva en la mochila del instituto o en un bolso para leer en esperas y trayectos. Al no haber Kindle, quien lea en el móvil tendrá que pasar al ejemplar en papel.",
+      "texto": "Ediciones Camelot lo publica como libro de bolsillo en tapa blanda, con 316 páginas y fecha de 12 de junio de 2026. Jordi Pujolà no tiene Kindle ni audiolibro para El chico islandés. La presentación en castellano es únicamente ese ejemplar impreso.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
+        "editorial",
         "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73d39e65ca4409cc",
+  "fuente_hash": "8d15df4f3b269609",
   "origen": "meta-web"
 }

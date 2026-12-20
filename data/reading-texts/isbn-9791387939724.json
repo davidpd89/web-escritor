@@ -4,33 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía interesados en comprender los recursos expresivos y musicales del lenguaje literario. Su enfoque analítico responde a una búsqueda diferente de la de quien desea leer una recopilación de poemas sin detenerse en su estudio formal.",
+      "texto": "Pablo Núñez Díaz y Adrián J. Sáez estudian la construcción formal de la obra de Luis Alberto de Cuenca en 185 (Iluminaciones). El volumen está catalogado en ensayo, arte y diseño y poesía, con 220 páginas en castellano. Resulta adecuado para quienes analizan recursos métricos y sonoros en el verso.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El ensayo estudia la relación entre los elementos musicales y la construcción poética en la obra de Luis Alberto de Cuenca. Su enfoque reúne el análisis retórico y el examen de la organización rítmica del lenguaje.",
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Renacimiento distribuye este ejemplar en tapa blanda, en castellano, con 220 páginas. El catálogo registra únicamente esa encuadernación, sin formato digital ni audiolibro. La consulta del volumen se realiza sobre esa edición impresa.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El volumen de 220 páginas está editado en tapa blanda. El soporte físico permite señalar observaciones sobre los recursos poéticos y recuperar fragmentos durante una relectura o una sesión de estudio literario.",
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de La música indie: Una historia cultural, de Chris Deville, aquí el vínculo entre sonido y texto se estudia en la poesía de Luis Alberto de Cuenca y no en la escena musical. Con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte la reflexión estética, pero con un recorrido centrado en un autor concreto.",
       "evidencias": [
-        "formatos_disponibles",
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788411004862",
+        "isbn-9791399263213"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los vínculos entre música, retórica y composición poética en Luis Alberto de Cuenca articulan este estudio de 185 (Iluminaciones). El texto cruza ensayo, arte y diseño y poesía a lo largo de 220 páginas. La lectura se detiene en los procedimientos formales de la obra.",
+      "evidencias": [
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d2508e225ee2b4c9",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788470577246",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Raices en el desierto se sitúa en el ámbito de la religión y la espiritualidad, por lo que responde a intereses relacionados con estas materias. Mauro Giuseppe Lepori y Monica Mondo firman un volumen de 105 páginas, apropiado para quien busca una lectura breve sobre esta temática. No responde a la búsqueda de una novela de aventuras o de fantasía.",
+      "texto": "Raices en el desierto, de Mauro Giuseppe Lepori y Monica Mondo, pertenece al ámbito de la religión y la espiritualidad. Su título combina las raíces con el desierto, dos imágenes que sitúan la obra dentro de una reflexión de carácter espiritual desarrollada en 105 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Raices en el desierto reúne 105 páginas y está disponible en tapa blanda y Kindle. El papel permite conservar una edición física de Ediciones Cristiandad y consultarla directamente, mientras que Kindle facilita llevar el contenido en un dispositivo electrónico. Su extensión también permite transportarlo en formato impreso sin recurrir a un volumen especialmente largo.",
+      "texto": "Ediciones Cristiandad publica Raices en el desierto en tapa blanda y Kindle. El volumen impreso tiene 105 páginas en castellano, mientras que Kindle constituye la alternativa digital de esta obra de Mauro Giuseppe Lepori y Monica Mondo.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hijos fragiles de un dios vulnerable 2ª ED, de José Fernández Castiella, comparte con Raices en el desierto el interés por la espiritualidad expresada mediante imágenes de fragilidad y resistencia. El título de José Fernández Castiella relaciona la fragilidad humana con la vulnerabilidad divina, mientras que Mauro Giuseppe Lepori y Monica Mondo utilizan las raíces y el desierto como referencias de su obra espiritual de 105 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788470577239"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54fa48331220f14a",
+  "fuente_hash": "5c1e263f2159ea5e",
   "origen": "copilot-web"
 }

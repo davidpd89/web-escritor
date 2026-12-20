@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de poesía y relatos que acepten un volumen amplio de 388 páginas de Mauricio Espinoza. Quien busque una novela o un poemario muy breve encontrará menos encaje.",
+      "texto": "388 páginas separan En el corazón de todo / In the Heart of It All, de Mauricio Espinoza, de un poemario breve de lectura rápida. El título bilingüe y la inclusión en relatos y poesía según la editorial plantean una lectura extensa entre ambos terrenos. Ultramarina C & D lo publicó el 2025-05-05 en castellano.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "autores"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En el corazón de todo / In the Heart of It All, de Mauricio Espinoza, se ofrece en tapa blanda en la edición de Editorial Ultramarina C&d, con 388 páginas. Al tratarse de un volumen grueso de poesía y relatos, la cubierta flexible facilita abrirlo por textos sueltos y llevarlo sin la rigidez de una tapa dura. Si se quiere como ejemplar de regalo o de estantería, esa protección menor es el punto a valorar.",
+      "texto": "Ultramarina C & D reúne las 388 páginas de Mauricio Espinoza en tapa blanda, en castellano, desde el 2025-05-05. No hay Kindle ni audiolibro entre los formatos disponibles para En el corazón de todo / In the Heart of It All. La decisión queda entre aceptar ese volumen impreso extenso o buscar otro título.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Perros habitados por las voces del desierto, de Rubén Medina, comparte el terreno poético de En el corazón de todo / In the Heart of It All. El título de Mauricio Espinoza añade la versión inglesa In the Heart of It All, rasgo que lo diferencia en la presentación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412861648"
       ]
     }
   ],

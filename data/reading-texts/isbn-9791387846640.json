@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya lee a Jorge Luis Borges y quiere escuchar su voz en conferencias de 1960 a 1985, con sus temas y sus lecturas. Quien busque una novela o una introducción breve a su obra encontrará un volumen de ensayo más exigente y extenso.",
+      "texto": "Jorge Luis Borges reúne conferencias de 1960-1985 en este volumen de Hispánica. Quien busca a Borges en formato de conferencias reunidas, delimitadas por esas fechas, encuentra aquí esa selección.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, de 432 páginas, manejable para leer en casa o llevar en el bolso. Su extensión invita a leer cada conferencia por separado, sin necesidad de avanzar de un tirón.",
+      "texto": "Alfaguara publica Conferencias reunidas: 1960-1985 en tapa blanda, con 432 páginas. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Textos recobrados 1956-1986 (Hispánica) también reúne textos de Jorge Luis Borges por fechas, pero no se presenta como conferencias. Conferencias reunidas: 1960-1985 se distingue por ese género oral y por su arco 1960-1985.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388364068",
+        "isbn-9791388364020"
       ]
     }
   ],

@@ -4,31 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en historias sobre la adopción, la identidad personal y las relaciones familiares. Aunque incorpora una investigación sobre el pasado, se distancia del thriller criminal al situar el conflicto en la búsqueda de pertenencia y los vínculos afectivos.",
+      "texto": "Corazón sincero, de Cho Haejin, cuenta la búsqueda de los orígenes familiares de Nana, una mujer adoptada internacionalmente tras ser abandonada en una estación de tren. Su regreso a Seúl conecta la investigación de su infancia con un embarazo y la propuesta de rodar un documental sobre su vida. La novela está centrada en la identidad, la maternidad y los vínculos familiares.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de narrativa contemporánea centrada en la reconstrucción de la identidad mediante la memoria y las relaciones personales. La búsqueda de los orígenes familiares coincide con una experiencia de maternidad que introduce nuevas preguntas sobre la pertenencia y los cuidados.",
+      "texto": "La reconstrucción del pasado de Nana organiza la narración de Corazón sincero. Cho Haejin sitúa parte de la historia en Seúl, donde la protagonista visita el orfanato y la estación de tren relacionados con su abandono. El contacto con Seoyoung, una cineasta coreana, y con la propietaria de La cocina de Bokhee introduce nuevas relaciones en esa búsqueda personal.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 224 páginas y permite transportar la novela en formato físico. La tapa dura ofrece una presentación destinada también al regalo o la conservación en una biblioteca personal. Kindle facilita la lectura en dispositivos compatibles con ajustes de tamaño de letra.",
+      "texto": "Corazón sincero ofrece tapa dura, tapa blanda y Kindle. La edición de Plata identificada con el ISBN 9786289781410 corresponde a la tapa blanda, tiene 224 páginas y está publicada en castellano. La tapa dura constituye otra presentación impresa y Kindle permite acceder al texto en formato digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Treinta y un días de abril (Narrativa), de Andrés Rudiez, y Corazón sincero, de Cho Haejin, relacionan los vínculos afectivos con procesos de cambio personal. La primera entrelaza tres voces para tratar el amor, la pérdida y la necesidad de reconstruirse; Corazón sincero sigue a Nana en su regreso a Corea para investigar su adopción y comprender su historia familiar ante una nueva maternidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388220616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "74f194ef136afb96",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

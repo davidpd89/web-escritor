@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que prefieren aventuras en un libro de 50 páginas de Eduardo Polo Alejos. Quien busque una novela extensa o una lectura para adultos encontrará una propuesta mucho más breve.",
+      "texto": "Eduardo Polo Alejos presenta Luna: 0 (Suricatos 08.0) para un público infantil, en Babidi-bú. Con 50 páginas, se sitúa en aventuras dentro de Suricatos 08.0 y el título lo identifica con el 0. Luna da nombre a esta entrega breve.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Babidi-bú en castellano, con 50 páginas. Al ser un libro infantil y juvenil de aventuras tan breve, ese formato cabe con facilidad en la mochila y se maneja sin el peso de una cubierta rígida. La contrapartida es la conservación: con uso diario en el colegio o en trayectos, las esquinas se marcarán antes que en tapa dura.",
+      "texto": "50 páginas en tapa blanda y en castellano publica Babidi-bú de Luna: 0 (Suricatos 08.0), de Eduardo Polo Alejos. No consta Kindle ni audiolibro entre los formatos disponibles. Es un volumen infantil breve identificado como Suricatos 08.0.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Gamers Piratas 1. Destino: Mítica Infinite (Superhéroes Roberto Santiago) comparte la aventura seriada para lectores jóvenes. Roberto Santiago y Estíbaliz Burgaleta abren esa serie, mientras Eduardo Polo Alejos presenta Luna: 0 (Suricatos 08.0).",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408260226"
       ]
     }
   ],

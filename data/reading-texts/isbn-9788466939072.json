@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788466939072",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lingüística y comunicación enmarcan el trabajo de Pablo Ruano y Guadalupe Nieto sobre humanidades digitales y análisis estilístico. Fuera de ese estudio, el tema puede resultar muy específico.",
+      "texto": "Pablo Ruano y Guadalupe Nieto unen humanidades digitales y análisis estilístico en Lingüística y comunicación. Humanidades digitales y análisis estilístico: 4 (Lingüística y comunicación) apunta a formación especializada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pablo Ruano y Guadalupe Nieto publican 240 páginas en tapa blanda con Ediciones Complutense, formato útil para anotar, marcar referencias y consultar el análisis estilístico junto a otros materiales. Se transporta mejor que un volumen rígido de igual extensión. La versión en pantalla no aparece entre los formatos disponibles.",
+      "texto": "Lingüística y comunicación acoge como número 4 el tomo en rústica de Pablo Ruano y Guadalupe Nieto. Ediciones Complutense lo fechó el 2026-02-06, con 240 páginas e ISBN 9788466939072, sin salida digital.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
+        "formato_edicion",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "numero_paginas",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comunicación del poder. Análisis del discurso en redes y estrategias de cobertura mediática (Colección Comunicación e Información Digital), de Antonia Isabel Nogales-Bocio y otros autores citados en el catálogo, comparte análisis comunicativo, pero se centra en redes y cobertura mediática. Comunicación y colaboración con herramientas digitales. Nivel intermedio-FCOI019, de Beatriz Coronado García, se orienta a herramientas digitales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418167324",
+        "isbn-9791388586491"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed149c3b52d10be6",
+  "fuente_hash": "12f0c8c6d0e15adc",
   "origen": "meta-web"
 }

@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan misterio en una novela de 352 páginas de Julia Seales. Quien busque una lectura infantil o muy breve no encontrará aquí esa extensión ni ese planteamiento.",
+      "texto": "Julia Seales coloca un crimen entre bastidores y lo desarrolla en 352 páginas de misterio. Lumen publicó Un crimen entre bastidores (Narrativa) el 26 de junio de 2025 en castellano.",
       "evidencias": [
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, una opción ligera para llevar sus 352 páginas en el bolso o en desplazamientos. Para conservarlo en estantería, la cubierta flexible exige algo más de cuidado que una rígida.",
+      "texto": "352 páginas en tapa blanda forman la edición de Lumen. Los formatos disponibles recogen solo esa opción.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinato en la Casa Rosa (Los crímenes de Loeiro 1) (Narrativa), de Arantza Portabales, sitúa el asesinato en la Casa Rosa y abre Los crímenes de Loeiro. Crimen bajo la tramontana, de Mireia García Contreras, nombra la tramontana como marco, frente a los bastidores de Julia Seales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426426710",
+        "isbn-9791387640279"
       ]
     }
   ],

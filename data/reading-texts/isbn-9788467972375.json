@@ -4,20 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de fantasía en cómic y novela gráfica, en el tomo que el título lo identifica como el n.º 5 y con la mención frame art. No encaja con quien busque el inicio de la serie o una novela de fantasía solo en texto.",
+      "texto": "BILIBILI firma La bendición del oficial del cielo frame art 05: 5, cómic juvenil de fantasía. El 05 del título indica que no es el arranque de la serie frame art.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 224 páginas en castellano. Al tratarse de un tomo gráfico, el papel permite ver las páginas completas sin depender de pantalla; no hay Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Norma Editorial reúne 224 páginas en tapa blanda. Es el único formato registrado.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dan da dan 19, de Yukinobu Tatsu, también es un volumen numerado, el 19. La bendición del oficial del cielo frame art 05: 5 se diferencia por la mención frame art y por su oficial del cielo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467981483"
       ]
     }
   ],

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9789564077994",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con juristas y estudiantes que necesitan un tratado sobre derecho de quiebra, con el desarrollo amplio propio de esta clase de obra. Quien busque una introducción corta o un texto sobre otra materia de derecho encontrará aquí un enfoque especializado.",
+      "texto": "El derecho de quiebra es la materia central de Tratado De Derecho De Quiebra, de Renzo Provinciali. Su presentación como tratado responde al interés por estudiar específicamente esta rama jurídica. El enfoque se concentra en la quiebra como objeto de análisis jurídico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato práctico para la consulta frecuente en el estudio o en el despacho. Sus 472 páginas piden lectura pausada y permiten localizar cada parte del tratado con facilidad.",
+      "texto": "Las 472 páginas de Tratado De Derecho De Quiebra se publican en tapa blanda, con presentación Bunko. Ediciones Olejnik edita el volumen de Renzo Provinciali en castellano, identificado con el ISBN 9789564077994. La publicación está fechada el 11 de junio de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curso De Derecho Procesal, de Eduardo J. Couture, comparte con Tratado De Derecho De Quiebra, de Renzo Provinciali, el estudio sistemático de materias jurídicas. La diferencia está en su especialización: Eduardo J. Couture presenta una formación general en derecho procesal, mientras que Renzo Provinciali concentra su tratado en el derecho de quiebra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564077925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c1e4815742923fb",
-  "origen": "meta-web"
+  "fuente_hash": "08554aab7e956a56",
+  "origen": "copilot-web"
 }

@@ -1,31 +1,50 @@
 {
   "id": "isbn-9791387790776",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos en formación interesados en la semántica argumentativa, en un curso de 356 páginas. Quien busque divulgación ligera o narrativa encontrará un texto de estudio, firmado por Louise Behe, Marion Carel, Corentin Denuc y Julio César Machado.",
+      "texto": "Louise Behe, Marion Carel, Corentin Denuc y Julio César Machado firman este curso de semántica argumentativa. Quien estudia esa materia tiene un manual colectivo dentro de Ciencias y técnicas de la cultura.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Curso de semántica argumentativa se organiza como curso, con la semántica argumentativa como materia central. Sus 356 páginas desarrollan ese programa dentro de Ciencias y técnicas de la cultura.",
+      "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única edición es en tapa blanda, de Ediciones Trea, con 356 páginas pensadas para el estudio de la semántica argumentativa. En papel resulta más cómodo subrayar, poner separadores y volver a un apartado durante un trabajo o una clase; al no haber Kindle, quien necesite buscar términos en pantalla o llevar varios manuales en un dispositivo tendrá esa limitación.",
+      "texto": "356 páginas en tapa blanda componen el Curso de semántica argumentativa de Louise Behe, Marion Carel, Corentin Denuc y Julio César Machado. Ediciones Trea lo publicó en castellano el 2025-09-08, en Ciencias y técnicas de la cultura. El curso se ofrece en esa presentación impresa.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La difusión en archivos en el siglo XXI (Ciencias y técnicas de la cultura) comparte colección, pero trata de archivos. Este curso, en cambio, se dedica a la semántica argumentativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388179778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66673691901163c0",
+  "fuente_hash": "1b5430004bd47ca8",
   "origen": "meta-web"
 }

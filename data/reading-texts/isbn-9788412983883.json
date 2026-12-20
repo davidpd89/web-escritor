@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en biografías y memorias centradas en grandes personajes. Santiago García Lorca firma un volumen de 150 páginas, breve para quien busca una lectura extensa o una novela con trama continuada.",
+      "texto": "La cara más oculta de nuestros grandes personajes: 1 (Colección solsticio) anuncia la cara más oculta de grandes personajes. Santiago García Lorca firma 150 páginas de biografías y memorias.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,11 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, formato que protege mejor sus 150 páginas si se va a consultar o regalar. Es la única opción registrada para La cara más oculta de nuestros grandes personajes: 1 (Colección solsticio).",
+      "texto": "150 páginas en tapa dura y castellano forman La cara más oculta de nuestros grandes personajes: 1 (Colección solsticio), de Santiago García Lorca. La Playa de los Libros fecha la salida el 23 de marzo de 2026. Tapa blanda y Kindle quedan fuera de este n.º 1.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cara más oculta de isaac peral: 2 (Colección solsticio) repite fórmula y Colección solsticio con el n.º 2. Santi García Lorca centra ese título en isaac peral; Santiago García Lorca abre aquí con grandes personajes en plural.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399202861"
       ]
     }
   ],

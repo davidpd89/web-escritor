@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Átomos, neuronas y otras historias de la neurociencia (Divulgación Científica) de José Ramón Alonso encaja con quien quiere ciencia contada en relatos cortos de cerebro y psicología. No encaja con quien busque una guía clínica o un temario cerrado de psicología académica.",
+      "texto": "La neurociencia y sus historias constituyen el tema de Átomos, neuronas y otras historias de la neurociencia (Divulgación Científica), de José Ramón Alonso. El libro se sitúa entre la divulgación científica y la psicología, con las neuronas y el estudio del cerebro como referencias centrales para comprender su temática.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda sus 256 páginas permiten leer con calma y marcar historias; en Kindle se transporta completo en el móvil para consultas rápidas. Ambos formatos recogen la misma edición de Guadalmazán en castellano.",
+      "texto": "Guadalmazán ofrece Átomos, neuronas y otras historias de la neurociencia (Divulgación Científica) en tapa blanda y Kindle. La edición impresa reúne 256 páginas en castellano y tiene el ISBN 9791387941192. Su fecha de publicación es el 29 de septiembre de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Microorganismos, cerebro y control mental: Parásitos y microbios que manipulan el comportamiento (Divulgación Científica), de Raúl Rivas, comparte con el libro de José Ramón Alonso el interés por el cerebro. La diferencia está en el alcance: Átomos, neuronas y otras historias de la neurociencia (Divulgación Científica) plantea distintas historias de la neurociencia, mientras que Raúl Rivas se concentra en la influencia de parásitos y microbios sobre el comportamiento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419414953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3db68074357012bc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,28 +1,44 @@
 {
   "id": "isbn-9798191476766",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere aprender desarrollo con agentes, como plantea Ingeniería de software agéntica con inteligencia artificial: Versión OpenCode de Enrique Barros Fernández. No encaja con quien busca novela o ensayo general, porque es un manual de 198 páginas incluido en Manuales y formación.",
+      "texto": "La ingeniería de software agéntica mediante inteligencia artificial es la materia de Ingeniería de software agéntica con inteligencia artificial: Versión OpenCode. Enrique Barros Fernández identifica expresamente OpenCode como versión de referencia. El título sitúa la obra en el ámbito técnico del desarrollo de software con inteligencia artificial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda. Con 198 páginas, ese formato permite tenerlo abierto junto al teclado mientras se prueba código.",
+      "texto": "Ingeniería de software agéntica con inteligencia artificial: Versión OpenCode tiene 198 páginas en tapa blanda. La edición de Independently Published está escrita en castellano y lleva fecha del 19 de septiembre de 2026. Su ISBN es 9798191476766.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agentes IA. Despierte, comprenda, cree y visione el futuro (PROGRAMACION E INTELIGENCIA ARTIFICIAL), de Miguel Ángel Nuñez Sabin y Ramón Serrano Valero, comparte con Ingeniería de software agéntica con inteligencia artificial: Versión OpenCode el interés por los agentes de inteligencia artificial. El primero anuncia una aproximación a su comprensión y creación, mientras que Enrique Barros Fernández delimita su obra a la ingeniería de software agéntica con OpenCode.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426742063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "701527be985ac5c3",
-  "origen": "meta-web"
+  "fuente_hash": "d765f4c7f4ebcd8c",
+  "origen": "copilot-web"
 }

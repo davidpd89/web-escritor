@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Infantil y juvenil que buscan Divulgación científica sobre el mar en un volumen corto de 48 páginas en Tapa dura de Susaeta Ediciones, de Rena Ortega. No encaja con quien quiere novela con personajes y trama seguida, porque es un libro de consulta por temas marinos y no una historia continuada.",
+      "texto": "Rena Ortega dedica El sorprendente libro de las profundidades marinas al fondo del mar, dentro de un planteamiento infantil de divulgación científica. Sus 48 páginas lo dejan en formato de álbum breve, distinto de una novela infantil larga o de un libro de actividades.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 48 páginas aguantan el uso frecuente y la lectura compartida en mesa. Ese acabado protege las ilustraciones y funciona mejor para consulta y regalo que un formato blando.",
+      "texto": "Susaeta Ediciones lo publica en tapa dura como único formato disponible, sin tapa blanda, Kindle ni audiolibro. El ejemplar en castellano tiene 48 páginas y fecha de publicación en 2026.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "idioma",
         "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gravedad cero: Libro + puzle de 200 piezas comparte autora, Rena Ortega, pero añade un puzle de 200 piezas. El sorprendente libro de las profundidades marinas, en cambio, se presenta como libro sobre el mar, sin ese componente de puzle en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788482898308"
       ]
     }
   ],

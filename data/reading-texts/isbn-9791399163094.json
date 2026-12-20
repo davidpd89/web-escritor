@@ -4,22 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que buscan terror en formato manga, como propone OCHIKUBIMURA: La Aldea de los Decapitados de Cho Rokuro. No encaja con quien evite el horror explícito o espere una novela en prosa, porque esta edición es en tapa blanda y consta de 196 páginas de historieta.",
+      "texto": "Una aldea de decapitados da nombre y escenario a OCHIKUBIMURA: La Aldea de los Decapitados, de Cho Rokuro. Kibook Ediciones lo clasifica en cómic y novela gráfica y en terror, con 196 páginas en castellano. Su público es el lector adulto de manga de terror que busca una historia cerrada en un solo volumen impreso.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "formato_edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, que conserva el dibujo y la lectura página a página de OCHIKUBIMURA: La Aldea de los Decapitados. Sus 196 páginas lo hacen manejable para llevar y leer del tirón.",
+      "texto": "Kibook Ediciones imprime OCHIKUBIMURA: La Aldea de los Decapitados en tapa blanda como única opción, sin Kindle ni audiolibro. Cho Rokuro firma 196 páginas en castellano bajo el ISBN 9791399163094. La fecha editorial es 2026-10-08.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "titulo",
-        "numero_paginas"
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El niño gusano, de Hideshi Hino, concentra el terror en un niño, mientras OCHIKUBIMURA: La Aldea de los Decapitados lo extiende a una aldea entera. Carne desgarrada, de Taro Bonten, anuncia el horror desde el cuerpo desgarrado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410264588",
+        "isbn-9791387995416"
       ]
     }
   ],

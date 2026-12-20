@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un libro breve de autoayuda para salir del modo drama y aprender a dirigir los pensamientos. No encaja con quien espere novela o cómic, porque Amat Editorial lo incluye en Desarrollo personal y consta de 176 páginas en tapa blanda.",
+      "texto": "Juan Manuel Quelle titula su propuesta Piensa Bien Y Acertaras - Deja De Vivir En Modo Drama. El subtítulo Si Tu Cabeza Se Monta Peliculas Este Libro Te Enseña A Dirigirlas marca el trabajo sobre el pensamiento.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 176 páginas de Piensa Bien Y Acertaras - Deja De Vivir En Modo Drama. Si Tu Cabeza Se Monta Peliculas Este Libro Te Enseña A Dirigirlas se leen en ratos cortos y se pueden subrayar. Al estar solo en ese formato, es el que sirve para tenerlo a mano y anotar.",
+      "texto": "Amat Editorial edita Piensa Bien Y Acertaras - Deja De Vivir En Modo Drama, de Juan Manuel Quelle, en tapa blanda con 176 páginas e ISBN 9791388221224. El subtítulo Si Tu Cabeza Se Monta Peliculas Este Libro Te Enseña A Dirigirlas acompaña a esa edición con fecha de publicación 2026-10-01. No figura Kindle ni audiolibro, así que la opción es ese impreso de Amat Editorial.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las seis dimensiones de la felicidad: Una guía para vivir con plenitud cada día (Desarrollo personal) ordena su propuesta en seis dimensiones. Piensa Bien Y Acertaras - Deja De Vivir En Modo Drama parte, en cambio, de salir del modo drama.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411326414"
       ]
     }
   ],

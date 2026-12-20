@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo escucha encaja con lectores interesados en el pensamiento filosófico y acostumbrados a leer ensayos. Se aleja de las preferencias de quienes buscan una historia de ficción o un manual de aplicación práctica.",
+      "texto": "Bajo escucha, de Peter Szendy, se sitúa en la reflexión filosófica y ensayística sobre la escucha. Su enfoque interesa a lectores que buscan abordar este concepto desde el pensamiento teórico, en lugar de una exposición narrativa. Canta Mares publica la obra en castellano.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 208 páginas en papel, subrayar pasajes y añadir anotaciones al margen. La edición Kindle facilita la lectura en dispositivos electrónicos y permite ajustar el tamaño de la letra.",
+      "texto": "Bajo escucha se ofrece en tapa blanda y Kindle. La edición impresa de Canta Mares contiene 208 páginas y está publicada en castellano. Kindle constituye la alternativa digital, mientras que el ejemplar en papel lleva el ISBN 9786079711849.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apocalipsis cine, de Peter Szendy, comparte con Bajo escucha el interés por examinar una experiencia desde una perspectiva de pensamiento. La diferencia está en el objeto anunciado: Apocalipsis cine sitúa el cine en el centro de su título, mientras que Bajo escucha toma la escucha como referencia y se clasifica dentro de la filosofía y el ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789566439059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "79b46e7bf8d7623e",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

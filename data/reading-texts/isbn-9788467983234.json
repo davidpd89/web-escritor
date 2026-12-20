@@ -4,38 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror que disfrutan de las historias narradas mediante ilustraciones y viñetas. Su condición de cómic europeo lo diferencia de las novelas en prosa destinadas a quienes prefieren construir mentalmente las imágenes del relato.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Norma Editorial publica la obra de Georges Bess bajo la denominación de edición definitiva, dentro de su colección de cómic europeo. El volumen, publicado el 17 de abril de 2026, contiene 232 páginas en castellano y se presenta en tapa blanda. Se distingue por ofrecer la historia en formato de novela gráfica de terror, por lo que responde a una experiencia de lectura diferente de las ediciones literarias en prosa.",
+      "texto": "Quienes buscan terror gótico ilustrado en formato europeo encontrarán en Dracula (De George bess). Edición definitiva (Comic europeo) una propuesta firmada por Georges Bess. La ficha de Norma Editorial sitúa este título de 232 páginas dentro del cómic y la novela gráfica con fecha de publicación del 2026-04-17.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "fecha_publicacion",
         "numero_paginas",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Norma Editorial publica esta edición definitiva en castellano bajo el sello de tapa blanda, identificada con el ISBN 9788467983234. Sus 232 páginas se registran en el catálogo con fecha de publicación 2026-04-17 y la mención Comic europeo en el propio título.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "idioma",
-        "formatos_disponibles",
-        "categorias"
+        "isbn13",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 232 páginas de narrativa gráfica en un volumen con cubierta flexible. Su extensión admite tanto una lectura repartida en varias sesiones como la consulta posterior de secuencias ilustradas concretas.",
+      "texto": "Tapa blanda es el único formato registrado en el catálogo para Dracula (De George bess). Edición definitiva (Comic europeo), con 232 páginas editadas por Norma Editorial. La edición de 2026-04-17 mantiene esta encuadernación sin variantes alternativas listadas en la ficha.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aidp integral vol.6 (Nuevo p.V.P), de Mike Mignola, John Arcudi, Guy Davis comparte con Dracula (De George bess). Edición definitiva (Comic europeo) el peso del dibujo serializado, aunque el título de Georges Bess parte de una edición definitiva cerrada. Frente a Chainsaw man 21, de Tatsuki Fujimoto, el catálogo lo sitúa en una tradición de cómic europeo de 232 páginas en lugar de una entrega numerada de manga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "edicion"
+      ],
+      "enlaces": [
+        "isbn-9788467964448",
+        "isbn-9788467982114"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f5715d9c75f92561",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

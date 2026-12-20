@@ -1,39 +1,44 @@
 {
   "id": "isbn-9788412514599",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en cine negro entre 1980 y 1989, periodo que marca el título de Carlos Aguilar. No encaja con quien busque una novela negra en lugar de un libro sobre cine.",
+      "texto": "Carlos Aguilar recorre el cine negro de 1980-1989 en NOIR 80. Cine negro 1980-1989: De entre los muertos: 4 (Moviola). Es una lectura para quien sigue la colección Moviola y ese periodo concreto del género negro.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita consultar sus 304 páginas y volver a apartados concretos sobre cine negro entre 1980 y 1989. Es la única opción disponible indicada. El papel conviene para subrayar títulos y datos durante la lectura.",
+      "texto": "Carlos Aguilar aparece en Desfiladero Ediciones con 304 páginas en tapa blanda para NOIR 80. Cine negro 1980-1989: De entre los muertos: 4 (Moviola). La fecha editorial es 2023-10-23 y el ISBN, 9788412514599. Es una edición en castellano sin alternativa digital recogida.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Cine y jazz (Signo e imagen), también de Carlos Aguilar, y ambos miran al cine desde el ensayo. Aquel une cine y jazz, mientras este se limita al cine negro del periodo nombrado en el título. La diferencia ayuda a elegir entre un cruce con música o un foco de género y años.",
+      "texto": "American western en españa (Moviola), también de Carlos Aguilar, comparte colección y mirada sobre un género cinematográfico. La diferencia está en el objeto: western en españa frente al cine negro 1980-1989 de NOIR 80. Cine negro 1980-1989: De entre los muertos: 4 (Moviola).",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788437633404"
+        "isbn-9788412835656"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e48f4ff7268b001",
+  "fuente_hash": "c2750fbd00619ce4",
   "origen": "meta-web"
 }

@@ -4,33 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen la historia de un coro universitario y buscan una obra de 308 páginas sobre música, amistad y familia. No encaja con quien busca un método de técnica vocal, porque la obra se incluye en arte y diseño y narra una trayectoria colectiva.",
+      "texto": "Coro de la UPV y sus 25 años de música, amistad y familia ocupan las 308 páginas de A una voz. Universitat Politècnica de València lo presenta como volumen Institucional y bilingüe, con A una veu. El Cor de la UPV en el título.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda 25 años de música, amistad y familia ligados al Coro de la UPV, tal como recoge el subtítulo de la obra. Lo hace desde Historia y Arte y diseño en una edición en tapa blanda de 308 páginas de Editorial Universitat Politècnica de València, incluida en arte y diseño según sinopsis editorial.",
+      "texto": "Música, amistad y familia ordenan el balance de 25 años del Coro de la UPV. La doble forma A una voz y A una veu subraya su carácter institucional dentro de Universitat Politècnica de València, entre historia y arte y diseño.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "edicion",
         "editorial",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo figura en Tapa blanda. La edición es Tapa blanda · Editorial Universitat Politècnica de València, con 308 páginas en tapa blanda, manejable para lectura seguida.",
+      "texto": "308 páginas en tapa blanda de Universitat Politècnica de València forman la única presentación de A una voz. El Coro de la UPV. No constan Kindle ni audiolibro para esta edición del 2026-10-14.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La catedral de aire: La Música de la seo de Orihuela y Mathías Navarro: 5 (Patrimoni musical valencià), de Juan Pérez Berná, se ocupa de la seo de Orihuela frente al Coro de la UPV. Desmemòria Subterrània: Art, música i descaro a la València dels 90 (CATÀLEGS D'EXPOSICIONS) mira la València dels 90 desde arte y música.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491339069",
+        "isbn-9788448271787"
       ]
     }
   ],

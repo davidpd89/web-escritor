@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de misterio que quieran una novela breve, de 160 páginas, de Fergus Hume. Quien busque un thriller extenso para adultos encontrará una extensión y un público distintos.",
+      "texto": "Fergus Hume centra el misterio en Hagar y ocupa el 16 de centellas. Quien sigue esa colección puede colocarlo antes de El Diablo entre nosotros: 17 (Centellas), citado entre sus afines. Son 160 páginas publicadas por Aristas Martínez el 2025-10-20.",
       "evidencias": [
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los misterios de Hagar: 16 (centellas), de Fergus Hume, está disponible solo en tapa blanda. La edición de Aristas Martínez tiene 160 páginas en castellano, un volumen ligero para llevarlo en la mochila y leer la novela de misterio fuera de casa. Quien prefiera leer en pantalla no encontrará una versión digital.",
+      "texto": "Aristas Martínez fechó el 2025-10-20 Los misterios de Hagar: 16 (centellas) en tapa blanda. Fergus Hume suma 160 páginas en castellano. El 16 de centellas y las 160 páginas permiten distinguir este ejemplar dentro de la colección.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "fecha_publicacion",
+        "titulo",
         "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Diablo entre nosotros: 17 (Centellas), de Elisabeth Sanxay Holding, comparte Centellas y sigue en numeración al 16 de Fergus Hume. Misterio en Abantos: La séptima puerta del infierno (Los Misterios de Maen), de Enrique R. Casas, sitúa el misterio en Abantos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419550309",
+        "isbn-9788409949557"
       ]
     }
   ],

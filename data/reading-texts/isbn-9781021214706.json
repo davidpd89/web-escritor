@@ -1,31 +1,43 @@
 {
   "id": "isbn-9781021214706",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con confesores nuevos y lectores adultos interesados en reflexiones religiosas dirigidas a esa tarea. No encaja con quien busca devoción general sin relación con la confesión.",
+      "texto": "Confesores nuevos reciben esta serie de reflexiones para abrir el corazón de los pobres pecadores. Antoni Maria Claret desarrolla esa propuesta en 436 páginas, bajo el nombre Llave De Oro. La extensión marca una lectura larga sobre confesión y pecadores, no unos avisos breves.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La Tapa blanda de 436 páginas reúne la serie de reflexiones ofrecida a los confesores nuevos en un volumen de estudio. En papel es fácil consultar una reflexión, anotar una duda al margen y volver a ella antes de confesar. No es un libro ligero para llevar siempre encima, sino para tenerlo en el despacho o en la sacristía.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Abrir el corazón de los pobres pecadores es la cuestión que ordena la serie de reflexiones. El destinatario práctico son los confesores nuevos, a quienes se ofrece esa llave de oro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Camino Recto Y Seguro Para Llegar Al Cielo..., también de Antoni Maria Claret. Se diferencian en el destinatario declarado: este se ofrece a los confesores nuevos.",
+      "modulo": "que_formato_elegir",
+      "texto": "436 páginas de reflexiones para confesores nuevos componen el tomo de Legare Street Press. Salió el 2023-07-18 en castellano y en tapa blanda, como único formato disponible. Antoni Maria Claret figura como autor de esa edición.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Camino Recto Y Seguro Para Llegar Al Cielo... comparte autor, Antoni Maria Claret, pero plantea un camino hacia el cielo. Llave De Oro, Ó Série De Reflexiones Que Para Abrir El Corazón De Los Pobres Pecadores Ofrece Á Los Confesores Nuevos... se orienta a confesores nuevos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9781021164742"
@@ -34,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f86a76298bd5be5",
+  "fuente_hash": "0b2e9f2a8d9c4c9f",
   "origen": "meta-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387513245",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tu emprendedor interior: Cómo empezar, escalar y vender tu negocio (Liderazgo y gestión), de Grant Sabatier, encaja con lector de economía y empresa que quiere montar y hacer crecer un proyecto. No encaja con quien busca ficción o cómic, porque es texto práctico de gestión.",
+      "texto": "Crear un negocio, hacerlo crecer y venderlo son los objetivos que aborda Tu emprendedor interior: Cómo empezar, escalar y vender tu negocio (Liderazgo y gestión). Grant Sabatier reúne estas etapas dentro de un enfoque de emprendimiento y gestión empresarial. El contenido se orienta a personas interesadas en desarrollar una actividad empresarial desde su inicio hasta su posible venta.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,19 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tu emprendedor interior: Cómo empezar, escalar y vender tu negocio (Liderazgo y gestión), de Grant Sabatier, está en Tapa blanda de Conecta y consta de 432 páginas. Esa extensión da margen para plantillas y capítulos de escalado sin pasar a dos tomos. En tapa blanda permite subrayar, doblar esquinas y llevarlo a reuniones de economía y empresa.",
+      "texto": "Las 432 páginas de Tu emprendedor interior: Cómo empezar, escalar y vender tu negocio (Liderazgo y gestión) se presentan en tapa blanda. Conecta publica esta edición en castellano, identificada con el ISBN 9791387513245. El volumen de Grant Sabatier reúne las etapas de creación, crecimiento y venta de negocios.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Construye un negocio atómico / Build an Atomic Business, de Oso Trava, comparte con Tu emprendedor interior: Cómo empezar, escalar y vender tu negocio (Liderazgo y gestión) su atención a la construcción de negocios. El primero anuncia la creación de un negocio mediante el concepto atómico; el segundo, firmado por Grant Sabatier, delimita expresamente las etapas de empezar, escalar y vender una empresa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073880336"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0163b6fe506dc07c",
-  "origen": "meta-web"
+  "fuente_hash": "58d697fd9cf78ed9",
+  "origen": "copilot-web"
 }

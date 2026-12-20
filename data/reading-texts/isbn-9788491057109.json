@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busque un clásico de Virginia Woolf en 264 páginas tiene aquí una lectura para adultos. Quien prefiera biografías, memorias o textos muy breves se alejará de esta propuesta narrativa.",
+      "texto": "La señora Dalloway: Ediciones icónicas, de Virginia Woolf, pertenece a la narrativa clásica para adultos. Su clasificación editorial combina los clásicos con la narrativa contemporánea y la historia, mientras que Ediciones icónicas identifica la presentación concreta de esta publicación.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "264 páginas en libro de bolsillo facilitan llevar La señora Dalloway: Ediciones icónicas en el bolso o la mochila. La opción en Kindle reúne el texto en el móvil o en el lector electrónico.",
+      "texto": "La señora Dalloway: Ediciones icónicas puede adquirirse en tapa blanda y Kindle. Penguin Clásicos presenta la versión impresa como libro de bolsillo de 264 páginas, publicado en castellano el 2025-03-19. Kindle ofrece la alternativa digital de esta obra de Virginia Woolf.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
         "titulo",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al faro: Nueva traducción al español: 82 (Clásicos en español) comparte autora con La señora Dalloway: Ediciones icónicas y sitúa a una familia en una casa junto al mar. Noche y día / Night and Day ofrece otro título de Virginia Woolf para seguir comparando su narrativa.",
+      "texto": "Orlando (Contemporánea | Narrativa) comparte con La señora Dalloway: Ediciones icónicas la autoría de Virginia Woolf y su vinculación con la narrativa contemporánea. La diferencia editorial está en la presentación: Orlando aparece dentro de Contemporánea | Narrativa, mientras que La señora Dalloway se identifica como una edición icónica publicada por Penguin Clásicos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781836472568",
-        "isbn-9786073878517"
+        "isbn-9788490623831"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7de45f14959d55ee",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

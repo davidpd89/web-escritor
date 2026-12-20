@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en las historias gráficas que combinan fantasía e intriga. Su planteamiento noir permite acercarse al misterio desde el lenguaje del cómic, por lo que responde a gustos distintos de quienes buscan una novela policiaca escrita íntegramente en prosa.",
+      "texto": "German Orozco y José Luis Ucha firman un noir purpurina titulado Rainbow Hills. El paréntesis CAOS forma parte del título y Bang Ediciones lo cataloga como cómic y novela gráfica. Su extensión es de 128 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 128 páginas de narrativa gráfica. El ejemplar físico permite consultar las viñetas, observar su distribución en cada página y regresar a secuencias anteriores para seguir el desarrollo del misterio.",
+      "texto": "128 páginas en tapa blanda componen Rainbow Hills: Un noir purpurina (CAOS). Bang Ediciones registra esa única vía, en castellano y con ISBN 9788413715599. La fecha editorial es 2026-11-23.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pájaro y la serpiente (Las Tres Noches 3), de Borja González, lleva número de serie en el título, algo que Rainbow Hills no muestra y sí marca con CAOS. Bungou stray dogs 10 (Nuevo pvp), de Kafka Asagiri y Sango Harukawa, también se numera, frente al noir purpurina de German Orozco y José Luis Ucha.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467984675",
+        "isbn-9788419437150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e9c69f5c1016de2c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

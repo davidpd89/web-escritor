@@ -1,29 +1,40 @@
 {
   "id": "isbn-9791387639792",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Centrado en transformar la economía ante la urgencia ecosocial, este volumen de Sara Sama Acedo y Jesús Sanz Abad se dirige a lectores interesados en debates económicos y políticos de largo aliento. Quienes busquen ficción, divulgación ligera o un manual introductorio breve no hallarán aquí ese registro.",
+      "texto": "Sara Sama Acedo y Jesús Sanz Abad reúnen prácticas y desafíos ante la urgencia ecosocial dentro de la Serie General Universitaria. Sus 440 páginas apuntan a una lectura de economía con marco universitario, no a una guía breve de empresa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es tapa dura, adecuada para consultar un volumen de 440 páginas de Bellaterra Edicions sobre el escritorio o en biblioteca. No ofrece edición de bolsillo, lectura en Kindle ni versión en audio.",
+      "texto": "Bellaterra Edicions lo publica en tapa dura con 440 páginas. Es la única encuadernación indicada para esta edición de la Serie General Universitaria.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Planear la salida: Coordenadas para transitar el capitaloceno (GENERAL), de Antonio Calleja-López y Ekaitz Cancela, comparte la preocupación por salir del modelo actual. Transformar la economía se centra en prácticas ante la urgencia ecosocial, mientras aquel título se formula como coordenadas para transitar el capitaloceno.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410344242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5181bc90e0b80702",
-  "origen": "gemini-web"
+  "fuente_hash": "f7b7b6548fca936b",
+  "origen": "meta-web"
 }

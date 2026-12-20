@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores atraídos por la divulgación científica y los procesos terrestres explicados en castellano por Erik Simões. Quien busque ficción narrativa o un tratado de gestión ajeno a las ciencias de la Tierra quedará fuera de su foco. Lo edita Fundación Universitaria Iberoamericana.",
+      "texto": "La Tierra como sistema dinámico es el planteamiento de Erik Simões en La Tierra Dinámica, clasificado en divulgación científica. Quien busque una explicación breve sobre el planeta, en 118 páginas y desde Fundación Universitaria Iberoamericana, encontrará ese alcance reducido frente a un tratado extenso.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con 118 páginas compactas para consulta directa o lectura en sesiones cortas. Su cubierta rígida protege bien el volumen en bibliotecas de consulta o como regalo académico. No contempla ediciones en tapa blanda, Kindle ni audiolibro.",
+      "texto": "Fundación Universitaria Iberoamericana lo publica en tapa dura con 118 páginas. Es el único formato disponible.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Curiosonautas. El planeta Tierra y sus fenómenos, de Mar Gómez, también trata el planeta Tierra y sus fenómenos. La Tierra Dinámica pone el acento en el carácter dinámico de la Tierra.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491225539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3801f85701caec5f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

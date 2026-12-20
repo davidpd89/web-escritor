@@ -4,36 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensada para quienes desean leer el tratado de Sun Tzu en una edición de bolsillo vinculada al poder, la política y la historia; no encaja con quien busca un comentario exhaustivo de gran volumen. Su catálogo abarca poder y política, historia y política y actualidad.",
+      "texto": "Los lectores interesados en filosofía y poder hallan en este volumen de Sun Tzu una traducción reciente en bolsillo. Penguin Clásicos lo edita en castellano con 136 páginas y fecha de publicación del 2024-07-04.",
       "evidencias": [
         "autores",
-        "categorias",
-        "edicion"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se presenta como una nueva traducción dentro de la colección Ediciones icónicas de Penguin Clásicos. Publicada en julio de 2024 en formato de libro de bolsillo, reúne 136 páginas.",
+      "texto": "Su rasgo propio es figurar como nueva traducción dentro de Penguin Clásicos, en formato de bolsillo de 136 páginas. El registro corresponde al ISBN 9788491057123, publicado en castellano el 2024-07-04.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
-        "fecha_publicacion",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 136 páginas en formato de bolsillo. Encaja en trayectos o lecturas rápidas por su tamaño compacto, aunque no ofrece alternativa en tapa dura ni edición digital.",
+      "texto": "Conviene elegir este ejemplar si buscas una edición de bolsillo breve: Penguin Clásicos lo ofrece en tapa blanda con 136 páginas en castellano. Al no figurar edición digital ni tapa dura en el catálogo, la decisión pasa por aceptar su extensión contenida de 136 páginas. Queda registrado con el ISBN 9788491057123 y fecha de publicación del 2024-07-04.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a El Príncipe: Introducción de Manuel Arias Maldonado, de Nicolás Maquiavelo, comparte el examen del poder en la tradición clásica, pero aquí el eje es el tratado de Sun Tzu. En comparación con El banquete: Ediciones icónicas, de Platón, se mantiene en la misma línea de edición clásica en castellano, con un planteamiento estratégico en vez de dialógico.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491058199",
+        "isbn-9788491055891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a809af1694cae03a",
+  "fuente_hash": "deb6885db4629a3c",
   "origen": "gemini-web"
 }

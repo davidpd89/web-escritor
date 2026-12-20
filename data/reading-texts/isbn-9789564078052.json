@@ -1,33 +1,44 @@
 {
   "id": "isbn-9789564078052",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Integridad Patrimonial, Extincion De Dominio Y Compliance de Emilio J. Urbina Mendoza encaja con quien trabaja en derecho y quiere un volumen de 206 páginas sobre integridad patrimonial y compliance. Quien busque ficción o una introducción ajena al derecho no encaja con este título.",
+      "texto": "Compliance e integridad patrimonial definen Integridad Patrimonial, Extincion De Dominio Y Compliance, de Emilio J. Urbina Mendoza. La extinción de dominio completa el objeto jurídico en 206 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Integridad Patrimonial, Extincion De Dominio Y Compliance de Emilio J. Urbina Mendoza solo está en Tapa blanda. Son 206 páginas en tapa blanda (Bunko) de Ediciones Olejnik, manejable en despacho para marcar epígrafes y llevar a vistas; al no existir en Kindle ni en tapa dura, no ofrece lectura con tamaño de letra variable en el móvil ni volumen pensado para relectura intensiva.",
+      "texto": "206 páginas en tapa blanda (Bunko) forman Integridad Patrimonial, Extincion De Dominio Y Compliance, de Emilio J. Urbina Mendoza. Ediciones Olejnik lo publica en castellano, ISBN 9789564078052, fecha 2026-10-27. No consta en Kindle ni en audiolibro para este texto jurídico.",
       "evidencias": [
+        "numero_paginas",
+        "edicion",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mecanismos Anormales De Extincion Del Acto Administrativo, de Cristian M. Sepulveda Videla, comparte la extinción como figura. Allí recae sobre el acto administrativo; aquí, sobre el dominio, junto a compliance.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789564077918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60e1cda70475e99e",
+  "fuente_hash": "c5894ab01814e9ab",
   "origen": "meta-web"
 }

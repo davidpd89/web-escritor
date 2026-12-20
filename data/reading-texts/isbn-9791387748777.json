@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en comparar distintas versiones lingüísticas de una misma obra. Su carácter bilingüe responde también al interés por la traducción literaria, frente a quienes buscan una historia desarrollada mediante capítulos narrativos.",
+      "texto": "Kaveh Akbar firma un poemario bilingüe titulado Dios me hizo el agujero de la boca: Edición bilingüe. Quien lee poesía cotejando dos lenguas encuentra aquí esa doble presentación.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El carácter bilingüe distingue esta edición de Dios me hizo el agujero de la boca: Edición bilingüe. Blackie Books publica la obra de Kaveh Akbar en tapa dura, con una extensión de 184 páginas y fecha de publicación del 23 de septiembre de 2026.",
+      "texto": "Blackie Books publica esta edición bilingüe en castellano el 2026-09-23. El rasgo que la distingue queda en el propio título de Kaveh Akbar, frente a una edición solo en una lengua.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "formato_edicion",
-        "numero_paginas",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 184 páginas de esta edición bilingüe de poesía. La encuadernación rígida protege el volumen durante consultas repetidas, especialmente cuando la lectura implica detenerse y comparar las distintas versiones lingüísticas de los textos.",
+      "texto": "184 páginas en tapa dura componen el volumen de Blackie Books. No hay tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Devociones. Poesía reunida (edición bilingüe inglés-español): Poesía reunida / Collected Poetry, de Mary Oliver, coincide en poesía bilingüe inglés-español. Frente a esa poesía reunida, Dios me hizo el agujero de la boca: Edición bilingüe se presenta como un libro concreto de Kaveh Akbar.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426431943"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e01ba73b708328e3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

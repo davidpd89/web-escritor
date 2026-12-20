@@ -1,28 +1,41 @@
 {
   "id": "isbn-9798905044205",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a especialistas, investigadores y lectores interesados en el derecho público de Venezuela y en el trabajo de Allan R Brewer-Carías. No encaja con quien busca una obra continua de divulgación o ficción, ya que se trata de una revista periódica de 468 páginas.",
+      "texto": "Derecho publico en Venezuela define el ámbito de este número de revista firmado por Allan R Brewer-Carías. Corresponde a enero-junio 2026, por lo que funciona como entrega periódica y no como monografía cerrada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda facilita archivar y consultar los 468 páginas de este número semestral en bibliotecas o mesas de trabajo. No dispone de versión para lector digital ni audiolibro, por lo que exige acceso físico al ejemplar.",
+      "texto": "468 páginas en tapa blanda forman el número enero-junio 2026 de Revista de derecho publico (Venezuela). Fundacion Editorial Juridica Venezolana lo publica en castellano con Allan R Brewer-Carías como autor consignado.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ley Organica de Minas acota su materia a una ley concreta, frente al alcance general de una revista de derecho publico. Este número además lleva fecha de enero-junio 2026, mientras aquel título se identifica por su norma minera.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798901559307"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e871bf571ace230",
-  "origen": "gemini-web"
+  "fuente_hash": "77f6456e9e94487a",
+  "origen": "meta-web"
 }

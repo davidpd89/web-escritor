@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en una historia personal vinculada al cromosoma XXY, contada por Enrique R. Casas. No encaja con quien busca ficción de misterio, porque This is me: La historia del cromosoma XXY se presenta desde una experiencia propia.",
+      "texto": "This is me: La historia del cromosoma XXY, de Enrique R. Casas, pone ese cromosoma en el centro de una historia personal. Se sitúa entre biografías y memorias y público juvenil, en 210 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "This is me: La historia del cromosoma XXY se ofrece en tapa blanda, en una edición de Enrique Ricardo Casas de Santiago de 210 páginas. Ese grosor permite leerlo de forma seguida o llevarlo en la mochila sin cargar con un volumen pesado, y la cubierta flexible facilita abrirlo para subrayar pasajes. Al ser el único formato disponible, quien prefiera leer en el móvil o escuchar la historia de Enrique R. Casas no tiene esa alternativa en esta edición.",
+      "texto": "This is me: La historia del cromosoma XXY, de Enrique R. Casas, se publica en tapa blanda con Enrique Ricardo Casas de Santiago. La edición en castellano tiene 210 páginas y fecha del 12 de diciembre de 2026. Entre los formatos disponibles no aparecen Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Misterio en Abantos: La séptima puerta del infierno (Los Misterios de Maen) comparte autor, Enrique R. Casas, pero anuncia un misterio frente a la historia del cromosoma XXY. Cuando el deporte te abandona (No Ficción) gira en cambio sobre el deporte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409949557",
+        "isbn-9788410075238"
       ]
     }
   ],

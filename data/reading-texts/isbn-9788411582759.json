@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Ilíada: Volume 8 (Tiempo de clásicos), de Pau Sabaté Marqués, acerca un clásico a público infantil con aventuras. Quien quiera la obra adulta completa o una historia contemporánea encontrará una versión infantil de 168 páginas.",
+      "texto": "Tiempo de clásicos acoge La Ilíada: Volume 8, de Pau Sabaté Marqués. Infantil y novela histórica coinciden en una edición de 168 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pau Sabaté Marqués adapta La Ilíada: Volume 8 (Tiempo de clásicos) en 168 páginas en tapa dura de Combel Editorial, adecuada para relectura infantil, aula y biblioteca donde el ejemplar pasa por varias manos. Entre los formatos disponibles aparece únicamente esa edición rígida, sin tapa blanda para aligerar la mochila ni Kindle para leer en el móvil. Quien lo quiera dentro de una colección de clásicos lo conservará mejor; quien busque el mínimo peso tendrá que asumir la cubierta dura.",
+      "texto": "Combel Editorial presenta en tapa dura La Ilíada: Volume 8 (Tiempo de clásicos), con fecha 2026-02-01. Son 168 páginas en castellano y es el único formato disponible, sin tapa blanda ni Kindle. Para seguir Tiempo de clásicos, la referencia física es ese volumen duro numerado como Volume 8.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "categorias"
+        "edicion",
+        "titulo",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mía Fantasía 10. La cueva de los monstruos: Volume 10, de Elisenda Roca, comparte numeración de volumen con La Ilíada: Volume 8 (Tiempo de clásicos). La Maga Blue 1. Descubre la Magia, de Mireia Aleu, pone la magia en el título, frente al rótulo Tiempo de clásicos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411583572",
+        "isbn-9791388217234"
       ]
     }
   ],

@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el romance en castellano y quiere continuar la Serie Atenea 2 de Arantxa Alarcón en la edición de Grijalbo. No encaja con quien evita las novelas románticas de 464 páginas en tapa blanda o busca una historia autoconclusiva sin serie.",
+      "texto": "Abismo (Serie Atenea 2) (Ficción), de Arantxa Alarcón, pertenece al romance y forma parte de Serie Atenea. El título lo identifica como el n.º 2, una referencia relevante para quienes siguen esta serie. Grijalbo publica esta entrega en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Abismo (Serie Atenea 2) (Ficción) está disponible en Tapa blanda, con 464 páginas en edición de Grijalbo. Ese formato facilita llevarlo, anotar y retomar la lectura de una segunda entrega sin peso extra.",
+      "texto": "Abismo (Serie Atenea 2) (Ficción) tiene 464 páginas en tapa blanda. Grijalbo publica esta edición en castellano, firmada por Arantxa Alarcón. El volumen corresponde a la entrega identificada como 2 dentro de Serie Atenea.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alguien nuevo (Serie Alguien 1) (Ficción crossover), de Laura Kneidl, comparte con Abismo (Serie Atenea 2) (Ficción) su presentación como ficción vinculada a una serie. La diferencia está en la posición anunciada: el título de Laura Kneidl identifica el n.º 1 de Serie Alguien, mientras que el de Arantxa Alarcón identifica el n.º 2 de Serie Atenea y pertenece al romance.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427224643"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c6e39d64dbf0dcfd",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

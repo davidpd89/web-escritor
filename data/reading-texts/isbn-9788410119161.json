@@ -1,27 +1,44 @@
 {
   "id": "isbn-9788410119161",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja o convive con personas con autismo y busca estrategias concretas para la flexibilidad, como indica Flexibilidad en autismo. Estrategias para su mejora. de Ana Molina Montes. No encaja con quien busca una novela o una guía general sin foco en autismo y en pautas de mejora.",
+      "texto": "Ana Molina Montes aborda la flexibilidad en autismo y las estrategias para su mejora, según el título completo. Quien trabaja ese aspecto concreto encuentra el tema delimitado desde la portada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo circula en Tapa blanda, con 152 páginas. Ese soporte facilita subrayar y llevarlo entre casa, aula o consulta, y su extensión contenida permite consultarlo por bloques con manejo sencillo para uso diario.",
+      "texto": "Flexibilidad en autismo. Estrategias para su mejora., de Ana Molina Montes, suma 152 páginas en tapa blanda. Ciencias de la Educacion Preescolar y Especial lo publica en castellano el 2026-10-01, sin Kindle ni audiolibro entre los formatos disponibles. Su ISBN, 9788410119161, corresponde a esa única edición impresa.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Educación e inclusión en contextos de vulnerabilidad. Desafíos sociales y estrategias transformadoras (Plural) amplía el marco a la vulnerabilidad y la inclusión. Flexibilidad en autismo. Estrategias para su mejora., de Ana Molina Montes, se concentra en la flexibilidad dentro del autismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370384142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "859041d7ae681bbb",
+  "fuente_hash": "e9d1237ac30b1516",
   "origen": "meta-web"
 }

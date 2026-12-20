@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El espacio y los dibujos de neón son los elementos que identifica Susaeta - El espacio (Doodles de neón). Es una publicación infantil de 32 páginas para quien busca una temática espacial vinculada al dibujo. No responde a quien necesita un tratado de astronomía ni una novela extensa de ciencia ficción.",
+      "texto": "El espacio es el escenario elegido para este Doodles de neón infantil de Susaeta Ediciones. Sus 32 páginas, clasificadas también en ocio y aficiones, se distinguen por ese motivo frente a animales o unicornios de la misma colección. Consta en castellano desde el 2026-04-14.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 32 páginas y tapa blanda, Susaeta - El espacio (Doodles de neón) ofrece una edición física breve. La cubierta flexible permite transportarlo junto a otros cuadernos, mientras que el papel proporciona un soporte directo para consultar sus páginas. Su presentación responde a la búsqueda de un libro infantil manejable.",
+      "texto": "32 páginas en tapa blanda definen Susaeta - El espacio (Doodles de neón). Susaeta Ediciones no registra otro formato para esta edición en castellano. El ISBN 9791370340049 la distingue de los demás volúmenes Doodles de neón.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Mundo animal (Doodles de neón), de Susaeta Ediciones, comparte la colección Doodles de neón. Aquí el motivo es el espacio, mientras aquel volumen se ocupa del mundo animal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370340056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0cc89ca738f7d92",
-  "origen": "copilot-web"
+  "fuente_hash": "dd4a37db3a9f82b7",
+  "origen": "meta-web"
 }

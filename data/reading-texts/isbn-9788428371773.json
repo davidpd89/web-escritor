@@ -1,31 +1,40 @@
 {
   "id": "isbn-9788428371773",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en Seguridad y Medio Ambiente y necesita el manual Medios de protección y armamento (Seguridad y Medio Ambiente) de Antonio Gómez Montolío. Quien busque novela, ensayo divulgativo o lectura general no encontrará aquí ese enfoque, porque la obra se encuadra en Manuales y formación.",
+      "texto": "Medios de protección y armamento (Seguridad y Medio Ambiente), de Antonio Gómez Montolío, trata medios de protección y armamento dentro de Seguridad y Medio Ambiente. Ediciones Paraninfo lo publica el 21 de agosto de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Medios de protección y armamento (Seguridad y Medio Ambiente) de Antonio Gómez Montolío está en Tapa blanda, con 250 páginas y edición de Ediciones Paraninfo en castellano. Ese soporte en papel facilita subrayar normativa, llevar el manual al aula y abrirlo sobre la mesa de trabajo para consultas rápidas.",
+      "texto": "250 páginas componen Medios de protección y armamento (Seguridad y Medio Ambiente). Consta en tapa blanda, sin otro formato.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Psicología aplicada a la protección de personas y bienes (Seguridad y Medio Ambiente), de Vanessa Viqueira García, comparte la colección Seguridad y Medio Ambiente y la protección como tema. Difiere en el enfoque: psicología aplicada a personas y bienes allí, medios de protección y armamento en Medios de protección y armamento (Seguridad y Medio Ambiente).",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428363419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "237abf077e6917e1",
+  "fuente_hash": "06a0412d0b2e2df4",
   "origen": "meta-web"
 }

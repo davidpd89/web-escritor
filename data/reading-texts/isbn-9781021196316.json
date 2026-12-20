@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Tribunal De La Sangre, Ó, Los Secretos Del Rey: Novela Histórica..., de Ramón Ortega y Frías, encaja con lectores que buscan una novela histórica larga y con intriga de corte. Sus 876 páginas piden una lectura de largo recorrido. No encaja con quien busca una novela corta o un ensayo histórico.",
+      "texto": "Ramón Ortega y Frías firma una novela histórica centrada en los secretos del rey y en un tribunal de la sangre. Sus 876 páginas piden una lectura adulta y sostenida, atenta a la intriga palaciega que anuncia el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, así que no hay que elegir entre ediciones. Sus 876 páginas forman un volumen muy extenso, más cómodo para leer en casa por capítulos. La tapa blanda lo mantiene manejable dentro de esa extensión.",
+      "texto": "876 páginas en tapa blanda forman la edición de Legare Street Press de El Tribunal De La Sangre, Ó, Los Secretos Del Rey: Novela Histórica..., de Ramón Ortega y Frías. Publicada el 2023-07-18 y en castellano, esa encuadernación es el único formato disponible, así que la decisión pasa por asumir un volumen histórico muy extenso en papel.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a El Diablo En Palacio... comparte autor, Ramón Ortega y Frías, y el palacio como espacio de poder. Frente a Cid Rodrigo De Vivar (el Cid Campeador): Novela Histórica Original..., de Manuel Fernández Y González, aquí el foco anunciado son los secretos del rey, no un héroe nombrado en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021172082",
+        "isbn-9781021295750"
       ]
     }
   ],

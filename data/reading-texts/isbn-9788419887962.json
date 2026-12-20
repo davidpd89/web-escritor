@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el patrimonio religioso de Toledo y en su relación con la historia y el arte. Su atención a las ermitas responde a un interés más específico que el de quienes buscan una introducción general a la historia de la ciudad.",
+      "texto": "Interesados en el patrimonio local de Toledo encuentran en Diez ermitas de Toledo un recorrido de Inés SÁNCHEZ GARCÍA centrado en diez templos menores. El cruce entre historia y arte y diseño atrae a quienes rastrean la evolución material de la ciudad. Se ajusta a lectores que prefieren monografías acotadas a un conjunto de edificios.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 166 páginas dedicadas al patrimonio religioso de Toledo. El formato permite utilizar el ejemplar como lectura en casa o llevarlo durante desplazamientos relacionados con el conocimiento de la ciudad y sus ermitas.",
+      "texto": "Presenta 166 páginas en rústica editadas por Editorial Ledoria el 23 de noviembre de 2026 en castellano. Solo dispone de esta edición impresa en el catálogo, sin versiones digitales ni audiolibro. Las 166 páginas reparten el estudio de las diez ermitas en un formato manejable.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Edificios de Sevilla y el siglo XX, de Fausto Arboledas Sánchez, este volumen se circunscribe a Toledo y a diez ermitas concretas en lugar de abarcar la arquitectura del siglo XX en Sevilla. Con Arganzuela: Atocha Delicias Legazpi, de José María Sánchez Molledo, Nicolás Ferrando, coincide en el enfoque urbano-territorial, aunque aquí el eje recae en ermitas toledanas.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788415801788",
+        "isbn-9788412673890"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0e92943b8f8d4596",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cuidar la espalda desde el movimiento, la mente, la comida y el sueño, como anuncia el título de Anisha Joshi. No encaja con quien solo quiere ejercicios sueltos o una dieta cerrada, porque el planteamiento reúne varios frentes de salud. Sus 288 páginas piden una lectura seguida, no una consulta de una tarde.",
+      "texto": "El cuidado de la espalda mediante el movimiento, la alimentación, el descanso y la atención a la mente es el objetivo de Una espalda sana: Moverse, cuidar la mente, comer bien y dormir mejor. Anisha Joshi relaciona la salud de la espalda con distintos hábitos de bienestar, en lugar de limitar el tema al ejercicio físico. El planteamiento integra aspectos corporales y mentales.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, un formato manejable para leer en casa y volver a apartados concretos. Con 288 páginas, se transporta sin el peso de un volumen mayor y sirve también como regalo para quien se interesa por la salud de la espalda.",
+      "texto": "Una espalda sana: Moverse, cuidar la mente, comer bien y dormir mejor se publica en tapa blanda y tiene 288 páginas. Hestia firma esta edición en castellano de la obra de Anisha Joshi. El ejemplar está identificado con el ISBN 9791387852160.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comer bien para no deprimirse: La dieta de la microbiota para cuidar tu salud mental (Salud natural), de Guillaume Fond, comparte con Una espalda sana: Moverse, cuidar la mente, comer bien y dormir mejor la relación entre alimentación y bienestar mental. La diferencia está en el alcance: Guillaume Fond se centra en la microbiota y la salud mental, mientras que Anisha Joshi combina alimentación, movimiento, descanso y cuidado de la mente alrededor de la salud de la espalda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411191500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "be0c1ee0dd076997",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

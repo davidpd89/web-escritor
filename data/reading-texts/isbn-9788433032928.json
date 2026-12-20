@@ -1,31 +1,44 @@
 {
   "id": "isbn-9788433032928",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de psicología que siguen la Biblioteca de Psicología y aceptan un volumen de 384 páginas de Carlos Pitillas Salvá. No encaja con quien busca autoayuda breve, porque la edición se sitúa en psicología y ensayo.",
+      "texto": "Carlos Pitillas Salvá firma un volumen de la Biblioteca de Psicología, numerado como 285 en el título. Quien busca un texto de psicología y ensayo en castellano encuentra aquí esa combinación, con Desclée de Brouwer como editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caminar sobre las huellas: 285 (Biblioteca de Psicología), de Carlos Pitillas Salvá, se ofrece en Tapa blanda con 384 páginas de Desclée de Brouwer. Para estudio conviene ese papel flexible si se va a subrayar, poner notas al margen y consultar capítulos marcados; para llevarlo a diario, el volumen exige mochila o bolso amplio.",
+      "texto": "Caminar sobre las huellas: 285 (Biblioteca de Psicología), de Carlos Pitillas Salvá, solo consta en tapa blanda de Desclée de Brouwer. Son 384 páginas en castellano, fechadas el 2025-01-02, de modo que no hay alternativa en tapa dura, Kindle ni audiolibro para este volumen 285 de la colección.",
       "evidencias": [
         "titulo",
         "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a La confianza en psicoterapia: 282 (Biblioteca de Psicología), comparte colección y cercanía numérica dentro de Biblioteca de Psicología. Se diferencia porque aquel título nombra la confianza en psicoterapia, mientras Caminar sobre las huellas: 285 (Biblioteca de Psicología) presenta su tema desde la imagen de las huellas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433032775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36fcb8b33557bb7a",
+  "fuente_hash": "5fd4d0d7e9e49131",
   "origen": "meta-web"
 }

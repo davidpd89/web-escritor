@@ -4,34 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas interesadas en la trayectoria vital de la pianista Sara Guzman y en la historia vinculada al arte. Quienes busquen ficción narrativa o un tratado técnico de interpretación musical encontrarán un enfoque distinto al esperado.",
+      "texto": "Sara Guzman como pianista centra este ensayo biográfico de Francisco Javier Laso Guzmán. Quien busca una trayectoria artística contada desde el silencio de una artista encuentra aquí ese foco, sin recorrido por otros intérpretes.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El volumen se aproxima a la figura de Sara Guzman desde el cruce entre la vida personal y el ámbito artístico. Francisco Javier Laso Guzmán firma esta obra publicada por Editorial Amarante en septiembre de 2021.",
+      "texto": "El silencio anunciado en el título articula el acercamiento a Sara Guzman como pianista. Francisco Javier Laso Guzmán lo plantea en Ensayo y biografias, con Editorial Amarante situándolo también en arte y diseño e historia. Esa triple adscripción marca un retrato artístico, no una crónica de conciertos.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "fecha_publicacion",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible en tapa blanda reúne 255 páginas en un formato manejable para lectura en casa o en desplazamientos. Resulta adecuada para subrayar o conservar en estantería sin el peso de una encuadernación rígida.",
+      "texto": "255 páginas componen El silencio de una artista, la pianista Sara Guzman en Editorial Amarante, publicado en 2021-09-01. Francisco Javier Laso Guzmán consta únicamente en tapa blanda en castellano, con ISBN 9788412408072. Kindle y audiolibro quedan fuera de los formatos disponibles para este ensayo biográfico.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Correspondencia, de Arnold Schönberg, comparte el terreno musical, aunque su forma es epistolar frente al ensayo biográfico sobre Sara Guzman. Cómo cambiar tu vida con Sorolla (Ensayo), de César Suárez, también parte de un artista, pero desplaza el centro hacia Sorolla.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399308907",
+        "isbn-9788426418005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ca122369b6fede4f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

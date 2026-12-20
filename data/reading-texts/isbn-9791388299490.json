@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en la expresión de las emociones mediante imágenes de la naturaleza. La asociación entre la tristeza y el paisaje marítimo apunta hacia una lectura contemplativa, alejada de las expectativas de quienes buscan una narración centrada en acontecimientos.",
+      "texto": "Iván Mariscal reúne en Iguanas en Dinamarca (Eria) un poemario breve de 78 páginas publicado por Eolas Ediciones. La imagen repetida de la orilla cuando el mar se va, unida a «No estés triste», marca un tono de pérdida y consuelo. El título mezcla iguanas y Dinamarca, así que la extrañeza geográfica forma parte de la propuesta poética desde la cubierta.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 78 páginas en castellano, la edición en tapa blanda presenta una extensión reducida para una obra poética. Permite alternar sesiones breves con relecturas pausadas y transportar el volumen sin la carga de una recopilación extensa.",
+      "texto": "78 páginas tiene Eolas Ediciones para este poemario en castellano. El formato disponible es tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la deriva (Eria), de Bartolomé Ferrando, comparte con Iguanas en Dinamarca (Eria) la colección Eria y una imagen de desplazamiento en el título. Animalia: (A la rueda, rueda) (Eria), de Cecilia Domínguez Luis, también pertenece a Eria. Frente a ambos, el libro de Iván Mariscal se distingue por unir iguanas y Dinamarca en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387753757",
+        "isbn-9791387753788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d8e80d4c760546fb",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

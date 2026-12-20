@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Doce Libros Del Emperador Marco Aurelio, de Marcus Aurelius y Jacinto Díaz de Miranda, encaja con quien lee filosofía y quiere los doce libros del emperador en 216 páginas. Quien busque ficción o un ensayo breve encontrará aquí un texto de otra tradición.",
+      "texto": "Marcus Aurelius y Jacinto Díaz de Miranda firman Los Doce Libros Del Emperador Marco Aurelio, filosofía repartida en doce libros. Sus 216 páginas lo hacen un volumen adulto contenido para leer al emperador Marco Aurelio sin una edición de obras completas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los Doce Libros Del Emperador Marco Aurelio, de Marcus Aurelius y Jacinto Díaz de Miranda, se ofrece en tapa blanda de Legare Street Press. Con 216 páginas en castellano, permite leer los doce libros por separado y releer cada libro sin buscar en un archivo digital. Esta ficha no lista Kindle ni audiolibro.",
+      "texto": "216 páginas en tapa blanda forman Los Doce Libros Del Emperador Marco Aurelio, de Marcus Aurelius y Jacinto Díaz de Miranda. Legare Street Press lo publicó el 2023-07-18 en castellano y esa encuadernación es el único formato disponible.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obras Completas De Marco Tulio Cicerón ..., de Marcus Tullius Cicero, reúne obras completas. Los Doce Libros Del Emperador Marco Aurelio se limita a doce libros atribuidos al emperador, frente al Arte De Pensar Ò Logica Admirable ... centrado en pensar y en la lógica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021167248",
+        "isbn-9781021293459"
       ]
     }
   ],

@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan humor en cómic y ya conocen la serie de Kiyohiko Azuma. El título lo identifica como el n.º 16, así que quien empiece ahora entra en una serie larga.",
+      "texto": "Kiyohiko Azuma llega a ¡Yotsuba! 16 con un cómic de humor de orientación juvenil. El número del título indica una serie larga, no un primer tomo de ¡Yotsuba!. La lectura pide familiaridad previa con las entregas anteriores.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¡Yotsuba! 16, de Kiyohiko Azuma, viene en tapa blanda en castellano, con 256 páginas de Norma Editorial y publicación editorial el 6 de marzo de 2026. Su grosor da para varias sesiones de humor sin pasar al siguiente tomo, aunque pesa más en la mochila que una entrega breve. En la estantería se distingue por la numeración del título, útil si ya se colecciona la serie.",
+      "texto": "256 páginas reúne ¡Yotsuba! 16, de Kiyohiko Azuma, publicado por Norma Editorial el 6 de marzo de 2026. Es una edición en castellano de cómic y novela gráfica con humor. La única encuadernación disponible es la tapa blanda.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hombre y el gato 03: 3, de Umi Sakurai, comparte el cómic seriado con un animal en el título. ¡Yotsuba! 16 se diferencia por su numeración más alta y por la autoría de Kiyohiko Azuma.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467946482"
       ]
     }
   ],

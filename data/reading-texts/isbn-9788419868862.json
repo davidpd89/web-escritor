@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hagrid centra este volumen breve de Pocket Potters - Hagrid: 6 (Harry Potter), de J.K. Rowling, pensado para público infantil que ya conoce ese mundo mágico. Quien busque una novela larga de fantasía encontrará solo 32 páginas, así que no sustituye a una lectura extensa.",
+      "texto": "Hagrid es el personaje que identifica esta entrega infantil de Pocket Potters, dentro del universo de Harry Potter. El título incorpora el número 6 y la obra de J.K. Rowling tiene 32 páginas, una extensión breve centrada en una figura concreta de la serie.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,36 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 32 páginas se presentan en tapa dura, un formato manejable para hojear y guardar junto a otros títulos de Harry Potter. Al constar únicamente ese formato, la elección queda entre leerlo en papel o no leer esta edición.",
+      "texto": "Pocket Potters - Hagrid: 6 (Harry Potter) se publica en tapa dura, con 32 páginas en castellano. Salamandra fecha esta edición el 2026-09-03 y mantiene la identificación de Hagrid dentro de la colección Pocket Potters.",
       "evidencias": [
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pocket Potters - Dobby: 7 (Harry Potter) comparte con Pocket Potters - Hagrid: 6 (Harry Potter) la estructura de un volumen dedicado a un personaje del universo de J.K. Rowling. Los títulos identifican personajes distintos y los números 7 y 6, respectivamente, dentro de Pocket Potters; esa diferencia permite distinguir ambas entregas sin confundirlas con los números de las novelas principales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419868855",
+        "isbn-9788419868442",
+        "isbn-9788419868459",
+        "isbn-9788419868602",
+        "isbn-9788419868596"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "728bc7a7abc13d9d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

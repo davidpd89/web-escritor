@@ -1,35 +1,37 @@
 {
   "id": "isbn-9791399169225",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un viaje iniciático por Segovia, Sepúlveda, Burgos y Soria alrededor del Santo Grial, contado por Mario Roso de Luna. No encaja con quien busca una guía turística al uso, porque La Demanda del Santo Grial: Un viaje iniciático por tierras de Segovia, Sepúlveda, Burgos y Soria se inscribe en Religión y espiritualidad y la editorial lo sitúa en terror, fantasía.",
+      "texto": "La búsqueda iniciática del Santo Grial por tierras castellanas constituye el eje de esta obra de Mario Roso de Luna. La Demanda del Santo Grial: Un viaje iniciático por tierras de Segovia, Sepúlveda, Burgos y Soria interesa a lectores adultos que buscan una aproximación espiritual vinculada a lugares concretos de Segovia, Sepúlveda, Burgos y Soria.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, que para 138 páginas resulta manejable para llevar a las visitas por Segovia, Sepúlveda, Burgos y Soria. La edición de La Sierra del Dragón Editorial mantiene el texto en castellano en un volumen ligero para consulta en ruta.",
+      "texto": "Las 138 páginas de La Demanda del Santo Grial se presentan en tapa blanda. La Sierra del Dragón Editorial publica la obra de Mario Roso de Luna en castellano, con el ISBN 9791399169225; esta edición reúne el recorrido iniciático por Segovia, Sepúlveda, Burgos y Soria.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "autores",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Tíbet y la teosofía: Apuntes de un filósofo: 10 (BIBLIOTECA MARIA ROSO DE LUNA) comparte autor con La Demanda del Santo Grial: Un viaje iniciático por tierras de Segovia, Sepúlveda, Burgos y Soria, Mario Roso de Luna, y el encuadre teosófico. Se diferencia en objeto: uno trata el Tíbet y la teosofía, el otro articula un viaje iniciático ligado al Santo Grial por tierras de Segovia, Sepúlveda, Burgos y Soria.",
+      "texto": "El Tíbet y la teosofía: Apuntes de un filósofo: 10 (BIBLIOTECA MARIA ROSO DE LUNA) comparte con La Demanda del Santo Grial el interés de Mario Roso de Luna por relacionar espiritualidad y territorios concretos. El primero vincula el Tíbet con la teosofía desde unos apuntes filosóficos; el segundo plantea una búsqueda iniciática del Santo Grial situada en Segovia, Sepúlveda, Burgos y Soria.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791388308123"
@@ -38,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f99d781e40b3086e",
-  "origen": "meta-web"
+  "fuente_hash": "338c7ba8f900b8c9",
+  "origen": "copilot-web"
 }

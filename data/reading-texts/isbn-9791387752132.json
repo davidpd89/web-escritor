@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Jane Austen y busca una lectura breve de clásicos; Lady Susan (Clásicos ilustrados) se mueve entre clásicos y narrativa contemporánea. No encaja con quien necesite una novela extensa o una trama actual fuera de ese marco.",
+      "texto": "Lady Susan pertenece a los clásicos narrativos de Jane Austen y está orientado a lectores adultos. Esta publicación de Editorial Alma forma parte de Clásicos ilustrados y tiene 128 páginas, una extensión concreta para quien busca una obra de la autora en un volumen breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 128 páginas se conservan bien para relectura y estantería, según la edición de Editorial Alma. Solo figura Tapa dura, así que no hay que comparar con tapa blanda, Kindle o audiolibro.",
+      "texto": "Las 128 páginas de Lady Susan se presentan en tapa dura dentro de la colección Clásicos ilustrados. Editorial Alma publica esta versión en castellano, con encuadernación rígida y el ISBN 9791387752132.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
+        "edicion",
         "editorial",
-        "titulo"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con La abadía de Northanger (Austral Singular) y con Los Watson (Clásicos ilustrados), ambas de Jane Austen. Frente a La abadía de Northanger (Austral Singular), Lady Susan (Clásicos ilustrados) mantiene edición en tapa dura de Editorial Alma con 128 páginas; frente a Los Watson (Clásicos ilustrados), repite sello Clásicos ilustrados pero como obra completa y breve.",
+      "texto": "Los Watson (Clásicos ilustrados) comparte con Lady Susan (Clásicos ilustrados) la autoría de Jane Austen y su pertenencia a la misma colección. Lady Susan se publica en Editorial Alma con 128 páginas y tapa dura; Los Watson constituye otro título de la colección, con una obra distinta de la misma autora.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9788408293910",
         "isbn-9791387752224"
       ]
     }
@@ -41,5 +45,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e441055eae95a6e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

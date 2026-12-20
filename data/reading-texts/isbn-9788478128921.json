@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la recuperación de la memoria desde una perspectiva histórica y artística. El periodo comprendido entre 1974 y 2026 y sus 668 páginas delimitan una obra extensa, alejada de las necesidades de quien busca una introducción breve al arte.",
+      "texto": "El periodo 1974-2026 delimita El Capricho.: La memoria recuperada (1974-2026), de Leticia Azcue, Virginia Albarrán e Ignacio Atienza. Quien estudia El Capricho en esos años tiene una obra extensa centrada en su memoria recuperada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una cubierta rígida que protege un volumen de 668 páginas durante las consultas repetidas. Por su extensión y encuadernación, se presta más a la lectura doméstica y a la conservación en una biblioteca personal que al transporte cotidiano.",
+      "texto": "668 páginas en tapa dura forman El Capricho.: La memoria recuperada (1974-2026), editado por Ayuntamiento de Madrid el 2027-01-10. Leticia Azcue, Virginia Albarrán e Ignacio Atienza firman este volumen en castellano, situado entre historia y arte y diseño. El formato disponible es tapa dura, acorde con un recorrido extenso por el periodo 1974-2026.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una mirada al Catálogo de Elementos Protegidos de Madrid aborda el patrimonio protegido de Madrid desde un catálogo. El Capricho.: La memoria recuperada (1974-2026) se concentra en un solo lugar y en el periodo 1974-2026.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788478128891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1c919d317a034dca",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

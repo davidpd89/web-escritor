@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que eligen El siglo: 37, de Juan de Salas. Quien busque una novela con argumento continuo encontrará otro tipo de lectura, reunida en 160 páginas.",
+      "texto": "Juan de Salas reúne El siglo: 37 en un volumen clasificado en poesía y también en relatos por la editorial. Esa doble adscripción marca una lectura entre piezas breves, no una novela continua.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El siglo: 37, de Juan de Salas, está en tapa blanda en la edición de Ultramarinos Editorial, con 160 páginas. Ese formato facilita abrirlo por una página concreta, señalar poemas y retomarlo en lecturas cortas sin cargar un volumen pesado. También se presta con facilidad y se guarda en poco espacio junto a otros libros de poesía.",
+      "texto": "El siglo: 37, de Juan de Salas, tiene 160 páginas en tapa blanda y en castellano. Ultramarinos Editorial lo publicó el 2025-09-24; entre los formatos disponibles figura esa edición impresa, clasificada en poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crush: 28, de Richard Siken, comparte la numeración visible en el título con El siglo: 37, aunque cambia el referente, de un siglo a Crush. Goigs posthumans · Gozos posthumanos: 36, de Anna Pantinat, añade un título bilingüe y el adjetivo posthumanos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412945157",
+        "isbn-9788412945164"
       ]
     }
   ],

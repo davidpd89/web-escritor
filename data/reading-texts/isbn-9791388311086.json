@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791388311086",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia Manuales y formación y necesita base sobre máquinas eléctricas y sistema eléctrico. No encaja con quien busca relato o divulgación general, porque Máquinas eléctricas ELE_B_0240 aborda funcionamiento y aplicaciones con enfoque de manual.",
+      "texto": "Aprender el funcionamiento del sistema eléctrico es el objetivo declarado de Máquinas eléctricas ELE_B_0240. El manual se centra en el conocimiento profundo de las máquinas eléctricas y sus numerosas aplicaciones.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y consta de 210 páginas en la edición de Cano Pina. Ese formato permite subrayar y llevar a clase sin el peso de una edición de gran volumen, útil para consulta técnica.",
+      "texto": "Cano Pina S.l. edita Máquinas eléctricas ELE_B_0240 en tapa blanda y en castellano, con 210 páginas. Entre los formatos disponibles aparece solo esa tapa blanda. El código ELE_B_0240 forma parte del título de esta edición.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
+        "titulo",
+        "idioma",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Maquinas Electricas 9.ª Edición (FORMACION PROFESIONAL), de Jesus Fraile Mora, trata la misma materia con marca de novena edición. UF0897 - Montaje y mantenimiento de máquinas eléctricas rotativas (Electricidad y Electrónica) acota el tema al montaje y mantenimiento de rotativas.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387803186",
+        "isbn-9788428372466"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e61a6438a33f53c0",
+  "fuente_hash": "1d1e2963d781fd1f",
   "origen": "meta-web"
 }

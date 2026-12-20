@@ -1,26 +1,42 @@
 {
   "id": "isbn-9791370386603",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales del periodismo interesados en actualizar su formación y a estudiantes de esta disciplina. Por su orientación profesional y jurídica, no responde a quienes buscan una lectura narrativa o de entretenimiento.",
+      "texto": "Con 62 páginas, Cuadernillo de actualización para periodistas (Plural -México-) reúne la labor de nueve firmas, entre ellas Julián Durazo Herrmann y Guadalupe Hortencia Mar Vázquez. Su cruce entre manual y derecho apunta a profesionales de la prensa que buscan una consulta breve.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y anotar sobre el papel durante las sesiones de formación. La edición Kindle facilita llevar el cuadernillo en un dispositivo electrónico sin añadir otro volumen a los materiales de trabajo.",
+      "texto": "Tirant Humanidades publica Cuadernillo de actualización para periodistas (Plural -México-) en tapa blanda y en Kindle. La edición impresa de 62 páginas fija el paginado de referencia de la obra, mientras que la versión digital prescinde del pliego físico.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Investigación en ciencias sociales, administrativas y disciplinas relacionadas (Plural -México-) comparte con Cuadernillo de actualización para periodistas (Plural -México-) el marco académico y la firma coral. Difieren en el foco: aquí pesa el vínculo con el ámbito jurídico, mientras que el otro volumen se abre a disciplinas administrativas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370384487"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7c10c0999fa22f9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "86d8c1be87215c8d",
+  "origen": "gemini-web"
 }

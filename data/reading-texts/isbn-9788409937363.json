@@ -4,24 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de las aventuras situadas entre la fantasía y la ciencia ficción. Sus 316 páginas ofrecen una extensión intermedia para quienes buscan una lectura de género fantástico, frente a quienes prefieren historias estrictamente realistas.",
+      "texto": "Aventuras, fantasía y ciencia ficción confluyen en Sol ardiente (La elección de Rehsed), obra de Dani G. editada por Daniel García Hernández. Sus 316 páginas en castellano, fechadas el 2026-10-26, encajan con lectores atraídos por el cruce especulativo sin franja de edad acotada.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 316 páginas en papel con una encuadernación flexible, mientras que la tapa dura ofrece una presentación más rígida para conservar el ejemplar o regalarlo. La versión Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra.",
+      "texto": "Tapa dura, Tapa blanda y Kindle son los soportes disponibles para Sol ardiente (La elección de Rehsed). El volumen físico de Daniel García Hernández alcanza 316 páginas en castellano, y el catálogo suma la alternativa digital en Kindle.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Las Hijas de Tara (Biblioteca Laura Gallego), de Laura Gallego, Sol ardiente (La elección de Rehsed) comparte el peso de la fantasía en el catálogo, aunque Dani G. suma ciencia ficción en 316 páginas. Frente a Crónicas de un viaje por la Atlántida, de Héctor Belmar Garrido, el título de Daniel García Hernández se apoya en la elección de Rehsed.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388449482",
+        "isbn-9788445005088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "51c8d5c073ffa041",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve en castellano y una lectura de 144 páginas como El manantial de la alegría (Episodios nacionales) de Millanes Rivas. No encaja con quien espera novela larga o literatura para público infantil, porque la edición de Lengua de Trapo se incluye en narrativa contemporánea.",
+      "texto": "Millanes Rivas entrega en 144 páginas una pieza breve de narrativa contemporánea vinculada a Episodios nacionales por su propio título. Resulta adecuada para quien prefiere lecturas cortas de Lengua de Trapo publicadas el 2026-10-14.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
         "categorias",
-        "editorial"
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 144 páginas de El manantial de la alegría (Episodios nacionales) pesan poco y se terminan en pocas sentadas. Es el único formato disponible para esta edición de Lengua de Trapo, por lo que la elección es entre llevarlo así o no.",
+      "texto": "Lengua de Trapo reúne sus 144 páginas en Tapa blanda como único formato disponible en el catálogo. La edición registrada lleva el código ISBN 9788483813263 y no contempla Kindle, tapa dura ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Barrio Venecia: Casi una historia obrera (Episodios Nacionales), de Alberto Santamaría coincide en la referencia a Episodios Nacionales, aunque este volumen de Millanes Rivas se queda en 144 páginas. Frente a La casa de la alegría, de Edith Wharton, comparte el eco del sustantivo en el título pero pertenece a un catálogo y una autoría distintos.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788483812839",
+        "isbn-9791370092306"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "095f27f949ef0811",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

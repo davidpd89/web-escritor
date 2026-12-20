@@ -1,28 +1,47 @@
 {
   "id": "isbn-9798224512669",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca religión y espiritualidad en un volumen breve de 110 páginas, firmado por Rubi Astrólogas. Sirve para una lectura corta y temática, no para quien espera una novela con personajes y trama. Queda lejos de quien prefiera ficción, ensayo extenso o asuntos ajenos a lo espiritual.",
+      "texto": "Rubi Astrólogas firma Il Libro dei Gemelli, un título en italiano para un libro en castellano de Ediciones Rubí publicado el 2024-02-19. Sus 110 páginas se dirigen a quien busca el tema de Gemelli desde esa autoría.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "titulo",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Il Libro dei Gemelli suma 110 páginas y se lleva sin dificultad en bolso o carpeta. El papel ayuda a consultar por partes y a dejar marcas de lectura. Por su poco grosor también sirve como ejemplar para prestar o regalar sin ocupar mucho.",
+      "texto": "Il Libro dei Gemelli, de Rubi Astrólogas, tiene 110 páginas en tapa blanda en Ediciones Rubí, con fecha del 2024-02-19. Aunque el título está en italiano, la edición citada es en castellano y no aparece en Kindle ni en audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Budismo para no budistas: 52 (Espiritualidad), de Juan José Trigás Rodríguez, nombra el budismo y a sus no practicantes. Las tres creencias del ego: Guía para liberarse del sufrimiento. (Psicoemoción), de Aaron Abke, se centra en el ego, mientras Il Libro dei Gemelli pone Gemelli en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388385292",
+        "isbn-9788411082440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2efd17832266559",
+  "fuente_hash": "0c5692180ca51705",
   "origen": "meta-web"
 }

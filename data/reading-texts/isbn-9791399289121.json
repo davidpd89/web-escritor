@@ -1,29 +1,48 @@
 {
   "id": "isbn-9791399289121",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el ensayo y en el arte y el diseño, en un texto breve de 84 páginas. Aprender a empezar, de Berta Bardí-Milà, Anna Clivillé y Daniel García Escudero, no encaja con quien busca una novela o una historia con personajes, porque es una obra de no ficción firmada por tres autores.",
+      "texto": "Aprender a empezar se sitúa en el ámbito del arte y el diseño, con una orientación editorial que también incluye el ensayo. Berta Bardí-Milà, Anna Clivillé y Daniel García Escudero firman esta publicación de Recolectores Urbanos, de 84 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Recolectores Urbanos. Con 84 páginas es un volumen fino y manejable para leer de una sentada, subrayar o llevar a una clase o a una reunión de trabajo sin cargar con un libro voluminoso.",
+      "texto": "Las 84 páginas de Aprender a empezar están publicadas en tapa blanda por Recolectores Urbanos. Es una edición en castellano, identificada con el ISBN 9791399289121 y fechada el 14 de diciembre de 2026.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprender a empezar comparte el ámbito del diseño con Apuntes de diseño de interiores: Principios básicos de escalas, espacios, colores y más, de Irina MONTES Montes de Oca. La publicación de Berta Bardí-Milà, Anna Clivillé y Daniel García Escudero figura también como ensayo, mientras que el título de Irina MONTES Montes de Oca identifica expresamente contenidos sobre escalas, espacios y colores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789587713718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b91c56f8537f66f",
-  "origen": "meta-web"
+  "fuente_hash": "849370a68290e50b",
+  "origen": "copilot-web"
 }

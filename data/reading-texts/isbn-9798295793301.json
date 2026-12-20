@@ -1,29 +1,40 @@
 {
   "id": "isbn-9798295793301",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños y adolescentes de 10-16 años reciben aquí 30 habilidades no negociables, según el título de Bennett Munoz. Encaja con quien busca una guía práctica para manejar situaciones cotidianas, no con quien espera una novela juvenil. Sus 158 páginas piden lectura por partes más que una historia seguida.",
+      "texto": "Bennett Munoz dirige esta guía a cada niño de 10-16 y anuncia 30 habilidades no negociables para adolescentes y niños. El tramo amplio de edad y el número de habilidades son los datos para decidir si se busca una guía general o una ajustada a una sola edad.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "158 páginas en tapa dura dan cuerpo a una guía para el tramo de 10-16 años. La cubierta rígida conviene si va a consultarse durante varios cursos o entregarse como regalo. Authors Crib lo ofrece en ese formato impreso.",
+      "texto": "Authors Crib publica en tapa dura las 158 páginas de esta guía para niños de 10-16. Entre los formatos disponibles figura solo la tapa dura, sin Kindle ni audiolibro para las 30 habilidades anunciadas en el título.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Habilidades Esenciales para la Vida Que Todo Niño de 13 Años Necesita: La Guía 'Sin Conferencias': Cómo Manejar el Estrés Social, Tomar Decisiones ... Para la Vida Para Adolescentes y Niños), de Bennett Munoz, acota la edad a los 13 años. Esta guía abarca de 10-16 y anuncia 30 habilidades.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798295797750"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aece3c1d928331d1",
+  "fuente_hash": "52db7da6976e72c9",
   "origen": "meta-web"
 }

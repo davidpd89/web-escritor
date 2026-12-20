@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en estudiar filosóficamente la condición humana y las cuestiones relacionadas con la persona y la trascendencia. Su pertenencia a una colección de manuales lo distancia de las lecturas narrativas y los libros de entretenimiento.",
+      "texto": "Naturaleza, persona y trascendencia ordenan ¿Qué es el hombre?: Naturaleza, persona, trascendencia: 1 (Manuales), de Emiliano Fernández Rueda. Es un manual de filosofía de 400 páginas para quien estudia esa pregunta con esa estructura.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El manual se presenta en tapa blanda y tiene 400 páginas. El formato impreso permite subrayar conceptos, añadir notas de estudio y consultar distintos pasajes sin necesidad de completar una lectura consecutiva.",
+      "texto": "Servicio de Publicaciones Asidonense publica ¿Qué es el hombre?: Naturaleza, persona, trascendencia: 1 (Manuales) en tapa blanda, con 400 páginas en castellano. Esa encuadernación es la única entre los formatos disponibles del manual de Emiliano Fernández Rueda.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ética I: Los autores de la vida moral: 17 (Libros de Texto) comparte el carácter de manual formativo con ¿Qué es el hombre?: Naturaleza, persona, trascendencia: 1 (Manuales). Augusto Hortal Alonso se centra en la ética, mientras que Emiliano Fernández Rueda pregunta por el hombre, su naturaleza, persona y trascendencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484681502"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a0f0ba33b490ef48",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

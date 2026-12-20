@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Terror contado en Relatos y con interés por el folk horror aragonés de Bajo cielos oscuros: Relatos de folk horror aragoneses. No encaja con quien quiere una novela larga de trama única ni con quien evita el horror ligado a creencias y paisaje rural.",
+      "texto": "Mariano Aspas reúne en Bajo cielos oscuros: Relatos de folk horror aragoneses piezas breves de terror con un componente fantástico marcado. Quien busque narrativa breve centrada en el folk horror encontrará aquí un conjunto coherente con las etiquetas de relatos y fantasía de Tozal Editorial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 192 páginas de Bajo cielos oscuros: Relatos de folk horror aragoneses se llevan bien para leer un cuento suelto, anotar y prestar. En Kindle, ese mismo bloque ocupa poco y permite llevar los relatos en el móvil para alternar lecturas.",
+      "texto": "Tozal Editorial distribuye sus 192 páginas en tapa dura, tapa blanda y Kindle, lo que permite elegir entre edición física o lectura en pantalla. La tapa dura resulta más indicada si se busca presencia en estantería, mientras que Kindle facilita cambiar de relato sin volumen adicional.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cuentos de Terror / Horror Stories, de H. P. Lovecraft, este título se apoya en el folk horror en lugar de un horror cósmico ajeno a esa etiqueta. Con Cuerpos Fugitivos: Trece Relatos de Terror, de Javier Sainz Luna, comparte la estructura en relatos breves, aunque aquí el enfoque recae en el folk horror.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073878524",
+        "isbn-9789689779124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afb7cb7f271eb494",
-  "origen": "meta-web"
+  "fuente_hash": "80363c95bd587d1f",
+  "origen": "gemini-web"
 }

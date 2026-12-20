@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que prefieren alternar historias independientes en lugar de seguir una novela extensa. Su vinculación con la narrativa y la historia responde a intereses distintos de quienes buscan exclusivamente cuentos infantiles o textos de divulgación histórica.",
+      "texto": "Aleksandr Kuprín firma Olesia y otros relatos: 57 (Narrativa), un volumen de relatos de 240 páginas. Quien busca piezas breves reunidas bajo un título principal, Olesia, encuentra aquí esa estructura.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Armaenia Editorial publica esta recopilación de 240 páginas en tapa blanda y en castellano. La estructura de relatos permite distribuir la lectura en distintas sesiones y aprovechar el formato físico para señalar los textos que se quieran releer.",
+      "texto": "Olesia y otros relatos: 57 (Narrativa) se vende como volumen en tapa blanda de Armaenia Editorial, con ISBN 9788418994760. La edición en castellano de Aleksandr Kuprín suma 240 páginas, está fechada el 2026-07-22 y no suma Kindle ni audiolibro.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "editorial",
+        "isbn13",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a 43 Relatos cortos e incomodos, de Gerardo Cosp Oliva, Olesia y otros relatos: 57 (Narrativa) comparte la forma breve y acumulativa. La diferencia está en la firma de Aleksandr Kuprín y en el peso que el título concede a Olesia frente al conjunto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388391033"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "221ca26f794db757",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

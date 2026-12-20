@@ -4,35 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con primeros lectores que disfrutan del cómic y novela gráfica infantil y de libros para manipular. No encaja con quien busca novela con capítulos largos, porque ¡Chof!: Volume 1 (Tuli) tiene 12 páginas en libro de cartón.",
+      "texto": "Rut Pedreño Criado y Katia Klein firman ¡Chof!, libro infantil de cartón de 12 páginas. El título lo identifica como Volume 1 de Tuli. Esa brevedad y el cartón definen su uso frente a un álbum extenso.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro de cartón de 12 páginas, pensado para manos pequeñas y lectura compartida. ¡Chof!: Volume 1 (Tuli), de Rut Pedreño Criado, Katia Klein, forma parte de la serie Tuli y se maneja a doble página con apoyo de imagen.",
+      "texto": "¡Chof! se maneja como libro de cartón de 12 páginas, pensado para pasarlas una a una. Es Volume 1 de Tuli, así que abre la serie. Combel Editorial lo fecha el 19 de marzo de 2026.",
       "evidencias": [
         "titulo",
-        "autores",
+        "edicion",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en Tapa dura como libro de cartón de Combel Editorial, con 12 páginas. Ese cartón rígido de ¡Chof!: Volume 1 (Tuli), de Rut Pedreño Criado, Katia Klein, permite apertura completa, resiste golpes y se limpia con un paño. Con 12 páginas en formato cartón no hay versión en Kindle o audiolibro que aporte la misma manipulación para primeras edades.",
+      "texto": "Combel Editorial lo presenta en libro de cartón y figura como tapa dura. Son 12 páginas de Rut Pedreño Criado y Katia Klein, sin Kindle ni audiolibro recogidos. La serie indicada en el título es Tuli, como Volume 1. El ISBN de esta versión es 9788411583091.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "formato_edicion"
+        "autores",
+        "titulo",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡Buu!: Volume 2 (Tuli) continúa Tuli con Rut Pedreño Criado y Katia Klein. ¡Oh, oh!: Volume 3 (Tuli) es la entrega siguiente según su título. Frente a ambas, ¡Chof!: Volume 1 (Tuli) es el arranque de la serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411583114",
+        "isbn-9788411583138"
       ]
     }
   ],

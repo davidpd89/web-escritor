@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y thriller que busquen una historia en castellano como El marido de la señora Hinojosa, de Hernán Fontanet. No encaja con quien busca no ficción o lectura infantil, por género y extensión de 290 páginas.",
+      "texto": "El marido de la señora Hinojosa, de Hernán Fontanet, es una obra de misterio cuyo título centra la atención en el marido de un personaje identificado como la señora Hinojosa. La referencia a esa relación personal constituye el punto de partida anunciado para una lectura dentro del género de misterio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, edición de Ápeiron Ediciones en castellano. Con 290 páginas, la tapa blanda es ligera para leer fuera y para préstamo.",
+      "texto": "Las 290 páginas de El marido de la señora Hinojosa se presentan en tapa blanda, bajo el sello Ápeiron Ediciones. Esta edición en castellano lleva fecha del 25 de septiembre de 2026 y corresponde al formato impreso de la obra de Hernán Fontanet.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La chica del puente, de Marc Sans, y El marido de la señora Hinojosa, de Hernán Fontanet, comparten una forma de presentar el misterio mediante la identificación de una persona vinculada a un elemento concreto del título. Marc Sans utiliza un puente como referencia espacial, mientras que Hernán Fontanet destaca una relación matrimonial y el apellido Hinojosa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399297546"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f44ab61d9b8b9c95",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

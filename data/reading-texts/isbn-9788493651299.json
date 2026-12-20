@@ -4,24 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en ampliar sus conocimientos científicos sobre el cáncer. Sus 384 páginas permiten dedicar varias sesiones a este asunto concreto, en lugar de optar por una introducción breve a cuestiones generales de ciencia.",
+      "texto": "Ricardo Puente López firma Entender el cáncer, un volumen de 384 páginas orientado a quien busca divulgación científica sobre esta enfermedad. Editado por Editorial Albanega el 2026-12-01 en castellano, resulta adecuado para lectores interesados en el tema sin exigir un protocolo clínico previo.",
       "evidencias": [
+        "autores",
         "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite consultar y anotar sus 384 páginas en un soporte físico. Su extensión favorece una lectura repartida en varias sesiones, con la posibilidad de marcar pasajes y regresar a ellos durante consultas posteriores.",
+      "texto": "Tapa blanda es el formato de Entender el cáncer en el catálogo, con 384 páginas bajo el sello Editorial Albanega. La edición en castellano, registrada con el ISBN 9788493651299 y fechada el 2026-12-01, se presenta en ese único soporte.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Próximo por asunto a El emperador de todos los males (edición ampliada): Una biografía del cáncer (Ciencia y Tecnología), de Siddhartha Mukherjee, Entender el cáncer se distingue por su edición de 384 páginas en Editorial Albanega. En comparación con Comer mentiras: Cómo evitar engaños entendiendo la ciencia de la nutrición, de Miguel López, desplaza el foco hacia la oncología.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467083095",
+        "isbn-9791387600341"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "317849818cd81406",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

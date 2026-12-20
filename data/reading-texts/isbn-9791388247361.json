@@ -1,28 +1,40 @@
 {
   "id": "isbn-9791388247361",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales que trabajan con Arquitectura: \"Cuadernos de apuntes\": 5 (Monografías), de José Seguí Pérez, dentro de Manuales y formación y Arte y diseño. No es una lectura infantil ni de divulgación ligera; su enfoque es de apunte y monografía para consulta continuada.",
+      "texto": "José Seguí Pérez reúne sus Cuadernos de apuntes sobre arquitectura en el volumen que el título identifica como el n.º 5 de Monografías. Son 352 páginas para seguir esa serie de apuntes.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda con 352 páginas, cómodo para llevar a clase y anotar al margen. Ese volumen de Arquitectura: \"Cuadernos de apuntes\": 5 sostiene el uso como cuaderno de trabajo más que como libro de regalo en tapa dura.",
+      "texto": "Jákara Editores edita 352 páginas en tapa blanda. No constan Kindle ni audiolibro para Arquitectura: \"Cuadernos de apuntes\": 5 (Monografías).",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apuntes de diseño de interiores: Principios básicos de escalas, espacios, colores y más comparte la idea de apuntes, pero se limita a interiores, escalas, espacios y colores. Este volumen se titula Arquitectura y forma parte de Monografías.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789587713718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f41debc8e53f7b2a",
+  "fuente_hash": "a8838bcde96b7172",
   "origen": "meta-web"
 }

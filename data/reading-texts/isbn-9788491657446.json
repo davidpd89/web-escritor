@@ -1,27 +1,43 @@
 {
   "id": "isbn-9788491657446",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Puede encajar con adultos que se acercan a la espiritualidad sin considerarse personas espirituales, como indica el título. Quien busque una novela o un manual de doctrina encontrará una propuesta distinta, breve y centrada en esa tensión inicial.",
+      "texto": "Oriol Xirinachs Benavent dirige su propuesta a personas no espirituales, como anuncia el título. El número 187 de Emaús lo sitúa dentro de esa colección de Centre de Pastoral Litúrgica.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción es la tapa blanda de Centre de Pastoral Litúrgica. En 116 páginas, el volumen se presta a una lectura pausada en casa y a llevarlo encima sin el peso de una edición mayor.",
+      "texto": "116 páginas en tapa blanda tiene Espiritualidad para personas no espirituales: 187 (Emaús), de Oriol Xirinachs Benavent. Centre de Pastoral Litúrgica lo publicó en castellano el 9 de marzo de 2026, como número 187 de Emaús. Solo figura esa tapa blanda entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ser cristiano en el momento presente (Emaus) comparte colección y pregunta por la vivencia actual, aunque parte de ser cristiano. Signo y misterio. Reflexiones desde la fe cristiana: 188 (Emaús) se diferencia por reflexionar desde la fe cristiana.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491656418",
+        "isbn-9788491657699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7490bfbb15c972e7",
+  "fuente_hash": "9e42d851388a9bd6",
   "origen": "meta-web"
 }

@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Las antípodas de un hombre (Rara Avis) como libro de poesía en castellano de Santiago Vicente Gómez. Los Libros del Gato Negro lo sitúa en poesía y sus 72 páginas piden lector de verso, no de trama larga. No encaja con quien quiere novela o un tratado con capítulos explicativos.",
+      "texto": "Rara Avis acoge Las antípodas de un hombre, de Santiago Vicente Gómez, dentro de la poesía. La imagen de las antípodas aplicada a un hombre marca el eje que anuncia el título, sin numeración de serie. Los Libros del Gato Negro lo publica en castellano el 2026-10-22.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Las antípodas de un hombre (Rara Avis) suma 72 páginas y cabe en mano para lectura en ratos cortos. Entre los formatos disponibles solo figura la tapa blanda, que permite marcar y llevar el libro en la mochila. Lo publica Los Libros del Gato Negro en castellano.",
+      "texto": "Las antípodas de un hombre (Rara Avis), de Santiago Vicente Gómez, sale en Los Libros del Gato Negro solo en tapa blanda. El libro en castellano tiene 72 páginas, está en poesía y su fecha es 2026-10-22. No existe versión Kindle ni audiolibro de este volumen de Rara Avis.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Candela (Rara Avis), de Daniel Gómez, comparte la colección Rara Avis con este título. La diferencia está en la autoría y en el motivo del título: candela frente a las antípodas de un hombre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399087543"
       ]
     }
   ],

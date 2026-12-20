@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eduardo Martín Ruiz Sosa desarrolla El paisaje es un grito: 107 en 398 páginas. Quien lea narrativa actual extensa tiene una novela de ese tamaño; quien busque un texto breve o de género cerrado puede preferir otra opción.",
+      "texto": "Eduardo Martín Ruiz Sosa firma El paisaje es un grito: 107, una obra de narrativa contemporánea de 398 páginas. El número 107 del título lo sitúa dentro de una secuencia numerada de Candaya.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Eduardo Martín Ruiz Sosa desarrolla El paisaje es un grito: 107 en tapa blanda, con 398 páginas de Candaya. Al ser una novela contemporánea extensa, la cubierta flexible reduce el peso para leer fuera de casa y facilita sostenerla durante sesiones largas. En papel también resulta sencillo señalar páginas y retomar el hilo tras una pausa.",
+      "texto": "Candaya edita El paisaje es un grito: 107 en tapa blanda. El volumen suma 398 páginas y no consta en Kindle ni en audiolibro entre sus formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caer bajo tierra: 106, de Mariana Orantes, lleva el número inmediatamente anterior al 107 de El paisaje es un grito: 107. Arterial: 105, de María José Galé Moyano, continúa esa numeración descendente con otra autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418504860",
+        "isbn-9788418504877"
       ]
     }
   ],

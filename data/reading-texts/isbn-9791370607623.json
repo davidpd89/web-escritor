@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791370607623",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Reino de Dreamia: El Rescate Mágico, de Carmen Abellán Carrasco, encaja con lectores infantiles que disfrutan de la fantasía y de las aventuras con un rescate mágico. No encaja con quien busque una lectura breve o realista, porque tiene 192 páginas de mundo fantástico.",
+      "texto": "Plantea una aventura fantástica juvenil centrada en el rescate mágico de El Reino de Dreamia: El Rescate Mágico, escrita por Carmen Abellán Carrasco. Encaja con quien busca fantasía de extensión contenida dentro del catálogo en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El Reino de Dreamia: El Rescate Mágico se lleva bien en la mochila y se lee por capítulos con sus 192 páginas. Al ser el único formato disponible, la elección es directa: tapa blanda para la lectura continuada en casa o en el colegio.",
+      "texto": "Grupo Editorial Círculo Rojo reúne 192 páginas en tapa blanda como única opción disponible para esta obra. La edición figura bajo Grupo Editorial Círculo Rojo SL en castellano y fechada el 21 de octubre de 2026.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Tocado por una sirena: Escogido por el mar, de Fermín Garcia, mantiene el terreno de la fantasía pero cambia el rescate mágico de El Reino de Dreamia: El Rescate Mágico. Con Ella sueña con nosotros. Un cuaderno, dos mitologías, un destino: Las dos mitades de la esfera. Libro Primero, de Jonadab, se separa por el planteamiento de dos mitologías frente al recorrido de Carmen Abellán Carrasco.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370604271",
+        "isbn-9791388393112"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a4f91d4bf0c1748",
-  "origen": "meta-web"
+  "fuente_hash": "5f89912f4d1d9e5d",
+  "origen": "gemini-web"
 }

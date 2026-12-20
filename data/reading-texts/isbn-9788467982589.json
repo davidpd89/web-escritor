@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic europeo que buscan una historia romántica en formato corto, con 88 páginas que se leen en una sentada. No encaja con quien busque una novela romántica extensa ni con quien prefiera relatos sin dibujo.",
+      "texto": "Vicente Cifuentes firma El semaforo (Comic europeo) dentro del cómic europeo y el romance. Sus 88 páginas lo sitúan como una lectura gráfica breve frente a novelas extensas del mismo tema.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, un formato que protege bien las 88 páginas y funciona para conservarlo y regalarlo. Su extensión breve lo hace fácil de llevar y de releer sin que el tomo resulte pesado.",
+      "texto": "Norma Editorial lo publica en tapa dura con 88 páginas. No consta otra encuadernación ni versión en Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Archie y Sabrina 2 (SIN COLECCION) comparte el formato gráfico y el componente romántico, aunque reúne a Nick Spencer, Mariko Tamaki, Sandy Jarrell y Jenn St-Onge. El semaforo (Comic europeo) lleva la firma única de Vicente Cifuentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467944020"
       ]
     }
   ],

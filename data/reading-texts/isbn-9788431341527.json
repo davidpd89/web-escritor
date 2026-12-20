@@ -1,32 +1,46 @@
 {
   "id": "isbn-9788431341527",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien necesita Control automático (Apuntes), de Jorge Juan Gil Nobajas, como material de estudio en castellano dentro de ciencia. Con sus 188 páginas en tapa blanda, encaja con lectura académica y de consulta; no con quien busca narrativa o ensayo general.",
+      "texto": "Apuntes y control automático nombran la materia de Control automático (Apuntes). Jorge Juan Gil Nobajas firma un volumen de 188 páginas clasificado en manuales y formación. La edición en castellano está fechada el 2026-08-28.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "categorias",
         "sinopsis_editorial",
-        "formato_edicion"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda. Son 188 páginas en un volumen ligero de Ediciones Universidad de Navarra, S.a., publicado el 2026-08-28, cómodo para subrayar y llevar a clase.",
+      "texto": "188 páginas en tapa blanda forman Control automático (Apuntes) de Jorge Juan Gil Nobajas. La edición en castellano se fecha el 2026-08-28. Kindle no aparece entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "formato_edicion"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El misterio eucarístico (Apuntes) comparte la etiqueta Apuntes, con un tema eucarístico. Derecho de la contratación empresarial, de los títulos-valor y de la insolvencia (Apuntes) también es de Apuntes y se centra en contratación empresarial e insolvencia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431340940",
+        "isbn-9788431341558"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd62efa1319173e4",
+  "fuente_hash": "35bc23efde824f85",
   "origen": "meta-web"
 }

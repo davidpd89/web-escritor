@@ -1,29 +1,39 @@
 {
   "id": "isbn-9791388084942",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con juristas que trabajan con tecnología y con estudiantes de derecho interesados en innovación; Los juristas y la tecnología: 5 (Colección Innovación y Legaltech) de Rosa Pérez Martell, Carlos Franco, Leocadio Marrero Trujillo, Javier Puyol Montero, Antonio Serrano Acitores se incluye en derecho. No encaja con quien busca ficción o manuales ajenos al ámbito jurídico.",
+      "texto": "Rosa Pérez Martell, Carlos Franco, Leocadio Marrero Trujillo, Javier Puyol Montero y Antonio Serrano Acitores examinan a los juristas ante la tecnología. Colección Innovación y Legaltech lo sitúa en el cruce entre derecho y tecnología.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 296 páginas, permite consulta por capítulos y transporte en mochila; es el único formato para J.m. Bosch Editor. La edición en castellano de J.m. Bosch Editor facilita lectura y anotación sin pantalla.",
+      "texto": "J.m. Bosch Editor publica Los juristas y la tecnología: 5 (Colección Innovación y Legaltech) en tapa blanda de 296 páginas. Es el único formato disponible para ese volumen colectivo sobre juristas y tecnología. No consta Kindle ni tapa dura.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los errores humanos en los tratamientos de datos en la empresa y su prevención (Monografías Maior), de Javier Puyol Montero, Carlos Franco Blanco, se centra en tratamientos de datos en la empresa. Los juristas y la tecnología: 5 (Colección Innovación y Legaltech) amplía el foco a los juristas y la tecnología.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370407582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51bf6035e535f674",
+  "fuente_hash": "1c1f7ad2a2177f0a",
   "origen": "meta-web"
 }

@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores infantiles que quieren acercarse a los clásicos literarios mediante el cómic. Su planteamiento gráfico encaja menos con quienes buscan estudiar el texto original o realizar una lectura íntegra de la obra clásica.",
+      "texto": "La vida de lazarillo de tormes en cómic (Cómic. Clásicos contados a los niños) está concebido para lectores infantiles que se acercan a los clásicos a través del cómic. Rosa Navarro Duran firma esta obra de Edebé, integrada en la colección Cómic. Clásicos contados a los niños. El formato narrativo y el público quedan identificados en el propio título.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 128 páginas de esta versión gráfica en un volumen manejable para la lectura infantil. El formato impreso permite detenerse en las viñetas y recuperar escenas anteriores durante una lectura compartida o individual.",
+      "texto": "Las 128 páginas de La vida de lazarillo de tormes en cómic (Cómic. Clásicos contados a los niños) se presentan en tapa blanda. Edebé publica esta edición en castellano de Rosa Navarro Duran, identificada mediante el ISBN 9788468376998. El volumen pertenece a la colección Cómic. Clásicos contados a los niños.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ana de las tejas verdes: Novela Gráfica comparte con La vida de lazarillo de tormes en cómic (Cómic. Clásicos contados a los niños) la presentación de una obra literaria en formato gráfico. El título de Mariah Marsden y Brenna Thummler identifica su propuesta como novela gráfica, mientras que Rosa Navarro Duran presenta la suya como cómic dentro de Clásicos contados a los niños. La diferencia está en la denominación del formato y la orientación infantil expresada por la colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788417708672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "30e3af48bb8c5cf2",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La puerta del infierno (Murcia Misteriosa) encaja con lectores interesados en el misterio y la ficción histórica. Su combinación de ambos géneros se aleja de lo que busca quien prefiere una lectura estrictamente documental sobre el pasado.",
+      "texto": "Murcia Misteriosa sitúa La puerta del infierno, de Julio Pedauyé Ruiz, entre misterio y novela histórica. Quien busca esa combinación con referencia murciana en el título tiene aquí 184 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de La puerta del infierno (Murcia Misteriosa) contiene 184 páginas. Su extensión permite llevar el ejemplar durante los desplazamientos o reservarlo para varias sesiones de lectura en casa.",
+      "texto": "184 páginas en castellano tiene La puerta del infierno (Murcia Misteriosa), de Julio Pedauyé Ruiz. Julio Pedauyé lo publica en tapa blanda, sin otra encuadernación ni edición digital entre las opciones recogidas para esta novela de misterio e historia.",
       "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sangre de herejes y El anillo de Boabdil acompañan a esta novela en el catálogo por su vecindad histórica. La puerta del infierno se distingue por llevar Murcia Misteriosa en el propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409958795",
+        "isbn-9791399180701"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "92de1f478a621309",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

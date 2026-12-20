@@ -4,21 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con lectores adultos de terror de Jack Ketchum que aceptan una novela de 288 páginas titulada Temporada baja: 36. la extensión permite una lectura seguida durante varios días, no un relato corto de una sentada. no encaja con quien evita el miedo, busca romance o humor, o prefiere una lectura juvenil ligera.",
+      "texto": "Temporada baja: 36 sitúa a Jack Ketchum en el terror para adultos, con el título identificado como el n.º 36. Son 288 páginas en la edición en castellano de La biblioteca de Carfax. La elección se decide por autor y género, porque el título no anuncia protagonista ni lugar.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "solo consta en tapa blanda, en la edición de La biblioteca de Carfax, con 288 páginas. conviene para leer en papel y transportar sin el peso de una cubierta rígida, también en viajes cortos. quien prefiera pantalla tendrá que quedarse con el ejemplar físico, porque no consta otra opción entre los formatos disponibles.",
+      "texto": "288 páginas en tapa blanda tiene Temporada baja: 36 en La biblioteca de Carfax, publicado el 2024-11-11. La edición citada es en castellano. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Progenie comparte autor, Jack Ketchum, editorial, La biblioteca de Carfax, y adscripción al terror con Temporada baja: 36. La diferencia comprobable está en la presentación: este título lleva el 36 y Progenie no lleva numeración. También cambia la extensión, 288 páginas frente a una obra distinta del mismo autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "editorial",
+        "categorias",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399008685"
       ]
     }
   ],

@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de filosofía moral que aceptan un ensayo extenso de 592 páginas. Quien busca una introducción breve puede quedarse corto de tiempo, porque Vladímir Soloviov desarrolla la justificación del Bien con amplitud.",
+      "texto": "Vladímir Soloviov plantea La justificación del Bien: Ensayo de filosofía moral: 95 (Hermeneia) en 592 páginas. Filosofía y Ensayo marcan una lectura de estudio para quien acepta esa extensión. Ediciones Sígueme lo fecha el 2025-12-12 dentro de Hermeneia, colección que orienta la búsqueda.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Ediciones Sígueme concentra las 592 páginas de La justificación del Bien: Ensayo de filosofía moral: 95 (Hermeneia), de Vladímir Soloviov, en un solo volumen. Por extensión, se lee mejor sobre mesa, con marcadores y notas, que llevándolo a diario en un bolso pequeño. No consta Kindle, un dato importante si se esperaba buscar conceptos de filosofía en pantalla.",
+      "texto": "592 páginas en tapa blanda de Ediciones Sígueme forman el número 95 de Hermeneia, fechado el 2025-12-12. Vladímir Soloviov queda en castellano y sin Kindle ni audiolibro en los formatos. El peso práctico está en esa extensión, propia de un ensayo de filosofía moral extenso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fenomenología del dolor del cuerpo: 148 (Hermeneia), de Agustín Serrano de Haro, comparte colección Hermeneia. La justificación del Bien: Ensayo de filosofía moral: 95 (Hermeneia) trata el Bien, no el dolor del cuerpo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788430122905"
       ]
     }
   ],

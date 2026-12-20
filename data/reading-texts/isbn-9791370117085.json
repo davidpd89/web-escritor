@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791370117085",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien estudia o trabaja en derecho y necesita una visión de seguridad y criminología en la era global. Con 204 páginas y carácter monográfico, no encaja con quien busca narrativa o introducción general.",
+      "texto": "Doce firmas, encabezadas por Ana María Fuentes Cano, abordan seguridad y criminología en la era global en un monográfico de 204 páginas. La autoría colectiva marca una lectura de varios enfoques sobre un mismo problema.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo circula en Tapa blanda, con 204 páginas editadas por Colex bajo el sello Desafíos de la seguridad y la criminología en la era global (monografico). Con ese tamaño y encuadernación blanda se subraya, se lleva a clase y se consulta como manual de derecho sin el peso de una tapa dura.",
+      "texto": "Desafíos de la seguridad y la criminología en la era global (monografico) sale con Colex en tapa blanda y en castellano. El monográfico colectivo suma 204 páginas, con fecha del 13 de abril de 2026. No consta Kindle, de modo que las aportaciones de sus doce autores solo figuran en ese impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corrupción, delincuencia socioeconómica, criminalidad organizada y delación (monografico) comparte el formato colectivo y el terreno delictivo, pero nombra formas concretas de criminalidad. Criptoactivos, inteligencia artificial y sistema financiero europeo (monografico) traslada el debate al sistema financiero europeo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370115128",
+        "isbn-9791370115999"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8fa7633c8b50e3f7",
+  "fuente_hash": "825ac7bcae1bdec6",
   "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spanish - Eureka Math Grade 1 Succeed Workbook #1 (Modules 1-3), de Great Minds, encaja con escolares de Grade 1 que refuerzan matemáticas en castellano con los módulos 1 a 3. Quien busque un libro de lectura libre no encontrará aquí ese contenido.",
+      "texto": "Spanish - Eureka Math Grade 1 Succeed Workbook #1 (Modules 1-3) está destinado al trabajo matemático de Grade 1. Great Minds lo presenta como un cuaderno Succeed de Eureka Math y el título lo identifica como el n.º 1, dedicado a los módulos 1-3.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, un formato manejable para trabajar en sus 362 páginas a lo largo de los tres primeros módulos. Su uso continuado en casa o en clase pide un cuaderno fácil de abrir y de guardar.",
+      "texto": "Spanish - Eureka Math Grade 1 Succeed Workbook #1 (Modules 1-3) tiene 362 páginas en tapa blanda. Great Minds publicó esta edición en castellano el 2021-03-15, con ISBN 9781640548695. La extensión corresponde al cuaderno Succeed de Grade 1 que reúne los módulos 1-3.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Spanish - Eureka Math Grade 2 Succeed Workbook #1 (Modules 1-3) comparte con Spanish - Eureka Math Grade 1 Succeed Workbook #1 (Modules 1-3) la modalidad Succeed y la cobertura de los módulos 1-3. La diferencia está en el curso: el primero pertenece a Grade 2, mientras que el segundo corresponde a Grade 1, aunque ambos mantienen la misma numeración de cuaderno.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781640548817"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6b97d95181064ce4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

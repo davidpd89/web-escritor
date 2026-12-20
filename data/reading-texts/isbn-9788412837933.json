@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en una novela de 198 páginas de Román Aday. No encaja con quien espera género cerrado, porque la clasificación es narrativa contemporánea.",
+      "texto": "Román Aday firma Cuando me disuelva, una obra de 198 páginas publicada por Editorial Dieciséis en 2024. Su extensión breve la sitúa entre las lecturas contemporáneas que se abordan sin una saga previa ni un volumen extenso.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 198 páginas, en la edición de Editorial Dieciséis de Cuando me disuelva, de Román Aday. Es ligero para llevar en bolso o mochila y leer esta narrativa contemporánea por sesiones sin cargar un tomo grueso. No hay tapa dura para conservarlo en estantería ni edición digital entre los formatos disponibles.",
+      "texto": "198 páginas componen Cuando me disuelva en tapa blanda, con Editorial Dieciséis como sello de esta edición en castellano. No figuran Kindle ni audiolibro entre los formatos disponibles para este título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Broma, de Lucía Marín, comparte catálogo contemporáneo con Cuando me disuelva, de Román Aday. Frente a ese título de Lucía Marín, aquí el dato editorial concreto es Editorial Dieciséis y una extensión de 198 páginas.",
+      "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412837995"
       ]
     }
   ],

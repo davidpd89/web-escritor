@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788409924769",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien empieza y quiere en castellano una guía breve para tener a mano sobre inversión. No encaja con quien busque un manual fiscal completo, porque Tu primer libro de inversión: La guía que siempre querrás tener a mano consta de 121 páginas en tapa blanda.",
+      "texto": "Quienes buscan una primera aproximación a la inversión encuentran en Tu primer libro de inversión: La guía que siempre querrás tener a mano una obra breve de 121 páginas. El volumen, firmado por Álvaro Cabello Palomo y publicado el 2026-10-02, centra su enfoque en la economía.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 121 páginas se consultan rápido y sirven para anotar, dentro de la edición de Álvaro Cabello Palomo. En Kindle, la misma guía se lleva en el móvil y permite buscar términos, con los formatos disponibles Tapa blanda y Kindle.",
+      "texto": "El catálogo reúne este título de Álvaro Cabello Palomo en Tapa blanda y en Kindle. La edición impresa de 121 páginas corresponde al sello Álvaro Cabello Palomo, mientras que la versión digital ofrece el mismo contenido sin encuadernación física.",
       "evidencias": [
-        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a De la idea al negocio: Los principales pasos y factores a tener en cuenta para emprender, de Lucas Haquin, este libro se centra en la inversión inicial más que en el arranque empresarial. También difiere de Deja de buscar la inversión perfecta: Cómo invertir con criterio, construir tu cartera y hacer crecer tu dinero a largo plazo, de Juan Gutiérrez por su extensión de 121 páginas y su planteamiento introductorio.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9786316719065",
+        "isbn-9788409926985"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5797acd92436f3ae",
-  "origen": "meta-web"
+  "fuente_hash": "c3e1caae03b9b938",
+  "origen": "gemini-web"
 }

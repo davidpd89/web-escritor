@@ -1,26 +1,31 @@
 {
   "id": "isbn-9791370275600",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que desean adquirir conocimientos iniciales sobre inteligencia artificial antes de abordar aspectos más especializados. Su carácter introductorio responde a las necesidades de quienes empiezan a familiarizarse con esta materia, frente a las de profesionales que buscan profundizar en algoritmos concretos.",
+      "texto": "Manual introductorio de 144 páginas sobre inteligencia artificial, firmado por Yolanda López Benítez. Sirve como puerta de entrada compacta para quienes se acercan por primera vez a la materia en formato de curso.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 144 páginas en tapa blanda, constituye un volumen de extensión reducida para iniciarse en el estudio de la inteligencia artificial. El formato físico permite distribuir la lectura en sesiones breves, subrayar conceptos y conservar las anotaciones para consultas posteriores.",
+      "texto": "Tapa blanda y 144 páginas definen la edición de Introducción a la inteligencia artificial bajo el sello IC Editorial. No figuran variantes en tapa dura ni en Kindle en su ficha en castellano.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Algoritmos de la inteligencia artificial. Ejemplo de modelos aborda una vertiente más específica de la misma materia mediante el estudio de algoritmos y modelos. Inteligencia artificial aplicada a la empresa. IFCT163PO traslada el interés hacia el entorno empresarial, mientras que este volumen mantiene una orientación introductoria general. Los tres títulos pertenecen a Yolanda López Benítez.",
+      "texto": "Algoritmos de la inteligencia artificial. Ejemplo de modelos, de Yolanda López Benítez amplía el recorrido con modelos detallados frente al carácter inicial de Introducción a la inteligencia artificial. Con Usos de la inteligencia artificial en la empresa, de Yolanda López Benítez comparte autoría y desplaza el foco hacia el entorno corporativo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -28,12 +33,12 @@
       ],
       "enlaces": [
         "isbn-9791370275617",
-        "isbn-9791370275648"
+        "isbn-9791370275624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78e57e4eaf372cd1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3da300a89a3fa60d",
+  "origen": "gemini-web"
 }

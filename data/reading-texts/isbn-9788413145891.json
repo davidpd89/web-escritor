@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo el mismo techo (Juntos y revueltos 3), de Eleanor Rigby, encaja con quien sigue series románticas y quiere una entrega larga de 568 páginas. El título lo identifica como el n.º 3, así que no encaja con quien prefiere empezar por el principio sin conocer la saga.",
+      "texto": "Bajo el mismo techo es el volumen que el título identifica como Juntos y revueltos 3, romance de Eleanor Rigby de 568 páginas. Conviene llegar con los anteriores de la serie en mente antes de este tercero. Penguin Bolsillo lo publicó en 2022 dentro de Best Seller | Ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, en libro de bolsillo de Penguin Bolsillo, con 568 páginas que piden marcapáginas y tiempo. Al ser una edición extensa, la tapa blanda facilita llevarla en mochila aunque ocupe más.",
+      "texto": "568 páginas en libro de bolsillo forman la edición de Penguin Bolsillo de Bajo el mismo techo. Figura como tapa blanda y es el único formato, sin Kindle registrado. Para un romance de Eleanor Rigby tan largo, el bolsillo resulta voluminoso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde mi ventana (Juntos y revueltos 2) (Best Seller | Ficción) precede en la serie a Bajo el mismo techo y comparte autora, Eleanor Rigby. Amor en juego (Best Seller | Ficción), de Elena Armas, queda fuera de esa serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413145884",
+        "isbn-9788466374446"
       ]
     }
   ],

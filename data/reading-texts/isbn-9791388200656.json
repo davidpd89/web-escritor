@@ -1,33 +1,38 @@
 {
   "id": "isbn-9791388200656",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a los intereses de lectores que buscan publicaciones musicales relacionadas con Eme Moragues y duke ellington. Por su orientación artística, queda fuera de las preferencias de quienes desean leer una obra de ficción.",
+      "texto": "duke ellington protagoniza el Vol. XXI de Eme Moragues, con 78 páginas, la extensión mayor entre las entregas citadas de esta serie en el lote. Sirve a quien busca en Obra musical eme moragues un nombre concreto del jazz y no un volumen ordenado solo por género. El Séptimo Cielo lo edita en castellano con fecha 2026-10-01.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen cuenta con 78 páginas en castellano y se presenta en tapa blanda. Este formato facilita su transporte y resulta práctico para reunir distintas entregas de la colección en una misma estantería.",
+      "texto": "78 páginas suma El Séptimo Cielo en tapa blanda para el Vol. XXI + duke ellington, de Eme Moragues. Es una entrega breve en castellano, fechada el 2026-10-01, y no consta en Kindle ni en audiolibro entre los formatos disponibles. Quien siga Obra musical eme moragues tendrá que sumar este volumen impreso dedicado a duke ellington tal cual se presenta.",
       "evidencias": [
         "numero_paginas",
-        "idioma",
+        "editorial",
         "formatos_disponibles",
-        "titulo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Obra musical eme moragues: Vol. III + Johann Sebastian Bach y Obra musical eme moragues: Vol. II + Franz Joseph haydn forman parte del mismo conjunto de publicaciones musicales de Eme Moragues. Los títulos permiten distinguirlos por la figura musical asociada a cada volumen.",
+      "texto": "Obra musical eme moragues: Vol. III + Johann Sebastian Bach comparte serie con este Vol. XXI. La diferencia visible está en el nombre del título, Johann Sebastian Bach frente a duke ellington.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388200526",
@@ -40,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c91285a60cf34bd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "523d4ee7000fe35b",
+  "origen": "meta-web"
 }

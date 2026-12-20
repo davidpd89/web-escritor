@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lutano: 61 encaja con quien busca narrativa contemporánea de Raquel Presumido en una extensión media de 176 páginas, para leer en pocas sesiones. No encaja con quien espere fantasía declarada, relatos sueltos o una novela muy extensa de las que ocupan semanas.",
+      "texto": "Raquel Presumido titula su novela Lutano: 61, con ese 61 como única pista numérica del rótulo. El registro la sitúa en terror y en misterio y thriller, mientras la presentación editorial la acerca a la narrativa contemporánea. Esa doble ubicación la coloca entre la novela breve de inquietud y la narrativa actual, no en una saga numerada por entregas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, así que sus 176 páginas se llevan bien en la mochila o en el bolso para leer fuera de casa. La contrapartida es cuidar la cubierta si se transporta a diario, porque una edición flexible se marca antes que una rígida.",
+      "texto": "Pez de Plata registra Lutano: 61 con ISBN 9791399038989 y fecha 18 de mayo de 2026. La edición en castellano tiene 176 páginas en tapa blanda. Kindle y audiolibro no aparecen entre sus formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Ratones en la despensa (2ª ED), también de Raquel Presumido, por compartir autoría. Lutano: 61 se presenta como narrativa contemporánea, mientras que el otro título permite contrastar otra faceta de la misma autora.",
+      "texto": "Ratones en la despensa (2ª ED), de Raquel Presumido, permite seguir a la misma autora tras Lutano: 61. Días oscuros: 52 (Noches Negras), de Thomas Olde Heuvelt, cambia de firma y se inscribe en Noches Negras según su título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412889970"
+        "isbn-9788412889970",
+        "isbn-9791387690397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72d0816380f063d8",
+  "fuente_hash": "f3c8aac070d99f22",
   "origen": "meta-web"
 }

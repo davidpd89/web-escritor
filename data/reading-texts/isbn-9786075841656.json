@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 40 páginas, Al abrigo (Los Álbumes) de Adrien Parlange se sitúa en el terreno infantil. Quien busque una novela larga o una lectura juvenil encontrará aquí un álbum breve, no ese recorrido.",
+      "texto": "40 páginas en Los Álbumes hacen de Al abrigo (Los Álbumes), de Adrien Parlange, una lectura infantil breve en formato álbum. Océano Travesía lo clasifica en infantil y juvenil y también en infantil, con el estar al abrigo como idea del título.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Adrien Parlange aparece en Océano Travesía con un álbum infantil de 40 páginas encuadernado en tapa dura. Esa rigidez ayuda si el ejemplar va a pasar de unas manos a otras, guardarse en una estantería baja o entregarse como regalo. Quien prefiera leerlo en pantalla o escucharlo no tiene esa alternativa entre los formatos disponibles.",
+      "texto": "Océano Travesía edita Al abrigo (Los Álbumes), de Adrien Parlange, en Tapa dura de 40 páginas, en castellano, el 11 de marzo de 2026. No hay Tapa blanda ni Kindle para este álbum infantil breve.",
       "evidencias": [
-        "autores",
         "editorial",
-        "categorias",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Busca busca en el bosque (Álbumes ilustrados) propone buscar en el bosque, mientras Al abrigo (Los Álbumes) se titula por estar al abrigo. Coche rojo, coche verde (Primeras Travesías) nombra colores y coches frente a esa idea de resguardo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786075840628",
+        "isbn-9788414065990"
       ]
     }
   ],

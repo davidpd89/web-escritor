@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El lugar donde me rompí(eron) encaja con lectores de poesía que se interesan por la expresión literaria de la fragilidad personal, sugerida desde el propio título. Su naturaleza poética responde a expectativas distintas de las de quienes prefieren una novela con una trama continuada.",
+      "texto": "Noventa y cuatro páginas en verso breve sitúan El lugar donde me rompí(eron) cerca de quien lee poesía contemporánea de tono íntimo. La firma de Kael . y el sello Con M de Mujer Editorial apuntan a una publicación independiente de extensión contenida.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 94 páginas, una extensión que permite alternar sesiones breves de lectura poética con la relectura de fragmentos. Su reducido número de páginas facilita llevar el ejemplar fuera de casa y señalar los pasajes a los que se quiera regresar.",
+      "texto": "Ediciones CON M de Mujer publica este título en castellano con encuadernación rústica y 94 páginas, sin alternativa digital ni audio en el catálogo. Su fecha de publicación del 2026-10-01 corresponde a una tirada única en formato impreso.",
       "evidencias": [
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En ruta sin cobertura, de María del Rosario Martín Muñoz comparte el espacio del catálogo con El lugar donde me rompí(eron) como obra breve de corte lírico. Frente a Nada está en su lugar, de Montse Grao, el volumen de Kael . mantiene una extensión cerrada de 94 páginas sin más datos de recorrido temático.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388226267",
+        "isbn-9788410241855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3098ea61e8da6586",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

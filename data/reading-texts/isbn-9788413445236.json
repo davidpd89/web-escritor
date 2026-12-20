@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pilar Jericó lleva el miedo a la empresa y a la vida para quien lee desarrollo personal aplicado al trabajo. No encaja con quien busque ficción o un manual técnico de gestión sin parte personal.",
+      "texto": "Pilar Jericó aplica NoMiedo a dos ámbitos nombrados en el subtítulo: la empresa y la vida. Alienta Editorial lo incluye en autoayuda y economía a la vez. El desarrollo ocupa 232 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "232 páginas solo en tapa blanda se subrayan y se releen bien en papel. Al no figurar Kindle, conviene a quien lee en casa o en la oficina.",
+      "texto": "Alienta Editorial lo publica en tapa blanda, con 232 páginas. Es el único formato que consta para NoMiedo.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El caballero de la empresa andante, de Javier Santos, limita su título al terreno de la empresa con imagen de caballero andante. NoMiedo, de Pilar Jericó, suma la vida a la empresa en el subtítulo. Alienta Editorial incluye este último en autoayuda y economía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399111125"
       ]
     }
   ],

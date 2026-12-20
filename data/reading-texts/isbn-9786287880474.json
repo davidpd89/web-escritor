@@ -1,26 +1,46 @@
 {
   "id": "isbn-9786287880474",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos que prefieren obras de narrativa contemporánea de extensión contenida. Con 192 páginas, responde a la búsqueda de una lectura literaria relativamente breve, frente a intereses más especializados como el ensayo o la divulgación.",
+      "texto": "Lectores de narrativa contemporánea en español interesados en la prosa de Daniel Samper Ospina encuentran en Serafín una obra breve publicada por Alfaguara. Su extensión contenida de 192 páginas se ajusta a quienes buscan una ficción actual de lectura corrida.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 192 páginas y permite leer la obra en papel o incorporarla a una biblioteca personal. Kindle facilita la lectura durante desplazamientos y el audiolibro permite seguir el texto mientras se realizan actividades compatibles con la escucha.",
+      "texto": "Audiolibro, Kindle y Tapa blanda integran los formatos disponibles de Serafín en el catálogo de Alfaguara. El ejemplar en rústica suma 192 páginas en castellano con fecha 2026-12-08, mientras las modalidades digital y sonora amplían el acceso sin cambiar de editorial.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amado amo (Hispánica), de Rosa Montero comparte el sello de Alfaguara y el terreno de la narrativa contemporánea, pero se apoya en una voz y un foco distintos a los de Serafín. Bariloche (Hispánica), de Andrés Neuman traslada la ficción actual a un anclaje geográfico propio que no coincide con la propuesta de Daniel Samper Ospina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387975548",
+        "isbn-9788420403663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e3dfdb8542f77ae",
-  "origen": "chatgpt-web"
+  "fuente_hash": "183dfeef969ed2ea",
+  "origen": "gemini-web"
 }

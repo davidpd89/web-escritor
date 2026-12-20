@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788410857834",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes estudian derecho mercantil o necesitan profundizar en esta disciplina jurídica. Su planteamiento como manual de 670 páginas responde a necesidades de formación especializada, distintas de las de un lector que busca una aproximación breve y general al mundo empresarial.",
+      "texto": "Bercovitz Rodriguez-Cano Alberto presenta unos apuntes de Derecho Mercantil dentro de Manuales. Con 670 páginas, el formato de apuntes apunta al estudio ordenado de la materia mercantil.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reduce el peso que añadiría una cubierta rígida a un manual de 670 páginas. Su extensión favorece el estudio por sesiones y la consulta sobre una superficie de trabajo, donde resulta posible subrayar contenidos e incorporar anotaciones durante la preparación de la materia.",
+      "texto": "Apuntes de Derecho Mercantil (Manuales), de Bercovitz Rodriguez-Cano Alberto, suma 670 páginas en tapa blanda con Aranzadi. Los formatos disponibles no añaden Kindle ni audiolibro a esos apuntes mercantiles en castellano.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Principios de Derecho Mercantil (Tomo I) (Manuales), de Sanchez Calero Fernando, organiza la materia como principios en un Tomo I. Apuntes de Derecho Mercantil (Manuales) adopta en cambio la forma de apuntes de Bercovitz Rodriguez-Cano Alberto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410857797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc48d261f8db1f5e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6d7d83b273030126",
+  "origen": "meta-web"
 }

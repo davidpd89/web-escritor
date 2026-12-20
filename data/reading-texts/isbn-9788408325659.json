@@ -1,42 +1,42 @@
 {
   "id": "isbn-9788408325659",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ideario: Guía elemental para vivir estoicamente, de Séneca, encaja con lectores adultos de filosofía que buscan una guía breve sobre vivir estoicamente. No es una novela ni un manual extenso: son 112 páginas.",
+      "texto": "Vivir estoicamente es la propuesta de Ideario: Guía elemental para vivir estoicamente, de Séneca. Quien busca una guía elemental, no un tratado extenso, tiene aquí 112 páginas con ese planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 112 páginas forman un volumen ligero para llevar y releer en papel. En Kindle se lee en pantalla y se transporta sin añadir un libro físico.",
+      "texto": "Austral Editorial edita Ideario: Guía elemental para vivir estoicamente en tapa blanda, con 112 páginas. También hay Kindle para esta guía breve de Séneca.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cartas a Lucilio: Edición íntegra, de Séneca, comparte autoría, pero su título anuncia cartas y edición íntegra frente a una guía elemental. Sobre la ira (Ars Brevis), de Séneca, centra el título en la ira.",
+      "texto": "De la brevedad de la vida: 233 (Los pequeños libros de la sabiduria) comparte autor, Séneca, y pone el foco en la brevedad de la vida. Ideario: Guía elemental para vivir estoicamente se anuncia como guía elemental para vivir estoicamente.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399285024",
-        "isbn-9791388182495",
-        "isbn-9788410989818"
+        "isbn-9791399285062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bb2bf2de696e4f5",
+  "fuente_hash": "9f051f277dcce0ee",
   "origen": "meta-web"
 }

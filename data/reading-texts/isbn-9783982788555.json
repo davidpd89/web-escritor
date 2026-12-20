@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un libro de autoayuda sobre sobriedad, escrito por Frank Soberman. Sus 160 páginas lo sitúan como una lectura breve dentro del desarrollo personal. No encaja con quien busca una novela o un relato de ficción.",
+      "texto": "Sobriedad Activa: A Progressbook, de Frank Soberman, se orienta por su título a la sobriedad y al progreso personal. La clasificación en desarrollo personal y autoayuda marca su terreno práctico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Art.5 Verlag. Con 160 páginas, es un volumen manejable para llevar y consultar fuera de casa. Es la opción a elegir si se prefiere leer en papel en castellano.",
+      "texto": "Art.5 Verlag edita Sobriedad Activa: A Progressbook en tapa blanda con 160 páginas. No consta otra opción entre los formatos disponibles para el libro de Frank Soberman.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adictos a la ansiedad / Addicted to Anxiety, de Owen O'Kane, aborda la ansiedad desde su título, mientras Sobriedad Activa: A Progressbook nombra la sobriedad. Ambos se mueven en autoayuda, pero el problema que cada título pone en primer plano es distinto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073866958"
       ]
     }
   ],

@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia interesados en el caso Brasillach y en el trabajo de Alice Kaplan, con Juan Manuel de Prada también en la autoría registrada. Son 424 páginas en edición de Fórcola Ediciones, para una lectura detenida y por tramos. Quien busque ficción histórica o una síntesis breve encontrará un estudio extenso.",
+      "texto": "Alice Kaplan y Juan Manuel de Prada firman El caso Brasillach: La Francia collabo ante el espejo, n.º 30 de Siglo XX. Sus 424 páginas indican un estudio histórico extenso centrado en ese caso y en Francia.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda de Fórcola Ediciones, con 424 páginas en castellano. Es práctica para subrayar, llevar a una biblioteca y trabajar con notas al margen. No hay opción registrada en digital para buscar nombres en pantalla ni en tapa dura para conservación.",
+      "texto": "Fórcola Ediciones lo publica en tapa blanda como único formato disponible para El caso Brasillach. El volumen alcanza 424 páginas en castellano y pertenece a Siglo XX. Su fecha editorial es 2025-03-12.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cine en Canarias: Actividad fílmica y transformaciones sociales en el último cuarto del siglo XX comparte el marco del siglo XX, pero se centra en Canarias y en el cine. Edificios de Sevilla y el siglo XX se diferencia porque su objeto son los edificios de Sevilla, no la Francia collabo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388205118",
+        "isbn-9788412673890"
       ]
     }
   ],

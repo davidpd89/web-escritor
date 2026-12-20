@@ -4,36 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores adultos interesados en fraudes artísticos y episodios históricos vinculados a Juan-Carlos Arias; no encaja con quien busca manuales técnicos ni ficción ajena a ese episodio. Combina el atractivo del caso con un volumen de 342 páginas.",
+      "texto": "El pintor que engañó al mundo del arte protagoniza el relato de Juan-Carlos Arias. Quien sigue casos de falsificación vinculados a Franco encuentra aquí esa historia en 342 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Gira en torno a un pintor que engañó al mundo del arte, bajo la firma de Juan-Carlos Arias y el sello Samarcanda. Cruza el terreno histórico con la atención a las piezas y prácticas del mercado artístico.",
+      "texto": "Un pintor, Franco y un engaño al mundo del arte delimitan el caso que reconstruye Juan-Carlos Arias. El subtítulo sitúa el foco en esa historia personal y profesional, publicada por Samarcanda el 2023-07-05, antes que en una panorámica de la falsificación.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda ofrece 342 páginas en edición de 2023-07-05 para conservar en estantería o subrayar. En Kindle permite llevar el texto en el móvil o lector electrónico durante desplazamientos.",
+      "texto": "342 páginas tiene el impreso en tapa blanda de Editorial Samarcanda, con ISBN 9788412675504. Kindle es la otra vía registrada para leer El falsificador de Franco en castellano, sin audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "edicion",
+        "isbn13",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dibujar la revuelta: Sátira radical en París y Nueva York (1901-1922): 20 (El Nadir gráfica) también mira al arte con contexto histórico. El falsificador de Franco se diferencia por seguir a un pintor y su engaño, mientras aquel se anuncia como sátira radical en París y Nueva York.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788494440069"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6361c44ad3b7778a",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

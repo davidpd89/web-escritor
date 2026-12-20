@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia del arte, la figura de El Bosco y el Renacimiento. Su enfoque temático se ajusta a quienes buscan profundizar en ese periodo artístico, más que a quienes desean aprender técnicas de pintura mediante ejercicios prácticos.",
+      "texto": "Quienes se interesan por el estudio de El Bosco y el Renacimiento encuentran un volumen firmado por Bernard Aikema y Fernando Checa Cremades. La obra consta de 352 páginas editadas por Folioscopio en castellano. El enfoque se apoya en el vínculo entre el pintor y otra vertiente renacentista.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece la conservación de un volumen de 352 páginas destinado a permanecer en una biblioteca personal. La encuadernación también resulta práctica para quienes prefieren consultar sus libros de arte en casa y retomarlos en distintas sesiones.",
+      "texto": "Folioscopio publica El Bosco y el otro renacimiento (Arte y diseño) en tapa dura con 352 páginas y fecha del 2026-11-04. Es la única opción recogida en el catálogo para este título, en castellano. Su presentación física corresponde a una encuadernación rígida de extensión media-alta.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El arte modernista y la arquitectura de Julio Galán Carvajal (1875–1939) (Estudios históricos La Olmeda) comparte el cruce entre examen visual e historicidad, pero se aparta en cronología y figura al centrarse en El Bosco y no en la arquitectura modernista. Respecto a Arte y fiesta en la celebración de la Semana Santa: Desde los primeros cristianos hasta las más antiguas cofradías pasionistas, difiere al no ceñirse a rituales festivos ni cofradías.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484654650",
+        "isbn-9791387790950"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e9b6a101fa554dc",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en obras poéticas de temática religiosa y espiritual. Sus 444 páginas plantean una lectura de considerable extensión, alejada de las preferencias de quienes buscan una introducción breve a la espiritualidad o un poemario de lectura rápida.",
+      "texto": "La divina comedia, de Dante Alighieri, se presenta con el título general en la edición de Ediciones Mi-lla de 444 páginas. Se clasifica en poesía y religión y espiritualidad, frente a ediciones centradas solo en una parte.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación resistente para un volumen de 444 páginas en castellano. Resulta adecuada para conservar la obra en una biblioteca personal, regalarla o mantener un ejemplar destinado a relecturas y consultas de fragmentos a lo largo del tiempo.",
+      "texto": "Audiolibro, tapa blanda y tapa dura conviven para La divina comedia, de Dante Alighieri. La edición en tapa dura de Ediciones Mi-lla SL tiene 444 páginas y fecha de publicación del 19 de octubre de 2026.",
       "evidencias": [
         "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Divina comedia liberada. Purgatorio y Divina comedia liberada. Infierno comparten autoría con La divina comedia, de Dante Alighieri. Frente a esos volúmenes, cuyos títulos delimitan partes concretas de la obra, esta edición se presenta bajo el título general y reúne 444 páginas en castellano.",
+      "texto": "Divina comedia liberada. Infierno, también de Dante Alighieri, acota su título al Infierno. La divina comedia mantiene el título general, suma 444 páginas y añade audiolibro y tapa blanda a la tapa dura.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9791388154706",
         "isbn-9788410025769"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f870d25c7ea25c2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "22dd2574d84b85f0",
+  "origen": "meta-web"
 }

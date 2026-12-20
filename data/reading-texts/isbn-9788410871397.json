@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788410871397",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja con fracturas y necesita un texto de Manuales y formación. No encaja con quien busca novela, divulgación ligera o un repaso rápido, por sus 816 páginas y enfoque técnico.",
+      "texto": "El estudio de las fracturas constituye el objeto del Manual de fracturas, de Kenneth Egol MD. Su carácter de manual técnico lo sitúa entre las obras de formación médica relacionadas con las lesiones óseas, especialmente para lectores que buscan contenidos centrados en esta materia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 816 páginas, es un volumen para consulta en mesa, subrayado y transporte en mochila, con encuadernación manejable de Lippincott Williams & Wilkins.",
+      "texto": "Las 816 páginas del Manual de fracturas se presentan en una edición de tapa blanda publicada por Lippincott Williams & Wilkins. El volumen de Kenneth Egol MD está escrito en castellano y reúne bajo esta encuadernación una obra de formación médica dedicada a las fracturas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual Washington de dermatología (The Washington Manual®) y Manual de fracturas comparten el formato de manual médico y la editorial Lippincott Williams & Wilkins. El primero, de Martha Laurin Council, David Sheinbein MD y Lynn A. Cornelius MD, se centra en dermatología; Kenneth Egol MD dedica el segundo a las fracturas. La diferencia principal es la especialidad médica tratada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410871625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d6046858b3338da",
-  "origen": "meta-web"
+  "fuente_hash": "f19ee854fddc6f23",
+  "origen": "copilot-web"
 }

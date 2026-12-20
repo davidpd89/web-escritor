@@ -4,23 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan una lectura centrada en las relaciones sentimentales y prefieren dedicar varias sesiones a una misma obra. Sus 338 páginas responden a ese tipo de lectura, frente a quienes buscan relatos románticos breves o historias ajenas al género sentimental.",
+      "texto": "Condéname (Phoebe), de Sara Cate, lleva Phoebe entre paréntesis y se clasifica como romance en Ediciones Pàmies. Son 338 páginas, una extensión media dentro de esa línea de títulos con Phoebe. Quien busca otro volumen de Sara Cate con esa misma marca tiene aquí el dato de autoría y de sello para situarlo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 338 páginas en un ejemplar con cubiertas flexibles. Es una presentación orientada al uso cotidiano, tanto para alternar sesiones de lectura en casa como para llevar el libro durante desplazamientos.",
+      "texto": "338 páginas en tapa blanda forman Condéname (Phoebe), de Sara Cate, en Ediciones Pàmies. La edición es en castellano y su fecha de publicación es 2026. Ni Kindle ni audiolibro acompañan a esta encuadernación entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Convénceme (Phoebe), de Sara Cate, es el título más cercano por autora y por la mención a Phoebe. Aprender a ganar (Phoebe), de Elsie Silver, conserva la marca Phoebe y cambia el conflicto sugerido por el título hacia ganar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387787578",
+        "isbn-9791387787837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "941977462402115d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

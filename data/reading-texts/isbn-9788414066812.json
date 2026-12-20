@@ -4,32 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil al que se le lee o que manipula un libro de cartón de solo 16 páginas, como ¡Qué limpito, mi bebé!, de Lucie Brunellière. La edición de Editorial Luis Vives se abre y se cierra en poco tiempo, sin capítulos que seguir. Quien busque un cuento largo, una historia con desarrollo o un libro para leer en solitario durante un rato encontrará aquí un formato mucho más breve.",
+      "texto": "Bebés y primeros lectores encuentran en ¡Qué limpito, mi bebé! un libro de cartón de Lucie Brunellière centrado en la limpieza cotidiana. Editorial Luis Vives lo incluye en infantil y lo presenta en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "edicion",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro de cartón de 16 páginas, pensado para pasar páginas y mirarlas en sesiones cortas. El formato permite sostenerlo y volver a abrirlo sin seguir un orden de capítulos.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura y como libro de cartón, una combinación adecuada para manipular sus 16 páginas con frecuencia. No consta otra opción entre los formatos disponibles para leerlo en pantalla o escucharlo.",
+      "modulo": "como_se_utiliza",
+      "texto": "Con un bebé en brazos, ¡Qué limpito, mi bebé! se lee pasando sus 16 páginas de cartón y nombrando la limpieza que anuncia el título. Lucie Brunellière firma esta edición en castellano de Editorial Luis Vives. Su brevedad permite repetir la lectura completa en una misma sentada.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "autores",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Editorial Luis Vives (edelvives) lo publica el 15 de marzo de 2026 como libro de cartón en tapa dura. Son 16 páginas en castellano, sin alternativa en Kindle o audiolibro. Quien lo busque debe pedir esa edición concreta de ¡Qué limpito, mi bebé!.",
+      "evidencias": [
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Busca busca en el bosque (Álbumes ilustrados), de Caroline Dall'Ava, comparte el álbum infantil breve, pero plantea buscar en el bosque frente al aseo del bebé. El koala que pudo (Álbumes ilustrados), de Rachel Bright, se centra en un koala, no en la limpieza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414065990",
+        "isbn-9788414066836"
       ]
     }
   ],

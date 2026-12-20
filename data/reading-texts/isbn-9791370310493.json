@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con quien busca romance y clásicos de Charlotte Brontë en 304 páginas, una extensión menor que otras novelas suyas del catálogo. no encaja con quien espera narrativa contemporánea de ambientación actual.",
+      "texto": "El profesor (Clásicos románticos), de Charlotte Brontë, se presenta como clásico romántico. RBA Libros lo publica en 304 páginas, una extensión menor que otros títulos de Charlotte Brontë del catálogo afín.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "está en tapa dura, Kindle y audiolibro, con 304 páginas de Charlotte Brontë. la tapa dura sirve para conservarlo en la estantería, el Kindle para leer en pantalla y ajustar el tamaño de letra, y el audiolibro para avanzar en desplazamientos. la elección depende de si se prefiere papel, pantalla o escucha.",
+      "texto": "El profesor (Clásicos románticos), de Charlotte Brontë, se ofrece en tapa dura, Kindle y audiolibro en RBA Libros. La impresa suma 304 páginas en castellano, con fecha del 2026-04-29, frente a las opciones digitales y sonoras.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jane Eyre, de Charlotte Brontë, comparte autora, pero titula con un nombre propio femenino. Cumbres borrascosas (Contempla), de Emily Brontë, pasa a otra hermana Brontë, mientras El profesor (Clásicos románticos) nombra una profesión.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419688132",
+        "isbn-9791399083491",
+        "isbn-9788414065976"
       ]
     }
   ],

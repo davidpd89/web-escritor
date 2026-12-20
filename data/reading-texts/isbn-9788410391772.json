@@ -4,22 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance que siguen a Francesca Bridgerton y a Michael, enamorado de la viuda de su primo John. No encaja con quien busque una relación sin duelo previo ni conflicto de lealtad familiar.",
+      "texto": "El amor entre Michael y Francesca Bridgerton está condicionado por la muerte de John y la culpa de Michael hacia su primo. Corazón de una bridgerton, de Julia Quinn, plantea un romance adulto en el que Francesca debe decidir si quiere reconstruir su vida sentimental mientras Michael afronta sentimientos que ha ocultado durante años.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone un romance de amor contenido durante años, marcado por el exilio voluntario de Michael en la India y su regreso. Francesca debe decidir si reinicia su vida con un nuevo amor que ha tenido cerca como amigo y confidente.",
+      "texto": "La tensión de Corazón de una bridgerton nace del conflicto entre el deseo de Michael y su lealtad a John, cuya muerte le ha dejado riqueza y posición. El regreso de Michael desde la India reabre su relación con Francesca Bridgerton, que hasta entonces lo ha considerado un amigo y confidente. El romance se construye alrededor del duelo, la culpa y la posibilidad de volver a enamorarse.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Titania publica Corazón de una bridgerton en tapa blanda, con 352 páginas en castellano. Esta edición de la novela de Julia Quinn tiene fecha de publicación del 17 de noviembre de 2026 y corresponde al ISBN 9788410391772.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El duque y yo (Bridgerton 1) y Corazón de una bridgerton comparten el universo Bridgerton y la autoría de Julia Quinn. El título del primero lo identifica como el n.º 1, mientras que Corazón de una bridgerton centra su conflicto en el amor secreto de Michael por Francesca Bridgerton, viuda de John, y en la culpa que ese sentimiento le provoca.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410391581"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f5653f422e97217b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

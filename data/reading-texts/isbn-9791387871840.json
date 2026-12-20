@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con tal de verte volar (Best Seller | Ficción) encaja con lectores que disfrutan de la poesía en castellano y prefieren alternar la lectura con momentos de relectura. Sus 256 páginas ofrecen espacio para sesiones repartidas a lo largo del tiempo, en lugar de la lectura continuada propia de una novela argumental.",
+      "texto": "Con tal de verte volar (Best Seller | Ficción), de Miguel Gane, pertenece a la poesía y utiliza el deseo de ver volar a otra persona como motivo central de su título. Su planteamiento se vincula con la expresión poética de un deseo dirigido a alguien. La obra se presenta dentro de una colección identificada como Best Seller | Ficción.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda facilita llevar las 256 páginas del poemario durante desplazamientos o leerlas en distintos lugares. El soporte de papel permite marcar versos, incorporar anotaciones personales y recuperar pasajes concretos sin depender de un dispositivo electrónico.",
+      "texto": "Penguin Bolsillo publica Con tal de verte volar (Best Seller | Ficción) en formato de bolsillo, con 256 páginas y tapa blanda. La edición en castellano de Miguel Gane lleva el ISBN 9791387871840. El volumen corresponde a la publicación del 11 de junio de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Consecuencias de decir te quiero (Best Seller | Ficción), de Manu Erena, comparte con Con tal de verte volar (Best Seller | Ficción), de Miguel Gane, el uso de una expresión dirigida a otra persona como centro del título. La diferencia está en el motivo: Manu Erena anuncia las consecuencias de una declaración amorosa, mientras que Miguel Gane plantea el deseo de ver volar a alguien. Ambos títulos pertenecen a Best Seller | Ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410381605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ce6925f4d3c5408c",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

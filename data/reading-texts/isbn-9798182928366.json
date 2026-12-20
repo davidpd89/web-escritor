@@ -1,30 +1,41 @@
 {
   "id": "isbn-9798182928366",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores interesados en psicología y en el mecanismo de autoengaño que describe la Ley de Festinger. Quien busque ficción o poesía no encontrará aquí relato literario, sino ensayo psicológico.",
+      "texto": "La mente que se engaña para no enfrentar la verdad es el punto de partida de René González en La Ley de Festinger. El título lo identifica como el n.º 4 de Psicología Moderna, con 308 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 308 páginas que permiten lectura pausada y subrayado. La Ley de Festinger: La mente que se engaña para no enfrentar la verdad: 4 (Psicología Moderna), de René González, en este formato sostiene bien el estudio capítulo a capítulo.",
+      "texto": "308 páginas en tapa blanda componen La Ley de Festinger en Ediciones Rene Gonzalez, en castellano. La publicación editorial indicada es 2026-10-16. Kindle y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Verdad Sobre La Psicosis: Comprender la ruptura con la realidad, sus causas, sus síntomas y el camino hacia la recuperación (Psicología Moderna) comparte colección y autor, pero trata la psicosis. La Ley de Festinger se diferencia por el autoengaño ante la verdad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798182856591"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c1054a7507b93b4",
+  "fuente_hash": "2ff477f13b4384ca",
   "origen": "meta-web"
 }

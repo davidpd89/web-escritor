@@ -1,28 +1,45 @@
 {
   "id": "isbn-9789464993110",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere repasar botánica mientras colorea, como propone Botánica: Cuaderno para repasar conocimientos y colorear. (DIBUJAR Y PINTAR) de Ken Ashwell. No encaja con quien busca una novela o un tratado extenso, porque es un cuaderno práctico de 128 páginas incluido en Ocio y aficiones.",
+      "texto": "Repasar conocimientos de botánica y colorear son las dos actividades que reúne Botánica: Cuaderno para repasar conocimientos y colorear. (DIBUJAR Y PINTAR). Ken Ashwell plantea un cuaderno que combina contenido sobre plantas con una actividad gráfica. Su estructura responde al interés por trabajar conceptos botánicos mediante el coloreado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda. Ese formato, con 128 páginas, resulta manejable para colorear sobre la mesa y llevar en la mochila.",
+      "texto": "Botánica: Cuaderno para repasar conocimientos y colorear. (DIBUJAR Y PINTAR) tiene 128 páginas y se presenta en tapa blanda. Librero IBP publica esta edición en castellano, con fecha del 20 de septiembre de 2026. El volumen de Ken Ashwell está identificado con el ISBN 9789464993110.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dibujar en 10 pasos mariposas y otros insectos: Cómo dibujar 55 insectos en solo 10 pasos., de Justine Lecouffe, comparte con Botánica: Cuaderno para repasar conocimientos y colorear. (DIBUJAR Y PINTAR) la combinación de naturaleza y actividad gráfica. Lecouffe propone aprender a dibujar insectos mediante pasos, mientras que Ken Ashwell reúne el repaso de conocimientos botánicos y el coloreado de plantas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789464991574"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "629e1c00bbe2332c",
-  "origen": "meta-web"
+  "fuente_hash": "0aebd9b8730307ba",
+  "origen": "copilot-web"
 }

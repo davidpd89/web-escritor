@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788498736168",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en publicaciones sobre arte y diseño en castellano. Por su temática, queda fuera de las preferencias de quienes buscan principalmente novelas de ficción o entretenimiento narrativo.",
+      "texto": "Parecidos razonables, de Ignacio Garcia Casas, reúne 340 páginas en torno al arte y el diseño. Su extensión pide una lectura continuada de un volumen temático, no una consulta breve.",
       "evidencias": [
-        "categorias",
-        "idioma",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 340 páginas en un volumen físico adecuado para incorporar a una biblioteca personal de arte. La cubierta flexible facilita su manejo durante las sesiones de lectura y consulta.",
+      "texto": "Parecidos razonables, de Ignacio Garcia Casas, llega en tapa blanda de Ediciones la Libreria, con 340 páginas en castellano. Es un volumen extenso de arte y diseño y esa es la única presentación recogida en formatos disponibles. Quien busque Kindle o audiolibro para este título no encuentra esa alternativa en esta edición.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madrid brutal 2, de Alejandro García Alcántara, comparte el interés por lo visual y lo construido que sugiere Parecidos razonables. Frente a ese título centrado en Madrid, el de Ignacio Garcia Casas se presenta con un planteamiento de parecidos y 340 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498736229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e134f885052df55c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5515fa49afa0b40c",
+  "origen": "meta-web"
 }

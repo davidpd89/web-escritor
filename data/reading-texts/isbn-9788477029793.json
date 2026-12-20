@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren Cuentos completos: 7 (Selecta) reunidos en un solo volumen. Sus 864 páginas permiten leer por piezas y volver a relatos concretos sin seguir una novela única. No encaja con quien busque una lectura corta.",
+      "texto": "H. H. Munro Saki reúne sus Cuentos completos en un volumen identificado como 7 (Selecta). Quien busque cuentos completos de ese autor tiene aquí 864 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa dura, en la edición de Valdemar. Con 864 páginas, ese formato protege mejor un volumen grueso pensado para consulta y relectura en casa. No consta otra opción entre los formatos disponibles.",
+      "texto": "864 páginas en tapa dura es la única presentación citada de Valdemar para Cuentos completos: 7 (Selecta). No constan Kindle ni audiolibro, así que H. H. Munro Saki queda en este volumen rígido y extenso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos completos, de Roald Dahl, comparte la fórmula de reunir cuentos completos bajo ese mismo título. Aquí el autor es H. H. Munro Saki, el volumen se identifica como 7 (Selecta) y Valdemar lo publica con 864 páginas en tapa dura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408309543",
+        "isbn-9791399109221"
       ]
     }
   ],

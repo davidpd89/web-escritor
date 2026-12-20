@@ -1,41 +1,46 @@
 {
   "id": "isbn-9786073851541",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que quieren pasar de leer a escribir historias, como anuncia el título. Quien busque una novela de Sofía Segovia encontrará aquí un manual, no una obra de ficción.",
+      "texto": "Sofía Segovia firma De lector a escritor como manual para contar historias, con título también en inglés. Sus 296 páginas lo plantean como recorrido formativo y no como novela. Grijalbo lo publicó el 2025-03-18.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Grijalbo, sin Kindle para buscar apartados en pantalla. Sus 296 páginas permiten subrayar, doblar una esquina o volver a un capítulo mientras se escribe, con el manual abierto junto al cuaderno. Para quien trabaje fuera de casa, el grosor es intermedio y cabe en una mochila sin la rigidez de la tapa dura.",
+      "texto": "Grijalbo lo edita en tapa blanda como único formato disponible para De lector a escritor. Son 296 páginas en castellano, con fecha editorial 2025-03-18. No hay alternativa digital entre los formatos indicados.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora, Sofía Segovia, con El murmullo de las abejas (Best Seller | Ficción). La diferencia está en el tipo de libro: este es un manual para contar historias, mientras el otro se presenta como ficción.",
+      "texto": "El murmullo de las abejas (Best Seller | Ficción), de Sofía Segovia, comparte autora pero es ficción frente a este manual. El murmullo de las abejas (Edición 10º Aniversario) / The Murmur of Bees se diferencia además por ser una edición de aniversario de esa novela.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466389600"
+        "isbn-9788466389600",
+        "isbn-9798890983930"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17475d5b7be3b30d",
+  "fuente_hash": "6856d16fdb31205b",
   "origen": "meta-web"
 }

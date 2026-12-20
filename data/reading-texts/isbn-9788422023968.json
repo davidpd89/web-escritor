@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia y religión y espiritualidad en un volumen de 576 páginas de Juan Maria Laboa Gallego. No encaja con quien prefiera una introducción breve o ficción.",
+      "texto": "Juan Maria Laboa Gallego firma el volumen identificado en el título como Historia de la iglesia catolica V. Su extensión y la colección Bac normal lo sitúan en una lectura histórica especializada sobre la Iglesia católica.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reduce el peso de Historia de la iglesia catolica V (Bac normal), un volumen de historia de 576 páginas pensado para consultar y leer por partes. Por extensión encaja mejor en un escritorio o una estantería de estudio que para transportarlo a diario en una mochila.",
+      "texto": "BAC - Biblioteca de Autores Cristianos lo publica en tapa blanda, con 576 páginas en castellano. Esa es la única opción recogida en los formatos disponibles para este quinto volumen.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De León XIII a León XIV: Qué ha hecho la Iglesia por el mundo desde 1878 hasta la actualidad (Biblioteca de Historia), de Onésimo Díaz, también recorre la Iglesia en perspectiva histórica. Historia de la iglesia catolica V forma parte de una serie numerada, mientras el otro delimita su recorrido entre 1878 y la actualidad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387812508"
       ]
     }
   ],

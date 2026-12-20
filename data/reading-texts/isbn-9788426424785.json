@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores adultos de narrativa contemporánea que quieren una novela breve de Maria Roig. Quien busque misterio, fantasía o un libro muy largo no lo encontrará en estas 200 páginas.",
+      "texto": "Ama de casa (Narrativa) corresponde a lectores adultos interesados en ficción contemporánea relacionada con el ámbito doméstico. Maria Roig utiliza la figura del ama de casa como referencia central del título. La obra está vinculada editorialmente a la narrativa contemporánea y a cuestiones familiares.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lumen solo consta en tapa blanda, con 200 páginas de Ama de casa (Narrativa), de Maria Roig, en un volumen ligero para llevar en el bolso y leer en papel. No hay Kindle si se prefiere leer en el móvil, ajustar el tamaño de letra o viajar sin ejemplar físico.",
+      "texto": "Ama de casa (Narrativa) cuenta con 200 páginas en tapa blanda. Lumen publicó esta edición de Maria Roig en castellano en marzo de 2025, con ISBN 9788426424785. El volumen corresponde a la presentación impresa de la obra.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los pasajeros del tren de Hankyu (Narrativa) comparte con Ama de casa (Narrativa) su presentación como narrativa vinculada a espacios reconocibles de la vida cotidiana. Hiro Arikawa sitúa en el título a unos pasajeros y un tren concreto, mientras que Maria Roig utiliza la figura del ama de casa y el ámbito doméstico. La diferencia está en el espacio y las figuras que cada título identifica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426431424"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0b3795c86de89032",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

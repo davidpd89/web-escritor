@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791388119095",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mis Chuletas Médicas 2027 - Pro se orienta a lectores con interés formativo o profesional en medicina. Su planteamiento como material de consulta médica responde a una necesidad distinta de la divulgación científica general o la lectura recreativa.",
+      "texto": "Dra. Susana Ubierna firma Mis Chuletas Médicas 2027 - Pro, un manual médico de 477 páginas fechado en el título para 2027. La versión Pro lo distingue ya desde la cubierta frente a una edición sin esa marca. Su extensión lo sitúa como obra de consulta amplia, no como resumen breve.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta una encuadernación en espiral y tiene 477 páginas. Esta configuración permite mantener el volumen abierto sobre una mesa durante las consultas, sin necesidad de sujetar continuamente las páginas.",
+      "texto": "Marbán lo encuaderna en espiral, aunque el formato disponible se clasifica como tapa blanda. Son 477 páginas en castellano para Mis Chuletas Médicas 2027 - Pro, con ISBN 9791388119095. La fecha indicada es 2026-11-03 y no hay Kindle ni audiolibro entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Urgencias en atencion primaria 2ª ED, de Susana Ubierna, se centra por su título en urgencias de atención primaria. Mis Chuletas Médicas 2027 - Pro se presenta como compendio médico general con año y versión Pro, no limitado a urgencias en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388119088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66249f04075be8d4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "56f7794ce1ddfb97",
+  "origen": "meta-web"
 }

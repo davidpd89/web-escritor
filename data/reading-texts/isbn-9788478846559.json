@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la Segunda Guerra Mundial y en una obra de historia de 352 páginas. No encaja con quien busque una novela ambientada en ese periodo ni una lectura breve.",
+      "texto": "La autoría colectiva de la Academia China de Ciencias Sociales firma una nueva mirada a la Segunda Guerra Mundial en 352 páginas. Encaja con quien busca una visión de conjunto del conflicto elaborada desde esa institución, no el relato de un solo testigo.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Editorial Popular, así que la decisión no es entre formatos sino si ese ejemplar encaja con el uso previsto. Con 352 páginas se puede llevar y leer fuera de casa sin el peso de una edición rígida. Para consulta frecuente, subrayado continuo o regalo, la cubierta flexible se marcará antes y conviene guardarlo en vertical sin apretarlo.",
+      "texto": "Nueva historia de la Segunda Guerra Mundial se publica en tapa blanda de Editorial Popular y en castellano, con fecha 2026-10-21. Sus 352 páginas quedan solo en papel, sin Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "editorial",
+        "idioma",
+        "fecha_publicacion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Leverkus 2: Un cónsul inglés en la España de Franco durante la II Guerra Mundial (1939-1945) comparte guerra mundial, pero desde un cónsul inglés en España. Nueva historia de la Segunda Guerra Mundial anuncia, en cambio, una historia general del conflicto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399102345"
       ]
     }
   ],

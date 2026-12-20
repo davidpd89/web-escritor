@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que disfrutan de las historias románticas en las que un acuerdo previo condiciona la relación sentimental. Queda más lejos de quienes prefieren una trama donde el enamoramiento tenga un papel secundario.",
+      "texto": "América Rodas articula La conquista perfecta en torno a un trato, una conquista y reglas a punto de romperse. Son 400 páginas de Montena para quien busca romance juvenil construido sobre ese trato inicial.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 400 páginas en papel y conservar el ejemplar en la biblioteca personal. La edición Kindle evita transportar el volumen físico y permite ajustar el tamaño de letra. El audiolibro ofrece la posibilidad de seguir la historia durante desplazamientos o actividades cotidianas.",
+      "texto": "Kindle, audiolibro y tapa blanda de 400 páginas conviven en Montena para América Rodas. La conquista perfecta se puede escuchar, leer en digital o seguir en el impreso en castellano.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "autores",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diez razones para no romper las reglas (Matchstories Romántica Contemporánea), de Lena Salvatore, también pone las reglas en el centro del romance. América Rodas lo plantea como un trato y una conquista; Lena Salvatore, como diez razones.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408324737"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "63870b1001ad687b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

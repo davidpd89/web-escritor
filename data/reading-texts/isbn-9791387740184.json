@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Misterio y thriller y quiere Nuestra señora del abismo (Roja y negra) de Xus González. No encaja con quien busca lecturas infantiles o juveniles, porque la obra se encuadra como narrativa para adultos en tapa blanda.",
+      "texto": "Nuestra señora del abismo (Roja y negra), de Xus González, pertenece a la narrativa de misterio para adultos. Su inclusión en Roja y negra sitúa la obra entre las lecturas de intriga vinculadas a esta colección de Reservoir Books.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 432 páginas se llevan con facilidad y se guardan como libro de Reservoir Books publicado el 2026-09-23. Es el único formato listado para este título.",
+      "texto": "Nuestra señora del abismo (Roja y negra) se publica en tapa blanda, con 432 páginas. Reservoir Books presenta esta edición en castellano de Xus González, identificada con el ISBN 9791387740184 y perteneciente a Roja y negra.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
         "editorial",
-        "fecha_publicacion"
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El juego del silencio (Roja y negra) comparte con Nuestra señora del abismo (Roja y negra) su pertenencia a la colección Roja y negra y su vinculación con la intriga. Gil Pratsobrerroca presenta una obra cuyo título remite al silencio como elemento del misterio, mientras Xus González sitúa su propuesta bajo la imagen de Nuestra señora del abismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387740856"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "52bf5da07c5fbe47",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

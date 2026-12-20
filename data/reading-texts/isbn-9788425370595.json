@@ -1,26 +1,47 @@
 {
   "id": "isbn-9788425370595",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en secretos y anécdotas de 40 canciones vinculadas a España. Quien busque ficción o un tratado técnico de música encontrará aquí un recorrido por canciones concretas en 208 páginas.",
+      "texto": "Dani Moreno recorre 40 canciones vinculadas a España a través de secretos y anécdotas. Quien busca historias detrás de temas conocidos tiene un recorrido por esa banda sonora compartida.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Cada canción funciona como puerta a una anécdota, hasta completar las 40 que anuncia el subtítulo. El planteamiento es divulgativo y se apoya en lo que rodea a cada tema, no en un análisis musical técnico.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, formato cómodo para consultar una canción cada vez y para prestarlo. Sus 208 páginas no constan en Kindle, así que la lectura es en papel.",
+      "texto": "Grijalbo lo edita en tapa blanda con 208 páginas. No consta otra presentación para el libro de Dani Moreno en esta edición.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La música que nos define / The Music that Defines Us plantea qué música define a un colectivo, sin acotar un repertorio cerrado. Dani Moreno, en cambio, selecciona 40 canciones de España y cuenta secretos y anécdotas de cada una.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073850421"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07b5ad7ee1f4d541",
+  "fuente_hash": "479cd8ef8bb14f6a",
   "origen": "meta-web"
 }

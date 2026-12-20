@@ -1,30 +1,32 @@
 {
   "id": "isbn-9781021218896",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien consulta textos constitucionales mexicanos ligados a la independencia proclamada el 16 de Setiembre de 1810. No encaja con quien busca la normativa mexicana vigente para un caso actual.",
+      "texto": "La independencia proclamada el 16 De Setiembre De 1810 y consumada el 27 De Setiembre De 1821 enmarca esta Constitución Política De La República Mexicana. Sus 78 páginas la hacen una pieza breve para consultar ese texto y su base histórica declarada.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda y suma 78 páginas. Su extensión breve permite leerla de una vez o revisarla como documento de consulta.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "78 páginas hacen de esta Constitución Política De La República Mexicana una edición breve en tapa blanda, publicada por Legare Street Press en castellano el 2023-07-18. No hay versión en otro formato, y su extensión contrasta con el largo título ligado a 1810 y 1821.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Constitución Federal De Los Estados Unidos Mexicanos: Con Todas Sus Adiciones, Reformas Y Leyes Organicas, también atribuido a Mexico. Ambos son textos constitucionales mexicanos, pero aquel anuncia adiciones, reformas y leyes orgánicas.",
+      "texto": "Constitución Federal De Los Estados Unidos Mexicanos: Con Todas Sus Adiciones, Reformas Y Leyes Organicas también recoge un texto constitucional mexicano. La diferencia es que aquel añade adiciones, reformas y leyes orgánicas, mientras este se presenta ligado a 1810 y 1821.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781021237835"
@@ -33,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23c436f23605db37",
+  "fuente_hash": "99bb55b66d068af6",
   "origen": "meta-web"
 }

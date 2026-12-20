@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando López-Guisado dedica Siempre nos quedara Lovecraft vol.02 al ensayo y al arte y diseño según su clasificación. Quien busque relatos de terror en vez de un volumen sobre Lovecraft puede encontrar otro enfoque.",
+      "texto": "Fernando López-Guisado centra Siempre nos quedara Lovecraft vol.02 en Lovecraft, dentro de cómic y novela gráfica según Diabolo Ediciones. El vol.02 y sus 288 páginas lo sitúan como entrega numerada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diabolo Ediciones publica Siempre nos quedara Lovecraft vol.02 en tapa dura, con 288 páginas de Fernando López-Guisado. La cubierta rígida conviene si se va a consultar a menudo, conservar junto a otros volúmenes o regalar a quien sigue el tema. No hay otro formato disponible, así que la lectura en pantalla no es una opción aquí.",
+      "texto": "Siempre nos quedara Lovecraft vol.02, de Fernando López-Guisado, reúne 288 páginas en tapa dura en Diabolo Ediciones. Es el único formato disponible en castellano, con fecha editorial del 28 de mayo de 2026 e inclusión en cómic y novela gráfica.",
       "evidencias": [
-        "editorial",
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lovecraft en el cine. Monstruos, mitos y dioses arcanos sitúa a Lovecraft en el cine, mientras Siempre nos quedara Lovecraft vol.02 se incluye en cómic y novela gráfica. Comparten figura y cambia el medio tratado.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387995225"
       ]
     }
   ],

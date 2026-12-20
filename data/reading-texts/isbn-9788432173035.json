@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Josef Pieper dedica 134 páginas al diálogo platónico Fedro y al entusiasmo y delirio divino. Quien no quiere leer filosofía sobre un texto clásico no encuentra aquí una lectura generalista.",
+      "texto": "Josef Pieper examina el entusiasmo y el delirio divino a partir del diálogo platónico Fedro, como anuncia el subtítulo de Entusiasmo y delirio divino. El volumen pertenece a Pensamiento Actual, en Ediciones Rialp, y suma 134 páginas. La editorial lo incluye en filosofía y ensayo, en castellano.",
       "evidencias": [
         "autores",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "134 páginas sobre el diálogo Fedro se leen en tapa blanda con espacio para anotar al margen y marcar pasajes de Josef Pieper. Al tratarse de la edición impresa de Ediciones Rialp, el uso natural es la lectura seguida en papel y la relectura por fragmentos.",
+      "texto": "134 páginas en tapa blanda es la única presentación registrada de Entusiasmo y delirio divino, con ISBN 9788432173035. La edición en castellano se publicó el 2 de marzo de 2026. No figura Kindle, audiolibro ni tapa dura entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
-        "titulo",
         "formatos_disponibles",
+        "titulo",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fenomenología del dolor del cuerpo: 148 (Hermeneia), de Agustín Serrano de Haro, pone el foco en el dolor del cuerpo y pertenece a Hermeneia. Pieper, en cambio, parte del Fedro para tratar el entusiasmo y el delirio divino en Pensamiento Actual. Cambian así el asunto, la colección y la autoría entre ambos títulos.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "editorial"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788430122905"
       ]
     }
   ],

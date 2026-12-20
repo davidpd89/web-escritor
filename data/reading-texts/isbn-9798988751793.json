@@ -1,27 +1,54 @@
 {
   "id": "isbn-9798988751793",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con quien busca política y actualidad en torno a la guerra de quinta generación, planteada como guía del ciudadano. no encaja con quien espera ficción o un ensayo histórico general.",
+      "texto": "LTG. (Ret) Michael T. Flynn y SGT (Ret) Boone Cutler plantean esta primera sesión como puerta de entrada a La Guía del Ciudadano Para la Guerra de Quinta Generación. Con 192 páginas, encaja con lectores interesados en estrategia y conflicto contemporáneo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Guerra de Quinta Generación vertebra Introducción a la G5G, Sesión 1 (1) (La Guía del Ciudadano Para la Guerra de Quinta Generación), editada por Boone Cutler Media Enterprise, LLC el 18 de diciembre de 2023. El enfoque combina lectura política con un tono de manual ciudadano en castellano.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "consta en tapa blanda, con 192 páginas sobre la guerra de quinta generación planteada como guía del ciudadano. el formato flexible facilita subrayar y doblar la lectura en sesiones cortas sin el peso de una tapa dura. es manejable para llevarlo a una charla o releer un apartado concreto.",
+      "texto": "Tapa blanda · Boone Cutler Media Enterprise, LLC es el único formato listado para Introducción a la G5G, Sesión 1 (1) (La Guía del Ciudadano Para la Guerra de Quinta Generación), sin versión electrónica ni en audio. Cuenta con 192 páginas en español, una extensión intermedia para esta primera sesión. Se identifica con el ISBN 9798988751793 y data del 2023-12-18.",
       "evidencias": [
+        "edicion",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De la guerra cognitiva (La Cuestión Democrática), de Eric Calcagno conecta por examinar disputas no convencionales que afectan a la opinión pública. En comparación con Los hijos de los boomers: De la muerte de la clase media al auge de una generación antisistema (Referentes), de Estefanía Molina, este volumen se centra en la doctrina de quinta generación más que en el relevo generacional.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423369263",
+        "isbn-9789878994550"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa58665390700822",
-  "origen": "meta-web"
+  "fuente_hash": "5d4bcf30b0814b94",
+  "origen": "gemini-web"
 }

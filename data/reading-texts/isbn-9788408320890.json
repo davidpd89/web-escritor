@@ -1,30 +1,50 @@
 {
   "id": "isbn-9788408320890",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amsterdam de cerca 2027-2028 encaja con viajeros interesados en conocer la ciudad desde su evolución histórica y sus transformaciones urbanas. Su atención a un destino concreto responde a necesidades distintas de las de quienes buscan organizar un recorrido por todo el país.",
+      "texto": "Ámsterdam entre su núcleo medieval y la experimentación del último siglo centra esta guía de Catherine Le Nevez. Quien prepara una visita a esa ciudad y quiere situar sus épocas antes de recorrerla encuentra aquí ese marco histórico.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda con solapas tiene 192 páginas y permite llevar la guía durante los desplazamientos por la ciudad. Su extensión facilita alternar la consulta de información durante la visita con la lectura previa necesaria para preparar el recorrido.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La ambición visionaria de Ámsterdam se explica desde la convivencia de épocas distintas. El enfoque contrapone el núcleo medieval con el afán de experimentación que marcó su evolución durante el último siglo.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Geoplaneta publica Amsterdam de cerca 2027-2028 en rústica con solapas, con 192 páginas. No hay Kindle ni audiolibro entre los formatos disponibles, así que la elección se reduce a ese volumen en tapa blanda.",
+      "evidencias": [
+        "editorial",
         "edicion",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Róterdam de Cerca 1: Todo lo imprescindible para una escapada: rutas a pie, mapas y los mejores lugares (Guías De cerca Lonely Planet) comparte autora, Catherine Le Nevez, y planteamiento de escapada urbana. Se diferencia en la ciudad tratada, Róterdam frente a Ámsterdam, y en que su título anuncia rutas a pie y mapas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408306191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "feaad67a3e920f35",
-  "origen": "chatgpt-web"
+  "fuente_hash": "de1575dca27b6b12",
+  "origen": "meta-web"
 }

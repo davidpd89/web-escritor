@@ -1,39 +1,42 @@
 {
   "id": "isbn-9791388535406",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja con automatización y necesita practicar control combinacional, secuencial y analógico con problemas resueltos. No encaja con quien busca una lectura general sobre tecnología, porque Manual práctico de programación Ladder. Subtítulo: Control combinacional, secuencial y analógico con problemas resueltos. es un manual práctico de María Desamparados Hernáiz Pérez.",
+      "texto": "Programación Ladder con control combinacional, secuencial y analógico define el lector técnico de María Desamparados Hernáiz Pérez. Los problemas resueltos anunciados marcan un uso práctico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para consultar los problemas resueltos junto al equipo o en clase. Sus 128 páginas lo hacen manejable para llevarlo al taller o al aula sin que resulte un volumen pesado.",
+      "texto": "Control combinacional, secuencial y analógico con problemas resueltos completa el subtítulo del Manual práctico de programación Ladder. Palmito Books, S.l. lo edita en tapa blanda, con 128 páginas en castellano e ISBN 9791388535406. María Desamparados Hernáiz Pérez firma esta edición fechada el 2026-11-05.",
       "evidencias": [
+        "titulo",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "isbn13",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casos prácticos resueltos mediante GRAFCET: Lógica y Seguridad en la Automatización Industrial, de María Desamparados Hernáiz Pérez, comparte autora y enfoque práctico con problemas resueltos, aunque se centra en GRAFCET, lógica y seguridad en vez de en la programación Ladder. Gestión y mantenimiento de instalaciones electromecánicas. Operaciones, diagnosis y planes preventivos., de María Desamparados Hernáiz Pérez, también es de la misma autora, pero aborda operaciones, diagnosis y planes preventivos en instalaciones electromecánicas.",
+      "texto": "Casos prácticos resueltos mediante GRAFCET: Lógica y Seguridad en la Automatización Industrial trabaja con GRAFCET y seguridad. Manual práctico de programación Ladder se centra en Ladder y en control combinacional, secuencial y analógico.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388608025",
-        "isbn-9791388608049"
+        "isbn-9791388608025"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f06ed20bb5799777",
+  "fuente_hash": "3cbbc39c77c7c5eb",
   "origen": "meta-web"
 }

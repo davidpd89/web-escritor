@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Isolda Patrón-Costas publica una novela contemporánea de 344 páginas que también se clasifica como novela juvenil. Quien busque fantasía, misterio policial o una lectura muy breve encontrará otro registro y otra extensión.",
+      "texto": "La vergüenza es azul: 54, de Isolda Patrón-Costas, pertenece a la narrativa contemporánea y presenta la vergüenza como concepto central de su título. La editorial también la relaciona con la novela juvenil, dentro de una obra de 344 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "344 páginas solo en tapa blanda hacen del papel la única vía para esta edición. Ese formato conviene para prestar el ejemplar o leerlo sin pantalla, aunque pese más que un libro breve.",
+      "texto": "Menoscuarto Ediciones publica La vergüenza es azul: 54 en tapa blanda, con 344 páginas. La edición en castellano de Isolda Patrón-Costas tiene fecha de publicación del 25 de mayo de 2026 y el título incorpora el número 54.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un día de fiebre: 53, de Rubén Abella, comparte con La vergüenza es azul: 54, de Isolda Patrón-Costas, una numeración consecutiva dentro del catálogo de narrativa. El título de Rubén Abella delimita su asunto a un día de fiebre, mientras que el de Isolda Patrón-Costas presenta la vergüenza mediante una asociación con el color azul.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419964458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a4184d92b9b1c556",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

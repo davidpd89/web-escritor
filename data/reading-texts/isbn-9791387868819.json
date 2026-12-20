@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historia de la terreta, de Sandra García González, encaja con lectores juveniles interesados en la historia y en los textos de carácter ensayístico. Sus 154 páginas permiten abordar el tema en una extensión contenida. Por su clasificación temática, se aleja de las novelas juveniles centradas en aventuras, relaciones sentimentales o mundos fantásticos.",
+      "texto": "La terreta da territorio a Historia de la terreta, de Sandra García González, clasificado en juvenil, historia y ensayo. Sus 154 páginas, fechadas el 2026-02-27 en Npq Editores, lo hacen breve para un lector juvenil interesado en ese lugar.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Historia de la terreta cuenta con una edición en tapa blanda de 154 páginas, publicada por Npq Editores. El formato físico permite leer y consultar el contenido histórico en papel, además de señalar fragmentos durante el estudio. Su extensión facilita manejar el volumen sin el peso de una obra histórica de varios tomos.",
+      "texto": "154 páginas en tapa blanda es la edición de Npq Editores para Historia de la terreta, de Sandra García González. Con fecha 2026-02-27, no hay Kindle ni audiolibro para este título juvenil.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sidra: cultura y patrimonio de Asturias también une territorio, cultura y patrimonio, pero referido a Asturias. Historia de la terreta, de Sandra García González, se refiere a la terreta en 154 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399227956"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "43385b66077e3140",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

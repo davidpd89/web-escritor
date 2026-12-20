@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La aceptación de uno mismo es el tema que plantea Amar todo lo que somos, de Antonia Diéguez. Su clasificación en desarrollo personal lo acerca a lectores interesados en la relación consigo mismos. Quien busque un manual técnico de psicología o una novela con una trama definida encontrará un planteamiento temático distinto.",
+      "texto": "Antonia Diéguez titula Amar todo lo que somos un libro breve de 118 páginas. Quien busca una lectura juvenil y poética sobre aceptarse, según el propio título, encuentra ese planteamiento desde la portada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Amar todo lo que somos reúne 118 páginas en una edición de tapa blanda publicada por Editorial Cuadranta. Es un volumen físico de extensión breve, manejable para leer y conservar en papel. El texto está editado en castellano.",
+      "texto": "Editorial Cuadranta publica Amar todo lo que somos en tapa blanda. Son 118 páginas en castellano, sin edición en Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Raíces y alas comparte con Amar todo lo que somos un título construido con imágenes de identidad y crecimiento. Amar todo lo que somos se orienta a amarse en conjunto, mientras Raíces y alas contrapone arraigo y vuelo en su propio enunciado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388202995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cee0b950921b33c0",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

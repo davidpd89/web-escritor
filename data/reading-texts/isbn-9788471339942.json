@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788471339942",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales interesados en la evaluación técnica de manuscritos y el estudio especializado del patrimonio escrito. Su orientación formativa se aleja de las lecturas recreativas y de las obras generales sobre historia del arte.",
+      "texto": "Elisa Ruiz García trata la peritación técnica de manuscritos en Instrumenta Bibliologica. Es un texto técnico sobre manuscritos, dirigido por su materia a quien trabaja con su examen pericial.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece un manual de 300 páginas que puede utilizarse como material de estudio y consulta sobre peritación de manuscritos. El soporte impreso permite incorporar anotaciones, marcar pasajes técnicos y mantener abiertas las páginas durante el trabajo con otros documentos.",
+      "texto": "Peritación técnica de manuscritos (Instrumenta Bibliologica), de Elisa Ruiz García, se ofrece con Arco Libros - la Muralla en tapa blanda y en Kindle. El impreso tiene 300 páginas en castellano para este texto técnico sobre manuscritos, frente a la lectura digital del mismo título. No hay audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprender a empezar, de Berta Bardí-Milà, Anna Clivillé y Daniel García Escudero, anuncia un aprendizaje inicial sin objeto técnico en el título. Peritación técnica de manuscritos (Instrumenta Bibliologica), de Elisa Ruiz García, nombra en cambio manuscritos e Instrumenta Bibliologica.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399289121"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43d663d2265eef27",
-  "origen": "chatgpt-web"
+  "fuente_hash": "86ed96df989368d9",
+  "origen": "meta-web"
 }

@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes buscan ficción contemporánea con interés por la historia y prefieren novelas de extensión moderada. Sus 208 páginas encajan menos con quienes buscan una lectura de gran recorrido por su extensión.",
+      "texto": "El vuelo de la cometa (Best Seller | Ficción) funciona como lectura de 208 páginas dentro de la narrativa contemporánea firmada por Laetitia Colombani. Su edición en castellano de Penguin Bolsillo vio la luz el 2026-10-08.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda contiene 208 páginas y facilita llevar el libro durante los desplazamientos. Kindle permite adaptar la presentación del texto a las preferencias de lectura. El audiolibro permite seguir la obra sin necesidad de utilizar una pantalla o sostener el ejemplar físico.",
+      "texto": "Tapa blanda, Kindle y audiolibro figuran entre las opciones de El vuelo de la cometa (Best Seller | Ficción). La edición física de Penguin Bolsillo reúne 208 páginas bajo la presentación Libro de bolsillo · Penguin Bolsillo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La trenza (Best Seller | Ficción), de Laetitia Colombani es el paralelo más directo por autoría y formato de bolsillo, mientras que Actos humanos: Premio Nobel de Literatura 2024 (Best Seller | Ficción), de Han Kang aporta un registro distinto dentro del catálogo. Con Ay, William (Best Seller | Ficción), de Elizabeth Strout comparte el peso de los retratos personales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466394598",
+        "isbn-9788466392617",
+        "isbn-9788466364133"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1231dd22f434607b",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

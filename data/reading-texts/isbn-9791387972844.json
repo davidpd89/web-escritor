@@ -4,23 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores jóvenes interesados en la amistad, las aspiraciones artísticas y la presión por alcanzar la perfección. El conflicto entre las ambiciones individuales y el compromiso con el equipo predomina frente a las aventuras de acción o los misterios detectivescos.",
+      "texto": "Violeta Madel entra en el programa NewGen en Un sueño por cumplir, historia infantil publicada por Montena. Ensayos intensos y amistades conducen a elegir entre su futuro y su equipo cuando llega una gran oportunidad. La pregunta sobre ser perfecta o ser una misma articula ese conflicto en 160 páginas.",
       "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "titulo",
+        "categorias",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Un sueño por cumplir, de Violeta Madel, se publica en Montena en tapa dura. La edición en castellano tiene 160 páginas y fecha 2027-02-04, dentro de infantil y juvenil. Ese volumen impreso recoge la historia de NewGen, los ensayos y el equipo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 160 páginas en un volumen con cubiertas rígidas. Su extensión permite repartir la lectura en sesiones breves, mientras que la encuadernación protege el ejemplar durante sucesivas lecturas.",
+      "modulo": "lecturas_afines",
+      "texto": "Tami Tamako 2 - Lista para triunfar: Una historia de k-pop, de Tami Tamako, comparte música, amistad y escenario con Un sueño por cumplir. Violeta Madel se debate entre futuro y equipo en NewGen; Tami Tamako vive una aventura navideña en Seúl.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388417177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "81eabfcd8051dc33",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

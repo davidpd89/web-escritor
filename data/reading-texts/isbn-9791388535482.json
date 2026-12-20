@@ -1,28 +1,49 @@
 {
   "id": "isbn-9791388535482",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cuarta pared encaja con lectores interesados en publicaciones sobre arte y diseño de extensión reducida. Sus 128 páginas responden mejor a la búsqueda de una lectura breve que a la de un volumen artístico extenso.",
+      "texto": "La cuarta pared, de María Cuadrado Estrada, se sitúa en el ámbito de Arte y diseño con una extensión breve de 128 páginas. Publicado por Palmito Books el 2026-11-16 en castellano, responde al interés por obras centradas en esa disciplina.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de La cuarta pared tiene 128 páginas, una extensión manejable para llevar el libro fuera de casa. La cubierta flexible facilita su transporte frente a una encuadernación rígida.",
+      "texto": "Palmito Books, S.l. publica La cuarta pared en tapa blanda con 128 páginas y fecha del 2026-11-16. Es la única edición registrada en el catálogo para este título de María Cuadrado Estrada.",
       "evidencias": [
         "titulo",
+        "autores",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Atlas operativo de nuevos hábitats domésticos, de María José Pizarro Juanas, Oscar Rueda Jiménez, La cuarta pared comparte el interés por la creación espacial, aunque aquí la firma única de María Cuadrado Estrada concentra el volumen en 128 páginas. También se aproxima a Atrapados por la prehistoria: Investigación sobre el arte y los tiempos modernos (PIGMALION), de Maria Stavrinaki, por su vínculo con la reflexión visual, con un planteamiento más acotado en extensión.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788472072954",
+        "isbn-9791399236422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "531b0312c66861b8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7dd22186c4e6bc55",
+  "origen": "gemini-web"
 }

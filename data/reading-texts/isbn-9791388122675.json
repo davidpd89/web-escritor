@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un libro breve, de 110 páginas, para leer por poemas y no de una sentada narrativa. Sumbisori, de Jessica Pérez González, se publica en Talón de Aquiles dentro de poesía. Quien espera personajes, trama continuada o una novela debe elegir otro título.",
+      "texto": "Jessica Pérez González titula Sumbisori un libro de Poesía de Talón de Aquiles con 110 páginas. La fecha, 2025-12-15, lo sitúa como novedad breve para quien sigue poesía reciente. Su única palabra titular contrasta con poemarios que explican el tema en el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "editorial",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda de Talón de Aquiles para Sumbisori, el libro de poesía de Jessica Pérez González con 110 páginas. Su poco volumen facilita llevarlo, abrirlo por un poema suelto y releer en trayectos cortos sin cargar una edición rígida. No figura Kindle entre los formatos disponibles, así que la lectura en el móvil no es una alternativa aquí.",
+      "texto": "110 páginas en tapa blanda componen Sumbisori. Es formato único, sin Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo referente al alma, de Carla Laredo, nombra el alma con una fórmula abierta, Algo referente. Sumbisori, de Jessica Pérez González, se cierra en una sola palabra sin explicación titular. Retales de un cuerpo cosido, de Alberto Pulido, ofrece otro contraste: cuerpo cosido frente a ese término único.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388122446",
+        "isbn-9791388122132"
       ]
     }
   ],

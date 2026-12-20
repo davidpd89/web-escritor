@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos con curiosidad por el origen del universo y por la nueva cosmología, sin necesidad de ser especialistas. No encaja con quien busque un manual de física ni con quien prefiera un libro breve, porque tiene 400 páginas.",
+      "texto": "El origen del universo y la posibilidad de que existiera algo antes del Big Bang son las cuestiones centrales de este libro de Niayesh Afshordi y Phil Halper. Sus 400 páginas se centran en la nueva cosmología, por lo que su contenido responde al interés por las explicaciones científicas sobre el comienzo del universo.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer sus 400 páginas por capítulos y subrayar en casa. Al no haber otras ediciones, la tapa blanda de Editorial Pinolia es la opción para esta obra de Niayesh Afshordi y Phil Halper.",
+      "texto": "Editorial Pinolia publica este libro en tapa blanda, con 400 páginas en castellano. La edición de Editorial Pinolia, S.l. tiene el ISBN 9791388075421 y fecha de publicación del 29 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "autores"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia de la radiactividad: El descubrimiento que abrió camino a la física nuclear y a la ciencia contemporánea (Divulgación científica), de José Luis Gutiérrez Villanueva, comparte el interés por la física. La diferencia está en el objeto de estudio: Niayesh Afshordi y Phil Halper se ocupan del origen del universo y la nueva cosmología, mientras que José Luis Gutiérrez Villanueva aborda el descubrimiento de la radiactividad y su relación con la física nuclear.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388075032"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "65bc08bca38ae68b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

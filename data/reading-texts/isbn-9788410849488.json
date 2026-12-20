@@ -4,17 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Natividad dentro de Mi primera Navidad es el tema infantil de este título de Susaeta Ediciones. Se cuenta en 8 páginas de libro de cartón.",
+      "texto": "Mi primera Navidad enmarca La Natividad de Susaeta Ediciones para quien busca ese relato en libro de cartón. Son 8 páginas, una extensión mínima para una primera aproximación navideña.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "edicion"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Nombrar quién aparece en la Natividad y avanzar una página cada vez ordena la lectura compartida. Las 8 hojas de cartón permiten volver al inicio y repetir los nombres en el mismo orden. Mi primera Navidad sitúa esa repetición en la primera celebración.",
+      "texto": "La Natividad se recorre pasando sus 8 páginas de cartón dentro de Mi primera Navidad. Cada vuelta avanza el episodio que nombra el título, sin solapas ni sonidos anunciados en Susaeta - La Natividad (Mi primera Navidad). El adulto nombra lo que se ve y el niño sigue el relato navideño en esa secuencia breve.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -22,33 +22,31 @@
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Susaeta - Ya viene Papá Noel (Mi primera Navidad) comparte serie, pero su centro es la llegada de Papá Noel. Susaeta - Feliz Navidad (Mi primera Navidad) se queda en el saludo navideño. Susaeta - La Natividad (Mi primera Navidad) se diferencia de ambos por contar la Natividad.",
+      "modulo": "que_formato_elegir",
+      "texto": "8 páginas de cartón en tapa dura componen Susaeta - La Natividad (Mi primera Navidad), de Susaeta Ediciones, con fecha 2026-10-08. Es la presentación más breve de este lote infantil y se ofrece solo como objeto impreso. Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Feliz Navidad (Mi primera Navidad) comparte colección y ocasión, pero su título es un saludo general. Susaeta - La Natividad (Mi primera Navidad) nombra en cambio el episodio concreto, a diferencia de Susaeta - Ya viene Papá Noel (Mi primera Navidad), centrado en Papá Noel.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410849457",
         "isbn-9788410849471"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura y libro de cartón, con 8 páginas, Susaeta - La Natividad (Mi primera Navidad) de Susaeta Ediciones soporta la manipulación de bebés y el transporte en carrito. El formato pequeño cabe en la mano y queda bien como detalle de Navidad junto a otros títulos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "titulo",
-        "editorial"
-      ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "d9142a9972b39fe5",
   "origen": "meta-web"

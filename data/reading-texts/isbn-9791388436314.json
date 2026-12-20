@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores infantiles y presenta una vinculación temática con la economía. Sus 36 páginas corresponden a una lectura breve, distinta de los tratados económicos destinados a la formación profesional.",
+      "texto": "La lista invisible (WOOOBOOKS), firmada por Florencia Bazán, encaja con el tramo infantil y juvenil que se acerca por primera vez a nociones de economía. Sus 36 páginas sitúan el título en un margen breve, pensado para una lectura directa en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Babidi-bu Libros está orientada a la lectura infantil en papel, tanto individual como acompañada por un adulto. Sus cubiertas rígidas ofrecen mayor protección frente al desgaste habitual y proporcionan una superficie de apoyo al leer sin mesa. Con 36 páginas, su extensión facilita las sesiones cortas de lectura compartida y permite volver al libro para conversar sobre su temática económica.",
+      "texto": "Treinta y seis páginas reúne la edición en Tapa dura publicada por Babidi-bú, bajo el sello Babidi-bu Libros. Al contar con un único formato disponible, toda la obra se concentra en esta encuadernación impresa en castellano.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La lista invisible (WOOOBOOKS) comparte el ámbito económico con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA). La diferencia reside en el público y la especialización: la primera obra se dirige a lectores infantiles, mientras que la segunda aborda específicamente la fiscalidad.",
+      "texto": "Frente a La mano invisible (Serie Great Ideas), de Adam Smith, comparte el contraste con lo invisible en el título, pero se aleja de la tradición clásica de teoría económica. Con La Ventaja Invisible: 1 (Saga Invisible), de Antonio Plaza, coincide en la idea de ventaja oculta, aunque su planteamiento se separa del registro de 36 páginas de Florencia Bazán.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788434440869"
+        "isbn-9788430601011",
+        "isbn-9791399303926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc890ef25dc3a088",
-  "origen": "chatgpt-web"
+  "fuente_hash": "682ac240f65bf0b3",
+  "origen": "gemini-web"
 }

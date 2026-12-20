@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788431341633",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las relaciones entre el cine, la experiencia psicológica y el pensamiento cristiano. Encaja menos con quienes buscan una narración de ficción o un manual práctico de psicología.",
+      "texto": "Lucas Buch Rodríguez, Lourdes Esqueda Verano, Armando Jesús Pego Puigbó y Gema Pérez Herrera firman cuatro estudios tras Los Domingos. Quien cruza cine, psicología y cristianismo encuentra esos tres ejes reunidos en 236 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los Domingos da pie a cuatro estudios firmados por Lucas Buch Rodríguez, Lourdes Esqueda Verano, Armando Jesús Pego Puigbó y Gema Pérez Herrera. Cine, psicología y cristianismo se cruzan en Fuera de Colección a lo largo de 236 páginas, sin reducirse a un solo ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 236 páginas en un volumen físico adecuado para la consulta y el estudio. Permite marcar pasajes, incorporar anotaciones y recuperar argumentos durante la relectura de los estudios.",
+      "texto": "Fuera de Colección presenta Después de Los Domingos en tapa blanda de Ediciones Universidad de Navarra, S.a. Los cuatro estudios sobre cine, psicología y cristianismo ocupan 236 páginas en castellano, fechadas el 2026-09-24 y sin versión digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por el análisis cinematográfico con El cine doméstico. Definición, preservación y apropiación (Plural), además de contar con Lourdes Esqueda Verano entre sus autores. Mientras este último aborda el cine doméstico, los estudios de Después de Los Domingos relacionan el medio cinematográfico con la psicología y el cristianismo.",
+      "texto": "El cine doméstico. Definición, preservación y apropiación (Plural), con Lourdes Esqueda Verano entre sus autores, comparte el interés por el cine. La diferencia es el marco: ese título trata definición y preservación del cine doméstico y Después de Los Domingos suma psicología y cristianismo en cuatro estudios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791370384128"
@@ -34,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d60a9771aaa37d3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "933ce0409a8a34f4",
+  "origen": "meta-web"
 }

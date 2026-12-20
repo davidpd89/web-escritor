@@ -1,32 +1,43 @@
 {
   "id": "isbn-9789508929549",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La perspectiva relacional en nuestra practica clinica, de Carlos Nemirovsky, encaja con lectores de psicología que trabajan o estudian la práctica clínica desde una mirada relacional. Son 156 páginas en tapa blanda, un formato breve para consulta profesional. Quien espere un libro de autoayuda general o ficción no encuentra ese planteamiento.",
+      "texto": "Terapeutas y estudiantes orientados a la consulta cotidiana encuentran en La perspectiva relacional en nuestra practica clinica una guía breve de Carlos Nemirovsky. El volumen se apoya en el vínculo terapéutico como eje de trabajo dentro de la práctica clínica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es tapa blanda de Lugar Editorial (argentina), con 156 páginas. Ese volumen resulta manejable para subrayar y llevar a sesiones o clases. Al no existir otras opciones, no hay alternativa en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Ciento cincuenta y seis páginas reúnen esta edición en castellano de Lugar Editorial (argentina) bajo ISBN 9789508929549. Tapa blanda es el único formato recogido en el catálogo para La perspectiva relacional en nuestra practica clinica.",
+      "evidencias": [
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "isbn13",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estructuras basales y multiplicidad del self en la salud y la psicopatología: 13 (Pensamiento Relacional) comparte el marco relacional, mientras La perspectiva relacional en nuestra practica clinica centra su desarrollo en el quehacer clínico cotidiano. Frente a Errores en psicoterapia. Aprendizajes desde la práctica clínica, este título no parte del inventario de fallos técnicos sino de la perspectiva relacional.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387510534",
+        "isbn-9788412991338"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07bbc180d0f2def1",
-  "origen": "meta-web"
+  "fuente_hash": "7112eb036ec3a1e2",
+  "origen": "gemini-web"
 }

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan aventuras breves en castellano dentro de la colección Minicumios y siguen a Antonio M. Fraga. Con 64 páginas, funciona para lecturas autónomas cortas; no encaja con quien quiera novela juvenil larga o libro ilustrado para primeras edades.",
+      "texto": "Boris y margaret (Minicumios), de Antonio M. Fraga, pertenece a la narrativa infantil de aventuras. Su extensión de 64 páginas y su inclusión en Minicumios la sitúan entre las lecturas breves para niños interesados en historias protagonizadas por personajes identificados en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 64 páginas editado por Edicións Do Cumio. Ese tamaño manejable facilita llevarlo en la mochila del colegio y releer capítulos sueltos sin que se desencuaderne.",
+      "texto": "Boris y margaret (Minicumios) se publica en tapa blanda, con 64 páginas. Edicións Do Cumio presenta esta edición en castellano de Antonio M. Fraga, identificada con el ISBN 9788482898391.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Candela y el cocinero de sueños (Las aventuras de Candela) comparte con Boris y margaret (Minicumios) su orientación infantil y el componente de aventura. Reyes Maria Martínez Hernández presenta una historia vinculada a Candela y un cocinero de sueños, mientras Antonio M. Fraga sitúa a Boris y margaret en el centro de una obra de la colección Minicumios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410860230"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b7bf525f24b335d0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

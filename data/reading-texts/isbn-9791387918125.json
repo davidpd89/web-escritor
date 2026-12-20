@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las superheroínas, el humor y las novelas gráficas con una protagonista fuerte. No encaja con quien busque una novela larga sin dibujos, porque esta es la segunda entrega de una serie en cómic.",
+      "texto": "Super Princesa Unicornio protagoniza la segunda entrega de esta serie de novelas gráficas de Mike Hartigan. Algunos héroes llevan tutú, según anuncia el propio libro, en clave de humor infantil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se lee como una novela gráfica: se sigue la historia por viñetas y se avanza entrega a entrega dentro de la serie. Sus 192 páginas permiten leerla en sesiones cortas y retomar la lectura sin perder el hilo.",
+      "texto": "Mike Hartigan ordena la lectura como serie de novelas gráficas y esta es su segunda entrega, protagonizada por Super Princesa Unicornio. El tutú funciona como rasgo visual de la superheroína y el nº 02 del título marca el orden frente a la entrega anterior.",
       "evidencias": [
-        "titulo",
+        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 192 páginas se manejan bien en casa, en el colegio o de viaje. En Kindle se lleva entero en el móvil y resulta práctico para leer la segunda entrega sin cargar con el ejemplar en papel.",
+      "texto": "192 páginas en rústica con solapas componen el volumen de Planeta Cómic fechado el 2026-10-21, con alternativa en Kindle. Super Princesa Unicornio nº 02 se lee así en tapa blanda o en pantalla, sin audiolibro entre sus formatos.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Superpatata 10 - Viaje a la Edad Media (nueva edición) también juega con superhéroes que no solo llevan capa, sino piel de patata. Super Princesa Unicornio nº 02 cambia la capa por el tutú y la patata por una unicornio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788448874926"
       ]
     }
   ],

@@ -1,36 +1,41 @@
 {
   "id": "isbn-9788419555571",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la relación entre diseño, innovación y empresa. La obra colectiva de Lluís Sáiz, Artur Ortiz, Alejandro Mora, Rodolfo Pérez-Martos, Juan Guaita, Miquel Àngel Julià Hierro y Andrea Garrido Espinosa no es una novela, así que quien busque ficción la dejará pasar.",
+      "texto": "Lluís Sáiz, Artur Ortiz y Alejandro Mora figuran entre los autores sobre diseño, innovación y empresa. Quien gestiona empresa desde el diseño tiene aquí ese cruce como tema central.",
       "evidencias": [
         "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Lluís Sáiz, Artur Ortiz, Alejandro Mora y otros autores relacionan diseño, innovación y empresa bajo la imagen de la arquitectura del éxito empresarial. El cruce es entre práctica del diseño y gestión de empresa, no solo estética.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "DISEÑO, INNOVACIÓN Y EMPRESA: La arquitectura del éxito empresarial solo se ofrece en tapa blanda, en la edición de Experimenta en castellano. Con 128 páginas y siete autores, es un volumen breve dentro de economía y arte y diseño: se termina en pocas sesiones y se lleva a una reunión sin cargar con un manual extenso. Al no haber otra edición en la ficha, la tapa blanda es la única opción para este título.",
+      "texto": "Lluís Sáiz, Artur Ortiz, Alejandro Mora y los demás autores firman DISEÑO, INNOVACIÓN Y EMPRESA en tapa blanda de Experimenta. Son 128 páginas en castellano sobre la arquitectura del éxito empresarial. Esa edición impresa es la recogida para el volumen.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cómo crear y consolidar tu propia marca de joyería, comparte el interés por la empresa, pero este libro aborda diseño e innovación en un marco más amplio y no un sector concreto. Quien busque un caso centrado en la joyería encontrará otra propuesta en ese título afín.",
+      "texto": "Cómo crear y consolidar tu propia marca de joyería se centra en una marca de joyería, mientras DISEÑO, INNOVACIÓN Y EMPRESA: La arquitectura del éxito empresarial plantea diseño e innovación en la empresa en general. Ambos unen creación y negocio con alcance distinto.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410650534"
@@ -39,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95deb815ec0e0ceb",
+  "fuente_hash": "d03cd8fdf13d1ce0",
   "origen": "meta-web"
 }

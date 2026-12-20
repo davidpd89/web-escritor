@@ -1,33 +1,35 @@
 {
   "id": "isbn-9788430994229",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a quien estudia la Constitución Española con esquemas, en la línea de Vicente Valera para Derecho - Práctica Jurídica. No encaja con quien solo quiere el articulado sin apoyo gráfico, porque el propio título anuncia un trabajo por esquemas en 304 páginas.",
+      "texto": "Los esquemas de Martina organizan Constitución Española. Los esquemas de Martina (Derecho - Práctica Jurídica), de Vicente Valera. Quien estudie la Constitución Española desde esquemas tiene aquí ese formato de trabajo en derecho.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa dura, en edición de Tecnos. Para un volumen de 304 páginas de consulta repetida, la tapa dura protege mejor los esquemas cuando se transporta o se deja abierto junto a otros apuntes.",
+      "texto": "Tecnos edita Constitución Española. Los esquemas de Martina (Derecho - Práctica Jurídica) en tapa dura, con 304 páginas en castellano e ISBN 9788430994229. La colección Derecho - Práctica Jurídica aparece en el título y no consta Kindle ni tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "isbn13",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su pareja natural es La Consti. Versión Martina: La Constitución Española, 1978. Texto legal (Derecho - Práctica Jurídica), del mismo Vicente Valera. Ambos giran sobre la Constitución Española, pero uno ordena el contenido en esquemas y el otro se presenta como texto legal.",
+      "texto": "La Consti. Versión Martina: La Constitución Española, 1978. Texto legal (Derecho - Práctica Jurídica), de Vicente Valera, ofrece el texto legal de 1978. Constitución Española. Los esquemas de Martina (Derecho - Práctica Jurídica) se anuncia desde los esquemas, no como texto legal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788430994212"
@@ -36,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef38770f3a6c762b",
+  "fuente_hash": "85014acc5ed790a6",
   "origen": "meta-web"
 }

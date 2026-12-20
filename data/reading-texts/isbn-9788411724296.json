@@ -1,30 +1,49 @@
 {
   "id": "isbn-9788411724296",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien empieza con el tarot y quiere elegir baraja, aprender tiradas y desarrollar voz propia sin memorizar fórmulas. No encaja con quien busca solo significados fijos o lecturas predictivas cerradas, porque el libro insiste en escuchar historias y confiar en la intuición.",
+      "texto": "Baraja propia, tiradas practicadas y voz como lector son los aprendizajes que Melissa Cynova ordena sin solemnidad. Ejercicios, anécdotas y ejemplos reales acompañan a quien empieza y a quien quiere dejar de memorizar significados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Mayores, menores y cartas de la corte se presentan junto a pautas éticas de lectura. La propuesta de Melissa Cynova sustituye la memorización por escucha, observación e intuición ante cada tirada.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 288 páginas, de Ediciones Obelisco. Ese volumen ligero se presta a tenerlo al lado de la baraja durante la práctica y a transportarlo a sesiones de estudio.",
+      "texto": "288 páginas en tapa blanda de Ediciones Obelisco, dentro de CARTOMANCIA Y TAROT, explican arcanos y cartas de la corte. Tarot de sobremesa consta solo en papel, sin Kindle ni audiolibro disponibles.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gran libro de los símbolos del tarot (CARTOMANCIA Y TAROT) pregunta por figuras que hablan en las cartas. Tarot de sobremesa añade tiradas, cuidado de herramientas y voz propia como lector.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411724227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "834bdd447fbefcce",
+  "fuente_hash": "dd236dbe1c1c89e2",
   "origen": "meta-web"
 }

@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia del jacobinismo desde la mirada de Augustin Barruel. No encaja con quien busque una síntesis breve, porque esta edición reúne los volumes 2-3 y alcanza 698 páginas.",
+      "texto": "Jacobinismo y memorias se cruzan en Memorias Para Servir A La Historia Del Jacobinismo, Volumes 2-3, de Augustin Barruel. Quien sigue ese asunto en los volúmenes 2-3 asume una lectura de 698 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Legare Street Press. Sus 698 páginas piden una lectura por partes y un lugar fijo para la consulta, más que un libro para llevar a todas partes.",
+      "texto": "698 páginas en tapa blanda ocupan los Volumes 2-3 de Memorias Para Servir A La Historia Del Jacobinismo, Volumes 2-3, de Augustin Barruel. Legare Street Press lo publicó el 2023-07-18 en castellano y ese impreso voluminoso es el único formato disponible.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Historia Politica De Los Establecimientos Ultramarinos De Las Naciones Europeas, Volume 3..., este libro se concentra en el jacobinismo y se presenta como memorias. Aquel anuncia establecimientos ultramarinos de naciones europeas, un territorio temático más amplio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021237989"
       ]
     }
   ],

@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las historias fantásticas y prefieren libros de extensión contenida. Sus 104 páginas permiten plantear una lectura progresiva, mientras que su pertenencia a la fantasía lo distancia de las historias estrictamente realistas.",
+      "texto": "Juruchina: y el superanillo, de Martín Castro Masaveu, pertenece a la fantasía infantil y presenta un superanillo como elemento central de su propuesta. La combinación del personaje Juruchina con ese objeto extraordinario sitúa la obra entre las historias infantiles de carácter fantástico.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta manejable para la lectura infantil gracias a sus 104 páginas. Su reducido volumen facilita llevar el libro en la mochila y distribuir la lectura entre diferentes momentos del día.",
+      "texto": "Las 104 páginas de Juruchina: y el superanillo se publican en tapa blanda bajo el sello La Maleta Ediciones. El volumen está editado en castellano, lleva el ISBN 9791388372049 y tiene fecha de publicación editorial del 2026-06-30.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black 2 - El amuleto perdido comparte con Juruchina: y el superanillo la presencia de un objeto singular anunciado en el título. Juan Gómez-Jurado y Bárbara Montes presentan un amuleto perdido como elemento de la historia, mientras que Martín Castro Masaveu introduce un superanillo vinculado a Juruchina; el título de Amanda Black identifica además la entrega con el número 2.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418054327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "244ecd7f6c0f3ac6",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

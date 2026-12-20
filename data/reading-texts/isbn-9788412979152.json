@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la literatura contemporánea y abiertos a propuestas próximas al ensayo. Encaja menos con quienes buscan exclusivamente ficción de género o manuales especializados.",
+      "texto": "Alejandro Krawietz sitúa Mar de fondo: 006 (Nefelibata) en la narrativa contemporánea con un pulso que la editorial vincula también al ensayo. Encaja con lectores que aceptan una prosa de extensión media, con 228 páginas. La numeración 006 y la etiqueta Nefelibata la inscriben en una serie concreta.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 228 páginas en castellano. Su extensión permite distribuir la lectura en varias sesiones y el formato resulta práctico para quienes alternan la lectura doméstica con los desplazamientos.",
+      "texto": "Ediciones Franz distribuye Mar de fondo: 006 (Nefelibata) en tapa blanda como única presentación registrada. Cuenta con 228 páginas en castellano y fecha de publicación del 27 de noviembre de 2026. No figura edición en Kindle ni en audiolibro.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Beatus Iberus, de Francisco Hermoso de Mendoza, Mar de fondo: 006 (Nefelibata) se aleja de un viaje biográfico concreto con arco cerrado para sostenerse en sus 228 páginas bajo el sello Nefelibata. Frente a Fantasmas del desierto, de Diego Álamos Mekis, comparte el espacio de la narrativa contemporánea pero sin el anclaje geográfico explícito del desierto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399308334",
+        "isbn-9789569693533"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2d2277223a6b9dad",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

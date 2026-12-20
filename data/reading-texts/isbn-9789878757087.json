@@ -1,10 +1,10 @@
 {
   "id": "isbn-9789878757087",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien produce mozzarella de búfala y otros lácteos y busca base técnica desde la experiencia en Sudamérica, como plantea Mozzarella de Búfala y otros productos lácteos: Más de 30 años de experiencia en Sudamérica de Angelo Citro, Vincenzo Citro, Stefano Citro y Marco Citro. No encaja con quien quiere recetario casero rápido, porque la obra se encuadra en manuales y formación y parte de ciencia aplicada.",
+      "texto": "La mozzarella de búfala y otros derivados lácteos constituyen el campo de estudio de Mozzarella de Búfala y otros productos lácteos: Más de 30 años de experiencia en Sudamérica. La obra de Angelo Citro, Vincenzo Citro, Stefano Citro y Marco Citro se orienta a lectores adultos interesados en conocimientos especializados sobre productos lácteos y experiencia profesional desarrollada en Sudamérica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y Kindle, con 306 páginas. En tapa blanda queda como manual de obrador para consultar en planta; en Kindle se lleva entero en el móvil para revisar procesos fuera del taller.",
+      "texto": "Mozzarella de Búfala y otros productos lácteos: Más de 30 años de experiencia en Sudamérica se ofrece en tapa blanda y Kindle. La edición impresa de Editorial Autores de Argentina tiene 306 páginas y el ISBN 9789878757087; Kindle constituye la alternativa electrónica de este título especializado en productos lácteos.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AGA_A_0479_02. Almacenamiento y manipulación de los productos químicos fitosanitarios. AGA_C_008_4B comparte con Mozzarella de Búfala y otros productos lácteos: Más de 30 años de experiencia en Sudamérica su orientación hacia conocimientos técnicos vinculados a actividades productivas. El manual de Luna Cerón Torres se centra en productos fitosanitarios, mientras la obra de Angelo Citro, Vincenzo Citro, Stefano Citro y Marco Citro trata productos lácteos desde la experiencia acumulada en Sudamérica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370273538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14f340df3b90379e",
-  "origen": "meta-web"
+  "fuente_hash": "a814637da081c173",
+  "origen": "copilot-web"
 }

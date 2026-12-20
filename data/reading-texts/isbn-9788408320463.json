@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de relatos y clásicos en castellano que prefieran piezas breves reunidas en 144 páginas. Resulta menos adecuado para quien busque una novela continua o ensayo técnico.",
+      "texto": "Cuentos de Stefan Zweig agrupa piezas breves en 144 páginas de Austral Editorial. La fecha editorial es el 27 de mayo de 2026, según consta en formato 2026-05-27, y el plural del título marca una lectura por cuentos. Encaja con quien quiere probar a Zweig en textos cortos reunidos, sin pasar a un pack extenso.",
       "evidencias": [
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 144 páginas de Austral Editorial facilita la lectura fragmentada en ratos libres y el transporte diario. En esta ficha no hay opciones de tapa dura, Kindle ni audiolibro.",
+      "texto": "Austral Editorial lo edita en tapa blanda con 144 páginas. No aparecen Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Amok, de Stefan Zweig, y con La curación por el espíritu, de Stefan Zweig, aunque este último se presenta como ensayo biográfico. Cuentos de Stefan Zweig se distingue por reunir relatos en 144 páginas bajo el sello Austral Editorial.",
+      "texto": "Pack Las Mejores Obras de Stefan Zweig: 0 también reúne obras, pero se anuncia como pack y selección de mejores obras. Mendel el de los libros: 33 se centra en Mendel, mientras que aquí manda el plural cuentos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781021186362",
-        "isbn-9788466379021"
+        "isbn-9788410067639",
+        "isbn-9788496834903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f6d754ad03543797",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

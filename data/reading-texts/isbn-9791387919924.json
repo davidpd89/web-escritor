@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que siguen el manga romántico y quieren continuar la historia de Yuama. No encaja con quien busque una novela sin dibujos o el inicio de la serie, porque el título lo identifica como el n.º 05/06.",
+      "texto": "Yuama continúa un Manga Yuri romántico en el tomo que el título marca como 05/06. La numeración indica una serie de seis entregas y sitúa esta cerca del cierre.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 164 páginas se leen en una sentada y se guardan junto a los demás tomos. Es el formato habitual para seguir la colección en papel y para regalar a quien ya la colecciona.",
+      "texto": "164 páginas en tapa blanda forman el volumen 5 publicado por Planeta Cómic. Un amor de tinta y espuma nº 05/06: 5 (Manga Yuri) no consta en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un amor de tinta y espuma nº 04/06: 4 (Manga Yuri) precede directamente a esta entrega de Yuama. Café Liebe nº 12 (Manga Yuri), de Miman, cambia de serie y de autora manteniendo la etiqueta Manga Yuri.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387918224",
+        "isbn-9791387921880"
       ]
     }
   ],

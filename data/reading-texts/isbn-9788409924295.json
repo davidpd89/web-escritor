@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien nota cambios de visión de cerca y quiere una guía práctica en castellano sobre presbicia, como indica el propio título Presbicia Fácil: La guía práctica para superar la presbicia con éxito y sin estrés. No encaja con quien busca una novela o un tratado clínico extenso.",
+      "texto": "Ramón García orienta Presbicia Fácil: La guía práctica para superar la presbicia con éxito y sin estrés hacia quienes buscan pautas prácticas sobre la presbicia desde una perspectiva de bienestar. La obra, editada por Ramón García Pérez en 2026-12-02, reúne 223 páginas centradas en este problema visual.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 223 páginas de Presbicia Fácil: La guía práctica para superar la presbicia con éxito y sin estrés se consultan bien en mesa y permiten subrayar pautas. En Kindle se lleva entero en el móvil para releer indicaciones fuera de casa.",
+      "texto": "Kindle y tapa blanda son los dos caminos de lectura de Presbicia Fácil: La guía práctica para superar la presbicia con éxito y sin estrés. La edición impresa de Ramón García Pérez ofrece 223 páginas en castellano, mientras que Kindle aporta la vía digital sin que consten audiolibro ni tapa dura.",
       "evidencias": [
         "titulo",
+        "edicion",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Quemar grasa no es perder grasa: Guía práctica de 4 semanas para decir adiós a la ansiedad y a los antojos (Bienestar, salud y vida sana), de Blanca García-Orea Haro, esta guía comparte el enfoque práctico de bienestar. La diferencia está en el tema: ese título trata alimentación y antojos, mientras Presbicia Fácil: La guía práctica para superar la presbicia con éxito y sin estrés se centra en la presbicia.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425363061"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bd8e917f4ee0093e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

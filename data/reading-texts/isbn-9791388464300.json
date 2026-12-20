@@ -1,41 +1,43 @@
 {
   "id": "isbn-9791388464300",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a las necesidades de quienes buscan adquirir conocimientos fundamentales de agronomía mediante formación técnica. Su ámbito de estudio es agrícola, por lo que se diferencia de las lecturas recreativas sobre naturaleza o jardinería ornamental.",
+      "texto": "Los fundamentos agronómicos son el objeto del manual AGA_B_0404 de Miguel Ángel Maya Álvarez. Su alcance es general dentro de la agronomía, frente a los títulos dedicados a una tarea agrícola concreta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda concentra 332 páginas de formación agronómica en un volumen físico. Permite trabajar directamente sobre el texto, señalar apartados y recuperar contenidos durante el estudio.",
+      "texto": "332 páginas suma Fundamentos agronómicos. AGA_B_0404. en la edición en tapa blanda de Tutor Formación. Con fecha 2026-10-01, el título de Miguel Ángel Maya Álvarez aparece únicamente en esa presentación.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y temática agrícola con Producción de plantas y tepes en vivero. AGA_B_0578. Mientras este manual aborda la producción vegetal en viveros, el libro de fundamentos agronómicos presenta una temática más general dentro de la formación agrícola.",
+      "texto": "Infraestructuras e instalaciones agrícolas. AGA_B_0408. mantiene autor y codificación, pero pasa de los fundamentos a las infraestructuras. Producción de plantas y tepes en vivero. AGA_B_0578. estrecha el tema a plantas y tepes en vivero.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388464287",
         "isbn-9791388464331"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36b93447374ef984",
-  "origen": "chatgpt-web"
+  "fuente_hash": "04e79f1d0c869c4d",
+  "origen": "meta-web"
 }

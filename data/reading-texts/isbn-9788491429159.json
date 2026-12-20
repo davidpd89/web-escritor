@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las historias de Nessa Princesa y de un concurso de talentos. Quien busque una novela larga sin ilustraciones o una historia para lectores mayores no encontrará aquí ese tipo de lectura.",
+      "texto": "Infantil, con Nessa Princesa 4 - Concurso De Talentos (Tinta) de Georgia Costa en un formato breve de viñetas. El título lo identifica como el n.º 4 de la serie, pensado para quienes buscan historias ilustradas de aventuras en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 64 páginas resultan ligeras para leer en casa, en el colegio o de viaje. Esa edición de Algar permite llevar el cuarto volumen de Nessa Princesa sin que pese en la mochila.",
+      "texto": "Algar Editorial publica Nessa Princesa 4 - Concurso De Talentos (Tinta) únicamente en Tapa blanda con 64 páginas. Esta edición de 2026-10-28 mantiene una extensión ligera de cómic en castellano sin alternativa digital en el catálogo.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el registro de cómic y aventuras con La Maga Blue 2. El concurso de inventos, de Mireia Aleu: La Maga Blue 2., aunque allí el eje gira en torno a inventos y no a la protagonista de Georgia Costa. También se aproxima a Ajax 3. ¡Gatocórcholis!, de Mr Tan: Ajax 3. por su tono infantil episódico, con el cambio de elenco y de numeración.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388217258",
+        "isbn-9791387744205"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dd5fca22507f0fcf",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

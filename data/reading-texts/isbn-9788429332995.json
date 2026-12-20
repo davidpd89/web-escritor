@@ -1,28 +1,51 @@
 {
   "id": "isbn-9788429332995",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en reflexionar sobre el paso del tiempo y las distintas etapas vitales desde la espiritualidad. Su planteamiento encaja con quienes buscan una lectura de reflexión personal, más que con quienes prefieren una historia de ficción o un manual de psicología clínica.",
+      "texto": "Carlo Maria Martini SJ escribe sobre vivir en plenitud las estaciones de la existencia. Quien busca una lectura espiritual sobre las edades de la vida, dentro de El Pozo de Siquén, tiene aquí el número 504 de la colección.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las estaciones de la existencia sirven como imagen para ordenar las edades de la vida. El enfoque declarado es la plenitud en cada etapa, según el subtítulo de Carlo Maria Martini SJ.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 272 páginas en castellano y permite alternar la lectura continuada con sesiones breves de reflexión. El soporte impreso facilita subrayar pasajes y recuperar fragmentos relacionados con diferentes momentos de la vida.",
+      "texto": "Editorial SAL Terrae fecha el 2026-09-01 esta tapa blanda de 272 páginas en castellano de Carlo Maria Martini SJ. Corresponde al 504 de El Pozo de Siquén y no se recoge otra presentación en Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "autores",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bailar con dios (EL POZO DE SIQUEM): 505 (El Pozo de Siquén), de José María Rodríguez Olaizola, es el 505 y sigue al 504 de Carlo Maria Martini SJ en la misma colección. La cercanía es de colección y espiritualidad; cambian autor y asunto, porque aquí el centro son las edades de la vida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788429333244"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "019683e943bf8bc0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7e72805452f6e243",
+  "origen": "meta-web"
 }

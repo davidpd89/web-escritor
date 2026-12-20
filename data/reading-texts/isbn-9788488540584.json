@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788488540584",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlos Byington trata la Psicologia simbolica junguiana en 450 páginas, dentro de psicología y ensayo. No encaja con quien busque autoayuda breve o terapia práctica inmediata, por tema y extensión.",
+      "texto": "Carlos Byington desarrolla Psicologia simbolica junguiana desde la psicología simbólica junguiana que anuncia el título. Sus 450 páginas marcan un tratamiento extenso de ese enfoque.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sirena de los Vientos lo publica en tapa blanda con 450 páginas. Resulta manejable para estudio con notas, aunque un volumen así en cubierta flexible pide cuidado si se consulta a diario.",
+      "texto": "Sirena de los Vientos editó Psicologia simbolica junguiana en tapa blanda el 1 de enero de 2026. Son 450 páginas en castellano de Carlos Byington. No hay Kindle ni audiolibro entre los formatos disponibles para este volumen.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lecturas de historia de la psicología (CIENCIAS DE LA SALUD) comparte el campo de la psicología con Psicologia simbolica junguiana. El contraste está en el enfoque: historia de la psicología frente a psicología simbólica junguiana.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436243857"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4fc35640d951523",
+  "fuente_hash": "aff33e3ae05229a5",
   "origen": "meta-web"
 }

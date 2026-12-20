@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los restos del naufragio: 12 (SEISDOBLE), de Nieves Abarca, encaja con quien busca Misterio y thriller breve en castellano. Con 176 páginas en tapa blanda, no encaja con quien quiere saga extensa o novela histórica larga con múltiples tramas.",
+      "texto": "Los restos del naufragio: 12 (SEISDOBLE), de Nieves Abarca, pertenece al ámbito del misterio y la narrativa juvenil según su descripción editorial. El título lo identifica con el número 12 de SEISDOBLE, una referencia relevante para quienes siguen los libros de esta colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda de Menoscuarto Ediciones, sus 176 páginas se leen en dos sentadas y pesan poco en la bolsa. Al estar solo en Tapa blanda, no hay versión Kindle para llevar entero en el móvil ni audiolibro para escuchar.",
+      "texto": "Menoscuarto Ediciones presenta Los restos del naufragio: 12 (SEISDOBLE) en tapa blanda y con una extensión de 176 páginas. Esta edición en castellano, publicada el 26 de octubre de 2026, reúne la obra de Nieves Abarca en un volumen de la colección SEISDOBLE.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El coleccionista: 11 (SeisDoble), de Rafa Melero Rojo, y Los restos del naufragio: 12 (SEISDOBLE), de Nieves Abarca, comparten colección y aparecen identificados con números consecutivos. El primero lleva el número 11 y el segundo el 12; son obras de autores distintos, por lo que esa numeración permite situarlas dentro de SeisDoble sin atribuirles una continuidad argumental.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419964410"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "12da96aa5c31120d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

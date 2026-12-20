@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee fantasía con romance y acepta una novela larga de 440 páginas de Kalie Reid. El espacio entre nosotros (Romantasy) se sitúa también en aventuras, así que combina relación y mundo fantástico. No encaja con quien evite el componente romántico o prefiera fantasía sin pareja en el centro.",
+      "texto": "El espacio entre nosotros (Romantasy), de Kalie Reid, combina fantasía y romance dentro de una propuesta de aventuras. Su clasificación como romantasy sitúa la relación sentimental y los elementos fantásticos entre los componentes de la obra. Se orienta a lectores adultos interesados en esa combinación narrativa.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
         "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Minotauro lo edita en tapa dura, con 440 páginas en castellano. La cubierta rígida protege mejor un volumen extenso que se va a conservar, prestar o regalar. A cambio, pesa más para llevarlo a diario, así que encaja mejor con lectura en casa que con transporte continuo.",
+      "texto": "Las 440 páginas de El espacio entre nosotros (Romantasy) se presentan en tapa dura. Minotauro publica esta edición de Kalie Reid en castellano, identificada con el ISBN 9788445021927. El volumen corresponde a la obra clasificada como fantasía y romance.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde nace la noche (Romantasy), de Emily Rath, comparte con El espacio entre nosotros (Romantasy) su identificación como romantasy, donde confluyen fantasía y romance. La diferencia está en el referente anunciado por sus títulos: Donde nace la noche introduce una referencia temporal vinculada a la noche, mientras que El espacio entre nosotros sitúa la distancia entre personajes como imagen central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445018798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "73b0bd508cc16e17",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga arte, visualidad y públicos en el franquismo y quiere una lectura de 472 páginas en castellano de Noemí de Haro. Al estar encuadrado en historia y arte y diseño, pide interés por contexto histórico del siglo XX; no encaja si se busca ficción o cómic.",
+      "texto": "Noemí de Haro estudia arte, visualidad y públicos en el franquismo, más allá de la propaganda. No solo propaganda: Arte, visualidad y públicos en el franquismo interesa a quien investiga historia y arte del siglo XX.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda de Ediciones Cátedra sostiene las 472 páginas para subrayado y consulta; en Kindle se lleva entero en el móvil y permite búsquedas rápidas dentro del texto.",
+      "texto": "472 páginas de No solo propaganda: Arte, visualidad y públicos en el franquismo se leen en tapa blanda o en Kindle, según Ediciones Cátedra. Noemí de Haro no tiene tapa dura ni audiolibro entre los formatos disponibles. El estudio en castellano lleva fecha editorial de 2026-10-08.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cine en Canarias: Actividad fílmica y transformaciones sociales en el último cuarto del siglo XX, de Domingo Sola Antequera, se limita al cine en Canarias. No solo propaganda: Arte, visualidad y públicos en el franquismo abarca arte y públicos bajo el franquismo, y Codex Vestigio: El tatuaje: memoria, identidad y poder a través de la historia, de Daniel Aranda, sigue el tatuaje a través de la historia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388205118",
+        "isbn-9788409902088"
       ]
     }
   ],

@@ -4,38 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diario de Greg 21 - Montando un pollo se dirige a lectores desde los 7 años que buscan humor ambientado en el instituto. La historia gira alrededor de Greg Heffley, sus problemas con los matones y una carpeta comprometida, por lo que encaja menos con quienes prefieren aventuras alejadas de la vida escolar.",
+      "texto": "A partir de 7 años, el título lo identifica como el n.º 21 de Greg Heffley. Su carpesano con datos sobre matones de secundaria cae en manos ajenas y pone en riesgo que descubran quién lo escribió.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edición de Molino está recomendada a partir de 7 años y consta de 224 páginas en castellano. Se publica en tapa dura y presenta un conflicto escolar relacionado con una carpeta que contiene información sobre los matones del instituto.",
+      "texto": "Molino marca a partir de 7 años para 224 páginas en tapa dura, con Greg Heffley ya en los pasillos del instituto. El conflicto gira en torno a su carpesano sobre matones de secundaria, las estrategias de evasión y el riesgo de que descubran su autoría.",
       "evidencias": [
         "editorial",
         "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "edicion",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 224 páginas en un volumen físico apropiado para conservar o regalar. Kindle permite leer la historia en un dispositivo compatible sin transportar el libro, mientras que el audiolibro ofrece la posibilidad de escuchar las peripecias escolares de Greg Heffley.",
+      "texto": "Tres vías figuran para Diario de Greg 21 - Montando un pollo: tapa dura, Kindle y audiolibro. El impreso de Molino suma 224 páginas; las otras dos opciones cambian el soporte de esa misma entrega.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de Rowley: Historias Supergeniales de Miedo 2 / Rowley Jeffersons Awesome Friendly Spooky Stories 2 (Diario de Rowley / Rowley Jefferson's Journal) cambia el foco de Greg a Rowley y a historias de miedo. Aquí el conflicto nace de una carpeta sobre matones que cae en manos ajenas.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798890989802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6c7041cea066150f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

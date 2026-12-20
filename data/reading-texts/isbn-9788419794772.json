@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde al interés de quienes buscan ensayo y viajes con una extensión sostenida de 392 páginas. No encaja con quien prefiera tramas de ficción o lecturas rápidas de pocas páginas.",
+      "texto": "Oliver Lubrich pregunta cómo viajar cambia el pensamiento a partir de Humboldt. El libro se presenta en Testimonios y alcanza 392 páginas, una extensión propia de ensayo extenso.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda reúne las 392 páginas de esta edición en un tomo manejable para lectura pausada en casa o de viaje. Tampoco figuran aquí tapa dura, Kindle ni audiolibro.",
+      "texto": "Humboldt o Cómo viajar cambia el pensamiento se publica en tapa blanda y suma 392 páginas. No consta versión Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida entremedias: Un diario balcánico adopta forma de diario, mientras Humboldt o Cómo viajar cambia el pensamiento (Testimonios) se centra en una figura y en el efecto del viaje sobre el pensamiento. Ambos miran el desplazamiento, uno desde lo balcánico y otro desde Humboldt.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399128451"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ebd7c3287a9d379b",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

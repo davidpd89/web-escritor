@@ -1,33 +1,47 @@
 {
   "id": "isbn-9781506537894",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca predicaciones cristianas breves en castellano para leer por partes. Predicaciones Por El Pastor Misionero Vicente Rangel: Volumen 2, 25 Predicaciones, de Vicente Rangel, consta de 112 páginas en tapa blanda de Palibrio, por lo que no encaja si se quiere ficción o un estudio largo con otro enfoque.",
+      "texto": "Vicente Rangel reúne 25 Predicaciones en el Volumen 2 de Predicaciones Por El Pastor Misionero Vicente Rangel. Palibrio lo clasifica en religión y espiritualidad. Las 112 páginas reparten el contenido en piezas numeradas de predicación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
+        "titulo",
         "editorial",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. En tapa blanda, sus 112 páginas de Palibrio sirven para subrayar y prestar; en Kindle permite llevar las 25 predicaciones en el móvil y retomarlas donde se dejan.",
+      "texto": "Predicaciones Por El Pastor Misionero Vicente Rangel: Volumen 2, 25 Predicaciones se ofrece en tapa blanda y en Kindle con Palibrio. El volumen impreso suma 112 páginas en castellano y se publicó el 2021-07-01. Las 25 predicaciones de Vicente Rangel quedan así en tomo breve o en digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
         "titulo",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Reflexiones y pensamientos para el alma, inspirados por El Espíritu Santo comparte el terreno religioso con las predicaciones de Vicente Rangel. El testimonio de un guerrero, de Pastor Nelson Basilio, se presenta como testimonio y no como colección numerada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781506538129",
+        "isbn-9781506537290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78d3a3fb0177bb97",
+  "fuente_hash": "24e37573bd631008",
   "origen": "meta-web"
 }

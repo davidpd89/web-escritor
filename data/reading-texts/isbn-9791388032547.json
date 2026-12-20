@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de historia y ensayo interesados en la relación entre humanidad y hielo, a través de El hechizo del frío: Una historia de la humanidad y el hielo: 174 (El Ojo del Tiempo), de Max Leonard. No encaja con quien espera un relato de aventuras polares en primera persona, porque el libro es de Ediciones Siruela en 408 páginas.",
+      "texto": "Max Leonard sigue la historia de la humanidad y el hielo en El hechizo del frío, número 174 de El Ojo del Tiempo. Sus 408 páginas lo plantean como ensayo histórico extenso para lectores adultos. El hilo es el frío y el hielo, no una época cerrada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 408 páginas en edición de Ediciones Siruela. Ese formato permite manejar un volumen extenso con notas y lectura pausada, sin el peso de una edición cartoné.",
+      "texto": "Ediciones Siruela ofrece El hechizo del frío solo en tapa blanda, con 408 páginas en castellano. Es el 174 de El Ojo del Tiempo, de Max Leonard. No aparece Kindle ni tapa dura entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El infinito en un junco: La invención de los libros en el mundo antiguo: 105 (Biblioteca de Ensayo / Serie mayor), de Irene Vallejo, comparte el ensayo histórico de largo recorrido. El hechizo del frío sigue al hielo como hilo de la humanidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788417860790"
       ]
     }
   ],

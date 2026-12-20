@@ -4,18 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos que siguen a Andrea Chapela y buscan una novela de 320 páginas. No encaja con quien quiera un texto corto para una tarde.",
+      "texto": "Todos los fines del mundo, de Andrea Chapela, plantea el final en plural desde el propio título. Las 320 páginas dan extensión de novela a ese planteamiento, sin presentarlo como una pieza breve.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda da el ejemplar en papel de 320 páginas. El Kindle lo reduce al móvil y el audiolibro permite escucharlo sin leer en pantalla.",
+      "texto": "Random House combina tapa blanda, Kindle y audiolibro para Todos los fines del mundo. La edición impresa suma 320 páginas, frente a las dos opciones sin papel recogidas junto a ella.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todos los fines del mundo / All the Ends of the World reproduce el título de Andrea Chapela con su versión en inglés añadida. Juan sin nombre / Juan with No Name, de Diego Gómez Pickering, también duplica el título en dos lenguas, pero lo ancla en Juan y no en los fines del mundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073857451",
+        "isbn-9786073869492"
       ]
     }
   ],

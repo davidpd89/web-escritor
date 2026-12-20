@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La granja de cuerpos (Doctora Kay Scarpetta 5) (Best Seller | Ficción), de Patricia Cornwell, encaja con lectores adultos que siguen el misterio y el trabajo forense. El título lo identifica como el n.º 5, así que quien empiece la serie por aquí se encontrará con una historia que continúa personajes y casos anteriores.",
+      "texto": "El título lo identifica como el n.º 5 de la serie de Patricia Cornwell, por lo que encaja con lectores que siguen el recorrido de Doctora Kay Scarpetta. Su edición de 2026-05-08 en Penguin Bolsillo sitúa el caso dentro del misterio y el terror de ficción.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en edición de bolsillo de Penguin Bolsillo, pensada para llevar sus 480 páginas en el bolso o la mochila. Ese formato resulta práctico para leer la novela por capítulos sin necesidad de una edición voluminosa.",
+      "texto": "Con 480 páginas, la edición de Penguin Bolsillo en castellano figura únicamente en tapa blanda. Se presenta como Libro de bolsillo · Penguin Bolsillo bajo el ISBN 9791388147586.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "edicion"
+        "idioma",
+        "formatos_disponibles",
+        "edicion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cruel y extraño (Doctora Kay Scarpetta 4) (Best Seller | Ficción), de Patricia Cornwell comparte autoría y numeración correlativa en la misma línea editorial. Frente a La jota de corazones (Doctora Kay Scarpetta 3) (Best Seller | Ficción), de Patricia Cornwell, este volumen asciende a 480 páginas y se publica el 2026-05-08.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion"
+      ],
+      "enlaces": [
+        "isbn-9791387871918",
+        "isbn-9791388147135"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bd9121e587335018",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

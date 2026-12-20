@@ -4,37 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en genealogía nobiliaria y fuentes históricas en castellano; no resulta adecuado para quienes buscan divulgación general o narrativa de ficción. Se orienta a público adulto con interés por linajes y episodios documentados.",
+      "texto": "Marqueses De Peñaflor y noticias de hechos heroicos de algunos predecesores ocupan esta descripción genealógica de Juan De Hariza. Quien sigue esa casa y sus predecesores encuentra aquí la genealogía.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la genealogía de los marqueses de Peñaflor y noticias sobre antecedentes vinculados a Juan De Hariza. El tono se apoya en el registro documental de linajes y hechos atribuidos a sus predecesores.",
+      "texto": "Genealogía de los Marqueses De Peñaflor, con heroicos hechos y prodigiosas azañas de predecesores, forma el contenido. Juan De Hariza combina linaje y noticias de esos predecesores.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo cuenta con edición en tapa blanda, publicada por Legare Street Press el 2023-07-18 y con 138 páginas en castellano. Al no haber versión digital ni tapa dura, conviene si buscas un ejemplar físico ligero para consulta puntual o para llevar en mano. Su extensión acotada facilita leerlo de una vez o revisar genealogías sin cargar con un tomo voluminoso.",
+      "texto": "Juan De Hariza ocupa 138 páginas en tapa blanda de Legare Street Press para la descripción genealógica de los Marqueses De Peñaflor, publicada el 2023-07-18 en castellano. El ISBN 9781021250797 distingue esta edición sobre sus predecesores. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Description Genealogica Y Historical De La Ilustre Casa De Sousa... también describe genealógicamente una casa, la de Sousa. Esta se centra en los Marqueses De Peñaflor y en azañas de sus predecesores.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021295774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ddf688d6734f11de",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

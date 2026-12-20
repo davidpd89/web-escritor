@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción extensa de Richard Morgan y acepta dedicar tiempo a un libro de 816 páginas. La edición de Ediciones Gigamesh de 2022 pide lectura continuada, no ratos muy sueltos. No encaja con quien quiere terminar una novela en pocos días.",
+      "texto": "Richard Morgan firma Furias desatadas como volumen 75 de Ficción en Ediciones Gigamesh, clasificado en ciencia ficción. Sus 816 páginas lo convierten en una novela larga, muy por encima de un tomo breve del género. La edición es de 2022-03-23 y está en castellano.",
       "evidencias": [
-        "categorias",
         "autores",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "fecha_publicacion"
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, en la edición de Ediciones Gigamesh, una encuadernación resistente para 816 páginas y para releerlo. A cambio, es un volumen para leer en casa o llevar con mochila, no para el bolsillo. Quien lea en desplazamientos notará el peso frente a opciones más ligeras.",
+      "texto": "816 páginas en tapa dura forman el volumen que Ediciones Gigamesh publicó el 2022-03-23. Furias desatadas se lee en castellano en ese tomo rígido, sin tapa blanda ni Kindle recogidos. La decisión práctica es asumir un libro grueso de ciencia ficción en un solo volumen.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "titulo",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cadáver exquisito (Mapa de las lenguas) (Hispánica), de Agustina Bazterrica, se diferencia por autora y por estar en Hispánica frente a Ficción. La invención de Morel (Contemporánea | Narrativa), de Adolfo Bioy Casares, cambia también de colección y de firma.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788420433424",
+        "isbn-9788466360272"
       ]
     }
   ],

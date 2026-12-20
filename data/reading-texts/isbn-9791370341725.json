@@ -4,35 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños pequeños que empiezan a familiarizarse con los libros y sienten curiosidad por los animales del zoológico. Sus 10 páginas resultan menos adecuadas para lectores infantiles que ya buscan historias extensas o explicaciones detalladas sobre fauna.",
+      "texto": "Un zoo como lugar de visita centra Bienvenido al zoo para público infantil, sin protagonista nombrado en el título. Susaeta Ediciones lo publicó en castellano el 13 de febrero de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede utilizarse para compartir una actividad breve de lectura y conversación sobre los animales del zoológico. Las páginas de cartón facilitan que el niño participe pasando las hojas mientras el adulto introduce vocabulario relacionado con el tema.",
+      "texto": "Avanzar por Bienvenido al zoo señalando qué se encuentra en cada parada convierte la visita en un juego de reconocimiento del recinto. El recorrido ocupa 10 páginas de cartón, suficientes para entrar, avanzar y cerrar la visita sin alargarla. Al repetirlo, se puede anticipar qué parada del zoo viene después.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa dura está fabricada en cartón y tiene 10 páginas. Este soporte facilita el manejo por parte de manos pequeñas y ofrece mayor resistencia al uso repetido que las hojas convencionales de papel.",
+      "texto": "Bienvenido al zoo consta bajo 9791370341725 en Tapa dura, en Libro de cartón · Susaeta Ediciones. Esa presentación suma 10 páginas en castellano y salió el 13 de febrero de 2026. No hay una alternativa registrada con otro código para este mismo título.",
       "evidencias": [
+        "titulo",
+        "isbn13",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bienvenido a la granja comparte la bienvenida inicial con Bienvenido al zoo, aunque cambia el zoo por una granja. Bienvenido al bosque conserva esa fórmula y lleva la visita al bosque.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370341749",
+        "isbn-9791370341732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0fe56ae52196b729",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

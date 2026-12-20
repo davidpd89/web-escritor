@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras marítimas y las historias de supervivencia en lugares aislados. El naufragio y la isla desierta anunciados en el título lo acercan a quienes prefieren situaciones de aventura frente a historias centradas en la vida cotidiana.",
+      "texto": "Una supervivencia en una isla desierta vertebra esta aventura firmada por Mikecrack El Trollino Y Timba Vk, con edición bilingüe en el título y 176 páginas. La trama gira en torno a un naufragio de tono ligero pensado para lectores de tramas rápidas. Encaja con quien busque un relato breve de aventuras sin desarrollos extensos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 176 páginas en castellano. Es un formato manejable para repartir la aventura en sesiones de lectura autónoma y transportar el ejemplar durante desplazamientos o vacaciones.",
+      "texto": "Tapa blanda es el único formato recogido para esta edición de Editorial Planeta, con 176 páginas en castellano. La ficha indica publicación prevista para el 26 de enero de 2027 bajo el sello Editorial Planeta.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Compas ¡Al abordaje!: Somos náufragos en una isla desierta coincide con Mikecrack El Trollino Y Timba Vk en el escenario de naufragio. Por su parte, Academia Unicornio. El Lago Destellos: Narrativa 2 cambia el rumbo hacia un entorno escolar.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788427055568",
+        "isbn-9788408314684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d66da6424033ae14",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

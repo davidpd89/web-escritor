@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788419969408",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por la música y por un elogio a Rameau seguido del elogio histórico de Hugues Maret, en 288 páginas. Está clasificado en arte y diseño, pero el título apunta a lectura musical e histórica, no a una guía práctica de diseño. No encaja con quien espera una novela o consejos para crear imágenes.",
+      "texto": "La figura de Rameau es el eje de Elogio de Rameau: Seguido de Elogio histórico de Mr. Rameau, de Hugues Maret: 89 (Periplos). El libro de Andrés Alberto Gómez reúne el interés por una personalidad artística con la lectura de un elogio histórico firmado por Hugues Maret, dentro de la colección Periplos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas se consultan bien en una mesa de estudio, yendo del elogio principal al texto de Hugues Maret sin forzar el lomo. El formato flexible facilita marcar pasajes y volver a ellos al preparar una clase o una reseña. Para llevarlo a una biblioteca, ocupa menos que un volumen rígido de arte.",
+      "texto": "Fórcola Ediciones presenta Elogio de Rameau: Seguido de Elogio histórico de Mr. Rameau, de Hugues Maret: 89 (Periplos) en tapa blanda. El volumen contiene 288 páginas en castellano y corresponde al ISBN 9788419969408, con fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos) comparte con Elogio de Rameau: Seguido de Elogio histórico de Mr. Rameau, de Hugues Maret: 89 (Periplos) el interés por figuras y textos vinculados a la música. La obra de Richard Wagner y Miguel Ángel González Barrio se presenta como una reflexión sobre la creación musical, mientras que el volumen de Andrés Alberto Gómez reúne textos de elogio dedicados a Rameau.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419969323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f3644f9ec3e4bd1",
-  "origen": "meta-web"
+  "fuente_hash": "9349de90ce6a4462",
+  "origen": "copilot-web"
 }

@@ -1,29 +1,40 @@
 {
   "id": "isbn-9788410418585",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita material de estimulación cognitiva para adultos de nivel amarillo por deterioro leve. No encaja con quien busca lectura narrativa o un libro de texto extenso, ya que consta de 48 páginas de ejercicios.",
+      "texto": "Deterioro leve y nivel amarillo definen este Vol. II de Javier Guillem Saiz y Enrique Rubio Polo Sl. La estimulación cognitiva para adultos se gradúa aquí por ese deterioro leve indicado en el título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda de Editorial Rubio, con 48 páginas para escribir y completar a mano. El formato permite usarlo en mesa, con lápiz, y guardarlo junto a otros volúmenes de la colección.",
+      "texto": "Editorial Rubio edita Habilidades mentales RUBIO | Nivel amarillo. Deterioro leve Vol. II | Estimulación cognitiva para adultos: 2 en tapa blanda. Consta de 48 páginas en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Habilidades mentales RUBIO | Nivel rojo. Deterioro moderado. Vol. II | Estimulación cognitiva para adultos: 2 es el paralelo en nivel rojo y deterioro moderado. Frente a ese grado, este cuaderno se queda en nivel amarillo y deterioro leve.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410418592"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f007e7ef0768d18",
+  "fuente_hash": "3ed79849fdb123ec",
   "origen": "meta-web"
 }

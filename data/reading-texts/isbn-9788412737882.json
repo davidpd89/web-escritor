@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren una novela de 232 páginas de Sonia Dalton. Quien busque poesía, teatro o un manual práctico encontrará otro tipo de libro.",
+      "texto": "Sonia Dalton publica Ovnisciencia (MR. GRIFFIN) en Menoslobos como narrativa contemporánea. Sus 232 páginas y el paréntesis MR. GRIFFIN identifican esta novela frente a otros títulos de la editorial.",
       "evidencias": [
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ovnisciencia (MR. GRIFFIN), de Sonia Dalton, se ofrece en tapa blanda de Menoslobos, con 232 páginas en castellano. Es una extensión media en papel, manejable para leer en casa o en transporte y para prestar sin el peso de una edición rígida. No consta en Kindle ni en audiolibro, por lo que quien lea solo en móvil o escuche novelas no tiene alternativa en esta ficha.",
+      "texto": "Ovnisciencia (MR. GRIFFIN), de Sonia Dalton, consta solo en tapa blanda de Menoslobos, con 232 páginas. Su edición en castellano es de 2024-04-01 y no registra Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
         "autores",
+        "formatos_disponibles",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Afterwork, de Laia Castel, usa una palabra en inglés como título frente a Ovnisciencia (MR. GRIFFIN). Amok (Clásicos), de Stefan Zweig, se marca como Clásicos, una ubicación distinta para su lectura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467081282",
+        "isbn-9791387833510"
       ]
     }
   ],

@@ -4,25 +4,62 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con lectores adultos atraídos por la poesía y la obra de Sabine Gruber; no encaja con quien busque trama narrativa, manuales prácticos o divulgación. La edición de Eposteme se dirige a un público habituado a la lectura reposada del verso.",
+      "texto": "El fondo de las palabras reúne poesía de Sabine Gruber sobre la memoria, la pérdida y la identidad entre lenguas y territorios. Los poemas relacionan el recuerdo del Tirol del Sur con el duelo por una persona cercana y la persistencia de la vida después de esa ausencia.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La escritura de Sabine Gruber utiliza la palabra como espacio de pertenencia y como límite entre países e idiomas. En El fondo de las palabras, los recuerdos del Tirol del Sur conviven con episodios históricos silenciados y con una reflexión poética sobre la muerte y la continuidad de la existencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Eposteme publica El fondo de las palabras como volumen bilingüe que integra dos poemarios y un diario en verso de Sabine Gruber. La traducción corre a cargo de Natalia Carbajosa, y la recopilación permite acceder conjuntamente a textos sobre la memoria del Tirol del Sur, la pérdida de un ser querido y las fronteras lingüísticas.",
+      "evidencias": [
+        "titulo",
         "autores",
         "editorial",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible únicamente en tapa blanda, ofrece el formato tradicional de poemario para hojear con calma o conservar en estantería. Sus 192 páginas permiten alternar relecturas sin depender de pantalla ni reproducción de audio.",
+      "texto": "El fondo de las palabras se publica en tapa blanda, con 192 páginas en castellano y presentación bilingüe. La edición de Eposteme, fechada el 12 de diciembre de 2026, contiene la selección de obras poéticas de Sabine Gruber traducidas por Natalia Carbajosa.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Espectro del Mojave: Poema novelado: 252 (Poesía) comparte con El fondo de las palabras el uso de la poesía para reconstruir recuerdos vinculados a lugares concretos. Forrest Gander relaciona el desierto de Mojave con su vida en el norte de California mediante un poema novelado; Sabine Gruber combina memoria del Tirol del Sur, duelo y diario poético.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387604844"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1deb9771ceff64bb",
-  "origen": "gemini-web"
+  "fuente_hash": "060807a6f62f5bd4",
+  "origen": "copilot-web"
 }

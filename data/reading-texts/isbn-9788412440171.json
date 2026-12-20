@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que aceptan un volumen de 308 páginas con dos títulos reunidos. Quien busque una sola novela breve o lectura juvenil encontrará aquí otro planteamiento.",
+      "texto": "Josefina Vicens reúne aquí El libro vacío y Los años falsos en un mismo volumen de 308 páginas. Quien busca narrativa contemporánea en castellano tiene dos títulos de la autora sin recurrir a ediciones separadas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Tránsito en tapa blanda reúne El libro vacío / Los años falsos (SIN COLECCION) en 308 páginas que se pueden leer por partes sin el peso de una tapa dura. En papel resulta sencillo marcar dónde termina un título y empieza el otro y volver a pasajes de Josefina Vicens con separadores. No consta edición digital, así que quien quiera llevarlo en el móvil o buscar una frase en pantalla tendrá que quedarse con el ejemplar físico.",
+      "texto": "308 páginas reúnen El libro vacío y Los años falsos de Josefina Vicens en el volumen de Editorial Tránsito fechado en 2022. La compra se limita a la tapa blanda en castellano, sin alternativa Kindle ni audiolibro para separar ambos títulos. Quien busque uno solo de los dos tendrá que asumir el conjunto completo.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
         "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Appius y Virginia, de Gertrude Eileen Trevelyan, comparte el formato de narrativa en un solo volumen, frente al díptico de Josefina Vicens. El león de marzo núm. 03: 3, de Chica Umino, se diferencia porque su título lo identifica como el n.º 03 de una serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412763294",
+        "isbn-9791387885359"
       ]
     }
   ],

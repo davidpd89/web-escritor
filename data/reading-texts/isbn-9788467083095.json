@@ -4,20 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere entender engaños en torno a la nutrición desde la ciencia, en 232 páginas de Miguel López. Quien busque recetas o un plan de comidas encontrará un enfoque centrado en evitar engaños.",
+      "texto": "Miguel López plantea Comer mentiras como una explicación de la ciencia de la nutrición para evitar engaños. El centro no es un menú concreto, sino entender afirmaciones sobre alimentación con base científica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato cómodo para consultar y subrayar sus 232 páginas. No figura una opción digital entre los formatos disponibles.",
+      "texto": "Editorial Espasa publica Comer mentiras en tapa blanda, con 232 páginas. No figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alto en proteína: Rigor y ciencia para tu salud. Lo que sabes, lo que crees saber y lo que aún no sabes sobre la proteína (Alimentación saludable), de Ismael Galancho, acota su examen a la proteína. Comer mentiras amplía el foco a los engaños en la ciencia de la nutrición en general.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425374135"
       ]
     }
   ],

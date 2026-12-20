@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea y relatos que aceptan un volumen de 342 páginas. Quien busque una lectura muy breve o un manual encontrará en Tundra, de Stephen Maldon, una extensión y un género distintos.",
+      "texto": "Tundra, de Stephen Maldon, se publicó el 2025-03-25 en Avant Editorial y en castellano. Quien busca ese título de una sola palabra, firmado por Stephen Maldon y sin numeración en la cubierta, tiene aquí esa referencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "fecha_publicacion",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 342 páginas se transportan mejor que en una cubierta rígida del mismo grosor. Como es el único formato disponible, quien lea en pantalla tendrá que recurrir al papel.",
+      "texto": "342 páginas en tapa blanda componen la edición de Avant Editorial identificada por 9791387532581. Tundra no aparece en Kindle entre los formatos disponibles, así que queda la versión impresa en castellano.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "isbn13",
+        "titulo",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es con Eleusis, porque ambos son de Stephen Maldon y comparten autoría. Se diferencia de El búfalo que solucionaba problemas en la firma, ya que aquel es de Daniel Grau.",
+      "texto": "Eleusis comparte autoría con Tundra, porque ambos títulos llevan la firma de Stephen Maldon. Agente del tiempo, de Brenda Peynado, se diferencia por autora y por poner el tiempo en el título, frente a la palabra única Tundra.",
       "evidencias": [
+        "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388206795",
-        "isbn-9788409929337"
+        "isbn-9788412931457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c92792abdcd9532",
+  "fuente_hash": "67d2313461acbc21",
   "origen": "meta-web"
 }

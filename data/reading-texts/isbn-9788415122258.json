@@ -4,35 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere estudiar las sinfonías de Haydn dentro del clasicismo y la Europa del siglo XVIII desde lo musical y lo cultural. No encaja con quien busca partituras, biografía ligera o iniciación rápida, porque el planteamiento es estudio histórico y estético.",
+      "texto": "Quien busque un análisis de largo aliento sobre la música del clasicismo encontrará en Raúl M. Mir Coll un estudio de 384 páginas editado por Chronica. El planteamiento cruza el repertorio sinfónico de Haydn con su contexto estético, cultural e histórico en la Europa del siglo XVIII.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata las sinfonías de Haydn como puerta al clasicismo: cuestiones musicales, estéticas, culturales e históricas. Raúl M. Mir Coll firma un estudio de 384 páginas que sitúa la obra en la Europa del siglo XVIII.",
+      "texto": "Las sinfonías de Haydn: Estudio musical, estético, cultural e histórico del clasicismo y la Europa del siglo XVIII examina las obras sinfónicas desde cuatro ángulos complementarios. Publicado el 2 de septiembre de 2026 en castellano, sitúa la creación musical dentro de las transformaciones culturales del siglo XVIII.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda y son 384 páginas para Las sinfonías de Haydn: Estudio musical, estético, cultural e histórico del clasicismo y la Europa del siglo XVIII. Ese formato en papel facilita subrayar el estudio musical, estético, cultural e histórico y volver atrás entre sinfonías sin perder el hilo, algo más engorroso en lectura fragmentada.",
+      "texto": "La ficha disponible corresponde a la edición en tapa blanda de Chronica, de 384 páginas y código ISBN 9788415122258. Es la única presentación listada en el catálogo para este estudio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a El siglo de las rupturas: De las vanguardias a la globalización (Música, pensamiento y sociedad), de Tomás Marco, este libro retrocede al siglo XVIII y se concentra en Haydn en lugar de recorrer las rupturas posteriores. Con El tutor cultural: Todo lo que quisieras haber aprendido en la escuela en 49 lecciones (Imago Mundi), de Sheehan Quirke, se distancia por dedicar 384 páginas a un compositor y su época frente a un panorama cultural fragmentado en lecciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399062267",
+        "isbn-9788423368419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "41685c73d046e91f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

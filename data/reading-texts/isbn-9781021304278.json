@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por la enseñanza del español a personas sordas y por los métodos históricos de Lorenzo Hervás Y Panduro. Sus 358 páginas combinan reflexión y arte de enseñar, así que no conviene a quien busque una novela o una historia general.",
+      "texto": "Enseñar a escribir y hablar el Idioma Español a sordomudos es el propósito de Escuela Española De Sordomudos, Ó Arte Para Enseñarles Á Escribir Y Hablar El Idioma Español. Lorenzo Hervás Y Panduro firma este método dirigido a esa enseñanza concreta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato práctico para consultar las 358 páginas y volver a los pasajes de método. La edición de Legare Street Press permite leerlo con calma y marcar los apartados útiles.",
+      "texto": "Escuela Española De Sordomudos, Ó Arte Para Enseñarles Á Escribir Y Hablar El Idioma Español ocupa 358 páginas. Lorenzo Hervás Y Panduro es el autor de esta edición en tapa blanda de Legare Street Press, del 2023-07-18.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compendio De Mitologia Y De Las Metamorfosis De Ovidio: Con Un Extracto De La Historia Romana... también se presenta como compendio de saber, pero su materia es mitología e historia romana. Aquí la materia es enseñar el Idioma Español a sordomudos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021245953"
       ]
     }
   ],

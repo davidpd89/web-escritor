@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee narrativa contemporánea en castellano y sigue la obra de Isabel Bono. No encaja con quien busca un manual práctico, aunque la editorial sitúe El mal de la risa (Andanzas) también en familia y crianza.",
+      "texto": "Isabel Bono publica El mal de la risa (Andanzas) en Narrativa contemporánea, dentro de Andanzas. Son 272 páginas en castellano, con vínculos también a familia y crianza según la clasificación editorial citada. Quien sigue Andanzas y busca narrativa contemporánea de Isabel Bono en una novela de esa extensión encuentra aquí ese encaje.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
+        "numero_paginas",
         "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Tusquets Editores, con 272 páginas en castellano, se presta a la lectura seguida de El mal de la risa (Andanzas), de Isabel Bono, sin un volumen pesado. En Kindle, esa misma edición se lleva entera en el móvil y permite retomar donde se quedó sin marcar páginas ni cargar con el libro físico.",
+      "texto": "Tusquets Editores ofrece tapa blanda y Kindle para El mal de la risa (Andanzas). El impreso tiene 272 páginas en castellano.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
+        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Luna llena (Andanzas) comparte colección Andanzas con Isabel Bono. El mal de la risa (Andanzas) se distingue por poner la risa en el título, frente a la luna llena de Aki Shimazaki.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411070713"
       ]
     }
   ],

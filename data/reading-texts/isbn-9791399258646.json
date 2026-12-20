@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela histórica corta, de 110 páginas, firmada por Nica Nica de Leon. No encaja con quien prefiera una obra extensa o un ensayo, pese a la mención editorial a ese terreno.",
+      "texto": "Nica Nica de Leon titula La morriña de mi abuelo moncho una obra clasificada en novela histórica. Sus 110 páginas la dejan en relato breve, con la morriña y el abuelo moncho como eje del título.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Servicios de Escritura Jphc. Sus 110 páginas hacen un ejemplar ligero, fácil de llevar en el bolso y de terminar en pocas sesiones. Quien lo quiera para conservarlo o regalarlo no tiene alternativa en tapa dura, por lo que deberá cuidar esquinas y lomo.",
+      "texto": "La morriña de mi abuelo moncho, de Nica Nica de Leon, consta en tapa blanda de Servicios de Escritura Jphc y en castellano. Son 110 páginas con fecha 2026-10-21, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La edad dorada comparte un título ligado a un tiempo pasado, pero sin un familiar en primer plano. La morriña de mi abuelo moncho, de Nica Nica de Leon, nombra directamente al abuelo moncho y su morriña.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410249967"
       ]
     }
   ],

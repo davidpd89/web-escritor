@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En la escuela del capitalismo: 18 (Mecanoclastis) encaja con lectores de Política y actualidad y Ensayo interesados en el análisis del sistema educativo desde el capitalismo. No encaja con quien busca cocina, desarrollo personal o ficción, porque Cécile Gorré, Nico Hirtt firman un ensayo de Hoja de Lata.",
+      "texto": "Cécile Gorré y Nico Hirtt analizan los vínculos entre sistema económico y educación en En la escuela del capitalismo: 18 (Mecanoclastis). El título lo identifica como el n.º 18 dentro de la serie Mecanoclastis, editada por Hoja de Lata. Conviene a lectores interesados en debate político y reflexión crítica sobre instituciones escolares.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 256 páginas sirven para lectura atenta y subrayado. En Kindle, se lleva entero en el móvil y facilita buscar citas para trabajo o estudio.",
+      "texto": "Hoja de Lata ofrece En la escuela del capitalismo: 18 (Mecanoclastis) en Tapa blanda con 256 páginas y en edición Kindle. La edición impresa corresponde al 21 de septiembre de 2026 bajo el ISBN 9791387554538. Quien busque lectura electrónica dispone de la variante Kindle con el mismo contenido base.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte enfoque crítico sobre estructuras económicas con Escapar del capitalismo: Una intervención (Ensayo), de Clara E. Mattei, aunque En la escuela del capitalismo: 18 (Mecanoclastis) ancla el argumento en la escuela. Frente a Algoritmos de resistencia (Ensayo), de Emiliano Treré, Tiziano Bonini, desplaza el foco desde la tecnología digital hacia la formación y el poder institucional.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399229981",
+        "isbn-9788483813218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8df8edbf729a115f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

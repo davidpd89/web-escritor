@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia cultural del franquismo y la transición desde una perspectiva crítica y documental. No es apto para público infantil ni para quien busque un acercamiento amable o hagiográfico a la figura retratada.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina el contraste entre la popularidad editorial de José Luis Martín Vigil y las denuncias de pederastia y encubrimiento institucional. Miguel Fernández sitúa el caso en el contexto de la Iglesia y la sociedad española.",
+      "texto": "José Luis Martín Vigil, sacerdote y autor de La vida sale al encuentro, centra Martín Vigil, el amigo amable: Una memoria inconfesable (Obras diversas). Miguel Fernández reconstruye su figura entre literatura, religión y acusaciones de pederastia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,18 +12,42 @@
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Literatura juvenil, catolicismo y poder mediático se cruzan en la figura de José Luis Martín Vigil. Miguel Fernández examina además denuncias por abusos a menores que nunca derivaron en un proceso judicial.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 328 páginas de Plaza & Janés funcionan bien para lectura continua y consulta de notas en casa. En Kindle resulta práctico para llevar el volumen en el móvil o tablet y buscar pasajes con rapidez.",
+      "texto": "Plaza & Janés publica Martín Vigil, el amigo amable: Una memoria inconfesable (Obras diversas), de Miguel Fernández, con 328 páginas en tapa blanda. También consta en Kindle; la edición en castellano se fecha el 2026-11-05, ISBN 9788401039898.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vida y obra de Manuel Machado: Tengo el alma de nardo del árabe español: 24 (Biblioteca de la Memoria) es una biografía de un escritor, como Martín Vigil, el amigo amable: Una memoria inconfesable (Obras diversas). Aquí el foco recae en José Luis Martín Vigil, sacerdote y autor muy leído durante el franquismo, con acusaciones de pederastia en el centro.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388381447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c026a2aa9c9f3286",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

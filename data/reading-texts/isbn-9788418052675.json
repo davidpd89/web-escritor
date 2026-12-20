@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica con fantasía y misterio. El título lo identifica como el n.º 2, así que quien busque empezar desde el principio debe tenerlo en cuenta.",
+      "texto": "Grito nocturno (Las Tres Noches 2), de Borja González, pertenece a una serie de narrativa gráfica que combina fantasía y misterio. El título lo identifica como el n.º 2 de Las Tres Noches, por lo que su posición dentro de la serie es un dato relevante para seguir las entregas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 168 páginas en papel. En un cómic de fantasía y misterio eso permite ver cada página completa sin ampliar en pantalla y hojear hacia atrás para revisar una viñeta. No consta versión digital, así que quien lea habitualmente en tableta no tiene esa opción aquí.",
+      "texto": "Reservoir Books publicó Grito nocturno (Las Tres Noches 2) en tapa blanda, con 168 páginas en castellano. La edición de Borja González está fechada en marzo de 2022 y corresponde al volumen identificado como Las Tres Noches 2.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El pájaro y la serpiente (Las Tres Noches 3), de Borja González, por autor y serie anunciada en el título. También se acerca a The black holes (Las Tres Noches 1) (Reservoir Gráfica) (Espaniol), que el título sitúa antes.",
+      "texto": "The black holes (Las Tres Noches 1) (Reservoir Gráfica) (Espaniol) comparte con Grito nocturno (Las Tres Noches 2) el autor Borja González, la serie Las Tres Noches y el formato de narrativa gráfica. Los títulos identifican al primero como el n.º 1 y al segundo como el n.º 2; Grito nocturno añade una referencia explícita a la noche, dentro de una obra clasificada como fantasía y misterio.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419437150",
         "isbn-9788418897344"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "471b6b8f2b5b92dd",
-  "origen": "meta-web"
+  "fuente_hash": "afa80a52a891e9bd",
+  "origen": "copilot-web"
 }

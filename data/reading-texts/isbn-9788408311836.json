@@ -1,40 +1,52 @@
 {
   "id": "isbn-9788408311836",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con viajeros adultos que preparan un recorrido por Marruecos y necesitan rutas detalladas, mapas y consejos de expertos. Quien busque una lectura narrativa sobre el país puede quedar fuera, porque se trata de una guía de Guías de País Lonely Planet firmada por Jade Bremner, Narina Exelby, Sarah Gilbert, Helen Ranger y Tara Stevens.",
+      "texto": "Marruecos como destino único centra esta guía de Jade Bremner, Narina Exelby, Sarah Gilbert, Helen Ranger y Tara Stevens. Quien prepara un recorrido por el país encuentra aquí rutas y experiencias seleccionadas por expertos.",
       "evidencias": [
         "titulo",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, en la edición de Geoplaneta. Sus 456 páginas reúnen rutas y mapas en papel para consultar durante el viaje, aunque ese volumen pesa más en la mochila que una guía breve.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Marruecos se recorre con rutas detalladas y mapas, y con consejos de expertos como tercer pilar declarado. Jade Bremner, Narina Exelby, Sarah Gilbert, Helen Ranger y Tara Stevens firman esa selección de las mejores experiencias. Guías de País Lonely Planet indica cobertura de país completo, fechada por Geoplaneta el 2026-04-01.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "456 páginas en tapa blanda, en castellano, componen Marruecos 10 en Geoplaneta. La fecha editorial es el 2026-04-01 y no constan Kindle ni audiolibro. Quien compare formatos solo tiene ese impreso entre los disponibles.",
+      "evidencias": [
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Costa Rica 10: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), de Marco Ferrarese, Sarah Gilbert, Anna Kaminski, Elizabeth Lavis, Cassandra Brooklyn, Christa Jimenez, Megan Paska, porque comparte estructura de guía de país y a Sarah Gilbert entre las autorías. Se diferencia en el destino, Marruecos frente a Costa Rica.",
+      "texto": "Explora Marruecos 1 (Guías Explora Lonely Planet) comparte país y varias autoras, entre ellas Jade Bremner y Narina Exelby. Frente a esa guía Explora, Marruecos 10 se presenta como Guías de País Lonely Planet y detalla rutas y mapas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408311812"
+        "isbn-9788408311874"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "252a0b4fc1e64c05",
+  "fuente_hash": "094193834b9c7ee4",
   "origen": "meta-web"
 }

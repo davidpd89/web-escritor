@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Die Elixiere des Teufels: 1 (Universales), de E.T.A. Hoffman, un relato entre terror y fantasía; la editorial Ed. Perelló lo incluye en terror. No encaja con quien evita lo sobrenatural o quiere una novela actual de aventuras breves.",
+      "texto": "E.T.A. Hoffman firma Die Elixiere des Teufels: 1 (Universales), incluido por la editorial en terror. El título en alemán y la colección Universales identifican esta edición de 302 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Die Elixiere des Teufels: 1 (Universales) tiene 302 páginas y se guarda bien como ejemplar en castellano de Ed. Perelló. Al ser el único formato, es el que resuelve tanto la lectura en casa como el regalo.",
+      "texto": "Ed. Perelló reúne Die Elixiere des Teufels: 1 (Universales) en tapa blanda de 302 páginas. Ese formato impreso es el único disponible, sin Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dioses pequeños, de Amparo Montejano, anuncia dioses en su título, frente a Die Elixiere des Teufels: 1 (Universales) de E.T.A. Hoffman. El baile rojo (La otra fantasía), de Nghi Vo, se distingue por ese baile rojo y la colección La otra fantasía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786072683525",
+        "isbn-9791399190281"
       ]
     }
   ],

@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia reciente y en el poder y la política, que buscan una novela de 384 páginas con fondo histórico. No encaja con quien busque una historia ligera o centrada solo en el presente.",
+      "texto": "Lydia Cacho firma Un halcón bajo mi ventana (Narrativa), incluido en historia, narrativa contemporánea y poder y política. Lumen lo publica con 384 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, una opción manejable para leer sus 384 páginas en casa o fuera de ella. El formato encaja con una lectura continuada, sin otras versiones entre las que elegir.",
+      "texto": "384 páginas en tapa blanda suma Un halcón bajo mi ventana (Narrativa) en Lumen. Tapa blanda es el único formato citado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Demasiado lejos (Hispánica), de Eduardo Sacheri, lleva Hispánica entre paréntesis. Un halcón bajo mi ventana (Narrativa), de Lydia Cacho, lleva Narrativa y la imagen del halcón bajo mi ventana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420439792"
       ]
     }
   ],

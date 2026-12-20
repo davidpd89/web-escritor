@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a madres, padres y cuidadores interesados en prepararse para el primer año de vida del bebé. Su alcance temporal lo diferencia de los libros dedicados a la educación infantil en edades posteriores.",
+      "texto": "Heidi Murkoff actualiza Qué se puede esperar el primer año: Nueva edición completamente revisada y actualizada (Prácticos) para adultos que afrontan el primer año de un bebé. Editorial Planeta indica en el título que es una edición revisada y actualizada.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición revisada en tapa blanda contiene 704 páginas y permite mantener un ejemplar de consulta en casa. Por su extensión, admite tanto una lectura progresiva como consultas puntuales, con la posibilidad de señalar pasajes mediante marcadores.",
+      "texto": "704 páginas suma Qué se puede esperar el primer año: Nueva edición completamente revisada y actualizada (Prácticos) en tapa blanda de Editorial Planeta. También está en Kindle, la otra opción disponible.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adolescencia: Comprender los cambios físicos, emocionales, cerebrales y sociales en la etapa más intensa y transformadora de su vida (Prácticos), de Lucía Galán Bertrand, comparte la colección Prácticos, pero se ocupa de la adolescencia. Qué se puede esperar el primer año: Nueva edición completamente revisada y actualizada (Prácticos) se limita al primer año.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408324980"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8c84e13ecdeac6d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6f81d210283c5659",
+  "origen": "meta-web"
 }

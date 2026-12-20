@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poesía contemporánea de extensión breve: este poemario de 54 páginas escrito por Sergio Rodríguez Jiménez se ajusta a lectores habituales del género lírico. No está pensado para quien busque prosa narrativa extensa, ensayo argumentativo o libros informativos.",
+      "texto": "Paisaje con antídoto y espiral al fondo: 643 es una obra de poesía de Sergio Rodríguez Jiménez. Sus 54 páginas ofrecen una extensión breve dentro del género poético, mientras que el título sitúa el paisaje, el antídoto y la espiral como referencias expresivas de la obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con sus 54 páginas, la tapa blanda ofrece un ejemplar muy fino y fácil de transportar en un bolsillo o bolso para leer en ratos cortos. Al publicarse únicamente en ese formato, no cuenta con opción en tapa dura ni versión digital Kindle.",
+      "texto": "Las 54 páginas de Paisaje con antídoto y espiral al fondo: 643 corresponden a una edición en tapa blanda. Valparaíso Ediciones publica este libro de Sergio Rodríguez Jiménez en castellano, con una extensión concreta de 54 páginas para su contenido poético.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "autores",
+        "idioma",
+        "categorias",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Artesanía del alma: 602, de Elena Piles, permite comparar Paisaje con antídoto y espiral al fondo: 643 con otro título poético de numeración explícita. Ambos aparecen vinculados a la poesía, pero sus títulos anuncian imágenes distintas: la artesanía del alma en Elena Piles y el paisaje, el antídoto y la espiral en Sergio Rodríguez Jiménez. El título de este último incorpora el número 643.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388007798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0e38875ac8667a55",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

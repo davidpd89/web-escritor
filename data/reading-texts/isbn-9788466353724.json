@@ -4,38 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos que buscan un recetario de cocina firmado por Mikel López Iturriaga (El Comidista). Su contenido se orienta a la preparación de platos, por lo que no corresponde a una novela ni a una obra centrada exclusivamente en la historia de la gastronomía.",
+      "texto": "Mikel López Iturriaga (El Comidista) firma un recetario de 432 páginas en Penguin Bolsillo. Encaja en una cocina doméstica organizada por recetas, no en nutrición teórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Las recetas de El Comidista (Best Seller | Ficción) reúne contenido culinario de Mikel López Iturriaga (El Comidista) en un volumen de 432 páginas. Su función es servir como recetario para consultar preparaciones, elegir qué cocinar y volver a las indicaciones durante el trabajo en la cocina.",
+      "texto": "Las recetas de El Comidista ocupan 432 páginas como libro de bolsillo. Su uso es consultar preparaciones de Mikel López Iturriaga (El Comidista) dentro de un volumen único.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo ofrece esta edición en tapa blanda, con 432 páginas en castellano. El formato de bolsillo permite guardar el recetario en un espacio reducido y consultar sus preparaciones directamente en papel, sin utilizar una pantalla mientras se cocina.",
+      "texto": "Penguin Bolsillo lo presenta como libro de bolsillo de 432 páginas. Tapa blanda es el formato registrado para Las recetas de El Comidista.",
       "evidencias": [
         "editorial",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cocina pop de El Comidista (Best Seller | Ficción) comparte autor, Mikel López Iturriaga (El Comidista), y recetario. Las recetas de Blanca: Todo se cocina en el intestino (Best Seller | No Ficción) desplaza el eje al intestino.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466359368",
+        "isbn-9788466390835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "22dc2cabda82ae63",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

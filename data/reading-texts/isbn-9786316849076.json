@@ -1,10 +1,18 @@
 {
   "id": "isbn-9786316849076",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos curiosos por las runas, su origen y sus significados, y por el ocultismo como materia de estudio. No encaja con quien busque una novela o una guía devocional cristiana.",
+      "texto": "Ernst Tristan Kurtzahn y Animatarot firman un libro de ocultismo sobre iniciación en las runas. Quien quiere empezar por origen, significados y secretos tiene esos tres ejes en el título.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las 18 Runas de Edda y El Misterio Fuotan aparecen nombrados como contenidos concretos del libro de ocultismo. Iniciación, origen, significados y secretos ordenan el acercamiento de Ernst Tristan Kurtzahn y Animatarot a ese sistema. La clasificación editorial lo sitúa en religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +21,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 126 páginas permiten consultarlo como libro de iniciación y volver a los significados concretos. El tamaño breve facilita llevarlo encima y usarlo junto a otros materiales de estudio.",
+      "texto": "126 páginas en castellano, en tapa blanda de Animatarot, componen la edición fechada el 2026-04-22 de Ernst Tristan Kurtzahn y Animatarot. Las Runas, con Las 18 Runas de Edda y El Misterio Fuotan en el título, no consta en tapa dura, Kindle ni audiolibro. El ISBN 9786316849076 identifica ese volumen breve de ocultismo, clasificado en religión y espiritualidad.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "titulo",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Montañas sagradas: Secretos, misterios y leyendas (ENIGMAS Y CONSPIRACIONES), de Raúl Ferrero Martínez, también anuncia secretos y misterios. Este volumen los concentra en las 18 Runas de Edda y El Misterio Fuotan, no en montañas ni leyendas.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387667603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c20766b04d1c0a0",
+  "fuente_hash": "fd36f6bede42b523",
   "origen": "meta-web"
 }

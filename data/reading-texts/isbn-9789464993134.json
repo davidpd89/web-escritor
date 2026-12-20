@@ -4,35 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en comprender grandes ideas de las matemáticas, la física y la teoría cuántica. Por su amplitud temática y sus 480 páginas, encaja menos con quien necesita un manual breve centrado en una sola disciplina o en ejercicios prácticos.",
+      "texto": "Richard Brown reúne en El conocimiento esencial CIENCIA: Matemáticas, Física, Teoría cuántica.: LAS TEORIAS, IDEAS Y VISIONES MAS REVOLUCIONARIAS DE LA HISTORIA MODERNA un recorrido por teorías, ideas y visiones de la historia moderna. Publicado por Librero IBP en castellano con fecha 2026-09-25, responde a quienes buscan una síntesis de matemáticas, física y teoría cuántica.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Reúne cuestiones de matemáticas, física y teoría cuántica dentro de una perspectiva sobre las ideas científicas de la historia moderna. Richard Brown plantea así un recorrido por distintas áreas del conocimiento, en lugar de limitarse a un único campo de investigación.",
+      "texto": "Matemáticas, física y teoría cuántica articulan el recorrido de este título catalogado en Divulgación científica. La obra se centra en las teorías, ideas y visiones más revolucionarias de la historia moderna a lo largo de 480 páginas.",
       "evidencias": [
         "titulo",
-        "autores"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 480 páginas se presentan en tapa dura, una encuadernación adecuada para un volumen extenso de consulta y lectura en casa. La edición de Librero IBP está en castellano y reúne distintas materias científicas en un mismo libro físico.",
+      "texto": "Librero IBP edita este volumen de 480 páginas en tapa dura bajo el ISBN 9789464993134. En el catálogo figura únicamente con esa encuadernación, identificada como Tapa dura · Librero IBP.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "titulo"
+        "edicion",
+        "numero_paginas",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Física cuántica: Descubra los sorprendentes fundamentos de la materia y la energía. (CIENCIA), de Rebecca Mileham, acota el foco a materia y energía, mientras Richard Brown agrupa matemáticas, física y teoría cuántica en 480 páginas. Por su parte, La física cuántica en 5 minutos al día (Tales de Mileto), de Blandine Pluchet, fracciona el acercamiento en unidades breves frente al volumen extenso de Librero IBP.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388395123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5c61a13ae98bb663",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

@@ -1,28 +1,45 @@
 {
   "id": "isbn-9789929835085",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia de Hans Zimmermann se dirige a lectores interesados en obras históricas centradas en figuras concretas. Sus 370 páginas encajan con quienes disponen de tiempo para una lectura prolongada, más que con quienes buscan una introducción breve a la historia general.",
+      "texto": "Hans Zimmermann da nombre a La historia de Hans Zimmermann, de María Odette Canivell Arzú, clasificada como novela histórica. Quien busca ese género en castellano tiene aquí 370 páginas centradas, según el título, en la historia de ese personaje.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite conservar las 370 páginas de La historia de Hans Zimmermann en un ejemplar físico y añadir anotaciones durante la lectura. La edición Kindle resulta más cómoda para transportar una obra de esta extensión, leerla en dispositivos compatibles y ajustar el tamaño de letra.",
+      "texto": "Editorial la Pepita edita La historia de Hans Zimmermann en tapa blanda, con 370 páginas. Consta además en Kindle, sin tapa dura entre los formatos de esta novela de María Odette Canivell Arzú.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Retazos II: Y la culpa de todo... la tuvo el Marqués, de María Odette Canivell Arzú, comparte autora, pero se presenta con retazos y un Marqués en el título. Blanca de Davalillo, de Jesús María López-Davalillo, López de Torre, también nombra a una persona, Blanca de Davalillo, frente a Hans Zimmermann.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789929980143",
+        "isbn-9791388445316"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27342df30bfa75db",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8b3622c6b6aae535",
+  "origen": "meta-web"
 }

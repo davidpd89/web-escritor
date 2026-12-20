@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Raíz: 335 (ITES), de Sonia Cruz Pérez, pertenece al ámbito de la poesía y tiene una extensión de 92 páginas. Se orienta a lectores interesados en obras poéticas breves, más que en narraciones extensas con una trama continuada. Su clasificación editorial también menciona la novela juvenil, aunque el género poético es el que identifica la ficha.",
+      "texto": "Sonia Cruz Pérez publica Raíz como n.º 335 de ITES, con Olé Libros. El poemario se anuncia desde una sola palabra, Raíz, y suma 92 páginas. La editorial lo incluye en novela juvenil y poesía, con la poesía como forma señalada en el catálogo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Raíz: 335 (ITES) se publica en tapa blanda y reúne 92 páginas en castellano. La edición de Olé Libros permite llevar el volumen con facilidad y volver a sus páginas durante distintas sesiones de lectura. Su extensión es reducida frente a la de un libro de varios cientos de páginas, algo que conviene tener en cuenta al elegir una edición física.",
+      "texto": "Raíz: 335 (ITES), de Sonia Cruz Pérez, suma 92 páginas en castellano en tapa blanda de Olé Libros. No consta Kindle, tapa dura ni audiolibro entre los formatos disponibles para esta edición. El ISBN consta como 9791387951740, con fecha editorial del 16 de febrero de 2026.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con todo tu corazón: Una oda al amor: 334 (ITES), de Ana Fernández Marín, comparte la colección ITES y la numeración cercana. Raíz: 335 (ITES) se diferencia porque su título no anuncia una oda al amor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387951665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4609837fa2194660",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de las historias románticas navideñas y quieren intervenir en las decisiones de la protagonista. Resulta menos afín a quienes prefieren una narración lineal con un desenlace único o conflictos alejados de las relaciones sentimentales.",
+      "texto": "Clara vuelve a Zarzilla de las Alcahuetas por Navidad tras marcharse a la universidad y vivir en Madrid. Las decisiones del lector orientan su historia de amor, con cinco posibles finales ilustrados a color.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela romántica interactiva en la que las elecciones del lector condicionan el desenlace. Las dudas universitarias de Clara y sus vínculos afectivos introducen un conflicto de identidad personal que acompaña al sentimental. Incluye cinco finales alternativos con ilustraciones en color.",
+      "texto": "Fantasmas del romance pasado, presente y futuro aparecen en una estructura donde esta historia de amor la eliges tú. El beso con su mejor amigo y una cara familiar del pueblo plantean las elecciones de Clara.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 336 páginas y permite consultar físicamente los distintos desenlaces ilustrados durante las relecturas. Kindle facilita llevar la novela en un dispositivo electrónico y explorar sus posibilidades narrativas sin transportar el ejemplar impreso.",
+      "texto": "Fandom Books publica 336 páginas en tapa blanda y también Kindle, sin audiolibro. Los cinco posibles finales ilustrados a color se anuncian como parte del libro de Michelle Durán. Ese componente ilustrado es el dato a valorar entre el impreso de Romántica y la versión digital.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Romeos y Julietos (Romántica), también de Michelle Durán, comparte autora y colección Romántica. Todas las navidades posibles: Esta historia de amor la eliges tú (Romántica) se diferencia por sus decisiones y sus cinco finales ilustrados a color.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419831538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "247360ede81d2826",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

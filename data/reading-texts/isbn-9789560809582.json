@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción atraídos por un futuro lejano y un contacto anunciado en el título. Quien prefiera historias ambientadas en el presente encontrará otro planteamiento.",
+      "texto": "2.350, ¡El año del contacto!, de Carlos García Barbé, se sitúa en la ciencia ficción y presenta un acontecimiento de contacto ambientado en el año 2.350. Su planteamiento corresponde a una obra de ficción especulativa que utiliza una fecha futura como referencia central.",
       "evidencias": [
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "2.350, ¡El año del contacto!, de Carlos García Barbé, consta en tapa blanda en la edición de Film Noir Editorial. Sus 154 páginas dan para varias sesiones sin convertirse en un volumen pesado para llevar de viaje. Quien lea habitualmente en pantalla no tiene opción de Kindle entre los formatos disponibles.",
+      "texto": "2.350, ¡El año del contacto! cuenta con una edición en tapa blanda de 154 páginas. Film Noir Editorial publica esta obra de Carlos García Barbé en castellano. El volumen impreso reúne la propuesta de ciencia ficción identificada por el año 2.350 en su título.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Horizontes de Banda Ancha: un Thriller Tecnológico y 2.350, ¡El año del contacto! comparten el interés por escenarios vinculados a la tecnología y la ficción especulativa. Marcelo Palacios presenta expresamente un thriller tecnológico, mientras que Carlos García Barbé sitúa su propuesta de ciencia ficción en el año 2.350 y anuncia un acontecimiento de contacto. La diferencia está entre la intriga tecnológica y el escenario futurista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798231331055"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6029b6361b1e51ef",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

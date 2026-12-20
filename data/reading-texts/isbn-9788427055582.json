@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela negra con ambiente de oficina editorial y un misterio que nace de una muerte repentina. La protagonista llega ilusionada a un nuevo puesto y se topa con un suceso que rompe sus planes. Quien prefiera historias sin fallecimientos ni tensión se sentirá fuera de este registro.",
+      "texto": "Tessa Hale empieza sus prácticas en la editorial Blackpage cuando Jane Sterling se tira desde su despacho. Álvaro Jurado sitúa La becaria en la novela negra.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La becaria propone una lectura de misterio con arranque en el entorno laboral de una editorial. La historia gira en torno a Tessa Hale, becaria en Blackpage, y a la muerte de Jane Sterling tras tirarse desde su despacho en la editorial. La editorial la incluye en novela negra.",
+      "texto": "Blackpage es el escenario laboral donde Tessa Hale inicia sus prácticas y donde Jane Sterling se tira desde su despacho. La pregunta inicial plantea hasta dónde llegar por una buena historia. Ese contraste entre ambición editorial y muerte de Sterling define el tipo de lectura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda, en rústica con solapas de Ediciones Martínez Roca, reúne las 400 páginas en un volumen manejable para leer en casa, en transporte o prestar. Su condición de novela negra con un misterio en una editorial hace que la lectura en papel facilite volver atrás y repasar pistas. En Kindle, ese mismo texto cabe entero en el móvil y permite retomar la historia en ratos cortos sin cargar con el libro.",
+      "texto": "400 páginas en rústica con solapas forman la tapa blanda de La becaria en Ediciones Martínez Roca. También consta en Kindle, así que la elección es entre ese impreso y el formato Kindle. Su ISBN es 9788427055582 y la publicación editorial es del 21 de octubre de 2026.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
-        "categorias",
+        "edicion",
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un crimen dialéctico plantea un policial filosófico sobre los actos de elección humana, frente a la muerte de Jane Sterling que mueve La becaria. El enigmático míster Quin reúne doce relatos protagonizados por míster Quin, una estructura de relatos distinta.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423370931",
+        "isbn-9788408331520"
       ]
     }
   ],

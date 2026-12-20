@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los expatriados: 112 interesa a quien busca relatos y narrativa contemporánea en castellano publicados por Candaya, en un volumen breve de 160 páginas. No es la opción para quien prefiere novelas extensas o ensayo de no ficción.",
+      "texto": "Miguel Serrano Larraz reúne Los expatriados: 112 en Candaya, dentro de relatos. Quien busca relatos en torno a la condición de expatriado tiene aquí ese tema como título y eje. El número 112 forma parte del título tal como aparece en la edición.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "editorial",
-        "idioma",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible únicamente en tapa blanda de Candaya, sus 160 páginas conforman un ejemplar ligero para leer en papel o llevar en el bolso o la mochila. Quien prefiera lectura en pantalla o escucha en audio tendrá que optar por otro título, ya que no cuenta con esas versiones.",
+      "texto": "Candaya publica Los expatriados: 112, de Miguel Serrano Larraz, en tapa blanda, con 160 páginas. No consta Kindle ni audiolibro entre los formatos disponibles. Es una edición en castellano con fecha indicada de 2026-10-06.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida fuera de casa: 109, de Kike Parra Veïnat, se acerca por la idea de estar fuera de casa. Miguel Serrano Larraz la formula como Los expatriados: 112, con la expatriación en primer plano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418504921"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d9f93f5dee394acc",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

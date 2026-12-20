@@ -1,38 +1,56 @@
 {
   "id": "isbn-9781021297112",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se mueve entre derecho e historia y quiere leer a Higinio Antonio Lorente sobre Francisco Manuel Foderé. No encaja con quien busca normativa vigente o manual práctico, porque el contenido gira en torno a Las Leyes Ilustradas Por Las Ciencias Físicas y a defectos notables de la traducción.",
+      "texto": "Francisco Manuel Foderé y sus errores médico-legales son el centro para quien sigue la relación entre leyes y ciencias físicas. Higinio Antonio Lorente también señala defectos notables de la traducción.",
       "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Legare Street Press, el 2023-07-18 y el ISBN 9781021297112 identifican esta edición en castellano de Higinio Antonio Lorente. Su objeto es Francisco Manuel Foderé y Las Leyes Ilustradas Por Las Ciencias Físicas, con atención también a defectos notables de la traducción. Se clasifica en Derecho.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial",
         "autores",
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición es Tapa blanda de Legare Street Press, en castellano, con 112 páginas. Se presenta como recuperación de un texto de Higinio Antonio Lorente, incluida por la editorial en derecho e historia.",
+      "modulo": "que_formato_elegir",
+      "texto": "112 páginas en tapa blanda, ISBN 9781021297112, forman el ejemplar de Legare Street Press fechado el 2023-07-18 en castellano. Es el único formato disponible para Higinio Antonio Lorente y su crítica a Francisco Manuel Foderé por Las Leyes Ilustradas Por Las Ciencias Físicas. No hay Kindle, tapa dura ni audiolibro para decidir.",
       "evidencias": [
-        "formato_edicion",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. Con 112 páginas, resulta breve para lectura de una sentada y para anotaciones al margen.",
+      "modulo": "lecturas_afines",
+      "texto": "Tratado Del Contrato De Compra Y Venta se ocupa de un contrato concreto, mientras este volumen examina errores médico-legales de Francisco Manuel Foderé. Ambos se mueven en textos jurídicos antiguos, con objeto distinto.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021301284"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1fc30488bd3385b3",
+  "fuente_hash": "3eacbe9eb13937db",
   "origen": "meta-web"
 }

@@ -1,30 +1,43 @@
 {
   "id": "isbn-9789564077970",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia derecho penal y quiere un texto de 258 páginas sobre el derecho penal subjetivo firmado por Filippo Gramatica. No encaja con quien busca narrativa o un manual práctico de empresa sin contenido jurídico.",
+      "texto": "Principios Del Derecho Penal Subjetivo delimita el campo penal y su vertiente subjetiva. Filippo Gramatica lo dirige a quien estudia principios de derecho penal, no un código comentado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda en edición bunko de Ediciones Olejnik. Sus 258 páginas permiten subrayado y transporte diario sin abultar. El formato blando resulta práctico para consulta en biblioteca o despacho.",
+      "texto": "Filippo Gramatica aparece en Ediciones Olejnik con Principios Del Derecho Penal Subjetivo en tapa blanda (Bunko) de 258 páginas. La precisión Bunko forma parte de la edición registrada. No hay Kindle ni audiolibro entre los formatos disponibles, con fecha 2026-10-16.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho Penal Economico, Politica Criminal Y Dogmatica Penal desplaza el foco a lo económico y la política criminal. Vestigios De La Dogmatica Penal En La Jurisprudencia Alemana lo lleva a la jurisprudencia alemana, frente a los principios subjetivos de aquí.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564076782",
+        "isbn-9789564077987"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b1c2df77d84cc71",
+  "fuente_hash": "3df277ee692d47c5",
   "origen": "meta-web"
 }

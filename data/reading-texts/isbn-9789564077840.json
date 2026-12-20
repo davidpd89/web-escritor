@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o ejerce Derecho y quiere recorrer perfiles de Juristas Del Common Law, Del Derecho Europeo Continental Y Otros Creadores Del D de Fidel S. Rojas Vargas. No encaja con quien busca novela, divulgación ligera o un manual breve, porque son 730 páginas centradas en derecho e historia.",
+      "texto": "La trayectoria de los juristas del Common Law y del derecho europeo continental constituye el eje de Juristas Del Common Law, Del Derecho Europeo Continental Y Otros Creadores Del D, de Fidel S. Rojas Vargas. Su enfoque histórico y jurídico responde al interés por las personas vinculadas al desarrollo de estas tradiciones legales.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, en la edición de Ediciones Olejnik en tapa blanda (bunko). Con 730 páginas es un volumen de consulta que se subraya, anota y transporta mejor en blanda que en dura para el uso diario.",
+      "texto": "Las 730 páginas de Juristas Del Common Law, Del Derecho Europeo Continental Y Otros Creadores Del D se presentan en tapa blanda de tipo Bunko. Ediciones Olejnik publica esta edición en castellano, fechada el 26 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "edicion",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia del derecho de propiedad, de Paolo Grossi, comparte con Juristas Del Common Law, Del Derecho Europeo Continental Y Otros Creadores Del D el interés por la dimensión histórica del derecho. La diferencia está en el objeto de estudio: Paolo Grossi se centra en la propiedad, mientras que Fidel S. Rojas Vargas identifica a los juristas de distintas tradiciones jurídicas como protagonistas de su obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564076997"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6d514c4fb76468fc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

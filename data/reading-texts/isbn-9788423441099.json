@@ -1,30 +1,47 @@
 {
   "id": "isbn-9788423441099",
-  "familia": "narrativa",
+  "familia": "residual",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren bases de inversión y finanzas personales explicadas desde la economía, con tiempo para un texto de 688 páginas. No encaja con quien busca ficción, guía de viaje o lectura breve, porque es un volumen de economía y empresa.",
+      "texto": "El inversor inteligente, de Benjamin Graham, pertenece al ámbito de la economía y se centra en la figura del inversor. Su título relaciona la actividad inversora con la inteligencia aplicada a las decisiones económicas. Deusto publica esta obra dentro de su catálogo de economía y empresa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, con 688 páginas en la edición de Deusto. Ese formato aguanta mejor el uso intensivo, el subrayado y la consulta repetida, y resulta más estable para tenerlo abierto sobre mesa de trabajo.",
+      "texto": "El inversor inteligente reúne 688 páginas en tapa dura. Deusto publica esta edición de Benjamin Graham en castellano, con fecha editorial de 2026-09-30. El volumen está identificado mediante el ISBN 9788423441099.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El inversor no tan inteligente: Dos pasos por detrás de Wall Street comparte con El inversor inteligente el interés por la figura del inversor. Fernando Rodríguez González introduce en su título la relación con Wall Street y una posición de desventaja, mientras que Benjamin Graham centra el suyo en la inteligencia inversora. Rompe las reglas: Cómo seleccionar las mejores acciones del futuro y crear riqueza duradera concreta su enfoque en la selección de acciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409960811",
+        "isbn-9788423440825"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57bbb56a24a382b5",
-  "origen": "meta-web"
+  "fuente_hash": "6f4c4623880b1370",
+  "origen": "copilot-web"
 }

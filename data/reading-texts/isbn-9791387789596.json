@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sobre las Humanidades (Los secretos de Diotima) de Pier Paolo Vergerio y Leonardo Bruni encaja con quien busca filosofía y ensayo sobre las humanidades en formato breve. No encaja con quien quiere narrativa o guía práctica, porque se mueve en filosofía y ensayo.",
+      "texto": "Las humanidades son el asunto central de Sobre las Humanidades (Los secretos de Diotima), de Pier Paolo Vergerio y Leonardo Bruni. La obra pertenece al ámbito de la filosofía y el ensayo, con un planteamiento centrado en esa materia. Su inclusión en Los secretos de Diotima la vincula con una colección de textos de reflexión filosófica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda de Guillermo Escolar Editor y tiene 96 páginas, por lo que se lleva en la mochila y se lee en dos ratos. Al ser una edición corta, no hay versión en audiolibro ni tapa dura que complique la elección.",
+      "texto": "Sobre las Humanidades (Los secretos de Diotima) tiene 96 páginas en tapa blanda. Guillermo Escolar Editor publica esta edición de Pier Paolo Vergerio y Leonardo Bruni en castellano, identificada con el ISBN 9791387789596. El volumen pertenece a la colección Los secretos de Diotima.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de tener razón (Los secretos de Diotima), de Arthur Schopenhauer, comparte con Sobre las Humanidades (Los secretos de Diotima) su pertenencia a la misma colección y su orientación filosófica. El primero centra su asunto en el razonamiento y la defensa de una posición; el segundo, firmado por Pier Paolo Vergerio y Leonardo Bruni, toma las humanidades como objeto de reflexión.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419782120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "833cdf38f5f2fa85",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

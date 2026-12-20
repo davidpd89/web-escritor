@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic de aventuras y humor en historias cortas, de BLUTCH. Son 128 páginas para leer por piezas. No encaja con quien prefiera una novela gráfica larga con una sola trama.",
+      "texto": "BLUTCH firma Casacas azules: Historias cortas, cómic de aventuras y humor en 128 páginas. Quien quiere historias cortas de Casacas azules en Fuera Borda, en lugar de un arco único, tiene esa estructura en el título.",
       "evidencias": [
-        "categorias",
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Casacas azules: Historias cortas, de BLUTCH, está en tapa dura de Fuera Borda. Sus 128 páginas quedan protegidas por la cubierta rígida si el tomo se abre muchas veces por historias sueltas o se regala. Para guardarlo en vertical con otros cómics, ese acabado aguanta mejor los roces que una cubierta flexible.",
+      "texto": "128 páginas en tapa dura recogen las historias cortas de Casacas azules firmadas por BLUTCH para Fuera Borda. No consta Kindle ni otro formato, así que el cómic se consulta en ese volumen rígido en castellano, publicado el 2024-02-22 con código 9788410031319.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casacas azules 2011 - 2013, de Raoul Cauvin, Willy Lambil, comparte serie con Casacas azules: Historias cortas. Este volumen se diferencia por firmarlo BLUTCH y por anunciar historias cortas en 128 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788419740694"
       ]
     }
   ],

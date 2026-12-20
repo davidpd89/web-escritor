@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Detrás de mi cristal encaja con quien busca narrativa contemporánea breve de Ane Harri y prefiere textos de 56 páginas para una lectura de una sentada. Se aleja de quien quiere novela extensa o ensayo con aparato crítico.",
+      "texto": "Con 56 páginas, Detrás de mi cristal ofrece a Ane Harri un espacio breve dentro de narrativa contemporánea. Encaja con quien busca una lectura corta en castellano editada por Talón de Aquiles.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Detrás de mi cristal suma 56 páginas en edición de Talón de Aquiles, ligera para llevar y regalar. Su brevedad hace que el papel resulte más directo que la lectura fragmentada en pantalla.",
+      "texto": "Talón de Aquiles publica Detrás de mi cristal en tapa blanda con 56 páginas y texto en castellano, bajo el ISBN 9791388536816 y fecha del 2026-11-01. Su paginación reducida lo deja en una sola sesión impresa, ya que no constan variantes en tapa dura, audio ni lectura digital. La ficha lo vincula a narrativa contemporánea como única encuadernación disponible.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El silencio detrás del ghosting, de Rosa María Cuellar Gutierrez y Guillermo Cruz González comparte la cercanía con los silencios y las distancias cotidianas, aunque toma como eje un fenómeno relacional concreto. Antes de saber volver (Una habitación propia), de Isabel María Barredo Clavijo se integra en la colección Una habitación propia, mientras esta entrega figura fuera de esa serie.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388519260",
+        "isbn-9791388349867"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "019c5f4a94aea75f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

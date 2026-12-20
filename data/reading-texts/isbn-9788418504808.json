@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio y thriller que prefieren una extensión breve, de 128 páginas. Quien busque una novela larga o un género sin tensión encontrará en El órgano: 102, de Diego Sánchez Aguilar, otra medida.",
+      "texto": "Diego Sánchez Aguilar firma El órgano: 102 dentro del misterio y la narrativa contemporánea que indica Candaya. Sus 128 páginas plantean una lectura breve para quien busca ese cruce sin una novela extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El órgano: 102, de Diego Sánchez Aguilar, viene en tapa blanda con Candaya y solo suma 128 páginas, así que el ejemplar es ligero para llevarlo a diario y terminarlo en pocas sesiones. Esa brevedad hace menos necesaria la pantalla, porque el papel apenas ocupa y se retoma de un vistazo. Como no consta Kindle entre los formatos disponibles, la edición de 2025-03-27 se lee en físico.",
+      "texto": "Candaya registra El órgano: 102, de Diego Sánchez Aguilar, con ISBN 9788418504808 y una sola presentación: tapa blanda. Esa edición en castellano, del 2025-03-27, suma 128 páginas y se mueve entre Terror y Misterio y thriller. No hay Kindle ni audiolibro entre los formatos disponibles. Quien lo busque en digital no encuentra esa vía en esta ficha.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
+        "isbn13",
         "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
         "numero_paginas",
-        "fecha_publicacion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cierra Los Ojos, de MAko Diego Escalzo, comparte el terreno del misterio con El órgano: 102. Frente a ese título, el de Diego Sánchez Aguilar se identifica con el número 102 y se resuelve en 128 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9780557092789"
       ]
     }
   ],

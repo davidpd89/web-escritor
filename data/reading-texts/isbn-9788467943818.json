@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil y juvenil que lee cómic de humor en tomos cortos. El título lo identifica como el n.º 1 y tiene 72 páginas, así que no encaja con quien busca una historia larga y cerrada.",
+      "texto": "Cuphead 1. Lánces cómicos y Desatinos pertenece al ámbito del cómic infantil y juvenil, con el humor como uno de sus componentes. El título lo identifica como el n.º 1 y Zack Keller y Shawn Dickinson firman esta entrega de 72 páginas.",
       "evidencias": [
-        "categorias",
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, ligera para llevar en la mochila y para que el público infantil y juvenil lo maneje sin ayuda. Con 72 páginas se lee como tomo breve en papel y se guarda junto a otros cómics de la serie. No hay tapa dura ni opción digital indicadas para conservarlo como álbum.",
+      "texto": "Cuphead 1. Lánces cómicos y Desatinos se publicó en tapa blanda, con 72 páginas. Norma Editorial lanzó esta edición en castellano el 11 de diciembre de 2020, identificada mediante el ISBN 9788467943818.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición) comparte con Cuphead 1. Lánces cómicos y Desatinos su orientación hacia el cómic de humor. La diferencia está en sus protagonistas y en la numeración de los títulos: Ana y Froga aparece como tomo 3, mientras que Cuphead se identifica como el n.º 1.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388154355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6906fd2af9d96a89",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

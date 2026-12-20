@@ -4,31 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca desarrollo personal en lectura breve y práctica, como plantea RECALIBRANDO: Tu llave maestra para una Buena Vida (Trilogía EBV) de Valeria Laborde. No encaja con quien espere ficción o un manual académico, porque la obra está en autoayuda y consta de 248 páginas.",
+      "texto": "Quienes buscan una obra breve de desarrollo personal vinculada a la Trilogía EBV encuentran en RECALIBRANDO: Tu llave maestra para una Buena Vida (Trilogía EBV) una propuesta firmada por Valeria Laborde. Publicada el 2026-11-11 en castellano, reúne 248 páginas centradas en el enfoque que la editorial sitúa en la autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "RECALIBRANDO: Tu llave maestra para una Buena Vida (Trilogía EBV) de Valeria Laborde consta solo en tapa blanda, con 248 páginas en castellano editadas por Valeria Laborde. Ese acabado facilita subrayar ejercicios, prestar el volumen y envolverlo para regalo, sin depender de cargador ni de aplicación. Al ser la edición en tapa blanda del 2026-11-11, se maneja bien para lectura diaria y anotaciones al margen.",
+      "texto": "Tapa blanda es el único formato registrado para RECALIBRANDO: Tu llave maestra para una Buena Vida (Trilogía EBV), con 248 páginas en castellano. La edición de Valeria Laborde figura bajo el ISBN 9788409936625 y la fecha de publicación 2026-11-11, sin alternativa digital ni en tapa dura en el catálogo. Al tratarse de un volumen de 248 páginas editado por Valeria Laborde, la decisión se limita a esa tirada impresa dentro de la Trilogía EBV.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
         "editorial",
+        "edicion",
         "fecha_publicacion",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cruce con Autoestima en la mujer ecuatoguineana. La mujer es la llave maestra II, de María Jimena Adugu Akieme Maye: Autoestima en la mujer ecuatoguineana. comparte la idea de llave en el título, pero se centra en un enfoque identitario concreto. Frente a La llave de la buena vida: Saber ganar sin perderse a uno mismo y saber perder ganándose a uno mismo (Imago Mundi), de Joan Garriga: La llave de la buena vida: Saber ganar sin perderse a uno mismo y saber perder ganándose a uno mismo (Imago Mundi), de Joan Garriga., este volumen lleva la firma de Valeria Laborde y 248 páginas.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388385346",
+        "isbn-9788423370221"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "19d94f6fc56500ab",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791399066289",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca formación sobre el audio del futuro en los medios de servicio público, en 174 páginas. No encaja con quien busque ficción o un manual de diseño, porque el tema es la comunicación sonora.",
+      "texto": "Biblioteca de Ciencias de la Comunicación acoge El audio del futuro en los medios de servicio público: 218, firmado por Tania Fernandez Lombao, Miguel Tuñez Lopez y Madalena Oliveira. El tema es el audio en medios de servicio público, tratado en 174 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El audio del futuro en los medios de servicio público: 218 (Biblioteca de Ciencias de la Comunicación), de Tania Fernandez Lombao, Miguel Tuñez Lopez y Madalena Oliveira, consta solo en tapa blanda, en la edición de Editorial Fragua de 174 páginas. Como texto de formación, el papel facilita subrayar, poner notas para un trabajo y comparar apartados con otros materiales impresos. No consta Kindle ni audiolibro, pese a que el tema sea el audio.",
+      "texto": "Biblioteca de Ciencias de la Comunicación numera este volumen como 218 dentro de su serie, y Editorial Fragua lo saca en tapa blanda. Son 174 páginas en castellano de Tania Fernandez Lombao, Miguel Tuñez Lopez y Madalena Oliveira, sin Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cine Por Dentro: Tras La Pantalla. Los Oficios Del Cine Español: Producción cinematográfica. Metodología de trabajo del cineasta. Inteligencia artificial y cine español.: 248 mira al cine español, mientras que El audio del futuro en los medios de servicio público: 218 se centra en el audio. Ambos se mueven en el terreno de los medios, con objetos distintos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399213676"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "292ffd74600ebfeb",
+  "fuente_hash": "e7efa923297814df",
   "origen": "meta-web"
 }

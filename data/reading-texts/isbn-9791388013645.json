@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere entender cómo la personalidad influye en la vida cotidiana y busca un enfoque de psicología accesible de Emma Barthe. No encaja con quien busca recetario o novela, porque Todo se cuece en tu personalidad se encuadra en Desarrollo personal y Psicología y alcanza 344 páginas.",
+      "texto": "El estudio de la personalidad que propone Emma Barthe se dirige a lectores interesados en el vínculo entre carácter, psicología y desarrollo personal. Cuenta con 344 páginas editadas por Tu Voz en Mi Pluma y publicada el 20 de noviembre de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 344 páginas de Tu Voz en Mi Pluma se prestan a subrayar y releer capítulos. En Kindle, ese mismo contenido de 344 páginas viaja en el móvil y permite buscar conceptos sobre personalidad sin cargar el volumen físico.",
+      "texto": "Tu Voz en Mi Pluma ofrece esta obra en Tapa blanda y Kindle, con 344 páginas en la edición impresa en castellano. Quien busque el ISBN 9791388013645 encontrará la referencia vinculada a la edición de tapa blanda fechada el 20 de noviembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Abrir en caso de...: Tu guía para las vueltas y giros inesperados de la vida (Autoconocimiento), de Julie Smith, centrada en afrontar cambios bruscos, aquí el punto de partida es la configuración de la personalidad. Respecto a Dependencia sana: Cómo vincularte y conectar profundamente sin perderte en el otro (Autoconocimiento), de Nedra Glover Tawwab, el contraste está en que aquel se enfoca en los vínculos de pareja y este en el rasgo propio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411192873",
+        "isbn-9788411193597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fe4ec559bee9abcb",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

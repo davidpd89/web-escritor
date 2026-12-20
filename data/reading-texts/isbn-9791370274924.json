@@ -1,38 +1,42 @@
 {
   "id": "isbn-9791370274924",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes de formación profesional y trabajadores interesados en conocer los distintos tipos de instalaciones acuáticas. Su enfoque técnico se aleja de los libros recreativos sobre natación y actividades deportivas.",
+      "texto": "Tipos de instalaciones acuáticas abre, con el código SEA_A_1701_01, el itinerario SEA_C_006_4B de Manuela Pomares Morgado. Quien empiece esa formación encuentra aquí la clasificación inicial en 96 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar con sus 96 páginas en papel, subrayar conceptos y añadir anotaciones durante el estudio. La edición Kindle facilita la consulta del contenido desde dispositivos electrónicos sin transportar el ejemplar físico.",
+      "texto": "96 páginas en tapa blanda de IC Editorial y versión en Kindle son las opciones registradas. No figura audiolibro para SEA_A_1701_01.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y ámbito profesional con SEA_A_1701_02. Técnicas de limpieza y tratamientos de desinfección y control en piscinas o instalaciones acuáticas. SEA_C_006_4B, que aborda el mantenimiento y la higiene frente a la clasificación de instalaciones del presente manual.",
+      "texto": "SEA_A_1701_02. Técnicas de limpieza y tratamientos de desinfección y control en piscinas o instalaciones acuáticas. SEA_C_006_4B continúa con limpieza y desinfección tras los tipos de instalaciones. 1782. Prevención de riesgos laborales. Administración y gestión, de Vicente García Segura y Roberto Pérez Huguet, cambia a prevención laboral.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370274764"
+        "isbn-9791370274764",
+        "isbn-9791370272142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56f01e92decd5a3f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "22fa753468174473",
+  "origen": "meta-web"
 }

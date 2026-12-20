@@ -1,27 +1,46 @@
 {
   "id": "isbn-9791399200751",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tesis: Guión cinematográfico de la película, de Alejandro Amenábar y Mateo Gil, encaja con quien quiere leer el texto de la película tal como se escribió para rodarla. No encaja con quien busque una novela ni con quien espere una sinopsis argumental, porque el libro es el guion.",
+      "texto": "Tesis se lee aquí como guión cinematográfico de la película, firmado por Alejandro Amenábar y Mateo Gil. Ediciones Ocho y Medio lo clasifica en arte y diseño con 126 páginas, para quien quiere el texto del guión y no una novelización.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Ediciones Ocho y Medio. Con 126 páginas, es un volumen breve para leer de una sentada, consultar escenas concretas y llevar encima sin peso.",
+      "texto": "Ediciones Ocho y Medio lo fecha el 2026-10-31 y solo lo publica en tapa blanda en castellano. Son 126 páginas del guión de Alejandro Amenábar y Mateo Gil, sin Kindle ni audiolibro entre las opciones.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casa en Flames: Guión cinematográfico: 80 (Espiral / Setenta Teclas), de Eduard Sola, también es guión cinematográfico, pero de Casa en Flames y con el 80 de Espiral / Setenta Teclas. Molt Lluny: Guion cinematográfico: 24 (Espiral / Setenta Teclas), de Gerard Oms, comparte colección, frente a Tesis: Guión cinematográfico de la película, de Alejandro Amenábar y Mateo Gil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399200768",
+        "isbn-9791399314434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a573ef534f72d50a",
+  "fuente_hash": "4fda271f559b070b",
   "origen": "meta-web"
 }

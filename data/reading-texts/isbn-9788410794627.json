@@ -1,27 +1,47 @@
 {
   "id": "isbn-9788410794627",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales de la educación social, docentes e investigadores interesados en la digitalización y la intervención comunitaria. Su enfoque académico y metodológico se aleja de los manuales de iniciación al manejo de herramientas digitales.",
+      "texto": "Docentes, investigadores y profesionales del ámbito socioeducativo hallarán en este volumen de Encarnación Pedrero-García y Juan Agustín Morón-Marchena un marco de reflexión sobre pedagogía social. El texto analiza la inteligencia artificial en las aulas, los sesgos algorítmicos y prácticas como el aprendizaje-servicio o la fotovoz. Lo publica Editorial Octaedro en castellano, con fecha editorial 2026-11-01.",
       "evidencias": [
+        "autores",
+        "titulo",
         "sinopsis_editorial",
-        "categorias"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 152 páginas de contenido especializado. Su extensión permite transportarla a sesiones de formación y consultarla durante la preparación de intervenciones socioeducativas.",
+      "texto": "Tapa blanda es la edición registrada para Educación Social: tecnología, ciudadanía y sostenibilidad para la transformación social (Horizontes Universidad). Cuenta con 152 páginas en castellano bajo el sello de Editorial Octaedro, S.l.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Educación en transformación comparte el foco en los cambios educativos contemporáneos, mientras que Educación Social: tecnología, ciudadanía y sostenibilidad para la transformación social (Horizontes Universidad) vertebra su debate en torno a la pedagogía social y la soberanía patrimonial de las mujeres rurales. La educación ante el superávit de tecnología y el déficit de naturaleza en la infancia (Horizontes Universidad) atiende sobre todo al entorno infantil, a diferencia del marco profesional y comunitario de Encarnación Pedrero-García y Juan Agustín Morón-Marchena.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388377266",
+        "isbn-9788410792258"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23f7b66e45e76b2c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "07104c960e110a1a",
+  "origen": "gemini-web"
 }

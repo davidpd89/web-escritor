@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Desarrollo personal y Psicología sobre la memoria y prefiere una lectura breve de 162 páginas. No encaja con quien quiere novela o manual clínico extenso, porque El código de la memoria de Jakob Viñas se edita como ensayo breve en psicología.",
+      "texto": "Jakob Viñas pone la memoria en el título de El código de la memoria, situado en desarrollo personal y psicología. Son 162 páginas, una extensión contenida para un tema acotado como la memoria.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,11 +14,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 162 páginas pesan poco y se subrayan con facilidad; lo publica Aula Magna Proyecto Clave Mcgraw Hill. Al estar solo en ese formato, es el que sirve para llevarlo a clase o para consulta rápida sin versión digital.",
+      "texto": "Aula Magna Proyecto Clave Mcgraw Hill edita El código de la memoria en tapa blanda, con 162 páginas en castellano. Jakob Viñas no figura en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lidera tu mente: Descubre los cinco pasos clave para transformar tu cerebro (Autoayuda y superación) comparte el trabajo sobre la mente con El código de la memoria. El de Jakob Viñas acota el asunto a la memoria, frente a los cinco pasos para transformar el cerebro del otro título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408319429"
       ]
     }
   ],

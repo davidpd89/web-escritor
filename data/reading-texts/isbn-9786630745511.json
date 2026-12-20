@@ -1,11 +1,12 @@
 {
   "id": "isbn-9786630745511",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la política hídrica y en el paso de la Ley vigente a una reforma. Sus 632 páginas lo alejan de quien busca una lectura breve o una novela.",
+      "texto": "Magin Idelfonso Torreblanca Ramírez examina la política hídrica y la reforma legal en El agua que Puebla necesita: Hacia una nueva política hídrica: de la Ley vigente a la reforma y la seguridad hídrica. Sus 632 páginas se orientan a quienes buscan un estudio extenso sobre regulación y gestión del agua.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
         "categorias"
@@ -13,28 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Editorial Académica Española, pensada para trabajar sobre el papel un texto de 632 páginas sobre la Ley vigente, la reforma y la seguridad hídrica. Al ser un volumen extenso, conviene para consultar por apartados, subrayar y dejar marcadores, más que para llevarlo a diario en un bolso pequeño.",
+      "texto": "Con 632 páginas encuadernadas en tapa blanda, El agua que Puebla necesita: Hacia una nueva política hídrica: de la Ley vigente a la reforma y la seguridad hídrica no ofrece variantes en tapa dura ni Kindle. Editorial Académica Española registra esta tirada en castellano con fecha 2026-12-07.",
       "evidencias": [
+        "numero_paginas",
+        "formato_edicion",
         "titulo",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Manual La Democracia Digital del siglo XXI, de Lefebvre, también centrado en una materia pública concreta. La diferencia está en el objeto: aquí el eje es el agua y la seguridad hídrica, no la democracia digital.",
+      "texto": "Con Manual La Democracia Digital del siglo XXI, de Lefebvre, coincide en el enfoque normativo y de organización institucional. Respecto a La Constitución española en el primer tercio del siglo XXI (Estudios), de Sonia Rodriguez-Campos Gonzalez, el marco territorial y jurídico cambia por completo.",
       "evidencias": [
-        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387925239"
+        "isbn-9791387925239",
+        "isbn-9788410850101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ad836118f8e1432",
-  "origen": "meta-web"
+  "fuente_hash": "1ededd7be0aa443a",
+  "origen": "gemini-web"
 }

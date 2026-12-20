@@ -4,32 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue biografías de deportistas y relatos de superación personal contados en primera persona. No encaja con quien busca una guía técnica de motociclismo o entrenamiento.",
+      "texto": "Carlos Tatay cuenta su historia bajo la frase nunca leerás que me rendí. Ediciones B lo sitúa entre biografías y memorias, con 240 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la historia personal de Carlos Tatay y su idea de motor interior, con el lema No sé cómo terminará mi historia, pero en sus páginas nunca leerás que me rendí. Lo hace como memoria de no ficción publicada por Ediciones B.",
+      "texto": "Mi motor interior plantea una historia cuyo final Carlos Tatay declara no conocer. El subtítulo insiste en no rendirse en sus páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda de Ediciones B, con 240 páginas, firmado por Carlos Tatay como Mi motor interior. Ese volumen en castellano cabe en mochila y permite subrayar la historia personal y el lema de no rendirse durante la lectura continuada.",
+      "texto": "240 páginas en tapa blanda componen Mi motor interior en Ediciones B, única presentación listada. El ISBN 9788466685115 identifica la edición en castellano de Carlos Tatay. Su fecha editorial es 2026-09-03.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "autores",
+        "formatos_disponibles",
         "titulo",
-        "idioma"
+        "editorial",
+        "isbn13",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La reina: La vida golpea. Tú decides cómo termina el combate (No ficción), de Federico Cardelús, Miriam Gutiérrez, usa el combate como imagen central y lleva dos firmas. Mi motor interior cambia el ring por un motor y se firma en solitario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387629441"
       ]
     }
   ],

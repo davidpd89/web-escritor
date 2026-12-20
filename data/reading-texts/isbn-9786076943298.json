@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crónicas de los Reinos Olvidados encaja con lectores de fantasía y aventuras que prefieren obras de extensión reducida. Sus 106 páginas se ajustan menos a quienes buscan una lectura prolongada o prefieren historias de carácter realista.",
+      "texto": "Varios autores firman Crónicas de los Reinos Olvidados, clasificado en fantasía y aventuras y atribuido también a Letraria Editorial. La autoría compartida y los reinos olvidados del título definen su planteamiento, sin un protagonista nombrado. Letraria Editorial lo publica en castellano el 2026-10-22.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite transportar el libro con facilidad gracias a su extensión de 106 páginas. Es un formato manejable para alternar la lectura en casa con los desplazamientos cotidianos.",
+      "texto": "Crónicas de los Reinos Olvidados, de Letraria Editorial y Varios autores, se publica en Letraria Editorial solo en tapa blanda. Son 106 páginas en castellano, en fantasía y aventuras, con fecha 2026-10-22. No constan Kindle ni audiolibro para estas crónicas de autoría compartida.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Regreso a la Grecia de los mitos (Aventuras con enigmas), de Varios autores, sitúa la aventura en la Grecia de los mitos. Crónicas de los Reinos Olvidados se sitúa en unos reinos olvidados y se presenta como crónicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781836069522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "80e01f6e03e62f65",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

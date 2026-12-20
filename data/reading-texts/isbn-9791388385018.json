@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta su lectura a quienes buscan poesía en castellano de la mano de Miguel Angel Cervantes Almodóvar. No encaja tanto con lectores que priorizan tramas extensas, narrativa de acción o guías prácticas paso a paso.",
+      "texto": "Quienes lean poesía breve en castellano hallan en La Luz de la Nada es Presencia una obra de 182 páginas firmada por Miguel Angel Cervantes Almodóvar. Su título apunta a un registro lírico contemplativo editado por Mandala Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 182 páginas facilita una lectura pausada y fragmentada, cómoda para alternar poemas en casa o en desplazamientos. Como solo figura este formato disponible, se ajusta a quien prefiere el ejemplar impreso frente a la lectura en pantalla.",
+      "texto": "Tapa blanda es el único formato recogido para La Luz de la Nada es Presencia, con 182 páginas y sello de Mandala Ediciones. Esta edición corresponde al castellano y lleva el ISBN 9791388385018.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un día cualquiera..., de María José Domínguez Díaz comparte editorial con La Luz de la Nada es Presencia, ambas bajo Mandala Ediciones. Presentan distinta extensión y autoría, con 182 páginas en la obra de Miguel Angel Cervantes Almodóvar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388385421"
       ]
     }
   ],

@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El instante antes del impacto (Narrativa), de Glòria de Castro, encaja con quien busca narrativa contemporánea en una novela de 240 páginas, leíble en varias sesiones sin un compromiso largo. No encaja con quien busca fantasía, terror o ciencia ficción, ni con quien prefiere relatos sueltos para entrar y salir. Tampoco es la opción si buscas una obra extensa para semanas de lectura.",
+      "texto": "Glòria de Castro firma El instante antes del impacto (Narrativa), una novela contemporánea para lectores adultos. Su título concentra la atención en el instante previo a un impacto, antes que en una saga o un caso policial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, y sus 240 páginas hacen que sea un volumen ligero para llevar a diario, prestar o leer en transporte. No hay alternativa en pantalla en esta ficha, así que la lectura es en papel. Para regalo funciona si buscas algo manejable; si quieres una edición rígida para conservar, no es este formato.",
+      "texto": "240 páginas en tapa blanda componen la edición de Lumen de El instante antes del impacto (Narrativa). Glòria de Castro aparece en castellano con fecha de 2022-02-03 e ISBN 9788426410986. Kindle y audiolibro no figuran entre las opciones de esa edición.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mañana (Narrativa), de Olalla Castro, comparte apellido con Glòria de Castro y la etiqueta Narrativa, pero su título apunta a Mañana frente a El instante antes del impacto. Ama de casa (Narrativa), de Maria Roig, también se presenta desde un título breve y doméstico, distinto del impacto anunciado aquí.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426432377",
+        "isbn-9788426424785"
       ]
     }
   ],

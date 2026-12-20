@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía atraídos por la voz de Charles Bukowski en Si les dejas, te matarán: 1312. No es la opción indicada para quien busca narrativa de aventuras, manuales o lecturas infantiles.",
+      "texto": "Charles Bukowski es el autor de Si les dejas, te matarán: 1312, un libro de poesía de 272 páginas. Su extensión supera la de muchos poemarios breves y la cifra 1312 forma parte del título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 272 páginas llegan en tapa blanda, un formato ligero para leer por poemas sueltos o llevar encima. Carece de edición Kindle o audiolibro, de modo que la experiencia se limita al papel.",
+      "texto": "272 páginas en tapa blanda reúnen Si les dejas, te matarán: 1312, de Charles Bukowski, en Visor Libros. Es una edición de poesía del 2026-06-03, sin Kindle ni audiolibro. Su extensión es considerable para un libro de poesía en un solo volumen.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canto nuevo: 1315, de Gabriele D'Annunzio, lleva una cifra cercana, 1315, junto al título. Si les dejas, te matarán: 1312, de Charles Bukowski, formula su título como una advertencia completa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387745455"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7e9e9bd3b34e49db",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

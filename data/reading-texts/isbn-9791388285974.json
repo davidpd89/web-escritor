@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una historia de romance breve ambientada entre Madrid en 1975 y el Londres de finales de los setenta. No encaja con quien espera una novela larga o una trama centrada solo en el presente.",
+      "texto": "Amador queda huérfano en Madrid en 1975, pasa por un convento, marcha a Londres y regresa en los ochenta. Quien busca romance breve con Lucía en el videoclub Bogart encuentra ese recorrido en 88 páginas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un amor de videoclub propone una lectura de narrativa romántica con protagonista huérfano acogido en un convento y reencuentro en un videoclub en los ochenta. La editorial lo incluye en narrativa contemporánea, novela juvenil, romance y su acción arranca con Amador y Lucía tras el mostrador.",
+      "texto": "Miguel Belascoain ordena Un amor de videoclub: 77 (Cum Sideris Narrativa) desde 1975 hasta el videoclub Bogart. Lucía regaña a un chico por no rebobinar Los cazafantasmas cuando Amador entra.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un amor de videoclub: 77 (Cum Sideris Narrativa) de Miguel Belascoain está en tapa blanda en Olé Libros y consta de 88 páginas. Al ser tapa blanda y corta, se lee de una sentada y se presta o regala sin abultar, y conserva el encanto del videoclub Bogart.",
+      "texto": "Cum Sideris Narrativa acoge como número 77 esta novela breve de Miguel Belascoain en Olé Libros. Un amor de videoclub: 77 (Cum Sideris Narrativa) tiene 88 páginas en tapa blanda, en castellano, desde el 2026-11-12, sin Kindle ni audiolibro. Amador, Lucía y el videoclub Bogart solo se leen en ese impreso.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando fuimos todo parte de Emma y Gael como un para siempre puesto en duda. Un amor de videoclub: 77 (Cum Sideris Narrativa) se diferencia por Madrid, Londres y el mostrador del videoclub Bogart en los ochenta.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387598440"
       ]
     }
   ],

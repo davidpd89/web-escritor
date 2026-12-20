@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La granja (Best Seller | Ficción), de John Grisham, encaja con quien busca una novela contemporánea extensa en castellano. Sus 448 páginas desarrollan la historia con amplitud. Quien prefiera libros breves o poesía no encontrará aquí esa extensión.",
+      "texto": "John Grisham y la colección Best Seller | Ficción identifican La granja (Best Seller | Ficción) para quien sigue su narrativa. Penguin Bolsillo lo presenta en libro de bolsillo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La granja se lleva con facilidad pese a sus 448 páginas y resulta adecuada para la lectura diaria. En Kindle se lleva entero en el móvil y evita cargar con el volumen en desplazamientos. La elección depende de si se prefiere el papel o la lectura en pantalla.",
+      "texto": "448 páginas en libro de bolsillo o versión Kindle ofrece Penguin Bolsillo para La granja (Best Seller | Ficción). La edición citada se fecha el 2021-04-21 y está en castellano. Tapa dura y audiolibro no figuran.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sueño de Sooley (Best Seller | Ficción) comparte autor, John Grisham, y colección Best Seller | Ficción. La granja (Best Seller | Ficción) se distingue aquí por su edición Penguin Bolsillo de 448 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788466368056"
       ]
     }
   ],

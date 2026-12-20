@@ -4,36 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en los animales y en mirar libros con troquelados. Quien busque una historia larga encontrará solo 46 páginas centradas en admirar la fauna.",
+      "texto": "Fauna asombrosa con troquelados presenta Animal, de Hélène Druvert, dentro de Libros para los que aman los libros. Sus 46 páginas y su clasificación infantil lo sitúan como álbum visual para mirar animales, no como cuento narrado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se hojea despacio, página a página, mirando los troquelados y comparando cada forma recortada con el animal que aparece. Al tener 46 páginas en tapa dura de Maeva Ediciones, se puede abrir sobre una mesa, volver atrás y detenerse en una misma imagen sin que el libro se cierre. Es un uso más de observación compartida que de lectura seguida, pensado para señalar, nombrar y revisar la fauna que anuncia el título de Hélène Druvert.",
+      "texto": "Troquelados para admirar una fauna asombrosa definen el uso visual de Animal: Troquelados para admirar una fauna asombrosa (Libros para los que aman los libros). Hélène Druvert propone recorrer sus 46 páginas mirando a través de los recortes, dentro de una colección infantil de Ediciones Maeva.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, formato que protege los troquelados al abrir y cerrar el libro. Con 46 páginas, esa encuadernación también facilita apoyarlo para mirarlo entre varias personas.",
+      "texto": "Ediciones Maeva presenta Animal en tapa dura con 46 páginas, en castellano. No consta Kindle ni tapa blanda entre los formatos disponibles para esta obra de Hélène Druvert en Libros para los que aman los libros.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "titulo",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Árboles (Libros para los que aman los libros) comparte colección Libros para los que aman los libros y observación de la naturaleza. Piotr Socha se centra en Árboles, frente a la fauna asombrosa con troquelados de Hélène Druvert.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417108595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6478b9e936d8374",
+  "fuente_hash": "85ce723ef1dd6dfc",
   "origen": "meta-web"
 }

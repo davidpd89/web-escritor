@@ -4,24 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucía viaja a Formentera tras perder al hombre al que amaba. Mónica Carrillo centra la novela en recuperarse a sí misma, entre carreras al amanecer y amistades inesperadas.",
+      "texto": "Formentera como escenario de duelo y reconstrucción personal sitúa este libro entre quienes buscan historias centradas en la ruptura afectiva. Lucía protagoniza un recorrido de carreras al amanecer y nuevos vínculos tras la pérdida de su pareja.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Formentera, isla donde Lucía creyó haber sido feliz, ordena El día menos pensado (Autores Españoles e Iberoamericanos). Caminos de tierra y un desplazamiento más largo estructuran su regreso.",
+      "texto": "Una novela de corte intimista sobre recuperarse tras un duelo amoroso define lo que plantea Mónica Carrillo. El relato prioriza el regreso a un lugar asociado al pasado frente a una trama coral o de acción externa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Planeta edita 224 páginas en tapa dura, con Kindle también disponible. No hay tapa blanda ni audiolibro entre los formatos citados.",
+      "texto": "Editorial Planeta publica esta edición en tapa dura con 224 páginas, acompañada de opciones en Kindle y Audiolibro. Quien opte por el volumen físico cuenta con la encuadernación rígida de 224 páginas, frente a la lectura en pantalla o la escucha.",
       "evidencias": [
+        "titulo",
         "editorial",
         "numero_paginas",
         "formatos_disponibles"
@@ -29,19 +34,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Queremos tanto a Julia: Todos tenemos una historia que creíamos haber dejado atrás (Historias de hoy) parte de Silvia, que pensaba que lo peor ya había pasado. El día menos pensado (Autores Españoles e Iberoamericanos) pone en cambio a Lucía en Formentera tras perder al hombre al que amaba.",
+      "texto": "En relación con Queremos tanto a Julia: Todos tenemos una historia que creíamos haber dejado atrás (Historias de hoy), de Jorge Dioni López, comparte el peso de lo que quedó atrás, aunque aquí el foco recae en el viaje de Lucía a Formentera. Frente a El tonaya no perdona, de Edson Lechuga, abandona el retrato urbano de calle en Ciudad de México para concentrarse en la intimidad insular.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388279768"
+        "isbn-9791388279768",
+        "isbn-9791399273106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed1193e10820486b",
-  "origen": "meta-web"
+  "fuente_hash": "c38562676a486840",
+  "origen": "gemini-web"
 }

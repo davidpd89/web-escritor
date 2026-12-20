@@ -4,35 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica sobre Roma y la figura de Julio César contada en primera persona. No encaja con quien evita volúmenes extensos centrados en oratoria, estrategia y política romana.",
+      "texto": "Julio César en primera persona vertebra Ave César (Narrativas Históricas), una reconstrucción de Rex Warner que cruza memoria, biografía y ficción. Resulta adecuada para lectores de reconstrucciones romanas extensas centradas en la oratoria, la diplomacia y el ascenso al poder.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de novela histórica que baraja historia, memorias, biografía y novela. Reúne El joven César y César imperial en un único volumen de 752 páginas donde el propio Julio César narra sus primeros pasos hasta el poder absoluto.",
+      "texto": "Juntar en un solo tomo revisado las historias de El joven César y César imperial configura la propuesta de esta novela histórica. El texto recorre desde la formación del sobrino de Mario hasta el Primer Triunvirato y el cruce del Rubicón en el 49 a. C., con un tono cercano a las memorias y la biografía.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 752 páginas aguantan la relectura de Ave César (Narrativas Históricas) de Rex Warner. En Kindle se lleva entero en el móvil y permite buscar nombres y años sin cargar el volumen.",
+      "texto": "Tapa blanda y Kindle conviven en el catálogo para Ave César (Narrativas Históricas), con la edición impresa de Editora y Distribuidora Hispano Americana fijada en 752 páginas. La versión digital facilita cambiar de volumen sin cargar el tomo físico, mientras el papel reúne ambas partes en un bloque extenso.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Roma soy yo (Serie Julio César 1): La verdadera historia de Julio César, de Santiago Posteguillo, coincide en el protagonista romano pero adopta la voz de Rex Warner en un volumen que agrupa dos piezas. Con El hombre de Damasco, de Alejandro Núñez Alonso, comparte el marco del Imperio Romano sin centrarse en el mismo recorrido biográfico.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387714567",
+        "isbn-9788413148335"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b40af221253f26ab",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

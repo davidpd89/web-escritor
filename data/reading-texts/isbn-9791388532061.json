@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Poesía que buscan un libro breve de Sharon Díez en castellano. No encaja con quien busca novela histórica o manual extenso, porque consta de 128 páginas y la editorial lo incluye en poesía.",
+      "texto": "Impactos titula el libro de poesía de Sharon Díez, con 128 páginas en Editorial Autografía. La palabra del título marca el tono de los poemas sin una referencia a un lugar o una figura concreta.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Editorial Autografía, sus 128 páginas se leen en una tarde y se guardan sin ocupar sitio. Al estar solo en Tapa blanda, todo el contenido de Impactos permanece en papel, útil para relectura y anotación breve.",
+      "texto": "Impactos, de Sharon Díez, consta solo en tapa blanda de Editorial Autografía, en castellano. Son 128 páginas de poesía, sin tapa dura, Kindle ni audiolibro entre los formatos disponibles. La fecha editorial indicada es 2026-10-28.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
         "titulo",
-        "formato_edicion"
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En cualquier parte del corazón sitúa sus poemas en el corazón, mientras Impactos nombra el golpe sin localizarlo. António Ferrandiz Revuelto firma aquel y Sharon Díez este volumen de 128 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388532184"
       ]
     }
   ],

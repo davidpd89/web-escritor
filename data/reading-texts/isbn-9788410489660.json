@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil que lee fantasía y romance y acepta una novela larga de 488 páginas de Cait Jacobs. Alfaguara la publica en castellano dentro de Sin límites. No encaja con quien busque lectura infantil breve, realismo contemporáneo o un libro para terminar en una tarde.",
+      "texto": "De princesa a caballero (Sin límites) anuncia un cambio de rol, de princesa a caballero, dentro de Sin límites. Cait Jacobs combina ese trayecto con magia y vínculo amoroso para público joven.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Viene en tapa blanda, lo que aligera una novela de 488 páginas para llevar en mochila. Se dobla mejor en lectura en transporte que una tapa dura del mismo grosor. Para colección o regalo con presencia, la cubierta flexible resulta más sencilla.",
+      "texto": "488 páginas en tapa blanda edita Alfaguara. No hay Kindle registrado para De princesa a caballero (Sin límites).",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crowntide (Lightlark 4) (Sin límites), de Alex Aster, comparte colección Sin límites con De princesa a caballero (Sin límites). Aquella se identifica como Lightlark 4; la de Cait Jacobs no lleva número en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387741273"
       ]
     }
   ],

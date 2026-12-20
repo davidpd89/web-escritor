@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los jacobinos negros: La novela gráfica (GENERAL) encaja con lectores interesados en la historia presentada mediante el lenguaje del cómic. Su planteamiento se aleja de las preferencias de quienes buscan exclusivamente estudios históricos desarrollados en prosa o historietas centradas en el entretenimiento.",
+      "texto": "CLR James, Sakina Karimjee y Nick Watts firman Los jacobinos negros en forma de novela gráfica histórica. Quien busca historia contada en viñetas encuentra aquí ese planteamiento, no una monografía en prosa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 276 páginas de novela gráfica en castellano. El soporte impreso permite seguir la distribución de las viñetas y detenerse en los detalles visuales, con una encuadernación flexible para transportar el volumen.",
+      "texto": "276 páginas ocupa Los jacobinos negros: La novela gráfica, de CLR James, Sakina Karimjee y Nick Watts, en la edición de Verso Libros. Va en tapa blanda y en castellano, dentro de GENERAL. La elección se reduce a ese volumen gráfico, sin alternativa en tapa dura, Kindle o audiolibro entre los formatos recogidos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gorazde (Novela gráfica) comparte el recurso de la novela gráfica para materia histórica, como Los jacobinos negros. Palestina (Novela gráfica) también usa ese formato, pero su título remite a Palestina y no a los jacobinos negros.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410492783",
+        "isbn-9788411618458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "31eded05e9df1a6e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

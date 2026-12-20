@@ -1,28 +1,44 @@
 {
   "id": "isbn-9788419755704",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien crea animación o estudia sus procesos y busca formas de expresión más allá del entretenimiento comercial. No encaja con quien busque un manual paso a paso de técnica digital, porque el libro defiende métodos manuales y analógicos y la experimentación expresiva, matérica, procesual o narrativa.",
+      "texto": "Animación manual y analógica, experimentación y procesos propios centran el trabajo de Beatriz Herraiz Zornoza. Quien estudia creación autoral frente a la industria cinematográfica digital encontrará ese contraste como eje.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias",
-        "titulo"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 160 páginas. Ese formato resulta práctico para consultarlo junto a proyectos personales y para volver sobre los procesos de experimentación que describe.",
+      "texto": "Beatriz Herraiz Zornoza ocupa 160 páginas en tapa blanda en NAU Llibres con el número 21 que muestra el título. Los formatos disponibles no incluyen tapa dura, Kindle ni audiolibro. La edición en castellano, de 2026-11-05, lleva ISBN 9788419755704.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de ilustración científica - Nueva edición con láminas (Ilustrados) comparte el interés por técnicas visuales y láminas. Se aparta porque trata ilustración científica, mientras Beatriz Herraiz Zornoza examina experimentación manual y analógica en animación.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408328117"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ca0018d65b67578",
+  "fuente_hash": "bdd06bf61e38fb57",
   "origen": "meta-web"
 }

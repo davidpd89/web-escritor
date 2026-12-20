@@ -4,19 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan aventuras y tiempo libre en una lectura fácil de la serie verde. Quien busque una novela larga o una lectura para adultos no encontrará aquí ese tipo de libro.",
+      "texto": "Lectura fácil y Ala Delta - Serie Verde enmarcan El equipo de las chicas [LF] (Ala Delta - Serie Verde - Lectura fácil), de Pasqual Alapont. Quien necesita lectura fácil infantil con un equipo de chicas lo identifica por la colección.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 110 páginas que se leen en sesiones cortas. Ese formato facilita llevarlo al colegio, a casa o de viaje y releerlo sin depender de una pantalla.",
+      "texto": "Ala Delta - Serie Verde - Lectura fácil se materializa en 110 páginas en tapa blanda de Editorial Luis Vives (edelvives). Pasqual Alapont consta en castellano desde el 15 de abril de 2026, con ISBN 9788414073490. El equipo de las chicas [LF] (Ala Delta - Serie Verde - Lectura fácil) no ofrece Kindle como segunda vía.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jardín de los balones perdidos: 122 (Ala Delta - Serie azul) pertenece a Ala Delta - Serie azul; El equipo de las chicas [LF] (Ala Delta - Serie Verde - Lectura fácil) pertenece a Ala Delta - Serie Verde y es lectura fácil. Comparten Ala Delta y balones frente a equipo, con serie distinta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788414072738"
       ]
     }
   ],

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan aventuras con música, magia y K-Pop, como anuncia el título de Juan Carlos Bonache. Sus 140 páginas lo hacen manejable para una lectura seguida. No encaja con quien prefiera historias sin componente musical o busque un libro ilustrado de arte y diseño.",
+      "texto": "El título lo identifica como el n.º 1 en Volume 1 de K-Pop Studio, y El Lightstick Mágico / The Magic Lightstick: ¡Una Aventura Middle-Grade de Música, Magia Y K-Pop Donde Los Sueños Pueden Salvar El ... Volume 1 (K-Pop Studio) combina K-Pop, magia y aventura. Juan Carlos Bonache concentra la trama en 140 páginas vinculadas al universo musical y escénico.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Editorial el Pirata. Con 140 páginas, es un volumen ligero para llevar en la mochila y leer fuera de casa. Para regalar o conservar, conviene tener en cuenta que la cubierta es flexible.",
+      "texto": "Tapa blanda y 140 páginas definen la tirada de Editorial el Pirata en castellano. No se contemplan otras encuadernaciones ni formatos electrónicos en la ficha.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Dueto Maldito / The Cursed Duet: ¡Una Aventura Middle-Grade de Música, Magia Y K-Pop Donde Los Sueños Pueden Salvar El Mundo! En ... 8 Y 12 Años. (K-Pop Studio), de Juan Carlos Bonache mantiene la misma ambientación de K-Pop y fantasía musical. Cambia el centro del relato, situado allí en un dueto maldito y aquí en el objeto del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387948474"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cf8b276b0e53bc1",
-  "origen": "meta-web"
+  "fuente_hash": "3db7ccb575de46b4",
+  "origen": "gemini-web"
 }

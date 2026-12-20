@@ -1,28 +1,54 @@
 {
   "id": "isbn-9791387625887",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en interpretar los Evangelios desde el contexto cultural de Oriente Medio. Su planteamiento de estudio religioso se distingue de las lecturas devocionales centradas en la oración cotidiana y la reflexión personal.",
+      "texto": "Kenneth E. Bailey ofrece una lectura de los Evangelios centrada en las costumbres y referencias culturales del Medio Oriente. Jesús a través de los ojos del Medio Oriente: Estudios culturales de los Evangelios permite examinar los relatos sobre Jesús desde su entorno histórico y comprender aspectos de sus parábolas y enseñanzas que pueden interpretarse de otra manera desde una perspectiva occidental.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El contexto cultural del Medio Oriente es la clave interpretativa que utiliza Kenneth E. Bailey para estudiar los Evangelios. Su análisis relaciona las acciones y palabras de Jesús con el entorno en el que fueron transmitidas. Las parábolas reciben atención como relatos cuyo significado puede variar según las referencias culturales del lector.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege una obra de 512 páginas destinada al estudio religioso. Esta encuadernación favorece la conservación del volumen cuando se utiliza para consultas recurrentes o sesiones prolongadas de lectura.",
+      "texto": "Clie publica Jesús a través de los ojos del Medio Oriente: Estudios culturales de los Evangelios en tapa dura. La edición en castellano de Kenneth E. Bailey consta de 512 páginas y tiene fecha editorial del 12 de enero de 2027.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jesús a través de los ojos del Medio Oriente: Estudios culturales de los Evangelios y El arameo en sus labios: Saborear los cuatro Evangelios en la lengua de Jesús: 17 (Fragmentos) comparten el interés por interpretar los Evangelios desde su contexto original. Vicente Haya centra su propuesta en la lengua de Jesús, mientras Kenneth E. Bailey examina las referencias culturales del Medio Oriente para comprender sus enseñanzas y parábolas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387548308"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5db60d781ed35708",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2297319211e29d10",
+  "origen": "copilot-web"
 }

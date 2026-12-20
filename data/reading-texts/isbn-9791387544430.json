@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la literatura de misterio y los relatos de intriga. Sus 442 páginas ofrecen una lectura extensa, alejada de lo que busca quien prefiere volúmenes breves o géneros centrados en las relaciones sentimentales.",
+      "texto": "Atravesar el velo y no poder volver plantea el conflicto de ELLOS, de Lena Valenti, en la línea IKIBOOKS. Quien busca misterio con relatos y una amenaza ligada a ese paso tiene aquí el planteamiento en el propio subtítulo.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 442 páginas en un ejemplar físico para conservar, prestar o realizar anotaciones. La edición Kindle evita transportar el volumen y permite ajustar el tamaño de letra durante la lectura en dispositivos compatibles.",
+      "texto": "442 páginas tiene el impreso en tapa blanda de Editorial Vanir, y ELLOS también está en Kindle. La alternativa es entre ese volumen extenso y la lectura digital del mismo título de Lena Valenti.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ELLOS 2: Protocolo Delta continúa el universo de Lena Valenti con un protocolo en el título. Este primer ELLOS presenta el cruce del velo; la segunda entrega desplaza el foco hacia Delta, por lo que el orden importa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387544836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "44ef8bd6221411c3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

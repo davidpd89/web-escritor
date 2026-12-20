@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea de Antanas Skema que aceptan una novela de 298 páginas. El lienzo blanco: 47 (Narrativa) pide varias sesiones, no una lectura de una tarde breve. No encaja con quien busque ensayo, poesía, género fantástico o un libro muy corto.",
+      "texto": "Antanas Skema es el autor de El lienzo blanco: 47 (Narrativa), clasificado también junto a historia. Quien lee narrativa contemporánea con fondo histórico tiene aquí esa doble adscripción editorial.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición es en tapa blanda, cómoda para leer fuera de casa y llevar en el bolso. Con 298 páginas, la cubierta flexible ayuda a sostener el libro y a leer con una mano en el transporte. Para conservarlo o regalarlo, esa misma cubierta se marca antes que una tapa dura.",
+      "texto": "El lienzo blanco: 47 (Narrativa), de Antanas Skema, es la edición de Armaenia Editorial fechada el 2025-02-07. Tiene 298 páginas en tapa blanda y en castellano. Esa es la única presentación vinculada al ISBN 9788418994500.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hic sunt leones: 50 (Narrativa), de Katerina Poladjan, se sitúa cerca de El lienzo blanco: 47 (Narrativa) por la numeración y la etiqueta Narrativa. Cambian autor y título: Antanas Skema frente a Katerina Poladjan.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418994654"
       ]
     }
   ],

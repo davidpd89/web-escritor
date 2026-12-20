@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9788418933547",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Mendel, el de los libros (Clásicos ilustrados) coloca a Mendel y su vínculo con los libros en el centro. Stefan Zweig construye la pieza alrededor de ese personaje, reconocible ya desde el título.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Mendel, el de los libros (Clásicos ilustrados) ocupa 64 páginas en castellano. Editorial Alma lo presenta en tapa dura dentro de Clásicos ilustrados, con fecha de 2023-02-15. El ISBN 9788418933547 corresponde a esta versión breve de Stefan Zweig.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carta de una desconocida (Clásicos ilustrados) comparte colección y brevedad de planteamiento, aunque su título remite a una carta. Novela de ajedrez (Clásicos ilustrados) gira en torno al ajedrez, mientras que Mendel, el de los libros (Clásicos ilustrados) se define por Mendel y los libros.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418933554",
+        "isbn-9788418933523"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "9e176e0b1de2fc49",
+  "origen": "meta-web"
+}

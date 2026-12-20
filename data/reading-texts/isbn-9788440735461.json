@@ -1,41 +1,45 @@
 {
   "id": "isbn-9788440735461",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la relación entre el mercado de la vivienda y la situación económica española. Por su enfoque económico y sus 44 páginas, encaja menos con quienes buscan un estudio extenso sobre arquitectura o construcción.",
+      "texto": "La vivienda, el gran termómetro de la economía española plantea la vivienda como indicador de la economía española en solo 44 páginas. Equipo Editorial firma este texto en castellano, incluido en economía. Su brevedad lo distingue de un tratado extenso sobre vivienda.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 44 páginas y resulta manejable para llevarla durante los desplazamientos. Su extensión permite abordar el tema en sesiones de lectura breves y facilita la consulta en papel.",
+      "texto": "Club Internacional del Libro, Marketing Directo edita en castellano estas 44 páginas sobre la vivienda y la economía española. El formato disponible es tapa blanda, con fecha editorial de 2026-11-13. El ISBN 9788440735461 identifica el volumen de Equipo Editorial.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "isbn13",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y temática económica con El nuevo valor de las empresas: crecer generando impacto social y La adaptación climática en la agenda de inversión de las empresas. Mientras estos títulos se centran en cuestiones empresariales, este libro aborda la vivienda desde su relación con la economía española.",
+      "texto": "El nuevo valor de las empresas: crecer generando impacto social mira hacia las empresas y su impacto social. Este título pone en cambio la vivienda como termómetro de la economía española.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788440735393",
-        "isbn-9788440735577"
+        "isbn-9788440735393"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ad09b6f7777b112",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9007cfbc30ffef8e",
+  "origen": "meta-web"
 }

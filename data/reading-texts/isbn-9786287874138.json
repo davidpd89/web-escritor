@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Daniel Samper Pizano y Enrique Santos Calderón y busca biografías y memorias con fondo de política y economía. No encaja con quien quiere ficción o manual técnico.",
+      "texto": "Memorias cruzadas / Crossed Memories, de Daniel Samper Pizano y Enrique Santos Calderón, pertenece al ámbito de las memorias y presenta una perspectiva compartida desde su título. La participación de ambos autores da sentido a esa identificación plural. Su clasificación también vincula la obra con la política, la actualidad y la economía.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda de Debate, con 216 páginas que se leen seguidas sin aparato. El formato blando facilita llevarlo y anotar al margen.",
+      "texto": "Memorias cruzadas / Crossed Memories cuenta con 216 páginas en tapa blanda. Debate publica esta edición en castellano. El volumen está firmado por Daniel Samper Pizano y Enrique Santos Calderón y mantiene una denominación bilingüe.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El camarote del capitán: El mirador privilegiado de un director de diario en tiempos convulsos (2013-2020) (Imago Mundi), de Màrius Carol, comparte con Memorias cruzadas / Crossed Memories el interés por las experiencias personales vinculadas a la actualidad. La diferencia está en la perspectiva anunciada: El camarote del capitán adopta la mirada de un director de diario durante un periodo delimitado, mientras que Memorias cruzadas reúne a Daniel Samper Pizano y Enrique Santos Calderón bajo una propuesta de memorias compartidas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423359240"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "543f2ceed9d3aa17",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

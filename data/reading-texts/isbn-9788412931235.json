@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El pintor de la derrota encaja con lectores que buscan ficción histórica combinada con aventuras. Su enfoque narrativo lo distingue de los ensayos históricos y de las biografías documentales centradas en acontecimientos reales.",
+      "texto": "Ambientada en el cruce entre historia y peripecia, El pintor de la derrota encaja con lectores de ficción de época y acción. Álvaro Armiñán Santonja construye un relato de 294 páginas bajo el sello de Editorial Cádiz. Resulta cercana a quienes buscan episodios de conquista o conflicto sin ceñirse a un manual.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Cádiz contiene 294 páginas. Este formato permite repartir la lectura en distintas sesiones y transportar el ejemplar sin el peso adicional de una encuadernación rígida.",
+      "texto": "Tapa blanda define la única presentación disponible de El pintor de la derrota en Editorial Cádiz. Cuenta con 294 páginas en castellano y salió el 11 de diciembre de 2026. No figuran ediciones digitales ni en cartoné en los datos de la ficha.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El fiero turco en Lepanto: Álvaro de Bazán, Juan de Austria y Miguel de Cervantes, adalides de la cristiandad (NOVELA HISTÓRICA), de Federico Supervielle coincide en el anclaje histórico y el pulso épico, aunque gira en torno a figuras bélicas concretas. La derrota del Dragón (Histórica), de Julio Alejandre comparte el peso de la confrontación, mientras que El pintor de la derrota centra su título en la mirada de un pintor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410942790",
+        "isbn-9791387787530"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "99a9420ad919585c",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

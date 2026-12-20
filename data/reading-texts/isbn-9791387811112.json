@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en una novela de 352 páginas de Aisha Hassan. No encaja con quien prefiera una lectura breve o busque otro género distinto al contemporáneo.",
+      "texto": "352 páginas de narrativa contemporánea en Contemporáneos forman Cuando bailan las luciérnagas (Contemporáneos), de Aisha Hassan. Quien busque una novela contemporánea de esa extensión, con las luciérnagas que bailan como imagen del título, tiene aquí la referencia de Editorial Berenice.",
       "evidencias": [
+        "numero_paginas",
+        "categorias",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Cuando bailan las luciérnagas (Contemporáneos) se lee en papel con sus 352 páginas y se presta o se regala como objeto físico. En Kindle, el mismo texto se lleva en el móvil o en un lector sin cargar el volumen.",
+      "texto": "Cuando bailan las luciérnagas (Contemporáneos), de Aisha Hassan, sale en Tapa blanda de 352 páginas y en Kindle con Editorial Berenice, en castellano. Su fecha es 2026-03-10 y no consta audiolibro para esta novela de Contemporáneos.",
       "evidencias": [
         "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Luciérnagas (Contemporánea) comparte las luciérnagas del título, pero Cuando bailan las luciérnagas (Contemporáneos) añade el baile como acción. La Distancia (Contemporáneos) comparte colección y cambia el insecto luminoso por la distancia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410520011",
+        "isbn-9788423344048"
       ]
     }
   ],

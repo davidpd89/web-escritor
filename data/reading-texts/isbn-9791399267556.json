@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 2 de Antoine y su aventura en el tiempo, de David Rubio de Mingo, pensado para quien sigue aventuras con misterio y ciencia ficción. Quien no haya leído la primera entrega o no busque infantil y juvenil con viajes en el tiempo puede perderse.",
+      "texto": "Antoine y su aventura en el tiempo: Libro 2 continúa la identificación de una serie infantil de aventuras y ciencia ficción protagonizada por Antoine. El título lo identifica como el n.º 2, mientras que el catálogo incluye Antoine y su aventura en el tiempo: Libro 1. David Rubio de Mingo combina la temática de los viajes temporales con el misterio y la aventura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 204 páginas, formato manejable para llevar a clase o de viaje. Al ser la edición de Libros Con Atenea en tapa blanda, resulta más ligero que la tapa dura para lectura continuada.",
+      "texto": "Antoine y su aventura en el tiempo: Libro 2 tiene 204 páginas en tapa blanda. Libros Con Atenea publica esta edición en castellano de la obra de David Rubio de Mingo, fechada en noviembre de 2026. La encuadernación corresponde al volumen identificado como Libro 2.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antoine y su aventura en el tiempo: Libro 1 es la comparación directa con Antoine y su aventura en el tiempo: Libro 2 por compartir protagonista, autor y temática de viajes temporales. David Rubio de Mingo identifica ambos libros mediante una numeración distinta, que permite reconocer sus posiciones anunciadas dentro de la serie. El título identifica el segundo como el n.º 2 y el primero como el n.º 1, sin concretar los acontecimientos de cada aventura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409806065"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "83f24b572cb3cbd3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

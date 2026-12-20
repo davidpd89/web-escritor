@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo el arte y la filosofía nos hacen ser como somos marca el asunto de Noë Alva en El enredo. Quien prefiera ficción o una guía práctica de arte encontrará aquí una reflexión ensayística, no una historia.",
+      "texto": "La influencia del arte y la filosofía en la manera de ser constituye la pregunta central de El enredo: Cómo el arte y la filosofía nos hacen ser como somos. Noë Alva firma un ensayo para lectores adultos interesados en la relación entre la experiencia artística, el pensamiento filosófico y la identidad.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Balsa de la Medusa edita El enredo en tapa blanda, y sus 261 páginas piden lectura con lápiz cerca para marcar ideas sobre arte y filosofía. El papel ayuda a saltar entre pasajes, comparar subrayados y retomar un capítulo días después. Quien lo quiera para estudiar o discutir en grupo ganará con esa posibilidad de anotar en los márgenes.",
+      "texto": "El enredo: Cómo el arte y la filosofía nos hacen ser como somos reúne 261 páginas en una edición de tapa blanda. La Balsa de la Medusa publicó el trabajo de Noë Alva el 18 de febrero de 2026, en castellano.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Filosofía, cámara y acción: Apuntes de Filosofía y cine comparte con El enredo: Cómo el arte y la filosofía nos hacen ser como somos el interés por relacionar pensamiento filosófico y manifestaciones artísticas. Pablo Huerga Melcóm concentra su propuesta en el cine, mientras que Noë Alva plantea una cuestión más amplia sobre cómo el arte y la filosofía influyen en nuestra manera de ser.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412652758"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "916423a14753ad8b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

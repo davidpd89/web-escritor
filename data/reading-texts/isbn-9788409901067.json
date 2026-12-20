@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía en castellano con comunidad de akelarre, como plantea Sorgina: La comunidad del Akelarre (Tindaya, el Legado de Sueños), de Elione Boira. No encaja con quien quiere ensayo o biografía, porque su trama es fantástica y está escrita para lector juvenil, con 476 páginas.",
+      "texto": "Sorgina: La comunidad del Akelarre (Tindaya, el Legado de Sueños) se dirige a lectores de fantasía juvenil con una extensión de 476 páginas. Elione Boira firma esta entrega en castellano vinculada a la etiqueta juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa dura y en Kindle, con 476 páginas. La tapa dura resiste mejor la lectura larga y el préstamo; el Kindle facilita llevar las 476 páginas y retomar la lectura en distintos dispositivos.",
+      "texto": "Tapa dura y Kindle conforman los formatos disponibles para Sorgina: La comunidad del Akelarre (Tindaya, el Legado de Sueños). Elione Boira edita el libro en castellano con 476 páginas en su versión encuadernada.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "formato_edicion",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Legado de la Rosa / The Rose Legacy (Academia Valrose 1), de Claudia Ramírez Lomelí comparte el terreno de la fantasía juvenil, aunque articulada en torno a una academia. El velo de los sueños, de C.N. Crawford, Alex Rivers conecta por el motivo onírico del subtítulo de Elione Boira, con otro reparto autoral y de mundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073933292",
+        "isbn-9788410116269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1b98d60614583e78",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

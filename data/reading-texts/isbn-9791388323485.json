@@ -1,27 +1,40 @@
 {
   "id": "isbn-9791388323485",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia vinculada al entorno de Almanzor y en asuntos cotidianos relacionados con la alimentación. Sus 92 páginas ofrecen una extensión más próxima a una lectura histórica breve que a la de un tratado exhaustivo.",
+      "texto": "Algodón, misterios y cosas de comer. Siempre a los pies de Almanzor: 1 reúne algodón, misterios y cosas de comer en su título. José Antonio Tiemblo García lo firma y el título lo identifica como el n.º 1.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 92 páginas y encuadernación en tapa blanda, esta edición tiene una extensión reducida. El formato facilita transportarla durante desplazamientos y completar la lectura sin necesidad de dedicarle numerosas sesiones.",
+      "texto": "Algodón, misterios y cosas de comer. Siempre a los pies de Almanzor: 1 sale en tapa blanda de Edición Punto Didot, con 92 páginas en castellano. El 1 final forma parte del título y no hay Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde el alma se asoma se titula con una frase sobre el alma. Algodón, misterios y cosas de comer. Siempre a los pies de Almanzor: 1 enumera en cambio tres elementos y añade la referencia a Almanzor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388066573"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6da2449db17cab1c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "69e1a315986f17af",
+  "origen": "meta-web"
 }

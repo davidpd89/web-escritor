@@ -4,34 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan recetas para ampliar su repertorio culinario y practicar en casa. Su orientación práctica responde menos a lectores interesados exclusivamente en la historia de la cocina o en estudios sobre nutrición.",
+      "texto": "Shine y RTVE reúnen las recetas de MasterChef en un compendio de 224 páginas. Quien siga el programa y quiera tener esas recetas juntas, sin buscarlas por separado, encontrará aquí la recopilación. Booket la publicó el 2025-06-25.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El volumen contiene un recetario de cocina vinculado a MasterChef, desarrollado a lo largo de 224 páginas. Su finalidad es proporcionar preparaciones que el lector pueda consultar al planificar comidas o practicar sus habilidades culinarias.",
+      "texto": "Las recetas de MasterChef componen el contenido, presentado como todas las recetas que necesitas para cocinar como el mejor. El libro funciona como recopilación de recetas del programa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 224 páginas se presentan en una edición de bolsillo con tapa blanda. El tamaño compacto facilita guardar el recetario en la cocina y transportarlo para consultar preparaciones fuera de casa.",
+      "texto": "224 páginas en libro de bolsillo forman la recopilación de Shine y RTVE. Booket sacó la edición en castellano el 2025-06-25, con encuadernación blanda e ISBN 9788467077650. Las recetas de MasterChef se consultan en esa presentación.",
       "evidencias": [
         "numero_paginas",
         "edicion",
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
         "formatos_disponibles",
+        "isbn13",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comer en familia con MasterChef comparte a Shine y RTVE y orienta las recetas a la familia. La Biblia de MasterChef. Las recetas, en cambio, se presenta como compendio general de recetas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467080988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "29217c968417e448",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

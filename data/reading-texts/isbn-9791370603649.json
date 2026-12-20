@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arquitecto que salió del agujero: Varias veces, de Eduardo Verdes-Montenegro Atalaya, encaja con lectores adultos de biografías y memorias interesados en una trayectoria ligada a la arquitectura. Sus 196 páginas permiten seguir una vida con detalle sin llegar a un volumen muy extenso. Quien busque ficción o un manual técnico de arquitectura encontrará otro planteamiento.",
+      "texto": "Las experiencias de superación y las dificultades recurrentes son el eje que anuncia El arquitecto que salió del agujero: Varias veces. Eduardo Verdes-Montenegro Atalaya presenta una obra clasificada como biografías y memorias, cuyo título pone el acento en salir de situaciones difíciles en más de una ocasión.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda y en Kindle, con 196 páginas en la edición impresa. En papel resulta cómodo para leer en casa, prestar o regalar. En Kindle se lleva en el móvil o en un lector, práctico para avanzar en trayectos sin cargar el ejemplar.",
+      "texto": "El arquitecto que salió del agujero: Varias veces cuenta con versiones en tapa blanda y Kindle. La edición impresa de Grupo Editorial Círculo Rojo tiene 196 páginas en castellano. Ambas opciones corresponden a la obra autobiográfica de Eduardo Verdes-Montenegro Atalaya.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Equilibrio de la Chispa: vivir con Epilepsia, TCA, TDAH y TLP y El arquitecto que salió del agujero: Varias veces comparten el interés por experiencias personales marcadas por dificultades. Virginia Beatriz Corral Fernández identifica condiciones concretas de salud en su título, mientras que Eduardo Verdes-Montenegro Atalaya plantea la experiencia de salir repetidamente de una situación adversa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370671068"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "db025f37b038016b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una historia de romance breve de Manuel Díaz Gómez. No encaja con quien quiere ensayo o crónica histórica, porque La chica del rostro apagado se incluye en romance.",
+      "texto": "Manuel Díaz Gómez firma La chica del rostro apagado, una novela de romance de 138 páginas. La chica del título y su rostro apagado concentran la presentación de la protagonista.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 138 páginas en la edición de Letrame Grupo Editorial. Ese formato ligero permite una lectura seguida sin dividir el libro en varias sesiones.",
+      "texto": "Letrame lo vende en tapa blanda con 138 páginas, en castellano y sin edición en tapa dura. La chica del rostro apagado, de Manuel Díaz Gómez, tampoco aparece en Kindle ni audiolibro. La compra se limita a ese tomo impreso breve.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Branding para un corazón mezcla marca y corazón en su título, mientras La chica del rostro apagado se centra en el rostro de su protagonista. Ambos son romance, pero uno anuncia un entorno de branding y el otro una imagen íntima.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560967381"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6edcec892f602314",
+  "fuente_hash": "7f3adff408137a43",
   "origen": "meta-web"
 }

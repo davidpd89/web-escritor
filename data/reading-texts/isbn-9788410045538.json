@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo de 528 páginas sobre ruido, subversión y terrorismo cultural en la música industrial firmado por Daniel Sedcontra. No encaja con quien busca ficción, manual práctico o historia general de la música sin ese foco.",
+      "texto": "Ruido, subversión y terrorismo cultural son los tres ejes que anuncia All You Need Is Hate: Ruido, subversión y terrorismo cultural en la música industrial, de Daniel Sedcontra. Quien busca un ensayo centrado en la música industrial encuentra aquí ese tema delimitado desde el título, en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 528 páginas de la edición de Contra en castellano facilitan la lectura seguida y el marcado. En Kindle, el mismo All You Need Is Hate: Ruido, subversión y terrorismo cultural en la música industrial se lleva completo sin sumar peso.",
+      "texto": "Contra publica All You Need Is Hate: Ruido, subversión y terrorismo cultural en la música industrial con 528 páginas en tapa blanda. También consta en Kindle, de modo que la alternativa es entre ese volumen impreso extenso y la lectura digital del mismo título.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
         "titulo",
-        "idioma"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La música indie: Una historia cultural, de Chris Deville, este ensayo de Daniel Sedcontra se concentra en la música industrial y en nociones como ruido y subversión. Música y electricidad. Conexiones y cortacircuitos en la era virtual del acelerador de partículas. (ENSAYO), de Enrique Helguera de la Villa, desplaza el foco hacia la electricidad y la era virtual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411004862",
+        "isbn-9788416995981"
       ]
     }
   ],

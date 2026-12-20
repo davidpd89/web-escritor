@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de thriller psicológico que buscan una novela de 196 páginas. Quien prefiera una historia larga o alejada del misterio encontrará aquí una extensión contenida y un planteamiento centrado en la mentira de los vivos.",
+      "texto": "Un thriller psicológico articula Los muertos no corrigen: Un thriller psicológico, Los vivos pueden mentir. Los muertos no., de Ruby Club Lectura Ruby. La contraposición entre vivos que mienten y muertos marca el conflicto anunciado.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Ruby Club Lectura Ruby, suficiente para leer de una sentada larga o en dos sesiones una novela de 196 páginas sin cargar con un volumen pesado. Para regalar a quien lee thriller psicológico funciona como ejemplar ligero de bolsillo amplio, pero quien prefiera leer en el móvil o escuchar no tiene aquí alternativa en Kindle ni en audiolibro.",
+      "texto": "196 páginas componen la edición en tapa blanda de Ruby Club Lectura Ruby. Es el único formato disponible, en castellano.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los seis finalistas: El thriller psicológico bestseller en Japón comparte el rótulo de thriller psicológico, aunque sitúa su reclamo en Japón. Muerte en el club de lectura (THRILLER) nombra un club de lectura, escenario que no aparece en este título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408325703",
+        "isbn-9791388015014"
       ]
     }
   ],

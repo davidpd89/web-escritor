@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la novela histórica y de las ficciones en torno a miss Austen. No encaja con quien busque un ensayo biográfico sobre miss Austen, porque La fuga: El regreso de miss Austen (Narrativa), de Gill Hornby, es narrativa.",
+      "texto": "Gill Hornby titula su novela La fuga: El regreso de miss Austen (Narrativa), una pista clara para quien busca ficción histórica vinculada a miss Austen. Libros de Seda la publica dentro de Narrativa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para sus 416 páginas y para una lectura larga por capítulos. Su tamaño permite llevarlo en la bolsa y retomarlo sin depender de una pantalla.",
+      "texto": "416 páginas tiene la edición en tapa blanda de Libros de Seda, única entre los formatos disponibles. La fuga: El regreso de miss Austen (Narrativa) no aparece en Kindle ni en audiolibro.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A orillas del destino: Cuando no se olvida el camino (Vidas pasadas), de Isabel Casco, comparte el interés por vidas pasadas que sugiere su colección. Gill Hornby concreta ese regreso en miss Austen, mientras que El regreso: Tiempo no perdido 3, de Stanisław Lem, plantea otro tipo de vuelta ligada al tiempo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387641610",
+        "isbn-9788409930098"
       ]
     }
   ],

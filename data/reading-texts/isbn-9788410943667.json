@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la historia y en el poder y la política, a partir del apogeo y la caída de la Luftwaffe de Hitler. Quien busque una novela o una historia general encontrará aquí un enfoque más acotado, centrado en la Luftwaffe de Hitler.",
+      "texto": "La trayectoria de la Luftwaffe de Hitler, desde su apogeo hasta su caída, es el asunto central de Cuando el cielo estaba en llamas, de Karl Bartz. Su enfoque histórico y militar interesa a lectores que buscan estudiar la evolución de esta fuerza aérea y su relación con el poder político.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 328 páginas, un tamaño manejable para leer en casa o llevar en la mochila. Esa edición en tapa blanda de La Esfera de los Libros facilita la lectura seguida sin el peso de un volumen mayor.",
+      "texto": "Las 328 páginas de Cuando el cielo estaba en llamas se presentan en tapa blanda, bajo el sello La Esfera de los Libros. Esta edición en castellano de Karl Bartz lleva el ISBN 9788410943667 y tiene fecha de publicación editorial 2026-07-08.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Castejón (1931-1945): Historia, represión y conculcación de derechos humanos: 261 (Ensayo y Testimonio), de Aitor Pescador Medrano, comparte con Cuando el cielo estaba en llamas el estudio de conflictos históricos relacionados con el poder y la violencia. La diferencia está en el objeto: Aitor Pescador Medrano examina la represión y los derechos humanos en Castejón, mientras Karl Bartz estudia el auge y la caída de la Luftwaffe de Hitler.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788491723288"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ee999d0537376168",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

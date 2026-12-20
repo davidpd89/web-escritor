@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dante Y La Divina Comedia: Discurso Leido En La Universidad Central Por El Licenciado se dirige a lectores interesados en el estudio literario y los discursos académicos. La obra de Cayetano Vidal Y Valenciano aborda una figura y una obra literaria desde el formato de un discurso. No responde a la búsqueda de una novela ni a la de una edición del poema original.",
+      "texto": "Dante y La Divina Comedia son los asuntos de un discurso de Cayetano Vidal Y Valenciano leído en la Universidad Central. Dante Y La Divina Comedia: Discurso Leido En La Universidad Central Por El Licenciado ofrece una aproximación ensayística a una obra literaria mediante el formato de una intervención académica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,13 +13,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dante Y La Divina Comedia: Discurso Leido En La Universidad Central Por El Licenciado está disponible en tapa blanda y consta de 30 páginas. Su extensión facilita una lectura de una sola sesión y la consulta posterior de pasajes concretos. La edición de Legare Street Press está publicada en castellano.",
+      "texto": "Las 30 páginas de Dante Y La Divina Comedia: Discurso Leido En La Universidad Central Por El Licenciado corresponden a una edición en tapa blanda. Legare Street Press publicó este texto en castellano el 18 de julio de 2023, con el ISBN 9781021273260.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compendio De Mitologia Y De Las Metamorfosis De Ovidio: Con Un Extracto De La Historia Romana..., de Rafael Reinés, comparte con Dante Y La Divina Comedia: Discurso Leido En La Universidad Central Por El Licenciado el estudio de una obra literaria identificada por su autor. El primero se presenta como compendio e incorpora historia romana; Cayetano Vidal Y Valenciano dedica su discurso académico a Dante y La Divina Comedia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021245953"
       ]
     }
   ],

@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en una historia centrada en Alejandro Reig y en sus últimos días, como anuncia el título de Miguel Pardeza. No encaja con quien busca una biografía documentada o una novela de género con un conflicto cerrado desde el título.",
+      "texto": "Miguel Pardeza centra la narración en Alejandro Reig y en sus últimos días, según el propio título. El volumen ocupa el número 270 de Los Cuatro Vientos y se extiende durante 236 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Editorial Renacimiento. Sus 236 páginas hacen que ese formato sea ligero para leer fuera de casa y guardar junto a otros títulos de la misma colección.",
+      "texto": "Los últimos días de Alejandro Reig, de Miguel Pardeza, aparece como número 270 de Los Cuatro Vientos en Editorial Renacimiento. Son 236 páginas en tapa blanda y en castellano, con publicación editorial del 6 de abril de 2026 e ISBN 9791387939717. No consta Kindle ni audiolibro para esta novela de narrativa contemporánea, por lo que la decisión queda limitada al impreso de Los Cuatro Vientos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Afterwork, de Laia Castel, remite desde su título al tiempo posterior al trabajo, mientras que Los últimos días de Alejandro Reig nombra a un protagonista concreto. Ambos se mueven en narrativa contemporánea, pero uno se organiza en torno a Alejandro Reig y el otro a ese afterwork.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081282"
       ]
     }
   ],

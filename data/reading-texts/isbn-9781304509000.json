@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781304509000",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en el tantra tibetano que buscan un volumen extenso de Ping Xiao, con 628 páginas para leer por partes y volver atrás. El título lo identifica como Volumen I, dato a tener en cuenta si se espera una obra cerrada en un solo tomo. No encaja con quien busque una introducción breve o una lectura de pocas sesiones.",
+      "texto": "Tras la Fachada del Tantra Tibetano Volumen I, de Ping Xiao, suma 628 páginas sobre tantra tibetano. El Volumen I y esa extensión avisan de una lectura adulta larga y por partes, no de una introducción breve.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tras la Fachada del Tantra Tibetano Volumen I, de Ping Xiao, consta solo en tapa blanda, con 628 páginas en papel. Es un volumen grueso que se lee mejor apoyado en casa, con marcadores para retomar capítulos, y resulta incómodo para llevar a diario. Al no constar Kindle, no hay opción de aligerar esa extensión en pantalla.",
+      "texto": "Tras la Fachada del Tantra Tibetano Volumen I, de Ping Xiao, se edita solo en tapa blanda de Lulu.com. El Volumen I suma 628 páginas en castellano sobre religión y espiritualidad, con ISBN 9781304509000 y fecha 2024-03-30. No consta Kindle para aliviar ese grosor en papel.",
       "evidencias": [
         "titulo",
         "autores",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "categorias",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro de los muertos tibetano: 115 (El Árbol del Paraíso) comparte lo tibetano en el título, pero se presenta como libro de los muertos. El Volumen de la Ley Sagrada y la Palabra Perdida: Historia, Universalidad, Simbolismo Y Misterio Masónico cambia el marco hacia lo masónico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387688806",
+        "isbn-9798995434078"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff5583ed172f29b2",
+  "fuente_hash": "006d4692e36f2e23",
   "origen": "meta-web"
 }

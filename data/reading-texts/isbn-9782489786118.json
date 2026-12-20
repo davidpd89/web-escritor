@@ -1,28 +1,43 @@
 {
   "id": "isbn-9782489786118",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a aficionados al fútbol interesados en los resultados y el historial de títulos deportivos. Encaja menos con quienes buscan aprender técnicas de entrenamiento o prefieren una novela ambientada en el mundo del deporte.",
+      "texto": "El palmarés del fútbol da título al número 11 de Enganchados al fútbol, de Nexus Édition. Guías y referencia y ocio y aficiones son sus clasificaciones. El volumen suma 154 páginas dedicadas a ese palmarés.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 154 páginas en castellano. Su extensión facilita llevar el ejemplar durante los desplazamientos y consultar cuestiones relacionadas con el palmarés futbolístico sin manejar un volumen demasiado extenso.",
+      "texto": "154 páginas en tapa blanda componen Enganchados al fútbol: El palmarés del fútbol: 11. Nexus Édition lo edita en castellano con fecha del 10 de diciembre de 2026. Guías y referencia figura entre sus clasificaciones.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enganchados al fútbol: Sénior - El fútbol al detalle: 8 comparte serie y numeración con este título. Enganchados al fútbol: El palmarés del fútbol: 11 cambia el foco hacia el palmarés.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9782489786088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7ae7f74abb8ffa3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b7a384051323efbb",
+  "origen": "meta-web"
 }

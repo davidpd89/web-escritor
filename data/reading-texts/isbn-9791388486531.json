@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi soledad encaja con lectores adultos que disfrutan de la poesía y sienten interés por la soledad como motivo literario, sugerido por su título. Sus 102 páginas permiten una lectura pausada, más acorde con quienes buscan expresión poética que con quienes prefieren una historia desarrollada mediante personajes y acontecimientos.",
+      "texto": "Mi soledad, de Machín Huguet, pertenece a la poesía y sitúa la experiencia de la soledad en el centro de su título. El uso del posesivo introduce una perspectiva personal sobre ese estado. Su orientación corresponde a lectores interesados en la expresión poética de la experiencia individual.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Talón de Aquiles publica este volumen de 102 páginas en tapa blanda y en castellano. Su extensión contenida facilita llevarlo fuera de casa, intercalar la lectura con otras obras y regresar a determinados pasajes mediante anotaciones o marcadores físicos.",
+      "texto": "Mi soledad reúne 102 páginas en tapa blanda. Talón de Aquiles publica esta edición de Machín Huguet en castellano, identificada con el ISBN 9791388486531. El volumen presenta la obra poética bajo una denominación centrada en la soledad personal.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
         "idioma",
-        "formatos_disponibles"
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mientras escribo el verso de tu nombre, de Francesc Catalá Gorgues, comparte con Mi soledad, de Machín Huguet, la referencia a una experiencia personal expresada mediante la poesía. El primero anuncia una escritura dirigida a otra persona; el segundo concentra su título en la soledad de quien habla. La diferencia está entre la presencia de un destinatario y la experiencia individual de estar solo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388458798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b49b412f577097bb",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

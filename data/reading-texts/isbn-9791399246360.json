@@ -1,26 +1,44 @@
 {
   "id": "isbn-9791399246360",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en comprender el funcionamiento de los servicios sanitarios y las causas de sus dificultades. Su enfoque social y organizativo responde a intereses distintos de los de quien busca instrucciones médicas para tratar enfermedades.",
+      "texto": "Borja Quiroga recorre un hospital imaginario en ¿Por qué no tenemos la mejor sanidad del mundo? para examinar consultas, salas de espera y decisiones de gestión. El texto aborda listas de espera, envejecimiento poblacional, inmigración y precio de los medicamentos desde la práctica médica. Resulta afín a quienes buscan un análisis crítico sobre el funcionamiento sanitario.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 213 páginas que permite subrayar argumentos y consultar pasajes concretos. Kindle facilita la lectura desde dispositivos compatibles y el ajuste del tamaño de letra.",
+      "texto": "Editorial Rosamerón edita ¿Por qué no tenemos la mejor sanidad del mundo? en tapa blanda de 213 páginas y en edición Kindle. La tirada impresa fijada para el 27 de enero de 2027 concentra las 213 páginas en rústica. La variante Kindle entrega la obra en soporte electrónico sin volumen físico.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diagnóstico Tolosaldea: La privatización de la sanidad en el oasis vasco (ORREAGA), de Ahoztar Zelaieta Zamakona coincide en el debate sanitario, aunque se centra en un caso territorial concreto frente al hospital imaginario de Borja Quiroga. Por su parte, Deconstruyendo el problema de la vivienda: Mitos, realidades y políticas para solucionarlo, de Josep María Raya traslada el examen de políticas públicas al acceso a la vivienda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423441556",
+        "isbn-9788419319586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf300ebb3b73a11e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "541be18128eca69c",
+  "origen": "gemini-web"
 }

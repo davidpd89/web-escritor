@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788415319436",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales de museos, estudiantes de conservación y personas interesadas en la documentación del patrimonio textil. Su enfoque metodológico responde a necesidades de catalogación y preservación de prendas, más que al interés por las tendencias de moda o el diseño de nuevas colecciones.",
+      "texto": "Andrea Giovanni Calì propone método y protocolo para catalogar y preservar la indumentaria del museo del traje de alcázar de san Juan. El número 92 y Teselas sitúan el trabajo en esa colección.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de cubierta blanda y encuadernación grapada consta de 40 páginas. Su extensión reducida permite manejarla como documento de trabajo durante tareas de catalogación de prendas y consultarla junto a otros materiales de conservación museística.",
+      "texto": "El número 92 de Teselas se presenta grapado, con 40 páginas. En la relación de formatos figura también clasificado como tapa blanda.",
       "evidencias": [
         "titulo",
         "edicion",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "77 preguntas sobre el espacio arquitectónico se organiza, según el título, en preguntas sobre arquitectura. Memoria al descubierto se ordena como método y protocolo de catalogación y preservación de indumentaria museística.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425236518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa3abe1c737eeffe",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6502cfab11f88461",
+  "origen": "meta-web"
 }

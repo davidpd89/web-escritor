@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791370474768",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores adultos interesados en fundamentos y praxis de la educación artística inclusiva en tiempos postdigitales. No encaja con quien busque narrativa de ficción ni divulgación ligera sin marco teórico.",
+      "texto": "Carlos Escaño y Julia Mañero abordan fundamentos y praxis de la educación artística inclusiva en tiempos postdigitales. Su planteamiento une arte, inclusión y contexto postdigital.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece únicamente en tapa blanda, de Editorial Dykinson en castellano, con 364 páginas. Es un formato práctico para subrayar y estudiar en mesa, sin alternativa en e-book ni audio.",
+      "texto": "364 páginas en castellano forman el volumen en tapa blanda de Carlos Escaño y Julia Mañero. Editorial Dykinson lo publica en diciembre de 2026 dentro de manuales y formación y arte y diseño. El tema es la educación artística inclusiva en tiempos postdigitales. La opción recogida es ese tomo impreso en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caminos todavía inciertos. Por una arte/educación inclusiva comparte la defensa de una educación artística inclusiva, formulada como camino incierto. Cartografías de la educación artística propone cartografías, mientras Carlos Escaño y Julia Mañero hablan de fundamentos, praxis y tiempos postdigitales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370474751",
+        "isbn-9789563573374"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fa54ec68d1fd569",
-  "origen": "gemini-web"
+  "fuente_hash": "4882f06698e9af22",
+  "origen": "meta-web"
 }

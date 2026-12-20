@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jesús Gallego sitúa Herencia (Best Seller | Ficción) en la novela histórica, con 424 páginas para una lectura adulta de recorrido amplio. Quien busque narrativa contemporánea breve o un relato de otro género encontrará aquí una extensión y un marco distintos.",
+      "texto": "Jesús Gallego firma Herencia (Best Seller | Ficción), novela histórica de 424 páginas en Roca Bolsillo. La colección Best Seller | Ficción marca su presentación como ficción de bolsillo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "424 páginas en tapa blanda se transportan como libro de bolsillo y sirven para leer fuera de casa sin cargar un volumen rígido. Kindle concentra ese mismo texto en el móvil o el lector electrónico y evita el peso del ejemplar impreso.",
+      "texto": "Dos vías recoge Roca Bolsillo para Herencia (Best Seller | Ficción): libro de bolsillo en tapa blanda, con 424 páginas e ISBN 9788410197435, o Kindle. La salida en castellano está fechada el 2026-01-08, sin audiolibro entre las opciones.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
+        "titulo",
+        "edicion",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "isbn13",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Charlotte (Best Seller | Ficción), de David Foenkinos, comparte colección con Herencia (Best Seller | Ficción). Jesús Gallego titula con una herencia, mientras David Foenkinos pone un nombre propio, Charlotte, al frente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466391603"
       ]
     }
   ],

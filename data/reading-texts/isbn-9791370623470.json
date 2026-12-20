@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Personal limpieza y cocina Galicia. Test acota su público a quien prepara ese puesto en Galicia. La palabra Test marca el tipo de práctica: preguntas para entrenar, no un temario explicado de principio a fin. Editorial MAD firma esta preparación concreta.",
+      "texto": "Personal limpieza y cocina Galicia. Test está orientado a la preparación mediante preguntas de examen relacionadas con el personal de limpieza y cocina en Galicia. Editorial MAD presenta este material de Varios autores como un libro de formación, con el formato de test anunciado expresamente en el título.",
       "evidencias": [
         "titulo",
-        "editorial"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "118 páginas tiene la tapa blanda en castellano de Editorial MAD, fechada el 2026-11-11. Personal limpieza y cocina Galicia. Test se recoge solo en esa presentación. La referencia numérica es 9791370623470.",
+      "texto": "Editorial MAD publica Personal limpieza y cocina Galicia. Test en tapa blanda, con 118 páginas en castellano. La edición está atribuida a Varios autores y se publicó el 2026-11-11. El volumen corresponde al material de test para personal de limpieza y cocina identificado en su título.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion",
         "titulo",
-        "isbn13"
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuestionarios Subalternos de la Xunta de Galicia comparte con Personal limpieza y cocina Galicia. Test el enfoque de preparación mediante preguntas y la referencia territorial a Galicia. El primero se centra en los subalternos de la Xunta de Galicia, mientras que el libro de Editorial MAD identifica específicamente al personal de limpieza y cocina. Ambos están atribuidos a Varios autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410776623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "789b68ba19847203",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

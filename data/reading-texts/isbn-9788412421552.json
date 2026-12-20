@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren una novela de 176 páginas de Brigitte Giraud frente a un volumen extenso. Es una lectura para terminar en pocas sesiones y sin exigencia de género. No encaja con quien busque fantasía, misterio, aventuras o un libro infantil.",
+      "texto": "Vivir deprisa, de Brigitte Giraud, es narrativa contemporánea en 176 páginas publicadas por Editorial Contraseña el 2023-05-31. El título y esa extensión breve son los rasgos que ordenan la elección.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Editorial Contraseña, con 176 páginas de Brigitte Giraud que se llevan en bolso o mochila sin peso apreciable. En papel se puede subrayar, prestar y terminar en pocas sesiones fuera de casa. Al no constar en Kindle, quien lee solo en el móvil o en un lector electrónico no tiene esa opción en esta ficha.",
+      "texto": "176 páginas en tapa blanda componen Vivir deprisa en Editorial Contraseña, dentro de SIN COLECCION y con fecha de 2023-05-31. Brigitte Giraud queda así en una edición breve en castellano, sin otra presentación recogida.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Basta con vivir (Áncora & Delfín), de Carmen Amoraga, comparte el verbo vivir en el título. Vivir deprisa, de Brigitte Giraud, añade deprisa como matiz central frente a basta con vivir.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788423352876"
       ]
     }
   ],

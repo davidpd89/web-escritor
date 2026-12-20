@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan salir de la dependencia emocional, como indica el subtítulo de Querer Sin Perderse: Salir de la dependencia emocional (SENTILIBROS). No encaja con quien busque una novela o un texto breve, porque consta de 346 páginas.",
+      "texto": "Salir de la dependencia emocional es el objetivo que Noelia Mata Novillo pone en el subtítulo. Querer Sin Perderse: Salir de la dependencia emocional (SENTILIBROS) une querer y no perderse en la misma fórmula.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Querer Sin Perderse: Salir de la dependencia emocional (SENTILIBROS), de Noelia Mata Novillo, está solo en tapa blanda en la edición de Marcombo. Sus 346 páginas hacen que la tapa blanda resulte más ligera para leer a diario, doblar ligeramente la cubierta y subrayar pasajes sobre dependencia emocional. Quien prefiera leerlo en el móvil o conservarlo en tapa dura no tiene esa opción en esta edición.",
+      "texto": "346 páginas en castellano ocupa Querer Sin Perderse: Salir de la dependencia emocional (SENTILIBROS), de Noelia Mata Novillo. Marcombo lo edita en tapa blanda y en Kindle, con fecha 2026-03-19. SENTILIBROS identifica la edición impresa de este recorrido para salir de la dependencia emocional.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dependencia sana: Cómo vincularte y conectar profundamente sin perderte en el otro (Autoconocimiento) habla de dependencia sana frente a salir de la dependencia emocional. Anatomía de una relación tóxica: Como reconocerla, salir de ella y recuperar tu vida se centra en reconocer una relación tóxica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409923595",
+        "isbn-9788411193597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ce50b2f742af2ed",
+  "fuente_hash": "d6d86748c082291e",
   "origen": "meta-web"
 }

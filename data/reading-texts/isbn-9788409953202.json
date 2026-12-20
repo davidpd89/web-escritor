@@ -4,22 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Romance en castellano firmado por Rocío Tudela, con una lectura continuada de 444 páginas. No encaja con quien evita las historias centradas en relaciones afectivas contemporáneas.",
+      "texto": "Rocío Tudela escribe una novela de Romance, incluida también en narrativa contemporánea, con las violetas como imagen del título. Las 444 páginas suponen una lectura larga dentro del romance actual. Rocío Tudela Bravo la edita en castellano con fecha 2026-12-01.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Lo que viven las violetas conserva sus 444 páginas en papel para subrayar y prestar. En Kindle se lleva entero en el móvil y permite ajustar letra y buscar texto.",
+      "texto": "Entre tapa blanda de 444 páginas y Kindle se decide Lo que viven las violetas. Rocío Tudela Bravo edita en castellano la novela de Rocío Tudela, clasificada en Romance. El ISBN 9788409953202 corresponde a la edición impresa fechada el 2026-12-01.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "autores",
+        "categorias",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En visto: Cinco años a solo dos metros de ti., de Luz de Aurora, mide la distancia en su subtítulo frente a las violetas de Rocío Tudela. Spoiler: ni contigo ni sin ti, de Jessica C. Díaz, plantea la alternativa en el propio título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409954452",
+        "isbn-9788409946860"
       ]
     }
   ],

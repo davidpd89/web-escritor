@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791399339406",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a parejas interesadas en la fotografía de su boda y a fotógrafos que trabajan o desean acercarse a este ámbito. Su temática especializada responde a intereses relacionados con las celebraciones matrimoniales, frente a los de quienes buscan una obra general sobre fotografía de naturaleza, arquitectura u otros motivos.",
+      "texto": "VIVIR: Fotografía de Bodas para parejas y foógrafos: 1, firmado por Fernando Terrasa Perdomo, reúne material de fotografía de bodas; el título lo identifica como el n.º 1. Consta de 168 páginas en castellano editadas por Fernando Terrasa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura consta de 168 páginas y ofrece un ejemplar físico dedicado a la fotografía de bodas. La encuadernación rígida favorece su conservación para consultas sucesivas durante los preparativos de una celebración o como parte de una biblioteca especializada en fotografía.",
+      "texto": "Fernando Terrasa ofrece este ejemplar únicamente en tapa dura, con 168 páginas y ISBN 9791399339406. La ficha consigna el 31 de diciembre de 2026 como fecha de publicación editorial.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de ESP Vivir en una Casa Japonesa (DESIGN), de Kanae Hasegawa: ESP Vivir en una Casa Japonesa (DESIGN), de Kanae Hasegawa., VIVIR: Fotografía de Bodas para parejas y foógrafos: 1 centra su registro en la fotografía de bodas. Frente a Neil Leifer. Horse Racing, de Neil Leifer: Neil Leifer., cambia el ámbito temático hacia la cobertura nupcial.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781837293261",
+        "isbn-9783836591096"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8fd734b5ce4e795",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4ffbe1381a4a9c69",
+  "origen": "gemini-web"
 }

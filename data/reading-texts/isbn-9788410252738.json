@@ -1,27 +1,45 @@
 {
   "id": "isbn-9788410252738",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles atraídos por una capibara y por una lectura breve de 40 páginas. El título pone el acento en flotar en calma, así que encaja con quien busca ese tono tranquilo. No encaja con quien espera un texto largo de desarrollo personal para adultos.",
+      "texto": "Nieves Poudereux pone a una capibara a flotar en calma en 40 páginas de Carambuco Ediciones. Esa brevedad lo hace manejable como álbum infantil de una sentada, con la capibara como centro visual y narrativo.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa dura, con 40 páginas. La tapa dura protege mejor un libro breve pensado para releerse y para regalarse a un lector infantil. Al ser corto, se presta a una lectura completa en una sentada.",
+      "texto": "40 páginas en tapa dura y castellano publica Carambuco Ediciones para Capibara flota en calma. No figuran Kindle ni audiolibro, así que el álbum de Nieves Poudereux se maneja en papel.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Flaminquita, de Nieves Poudereux, comparte autora con Capibara flota en calma: Capibara flota en calma. Aquí el centro es una capibara que flota en calma en 40 páginas; allí el título nombra a Flaminquita.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410252691"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd3846875bdb7171",
+  "fuente_hash": "09586cd18a9778ca",
   "origen": "meta-web"
 }

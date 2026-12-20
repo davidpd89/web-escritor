@@ -4,38 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el teatro y en las obras dramáticas de extensión reducida. Sus 30 páginas presentan una pieza organizada en actos, por lo que responde a una experiencia de lectura distinta de la novela en prosa.",
+      "texto": "Lectores interesados en dramaturgia decimonónica adaptada de El Conde De Monte-cristo encuentran en El Conde De Monte-cristo: Drama En Tres Actos Precedido De Un Prólogo: (segunda Parte)... una pieza breve de Víctor Balaguer. Su extensión reducida la sitúa cerca de la lectura de texto dramático o consulta puntual.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La publicación de Legare Street Press recoge la segunda parte del drama de Víctor Balaguer, según indica el título. Esta edición de 2023 consta de 30 páginas en castellano y presenta una estructura dramática con prólogo y actos.",
+      "texto": "Treinta páginas en formato de drama en tres actos con prólogo corresponden a esta segunda parte editada por Legare Street Press. El impreso recoge el texto en español bajo la referencia 9781021207593.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 30 páginas en tapa blanda, la obra ocupa un volumen de extensión reducida. El soporte impreso permite utilizar el texto para la lectura dramatizada, señalar intervenciones y marcar fragmentos durante los ensayos.",
+      "texto": "Treinta páginas en Tapa blanda definen la única edición registrada de El Conde De Monte-cristo: Drama En Tres Actos Precedido De Un Prólogo: (segunda Parte)... en el catálogo. Víctor Balaguer figura al frente de este texto dramático en es que Legare Street Press publicó el 2023-07-18 con el ISBN 9781021207593. No existen variantes en tapa dura, formato digital ni audio para este título.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Cura de Aldea: Drama en Tres Actos en Verso coincide en la arquitectura en tres actos, pero El Conde De Monte-cristo: Drama En Tres Actos Precedido De Un Prólogo: (segunda Parte)... toma como base una segunda parte dramática vinculada a El Conde De Monte-cristo. La malquerida: Drama en tres actos y en prosa desarrolla el conflicto en prosa en lugar de partir de un prólogo dramático de continuación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021222329",
+        "isbn-9781021172839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8add74d1aa891650",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

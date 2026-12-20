@@ -4,26 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de El imposible retorno (Panorama de narrativas), de Amélie Nothomb, que siguen narrativa contemporánea con componente de viajes y tiempo libre. Con 144 páginas, es lectura breve; quien busque trama coral extensa o desarrollo de saga no lo encontrará aquí.",
+      "texto": "El imposible retorno (Panorama de narrativas) está contado desde la experiencia autobiográfica de Amélie Nothomb y combina recuerdos de infancia con un regreso a Japón. La narración alterna episodios humorísticos y reflexiones sobre la nostalgia, a partir de un viaje realizado con Pep Beni en la primavera de 2023.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Kioto, Nara y Tokio estructuran el recorrido de El imposible retorno (Panorama de narrativas), durante una semana de viaje de Amélie Nothomb con Pep Beni. Las visitas al Pabellón Dorado, el santuario Meiji y una plantación de té cercana al monte Fuji se entrelazan con recuerdos de Osaka y con la relación personal de la autora con Japón.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda. En tapa blanda, sus 144 páginas se llevan fácil en bolso y se leen de una sentada; no hay edición en tapa dura ni en Kindle según lo disponible.",
+      "texto": "El imposible retorno (Panorama de narrativas) tiene 144 páginas y se presenta en tapa blanda. Editorial Anagrama publica esta edición en castellano de Amélie Nothomb dentro de la colección Panorama de narrativas, con fecha de publicación del 2027-02-03.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Psicopompo (Panorama de narrativas) comparte con El imposible retorno (Panorama de narrativas) la autoría de Amélie Nothomb y su pertenencia a la misma colección. El imposible retorno desarrolla una experiencia autobiográfica concreta: el regreso a Japón con Pep Beni y los recuerdos de Osaka, mientras Psicopompo se presenta como otro título independiente de la autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788433949233"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e46da720174798f",
-  "origen": "meta-web"
+  "fuente_hash": "4f5da8c1870d8c9e",
+  "origen": "copilot-web"
 }

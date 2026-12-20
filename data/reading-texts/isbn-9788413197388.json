@@ -1,31 +1,45 @@
 {
   "id": "isbn-9788413197388",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un texto breve sobre un plan de igualdad, firmado por varias autoras y autores. No encaja con quien espere una novela o una lectura infantil, porque su planteamiento es formativo y colectivo.",
+      "texto": "Claudia Pennese y siete firmas más encabezan Plan de igualda., publicado por Universidad del País Vasco. La autoría colectiva y el sello universitario marcan su carácter de documento de trabajo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, por lo que Plan de igualda. se lee y se anota en papel, sin alternativa en Kindle o audiolibro entre los formatos disponibles. Sus 110 páginas y su autoría colectiva, con Claudia Pennese y Noemí Gómez Lobo entre las firmas, lo hacen práctico para llevar a una reunión y marcar apartados. La edición de Universidad del País Vasco, publicada el 2026-03-03, sirve para consulta rápida sobre la mesa más que para una lectura larga de sillón.",
+      "texto": "Universidad del País Vasco edita Plan de igualda. en tapa blanda de 110 páginas, en castellano, con fecha editorial del 3 de marzo de 2026. Es un volumen breve de autoría colectiva encabezada por Claudia Pennese. No constan Kindle, audiolibro ni tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
-        "numero_paginas",
         "autores",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Maternidades a debate en la producción cultural reúne también varias firmas en torno a un debate cultural. Plan de igualda. se presenta como plan, con autoría colectiva universitaria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413197906"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c2ef13f61a0076b",
+  "fuente_hash": "43402d309180c85b",
   "origen": "meta-web"
 }

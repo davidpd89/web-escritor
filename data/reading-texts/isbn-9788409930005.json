@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788409930005",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales de la intervención social y la relación de ayuda que quieren usar el cuento como herramienta, como propone Cuentoterapia social: El cuento como herramienta en la intervención social y la relación de ayuda de Marian López Muñoz. No encaja con quien busca solo lectura de cuentos sin aplicación profesional, porque se incluye en Manuales y formación, Familia y Poder y política.",
+      "texto": "Profesionales de la intervención social que usan relatos en la relación de ayuda encuentran aquí el cuento como herramienta de trabajo. Marian López Muñoz desarrolla esa aplicación en 296 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir entre Tapa dura, Tapa blanda y Kindle; los tres recogen las 296 páginas de la edición de María Ángeles López Muñoz. La Tapa blanda aligera el transporte a sesiones, la Tapa dura resiste uso continuo en consulta y Kindle permite llevar Cuentoterapia social: El cuento como herramienta en la intervención social y la relación de ayuda en el móvil.",
+      "texto": "Marian López Muñoz suma 296 páginas con tres vías: tapa dura, tapa blanda y Kindle. María Ángeles López Muñoz consta como editorial de la tapa blanda en castellano, fechada el 2026-10-28. No hay audiolibro para Cuentoterapia social.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juegos y terapia para adolescentes: 150 actividades para mejorar la autoestima, la comunicación y aprender a afrontar los desafíos también usa recursos prácticos en contextos de ayuda. Su propuesta se organiza en 150 actividades para adolescentes, mientras Cuentoterapia social gira alrededor del cuento en la intervención social.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387974435"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68c16fa5e309dc0a",
+  "fuente_hash": "27828c3683cd07a7",
   "origen": "meta-web"
 }

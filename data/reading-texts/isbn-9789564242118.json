@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee poesía breve centrada en dormir y despertar. La piel soñando: Poemario sobre dormir y despertar, de Omar Medina, tiene 58 páginas y se encuadra en poesía. No encaja con quien busca novela extensa o ensayo político.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La edición en tapa blanda de Ediquid, de 58 páginas, ocupa poco en la mesita y se puede subrayar para volver a versos sobre dormir y despertar. En Kindle, La piel soñando: Poemario sobre dormir y despertar, de Omar Medina, se lleva entero en el móvil para lecturas cortas.",
+      "texto": "La piel soñando: Poemario sobre dormir y despertar, de Omar Medina, organiza sus poemas alrededor del sueño. Ediquid lo publica en 58 páginas de poesía en castellano. Dormir y despertar separan este poemario de la batalla perdida de Omar Medina.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Omar Medina publica La piel soñando: Poemario sobre dormir y despertar con Ediquid en tapa blanda y Kindle. El impreso poético sobre dormir y despertar suma 58 páginas en castellano. Kindle deja los poemas del sueño de Omar Medina sin ese volumen breve de 58 páginas. Ediquid fecha esta edición el 2026-10-05.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "CANTOS A LA SOLEDAD Poemario comparte la forma breve del poemario, con la soledad como motivo anunciado. La piel soñando: Poemario sobre dormir y despertar, de Omar Medina, se organiza en cambio alrededor del sueño y el despertar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781257910861"
       ]
     }
   ],

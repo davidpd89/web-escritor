@@ -1,28 +1,49 @@
 {
   "id": "isbn-9781021214935",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la meditación cristiana y las reflexiones religiosas sobre la predicación. Su contenido espiritual responde a intereses distintos de los de quienes buscan una narración de ficción o un manual de desarrollo personal.",
+      "texto": "Luis de la Puente ((S I )) interesa a quien lee meditaciones espirituales jesuitas en textos antiguos. Esta parte segunda continúa la tercera parte de las meditaciones hasta el fin de su predicación.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Christo hasta el fin de su predicación marca el tramo final de meditaciones reunido en esta parte segunda. Luis de la Puente ((S I )) continúa así la tercera parte de las meditaciones dentro de sus Obras Espirituales. El enfoque es meditativo y sigue el orden de esa predicación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 516 páginas en castellano. Su extensión permite plantear la lectura en sesiones sucesivas de meditación y reservar el ejemplar físico para consultas posteriores.",
+      "texto": "516 páginas en tapa blanda tiene esta parte segunda en Legare Street Press, edición de 2023 en castellano. Es el único formato disponible para este tramo de las Obras Espirituales. No hay Kindle ni audiolibro de este tomo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Exercicios Espirituales De Retiro... comparte la práctica de la meditación y el retiro espiritual. Aquí el contenido se concentra en Christo hasta el fin de su predicación, dentro de las Obras Espirituales.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021298300"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d33dd5fe22d6938a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6ee3ae9078b7dac9",
+  "origen": "meta-web"
 }

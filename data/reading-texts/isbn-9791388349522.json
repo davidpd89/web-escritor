@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791388349522",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su temática encaja con estudiantes y profesionales interesados en la planificación empresarial y los centros de distribución. El carácter especializado de la materia lo diferencia de las introducciones generales a la economía y de los libros sobre gestión empresarial sin una orientación logística concreta.",
+      "texto": "Centros de distribución y enfoque integral definen el trabajo colectivo encabezado por Francisco Javier Torres Barajas. Doce autores firman una obra de planeación y desarrollo, orientada a ese ámbito logístico concreto.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 272 páginas en castellano y está orientada a la consulta de una materia especializada. El soporte impreso permite incorporar anotaciones, marcar apartados y recuperar conceptos durante sesiones de estudio o trabajo relacionadas con la planificación de centros de distribución.",
+      "texto": "Planeación y desarrollo de centros de distribución: Enfoque integral sale con Liberlibro.com A.c. en tapa blanda y 272 páginas. La edición colectiva en castellano, fechada el 2026-10-15, no cuenta con Kindle ni audiolibro.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gestión de Procesos de Negocio (BPM). De la estrategia a la automatización inteligente con inteligencia artificial comparte gestión empresarial con Planeación y desarrollo de centros de distribución: Enfoque integral. Martha Leticia Rujano Silva pone el foco en procesos y automatización, frente a la planeación de centros de distribución.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388349799"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a55488d1781926a2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8f98885f52ef8cd7",
+  "origen": "meta-web"
 }

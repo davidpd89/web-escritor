@@ -1,27 +1,50 @@
 {
   "id": "isbn-9788448272029",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de arte y diseño dispuestos a abordar un volumen de 300 páginas de Diana Padrón y Rafael Pinilla Melguizo. Quien prefiera una introducción muy breve o una obra de ficción encontrará aquí una extensión y un enfoque diferentes.",
+      "texto": "Coeditado por Diana Padrón y Rafael Pinilla Melguizo, Todo lo sólido se desvanece en el aire suma 300 páginas en Generalitat Valenciana. Llega el 1 de enero de 2027 en castellano para quienes buscan un desarrollo extenso en este ámbito.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en Tapa blanda hace más manejable un libro de 300 páginas para leer en casa o llevarlo en una bolsa. Para consultas frecuentes, la cubierta flexible exige algo más de cuidado que una rígida.",
+      "texto": "Disponible únicamente en Tapa blanda, Todo lo sólido se desvanece en el aire reúne 300 páginas en Generalitat Valenciana. Su edición tapa blanda figura en castellano con el ISBN 9788448272029.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a En algún lugar. Txema Rodríguez, de Paz Puente Greene, Txema Rodríguez, comparte la edición de Generalitat Valenciana en tapa blanda. Su contraste para quien lee aparece frente a Joana Vasconcelos: Floración, de Instituto Valenciano de Arte Moderno, por el organismo que respalda el catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "formato_edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448272012",
+        "isbn-9788448271954"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59a24791750f729c",
-  "origen": "meta-web"
+  "fuente_hash": "db4eca2d60083563",
+  "origen": "gemini-web"
 }

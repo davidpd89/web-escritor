@@ -1,33 +1,38 @@
 {
   "id": "isbn-9788410093454",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las criptomonedas y su dimensión económica, especialmente a quienes buscan una aproximación crítica al fenómeno. Sus 152 páginas están dedicadas a un asunto concreto, frente a las necesidades de quien busca una introducción general a la economía.",
+      "texto": "Criptomonedas sin espejismos, de Carlos de Anta Puig, aborda las criptomonedas desde la economía. Sus 152 páginas plantean una lectura concentrada en ese mercado, no en transformación digital de empresas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite trabajar sobre sus 152 páginas, subrayar conceptos y conservar anotaciones junto al texto. Kindle facilita consultar términos relacionados con las criptomonedas mediante las funciones de búsqueda del lector digital.",
+      "texto": "Carlos de Anta Puig publica Criptomonedas sin espejismos en tapa blanda y Kindle con Digital Reasons. El impreso económico suma 152 páginas en castellano sobre criptomonedas. Kindle reproduce ese análisis de 152 páginas sin encuadernación.",
       "evidencias": [
+        "autores",
         "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la digitalización de la actividad económica con (ADGD352PO) Transformación digital de la empresa, de María José Rivas. La diferencia está en el objeto de estudio: Carlos de Anta Puig centra su obra en las criptomonedas, mientras que María José Rivas aborda la transformación tecnológica del ámbito empresarial.",
+      "texto": "(ADGD352PO) Transformación digital de la empresa se centra en la empresa y su transformación digital. Criptomonedas sin espejismos, de Carlos de Anta Puig, se limita en cambio a las criptomonedas dentro de la economía.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388334429"
@@ -36,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "add7c2b1d026a166",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cc0c51cb38818fa2",
+  "origen": "meta-web"
 }

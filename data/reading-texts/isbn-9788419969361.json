@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías y memorias interesados en Xavier Cugat y en la rumba que anuncia el título. No encaja con quien busca ficción, porque se presenta como autobiografía y tiene 302 páginas.",
+      "texto": "Xavier Cugat firma su autobiografía como rey de la rumba en Yo, Cugat: Autobiografía del rey de la rumba: 85 (Periplos). El volumen pertenece a Periplos y se centra en su propia trayectoria.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Fórcola Ediciones en castellano, sin versión para leer en el móvil ni para escuchar. Yo, Cugat: Autobiografía del rey de la rumba: 85 (Periplos) tiene 302 páginas, así que el papel flexible ayuda a llevarlo fuera de casa o a leerlo en trayectos. Para regalo o para conservarlo junto a otros libros de biografías y memorias y de arte y diseño, habrá que contar con ese acabado en tapa blanda.",
+      "texto": "Fórcola Ediciones sacó el 2026-03-23 Yo, Cugat: Autobiografía del rey de la rumba: 85 (Periplos), de Xavier Cugat, solo en tapa blanda. El volumen en castellano suma 302 páginas, con ISBN 9788419969361, dentro de Periplos. No hay Kindle ni audiolibro entre las opciones para esta autobiografía.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "numero_paginas",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "idioma",
-        "edicion",
-        "categorias"
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autorretrato: 111 (Narrativas), de May Sarton, también pone el yo en primer plano, aunque sin el subtítulo autobiográfico de Xavier Cugat. Correspondencia, de Arnold Schönberg, cambia el relato de vida por cartas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419168993",
+        "isbn-9791399308907"
       ]
     }
   ],

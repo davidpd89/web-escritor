@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788410856103",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien estudia o trabaja con telecomunicaciones desde el derecho encuentra aquí un manual de Ana Isabel Santamaria Dacal centrado en esa materia. Sus 300 páginas lo alejan de quien busca una lectura generalista o una introducción divulgativa sin base jurídica.",
+      "texto": "El derecho de las telecomunicaciones es la materia de Manual de Derecho de las Telecomunicaciones (Monografías), de Ana Isabel Santamaria Dacal. Su carácter de manual jurídico lo orienta a estudiantes y profesionales adultos que necesitan estudiar la regulación de este sector desde una perspectiva jurídica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aranzadi lo ofrece en tapa blanda, formato manejable para consultar y subrayar un manual de 300 páginas. Para llevarlo a clase o al despacho pesa menos que una encuadernación rígida equivalente.",
+      "texto": "Las 300 páginas de Manual de Derecho de las Telecomunicaciones (Monografías) se presentan en tapa blanda. Aranzadi publicó el trabajo de Ana Isabel Santamaria Dacal el 28 de febrero de 2026, en castellano y dentro de la línea Monografías.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia Artificial y contratación pública (Monografías) comparte con Manual de Derecho de las Telecomunicaciones (Monografías) el estudio jurídico de actividades relacionadas con la tecnología. El título de Aranzadi LA LEY delimita su asunto a la inteligencia artificial en la contratación pública, mientras que Ana Isabel Santamaria Dacal se centra en el derecho aplicable a las telecomunicaciones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410856813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "705c39f206f42835",
-  "origen": "meta-web"
+  "fuente_hash": "c5ef28c637931089",
+  "origen": "copilot-web"
 }

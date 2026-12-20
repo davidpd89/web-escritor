@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Biografías y memorias interesados en el relato de una vida larga, como propone La peregrina: Memorias de una mujer octogenaria de Noemi Lorenzo. No encaja con quien busque novela histórica, ensayo académico o guía práctica.",
+      "texto": "Relato memorialístico centrado en la voz de una mujer octogenaria, firmado por Noemi Lorenzo. Quien busque un testimonio vital en primera persona y con vínculo histórico encontrará aquí una obra breve de 190 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 190 páginas resultan manejables para lectura reposada y para regalo. En Kindle, el mismo texto de Hola Publishing Internacional se lleva entero en el móvil y ocupa poco espacio.",
+      "texto": "Hola Publishing Internacional publica este título en tapa blanda con 190 páginas y también figura en Kindle. El ejemplar impreso corresponde a la edición en castellano de Tapa blanda · Hola Publishing Internacional.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el enfoque de testimonio vital con Andrea. Memorias con nombre de mujer, de Maria Rosa Pérez Pérez, aunque La peregrina: Memorias de una mujer octogenaria acota su perspectiva desde la vejez octogenaria. Frente a Historias familiares en el siglo XX, de Fernando Marín Soto, aquí el eje recae en el recorrido personal de Noemi Lorenzo más que en costumbres y economía colectivas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388580529",
+        "isbn-9781637659540"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "500f7db3816744a3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

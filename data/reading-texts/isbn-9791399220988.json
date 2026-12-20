@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los promesas perdidos de Kántor encaja con lectores que buscan una novela de fantasía y misterio en clave de narrativa contemporánea. Por su extensión de 216 páginas, puede resultar breve para quienes prefieren grandes sagas de fantasía extensa o relatos estrictamente realistas.",
+      "texto": "Kántor da nombre al mundo de Los promesas perdidos de Kántor, de Ángel Martín Cañas. La editorial lo sitúa entre fantasía y misterio, en 216 páginas. También aparece narrativa contemporánea entre las etiquetas editoriales, junto a fantasía y misterio.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Mágica Narrativa presenta los 216 páginas de la obra en un volumen manejable y ligero. Este formato permite transportarla con facilidad para leer fuera de casa o regalar en formato físico.",
+      "texto": "216 páginas en tapa blanda publica Editorial Mágica Narrativa, en castellano, de Los promesas perdidos de Kántor. Es el único formato disponible, sin Kindle ni audiolibro, para esta novela de Ángel Martín Cañas entre fantasía y misterio. La edición lleva el ISBN 9791399220988 y fecha de publicación 2026-11-04.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "titulo",
+        "autores",
+        "categorias",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El exorcismo de las hadas: Perversas realidades: libro 1 también combina fantasía y un elemento oscuro, las hadas y el exorcismo. Los promesas perdidos de Kántor pone el acento en Kántor y en los promesas perdidos de su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388108280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a38afda0f6878d57",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

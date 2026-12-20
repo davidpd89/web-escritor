@@ -4,27 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de leer: Ensayos literarios (Narrativa), de W. H. Auden, encaja con lectores adultos interesados en el ensayo literario y en la poesía. Quien busque una novela o una lectura ligera no encontrará aquí ese formato, porque el libro reúne ensayos.",
+      "texto": "W. H. Auden reúne ensayos literarios en El arte de leer: Ensayos literarios (Narrativa). Leer como arte centra un volumen de ensayo de 472 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 472 páginas se prestan a la lectura pausada y a la consulta por ensayos. Es la única presentación disponible, adecuada para subrayar y volver a pasajes concretos.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Un poema no escrito (Libre libro) comparte autor con El arte de leer: Ensayos literarios (Narrativa), pero el primero es poesía y el segundo reúne ensayos literarios. Quien disfrute de la voz en verso encontrará en los ensayos otra forma de acercarse a la lectura.",
+      "modulo": "que_formato_elegir",
+      "texto": "Lumen publica El arte de leer: Ensayos literarios (Narrativa) en tapa blanda y en Kindle. La edición impresa alcanza 472 páginas en castellano.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un poema no escrito (Libre libro), de W. H. Auden, comparte autor con El arte de leer: Ensayos literarios (Narrativa). Uno anuncia un poema no escrito; el otro, ensayos literarios sobre el arte de leer.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791387766290"
@@ -33,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7b85852f446f1c1",
+  "fuente_hash": "d343cfcc8a4ebaa2",
   "origen": "meta-web"
 }

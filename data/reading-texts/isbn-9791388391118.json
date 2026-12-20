@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance de Belén Mezcua en una lectura breve de 234 páginas. Amor sempiterno se lee como narrativa contemporánea en castellano y no encaja con quien evita el romance como eje central.",
+      "texto": "Amor sempiterno, de Belén Mezcua, se sitúa en romance y la editorial lo incluye también en narrativa contemporánea, así que el eje amoroso convive con ese marco contemporáneo. El propio título, con sempiterno, anuncia un amor planteado como duradero, no como un encuentro pasajero nombrado en la cubierta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 234 páginas de Editorial Cuadranta. Ese formato facilita llevarlo en bolso y subrayar, sin alternativa en dura o digital en esta ficha.",
+      "texto": "Editorial Cuadranta lo publica en castellano el 2026-10-23 en tapa blanda, con 234 páginas. Entre los formatos disponibles no figuran Kindle ni audiolibro, por lo que la compra de Amor sempiterno queda limitada a ese volumen impreso de Belén Mezcua.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas a Marlena. De niebla y luz comparte vecindad narrativa con Amor sempiterno, pero su título se organiza como cartas a Marlena. Belén Mezcua nombra en cambio un amor sempiterno, sin destinataria ni cartas en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388202865"
       ]
     }
   ],

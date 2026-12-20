@@ -1,32 +1,41 @@
 {
   "id": "isbn-9788411620000",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja o estudia derecho y necesita un análisis centrado en gobernanza algorítmica y protección de datos en la era digital. No encaja con quien busca ficción o una introducción general sin base jurídica.",
+      "texto": "Gobernanza algorítmica, transformación local sostenible y protección de datos en la era digital resumen el estudio para quien trabaja esos cruces jurídicos. Jose Carlos Espigares Huete y Jose Antonio firman el volumen de Estudios.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gobernanza algorítmica y transformación digital (Estudios) se presenta en Tapa blanda, con 100 páginas. Es edición de Aranzadi incluida en derecho, ligera para llevar a clase o al despacho y cómoda para subrayar el estudio sobre protección de datos y gobernanza algorítmica.",
+      "texto": "Aranzadi deja Gobernanza algorítmica y transformación digital en 100 páginas en tapa blanda, dentro de Estudios. No consta otro formato para el estudio de Jose Carlos Espigares Huete y Jose Antonio.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "editorial",
-        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blockchain: un desafío legal (Monografía), de Ana Isabel Quiroz Ruiz, se ocupa de cadenas de bloques públicas, contratos inteligentes y criptoactivos. Este estudio amplía el foco a gobernanza algorítmica, transformación local sostenible y protección de datos.",
+      "evidencias": [
         "sinopsis_editorial",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610265"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c4e2aeaeca0b399",
+  "fuente_hash": "1d98d07ad1fd91eb",
   "origen": "meta-web"
 }

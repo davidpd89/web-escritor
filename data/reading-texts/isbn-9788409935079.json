@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía y aventuras en castellano firmadas por Rubén Cano Román; Espacios Liminales I Mundo Superior tiene 401 páginas. No encaja si se busca ensayo o desarrollo personal, porque la editorial lo incluye en aventuras, fantasía.",
+      "texto": "Espacios Liminales I Mundo Superior se construye en torno a la fantasía y las aventuras, con el título lo identifica como el n.º I de su serie. Rubén Cano Román firma una obra de 401 páginas pensada para quienes buscan mundos imaginarios extensos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,20 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo en Tapa blanda, con 401 páginas en castellano editadas por Ruben Cano Roman, con fecha 2026-11-27. Para una novela de fantasía y aventuras de esa extensión, el papel sostiene la lectura continuada y el préstamo. No hay edición en Kindle entre los formatos disponibles.",
+      "texto": "Ruben Cano Roman publica Espacios Liminales I Mundo Superior en tapa blanda con 401 páginas en castellano. La edición fechada el 2026-11-27 figura con un único formato disponible en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "idioma",
+        "edicion",
         "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La quinta raza, de Alfredo Román Domínguez comparte el cruce entre fantasía y aventuras del catálogo, pero Espacios Liminales I Mundo Superior lleva el n.º I en su cabecera frente a la propuesta de Alfredo Román Domínguez. También se separa de Príncipe de Escamas Negras (VALKIRIA), de Julio San Román Cazorla por el enfoque de su título y su extensión de 401 páginas.",
+      "evidencias": [
+        "titulo",
         "categorias",
-        "titulo"
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410900790",
+        "isbn-9788412825138"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "63dfb6c30c1728e6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

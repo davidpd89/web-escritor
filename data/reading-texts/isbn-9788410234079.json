@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gagarin o la triste certeza de viajar solo, de José Moreno, encaja con quien prefiere relatos y lecturas que se pueden interrumpir entre pieza y pieza. El volumen suma 176 páginas, así que cada sesión puede cerrarse sin dejar una trama larga a medias. No encaja con quien busque una sola novela, un final único o literatura infantil.",
+      "texto": "José Moreno titula su libro Gagarin o la triste certeza de viajar solo, una formulación que une el nombre Gagarin con viajar solo. La editorial lo incluye en narrativa contemporánea y consta de 176 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Navaja Suiza Editores lo publica en tapa blanda, sin otro formato en esta ficha. Las 176 páginas pesan poco, caben en un bolso y permiten leer un relato en una pausa y guardar el libro sin marcar la cubierta rígida. Para conservarlo años, la cubierta flexible necesita hueco propio en la estantería.",
+      "texto": "Gagarin o la triste certeza de viajar solo se ofrece impreso en tapa blanda, en castellano, desde La Navaja Suiza Editores. Son 176 páginas, sin Kindle ni audiolibro citados. La referencia concreta lleva fecha 2024-10-23 e ISBN 9788410234079.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos del vacío, de Andrés Riquelme Peña, se presenta desde el título como un conjunto de cuentos. Gagarin o la triste certeza de viajar solo, de José Moreno, se diferencia por poner en primer plano a Gagarin y la idea de viajar solo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789560116789"
       ]
     }
   ],

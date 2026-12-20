@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías y memorias interesados en La casa de mi madre: La lucha de una hija por la libertad (GROU), de Shari Franke. Quien busque ficción encontrará un relato de vida en 368 páginas.",
+      "texto": "Shari Franke narra La casa de mi madre: La lucha de una hija por la libertad desde las biografías y memorias. La relación madre e hija y esa lucha por la libertad definen el conflicto central anunciado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La casa de mi madre: La lucha de una hija por la libertad (GROU), de Shari Franke, se ofrece en tapa blanda en la edición de Montena, con 368 páginas. En papel permite subrayar, poner notas al margen y marcar pasajes de estas memorias para volver a ellos o comentarlos. La cubierta blanda aligera un volumen de ese grosor para leerlo por sesiones, llevarlo en un bolso y prestarlo al terminar.",
+      "texto": "368 páginas en tapa blanda forman La casa de mi madre: La lucha de una hija por la libertad (GROU), de Shari Franke, en castellano. Montena publicó esta edición el 2025-09-25 dentro de GROU, clasificada en biografías y memorias. Entre los formatos disponibles figura esa edición impresa, sin Kindle ni audiolibro que ofrezcan una alternativa digital o en audio.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
+        "idioma",
         "editorial",
-        "categorias",
-        "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El amor de una madre, de Brian Edlin, comparte la figura materna en el título, pero la formula desde el amor y no desde la lucha por la libertad. Libro de familia: Historia de un corazón itinerante (No ficción), de Amparo Aragón, amplía el marco a la familia y a un corazón itinerante.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798182960311",
+        "isbn-9788410274808"
       ]
     }
   ],

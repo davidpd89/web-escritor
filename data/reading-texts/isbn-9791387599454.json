@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de poesía que prefieren volúmenes cortos, aquí de 86 páginas. No encaja con quien busca narrativa juvenil con personajes y trama, pese a la clasificación editorial mencionada.",
+      "texto": "José María RosalVelázquez-Gaztelu publica A solo un paso: 108 (Los Versos de Cordelia). Reino de Cordelia lo incluye en novela juvenil y poesía, con la colección indicada en el título.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
+        "autores",
+        "titulo",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, adecuada para transportar un libro de 86 páginas en un bolso o mochila. No consta opción en Kindle ni en tapa dura para leer en pantalla o conservar como ejemplar rígido.",
+      "texto": "Reino de Cordelia S.l. publica A solo un paso: 108 (Los Versos de Cordelia), de José María RosalVelázquez-Gaztelu, en tapa blanda de 86 páginas. La edición en castellano está fechada el 30 de marzo de 2026. No consta Kindle, por lo que ese volumen de la colección es el único formato registrado.",
       "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como la vida: 110 (Los Versos de Cordelia), de Alicia Mariño Espuelas, comparte colección y numeración cercana, 110 frente a 108. A solo un paso se distingue por su título breve y por José María RosalVelázquez-Gaztelu como autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387599430"
       ]
     }
   ],

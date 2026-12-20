@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de autoayuda que buscan un planteamiento directo sobre intentar y optimizarse, como indica su subtítulo. No encaja con quien quiere novela, biografía o un manual universitario con bibliografía académica.",
+      "texto": "Doctor Aldo formula Optimízate como imperativo y lo explica con Lo único imposible es aquello que no intentas. Son 240 páginas en No Ficción - Salud y bienestar, clasificadas en desarrollo personal. Tubolsillo lo fecha el 2026-09-03.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura entre los formatos disponibles. Sus 240 páginas en cartoné aguantan el subrayado y quedan bien como regalo de mesa; al no haber blanda ni digital listados, es la única opción para este título.",
+      "texto": "Tubolsillo publica Optimízate en tapa dura como única variante, fechada el 2026-09-03. El volumen de Doctor Aldo suma 240 páginas en castellano, con ISBN 9791387739492. No figura una opción en Kindle junto a esa referencia.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Homo Solver: Los 15 problemas que deberás resolver para que tu vida valga la pena (No Ficción - Salud y bienestar), de Álex Rovira, Francesc Miralles, organiza la propuesta en 15 problemas, frente al imperativo Optimízate. Bienestar: Habitar el equilibrio, de Silvia Caselles Martínez, pone el equilibrio en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387739508",
+        "isbn-9788409915750"
       ]
     }
   ],

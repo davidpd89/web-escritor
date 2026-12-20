@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Terror y Fantasía que siguen la serie de Jay Kristoff; el título lo identifica como el n.º 56. Con 980 páginas en tapa blanda, no encaja con quien busque una novela breve o una entrada autoconclusiva a la saga.",
+      "texto": "Jay Kristoff firma El imperio del amanecer, título que lo identifica como el n.º 56 de Noches Negras. Sus 980 páginas y su clasificación en aventuras, fantasía y terror marcan una lectura extensa dentro de esa colección.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 980 páginas de Nocturna Ediciones permiten subrayar y transportar un tomo extenso. Al figurar solo Tapa blanda entre los formatos disponibles, la decisión es esa edición para lectura seguida en casa o fuera.",
+      "texto": "Nocturna Ediciones publica El imperio del amanecer en tapa blanda y en castellano. El dato decisivo es su volumen: 980 páginas en un solo tomo, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "titulo",
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rey Dolor: 53 (Noches Negras), de Joe Hill, comparte colección con El imperio del amanecer: 56 (Noches Negras). La cercanía es de serie editorial y de tono oscuro sugerido por ambos títulos, con autores distintos, Jay Kristoff frente a Joe Hill.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387690595"
       ]
     }
   ],

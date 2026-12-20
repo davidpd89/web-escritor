@@ -4,20 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que siguen a Alice Kellen y quieren empezar la serie Deja que ocurra por su primera entrega. El título lo identifica como el n.º 1, así que conviene leerlo antes que la continuación. No encaja con quien busque una novela autoconclusiva o un género distinto al romance.",
+      "texto": "Biblioteca Alice Kellen incluye Todo lo que nunca fuimos, identificado en el título como Deja que ocurra, 1, con 352 páginas. Booket lo fecha el 2026-06-17 en castellano, como primera entrega del romance antes de su continuación.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, en libro de bolsillo de Booket. Sus 352 páginas lo hacen manejable para llevarlo en el bolso y leerlo fuera de casa. Es una opción práctica para quien quiera empezar la serie sin ocupar mucho espacio en la estantería.",
+      "texto": "Booket anuncia Todo lo que nunca fuimos para el 2026-06-17 como libro de bolsillo en castellano, dentro de Biblioteca Alice Kellen. Alice Kellen suma 352 páginas en tapa blanda, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "edicion",
+        "idioma",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todo lo que somos juntos (Deja que ocurra, 2) (Biblioteca Alice Kellen), de Alice Kellen, continúa al n.º 1 en la misma biblioteca. Deja que ocurra: Todo lo que nunca fuimos + Todo lo que somos juntos, de Alice Kellen, los reúne en un volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408320258",
+        "isbn-9788408323310",
+        "isbn-9788408317074"
       ]
     }
   ],

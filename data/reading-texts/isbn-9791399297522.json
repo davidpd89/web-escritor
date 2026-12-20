@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inventario del tránsito se dirige a lectores interesados en la poesía escrita en castellano. Su pertenencia al género poético lo distingue de las obras destinadas a quienes buscan una narración extensa, una trama novelesca o una lectura de carácter práctico.",
+      "texto": "Poemas breves reunidos en 130 páginas articulan Inventario del tránsito, obra de Jorge Enrique González Pacheco. Encaja con lectores de poesía contemporánea en castellano que busquen una entrega contenida de Ápeiron Ediciones.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 130 páginas en un volumen físico de extensión contenida. Este formato permite alternar sesiones de lectura, señalar pasajes y volver a ellos sin necesidad de utilizar un dispositivo electrónico.",
+      "texto": "Ápeiron Ediciones distribuye Inventario del tránsito únicamente en tapa blanda, con 130 páginas fechadas el 15 de octubre de 2026. Es una edición unitaria en rústica sin variantes digitales ni sonoras registradas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Criptofanía (Eria), de Jorge Fernández Gonzalo, Inventario del tránsito comparte la forma poética pero evita el registro erótico explícito que adelanta su sinopsis. Frente a Donde duermen los inviernos, de Soledad González Vaquero, mantiene el pulso lírico en un volumen de extensión acotada.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388299469",
+        "isbn-9788412957259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a14ecf9f9635f8c7",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

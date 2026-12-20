@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788448620530",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes que necesitan matemáticas aplicadas a la economía en un manual universitario de 400 páginas. No encaja con quien busca divulgación ligera o lectura de ocio.",
+      "texto": "Matemáticas para Economía con marca UNIVERSIDAD define el manual de J. Palencia y M.c. Garcia Llamas. Su clasificación en manuales y formación y economía y empresa confirma el uso universitario declarado.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda para este manual de 400 páginas, así que el uso previsto es en papel: llevarlo a clase, abrirlo junto a los apuntes y subrayar o anotar al margen. Al ser un volumen grueso, pesa más que un cuaderno y conviene dejarlo en el escritorio si se consulta a diario. No hay versión para buscar fórmulas en pantalla ni para llevarlo en el móvil.",
+      "texto": "400 páginas en tapa blanda suma Mcgraw-hill Interamericana de España para Matemáticas para Economía (UNIVERSIDAD). J. Palencia y M.c. Garcia Llamas firman la edición en castellano de 2022.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cálculo aplicado a la empresa y los negocios orienta el cálculo hacia la gestión empresarial. Matemáticas para Economía (UNIVERSIDAD), en cambio, declara nivel universitario y pone la Economía como destino de la materia.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410409767"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3ca8d77605f7d70",
+  "fuente_hash": "7e9f75404e290444",
   "origen": "meta-web"
 }

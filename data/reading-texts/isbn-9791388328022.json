@@ -4,20 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "David McCullough dedica 528 páginas al nacimiento de una nación fechado en 1776, para quien lee historia con calma. Quien quiera una lectura breve de una tarde tendrá aquí una extensión muy distinta.",
+      "texto": "David McCullough centra 1776: El nacimiento de una nación en el año 1776 y en ese nacimiento que anuncia el subtítulo. Ciudadela Libros lo publica como historia, con 528 páginas para desarrollar ese momento fundacional. Quien busque un relato histórico extenso sobre 1776, firmado por David McCullough, tiene aquí esa propuesta concreta en castellano.",
       "evidencias": [
         "autores",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un tomo de 528 páginas en tapa blanda pesa menos que en una presentación rígida y se maneja mejor en un sillón. Es el único formato recogido.",
+      "texto": "Ciudadela Libros presenta 1776: El nacimiento de una nación en castellano y en tapa blanda, desde el 2026-06-03. La edición de David McCullough alcanza 528 páginas y lleva el ISBN 9791388328022. No hay Kindle, tapa dura ni audiolibro entre los formatos disponibles para este volumen de historia.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "isbn13",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "América es nombre de mujer. Indias, mestizas y criollas en un nuevo mundo, de María del Carmen Saavedra Inaraja, comparte el mundo americano con 1776: El nacimiento de una nación. David McCullough se fija en 1776, mientras María del Carmen Saavedra Inaraja pone el foco en indias, mestizas y criollas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788415436829"
       ]
     }
   ],

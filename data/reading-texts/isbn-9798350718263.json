@@ -4,20 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que quieren conocer a Sofía I Cardona en un libro de 138 páginas. Es una extensión para leer en pocas sesiones, no una novela de largo recorrido. Quien busque una trama desarrollada durante cientos de páginas debería mirar otro título.",
+      "texto": "Todo pasa lleva la firma de Sofía I Cardona y Non Fiction lo sitúa en narrativa contemporánea. La fecha registrada es 2024-04-08, el idioma es castellano y la extensión alcanza 138 páginas. Quien busque una novela contemporánea de esa extensión, sin serie ni subtítulo que delimite un tema, tiene aquí los datos editoriales que la definen.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
+        "editorial",
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda de Non Fiction, en un volumen de 138 páginas fácil de llevar en el bolso. Se puede leer fuera de casa sin cargar un tomo grueso y prestarlo después. No consta edición en pantalla para quien prefiera el móvil.",
+      "texto": "Non Fiction registra Todo pasa únicamente en tapa blanda, con 138 páginas. La referencia 9798350718263 está fechada el 2024-04-08 y en castellano. Kindle y audiolibro no aparecen como alternativas para Sofía I Cardona en este título.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mis tardes en el pequeño café de Tokio: La gran maestra del healing fiction japonés: 1 sitúa su título en un café de Tokio, un escenario concreto ausente del título Todo pasa. Mis lunes con aroma a matcha: La gran maestra del healing fiction japonés: 2 también nombra un lugar y un aroma, frente a la fórmula breve de Sofía I Cardona.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408317456",
+        "isbn-9788408303466"
       ]
     }
   ],

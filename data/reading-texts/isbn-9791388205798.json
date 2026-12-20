@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan del humor y de las piezas narrativas breves, tanto escritas como gráficas. Su combinación de relatos y viñetas responde menos a quienes prefieren una novela extensa con una única trama.",
+      "texto": "Viñetas y relatos articulan Estamos hechos de partes que nos falt_n: Viñetas y relatos (Cuentahílos), obra de Roberto Villar Blanco de 154 páginas. Combina el registro gráfico con piezas narrativas cortas en una extensión media.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 154 páginas de viñetas y relatos. Su extensión y la combinación de piezas breves permiten repartir la lectura en sesiones cortas y transportar el ejemplar con facilidad.",
+      "texto": "Sílex Ediciones edita Estamos hechos de partes que nos falt_n: Viñetas y relatos (Cuentahílos) en tapa blanda y castellano. Sus 154 páginas corresponden a la publicación fechada el 2026-12-09, sin alternativa digital ni en tapa dura.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Piscolabis de humor se acerca a Estamos hechos de partes que nos falt_n: Viñetas y relatos (Cuentahílos) por el cruce con el humor breve, pero el libro de Roberto Villar Blanco concentra la firma en un solo autor. Tzompantli nuestro de cada día / Our Daily Tzompantli ofrece otro contraste de tono y estructura dentro del catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399291995",
+        "isbn-9786073880398"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3f6721be6301b577",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

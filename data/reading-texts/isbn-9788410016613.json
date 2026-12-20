@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que disfruten moverse y jugar con el baile en Baila (ILUSTRADOS), de Pato Mena. No encaja con lectores que busquen una novela con trama, porque la editorial lo incluye en infantil y tiene 48 páginas.",
+      "texto": "Baila (ILUSTRADOS) anuncia en mayúsculas su carácter ilustrado y lo firma Pato Mena para público infantil. A Buen Paso Editorial lo publica en castellano el 19 de octubre de 2026, con el baile como única palabra del título principal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Baila (ILUSTRADOS), de Pato Mena, se ofrece en tapa dura, con 48 páginas en castellano. La cubierta rígida aguanta la lectura repetida en casa o en clase y protege las páginas con el uso de niños. Sirve para leer en voz alta, para seguir el movimiento y para regalar.",
+      "texto": "48 páginas en tapa dura forman Baila (ILUSTRADOS), de Pato Mena. A Buen Paso Editorial lo fecha el 19 de octubre de 2026 en castellano, sin Kindle ni otro formato entre los disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animales, de Susaeta Ediciones, reúne cuentos ilustrados con animales protagonistas según su descripción en el catálogo. Baila (ILUSTRADOS) se anuncia desde una acción, bailar, y no desde un grupo de protagonistas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370341589"
       ]
     }
   ],

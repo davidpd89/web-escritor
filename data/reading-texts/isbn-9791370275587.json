@@ -1,42 +1,51 @@
 {
   "id": "isbn-9791370275587",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "SEA_A_1698_07. Técnicas de control de plagas. SEA_C_001_4B, de Beatriz Coronado García, apunta a quien se forma en control de plagas. La unidad 07 se distingue por las técnicas, no por la identificación de especies.",
+      "texto": "Beatriz Coronado García firma este material codificado como SEA_A_1698_07 y vinculado a SEA_C_001_4B para quienes estudian o trabajan en técnicas de control de plagas. Su encuadre responde a formación reglada o de capacitación específica.",
       "evidencias": [
+        "autores",
         "titulo",
-        "autores"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "SEA_A_1698_07. Técnicas de control de plagas. SEA_C_001_4B se presenta como una unidad numerada dentro de la serie SEA_C_001_4B. Sirve como referencia de aula o consulta técnica sobre procedimientos de control de plagas.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "146 páginas en castellano reúne IC Editorial en tapa blanda para SEA_A_1698_07, de Beatriz Coronado García, publicado el 2026-12-04. No consta Kindle ni audiolibro para esta unidad de técnicas de control de plagas de SEA_C_001_4B.",
+      "texto": "IC Editorial publica SEA_A_1698_07. Técnicas de control de plagas. SEA_C_001_4B en tapa blanda de 146 páginas y en castellano, con fecha 2026-12-04. Carece de variantes en tapa dura, e-book o audiolibro en este catálogo bajo el ISBN 9791370275587. La extensión contenida facilita llevarlo o consultarlo como unidad formativa impresa.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
         "editorial",
         "titulo",
-        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "fecha_publicacion",
-        "formatos_disponibles"
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "SEA_A_1698_06. Reconocimiento de las diferentes técnicas de muestreo, monitorización e inspección. SEA_C_001_4B. Servicios de control de plagas/organismos nocivos precede en numeración a SEA_A_1698_07. Uno reconoce técnicas de muestreo e inspección; el otro se titula Técnicas de control de plagas.",
+      "texto": "Frente a SEA_A_1698_06. Reconocimiento de las diferentes técnicas de muestreo, monitorización e inspección. SEA_C_001_4B. Servicios de control de plagas/organismos nocivos, de Beatriz Coronado García, este título se centra en el control de plagas en vez del muestreo e inspección. Con Manual para el cuidado de personas mayores y dependientes: Técnicas de higiene, movilización, alimentación y cuidados (CICLOS FORMATIVOS), de Beatriz Coronado García coincide la autora y el registro formativo, pero cambia por completo el ámbito operativo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370274740"
+        "isbn-9791370274740",
+        "isbn-9791387764265"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4858b8be39201d6e",
-  "origen": "meta-web"
+  "fuente_hash": "9fe61cef85c64cff",
+  "origen": "gemini-web"
 }

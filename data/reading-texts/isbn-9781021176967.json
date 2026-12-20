@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "20 poemas para ser leídos en el tranvía;, de Girondo Oliverio, encaja con quien lee poesía en ratos cortos y disfruta de poemas breves. Sus 66 páginas no encajan con quien busque una novela o un poemario extenso para varias semanas.",
+      "texto": "Girondo Oliverio junta 20 poemas para ser leídos en el tranvía; en solo 66 páginas. Es poesía adulta breve y numerada, veinte piezas con el tranvía como situación de lectura anunciada desde el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 66 páginas forman un volumen ligero que se lleva en el bolsillo o en el bolso. Es la única opción disponible, por lo que no hay que decidir entre tapa dura, Kindle o audiolibro.",
+      "texto": "66 páginas en tapa blanda forman 20 poemas para ser leídos en el tranvía;, de Girondo Oliverio. Legare Street Press lo publicó el 2023-07-18 en castellano y es el único formato disponible para estos 20 poemas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Archipiélago sonoro: Poemas sinfónicos, de José María Vargas Vila, presenta poemas sinfónicos. Aquí son 20 poemas ligados al tranvía, frente a Cantos Pastorales..., de Alexander Pope, de asunto pastoril.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021217394",
+        "isbn-9781021290861"
       ]
     }
   ],

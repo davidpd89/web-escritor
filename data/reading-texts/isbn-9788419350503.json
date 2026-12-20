@@ -1,32 +1,45 @@
 {
   "id": "isbn-9788419350503",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El pensamiento esotérico asociado a Gurdjieff y el cuarto camino constituye el asunto de Gurdjieff y el cuarto camino: Un legado esotérico. Stephen A. Grant firma una obra para lectores adultos interesados en las tradiciones espirituales y su estudio. Por su temática, no responde a quien busque ficción fantástica o una novela de aventuras.",
+      "texto": "Stephen A. Grant dedica 448 páginas a Gurdjieff y el cuarto camino como legado esotérico, en Ediciones la Llave. Encaja con quien estudia a Gurdjieff en concreto, porque el título nombra su figura y el cuarto camino, no una espiritualidad genérica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 448 páginas hacen de Gurdjieff y el cuarto camino: Un legado esotérico. un volumen extenso dentro de la lectura sobre espiritualidad. Ediciones la Llave lo publica en tapa blanda y en castellano. El ejemplar físico permite avanzar por sus páginas y recuperar pasajes durante el estudio del legado esotérico anunciado en el título.",
+      "texto": "448 páginas en tapa blanda y en Kindle componen Gurdjieff y el cuarto camino: Un legado esotérico. en Ediciones la Llave. El libro de Stephen A. Grant se publica en castellano el 2026-02-26 en esos dos formatos.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
+        "autores",
         "idioma",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Filosofía espiritual: Nueve caminos para desmontar el materialismo y recuperar el sentido., de Richard White, habla de nueve caminos frente al cuarto camino de Gurdjieff. Conciencia y más allá: Una investigación que desafía lo que sabemos de la vida y la muerte (No ficción), de Mado Martínez, se centra en vida y muerte.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466673853",
+        "isbn-9788419350527"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d65a9d90cf5bf1a9",
-  "origen": "copilot-web"
+  "fuente_hash": "47131f08dfd925b7",
+  "origen": "meta-web"
 }

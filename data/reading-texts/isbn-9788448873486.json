@@ -4,36 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños pequeños que disfrutan de los personajes fantásticos durante la rutina de acostarse. Sus 10 páginas de cartón responden a las necesidades de la primera infancia, antes que a las de lectores autónomos que buscan aventuras extensas.",
+      "texto": "Rhiannon Fielding cuenta la hora de dormir de un bebé unicornio en Pequeñas manitas. Diez minutos y a la cama marca el momento de uso: antes de dormir, con un libro de cartón de 10 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
         "edicion",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede incorporarse a la rutina de acostarse mediante una lectura compartida con un adulto. Las páginas de cartón permiten que el niño participe pasando las hojas mientras escucha la historia del bebé unicornio.",
+      "texto": "Diez minutos y a la cama se lee en ese tramo previo al sueño que anuncia ¡Hora de dormir, bebé unicornio! Pequeñas manitas y el libro de cartón de 10 páginas definen una lectura breve y manipulable.",
       "evidencias": [
         "titulo",
         "edicion",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física consta de 10 páginas de cartón rígido, adecuadas para la manipulación infantil. Este soporte ofrece mayor resistencia al uso repetido que las hojas de papel fino y facilita la lectura compartida antes de dormir.",
+      "texto": "Diez minutos y a la cama - ¡Hora de dormir, bebé unicornio!, de Rhiannon Fielding, es un libro de cartón de Beascoa catalogado en tapa dura. Tiene 10 páginas, pertenece a Pequeñas manitas y lleva ISBN 9788448873486. La edición en castellano tiene fecha editorial 2026-09-10.",
       "evidencias": [
+        "titulo",
+        "autores",
         "edicion",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
+        "isbn13",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hay un... - Unicornio en el cole: ¡Busca y encuentra al unicornio en cada página! (Cuentos infantiles) también pone un unicornio en el centro, pero como busca y encuentra en el cole. Diez minutos y a la cama - ¡Hora de dormir, bebé unicornio! (Pequeñas manitas) se queda en la hora de dormir.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448874612"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b719130705dbf386",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

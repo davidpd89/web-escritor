@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388465062",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca una introducción breve a la esgrima con Manual del Sport: (Esgrima): 10 (Minor) de Antonio Viada Viladesau. Encaja con lectores de Ocio y aficiones interesados en deporte histórico; no encaja con quien espere una novela o un tratado extenso.",
+      "texto": "La esgrima es la disciplina deportiva tratada en Manual del Sport: (Esgrima): 10 (Minor), de Antonio Viada Viladesau. Su planteamiento como manual y su pertenencia a la colección Minor lo sitúan entre las lecturas dedicadas al conocimiento de este deporte. El título identifica el volumen con el número 10.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,20 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Manual del Sport: (Esgrima): 10 (Minor) de Antonio Viada Viladesau solo consta en Tapa blanda y suma 81 páginas en la edición de Agea Editora. Con publicación de 2026-09-29 en castellano, el volumen ligero cabe en la bolsa de deporte y se consulta entre asaltos sin ocupar.",
+      "texto": "Agea Editora presenta Manual del Sport: (Esgrima): 10 (Minor) en una edición de tapa blanda de 81 páginas. El texto está publicado en castellano, con ISBN 9791388465062 y fecha de publicación del 29 de septiembre de 2026.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La esgrima de florete, espada y sable: 12 (Minor), de Román de Lorca Díez, es la comparación más directa por su temática deportiva y su pertenencia a Minor. El libro de Román de Lorca Díez identifica expresamente las modalidades de florete, espada y sable, mientras que Manual del Sport: (Esgrima): 10 (Minor), de Antonio Viada Viladesau, presenta la esgrima como asunto general. Sus títulos los identifican como los números 12 y 10, respectivamente.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388465116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07808289e6575558",
-  "origen": "meta-web"
+  "fuente_hash": "8b285000b31ac79f",
+  "origen": "copilot-web"
 }

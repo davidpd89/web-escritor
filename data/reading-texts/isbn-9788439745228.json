@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El futuro es un lugar extraño, de Cynthia Rimsky, encaja con quien busca narrativa contemporánea breve, de 192 páginas. No encaja igual con quien espera un ensayo político extenso o una novela larga.",
+      "texto": "El futuro como lugar extraño da título a El futuro es un lugar extraño, de Cynthia Rimsky. La obra se sitúa en narrativa contemporánea y poder y política, con 192 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El futuro es un lugar extraño, de Cynthia Rimsky, en tapa blanda es ligero para sus 192 páginas y se transporta sin problema para leer narrativa contemporánea en ratos cortos. En Kindle se lleva en el móvil y permite retomar la lectura donde se dejó sin cargar el ejemplar. El papel encaja mejor con quien marca páginas; la pantalla, con quien lee entre trayectos.",
+      "texto": "192 páginas impresas en tapa blanda y una edición en Kindle forman las opciones de El futuro es un lugar extraño. Random House publica la tapa blanda en castellano, fechada el 3 de octubre de 2024.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yomurí / Yomurí comparte autora, Cynthia Rimsky, pero repite Yomurí en el título y no anuncia el futuro. El futuro es un lugar extraño se queda en 192 páginas y suma Kindle a la tapa blanda.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788439745211"
       ]
     }
   ],

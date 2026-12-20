@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que siguen a Megan Maxwell y buscan una historia de 496 páginas para leer con calma. Su formato de bolsillo la hace adecuada para llevarla en el bolso y leerla en trayectos. No encaja con quien busque misterio, fantasía o ensayo, porque la editorial la incluye en romance.",
+      "texto": "Nuestro largo adiós (Biblioteca Megan Maxwell) anuncia desde el título una despedida prolongada en clave de romance. Megan Maxwell lo firma dentro de Biblioteca Megan Maxwell, en libro de bolsillo de Booket. Son 496 páginas en castellano, con fecha editorial 2026-07-01.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, en edición de bolsillo, las 496 páginas se llevan con facilidad y se prestan al regalo. En Kindle, el mismo texto se lleva entero en el móvil sin cargar con el volumen. La elección depende de si se prefiere el ejemplar físico o la lectura en movilidad.",
+      "texto": "Booket lo ofrece en tapa blanda de bolsillo y en Kindle, sin audiolibro registrado. Nuestro largo adiós (Biblioteca Megan Maxwell) suma 496 páginas en la edición impresa.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "edicion"
+        "edicion",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Tú lo harías? (Biblioteca Megan Maxwell) comparte autora, Megan Maxwell, y la misma Biblioteca Megan Maxwell. Frente a la pregunta directa de aquel título, este pone el acento en un adiós largo. Ambos se mueven en el romance de la colección, pero el planteamiento nominal es opuesto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408297703"
       ]
     }
   ],

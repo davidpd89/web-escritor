@@ -1,40 +1,49 @@
 {
   "id": "isbn-9788410359673",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer sobre Capricornio dentro del zodiaco en una guía breve de Astrid Carvel. Quien busque otro signo o una historia de ficción no encontrará aquí su tema, porque el libro se concentra en Capricornio durante 128 páginas.",
+      "texto": "Capricornio es el signo al que Astrid Carvel dedica esta guía de la colección FUERA DE ESCENA. Quien busque otro signo del zodiaco encontrará un volumen distinto, porque este se limita a Capricornio.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Todos los secretos de tu signo del zodiaco es el subtítulo que define su alcance: una guía astrológica centrada en Capricornio. Newton Compton Editores la presenta dentro de autoayuda y tiempo libre.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 128 páginas, suficiente para una lectura seguida o para consultas sueltas. El formato físico resulta cómodo para regalar a una persona de Capricornio y para subrayar o marcar páginas.",
+      "texto": "128 páginas componen la versión en tapa blanda de Newton Compton Editores. También hay Kindle, de modo que la elección es entre ese impreso concreto y la lectura digital.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Guía astrológica de Aries: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA), de la misma Astrid Carvel. Comparten planteamiento astrológico y autora; cambia el signo al que se dedica cada guía.",
+      "texto": "Guía astrológica de Cáncer: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA) sigue el mismo planteamiento de Astrid Carvel cambiando el signo. Guía astrológica de Leo: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA) hace lo propio con Leo, frente al Capricornio de este volumen.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419620910"
+        "isbn-9788419620866",
+        "isbn-9788410359970"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44a1cd59e8bd7d9b",
+  "fuente_hash": "fdaff0404ed78381",
   "origen": "meta-web"
 }

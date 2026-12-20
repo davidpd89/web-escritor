@@ -4,47 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca fantasía con romance en formato juvenil y sigue sagas largas. Legado I. Ecos de tormenta: Edición con cantos tintados: 1 (Ficción), de Alba Cargol Martínez, encaja con lectores de fantasía, romance y novela juvenil. No encaja con quien evite entregas iniciales de serie o romances con base fantástica.",
+      "texto": "Alba Cargol Martínez abre Legado con Ecos de tormenta, entre fantasía, romance y novela juvenil. El título lo identifica como el n.º 1, dato clave para empezar la serie. Son 608 páginas, una extensión considerable para ese arranque.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición es en tapa dura y se presenta como Edición con cantos tintados: 1, según titulo y edición. Consta de 608 páginas y la publica Crossbooks. El título la identifica como el n.º 1 de la serie Legado.",
-      "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa dura entre los formatos disponibles, con 608 páginas. La tapa dura aguanta mejor la relectura y luce como regalo con los cantos tintados. No hay edición en tapa blanda ni Kindle anunciada.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La continuación directa es Legado II. Memorias de sombra, de la misma autora, Alba Cargol Martínez, y comparte universo con Legado I. Ecos de tormenta: Edición con cantos tintados: 1 (Ficción). El primero abre la serie y el segundo la continúa, con fantasía y romance para público juvenil.",
+      "modulo": "esta_edicion",
+      "texto": "Crossbooks presenta Legado I. Ecos de tormenta con cantos tintados. La encuadernación es tapa dura y la colección indicada es Ficción. Salió el 25 de marzo de 2026 con 608 páginas.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Kindle y tapa dura son los formatos de Legado I. Ecos de tormenta, de Alba Cargol Martínez. La versión impresa con cantos tintados suma 608 páginas en Crossbooks. No figura audiolibro ni tapa blanda entre las opciones recogidas. La tapa dura lleva el ISBN 9788408312772 y fecha del 25 de marzo de 2026.",
+      "evidencias": [
+        "formatos_disponibles",
         "titulo",
         "autores",
+        "numero_paginas",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Legado II. Memorias de sombra continúa la misma serie de Alba Cargol Martínez. En el corazón del monstruo: Edición con cantos tintados (Ficción) comparte los cantos tintados, pero su título anuncia un monstruo y no una tormenta.",
+      "evidencias": [
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408321620"
+        "isbn-9788408321620",
+        "isbn-9788408324461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fda27078aa2116ea",
+  "fuente_hash": "60ecd012e053f1e6",
   "origen": "meta-web"
 }

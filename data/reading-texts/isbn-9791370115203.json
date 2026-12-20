@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791370115203",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El laudo arbitral y el orden público internacional delimitan un lector jurídico adulto, interesado en derecho internacional privado. Quien busque divulgación general o narrativa encontrará una monografía especializada de 450 páginas.",
+      "texto": "Libre circulación transfronteriza del laudo arbitral y orden público internacional: COLECCIÓN «DERECHO INTERNACIONAL PRIVADO» (monografico) se ocupa del laudo arbitral y el orden público internacional. Carmen María Noriega Linares firma una monografía jurídica de 450 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "450 páginas en tapa blanda, en la edición de Colex, dan un monográfico jurídico consultable sin el peso añadido de una cubierta rígida. Ese formato sirve para estudiar, subrayar y llevarlo entre despacho, biblioteca o aula, siempre apoyándolo en plano para no forzar el lomo. Quien lo use como referencia frecuente sobre laudo arbitral y orden público internacional deberá proteger las esquinas, porque el uso continuado castiga más una tapa flexible.",
+      "texto": "450 páginas en tapa blanda forman la monografía de Carmen María Noriega Linares publicada por Colex. Consta en castellano, con ISBN 9791370115203. Su fecha editorial es el 3 de febrero de 2026.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho internacional privado y nuevas tecnologías: COLECCIÓN «DERECHO INTERNACIONAL PRIVADO» (monografico) comparte colección y campo jurídico. Libre circulación transfronteriza del laudo arbitral y orden público internacional: COLECCIÓN «DERECHO INTERNACIONAL PRIVADO» (monografico) concreta su objeto en el laudo arbitral transfronterizo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370115180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28eb6fbea4ea6278",
+  "fuente_hash": "52cba1cc9b53f229",
   "origen": "meta-web"
 }

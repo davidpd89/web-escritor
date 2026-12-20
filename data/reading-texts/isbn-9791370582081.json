@@ -4,26 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómics de aventuras interesados en la colección de los Titanes. Sus 144 páginas pertenecen al formato de narrativa gráfica, distinto de las novelas de aventuras escritas exclusivamente en prosa.",
+      "texto": "El título Dc premiere. Amanecer de dc. titanes 04. Resentimientos identifica esta entrega como el n.º 04 de la colección. Su lectura se centra en la situación de los Titanes después de Absolute Power, por lo que interesa especialmente a quienes siguen la evolución del equipo y los cambios de la era All In.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los Titanes afrontan una etapa de reajuste tras los acontecimientos de Absolute Power. Dc premiere. Amanecer de dc. titanes 04. Resentimientos incorpora la era All In y el trabajo de John Layman y Pete Woods, con una trama centrada en la posición que ocupa el equipo después de aquella crisis.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Panini DC presenta 144 páginas en formato bunko. Permite transportar el volumen y conservar la disposición original de las páginas durante la lectura en papel.",
+      "texto": "Dc premiere. Amanecer de dc. titanes 04. Resentimientos reúne 144 páginas en tapa blanda de tipo Bunko. Panini DC publica esta edición en castellano, con los episodios Titans 16-21 y fecha editorial del 17 de diciembre de 2026.",
       "evidencias": [
-        "editorial",
-        "edicion",
+        "titulo",
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dc premiere. Amanecer de dc. the flash 03 como es arriba comparte con Dc premiere. Amanecer de dc. titanes 04. Resentimientos la transición a la era All In. Ambos presentan consecuencias de Absolute Power, pero el primero sigue los cambios que afectan a la familia Flash, mientras que el segundo se concentra en la nueva situación de los Titanes.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370582098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "383402b1bc58dcb7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c8182ddef9e3ee17",
+  "origen": "copilot-web"
 }

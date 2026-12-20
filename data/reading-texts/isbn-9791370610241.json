@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791370610241",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Prestamista, consumidor e intermediario en el crédito al consumo está dirigido a lectores adultos interesados en el Derecho financiero, la protección del consumidor y la regulación del crédito. Su objeto es una materia jurídica específica, por lo que no corresponde a una guía general de finanzas personales ni a una introducción al consumo responsable.",
+      "texto": "Carmen Perez Dios distingue qué papel juega cada parte cuando se concede crédito al consumo. Revisa cómo quedan protegidas según las Directivas europeas y las normas españolas aplicables.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne sus 230 páginas en un volumen físico para la lectura y consulta jurídica. Es el formato disponible de Prestamista, consumidor e intermediario en el crédito al consumo, publicado por Aranzadi.",
+      "texto": "Carmen Perez Dios analiza prestamista, consumidor e intermediario en 230 páginas. Aranzadi publica la monografía en castellano solo en tapa blanda, sin alternativa digital entre los formatos disponibles.",
       "evidencias": [
+        "autores",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blockchain: un desafío legal (Monografía) trata contratos inteligentes, criptoactivos y protección de datos. Prestamista, consumidor e intermediario en el crédito al consumo: Análisis jurisprudencial y reforma del régimen jurídico tras la Directiva 2023/2225 (Monografía) se queda en el crédito al consumo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370610265"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e9b22f440baedac",
-  "origen": "chatgpt-web"
+  "fuente_hash": "52d179550271f738",
+  "origen": "meta-web"
 }

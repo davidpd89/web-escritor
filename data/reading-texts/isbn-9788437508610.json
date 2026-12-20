@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien prefiera piezas breves de ficción encaja en Gente minúscula de pie (Tierra Firme), firmado por Noni Benegas. No resulta la elección más adecuada para quienes busquen una novela extensa o un tratado técnico.",
+      "texto": "Noni Benegas reúne piezas breves en Gente minúscula de pie (Tierra Firme), un volumen de 121 páginas editado por FCE de España. Conviene a quienes buscan prosa corta centrada en figuras discretas y en el pulso de la narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 121 páginas en tapa blanda de FCE de España, es un volumen manejable para leer en trayectos o de una sentada. Al no contar con edición digital ni sonora, queda fuera de las preferencias de lectura en Kindle o audiolibro.",
+      "texto": "FCE de España ofrece Gente minúscula de pie (Tierra Firme) en tapa blanda, con 121 páginas en castellano. Esta edición corresponde al lanzamiento fechado el 2026-09-22 dentro del catálogo del sello.",
       "evidencias": [
+        "titulo",
         "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Cuentos de navidad: Relatos de España e Hispanoamérica desde el S.XIX hasta hoy (NARRATIVA), de Pilar Adón, Gustavo Martín Garzo, Luis Mateo Díez, el libro de Noni Benegas no funciona como antología coral de época. Tampoco comparte el registro legendario de El cuentacuentos de la axarquía: Historias, leyendas y narraciones de la Tierra de Mojácar y sus alrededores: 4 (MOXACAR), de José González Núñez, pese a coincidir en el gusto por las historias breves.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387618308",
+        "isbn-9788417578299"
       ]
     }
   ],

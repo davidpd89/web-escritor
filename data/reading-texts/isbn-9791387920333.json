@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "khara aparece como autor de Evangelion Anima (Novela) 03, una novela de 292 páginas ligada a ese universo. Quien llegue sin conocer Evangelion o busque un tomo único y cerrado parte en desventaja frente a quien ya sigue la serie.",
+      "texto": "Evangelion Anima (Novela) 03 (Manga novela) sitúa a khara en el tercer volumen según su título. Encaja en la lectura ordenada de la serie antes del nº 04.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 292 páginas se editan en tapa blanda, cómoda para leer la novela de corrido y transportarla. Sin Kindle, la lectura queda ligada al ejemplar físico.",
+      "texto": "292 páginas en tapa blanda forman la edición de Planeta Cómic de 2026-06-25. No se ofrecen Kindle ni audiolibro para este título.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Evangelion Anima (novela) nº 04 continúa la serie de khara con la Lanza de Longinus decidiendo el futuro del mundo. Este volumen 03 precede a ese conflicto en el orden numerado de los títulos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388101861"
       ]
     }
   ],

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores de novela histórica y narrativa contemporánea dispuestos a abordar un volumen de 576 páginas firmado por Enrique Serna. No encaja con quien prefiera relatos breves o busque tramas ajenas al trasfondo histórico.",
+      "texto": "Enrique Serna firma El dios hambriento / The Hungry God, una novela histórica extensa. Quien lee novela histórica en volúmenes largos encuentra aquí 576 páginas con título en castellano y en inglés.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda y en Kindle, combina una edición en papel de 576 páginas con alternativa digital. La tapa blanda resulta manejable para el trayecto diario y Kindle permite leer en el móvil, sin audiolibro ni tapa dura.",
+      "texto": "Penguin Random House Grupo Editorial ofrece El dios hambriento / The Hungry God, de Enrique Serna, en tapa blanda y también en Kindle. La edición impresa suma 576 páginas en castellano, con fecha editorial del 17 de noviembre de 2026; frente a ese volumen extenso, el Kindle es la opción digital de la misma novela.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "México ante Dios / Mexico Before God, de Francisco Martín Moreno, comparte con El dios hambriento / The Hungry God la referencia a Dios y el título bilingüe. Uno nombra México ante Dios y el otro un dios hambriento, en 576 páginas de Enrique Serna.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9786073863742"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "85241a2bf123d8e2",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

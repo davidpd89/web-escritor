@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791388402883",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales de enfermería que necesitan pautas para pacientes críticos con shock hipovolémico. No encaja con quien busque divulgación general o narrativa, porque es un texto técnico de 96 páginas incluido en ciencia.",
+      "texto": "La atención clínica ante pérdidas graves de volumen sanguíneo vertebra este manual firmado por Daniel Linares Sevilla, José López Vicente, Alejandra Martínez Soto, María Folguerias Pérez, Víctor José Bernal González, Cristina Valdés Salmerón, Annia Moya Boix y César Julián Chozas. Resulta útil para equipos de enfermería y alumnado sanitario que necesiten criterios centrados en ese cuadro urgente.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 96 páginas fáciles de guardar en el bolsillo de la bata o en la mochila de prácticas. Ese formato permite llevarlo a planta y consultarlo entre turnos.",
+      "texto": "Palmito Books publica Cuidados de enfermería en pacientes críticos con shock hipovolémico en tapa blanda, con 96 páginas en castellano y ISBN 9791388402883. La ficha recoge la mención Tapa blanda · Palmito Books, S.l. con fecha editorial 2026-10-05. No dispone de edición en tapa dura ni versión digital asociada en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Broncoaspiración: prevención, detección precoz y cuidados enfermeros en pacientes de riesgo, de María de los Ángeles Martínez Graus, el foco cae en la reposición y estabilidad hemodinámica y no en la vía aérea. Tampoco se asemeja a Enfermería en salud mental: intervención en depresión, ansiedad y riesgo suicida, de María de los Ángeles Martínez Graus al tratarse de urgencias somáticas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388402166",
+        "isbn-9791388402173"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78e66b65a7d7c4a6",
-  "origen": "meta-web"
+  "fuente_hash": "216bfe7ad17a3264",
+  "origen": "gemini-web"
 }

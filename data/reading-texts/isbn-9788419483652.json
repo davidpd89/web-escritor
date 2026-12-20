@@ -4,19 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien cocina en casa y quiere un libro específico de cocina india ilustrada, firmado por Pankaj Sharma y Sandra Salmandjee. Quien busque recetas generales o de otra tradición culinaria tendrá un uso más limitado.",
+      "texto": "Pankaj Sharma y Sandra Salmandjee firman una cocina india ilustrada dentro de Cook&Play. Sus 128 páginas y el apellido ilustrada orientan la elección hacia un recetario visual centrado en la India.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 128 páginas, un tamaño manejable para tenerlo cerca mientras se cocina. Al ser flexible, conviene apartarlo de salpicaduras si se consulta durante la preparación.",
+      "texto": "128 páginas ilustradas en tapa blanda reúnen La cocina india ilustrada (Cook&Play), de Pankaj Sharma y Sandra Salmandjee, en Col&col Ediciones. La edición en castellano del 2025-07-02, ISBN 9788419483652, queda sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cocina china ilustrada (Cook&Play), de Margot Zhang, comparte colección y planteamiento ilustrado. La diferencia está en la cocina de referencia, china frente a india, y en la autoría de Margot Zhang frente a Pankaj Sharma y Sandra Salmandjee.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419483836"
       ]
     }
   ],

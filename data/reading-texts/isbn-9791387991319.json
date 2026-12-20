@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensamiento filosófico de los siglos XIX y XX introduce Costanzo Preve en 262 páginas. Quien quiera una panorámica histórica tiene ese arco; quien busque filosofía práctica inmediata hallará recorrido por siglos.",
+      "texto": "Costanzo Preve presenta Los siglos difíciles como introducción al pensamiento filosófico de los siglos XIX y XX. El Viejo Topo lo edita en castellano con 262 páginas. El recorrido queda acotado a esos dos siglos, no a toda la historia de la filosofía.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Costanzo Preve recorre el pensamiento filosófico de los siglos XIX y XX en 262 páginas en Tapa blanda de El Viejo Topo. En papel se subraya, se dejan notas al margen y se vuelve a un siglo o autor sin depender de batería; sin edición digital, quien estudie fuera de casa carga el volumen completo de Los siglos difíciles.",
+      "texto": "El Viejo Topo fechó el 2026-01-22 Los siglos difíciles, ISBN 9791387991319, en castellano. La tirada impresa suma 262 páginas en tapa blanda. Kindle no aparece para Costanzo Preve en esta presentación.",
       "evidencias": [
-        "autores",
+        "editorial",
+        "fecha_publicacion",
         "titulo",
+        "isbn13",
+        "idioma",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia breve del pensamiento filosófico (Montaigne (Ensayo)), de Pedro Gargantilla Madera, comparte el recorrido por el pensamiento filosófico. Los siglos difíciles acota ese recorrido a los siglos XIX y XX, mientras Pedro Gargantilla Madera anuncia una historia breve.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387811136"
       ]
     }
   ],

@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en historia y en el recorrido de Alemania desde tiempos remotos. Sus 284 páginas pueden no encajar con quien busca ficción, lectura infantil o un estudio centrado en otro territorio.",
+      "texto": "La evolución histórica de Alemania desde los tiempos más remotos constituye el eje de Historia De Alemania: Desde Los Tiempos Más Remotos Hasta Nuestros Dias..., de Kohlbaucsh. El planteamiento abarca un periodo amplio y se centra en la trayectoria histórica de un territorio concreto, Alemania.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para Historia De Alemania: Desde Los Tiempos Más Remotos Hasta Nuestros Dias..., de Kohlbaucsh, publicado por Legare Street Press. Las 284 páginas en papel se prestan a avanzar por periodos, subrayar nombres y dejar marcas para comparar etapas sin abrir una pantalla. Su tamaño intermedio lo hace llevable en una bolsa, aunque el uso más cómodo es la lectura seguida en casa.",
+      "texto": "Historia De Alemania: Desde Los Tiempos Más Remotos Hasta Nuestros Dias... cuenta con una edición en tapa blanda de 284 páginas. Legare Street Press la publicó en castellano el 18 de julio de 2023, con el ISBN 9781021177681.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
-        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historias De Suiza Y De Los Paises Bajos Desde Los Tiempos Mas Remotos Hasta 1840, de Barón de Korff, comparte con Historia De Alemania: Desde Los Tiempos Más Remotos Hasta Nuestros Dias... el recorrido histórico de larga duración, pero estudia otros territorios y fija su límite temporal en 1840. Historia Constitucional De Inglaterra: Desde La Dominacion Romana Hasta Nuestros Dias..., de Patricio de la Escosura, también cubre un periodo extenso, aunque concentra su enfoque en la historia constitucional inglesa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021274793",
+        "isbn-9781021253903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "11bb46e8288bda6e",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

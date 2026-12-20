@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un Robinson se sitúa en el terreno de la novela histórica y está orientado a lectores adultos interesados en este género. Sus 456 páginas plantean una lectura de cierta extensión, menos adecuada para quien busca una novela breve o prefiere otros géneros narrativos.",
+      "texto": "Un Robinson figura dentro de la novela histórica y toma como referencia titular la figura de un Robinson. Martín Pérez Ibarra firma esta obra de 456 páginas, cuya denominación remite a una identidad concreta dentro de su planteamiento narrativo. La clasificación histórica sitúa su lectura en ese ámbito de ficción.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 456 páginas de Un Robinson se presentan en tapa blanda, en una edición de RIL Editores. Este formato permite conservar el volumen en papel y consultarlo sin dispositivos electrónicos. Por su extensión, conviene tener en cuenta el tamaño de la lectura antes de elegirlo para desplazamientos habituales.",
+      "texto": "Un Robinson tiene 456 páginas y se presenta en tapa blanda. La edición de RIL Editores está publicada en castellano desde enero de 2024 y lleva el ISBN 9789560115829. Es el volumen firmado por Martín Pérez Ibarra.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cielo rojo sobre Glasgow (Serie Joseph Gunner 1) (Andanzas) comparte con Un Robinson la presentación de una narración vinculada a una figura identificable desde el título. Alan Parks sitúa su obra en Glasgow y la identifica como parte de la Serie Joseph Gunner, mientras que Martín Pérez Ibarra utiliza la denominación Un Robinson. La diferencia explícita está en la referencia geográfica y de serie del primero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411077958"
       ]
     }
   ],

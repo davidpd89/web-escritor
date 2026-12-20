@@ -4,27 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un testimonio breve en tapa blanda, de 84 páginas, centrado en biografías y memorias. No encaja si espera ensayo extenso o ficción, porque Los niños que buscan el camino, de Seño Delania Fania, se presenta como relato vivencial.",
+      "texto": "Los niños que buscan el camino, de Seño Delania Fania, se presenta dentro de las biografías y memorias. El título identifica a los niños y la búsqueda de un camino como referencias centrales, dentro de una publicación de 84 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 84 páginas en edición de Delania Fania. Ese formato de pocas páginas facilita la lectura en una sentada y el préstamo, sin necesidad de dispositivo.",
+      "texto": "Los niños que buscan el camino tiene 84 páginas encuadernadas en tapa blanda. Delania Fania publica esta edición en castellano, identificada con el ISBN 9782970215202, como presentación impresa de la obra de Seño Delania Fania.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3b57b9e5d5b0b265",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

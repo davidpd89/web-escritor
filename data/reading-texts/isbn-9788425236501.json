@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788425236501",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere hacer prendas de ropa a crochet punto a punto siguiendo a Molla Mills. Quien busque una novela o un libro solo para leer sin trabajar con las manos no encontrará aquí ese tipo de lectura en sus 232 páginas.",
+      "texto": "Fashion Crochet: Prendas de ropa cool punto a punto, de Molla Mills, se centra en la confección de prendas de vestir mediante crochet. Su enfoque práctico interesa a lectores adultos que buscan trabajar esta técnica aplicada específicamente a la ropa, en una obra publicada por Editorial GG.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 232 páginas se pueden abrir junto al material de crochet y consultar mientras se teje. En Kindle se lleva en el móvil a cualquier sitio, aunque seguir una prenda en pantalla pequeña puede resultar menos cómodo.",
+      "texto": "Fashion Crochet: Prendas de ropa cool punto a punto cuenta con tapa blanda y Kindle. La edición impresa de Editorial GG reúne 232 páginas en castellano, mientras Kindle ofrece la versión digital del libro de Molla Mills.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte en 15 minutos. Dibujo a tinta: Aprende a dibujar con tinta y plumilla en seis pasos o menos, de Anna Tromop, comparte con Fashion Crochet: Prendas de ropa cool punto a punto el aprendizaje práctico de una técnica creativa. La primera obra se centra en el dibujo con tinta y plumilla mediante ejercicios breves, mientras Molla Mills aplica el crochet a la confección de prendas de ropa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425236266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6aae600e64379ff7",
-  "origen": "meta-web"
+  "fuente_hash": "213c19faf66641ea",
+  "origen": "copilot-web"
 }

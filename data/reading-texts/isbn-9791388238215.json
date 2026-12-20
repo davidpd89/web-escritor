@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Los cacahules, de Besay Sánchez Monroy, una aventura breve de 164 páginas enmarcada en clásicos; la editorial lo incluye también en familia y crianza. No encaja con quien evita los relatos de aventuras clásicas o espera una novela larga de otro género.",
+      "texto": "Besay Sánchez Monroy firma Los cacahules como narrativa juvenil de 164 páginas. Quien busca lectura juvenil breve, vinculada también a aventuras y clásicos según la editorial, tiene aquí esa combinación.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,17 +15,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los cacahules está disponible solo en Tapa blanda, con 164 páginas que se leen en pocas sentadas. Ese formato de Editorial Siete Islas resulta manejable para llevar, prestar y subrayar sin depender de dispositivos.",
+      "texto": "Editorial Siete Islas publica Los cacahules en tapa blanda y en castellano. Son 164 páginas, sin otro formato en esta ficha juvenil.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Neo Atlantis: Réquiem comparte autor, Besay Sánchez Monroy, pero su título evoca Atlantis frente a Los cacahules. Cartas a Bruno, de Victoria Reggiani, se diferencia por la forma epistolar que anuncia su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399008012",
+        "isbn-9781387450176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5096023467b03fc6",
+  "fuente_hash": "a1d81e28beb366c8",
   "origen": "meta-web"
 }

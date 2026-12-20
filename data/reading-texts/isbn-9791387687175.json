@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo que busquen un texto breve de Florence Nightingale, de 96 páginas. Quien prefiera una novela o una obra extensa no encontrará aquí ese tipo de lectura.",
+      "texto": "Florence Nightingale firma Casandra, publicado por Barlin Libros como ensayo en castellano. Su brevedad, 96 páginas, lo deja como lectura concentrada en un solo título y una sola autora. Quien busque a Florence Nightingale fuera de un volumen extenso encuentra aquí esa pieza corta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Casandra, de Florence Nightingale, viene en tapa blanda en la edición de Barlin Libros, con 96 páginas. Esa extensión permite leerlo en una o dos sesiones, subrayarlo y volver a pasajes concretos sin cargar con un volumen grueso. Para regalar o guardar junto a otros ensayos breves, el ejemplar impreso en castellano es la opción disponible.",
+      "texto": "Barlin Libros edita Casandra en tapa blanda. La extensión queda en 96 páginas, sin Kindle ni audiolibro registrados.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dueña de mi amor: Mujeres contra la gran estafa romántica: 794 (Mayor) centra su título en mujeres y estafa romántica. Casandra, de Florence Nightingale, se presenta con un solo nombre propio como título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413520513"
       ]
     }
   ],

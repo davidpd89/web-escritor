@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere entender lo que plantea el título sobre el Proyecto 1619 y la Teoría Crítica en escuelas americanas, en un libro de 82 páginas. No encaja con quien busque ficción o guía práctica, porque el foco es el debate que nombra el título.",
+      "texto": "Adultos que siguen la polémica del Proyecto 1619 y la Teoría Crítica Raciual (CRT) en Escuelas Americanas encuentran la postura de Olga Isabel Nodarse y RAÚL EDUARD Chao. Lulu Press publicó Marxistas en nuestras escuelas el 2022-08-15, con 82 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda el Proyecto 1619 y la Teoría Crítica Raciual (CRT) adoctrinando niños en las Escuelas Americanas tal como lo enuncia el título completo. El enfoque parte de esa denominación, Marxistas en nuestras escuelas: El Proyecto 1619 y la Teoría Crítica Raciual (CRT) adoctrinando niños en las Escuelas Americanas., para situar el debate en las Escuelas Americanas.",
+      "texto": "Proyecto 1619, CRT y adoctrinamiento de niños en Escuelas Americanas forman la acusación central de Olga Isabel Nodarse y RAÚL EDUARD Chao. Marxistas en nuestras escuelas plantea esa presencia marxista como problema escolar, no como debate universitario.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y consta de 82 páginas según la edición de Lulu Press. Ese formato y esa extensión facilitan llevarlo y anotarlo, con un volumen ligero para consulta rápida.",
+      "texto": "82 páginas en tapa blanda edita Lulu Press con ISBN 9781387694235, fechado el 2022-08-15. Esa presentación en castellano es la única registrada, sin Kindle ni audiolibro para Marxistas en nuestras escuelas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colonialismo digital: Por una crítica hacker-fanoniana plantea una crítica desde otro marco político. Marxistas en nuestras escuelas se diferencia por señalar el Proyecto 1619 y la CRT en Escuelas Americanas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399306408"
       ]
     }
   ],

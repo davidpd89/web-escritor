@@ -1,39 +1,44 @@
 {
   "id": "isbn-9791388477744",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la culpa y su relación con el sufrimiento humano. Su temática reúne intereses vinculados con la psicología y la espiritualidad, frente a quienes buscan lecturas centradas en la acción o la aventura.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 400 páginas en papel, con espacio para incorporar anotaciones personales. La edición Kindle evita transportar el volumen físico y permite ajustar el tamaño de letra durante la lectura.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis) el interés por cuestiones relacionadas con la psicología y la espiritualidad. Mientras Salvador Sánchez Camacho sitúa la culpa en relación con el sufrimiento, Julia Kristeva aborda la conexión entre el psicoanálisis y la fe.",
+      "texto": "Quienes indagan en el vínculo entre la culpa y el origen del sufrimiento hallan en Salvador Sánchez Camacho una aproximación entre psicología y religión y espiritualidad. Publicado el 2026-11-21 por Editorial Numancia, parte de ese nudo conceptual.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "fecha_publicacion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La Culpa: el origen del sufrimiento alterna entre Tapa blanda y Kindle dentro de sus formatos disponibles. La edición impresa de Editorial Numancia alcanza 400 páginas en castellano.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con Armar con acierto nuestro puzle interno. Y entender la mente para vivir sin sufrimiento.: 130 (A los cuatro vientos), de Enrique Martínez Lozano, aquí el eje recae explícitamente en la culpa. Con Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis), de Julia Kristeva comparte el cruce entre lo psíquico y lo espiritual, aunque con otro marco teórico.",
+      "evidencias": [
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788433040060",
         "isbn-9788425454462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3288b05204dae80",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f1634798b473c6f3",
+  "origen": "gemini-web"
 }

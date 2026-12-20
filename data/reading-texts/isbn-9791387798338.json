@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano y quiere un libro corto para una lectura de un día en Almuñécar. No encaja con quien espera novela o relato largo, porque la obra está incluida en poesía y consta de 128 páginas.",
+      "texto": "Almuñécar y un solo día acotan Un día en Almuñécar, libro de poesía de Isabel Pérez Fernández. Editorial Granada Club Selección lo publica con ese marco local y temporal en el título.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda con 128 páginas, formato manejable para subrayar y llevar en bolso a una lectura en la costa. Al no haber Kindle ni audiolibro entre los disponibles, la elección es el papel de Editorial Granada Club Selección.",
+      "texto": "128 páginas reúne la tapa blanda de Editorial Granada Club Selección. No consta otro formato entre los disponibles para Un día en Almuñécar.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En tus pies llevas la sal, de Nino Pérez Calero, comparte la imagen marina que sugiere la sal en su título. Un día en Almuñécar ancla en cambio la poesía a un lugar nombrado, Almuñécar, y a la duración de un día.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399305340"
       ]
     }
   ],

@@ -1,26 +1,42 @@
 {
   "id": "isbn-9791399303124",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la espiritualidad y en reflexionar sobre la necesidad de ejercer control sobre la propia existencia. Su orientación religiosa lo distancia de las lecturas centradas en técnicas de productividad, organización personal o entretenimiento narrativo.",
+      "texto": "La iluminación por el abandono del control, de Ibn 'Aṭā Allah al-Iskandarī, se dirige a quienes leen textos de tradición espiritual centrados en el desprendimiento y la confianza. Lauh Editorial publica esta edición de 304 páginas dentro de religión y espiritualidad. Su núcleo conceptual gira en torno a soltar el control como vía contemplativa.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 304 páginas permite realizar anotaciones y señalar fragmentos para futuras relecturas. Kindle facilita la consulta desde el móvil o un lector electrónico durante sesiones de lectura fuera de casa.",
+      "texto": "Este título figura en tapa blanda y Kindle, ambos asociados a una obra de 304 páginas en castellano publicada por Lauh Editorial. La tapa blanda responde a la edición impresa de Lauh Editorial, mientras que Kindle ofrece la alternativa electrónica del catálogo. Elegir entre ambas depende de si se prefiere el ejemplar físico o la lectura en dispositivo Kindle.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El camino de la iluminación (Becoming Enlightened; Spanish ed.), de His Holiness the Holiness The Dalai Lama trata la iluminación desde otra tradición espiritual, con un tono doctrinal y pastoral distinto. 2050: Perspectivas para la Iglesia, de Cardenal Robert Sarah se sitúa en el debate institucional y eclesial contemporáneo. Quien busque reflexión interior hallará aquí un planteamiento menos centrado en estructuras organizativas.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781439138731",
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f3823fd21879e41",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d96f326bfb4cfd90",
+  "origen": "gemini-web"
 }

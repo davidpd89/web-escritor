@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oscar Cásares firma De donde venimos / Where We Come From: A novel como novela en castellano. Sus 289 páginas se mueven entre familia y crianza, narrativa contemporánea y novela histórica según la clasificación editorial.",
+      "texto": "De donde venimos / Where We Come From: A novel plantea desde su título una pregunta sobre los orígenes. La obra de Oscar Cásares se presenta como narrativa contemporánea y su clasificación editorial también la relaciona con cuestiones familiares e históricas. El título combina castellano e inglés para identificar esta novela.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "PRH Grupo Editorial edita De donde venimos / Where We Come From: A novel en tapa blanda. Son 289 páginas en castellano, sin otra opción registrada.",
+      "texto": "De donde venimos / Where We Come From: A novel tiene 289 páginas en tapa blanda. PRH Grupo Editorial publicó esta edición en castellano en junio de 2019. El volumen conserva el título bilingüe de la obra de Oscar Cásares.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cometas en el cielo / The Kite Runner, de Khaled Hosseini, comparte el título doble en castellano e inglés con De donde venimos / Where We Come From: A novel. Destierros / Exiles, de Gabriela Riveros, también usa título doble, aunque cambia el autor y el término central de origen por destierros.",
+      "texto": "Cometas en el cielo / The Kite Runner comparte con De donde venimos / Where We Come From: A novel la presentación de un título en castellano acompañado de su equivalente en inglés. La diferencia identificable está en sus referencias temáticas: la novela de Oscar Cásares apunta a los orígenes mediante una pregunta colectiva, mientras que la de Khaled Hosseini utiliza la imagen de las cometas y el cielo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9786073865692",
-        "isbn-9798890986542"
+        "isbn-9786073865692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "80bc152d204ebc38",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

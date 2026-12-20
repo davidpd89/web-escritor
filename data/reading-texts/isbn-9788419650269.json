@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lista para la vida, de Alba Carrillo, encaja con quien busca un relato en primera persona ligado a la autoayuda y a las memorias. Quien prefiera una novela o un ensayo alejado de la experiencia personal encontrará aquí otro tipo de lectura.",
+      "texto": "Alba Carrillo firma Lista para la vida (Lo más visto), situado entre biografías y memorias y desarrollo personal. El título plantea la vida como una lista, con la autora como centro del relato.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Lista para la vida, de Alba Carrillo, ofrece un ejemplar de 256 páginas más resistente para conservar y regalar. La cubierta rígida protege mejor el libro si se lee en casa y se relee con el tiempo.",
+      "texto": "Lista para la vida (Lo más visto), de Alba Carrillo, se publica en tapa dura con 256 páginas de Montena. La edición en castellano del 2023-10-05, situada en biografías y memorias y desarrollo personal, es la única disponible.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida después del ruido (MR Crecimiento personal), de Raquel Bollo, comparte el terreno del crecimiento personal con una autora conocida. Lista para la vida se distingue de Alzar el duelo: Cómo seguir viviendo para superar la ausencia y recuperar la calma, de Paz Padilla, centrado expresamente en el duelo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055223",
+        "isbn-9788410645813"
       ]
     }
   ],

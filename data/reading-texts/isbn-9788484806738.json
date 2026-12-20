@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Rainer Maria Rilke y en el arte español, sobre todo en Velázquez, Murillo, Goya y el Greco. Quien busque una biografía novelada o una introducción ligera a la poesía no encontrará aquí ese planteamiento.",
+      "texto": "Museo del Prado vincula Rainer maria Rilke y el arte español a una exposición sobre la mirada del poeta hacia creadores como Velázquez, Murillo, Goya, el Greco, Ignacio Zuloaga, Pablo Picasso y María Blanchard. El enfoque de Javier Arnaldo y Baron Javier encaja con lectores interesados en el cruce entre poesía e historia del arte. Quien busque una biografía narrativa lineal no hallará ese formato.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro trata la atención que Rainer Maria Rilke prestó al arte español desde su juventud. Lo hace desde el catálogo de la exposición celebrada en el Museo Nacional del Prado, con los maestros antiguos y los modernos como eje.",
+      "texto": "El recorrido examina cómo Rainer Maria Rilke atendió al arte español desde su juventud y cómo dialogó con maestros antiguos y modernos. Javier Arnaldo y Baron Javier articulan el catálogo en torno a la exposición celebrada en el Museo Nacional del Prado en Madrid. El texto sitúa al escritor como referente atento a la visualidad europea.",
+      "evidencias": [
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Rondas Del Prado (Cátedra Museo del Prado), de Antonio Muñoz Molina, comparte el anclaje en el Museo del Prado, aunque Rainer maria Rilke y el arte español parte del vínculo expositivo con Rilke. Frente a Las escalas de la pintura europea, de Alexander Nagel, se diferencia por centrarse en la recepción de un poeta concreto.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "editorial"
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484806691",
+        "isbn-9788419008060"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d02977e85f7516b1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

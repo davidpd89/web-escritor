@@ -4,42 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para niños pequeños que empiezan con libros de cartón y poesía infantil. Chiara Carminati firma una obra de solo 26 páginas, por lo que no encaja con lectores juveniles que busquen una narración larga.",
+      "texto": "Chiara Carminati firma A flor de piel en una edición infantil de MTM Editores. La poesía es el otro rasgo que define a quién se dirige este libro de cartón de 26 páginas. Poesía e infantil y juvenil son los ámbitos asignados.",
       "evidencias": [
         "autores",
+        "titulo",
+        "editorial",
         "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro de cartón para hojearlo con las manos pequeñas y volver sobre sus páginas en lecturas compartidas. Al estar vinculado a la poesía infantil, su uso natural es leerlo en voz alta y repetirlo, no seguir una trama extensa.",
+      "texto": "Libro de cartón de 26 páginas: así se maneja A flor de piel, de Chiara Carminati, en MTM Editores. Su condición de poesía infantil marca una lectura breve, página a página, con el cartón como soporte. La fecha editorial es el 2026-12-14.",
       "evidencias": [
         "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de MTM Editores es un libro de cartón, catalogado en tapa dura, con 26 páginas. Ese soporte aguanta mejor la manipulación repetida de un niño pequeño que un álbum de páginas finas.",
+      "texto": "MTM Editores presenta A flor de piel en libro de cartón de 26 páginas, registrado en tapa dura. Es el único formato citado para esta poesía infantil de Chiara Carminati. El ISBN 9788410407947 identifica esta edición en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "categorias",
+        "autores",
+        "isbn13",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En tu piel (Grandes Lectores), también de Chiara Carminati, es la comparación directa por autoría y por el campo semántico de la piel. A flor de piel se diferencia por su edición en libro de cartón de 26 páginas, pensada para una manipulación más temprana.",
+      "texto": "En tu piel (Grandes Lectores), de Chiara Carminati, comparte autora y la palabra piel en el título, dentro de Grandes Lectores. A flor de piel se presenta en cambio como libro de cartón infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "edicion",
-        "numero_paginas"
+        "titulo",
+        "edicion"
       ],
       "enlaces": [
         "isbn-9788410860520"
@@ -48,6 +57,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41220699821c0d60",
+  "fuente_hash": "5777f91b41b5a8d3",
   "origen": "meta-web"
 }

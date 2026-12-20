@@ -1,28 +1,43 @@
 {
   "id": "isbn-9798901510742",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Masaje a las escuelas de arquitectura (Textos de arquitectura y diseño), de Juan Mera, encaja con lectores adultos interesados en arquitectura, diseño y enseñanza de la arquitectura. Sus 126 páginas reúnen textos breves en extensión total, no un tratado voluminoso. Quien busque ficción o una guía práctica de obras encontrará otro enfoque.",
+      "texto": "Juan Mera escribe sobre escuelas de arquitectura en Masaje a las escuelas de arquitectura (Textos de arquitectura y diseño). Interesa a quien estudia o enseña arquitectura, en 126 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda, con 126 páginas. El papel facilita subrayar ideas, anotar al margen y volver a un texto concreto al preparar una clase o una discusión. No hay opción de Kindle entre los formatos disponibles para llevarlo en pantalla.",
+      "texto": "126 páginas en tapa blanda de Cp67, en castellano, forman Masaje a las escuelas de arquitectura (Textos de arquitectura y diseño), de Juan Mera. La colección Textos de arquitectura y diseño se lee aquí solo en papel, sin Kindle.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuerpo y máquina: Mecanización y economía del cuerpo en la época de las vanguardias (Textos de Arquitectura y Diseño), de Josep Crosas, comparte colección. Juan Mera mira las escuelas actuales; Josep Crosas mira las vanguardias.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798901510803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56d8c8109bbff9aa",
+  "fuente_hash": "a314025bb71fadef",
   "origen": "meta-web"
 }

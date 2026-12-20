@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788410247598",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Metropolis. El libro del centenario (Coleccion aniversarios) de Quim Casas, Antonio José Navarro, Joaquín Vallet, un volumen de 176 páginas incluido en arte y diseño. No encaja con quien busque novela o memorias, porque es un título de la Coleccion aniversarios centrado en arte y diseño.",
+      "texto": "Quim Casas, Antonio José Navarro y Joaquín Vallet abordan Metropolis. El libro del centenario (Coleccion aniversarios) desde la conmemoración de un clásico cinematográfico. Resulta pertinente para aficionados al cine y a la historia visual que buscan un volumen monográfico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, edición tapa dura de Notorious Ediciones S.l con 176 páginas. La tapa dura sostiene mejor las imágenes y el regalo, y evita el desgaste de la consulta repetida.",
+      "texto": "Notorious Ediciones S.l edita este volumen en tapa dura con 176 páginas y fecha 2026-11-30. Solo figura tapa dura entre los formatos disponibles para esta conmemoración.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
-        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El maquinista de la general. El libro del centenario (Coleccion aniversarios), de Quim Casas, Jaime Iglesias, Ernesto Perez Moran, replica la estructura de centenario con firma compartida, pero cambia el filme y el equipo de coautores. Regreso al futuro. El libro del 40 aniversario (Coleccion aniversarios), de Jaime V. Echague, Jesús Antonio López, Jose Luis Ordóñez, conserva el espíritu de efeméride aunque corresponde a otra época del cine.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410247581",
+        "isbn-9788410247611"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab819b3e01c2f4fb",
-  "origen": "meta-web"
+  "fuente_hash": "fe253ba720a52dff",
+  "origen": "gemini-web"
 }

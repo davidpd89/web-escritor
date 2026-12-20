@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su público son los lectores juveniles interesados en el manhwa de fantasía y aventuras. El título lo identifica como el n.º 03, de modo que resulta menos apropiado para quienes buscan una primera entrega o una historia fantástica narrada exclusivamente en prosa.",
+      "texto": "Mayorang continúa The Return of the Demon Master en el nº 03, dentro de Manhwa. Es cómic juvenil de fantasía y aventuras, con 240 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 240 páginas de manhwa en castellano. La edición física permite seguir la narración mediante sus viñetas, volver a escenas anteriores y conservar el ejemplar junto a los demás volúmenes de la colección.",
+      "texto": "Planeta Cómic lo edita en tapa blanda. Es el único formato disponible, sin alternativa en Kindle para esta entrega de Mayorang.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lector omnisciente nº 05: 5 (Manhwa), de Sleepy-C, comparte la etiqueta Manhwa y la numeración por entregas. Aquí el protagonista del título es el Demon Master y la entrega es la nº 03 de Mayorang.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388100024"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "60c9d7f519cd099e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

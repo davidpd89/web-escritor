@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mínor el Brutolote nº 01. La maldición de Bahlfagor: 1 (Cómic infantil juvenil), de Artur Laperla, Gabriel Corbera, encaja con lectores infantiles que disfrutan del cómic y la ciencia ficción. Quien busque un libro solo de texto sin viñetas no encontrará ese formato en sus 64 páginas.",
+      "texto": "Artur Laperla y Gabriel Corbera abren Mínor el Brutolote con La maldición de Bahlfagor. El título lo identifica como el n.º 01 dentro de Cómic infantil juvenil, así que es el punto de entrada de la serie.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero para un cómic de 64 páginas. Se maneja bien para leer en casa o llevarlo en la mochila y el título lo identifica como el n.º 01.",
+      "texto": "Planeta Cómic lo edita en tapa blanda con 64 páginas. Ese álbum impreso es el único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mínor el Brutolote nº 02. El azote Zut: 2 (Cómic infantil juvenil), de Artur Laperla y Gabriel Corbera, continúa la misma serie tras La maldición de Bahlfagor. Superpatata 2 - Zort III, el rey extraterrestre (nueva edición con contenido extra) (Mi primer cómic), de Artur Laperla, cambia de protagonista y de colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411409742",
+        "isbn-9788448873981"
       ]
     }
   ],

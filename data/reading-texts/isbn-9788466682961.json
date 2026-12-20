@@ -4,18 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entrenarse cada día como forma de contar una vida marca esta autobiografía de 232 páginas, entre biografías y memorias y ocio y aficiones. Encaja con quien sigue el deporte y quiere un relato personal en primera persona; quien busque ficción o una crónica de partidos encontrará otro planteamiento.",
+      "texto": "La autobiografía se presenta bajo la idea de entrenar la vida cada día, como anuncia el título. No ficción marca el tipo de relato y sus 232 páginas lo acotan. El interés está en esa trayectoria contada en primera persona.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Audiolibro permite escucharlo caminando o conduciendo sin abrir el libro. La tapa blanda y Kindle quedan para leer en papel o en pantalla.",
+      "texto": "Ediciones B suma 232 páginas en tapa blanda para La vida se entrena cada día. Kindle y audiolibro completan los tres formatos en castellano. Leerlo o escucharlo es la alternativa real de esta autobiografía.",
       "evidencias": [
-        "formatos_disponibles"
+        "editorial",
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Tácticas del silencio: El camino del fútbol invisible, de Antonio Fernández Marchán, el fútbol aparece solo en el subtítulo del segundo. Uno anuncia autobiografía y vida entrenada cada día; el otro, tácticas y silencio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399295801"
       ]
     }
   ],

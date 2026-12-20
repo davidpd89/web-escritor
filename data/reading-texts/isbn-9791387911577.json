@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ensayo político y la reflexión sobre poder y política, ciencia y actualidad son el terreno de Entre lo pensado y lo vivido: 35 (Arrayanes), de Federico Zurita Martínez. No resulta adecuado para quien prefiere novela de ficción ni lecturas juveniles.",
+      "texto": "Federico Zurita Martínez firma Entre lo pensado y lo vivido: 35 (Arrayanes), un ensayo vinculado a poder y política. Quien siga ese cruce entre pensamiento y experiencia política tiene aquí el asunto central, sin trama de ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 393 páginas editadas por Editorial Nazarí salen exclusivamente en tapa blanda, lo que reduce el peso respecto a una tapa dura en una lectura extensa de mesa o bolso. No ofrece opciones en Kindle ni en audiolibro.",
+      "texto": "393 páginas componen el volumen de Editorial Nazarí en tapa blanda. No consta otra presentación entre los formatos disponibles para este título.",
       "evidencias": [
         "numero_paginas",
         "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Algoritmos de resistencia (Ensayo), también centrado en poder contemporáneo, Entre lo pensado y lo vivido: 35 (Arrayanes) se anuncia desde lo pensado y lo vivido. El otro título pone el acento en algoritmos, mientras este lo pone en la experiencia de Federico Zurita Martínez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788483813218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aac04e04703446f7",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

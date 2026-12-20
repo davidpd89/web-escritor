@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados también en religión y espiritualidad, en una edición de 224 páginas. Quien busque una novela de acción o un texto práctico encontrará en Siddhartha: Ediciones icónicas, de Hermann Hesse, otro tipo de lectura.",
+      "texto": "Siddhartha: Ediciones icónicas presenta a Hermann Hesse bajo el sello Penguin Clásicos, con fecha 2025-03-19. Quien quiere localizar ese título por la marca Ediciones icónicas, y no por una edición conmemorativa, tiene aquí esa pista en el propio nombre.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 224 páginas caben bien como libro de bolsillo para llevar a diario. En Kindle se lee en el móvil o en un lector y se guarda junto a otros títulos sin ocupar espacio físico.",
+      "texto": "224 páginas suma el libro de bolsillo en tapa blanda de Penguin Clásicos para Siddhartha: Ediciones icónicas, de Hermann Hesse. Kindle es la alternativa a esa edición impresa fechada el 2025-03-19 e identificada por 9788466380324.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "edicion",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agua viva (Contemporánea | Narrativa), de Clarice Lispector, comparte catálogo narrativo con Siddhartha: Ediciones icónicas. La hora de la estrella (Contemporánea | Narrativa), también de Clarice Lispector, se diferencia por autora y por no llevar el sello Ediciones icónicas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466381703",
+        "isbn-9788466381697"
       ]
     }
   ],

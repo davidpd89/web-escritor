@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor) de Serge Hutin encaja con quien busca ensayo sobre historia y religión y espiritualidad en formato breve. No encaja con quien quiera una novela o un manual práctico, porque se plantea como biblioteca de ensayo.",
+      "texto": "La evolución histórica de la alquimia es el asunto central de Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin. Su enfoque interesa a lectores adultos que buscan estudiar la alquimia desde la historia y su relación con las tradiciones espirituales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,24 +13,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 156 páginas en la edición de Ediciones Siruela. Esa extensión corta se lee en dos tardes y ocupa poco en la estantería.",
+      "texto": "Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor) se publica en tapa blanda, con 156 páginas. Ediciones Siruela presenta esta edición en castellano, identificada con el ISBN 9791388032585, dentro de Biblioteca de Ensayo / Serie mayor.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Roma cautiva: Un ensayo sobre la religión romana comparte el sello de ensayo y el interés por religión y espiritualidad, pero Serge Hutin se centra en alquimia como ciencia secreta. Frente a Biblia contada para escepticos, la (Especial) coincide en el fondo religioso, aunque Alquimia: Historia de una ciencia secreta: 162 se presenta como historia de una tradición oculta y no como recuento bíblico.",
+      "texto": "Roma cautiva: Un ensayo sobre la religión romana comparte con Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor) el estudio histórico de tradiciones vinculadas a creencias y prácticas espirituales. Vittorio Macchioro se centra en la religión romana, mientras Serge Hutin examina la alquimia como una ciencia secreta desde una perspectiva histórica.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788408326793",
         "isbn-9781961928312"
       ]
     }
@@ -38,5 +40,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "06c15a6788f1d295",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

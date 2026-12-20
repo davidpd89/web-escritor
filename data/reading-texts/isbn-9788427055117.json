@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía con romance, el cruce que marca Dulces sueños (Matchstories Fantasy) de Lydia A. Benavent. Quien prefiera fantasía sin componente romántico o una novela para adultos encontrará aquí otro planteamiento.",
+      "texto": "Matchstories Fantasy sitúa Dulces sueños en el cruce de fantasía y romance juvenil que firma Lydia A. Benavent. Sus 448 páginas piden una lectura seguida de una historia amorosa dentro de un mundo fantástico, no una novela breve autoconclusiva de otro tono.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato manejable para una novela de 448 páginas que se lee en varias sesiones. Esa extensión hace que el peso y la flexibilidad importen si se lleva a diario en la mochila.",
+      "texto": "Ediciones Martínez Roca publica las 448 páginas en tapa blanda y también en Kindle. No hay audiolibro entre los formatos de Dulces sueños, así que la elección queda entre el volumen impreso y la pantalla.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El beso del basilisco (Matchstories Romántica Fantasy), de Lindsay Straube, Dulces sueños comparte sello Matchstories y mezcla de romance con fantasía. Feral (Matchstories Romance Paranormal), de Nira Strauss, desplaza el acento hacia lo paranormal, mientras que el título de Lydia A. Benavent se presenta como Fantasy.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427055308",
+        "isbn-9788427055186"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5568c3a1ee2d99a8",
+  "fuente_hash": "954b5c1e8b4b08a8",
   "origen": "meta-web"
 }

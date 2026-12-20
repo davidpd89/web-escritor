@@ -1,32 +1,46 @@
 {
   "id": "isbn-9783741937439",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un volumen amplio sobre pintura española y quiere leerlo en castellano, en la edición de Konemann firmada por Emma Hansen. El título, Spanish painting 1 (PINTURA), marca un asunto concreto, no un repaso general del arte. Sus 540 páginas lo alejan de quien prefiere una lectura breve, una novela o un libro para llevar encima.",
+      "texto": "Spanish painting 1 (PINTURA), de Emma Hansen, reúne 540 páginas sobre pintura española. El título lo identifica como el n.º 1, dato a tener en cuenta si se busca continuidad en PINTURA.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, en la edición de Konemann en castellano publicada el 17 de marzo de 2026. Con 540 páginas, es un volumen para consultar en casa, dejar a mano y regalar a quien colecciona libros de pintura. Para leer en el móvil o escuchar durante trayectos no hay formato en esta ficha.",
+      "texto": "Emma Hansen presenta Spanish painting 1 (PINTURA) en Konemann, ISBN 9783741937439, con fecha editorial del 17 de marzo de 2026. El volumen en castellano tiene 540 páginas en tapa dura y no consta en Kindle. El título lo identifica como el n.º 1 dentro de PINTURA, clasificado en arte y diseño. Elegirlo supone quedarse con ese único impreso de 540 páginas firmado por Emma Hansen.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
+        "titulo",
         "editorial",
-        "sinopsis_editorial",
+        "isbn13",
         "fecha_publicacion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "American painting (PINTURA), de Daniel Kiecol, comparte la serie PINTURA con Spanish painting 1 (PINTURA) y cambia de título y de autor. Russian painting (PINTURA), también de Daniel Kiecol, ofrece otro título de la misma serie frente al de Emma Hansen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9783741937040",
+        "isbn-9783741937408"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "257f562484fd95c7",
+  "fuente_hash": "4e6a0e7da0ba010f",
   "origen": "meta-web"
 }

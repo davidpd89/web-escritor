@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien prepare una escapada o consulte rutas en castellano encontrará en Balade en Alsace una referencia centrada en viajes de María López López. No encaja con lectores que busquen ficción o un estudio histórico profundo.",
+      "texto": "María López López firma Balade en Alsace, publicado por Cuatro Hojas dentro de viajes, con Alsace como destino nombrado en francés. Sus 152 páginas lo sitúan como recorrido por Alsace, no como lista de lugares de otra ciudad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "idioma",
-        "categorias"
+        "titulo",
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 152 páginas en Tapa blanda de Cuatro Hojas, resulta ligero para llevar en el equipaje de mano y consultar sobre el terreno. Sirve como obsequio práctico para viajeros, sin versiones en e-reader ni audio.",
+      "texto": "Balade en Alsace, de María López López, sale en Cuatro Hojas en tapa blanda con 152 páginas. La edición es en castellano pese al título con Alsace, y su fecha editorial es 2026-11-12. Los formatos disponibles se limitan a la tapa blanda, sin Kindle para este recorrido por Alsace.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "101 cosas que hacer en Barcelona al menos una vez en la vida (FUERA DE ESCENA) organiza el destino como lista de cosas que hacer en Barcelona. Balade en Alsace propone en cambio un paseo por Alsace, sin cifra ni lista en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388015724"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c8d14d0c1a3032f5",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

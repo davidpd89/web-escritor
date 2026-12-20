@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Skip and loafer, vol. 13 de Misaki Takamatsu y busca romance en formato cómic y novela gráfica de instituto. No encaja con quien rechace las entregas numeradas; el título lo identifica como el n.º 13.",
+      "texto": "Skip and loafer, vol. 13, de Misaki Takamatsu, pide haber seguido la serie hasta ese volumen numerado. Es cómic con componente de romance según su clasificación, en un tomo de 176 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 176 páginas se llevan con facilidad y mantienen la continuidad de la colección de Milky Way Ediciones. Al ser el único de los formatos disponibles, es la opción para lectura y para completar la serie en estantería.",
+      "texto": "Milky Way Ediciones limita Skip and loafer, vol. 13 a tapa blanda en castellano. El tomo tiene 176 páginas, ISBN 9791388495120 y publicación editorial el 2026-10-29, sin Kindle entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La nobleza de las flores, vol 20 y La boda de las luciérnagas, vol.11 muestran otras series numeradas de cómic en el catálogo. Skip and loafer, vol. 13 se sitúa entre ambas en numeración, con Misaki Takamatsu como autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495182",
+        "isbn-9791388495175"
       ]
     }
   ],

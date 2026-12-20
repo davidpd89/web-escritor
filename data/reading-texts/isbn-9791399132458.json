@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de novela histórica interesados en la fundación de Zaragoza durante el siglo I a.C. Su planteamiento narrativo encaja menos con quienes buscan un manual académico sobre la historia romana.",
+      "texto": "Zaragoza en el siglo I a.C. centra esta novela de Isabel Abenia Marcellán sobre la fundación romana de la ciudad. El título lo identifica como el n.º 22 de LA HISTORIA DE ARAGÓN EN NOVELA, dato clave para situarlo dentro de la serie.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 268 páginas, una extensión manejable para alternar la lectura en casa con los desplazamientos. La cubierta flexible facilita su transporte frente a una encuadernación rígida.",
+      "texto": "268 páginas forman el volumen de Editorial Doce Robles, encuadernado en tapa blanda. No consta otra opción entre los formatos recogidos para CAESAR AVGVSTA: La fundación de la Zaragoza romana, siglo I a.C.: 22 (LA HISTORIA DE ARAGÓN EN NOVELA).",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Agua que no has de beber: La Exposición Internacional de Zaragoza, 2008: 24 (LA HISTORIA DE ARAGÓN EN NOVELA) comparte serie y ciudad como eje histórico. La diferencia está en la época: aquel título remite a 2008 y este a la fundación romana del siglo I a.C.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399132441"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ccd65405a7dcf77e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

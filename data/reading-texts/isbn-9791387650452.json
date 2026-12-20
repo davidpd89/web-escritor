@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que prefieren un volumen breve, de 88 páginas, de Miguel Ángel Guinea Cabrera. No es la opción de quien busque narrativa o un poemario extenso.",
+      "texto": "Bitácora de un instante, de Miguel Ángel Guinea Cabrera, pertenece a la poesía y presenta desde su título una relación entre el registro personal y un momento concreto. Su extensión de 88 páginas permite identificarlo como un volumen breve de poesía para lectores adultos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica solo en tapa blanda con Talón de Aquiles, en un volumen de poesía de 88 páginas. El papel facilita abrirlo por cualquier punto, marcar un poema con un papel y volver a él sin depender de una pantalla. Al ser fino, cabe en un bolsillo amplio y sirve como regalo breve para un lector de poesía.",
+      "texto": "Talón de Aquiles publicó Bitácora de un instante en tapa blanda, con 88 páginas. La edición está escrita en castellano y lleva fecha de publicación del 13 de enero de 2025, con Miguel Ángel Guinea Cabrera como autor.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "21 de Marzo, de Natalia Andreea Iurian, comparte con Bitácora de un instante la referencia temporal como elemento destacado del título. Natalia Andreea Iurian señala una fecha concreta, mientras que Miguel Ángel Guinea Cabrera utiliza la idea de una bitácora para presentar su obra poética alrededor de un instante.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388519314"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dc71768aae6b37cc",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

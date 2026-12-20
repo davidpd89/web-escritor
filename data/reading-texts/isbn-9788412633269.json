@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de fantasía con componentes de aventuras y terror, en una novela de 416 páginas de Alicia Pérez Gil. Quien evite lo oscuro o busque realismo contemporáneo puede dejarla de lado.",
+      "texto": "Alicia Pérez Gil firma La sombra de Cristo dentro de la fantasía, con aventuras y terror también citados por LiterUp Ediciones. Quien lee fantasía con un componente de sombra y de Cristo en el título tiene aquí esa combinación.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La sombra de Cristo, de Alicia Pérez Gil, se ofrece en tapa blanda de LiterUp Ediciones, en castellano y con 416 páginas. Es el volumen más grueso de los citados aquí, así que en papel se lee con más comodidad en casa, en un sillón o en la cama, que de pie en un trayecto. La tapa blanda permite abrirlo y marcar el avance, pero exige hueco en la mochila si se traslada a diario. Quien prefiera leer fantasía en pantalla tendrá que adaptarse a este ejemplar físico.",
+      "texto": "Alicia Pérez Gil llega en tapa blanda con La sombra de Cristo, de LiterUp Ediciones, en castellano y con 416 páginas de fantasía. La edición se identifica como Tapa blanda · LiterUp Ediciones, con fecha 2024-06-10. Quien quiera Kindle o audiolibro no los encuentra entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "autores",
-        "formatos_disponibles",
+        "titulo",
         "editorial",
         "idioma",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "edicion",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De donde viene la magia, de Patricia Macías, comparte con La sombra de Cristo un título centrado en un origen o una presencia no ordinaria, la magia frente a la sombra. Se separan por autoría, Patricia Macías frente a Alicia Pérez Gil, y por el referente nombrado, magia frente a Cristo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412254488"
       ]
     }
   ],

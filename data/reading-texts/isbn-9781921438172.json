@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de ensayo y política interesados en América Latina y las luchas sociales, tema que nombra el título de Julio Antonio Mella. Quien busque ficción o actualidad sin marco histórico encontrará otro tipo de lectura.",
+      "texto": "Julio Antonio Mella firma un texto de 118 páginas sobre América Latina y las luchas sociales. Quien busque ensayo político e historia de la región encuentra aquí un volumen breve centrado en ese conflicto.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "América Latina y las luchas sociales, de Julio Antonio Mella, solo está disponible en tapa blanda y suma 118 páginas. Es un volumen breve para leerlo entero antes de una clase o un debate, subrayar pasajes y llevarlo junto a otros materiales de ensayo y política. Al no figurar Kindle entre los formatos disponibles, quien quiera consultarlo en el móvil tendrá que recurrir al ejemplar impreso o a sus propias notas.",
+      "texto": "América Latina y las luchas sociales, de Julio Antonio Mella, se vende en tapa blanda de Seven Stories Press desde 2025-07-08. El volumen suma 118 páginas en castellano y ese es el único formato disponible para este ensayo político.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Oro, petróleo y aguacates: Las nuevas venas abiertas de América Latina, de Andy Robinson, también pone el foco regional en recursos y poder. El ciclo progresista en América latina y el Caribe amplía ese marco hacia procesos políticos recientes, mientras Julio Antonio Mella se concentra en las luchas sociales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387991166",
+        "isbn-9788417623371"
       ]
     }
   ],

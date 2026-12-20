@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores jóvenes interesados en la narrativa contemporánea y en novelas de extensión contenida. Sus 146 páginas permiten abordar una lectura relativamente breve, frente a quienes buscan obras narrativas de mayor recorrido.",
+      "texto": "Narrativa contemporánea y novela juvenil definen la ubicación de esta obra breve de Celia Fernández. Con 146 páginas, Los cuadernos de Gala se lee en una extensión contenida en comparación con novelas más largas del catálogo.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 146 páginas y está escrita en castellano. Su extensión contenida favorece el transporte cotidiano del ejemplar y permite distribuir la lectura en sesiones cortas.",
+      "texto": "Los cuadernos de Gala se ofrece únicamente en Tapa blanda. El ejemplar reúne 146 páginas en castellano con este formato de lectura.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo convive con títulos de narrativa contemporánea como Limbo (Hispánica) y Nocilla Experience (Hispánica), ambos de Agustín Fernández Mallo, o Aunque caminen por el valle de la muerte, de Álvaro Colomer. El contraste principal reside en el enfoque juvenil de Los cuadernos de Gala frente a la orientación general de esas novelas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420415918",
+        "isbn-9788420473581",
+        "isbn-9788439732150"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "47bda7d3fabd9f2f",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

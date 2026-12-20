@@ -1,30 +1,49 @@
 {
   "id": "isbn-9791387873127",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos de viaje centrados en islas como Marettimo, Levanzo o Lampedusa y en conversaciones con jóvenes sobre si el lugar tiene futuro. No encaja con quien espera guía de playas o veleros de lujo, porque el libro pone el foco en el turismo que llega en oleadas y en poblaciones muy expuestas.",
+      "texto": "Lucio Bellomo navega en Maribelle, velero de seis metros, en este segundo volumen que va de Marettimo a Venecia. Quien busca islas habitadas, jóvenes que dudan si quedarse y turismo en temporada alta sigue aquí esa ruta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Pantelaria, Lampedusa, Linosa, Ortigia, Gallipoli, las Trémiti y Grado marcan un recorrido por el sur y el este insular. Bellomo pregunta a los jóvenes si su isla tiene futuro en plena temporada turística.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 280 páginas en edición de Editorial Almayer S.l.u., cómoda para llevar en mochila y subrayar durante el viaje. Al ser tapa blanda, se maneja mejor en travesía que un volumen rígido y ocupa poco en el camarote.",
+      "texto": "Editorial Almayer publica 33 islas: Un periplo mediterráneo. De Marettimo a Venecia. en tapa blanda con 280 páginas. Kindle es la otra opción para seguir el trayecto de Maribelle.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "formato_edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "33 islas: Un periplo mediterráneo. De Ústica a San Pietro. comparte autor, Lucio Bellomo, y proyecto insular, pero recorre otro tramo. Este volumen baja por el canal de Sicilia, pasa por Pantelaria y Lampedusa y remonta hasta Grado y Venecia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387873103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af095c1998fd3d89",
+  "fuente_hash": "8c99fddccdad79be",
   "origen": "meta-web"
 }

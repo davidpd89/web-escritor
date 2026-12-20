@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de poesía que prefieren un volumen corto de 98 páginas de Youre Merino. El título, Asentamiento en la civilidad, apunta a un tema cívico más que a una historia narrada, y encaja con quien lee por textos sueltos. Quien busque una novela o una antología extensa encontrará otra extensión y otro género.",
+      "texto": "98 páginas de poesía de Youre Merino sitúan Asentamiento en la civilidad en una lectura breve en castellano. El título pone el foco en la civilidad, frente a poemarios centrados en una persona o un paisaje.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Asentamiento en la civilidad solo consta en tapa blanda de Blurb, con 98 páginas. En papel se lleva encima, se abre por cualquier punto y se marcan los poemas que se quieran releer. Sin Kindle, no encaja con quien solo lee poesía en el móvil o necesita ajustar el tamaño de letra.",
+      "texto": "Blurb puso Asentamiento en la civilidad a la venta el 2024-08-23 en castellano y en tapa blanda. El volumen de Youre Merino suma 98 páginas de poesía, sin alternativa en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
+        "idioma",
         "numero_paginas",
+        "categorias",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuello Mao, de Mario Arteca, comparte el formato breve de poemario con Asentamiento en la civilidad. También garganta el mar, de Arturo Dávila, desplaza la imagen central hacia el mar, mientras Youre Merino la coloca en la civilidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781961722033",
+        "isbn-9781961722040"
       ]
     }
   ],

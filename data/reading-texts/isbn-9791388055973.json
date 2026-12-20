@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen Cuentos del reino, vol. 06 de Asumiko Nakamura y disfrutan de la fantasía en formato manga de 288 páginas. No encaja con quien busca una historia autoconclusiva o evita las series largas en tapa blanda.",
+      "texto": "Asumiko Nakamura continúa la serie en Cuentos del reino, vol. 06, una entrega de fantasía en formato de cómic y novela gráfica. El título lo identifica como el n.º 06 y encaja con quien sigue la trama acumulada de la obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 288 páginas que piden buena encuadernación para la lectura por capítulos. Es el formato habitual de Milky Way Ediciones para coleccionar y continuar la serie en papel.",
+      "texto": "Cuentos del reino, vol. 06 se registra en Tapa blanda · Milky Way Ediciones con 288 páginas en castellano y fecha de publicación 2026-09-30. El catálogo no incluye alternativa en tapa dura ni formato digital, limitándose a Tapa blanda. Para comprobar la tirada en librería consta el ISBN 9791388055973.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "titulo"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acero de sol y luna, vol. 10, de Daruma Matsuura, comparte con Cuentos del reino, vol. 06 la lectura seriada en viñetas, aunque su numeración avanzada marca otro punto de entrada. Albus cambia el mundo vol. 3, de Akihisa Maki, Miki Yatsubo, se mueve en un registro de cómic similar pero con otro reparto y arco argumental.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495052",
+        "isbn-9791388055898"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af73a61abc34d8f3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

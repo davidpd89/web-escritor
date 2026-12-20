@@ -1,41 +1,37 @@
 {
   "id": "isbn-9791399084870",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Prohibido pintar, de Luisa L. Lidenbrock, cruza arte y diseño con derecho en 270 páginas. Interesa a quien se pregunta por pintar desde normas, permisos y conflictos legales. Quien busque una novela sobre pintores encontrará un enfoque jurídico y artístico, no una trama.",
+      "texto": "Prohibido pintar, de Luisa L. Lidenbrock, se clasifica en arte y diseño y también en derecho, una doble ubicación que marca su planteamiento sobre pintar. Ediciones Fatcap lo publica en castellano con 270 páginas. La fecha editorial registrada es 2026-04-30.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "270 páginas en tapa blanda hacen manejable Prohibido pintar para consultar, subrayar y llevar fuera de casa. La cubierta flexible encaja con un uso de trabajo o estudio sobre arte y derecho. Para regalo formal, hay que asumir que no es tapa dura.",
+      "texto": "Ediciones Fatcap ofrece Prohibido pintar, ISBN 9791399084870, solo en tapa blanda, sin Kindle ni audiolibro entre los formatos disponibles. Luisa L. Lidenbrock firma las 270 páginas de esta edición en castellano. Su registro editorial data de 2026-04-30.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "editorial",
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La adquisición de bienes culturales en España: Tipologías, exportación, normativa y mercado, de Patricia Labrador Ballestero, comparte cultura y normativa. El Caso Sloane. Una lobby story (Cine y Derecho), de Joan Ridao, traslada el derecho al cine.",
-      "evidencias": [
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791370216177",
-        "isbn-9791388205576"
+        "isbn13",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00b8d8b12cae5cdd",
+  "fuente_hash": "527ae5e4b0ddb1cd",
   "origen": "meta-web"
 }

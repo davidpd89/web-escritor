@@ -4,20 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de misterio y thriller con un componente de poder y política. Demonios bajo la cama (SUSPENSE / THRILLER), de Javier Chicote, tiene 304 páginas, una extensión media para una novela de suspense. Quien busque fantasía, romance o una lectura infantil encontrará otro tipo de conflicto.",
+      "texto": "Javier Chicote titula su novela Demonios bajo la cama y la sitúa en SUSPENSE / THRILLER. Quien busque suspense con ese reclamo doméstico, bajo la cama, encuentra aquí el planteamiento en el propio título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 304 páginas se leen con comodidad en casa o de viaje sin el peso de una edición rígida. En Kindle se lleva en el móvil para avanzar en ratos sueltos. El audiolibro permite seguir la trama mientras se camina o se conduce, sin mirar una página.",
+      "texto": "Harpercollins lo publica en tapa blanda con 304 páginas. También consta en Kindle y en audiolibro.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El año de la langosta (Crimen y misterio), de Terry Hayes, comparte el terreno del crimen y el misterio. Demonios bajo la cama se presenta como SUSPENSE / THRILLER y lo firma Javier Chicote.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408303367"
       ]
     }
   ],

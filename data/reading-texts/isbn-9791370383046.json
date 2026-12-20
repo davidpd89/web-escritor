@@ -1,36 +1,34 @@
 {
   "id": "isbn-9791370383046",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que trabajan con documentación, derecho y acceso a la información y necesitan el Tomo III de las Obras selectas del Dr. José López Yepes: padre de la documentación Tomo III (Plural -México-). Encaja con quien ya maneja los volúmenes previos y busca profundizar en el enfoque de Federico Hernández Pacheco, Agustín Vivas Moreno y coautores; no encaja con quien busca una introducción breve.",
+      "texto": "El título lo identifica como el Tomo III de las obras selectas del Dr. José López Yepes, presentado como padre de la documentación. Quien siga esa recopilación en Plural -México- necesita este tercer volumen, no uno suelto sobre documentación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda. Con 604 páginas, es un volumen extenso pensado para consulta y subrayado en mesa. La edición de Tirant Humanidades en tapa blanda facilita el transporte entre biblioteca y aula.",
+      "texto": "Tirant Humanidades lo publica en tapa blanda con 604 páginas. Es el único formato disponible para este Tomo III, en castellano.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "titulo",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Obras selectas del Dr. José López Yepes: padre de la documentación Tomo I (Plural -México-) en autoría de Federico Hernández Pacheco, Agustín Vivas Moreno, Alfonso López Yepes, Manuel Blázquez Ochando y José López Yepes y en planteamiento de recopilación en tomos. Se diferencia en que este es el Tomo III (Plural -México-). Respecto a Nuevos desafíos para las universidades españolas y portuguesas: Propiedad intelectual y acceso a la información digital (Biblioteca Iberoamericana de Derecho) comparte interés por propiedad intelectual y acceso digital, aunque aquel reúne un colectivo más amplio centrado en universidades.",
+      "texto": "Obras selectas del Dr. José López Yepes: padre de la documentación Tomo I (Plural -México-) y Obras selectas del Dr. José López Yepes: padre de la documentación Tomo II (Plural -México-) forman la secuencia previa de la misma recopilación. Este volumen se distingue por ser el Tomo III, con los mismos cinco autores firmantes que el Tomo I.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788429021288",
         "isbn-9791370383008",
         "isbn-9791370383022",
         "isbn-9791370383060"
@@ -39,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ffb5f35f92e0f97",
+  "fuente_hash": "b691c8f493d58536",
   "origen": "meta-web"
 }

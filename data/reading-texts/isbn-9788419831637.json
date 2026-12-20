@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan fantasía y romance en una novela larga de Alba Navarro Francés, de 512 páginas, para leer durante bastantes días. Quien prefiera una historia breve, realista o sin romance tendrá aquí una extensión considerable y un género fantástico marcado desde el título, Hasta el final de tus días (Fantasía).",
+      "texto": "Alba Navarro Francés firma una fantasía juvenil de 512 páginas titulada Hasta el final de tus días. Fandom Books la sitúa entre fantasía y romance, con una extensión propia de novela larga.",
       "evidencias": [
-        "categorias",
         "autores",
+        "categorias",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Fandom Books permite leer en papel y guardar el tomo, aunque 512 páginas pesan en la mochila y marcan las esquinas con el uso. En Kindle se lleva sin ese peso, se lee en el móvil y se retoma en cualquier sitio, algo práctico en una novela tan larga.",
+      "texto": "Fandom Books edita Hasta el final de tus días en tapa blanda y en Kindle. El impreso en castellano suma 512 páginas, frente a la versión digital en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El susurro de las estrellas, de Cristin Williams, sugiere un motivo estelar en su título. Hasta el final de tus días, de Alba Navarro Francés, plantea en cambio una duración hasta el final y se clasifica como fantasía juvenil.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419988836"
       ]
     }
   ],

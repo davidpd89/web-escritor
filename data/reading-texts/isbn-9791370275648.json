@@ -1,40 +1,46 @@
 {
   "id": "isbn-9791370275648",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos interesados en la formación sobre inteligencia artificial dentro del ámbito empresarial. Sus 510 páginas responden mejor a una necesidad de estudio prolongado que a la búsqueda de una lectura introductoria de corta extensión.",
+      "texto": "IFCT163PO identifica este manual de Yolanda López Benítez orientado a la aplicación de la inteligencia artificial en entornos de empresa. Su extensión de 510 páginas y su adscripción a IC Editorial apuntan a quienes buscan material formativo estructurado en castellano.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 510 páginas en tapa blanda, esta edición permite organizar el estudio en sesiones y conservar las anotaciones en un mismo volumen. Su extensión favorece un uso de escritorio o como material de consulta durante la formación profesional.",
+      "texto": "IC Editorial publica Inteligencia artificial aplicada a la empresa. IFCT163PO en tapa blanda, con 510 páginas en castellano. Al contar con una sola edición registrada, toda la obra se concentra en ese volumen impreso.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Introducción a la inteligencia artificial comparte autora y materia, pero plantea desde su título una aproximación general a la tecnología. Recursos basados en la inteligencia artificial aplicables a la empresa coincide en la orientación profesional, aunque delimita su objeto de estudio a los recursos de aplicación empresarial.",
+      "texto": "Recursos basados en la inteligencia artificial aplicables a la empresa, de Yolanda López Benítez comparte autora y foco corporativo, pero delimita su alcance a los recursos aplicables frente al código IFCT163PO. Usos de la inteligencia artificial en la empresa, de Yolanda López Benítez reúne también textos de la misma firma con un recorte distinto del temario.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370275600",
-        "isbn-9791370275686"
+        "isbn-9791370275686",
+        "isbn-9791370275624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed08f7afc2a1c760",
-  "origen": "chatgpt-web"
+  "fuente_hash": "953358ece72fb4ba",
+  "origen": "gemini-web"
 }

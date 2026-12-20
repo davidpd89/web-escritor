@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos afilados en noches extrañas y otras puñaladas, de Bebi Fernández, encaja con lectores adultos que prefieren relatos breves y lecturas por entregas antes que una novela larga. Quien busque una única trama continuada puede echar en falta el hilo de una novela.",
+      "texto": "Cuentos afilados en noches extrañas y otras puñaladas, de Bebi Fernández, reúne narrativa breve contemporánea bajo un título que vincula los cuentos con noches extrañas y puñaladas. Su planteamiento corresponde a una colección de relatos, con historias diferenciadas en lugar de una única narración extensa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 288 páginas aguantan bien la relectura y el regalo, y el libro queda firme en la estantería. En Kindle, los relatos se leen por separado en el móvil y se retoman sin perder el punto.",
+      "texto": "Cuentos afilados en noches extrañas y otras puñaladas se ofrece en tapa dura y Kindle. La edición impresa de Editorial Planeta contiene 288 páginas en castellano y está fechada en marzo de 2022. Kindle constituye la alternativa digital de esta colección de relatos de Bebi Fernández.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blancanieves y otros cuentos comparte con Cuentos afilados en noches extrañas y otras puñaladas la estructura de recopilación de cuentos. La diferencia está en la tradición asociada a Hermanos Grimm y el enfoque contemporáneo de Bebi Fernández, cuyo título introduce referencias a noches extrañas y puñaladas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408299837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f190058f20102543",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

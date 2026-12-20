@@ -4,25 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieran una novela de extensión media, 176 páginas, de María José Galé Moyano. No encaja con quien busque ensayo, poesía o una saga larga, porque Arterial: 105 se presenta como título único.",
+      "texto": "Arterial: 105 pertenece a la narrativa contemporánea y está firmado por María José Galé Moyano. El título incorpora la numeración 105 y corresponde a una obra de 176 páginas, situada editorialmente dentro de la ficción contemporánea para adultos.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el único formato disponible y resulta práctica para llevar 176 páginas en un bolso. Quien lea habitualmente en Kindle no encontrará esa opción entre los formatos de esta edición.",
+      "texto": "Arterial: 105 tiene 176 páginas en tapa blanda y pertenece a la narrativa contemporánea. Candaya publica esta edición en castellano de la obra de María José Galé Moyano. El título incorpora el número 105, que permite identificar el volumen concreto junto con su editorial y encuadernación.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "88797c9fd9029bee",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

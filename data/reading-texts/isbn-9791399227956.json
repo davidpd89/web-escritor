@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sidra: cultura y patrimonio de Asturias está dirigida a lectores adultos interesados en la historia regional, las tradiciones y el patrimonio asturiano. Su asunto central es la dimensión cultural de la sidra, por lo que se aparta de los recetarios de cocina y de las guías centradas en la elaboración doméstica de bebidas.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La sidra se estudia como parte de la cultura y el patrimonio de Asturias, más allá de su condición de bebida. Tomás Emilio Díaz González, Luis Benito García Álvarez, Juan A. de Con Redondo y Ana Buergo Fernández firman una obra de enfoque histórico y ensayístico sobre una tradición vinculada a un territorio concreto.",
+      "texto": "La sidra: cultura y patrimonio de Asturias se centra en el significado cultural de la sidra dentro del patrimonio asturiano. Tomás Emilio Díaz González, Luis Benito García Álvarez, Juan A. de Con Redondo y Ana Buergo Fernández firman una obra vinculada a la historia y el ensayo, con un objeto de estudio territorial y temático concreto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,19 +12,41 @@
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El vínculo entre la sidra y la identidad patrimonial de Asturias constituye el asunto central de La sidra: cultura y patrimonio de Asturias. Su enfoque reúne dos dimensiones anunciadas en el título: la cultura asociada a esta bebida y su consideración como patrimonio de un territorio específico.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La sidra: cultura y patrimonio de Asturias se presenta en tapa blanda, con 116 páginas publicadas por Real Instituto de Estudios Asturianos. Su extensión permite manejarlo como un volumen físico de consulta sobre patrimonio regional, conservarlo junto a otros estudios históricos o utilizarlo para una lectura seguida.",
+      "texto": "Las 116 páginas de La sidra: cultura y patrimonio de Asturias se presentan en tapa blanda. Real Instituto de Estudios Asturianos publica esta edición en castellano, identificada con el ISBN 9791399227956 y fecha de publicación del 27 de octubre de 2026.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "categorias"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La mirada del otro: La imagen de España, ayer y hoy: 28 (Señales) permite contrastar dos maneras de estudiar la representación cultural: la imagen de un país y el patrimonio asociado a una práctica concreta. Mientras la primera reúne a numerosos autores para tratar la imagen de España en distintas épocas, La sidra: cultura y patrimonio de Asturias toma una bebida como punto de partida para delimitar su estudio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416247806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d247bcdd5697a3d3",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

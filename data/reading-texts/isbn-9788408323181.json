@@ -1,27 +1,52 @@
 {
   "id": "isbn-9788408323181",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a viajeros interesados en combinar los destinos japoneses más conocidos con regiones menos habituales, gastronomía y manifestaciones culturales contemporáneas. Encaja menos con quienes buscan exclusivamente una monografía histórica o una lectura literaria ambientada en Japón.",
+      "texto": "Tokio, Kioto y el monte Fuji conviven con Shikoku, Kyūshū y Okinawa en esta guía de Japón. Ray Bartlett, Craig Mclachlan, Rebecca Milner, Phillip Tang y Wendy Yanagihara firman la edición 2027-2028.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Tokio, Kioto y el monte Fuji aparecen como grandes iconos junto a Shikoku, Kyūshū y Okinawa como destinos emergentes. Geoplaneta combina tradiciones, cultura pop, gastronomía y modernidad en el recorrido por Japón. La guía se actualiza para 2027-2028.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 856 páginas, una extensión que permite consultar la guía en casa durante la preparación del itinerario, aunque supone transportar un volumen considerable. La edición Kindle facilita llevar el contenido en el móvil o en un lector electrónico durante los desplazamientos.",
+      "texto": "856 páginas en rústica sin solapas tiene Japón 2027-2028 en Geoplaneta. También consta en Kindle, sin tapa dura ni audiolibro. Ray Bartlett, Craig Mclachlan, Rebecca Milner, Phillip Tang y Wendy Yanagihara firman la guía.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Explora Japón 1 (Guías Explora Lonely Planet) pertenece a Guías Explora Lonely Planet y comparte varios autores. Japón 2027-2028 se identifica por su vigencia 2027-2028 y por sus 856 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408296195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90fc883d53c4b429",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7b9abb310e1643da",
+  "origen": "meta-web"
 }

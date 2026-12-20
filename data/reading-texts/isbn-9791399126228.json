@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de terror que prefieren relatos y varias voces, reunidas en 156 páginas. Quien evite lo macabro o busque una novela larga con un solo protagonista no encajará igual.",
+      "texto": "Varios Autores, AA.VV firman Anatomia de lo invisible, volumen de terror de 156 páginas. Apache Libros lo publica en castellano como obra colectiva, no como novela de un solo autor.",
       "evidencias": [
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Anatomia de lo invisible viene en tapa blanda de Apache Libros y suma 156 páginas de terror en relatos. Ese tamaño permite leer un cuento en un trayecto y cerrar el libro sin perder el hilo de una novela larga. Si se busca escucha o lectura en pantalla, los formatos disponibles se quedan en el papel flexible.",
+      "texto": "Apache Libros presenta Anatomia de lo invisible en tapa blanda. Son 156 páginas y no consta otro formato para esta edición.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cthulhu 34, de Varios autores, también es obra de varios autores y lleva el número 34 en el título. Anatomia de lo invisible, de Varios Autores, AA.VV, suma 156 páginas y nombra lo invisible, no a Cthulhu. Ambas referencias son colectivas, pero una se identifica por Cthulhu y la otra por lo invisible.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387995454"
       ]
     }
   ],

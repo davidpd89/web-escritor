@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que prefieren novelas cortas, de 160 páginas, como esta de Esther García Llovet. Quien busque una trama extensa o de género encontrará una propuesta breve y contemporánea.",
+      "texto": "Esther García Llovet firma Submáquina, una obra de narrativa contemporánea de 160 páginas. Su extensión breve marca la lectura frente a novelas más largas de la misma autora o del catálogo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Malas Tierras Editorial lo publica solo en tapa blanda, sin alternativa entre los formatos disponibles. Sus 160 páginas de narrativa contemporánea de Esther García Llovet dan un ejemplar fino para llevar a diario. Esa ligereza ayuda en trayectos, aunque la cubierta flexible exige cuidado en el bolso.",
+      "texto": "Submáquina, de Esther García Llovet, consta con ISBN 9788412782752 en la presentación de Malas Tierras Editorial. Son 160 páginas en tapa blanda, publicadas el 2024-09-11. Kindle y audiolibro quedan fuera de los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "isbn13",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "autores"
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Besos, chao, de Claire-Louise Bennett, comparte vecindad de narrativa contemporánea breve con Submáquina. Caja 19, también de Claire-Louise Bennett, permite contrastar dos títulos de una misma autora frente al libro único de Esther García Llovet.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399035759",
+        "isbn-9788412782721"
       ]
     }
   ],

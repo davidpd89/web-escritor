@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la novela histórica de Elvira López Díaz y de historias ambientadas en otro tiempo. No encaja con quien busque un ensayo o una lectura infantil, porque Sedas y secretos es una novela de 368 páginas.",
+      "texto": "Sedas y secretos, de Elvira López Díaz, se presenta como novela histórica en castellano. Sus 368 páginas piden una lectura continuada de ficción ambientada en el pasado, no un relato breve.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 368 páginas se leen cómodamente en casa y fuera de ella sin el peso de una edición más voluminosa. Es la única opción disponible entre los formatos recogidos para este título.",
+      "texto": "Sedas y secretos, de Elvira López Díaz, llega el 2026-10-21 en tapa blanda de NPQ Editores y en castellano. Son 368 páginas en papel, sin Kindle ni audiolibro entre los formatos disponibles para esta novela.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "fecha_publicacion",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blanca de Davalillo comparte con Sedas y secretos el marco de novela histórica y un título centrado en un nombre propio. Contra Cruzada: Una novela histórica y bélica sobre el conflicto en Medio Oriente y la radicalización yihadista, en cambio, anuncia conflicto bélico y radicalización, un foco distinto al de las sedas y los secretos del título de Elvira López Díaz.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388445316",
+        "isbn-9786072994287"
       ]
     }
   ],

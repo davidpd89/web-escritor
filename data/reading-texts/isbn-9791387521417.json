@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carlos Alberdi escribe sobre Ortega y Gasset, antes Lista, en 160 páginas de historia y ensayo. Quien busque ficción o una biografía novelada encontrará un texto ensayístico, no una novela.",
+      "texto": "Carlos Alberdi titula su libro Ortega y Gasset, antes Lista, en 160 páginas de historia. Quien se interesa por Ortega y Gasset desde ese antes Lista del título tiene el enfoque anunciado en portada.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,10 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "160 páginas en tapa blanda permiten subrayar y volver sobre pasajes sin un volumen pesado. No figura edición en Kindle ni en tapa dura entre los formatos disponibles.",
+      "texto": "Ortega y Gasset, antes Lista, de Carlos Alberdi, sale el 2026-02-12 con Abada Editores. La edición en castellano suma 160 páginas en tapa blanda, en el terreno de historia y ensayo. No aparecen Kindle ni audiolibro junto a ese impreso.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1927: La revolución de la cultura (Historia), de José-Carlos Mainer, comparte el terreno histórico cultural. Ortega y Gasset, antes Lista, de Carlos Alberdi, se centra en una figura nombrada y en su etapa antes Lista.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430631100"
       ]
     }
   ],

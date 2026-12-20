@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras y lectores de shôjo que siguen romance adolescente en instituto con dibujo manga. Honey lemon soda 2 (Shôjo), de Mayu Murata, no encaja con quien busque novela sin imágenes o una historia autoconclusiva.",
+      "texto": "Honey lemon soda 2 (Shôjo), de Mayu Murata, pertenece al manga romántico juvenil. El título lo identifica como el n.º 2 de Honey lemon soda, por lo que su posición resulta relevante para quienes siguen la serie. Su presentación como shôjo y su clasificación romántica sitúan la obra en la narrativa gráfica sentimental.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Distrito Manga, sus 344 páginas se leen por capítulos y se guardan como colección a la vista. Es el formato recogido para Honey lemon soda 2 (Shôjo), de Mayu Murata, pensado para llevar en mochila y releer escenas concretas.",
+      "texto": "Honey lemon soda 2 (Shôjo) reúne 344 páginas en tapa blanda. Distrito Manga publica esta edición en castellano, identificada con el ISBN 9791387962210. El volumen de Mayu Murata corresponde a la entrega que el título señala con el número 2.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Honey lemon soda 3 (Shôjo), de Mayu Murata, comparte con Honey lemon soda 2 (Shôjo) la serie, la autoría y su orientación como manga romántico juvenil. La diferencia está en la posición que anuncian sus títulos: Honey lemon soda 2 se identifica como el n.º 2, mientras que Honey lemon soda 3 aparece como el n.º 3. Esa numeración permite distinguir las entregas dentro de la continuidad de Honey lemon soda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387962227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3d3c14f2e1ccc8ca",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

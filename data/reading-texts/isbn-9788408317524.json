@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la intuición abordada desde la neurociencia, como plantea el subtítulo de Tara Swart. Quien busque una novela o un manual técnico de psicología puede no encontrar aquí ese enfoque, porque la edición se sitúa en autoayuda, ciencia y psicología.",
+      "texto": "Tara Swart pone la intuición en el centro y la relaciona con la neurociencia y con las fuerzas que nos guían. Quien busca autoayuda con vocabulario de ciencia y psicología encuentra aquí ese cruce, no un tratado clínico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, en la edición de Zenith. Con 240 páginas, sirve para leer en casa y subrayar o anotar al margen, mientras que quien prefiera leer en el móvil no tiene aquí opción digital entre los formatos citados.",
+      "texto": "Zenith publica Las señales en tapa blanda con 240 páginas y también en Kindle. Entre ambas opciones cambia el soporte de lectura, porque la extensión impresa de referencia es esa misma cifra.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Anandamida, el neurotransmisor de Dios: La evidencia científica del despertar espiritual, de Borja Vilaseca, comparte el puente entre ciencia y espiritualidad. La diferencia está en el foco: Tara Swart se centra en la intuición y en las señales, mientras el otro título anuncia el despertar espiritual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410467637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3d5f07438da2d98",
+  "fuente_hash": "f24a7d04cdbbf48d",
   "origen": "meta-web"
 }

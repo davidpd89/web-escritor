@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias fantásticas de unicornios (Cambiando el mundo) conecta con público infantil que busque relatos de fantasía centrados en unicornios y editados en castellano. Sus 128 páginas resultan cortas para quien desee una saga extensa o un desarrollo adulto. Quien prefiera ensayo, no ficción o lectura en formato digital tampoco lo encontrará en el catálogo.",
+      "texto": "Historias fantásticas de unicornios (Cambiando el mundo), de María Forero Calderón, reúne relatos infantiles de fantasía protagonizados por unicornios. La colección Cambiando el mundo sitúa el libro dentro de esa línea de Susaeta Ediciones.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Susaeta Ediciones edita Historias fantásticas de unicornios (Cambiando el mundo) en tapa dura desde el 12 de marzo de 2026, con 128 páginas. La encuadernación firme sostiene bien el regalo y la consulta reiterada en biblioteca infantil. Al no contar con edición en tapa blanda ni en audio, conviene valorar su presencia física antes de comprarlo para viaje.",
+      "texto": "Susaeta Ediciones encuaderna en cartoné las 128 páginas en castellano de Historias fantásticas de unicornios (Cambiando el mundo), de María Forero Calderón. La fecha registrada es el 12 de marzo de 2026 y el ISBN, 9791370342203. Los formatos disponibles se quedan en ese volumen impreso de relatos infantiles.",
       "evidencias": [
         "editorial",
-        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "autores",
         "fecha_publicacion",
-        "numero_paginas"
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Unicornios (Cuentos de 5 minutos), de Susaeta Ediciones, comparte los unicornios, pero anuncia cuentos de 5 minutos. Cuentos de Grimm (Cuentos fantásticos), de Magela Ronda, cambia los unicornios por los cuentos de los hermanos Grimm.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370341596",
+        "isbn-9791370344245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "48688d7c9bffb59b",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

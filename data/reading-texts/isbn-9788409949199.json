@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Como vuela el cuervo, de Enrique Armenteros Caballero, es para quien lee ensayo en castellano en formato breve. Con 155 páginas, no encaja con quien espere una novela larga o una guía práctica con pasos.",
+      "texto": "Como vuela el cuervo ofrece un ensayo breve de 155 páginas escrito por Enrique Armenteros Caballero. Encaja con quienes prefieren textos concisos en castellano dentro de la no ficción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,15 +15,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. En Tapa blanda, sus 155 páginas sirven para subrayar; en Kindle, ocupa poco y se lleva entero en el móvil para consultas fuera de casa.",
+      "texto": "Tapa blanda y Kindle son las opciones de Como vuela el cuervo, con 155 páginas en la edición impresa de Ediciones Teoclímeno. El registro corresponde a la publicación del 2026-11-27 en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "789ad433be00ff16",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

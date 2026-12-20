@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela extensa de Alfredo Román Domínguez, con 424 páginas y una quinta raza como promesa del título. Quien prefiera lecturas breves o pegadas a lo cotidiano puede encontrarlo demasiado largo y alejado.",
+      "texto": "Alfredo Román Domínguez titula su obra La quinta raza, una novela de 424 páginas de Editorial Letra Minúscula. La editorial la incluye en aventuras, ensayo y fantasía. Esa combinación y su extensión la sitúan como una lectura larga de fantasía y aventuras en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Editorial Letra Minúscula, las 424 páginas de La quinta raza se leen en papel siguiendo el avance a la vista y marcando escenas para retomarlas. En Kindle, ese mismo volumen de Alfredo Román Domínguez se lleva en el móvil, pesa menos en viajes y permite leer en ratos cortos fuera de casa. Para coleccionar en estantería o prestar el ejemplar, el papel sigue siendo la opción práctica.",
+      "texto": "Editorial Letra Minúscula ofrece La quinta raza en tapa blanda y en Kindle, sin audiolibro citado. La versión impresa alcanza 424 páginas en castellano. Su fecha editorial es 2024-10-30 y el ISBN, 9788410900790.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Viaje al reino invisible: El libro de los misterios, de David Noboa, plantea un reino invisible como eje. La quinta raza, de Alfredo Román Domínguez, se diferencia por organizar su título en torno a una quinta raza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410900677"
       ]
     }
   ],

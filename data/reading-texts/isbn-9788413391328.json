@@ -1,45 +1,49 @@
 {
   "id": "isbn-9788413391328",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca religión y espiritualidad en 96 páginas de Adrien Candiard. El subtítulo anuncia leer el Evangelio en tiempos de crisis, así que no encaja con quien busca un texto sin esa referencia.",
+      "texto": "Leer el Evangelio en tiempos de crisis es el eje que Adrien Candiard anuncia en Unas palabras antes del apocalipsis, publicado por Ediciones Encuentro el 12 de enero de 2023. Lo presenta como reflexión cristiana breve para adultos, centrada en el Evangelio y no en una crónica de la crisis. El apocalipsis del título marca el horizonte de esa lectura en tiempos de crisis.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Encuentro, de 2023-01-12, es en tapa blanda y tiene 96 páginas en castellano. Al ser un texto breve de religión y espiritualidad de Adrien Candiard, el ejemplar en papel cabe en un bolso o una mochila pequeña y se lee en ratos cortos sin cargar con un volumen grueso. Si va a subrayarse, prestarse o guardarse mucho tiempo, la tapa blanda exigirá más cuidado que unas cubiertas rígidas.",
+      "texto": "96 páginas en tapa blanda componen la edición de Encuentro de Unas palabras antes del apocalipsis, en castellano. Adrien Candiard firma esa edición del 12 de enero de 2023, con ISBN 9788413391328. No consta versión Kindle, así que se compra como volumen impreso breve en rústica.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "autores"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Fanatismo: Cuando la religión enferma (Bolsillo), también de Adrien Candiard, por compartir autor y materia religiosa. Se diferencia en el punto de partida que anuncian los títulos, el apocalipsis y la crisis frente al fanatismo.",
+      "texto": "Esperanza para náufragos: Manual de usuarios para el siglo XXI comparte autor, pero cambia la crisis y el apocalipsis por un manual para el siglo XXI. Fanatismo: Cuando la religión enferma, también de Adrien Candiard, pone el foco en el fanatismo religioso.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788432169373",
         "isbn-9788432165306"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b2205d707017a5e",
+  "fuente_hash": "60d3d43df6016fa2",
   "origen": "meta-web"
 }

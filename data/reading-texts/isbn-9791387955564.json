@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo sobre fútbol interesados en anticrónicas de la segunda estrella de España. Quien busque ficción o datos sin crónica encontrará otro tono en sus 184 páginas.",
+      "texto": "El mundial de todos: Anticrónicas de la segunda estrella de España (Fútbol), de Sergio V. Jodar, se centra en el fútbol y en la segunda estrella de España. Su presentación como anticrónicas anuncia una aproximación distinta de la crónica deportiva convencional. Interesa a lectores que buscan textos sobre este acontecimiento desde una perspectiva ensayística.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El mundial de todos se presta a leer las anticrónicas por entregas, con 184 páginas en un ejemplar cómodo de transportar. El papel permite volver a una crónica concreta y marcarla sin depender del móvil. Es el único formato disponible, sin tapa dura para conservar ni edición digital.",
+      "texto": "El mundial de todos: Anticrónicas de la segunda estrella de España (Fútbol) tiene 184 páginas en tapa blanda. Libros de Ruta publica esta edición en castellano, firmada por Sergio V. Jodar. El volumen se identifica mediante el ISBN 9791387955564.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mundial de fútbol: Pasiones humanas al desnudo: 01 (Deporte), de Francisco Posadas, comparte con El mundial de todos: Anticrónicas de la segunda estrella de España (Fútbol) el interés por los mundiales y su dimensión humana. La diferencia está en el enfoque anunciado: Francisco Posadas destaca las pasiones asociadas al torneo, mientras que Sergio V. Jodar se concentra en la segunda estrella de España mediante anticrónicas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370631673"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9b80891641acc620",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,28 +1,58 @@
 {
   "id": "isbn-9791388130168",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en comprender los fundamentos económicos del ahorro y las razones para incorporarlo a sus decisiones financieras. Su planteamiento combina teoría y práctica mediante diez argumentos, frente a las lecturas centradas exclusivamente en técnicas de inversión o fiscalidad.",
+      "texto": "Quien busque una argumentación estructurada sobre el ahorro encuentra en Carlos Rodriguez Braun y Jose Ra Iturriaga una propuesta de 196 páginas. AHORA, AHORRA: Defensa teórica y práctica del ahorro en diez argumentos (Acción Empresarial) se inscribe en el área de Economía y empresa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Diez argumentos sostienen la defensa teórica y práctica del ahorro planteada por Carlos Rodriguez Braun y Jose Ra Iturriaga dentro de Acción Empresarial. AHORA, AHORRA combina los marcos de autoayuda y economía a lo largo de 196 páginas, con publicación de LID Editorial en castellano el 26 de mayo de 2026.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne en 196 páginas una exposición del ahorro organizada en diez argumentos. El formato físico permite subrayar conceptos económicos, añadir anotaciones y recuperar los razonamientos durante consultas posteriores.",
+      "texto": "LID Editorial comercializa este volumen de Acción Empresarial únicamente en Tapa blanda, sin versión en Kindle ni en audiolibro. Sus 196 páginas en castellano llevan el ISBN 9791388130168 y corresponden a la edición de 2026-05-26.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cómo manejar conflictos en el trabajo: De forma profesional y constructiva (Vida Práctica), de Fornax, este volumen centra su recorrido en diez argumentos sobre el ahorro más que en dinámicas laborales. A diferencia de Hasta los cojones de fracasar, de Juan Carlos Rodríguez Pérez, organiza el contenido en torno a un esquema explícito de diez argumentos económicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788412846782",
+        "isbn-9791399305036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4eb47a4617efc02d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2c64dfa831ef640c",
+  "origen": "gemini-web"
 }

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere en castellano un manual breve de belleza con enfoque de autoayuda y tiempo libre. No encaja con quien espera un tratado técnico de cosmética o una novela, porque Corónate tú misma: Manual de belleza de Agnis B. Zapata consta de 106 páginas en edición de Editorial Letra Minúscula.",
+      "texto": "Corónate tú misma: Manual de belleza reúne orientaciones de cuidado personal planteadas como manual por Agnis B. Zapata. El sello Editorial Letra Minúscula lo vincula al desarrollo personal y al tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda sus 106 páginas hacen un cuaderno ligero para llevar en bolso y consultar frente al espejo. En Kindle se lleva entero en el móvil y permite buscar un truco concreto sin cargar el ejemplar.",
+      "texto": "Quien busque un manual breve de 106 páginas puede elegir entre Tapa blanda y Kindle para Corónate tú misma: Manual de belleza. La ficha del ISBN 9788410908970 corresponde a la edición en castellano de Editorial Letra Minúscula, publicada el 2026-11-19 sin opción de tapa dura ni audiolibro.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "titulo",
+        "isbn13",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En contraste con Cómo llevar una vida organizada: Cómo poner orden en tus espacios, tu mente y tus emociones, Corónate tú misma: Manual de belleza centra su enunciado en la belleza antes que en la organización doméstica y mental. Frente a Contigo en cada cambio: El manual imprescindible para centrarte cuando la vida se descentra (Prácticos), no se presenta como guía de transiciones vitales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408324942",
+        "isbn-9791387852221"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2f23741b2c8b6060",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

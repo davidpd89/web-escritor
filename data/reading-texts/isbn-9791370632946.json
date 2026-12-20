@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en la historia de los medicamentos y las curiosidades relacionadas con ellos. Su perspectiva histórica y científica responde a una búsqueda de conocimiento sobre los fármacos, más que a la de instrucciones para administrarlos.",
+      "texto": "José Julio Fernández recorre historia y curiosidades de algunos fármacos dentro de Medicina. 472 páginas dan extensión a ese recorrido por fármacos concretos.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 472 páginas, una extensión que permite distribuir la lectura en varias sesiones. El soporte en papel facilita señalar pasajes y recuperar posteriormente información relacionada con los fármacos.",
+      "texto": "Letrame publica Historia y curiosidades de algunos fármacos: 01 (Medicina) en Tapa blanda. 472 páginas forman la única edición recogida.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De vulnerables a poderosos: La apasionante lucha de la humanidad por la salud y la vida (Otros) comparte salud con Historia y curiosidades de algunos fármacos: 01 (Medicina). José Julio Fernández se centra en fármacos y Jordi Varela se centra en la lucha por la salud.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418735899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "622368353288da22",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ya no estoy, pero sigo aquí se dirige a quienes buscan una lectura poética en castellano. Sus 150 páginas permiten dedicar tiempo a la lectura pausada, frente a las preferencias de quienes buscan una narración centrada en el desarrollo de una trama.",
+      "texto": "Ya no estoy, pero sigo aquí, de Alejandro Vico, plantea en su título una voz que permanece tras marcharse. Es un poemario de 150 páginas en castellano, más extenso que un cuaderno breve y firmado por un solo autor. Editorial Anade S.l lo publica con fecha 2026-11-05.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite disponer de las 150 páginas en un volumen manejable. Es un formato práctico para alternar sesiones breves de lectura poética con anotaciones personales sobre el papel.",
+      "texto": "150 páginas en tapa blanda componen Ya no estoy, pero sigo aquí, de Alejandro Vico. Editorial Anade S.l consta como editorial de la edición en castellano. Entre los formatos disponibles no figura Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciudad de amores, de Alejandro Ordorica Saavedra, sitúa el amor en una ciudad frente a la ausencia del título de Alejandro Vico. Estoy seguro, pero no siempre, de José María Martín Martínez, comparte la fórmula de contraste con pero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786078738809",
+        "isbn-9788410908475"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "11425815958f499f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

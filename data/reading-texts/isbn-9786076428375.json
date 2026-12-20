@@ -1,28 +1,42 @@
 {
   "id": "isbn-9786076428375",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes, investigadores y profesionales interesados en la protección legal del patrimonio cultural y las artesanías. Su perspectiva jurídica especializada responde a intereses distintos de los de quien busca aprender técnicas artesanales o conocer sus procedimientos de elaboración.",
+      "texto": "Las artesanías de México sirven como caso para estudiar la protección jurídica de las expresiones culturales tradicionales. Patricia Basurto Gálvez y Manuel Becerra Ramírez lo abordan desde la propiedad intelectual y los derechos humanos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato en tapa blanda contiene 214 páginas y permite trabajar con un ejemplar físico durante el estudio jurídico. Admite el uso de anotaciones y marcadores para localizar cuestiones relativas a la propiedad intelectual y la protección cultural.",
+      "texto": "Instituto de Investigaciones Jurídicas publica el estudio en tapa blanda, con 214 páginas en castellano. Es el número 1069 de Doctrina Jurídica y no consta en Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Género y derechos humanos comparte el eje de los derechos humanos, pero lo cruza con el género y no con un caso mexicano concreto. Patricia Basurto Gálvez y Manuel Becerra Ramírez estudian las artesanías de México desde la propiedad intelectual, en el número 1069 de Doctrina Jurídica.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788484651178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d844fc67398c376",
-  "origen": "chatgpt-web"
+  "fuente_hash": "178530e074e3159c",
+  "origen": "meta-web"
 }

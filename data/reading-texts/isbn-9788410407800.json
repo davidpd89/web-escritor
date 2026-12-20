@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y con adultos que quieran hablar de crecer, dudar, enfadarse y seguir haciendo preguntas. El álbum se lee en dos direcciones y contrapone infancia y edad adulta en 44 páginas. No encaja con quien busque solo aventura, chistes o un cuento con villano y desenlace claro.",
+      "texto": "Cuando era pequeña - Ahora que soy mayor, de Marina Sáez Rubio, pone frente a frente la mirada infantil y la adulta. Se recorre en dos sentidos y habla de dudar, enfadarse y seguir preguntando al crecer.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el único formato y ayuda a manejar un álbum de 44 páginas que se lee en dos direcciones. En papel se aprecia mejor el giro entre cuando era pequeña y ahora que soy mayor. No hay opción digital, así que la lectura compartida queda en el objeto físico.",
+      "texto": "44 páginas en tapa dura componen Cuando era pequeña - Ahora que soy mayor, de Marina Sáez Rubio, en MTM Editores. Se lee en dos direcciones, una desde la infancia y otra desde la edad adulta, así que el giro del álbum forma parte de la lectura. Esa encuadernación rígida es el formato recogido en castellano.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Quién serás cuando seas mayor? (ÁLBUMES ILUSTRADOS) también pregunta por hacerse mayor, como Cuando era pequeña - Ahora que soy mayor. Tíos y Tías (AMOR DE FAMILIA) se centra en tíos y sobrinos, mientras Marina Sáez Rubio contrapone infancia y edad adulta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410438491",
+        "isbn-9788491459408"
       ]
     }
   ],

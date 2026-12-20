@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía y quiere recorrer la obra de Józef Baran entre 2005 y 2025 en una sola antología. No encaja con quien busque narrativa o memorias en prosa, porque El gran legado. Antologia poética (2005 2025) (Doble orilla poesía) reúne poemas.",
+      "texto": "Józef Baran reúne El gran legado. Antologia poética (2005 2025) (Doble orilla poesía), una antología que abarca de 2005 a 2025. Quien busca poesía reunida por periodo encuentra 234 páginas en Doble orilla poesía.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El gran legado. Antologia poética (2005 2025) (Doble orilla poesía), de Józef Baran, reúne 234 páginas en castellano de Editorial Cántico, con poemas de veinte años en un solo volumen. Ese tamaño permite leer la antología por partes, marcar poemas y volver a ellos sin cargar con un libro pesado. Al ser el único formato disponible, no hay que elegir entre tapa dura, Kindle o audiolibro.",
+      "texto": "Cántico edita El gran legado. Antologia poética (2005 2025) (Doble orilla poesía) en tapa blanda. Józef Baran suma 234 páginas en castellano, sin formatos digitales entre los disponibles.",
       "evidencias": [
+        "edicion",
         "titulo",
         "autores",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "edicion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antologia Poetica-Machado, de Antonio Machado, comparte la forma de antología poética de un autor, aunque reúne a Antonio Machado. Hijas del sol naciente: Tríptico cenital (Doble orilla poesía), de Joan de la Vega Ramal, coincide en la colección Doble orilla poesía, pero se anuncia como tríptico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788476401552",
+        "isbn-9791388017155"
       ]
     }
   ],

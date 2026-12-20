@@ -4,35 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue a Sally Rooney y quiere romance en clave contemporánea, con 256 páginas. No es para quien busque fantasía o ensayo, porque la editorial lo incluye en narrativa contemporánea y romance.",
+      "texto": "Romance y narrativa contemporánea definen la ubicación editorial de Gente normal, de Sally Rooney. Son 256 páginas en castellano, en libro de bolsillo de Penguin Bolsillo, para quien busca una novela breve de esa autora sin entrar en una serie numerada.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Gente normal (edición limitada · Verano) (Campaña | Ahora por menos), en libro de bolsillo de Penguin Bolsillo. Consta de 256 páginas y su publicación editorial es 2026-05-06, en castellano.",
+      "texto": "Verano y Campaña | Ahora por menos forman parte del título de esta versión limitada de Gente normal. Penguin Bolsillo la edita como libro de bolsillo de 256 páginas en castellano, diferenciada por esa presentación estacional.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
-        "fecha_publicacion",
-        "formato_edicion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de bolsillo, las 256 páginas se meten en cualquier bolso y aguantan el uso diario. En Kindle se lleva entero en el móvil; en audiolibro permite avanzar sin pasar páginas.",
+      "texto": "256 páginas en libro de bolsillo conviven con Kindle y audiolibro para Gente normal. Sally Rooney queda disponible en tapa blanda y en esos dos formatos, sin tapa dura entre los disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "titulo",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sigue mi voz (edición limitada · Verano): Por la autora de A través de mi ventana (edición revisada por la autora) (Campaña | Ahora por menos) comparte con Gente normal la presentación limitada de Verano y Campaña | Ahora por menos. Ariana Godoy firma Sigue mi voz, mientras Sally Rooney firma Gente normal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387871680"
       ]
     }
   ],

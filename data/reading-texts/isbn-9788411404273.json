@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil que lee ciencia ficción en novela gráfica y quiere una versión dibujada de Fahrenheit 451 (novela gráfica). Son 160 páginas firmadas por Víctor Santos, para leer por escenas. No encaja con quien busque solo texto, una novela extensa o una lectura sin imágenes.",
+      "texto": "Fahrenheit 451 (novela gráfica), de Víctor Santos, traslada ese título al cómic en 160 páginas. Planeta Cómic lo incluye en novela juvenil y clásicos, una combinación que orienta sobre su lector.",
       "evidencias": [
-        "categorias",
         "titulo",
+        "autores",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 160 páginas aguantan mejor la relectura, el préstamo y el regalo. En Kindle se lleva en el móvil, aunque la lectura gráfica depende más del tamaño de pantalla. Para ver las páginas completas con comodidad, el papel parte con ventaja.",
+      "texto": "Planeta Cómic edita Fahrenheit 451 (novela gráfica) en tapa dura y en Kindle. El impreso suma 160 páginas; Kindle permite leer la misma novela gráfica en pantalla.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Paper Girls Integral nº 02/02: 2 (Ciencia ficción), de Brian K. Vaughan y Cliff Chiang, también es cómic de ciencia ficción, pero en tomo integral numerado. Fahrenheit 451 (novela gráfica) es en cambio un volumen único de 160 páginas firmado por Víctor Santos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466346818",
+        "isbn-9788413417936"
       ]
     }
   ],

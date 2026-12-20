@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan Narrativa contemporánea en formato breve; El instante antes del impacto (Best Seller | Ficción) es de Glòria de Castro y consta de 240 páginas. No encaja con quien quiere infantil o cómic, porque la editorial la incluye solo en narrativa contemporánea.",
+      "texto": "El instante antes del impacto (Best Seller | Ficción) vuelve en Penguin Bolsillo como narrativa contemporánea de Glòria de Castro. Es una lectura adulta centrada, según su título, en el momento anterior al impacto.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda, como libro de bolsillo de Penguin Bolsillo, sirve para préstamo y subrayado; el Kindle permite llevar las 240 páginas en el móvil y ajustar la letra.",
+      "texto": "Penguin Bolsillo presenta El instante antes del impacto (Best Seller | Ficción) como libro de bolsillo en tapa blanda y también en Kindle. La versión impresa de Glòria de Castro mantiene 240 páginas. Esta edición en castellano es de 2023-03-30 y lleva ISBN 9788466370936.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "edicion"
+        "titulo",
+        "edicion",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Boulder (traducción en lengua española) (Best Seller | Ficción), de Eva Baltasar, comparte colección con El instante antes del impacto (Best Seller | Ficción), pero llega como traducción en lengua española. Ay, William (Best Seller | Ficción), de Elizabeth Strout, pone en el título un nombre propio, William, ausente en el de Glòria de Castro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466364133",
+        "isbn-9788466391238"
       ]
     }
   ],

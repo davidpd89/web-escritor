@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de las aventuras y la fantasía en castellano y quiere seguir una historia con alquimia. No encaja con quien busca un libro autoconclusivo, porque el título lo identifica como el n.º II y se titula Memorias de una alquimista II: En el borde del tiempo, de Liseet Mata Martínez.",
+      "texto": "Memorias de una alquimista II: En el borde del tiempo, de Liseet Mata Martínez, combina fantasía y aventuras. El título identifica esta entrega con el número romano II y sitúa la alquimia y el tiempo como referencias centrales de su planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 266 páginas se leen con comodidad y se llevan sin esfuerzo para continuar la saga fuera de casa. Es la única presentación disponible, así que resulta práctica tanto para quien retoma la historia como para quien la lee seguida.",
+      "texto": "Aliar 2015 Ediciones publica Memorias de una alquimista II: En el borde del tiempo en tapa blanda, con 266 páginas en castellano. La fecha de publicación editorial es el 23 de junio de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acero y magia 1 - El aprendiz de Argéntea, de Carlos Rubio Palao, comparte con Memorias de una alquimista II: En el borde del tiempo la presencia de elementos mágicos y una identificación numérica en el título. La diferencia está en el foco anunciado: Carlos Rubio Palao presenta un aprendiz vinculado a Argéntea, mientras que Liseet Mata Martínez sitúa una alquimista y el tiempo en el centro de su propuesta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387517175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d5a3a8061700e7d8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,29 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un cómic y novela gráfica infantil protagonizado por animales, como Río, la perrita negra de Suzy Lee. No encaja con quien quiere una novela con mucho texto corrido, porque es un álbum visual breve.",
+      "texto": "Río, la perrita negra, de Suzy Lee, pertenece a la lectura infantil y está catalogado como cómic o novela gráfica. Su título presenta a una perrita llamada Río como figura central, dentro de una obra de 80 páginas publicada por Libros del Zorro Rojo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa dura, con 80 páginas de álbum de Libros del Zorro Rojo. Ese soporte de tapa dura soporta el uso repetido en casa y en biblioteca y conserva mejor las ilustraciones. Al ser de 80 páginas, se guarda como libro de mesilla y funciona como regalo sin añadir funda.",
+      "texto": "Río, la perrita negra se presenta en tapa dura, con 80 páginas en castellano. Libros del Zorro Rojo publica esta edición de Suzy Lee, identificada con el ISBN 9791399153354, dentro de su oferta de cómic y novela gráfica.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "editorial",
+        "autores",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "4 cobayas mutantes. La bestia de las profundidades (4 guinea pigs. The beast of the deep), de Artur Laperla, comparte con Río, la perrita negra la presencia de animales en el título y su vinculación con el cómic infantil. La primera identifica un grupo de cobayas mutantes y una bestia; la obra de Suzy Lee presenta a Río, una perrita negra, como figura central.",
+      "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418279614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d9452cffcaeeaca3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

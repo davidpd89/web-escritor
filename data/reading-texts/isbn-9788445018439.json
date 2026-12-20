@@ -1,33 +1,36 @@
 {
   "id": "isbn-9788445018439",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en La Guerra de los Rohirrim como álbum oficial de la película y en el mundo de Tolkien. Quien busque una novela encontrará un álbum de 94 páginas, no un relato extenso.",
+      "texto": "La Guerra de los Rohirrim funciona como álbum oficial de la película, según anuncia su propio título, dentro de la Biblioteca Tolkien. Minotauro lo publicó el 2024-11-13 con 94 páginas, un tamaño de álbum breve frente a los volúmenes narrativos de Tolkien. Quien busca imágenes y material de esa película tiene ahí su objeto, distinto de leer un relato.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Guerra de los Rohirrim. Álbum oficial de la película consta en tapa blanda de Minotauro, con 94 páginas ligeras para hojear el álbum, llevarlo a casa de otra persona y abrirlo por una imagen concreta. El formato flexible ocupa menos en una mochila que un álbum rígido y se maneja bien en sesiones cortas de consulta.",
+      "texto": "94 páginas en tapa blanda componen el álbum que Minotauro sacó el 2024-11-13 en castellano. La Guerra de los Rohirrim se presenta así como álbum oficial, sin una edición en tapa dura recogida al lado. Su extensión breve lo separa de los tomos de cientos de páginas de la Biblioteca Tolkien.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pinturas y dibujos de Tolkien se centra en la obra gráfica de Tolkien frente a este álbum de película. El Hobbit Cuaderno de bocetos comparte colección y se orienta a bocetos, con otro título como referencia.",
+      "texto": "El peso visual lo acerca a un cuaderno de bocetos de la misma biblioteca, pero este álbum se centra en Rohirrim. La comparación directa es con El Hobbit Cuaderno de bocetos (Biblioteca J. R. R. Tolkien)",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788445008997"
@@ -36,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea572e66b26e5371",
+  "fuente_hash": "c119093a451a7972",
   "origen": "meta-web"
 }

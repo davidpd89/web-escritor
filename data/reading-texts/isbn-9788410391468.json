@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que mezclan romance y fantasía y quieren una novela de Evelyn Skye de 288 páginas, Un año atrás en España, sin entrar en una saga de tomos gruesos. Quien prefiera romance realista, sin elementos fantásticos, o una historia larga para varias semanas, tiene aquí una propuesta más breve y con ese componente imaginado.",
+      "texto": "Un año atrás en España, de Evelyn Skye, combina el romance con elementos de fantasía. El título sitúa España como referencia geográfica y anuncia una distancia temporal de un año, mientras que su clasificación como romantasy vincula la dimensión sentimental con la fantástica.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Titania es en tapa blanda y suma 288 páginas, un tamaño cómodo para llevar en bolsa, leer en transporte y prestar después. Al ser cubierta flexible, para regalar conviene protegerla si va a viajar mucho, porque las esquinas se marcan antes que en tapa dura.",
+      "texto": "Titania publica Un año atrás en España en tapa blanda y Kindle. La edición impresa de Evelyn Skye tiene 288 páginas en castellano, mientras que Kindle ofrece la alternativa digital de esta misma obra.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A siete años de ti, de Ashley Poston, ofrece una comparación con Un año atrás en España por la referencia temporal que ambos títulos incorporan a una propuesta romántica. La diferencia anunciada está en esa distancia: Ashley Poston menciona siete años, mientras que Evelyn Skye sitúa su título un año atrás y añade España como referencia geográfica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410391154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "02d4dcea5424eea0",
-  "origen": "meta-web"
+  "fuente_hash": "83e20d225860fc29",
+  "origen": "copilot-web"
 }

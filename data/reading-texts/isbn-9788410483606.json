@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de narrativa contemporánea interesados en el humor y las cuestiones políticas. Aunque su título remite al lenguaje jurídico, su naturaleza narrativa la distancia de los manuales profesionales destinados a resolver dudas ortográficas o aprender terminología legal.",
+      "texto": "Ortografía jurídica (Narrativa), de Alfredo Asumendi, se sitúa entre el humor y la política de actualidad. Su título relaciona las convenciones de escritura con el ámbito jurídico, mientras la denominación Narrativa identifica la forma literaria de esta obra publicada por Plasson e Bartleboom.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 528 páginas, una extensión que favorece repartir la lectura entre varias jornadas. La cubierta flexible permite manejar un volumen de considerable grosor sin añadir la rigidez propia de una encuadernación en tapa dura.",
+      "texto": "Ortografía jurídica (Narrativa) se publica en tapa blanda, con 528 páginas en castellano. Plasson e Bartleboom edita este volumen de Alfredo Asumendi, identificado con el ISBN 9788410483606 y fechado el 2026-11-23.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Quién se ha llevado mi máster?: Claves para ser Ministro sin estudiar en el intento (No ficción ilustrados) comparte con Ortografía jurídica (Narrativa) el uso del humor en asuntos relacionados con la política y las instituciones. Tomás Fuentes centra su título en los estudios académicos y el acceso a un cargo ministerial, mientras Alfredo Asumendi sitúa la referencia humorística en el lenguaje jurídico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788417671112"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "133dd44aa994bfc8",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

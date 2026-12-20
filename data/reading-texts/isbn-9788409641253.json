@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en la narrativa gráfica y atraídos por historias que presentan animales en su título. Su formato narrativo se aleja de los libros de actividades y de las lecturas centradas exclusivamente en la prosa.",
+      "texto": "La gata Sanya se sube al tejado, de Guangqin Ye, pertenece al cómic infantil. El título presenta a Sanya, una gata que sube a un tejado, como protagonista de la situación anunciada. Su clasificación como cómic y novela gráfica determina el formato narrativo de la obra.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura protege las 188 páginas durante las sucesivas lecturas y consultas. El soporte físico permite recorrer las páginas de la narración gráfica y detenerse en sus elementos visuales sin depender de una pantalla.",
+      "texto": "MS Editorial publica La gata Sanya se sube al tejado en tapa dura, con 188 páginas en castellano. La edición de Guangqin Ye lleva el ISBN 9788409641253 y tiene fecha de publicación 2026-04-22. La encuadernación disponible para este cómic es tapa dura.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
         "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fukuneko. Los gatos de la felicidad, 2 (Seinen), de Mari Matsuzawa, comparte con La gata Sanya se sube al tejado la presencia de gatos como elemento central de una obra gráfica. La diferencia está en el público: Fukuneko. Los gatos de la felicidad, 2 (Seinen) incorpora la identificación Seinen, mientras que la obra de Guangqin Ye pertenece al cómic infantil y presenta a Sanya como protagonista.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791043306778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "459db2ae566eec31",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -1,38 +1,41 @@
 {
   "id": "isbn-9791370275457",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales que imparten formación sobre tareas auxiliares de hostelería y necesitan material de apoyo para la enseñanza. La inclusión de solucionarios responde a necesidades docentes, frente a las de quienes buscan un recetario o una lectura general sobre restauración.",
+      "texto": "HOT_C_002_3B identifica esta guía para el docente y solucionarios sobre servicios auxiliares en restaurante y bar. Miguel Ángel Sánchez Maza firma un material de formación centrado en ese ámbito auxiliar, no en el servicio completo de restaurante.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 312 páginas de material docente y solucionarios. El soporte impreso permite marcar las soluciones, incorporar anotaciones manuscritas y consultar el contenido durante la preparación de las clases.",
+      "texto": "IC Editorial publica Servicios auxiliares en restaurante y bar. HOT_C_002_3B - Guía para el docente y solucionarios en tapa blanda. Son 312 páginas en castellano en esa única presentación.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y orientación pedagógica con Servicios de restaurante. HOTR0608 - Guía para el docente y solucionarios. La diferencia temática reside en que el presente volumen aborda específicamente las tareas auxiliares tanto de restaurante como de bar, mientras que el otro se centra en el servicio de restaurante.",
+      "texto": "Servicios de restaurante. HOTR0608 - Guía para el docente y solucionarios comparte autor y función docente, pero trata los servicios de restaurante frente a los auxiliares en restaurante y bar de HOT_C_002_3B. Actividades auxiliares de almacenaje. COM_C_001_3B - Guía para el docente y solucionarios mantiene el nivel auxiliar y cambia el sector al almacenaje.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370275709"
+        "isbn-9791370275709",
+        "isbn-9791370274597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3cd4ed291cd068b3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3ccf476b6d23b08e",
+  "origen": "meta-web"
 }

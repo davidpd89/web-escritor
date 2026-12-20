@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra de extensión reducida. Sus 96 páginas permiten abordar la lectura sin el compromiso de tiempo que exige una novela extensa.",
+      "texto": "Bajo el puente Mirabeau, de Madeleine Bourdouxhe, pertenece a la narrativa contemporánea publicada dentro de El Pasaje de los Panoramas. Su extensión de 96 páginas delimita una obra breve, vinculada editorialmente a una colección de narrativa.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Errata naturae permite llevar un volumen de narrativa contemporánea de apenas 96 páginas. Su extensión y encuadernación flexible favorecen la lectura durante trayectos en transporte público o escapadas cortas. También permite completar la obra en pocas sesiones sin necesidad de reservar varias semanas de lectura.",
+      "texto": "Las 96 páginas de Bajo el puente Mirabeau se presentan en tapa blanda bajo el sello Errata naturae. La edición de Madeleine Bourdouxhe está publicada en castellano, pertenece a El Pasaje de los Panoramas y tiene fecha de publicación del 25 de mayo de 2026.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "sinopsis_editorial"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Así viví 1900 (El Pasaje de los Panoramas), de Pauline de Pange, comparte colección con Bajo el puente Mirabeau, de Madeleine Bourdouxhe. El primero identifica expresamente el año 1900 y plantea una mirada retrospectiva desde su título, mientras que el segundo toma como referencia un lugar concreto, el puente Mirabeau, dentro de una obra clasificada como narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387597269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0221e9664e24ec9f",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

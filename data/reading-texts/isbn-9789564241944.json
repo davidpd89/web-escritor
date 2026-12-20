@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que quieren una lectura breve de 78 páginas firmada por Verónica Ceballos Blanco. No encaja con quien busca una novela larga o una historia sin elementos fantásticos.",
+      "texto": "El destino: Un misterio indescifrable, de Verónica Ceballos Blanco, combina fantasía, aventuras y un misterio relacionado con el destino. La editorial también lo vincula con los relatos, por lo que interesa a lectores que buscan una narración fantástica de extensión breve. Su edición impresa tiene 78 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La tapa blanda de Ediquid ocupa poco por sus 78 páginas; el Kindle permite llevar El destino: Un misterio indescifrable en el móvil y ajustar el tamaño de letra.",
+      "texto": "El destino: Un misterio indescifrable se ofrece en tapa blanda y Kindle. La edición impresa de Ediquid contiene 78 páginas y está publicada en castellano. Kindle es la alternativa digital, mientras que el ejemplar en papel lleva el ISBN 9789564241944.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo obtuve mi habilidad para ver el destino, lobito, de Editorial Trascendental, comparte con El destino: Un misterio indescifrable el interés por el destino como elemento narrativo. El primero presenta una habilidad relacionada con su percepción, mientras que el segundo lo plantea como un misterio dentro de una obra de fantasía y aventuras.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798231693474"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9d653c490d47adb2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

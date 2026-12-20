@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren una novela corta de 160 páginas. Quien busque una saga extensa o un argumento de género marcado tiene aquí una extensión mucho menor.",
+      "texto": "Un suave suspiro, de Nanae Aoyama, pertenece a la narrativa contemporánea y presenta una extensión breve dentro de la ficción. Sus 160 páginas delimitan una obra cuyo título remite a un gesto íntimo y cotidiano, sin anunciar una ambientación histórica ni una serie.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda es un libro breve y ligero para llevar encima. En Kindle se lee en el móvil y no ocupa espacio, algo útil en una obra de 160 páginas.",
+      "texto": "Plata ofrece Un suave suspiro en tapa blanda y Kindle. El volumen impreso de Nanae Aoyama contiene 160 páginas en castellano, y Kindle constituye la alternativa de lectura digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Espero que seas feliz, de Fíona Scarlett, comparte con Un suave suspiro una formulación breve que remite a la esfera personal. La diferencia está en la voz sugerida por los títulos: Fíona Scarlett presenta un deseo dirigido a otra persona, mientras que Nanae Aoyama utiliza la imagen de un suspiro, sin identificar a un destinatario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410439368"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c2634abd37f0548b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

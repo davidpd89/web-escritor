@@ -1,29 +1,39 @@
 {
   "id": "isbn-9788410857070",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que necesitan un análisis jurídico de la nueva gobernanza europea de los datos y del Data Act, como indica el título de Miguel Ortego Ruiz. Quien busque una introducción tecnológica sin carga legal encontrará un planteamiento distinto del que persigue.",
+      "texto": "Data Act centra La nueva gobernanza europea de los datos: análisis jurídico del Data Act (Monografía), de Miguel Ortego Ruiz. Su objeto es la gobernanza europea de los datos desde un análisis jurídico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, suficiente para leer de forma seguida o consultar por partes sus 200 páginas. Es la edición de Aranzadi en castellano, sin alternativa en Kindle dentro de los formatos disponibles.",
+      "texto": "200 páginas en tapa blanda componen el impreso de Aranzadi. La nueva gobernanza europea de los datos: análisis jurídico del Data Act (Monografía) también consta en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blockchain: un desafío legal (Monografía) comparte monografía jurídica sobre tecnología con La nueva gobernanza europea de los datos: análisis jurídico del Data Act (Monografía). Blockchain y contratos inteligentes se apartan de la gobernanza europea de los datos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370610265"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c8641db5f1506e9",
+  "fuente_hash": "202905c9a0521acf",
   "origen": "meta-web"
 }

@@ -1,27 +1,46 @@
 {
   "id": "isbn-9791388080784",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales comerciales, responsables de ventas y lectores interesados en mejorar sus habilidades de venta consultiva. Su planteamiento de 100 claves responde a una finalidad profesional, más específica que la de quienes buscan una introducción general a la economía o la gestión empresarial.",
+      "texto": "Cien claves para vender más y mejor estructuran El libro rojo de la venta consultiva: 100 claves para vender más y mejor, de Cosimo Chiesa. Plataforma Editorial lo editó en castellano el 2026-09-16 con 251 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 251 páginas y permite subrayar conceptos comerciales o señalar las claves que interesa recuperar durante la jornada laboral. El formato Kindle facilita la consulta desde dispositivos electrónicos y permite llevar el contenido a desplazamientos profesionales sin cargar con el ejemplar físico.",
+      "texto": "Doscientas cincuenta y una páginas ofrece la edición de tapa blanda en Plataforma Editorial, además de Kindle. El ejemplar físico mantiene el texto en castellano con fecha 2026-09-16.",
       "evidencias": [
         "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "titulo"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Actividades auxiliares de venta y atención al cliente. COM_C_002_3B - Guía para el docente y solucionarios, de Miguel Ángel Sánchez Maza, El libro rojo de la venta consultiva: 100 claves para vender más y mejor se articula en 100 claves. Comparte el terreno comercial con COM_A_3005_02. Proceso de venta o prestación del servicio. COM_C_002_3B, de Natalia López Ligero, bajo la firma de Cosimo Chiesa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370274603",
+        "isbn-9791370274252"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45a2a97f73d07738",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a745eb195e3ce1b5",
+  "origen": "gemini-web"
 }

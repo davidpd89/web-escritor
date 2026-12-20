@@ -1,28 +1,44 @@
 {
   "id": "isbn-9788433032768",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja o se forma en EMDR y en el enfoque polivagal aplicado a la sanación emocional. Quien busque una introducción general a la psicología encontrará un tema más específico, firmado por Rebecca Kase.",
+      "texto": "Rebecca Kase plantea EMDR Polivagal como un enfoque neuroinformado para la sanación emocional. El número 283 de Biblioteca de Psicología lo sitúa entre manuales de psicología, no en divulgación general.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única edición disponible es la tapa blanda de Desclée de Brouwer, dentro de Biblioteca de Psicología. Sus 312 páginas sobre EMDR Polivagal forman un volumen de consulta que se puede subrayar y llevar a formación. Para uso intensivo en despacho, conviene proteger la cubierta flexible.",
+      "texto": "Desclée de Brouwer editó EMDR Polivagal el 2024-09-09 como número 283 de Biblioteca de Psicología. Rebecca Kase ocupa 312 páginas en tapa blanda y en castellano, sin versión Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La confianza en psicoterapia: 282 (Biblioteca de Psicología), de John G. Allen, precede en numeración al 283 de Rebecca Kase. Uno se centra en la confianza en psicoterapia y el otro en EMDR Polivagal y la sanación emocional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433032775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e3e10418b5acb89",
+  "fuente_hash": "136e1c8480cc0347",
   "origen": "meta-web"
 }

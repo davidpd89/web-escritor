@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea en castellano que buscan obras de extensión contenida. Sus 176 páginas responden mejor a ese perfil que al de quienes prefieren novelas de largo recorrido o lecturas especializadas en otros géneros.",
+      "texto": "Andrea Mejía publica La sed se va con el río dentro de Mapa de las lenguas y también de Hispánica, doble marca visible en el título completo. Alfaguara lo clasifica como narrativa contemporánea. Quien sigue esas colecciones de Alfaguara lo localiza por esa adscripción antes que por una serie numerada.",
       "evidencias": [
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Alfaguara contiene 176 páginas en castellano. Su extensión y encuadernación permiten llevar el libro durante los desplazamientos habituales y distribuir la lectura en sesiones cortas sin cargar con un volumen abultado.",
+      "texto": "176 páginas en tapa blanda tiene La sed se va con el río en Alfaguara. Ese volumen en castellano es el formato disponible.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inacabada (Mapa de las lenguas) (Hispánica), de Ariel Florencia Richards, comparte colección con La sed se va con el río (Mapa de las lenguas) (Hispánica). Serpiente (Mapa de las lenguas) (Hispánica), de Alfredo Andonie, también lleva esa doble marca, frente a títulos de Hispánica sin Mapa de las lenguas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788420477794",
+        "isbn-9791387846541"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5539cd53d37933b5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788410792388",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mejora educativa, género y bienestar reúne a Nahia Intxausti-Intxausti, Eider Oregui-González e Isabel Bartau-Rojas para quien trabaja en educación. Quien busque una guía doméstica o un texto escolar para alumnado lo encontrará fuera de su terreno.",
+      "texto": "Nahia Intxausti-Intxausti, Eider Oregui-González e Isabel Bartau-Rojas reúnen mejora educativa, género y bienestar en un mismo volumen. La colección Horizontes Educación sitúa ese cruce en el terreno educativo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Octaedro lo ofrece en tapa blanda con 290 páginas, adecuada para estudio y subrayado en formación docente. Su peso acompaña mejor una mochila de trabajo que un volumen rígido.",
+      "texto": "Editorial Octaedro publica Mejora educativa, género y bienestar (Horizontes Educación) en tapa blanda, con 290 páginas. La edición en castellano es del 1 de marzo de 2026 y no suma tapa dura, Kindle ni audiolibro.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Educación e inclusión en contextos de vulnerabilidad. Desafíos sociales y estrategias transformadoras (Plural) comparte el campo educativo, pero se centra en inclusión y vulnerabilidad. Periodismo con perspectiva de género: 7 (Hemisferios de Igualdad) comparte el género como eje, aunque lo traslada al periodismo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370384142",
+        "isbn-9788466940061"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec47430c95f4dbff",
+  "fuente_hash": "148fc54c12fecc44",
   "origen": "meta-web"
 }

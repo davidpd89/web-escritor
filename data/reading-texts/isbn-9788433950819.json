@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea en castellano que quieren una novela extensa de 504 páginas en tapa blanda. No encaja con quien busca un relato breve o un libro de ocio para colgar.",
+      "texto": "Andrea Abreu entra en Narrativas hispánicas de Editorial Anagrama con Pajaritos preñados (Narrativas hispánicas). Sus 504 páginas exigen una lectura larga dentro de la narrativa contemporánea.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Pajaritos preñados (Narrativas hispánicas) suma 504 páginas y se lee como novela larga de Editorial Anagrama. Al estar solo en ese soporte, la elección es entre llevarlo en mano o dejarlo en estantería.",
+      "texto": "Narrativas hispánicas enmarca Pajaritos preñados (Narrativas hispánicas), de Andrea Abreu, en Editorial Anagrama. El ISBN 9788433950819 corresponde a 504 páginas en tapa blanda y a una salida en castellano el 2026-09-02. Una novela de esa extensión sin Kindle ni audiolibro exige asumir el volumen impreso completo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "autores",
+        "editorial",
+        "isbn13",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El nervio principal (Narrativas hispánicas), de Daniel Saldaña París, comparte colección con Pajaritos preñados (Narrativas hispánicas). Andrea Abreu titula con pajaritos preñados; Daniel Saldaña París, con un nervio principal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433950932"
       ]
     }
   ],

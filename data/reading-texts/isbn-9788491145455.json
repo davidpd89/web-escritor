@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuada para lectores interesados en historia y arte y diseño con un enfoque ensayístico; encaja peor con quien busque novela de intriga o divulgación puramente visual. Está firmada por Manuel Álvarez Junco y reúne 272 páginas.",
+      "texto": "Manuel Álvarez Junco reúne en Una calavera del montón: Humor y muerte: 82 un cruce entre humor y muerte identificado con el número 82. A. Machado Libros edita este volumen de 272 páginas con fecha 2026-10-21.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, práctica para subrayar y transportar en desplazamientos diarios. Sus 272 páginas ofrecen un volumen intermedio pensado para lectura pausada en castellano.",
+      "texto": "Su encuadernación catalogada es Tapa blanda, sin edición en tapa dura ni versión electrónica. El volumen figura bajo la mención A. Machado Libros S. A.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Fantasmas de Pompeya: Un viaje al neoclásico (Ensayo), de Manuel Gregorio González, este libro de Manuel Álvarez Junco desplaza el eje hacia la relación entre humor y muerte. Con Rita Hayworth en la España de Franco: estrellas de Hollywood, feminidad y nacionalcatolicismo: 2 (Arte(s)), de Álvaro Álvarez Rodrigo, se distingue por no anclarse en el cine franquista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388127274",
+        "isbn-9788466939621"
       ]
     }
   ],

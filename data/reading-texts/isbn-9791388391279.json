@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en la narrativa contemporánea de orientación humorística. El planteamiento de diario comentado responde a gustos distintos de los de quien prefiere historias de aventuras o ensayos académicos.",
+      "texto": "Carlos Marchena González presenta Breve diario, comentado, de un imbécil como diario comentado, situado en humor y ensayo. Son 200 páginas con esa voz de diario y el imbécil del título como centro.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 200 páginas en un volumen manejable para la lectura cotidiana. El soporte físico permite señalar pasajes y añadir anotaciones personales durante la lectura.",
+      "texto": "Editorial Cuadranta publica Breve diario, comentado, de un imbécil en tapa blanda, con 200 páginas en castellano. Carlos Marchena González no figura en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desastre ilustrado comparte tono de humor con Breve diario, comentado, de un imbécil, pero su título anuncia un desastre ilustrado. Carlos Marchena González organiza el suyo como diario comentado, frente a esa imagen de desastre.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399222159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d9c056e2c7c334c1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

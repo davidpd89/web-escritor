@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marina Cabo firma Poemas para Gael: 618, un libro de poesía de 52 páginas. Encaja con quien busque un poemario muy breve para leer en poco tiempo y releer por partes. No encaja con quien prefiera narrativa, ensayo extenso o una lectura que ocupe varias tardes.",
+      "texto": "Marina Cabo dirige Poemas para Gael: 618 a Gael, destinatario nombrado en el título. Son 52 páginas de poesía publicadas por Valparaíso Ediciones. La numeración 618 sitúa el poemario dentro de una secuencia editorial reconocible por ese número.",
       "evidencias": [
         "autores",
         "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es el único formato disponible para Poemas para Gael: 618, de Marina Cabo. Sus 52 páginas se leen en papel en poco tiempo y se pueden releer por poemas sueltos con marcadores. Al no haber pantalla, la decisión es asumir un ejemplar corto y físico.",
+      "texto": "Con 52 páginas, Poemas para Gael: 618 se publica en castellano en tapa blanda de Valparaíso Ediciones. Es el poemario de Marina Cabo fechado el 1 de septiembre de 2026, y ese impreso es su único formato. No consta Kindle, tapa dura ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "titulo",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "editorial",
         "autores",
-        "numero_paginas"
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poemas olvidados: 613, de Rubén Hidalgo Marey, comparte la numeración cercana, pero su título habla de poemas olvidados. Poemas para Gael: 618 se orienta a Gael, a diferencia de Artesanía del alma: 602, de Elena Piles, centrada en el alma.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388356063",
+        "isbn-9791388007798"
       ]
     }
   ],

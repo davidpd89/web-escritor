@@ -1,39 +1,45 @@
 {
   "id": "isbn-9791370205393",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en conocer lugares desde la perspectiva del misterio y los enigmas locales. Su planteamiento encaja menos con quienes buscan una guía turística convencional centrada exclusivamente en cuestiones prácticas del desplazamiento.",
+      "texto": "José Manuel García Bautista construye Guia misteriosa de triana (Enigma) alrededor de los enigmas y recorridos de este barrio. Almuzara la publica en castellano el 2026-10-20 con un enfoque que cruza rutas y tradición.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 224 páginas en un volumen que puede consultarse tanto en casa como durante una visita al lugar tratado. El soporte físico permite marcar pasajes y añadir anotaciones personales relacionadas con los lugares de interés.",
+      "texto": "Guia misteriosa de triana (Enigma) ofrece 224 páginas en Tapa blanda y también cuenta con edición Kindle. La opción impresa de Almuzara mantiene el formato físico, mientras que Kindle prescinde de la encuadernación.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Grandes misterios del mar comparte con Guia misteriosa de triana (Enigma) la autoría de José Manuel García Bautista y el interés por los enigmas vinculados a espacios geográficos. La diferencia reside en su ámbito: el primero aborda los misterios del entorno marítimo, mientras que el segundo centra su atención en un lugar concreto.",
+      "texto": "Frente a Grandes misterios del mar, de José Manuel García Bautista, Guia misteriosa de triana (Enigma) acota la indagación a un enclave urbano concreto en lugar de abrirse a escenarios marítimos. Con Diario De Un Peregrino En Tierra Santa..., de Álvaro Robledo, comparte el componente de itinerario, aunque prioriza el enigma local frente al relato de peregrinación.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399299717"
+        "isbn-9791399299717",
+        "isbn-9781021252555"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d644e5969215f483",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e73e4d5a788cba1a",
+  "origen": "gemini-web"
 }

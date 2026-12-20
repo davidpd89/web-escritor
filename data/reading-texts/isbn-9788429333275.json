@@ -1,27 +1,52 @@
 {
   "id": "isbn-9788429333275",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en teología trinitaria y en metáforas contemporáneas de la Trinidad. Quien busque un devocional diario o respuestas prácticas inmediatas encontrará una reflexión teológica sobre comunidad y alteridad.",
+      "texto": "La teología trinitaria devuelta al pulso de la vida diaria orienta Dios es comunidad que danza: Cartografías contemporáneas de la Trinidad: 333 (Presencia Teologica) hacia lectores interesados en mística y reflexión doctrinal. Silvia Martínez Cano revisa metáforas posteriores al Vaticano II sin perder el hilo de la comunidad.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La perijóresis y la reciprocidad sin jerarquías articulan el recorrido conceptual de este título de Presencia Teologica. Su enfoque cruza el argumento teológico con la imagen artística de la danza divina.",
+      "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda con 208 páginas, un tamaño cómodo para leerlo seguido o por capítulos. Es adecuado para quien quiera subrayar pasajes y volver a las propuestas de los teólogos citados.",
+      "texto": "Ediciones en rústica no compiten aquí con otras variantes: Editorial SAL Terrae publica este volumen en tapa blanda con 208 páginas. Consta en castellano con fecha editorial del 2026-11-01.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desarmada y desarmante: La paz en un don (Papa león XIV- monográficos) se acerca a Dios es comunidad que danza: Cartografías contemporáneas de la Trinidad: 333 (Presencia Teologica) por su horizonte eclesial, pero el libro de Silvia Martínez Cano desarrolla un ensayo sistemático sobre la Trinidad en vez de un monográfico pontificio. Con A propósito de la palabra: Comentario a los evangelios dominicales (Ciclos A, B y C) (Fuera de Colección) difiere en estructura al priorizar la cartografía doctrinal frente al comentario litúrgico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428844307",
+        "isbn-9788419240323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65066995b5092d35",
-  "origen": "meta-web"
+  "fuente_hash": "efdb45b85b679832",
+  "origen": "gemini-web"
 }

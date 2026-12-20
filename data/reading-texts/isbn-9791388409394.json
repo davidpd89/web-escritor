@@ -1,27 +1,39 @@
 {
   "id": "isbn-9791388409394",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en el estudio jurídico de la legislación de urgencia y su supervisión institucional. Su especialización temática lo distancia de las introducciones generales al derecho y de las lecturas divulgativas sobre política.",
+      "texto": "La legislación de urgencia y su control reúne a Francisco Caamaño Domínguez, Antoni Bayona i Rocamora y Matthias Hartwig, entre otros. Procede de la II Jornada D´Estudi del Consell de Garanties Estatutàries, dato que marca su público jurídico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 386 páginas de la edición en tapa blanda conforman un volumen destinado a la lectura y consulta jurídica. El soporte físico facilita marcar pasajes, incorporar notas marginales y recuperar apartados durante el estudio.",
+      "texto": "386 páginas en tapa blanda publica J.m. Bosch Editor para este volumen colectivo. No hay edición digital entre los formatos registrados.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El abordaje y registro de buques en el proceso penal (Monografía), de Javier Blanco Vargas, se ocupa de buques y proceso penal, lejos del control de la legislación de urgencia. Manual de Derecho romano en la era de la inteligencia artificial: Aprendizaje jurídico, casos prácticos y metodología crítica con IA, de María José Bravo Bosch, mira al derecho romano y la IA.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370610487",
+        "isbn-9791388409332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f113ba0576e93b73",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f874a11ab632d533",
+  "origen": "meta-web"
 }

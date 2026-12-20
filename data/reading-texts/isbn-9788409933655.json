@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca romance en castellano y disfruta de historias largas, con 452 páginas en edición de Maria Koenig. No encaja con quien evita el género romance o prefiere narrativa breve.",
+      "texto": "Maria Koenig convierte la predicción de un Cuentacuentos en el eje del título Lo predijo el Cuentacuentos, clasificado en romance. La edición en castellano del 2026-10-22 alcanza 452 páginas, extensión de novela larga.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lo predijo el Cuentacuentos está en Tapa blanda con 452 páginas de Maria Koenig y en Kindle. La Tapa blanda sostiene mejor la lectura seguida de una novela larga, mientras que en Kindle se lleva entero en el móvil y permite ajustar letra para leer por la noche.",
+      "texto": "452 páginas en tapa blanda forman Lo predijo el Cuentacuentos, de Maria Koenig. También existe edición en Kindle, sin audiolibro entre los formatos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casi Perdidos (Serie Estaciones), de Virginia Kim, pertenece a Serie Estaciones según su título. Lo predijo el Cuentacuentos, de Maria Koenig, no anuncia serie y tiene 452 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788409927340"
       ]
     }
   ],

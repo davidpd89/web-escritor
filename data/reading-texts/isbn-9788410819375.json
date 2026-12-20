@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410819375",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a docentes, estudiantes de lingüística y lectores interesados en la educación de personas que crecen en contextos multilingües. Su atención al mantenimiento de las lenguas vinculadas a la migración lo distingue de los métodos generales para aprender idiomas.",
+      "texto": "El mantenimiento de las lenguas de herencia en Europa es el eje de este libro, dirigido a lectores interesados en la educación multilingüe y las lenguas vinculadas a la migración. Su enfoque relaciona el contexto lingüístico europeo con la enseñanza diferenciada de esas lenguas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 334 páginas en castellano y permite utilizar el volumen como material de estudio. Su encuadernación flexible facilita el manejo durante las consultas, mientras que el soporte físico admite anotaciones sobre conceptos lingüísticos y educativos.",
+      "texto": "Tirant Humanidades publica este volumen de 334 páginas en tapa blanda y castellano. La edición reúne el trabajo firmado por María Cecilia Ainciburu, Kris Buyse y otros autores sobre las lenguas de herencia en Europa.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
+        "autores",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Educación e inclusión en contextos de vulnerabilidad. Desafíos sociales y estrategias transformadoras (Plural) comparte el interés por la educación, pero sitúa el foco en la inclusión y la vulnerabilidad social. Las lenguas de herencia en Europa. Contexto multilingüe, mantenimiento y educación diferenciada en la lengua de migración (Plural) delimita su estudio a la diversidad lingüística y la enseñanza de lenguas de migración.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370384142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20d1b538a0b23544",
-  "origen": "chatgpt-web"
+  "fuente_hash": "067d1fb4d0caabab",
+  "origen": "copilot-web"
 }

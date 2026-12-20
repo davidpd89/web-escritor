@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La historia de Paco: Un niño de la Guerra Civil encaja con lectores adultos interesados en la memoria biográfica y las experiencias infantiles durante los conflictos históricos. Su perspectiva individual responde a un interés diferente del de quienes buscan estudios generales sobre acontecimientos militares.",
+      "texto": "Paco, un niño de la Guerra Civil, es el protagonista que anuncia Mari Carmen Rejas-Martín. Interesa a quien lee biografías y memorias del siglo XX centradas en una infancia durante la Guerra Civil.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 134 páginas en papel, un formato adecuado para conservar el ejemplar en una biblioteca personal de temática histórica. Kindle permite acceder al texto desde dispositivos compatibles y adaptar el tamaño de letra a las necesidades de lectura.",
+      "texto": "134 páginas en tapa blanda y también Kindle ofrece Editorial Adarve para La historia de Paco: Un niño de la Guerra Civil, de Mari Carmen Rejas-Martín. La elección es entre ese impreso breve y la versión digital del mismo título. Consta publicado el 2026-10-16.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sobre mis escombros: Estampas de la guerra civil española comparte la guerra civil española, en forma de estampas. La historia de Paco: Un niño de la Guerra Civil se concentra en Paco como niño en ese conflicto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788478399727"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2d60910393826576",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en una extensión media de 176 páginas. No encaja igual con quien prefiera relatos sueltos o una novela muy larga.",
+      "texto": "Orquideísta (Sin colección) pertenece a la narrativa contemporánea y está firmado por Vidya Narine. El título remite a la figura de quien se dedica a las orquídeas, mientras que su identificación editorial es Sin colección. Se sitúa entre las obras de ficción contemporánea destinadas al público adulto.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Las afueras es en tapa blanda, así que las 176 páginas de Orquideísta (Sin colección) se llevan bien en el bolso y se abren con comodidad en transporte público. Es un formato sencillo para prestar, subrayar o regalar a un lector de narrativa contemporánea sin el peso ni la rigidez de la tapa dura. Si se busca conservarlo como pieza de colección, conviene asumir que aquí prima la ligereza sobre la resistencia.",
+      "texto": "Orquideísta (Sin colección) tiene 176 páginas y se publica en tapa blanda. Las afueras edita en castellano esta obra de Vidya Narine, fechada el 10 de noviembre de 2025. El volumen lleva expresamente la identificación Sin colección junto a su título.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tiempo de moscas: 56 (Narrativa) comparte con Orquideísta (Sin colección) su ubicación en la narrativa contemporánea y el uso de una referencia al mundo natural en el título. Nariné Kroyán utiliza las moscas como elemento de identificación, mientras que Vidya Narine remite a las orquídeas mediante la figura del orquideísta. Además, el primero incorpora la identificación 56 (Narrativa), frente a Sin colección en el segundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418994685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "94c13dadbb3457ba",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

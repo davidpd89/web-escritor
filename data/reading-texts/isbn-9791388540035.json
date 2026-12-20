@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que siguen la obra de Manel Rodriguez Moreno. No encaja con quien busca infantil, fantasía o ensayo, porque la editorial lo incluye en narrativa contemporánea.",
+      "texto": "Una bruja buena vinculada al tiempo protagoniza la narrativa contemporánea de Manel Rodriguez Moreno. Livensoul publica La bruja buena del tiempo en 160 páginas, extensión breve para una historia con ese personaje en el título.",
       "evidencias": [
+        "titulo",
         "categorias",
         "autores",
-        "titulo"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La bruja buena del tiempo, de Manel Rodriguez Moreno, solo está en tapa blanda en castellano, edición de Livensoul con 160 páginas. Es un volumen corto que se lee en dos ratos y pesa poco en mano y en mochila. Al no tener Kindle, no ofrece lectura con letra regulable en el móvil.",
+      "texto": "Livensoul edita La bruja buena del tiempo en tapa blanda y castellano. El volumen tiene 160 páginas, sin otro formato disponible.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "idioma",
         "editorial",
+        "titulo",
+        "formato_edicion",
+        "idioma",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El último baile, también de Manel Rodriguez Moreno, comparte autoría y sustituye a la bruja por un baile final. La medicina del alma: Una obra para sanar desde lo más profundo (TRILOGÍA DEL ALMA) se presenta como parte de una trilogía orientada a sanar.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388540073",
+        "isbn-9791388540011"
       ]
     }
   ],

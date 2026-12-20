@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio en un marco de novela histórica y un incidente en una mansión. No encaja con quien prefiere un thriller actual o una lectura breve, porque suma 384 páginas.",
+      "texto": "Jane Austen y un incidente ocurrido en Scargrave Manor constituyen los elementos centrales de Jane Austen y el incómodo incidente en Scargrave Manor (NEFELIBATA), de Stephanie Barron. La obra combina misterio y ambientación histórica, por lo que se orienta a lectores interesados en intrigas vinculadas a personajes históricos y escenarios señoriales.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, el misterio histórico de Stephanie Barron se maneja mejor en el sofá o en transporte que un tomo rígido de 384 páginas. La cubierta flexible ayuda a sostenerlo con una mano, aunque conviene proteger las esquinas en la bolsa. Para quien lee en casa y lo deja en la mesilla, el formato basta y ocupa menos que una edición dura.",
+      "texto": "Las 384 páginas de Jane Austen y el incómodo incidente en Scargrave Manor (NEFELIBATA) se publican en tapa blanda. Duomo Ediciones presenta esta obra de Stephanie Barron en castellano, dentro de NEFELIBATA, con fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La encuadernadora de Oxford (NEFELIBATA), de A. D. Bell, comparte con Jane Austen y el incómodo incidente en Scargrave Manor (NEFELIBATA), de Stephanie Barron, su pertenencia a NEFELIBATA y la referencia a un entorno británico. La primera identifica a una encuadernadora vinculada a Oxford, mientras que la segunda plantea un incidente en Scargrave Manor con Jane Austen como figura destacada del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387574086"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b75867b9b2c43328",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

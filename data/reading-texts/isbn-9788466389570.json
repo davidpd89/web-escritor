@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las biografías de figuras históricas y políticas. Sus 1032 páginas requieren una dedicación considerable, por lo que encaja menos con quienes buscan una introducción biográfica breve o una novela de ficción histórica.",
+      "texto": "Mao: La historia desconocida (Best Seller | Ficción), de Jung Chang, pertenece al ámbito de las biografías históricas. La obra sitúa a Mao como figura central y anuncia una aproximación a aspectos de su historia mediante el subtítulo La historia desconocida. Su enfoque corresponde a lectores interesados en la trayectoria de esta figura política.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Penguin Bolsillo reúne 1032 páginas en un volumen en castellano. La encuadernación flexible facilita su manejo, aunque su considerable extensión debe tenerse en cuenta si se pretende transportar el libro habitualmente.",
+      "texto": "Mao: La historia desconocida (Best Seller | Ficción) tiene 1032 páginas en formato de bolsillo con tapa blanda. Penguin Bolsillo publica esta edición de Jung Chang en castellano, con el ISBN 9788466389570. La extensión corresponde al volumen biográfico dedicado a Mao.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "edicion",
         "formatos_disponibles",
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al final, asuntos de vida o muerte: El conocido neurocirujano se enfrenta a su propia enfermedad (Best Seller | Ficción), de Henry Marsh, comparte con Mao: La historia desconocida (Best Seller | Ficción) su vinculación con el relato biográfico de una figura concreta. La diferencia está en el asunto: Henry Marsh presenta la experiencia de un neurocirujano ante su enfermedad, mientras que Jung Chang centra su obra en la historia de Mao.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466375542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "13ced1a438a9c951",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

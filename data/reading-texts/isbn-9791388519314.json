@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que buscan poesía en castellano reunida en un volumen breve. Sus 76 páginas encajan con quienes prefieren dedicar pequeños intervalos de tiempo a la lectura poética, frente a quienes buscan una historia extensa desarrollada en prosa.",
+      "texto": "21 de Marzo, de Natalia Andreea Iurian, pertenece al género poético y toma una fecha concreta como título. Su identificación mediante un día y un mes proporciona la referencia temporal que distingue esta obra. Talón de Aquiles publica el poemario en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 76 páginas en castellano. Su reducida extensión y su cubierta flexible facilitan llevar el volumen en un bolso o mochila, tanto para leer fuera de casa como para volver a determinados pasajes.",
+      "texto": "Las 76 páginas de 21 de Marzo se presentan en tapa blanda. Talón de Aquiles publica esta edición en castellano. El formato corresponde a un volumen de poesía de Natalia Andreea Iurian.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bitácora de un instante, de Miguel Ángel Guinea Cabrera, permite comparar 21 de Marzo con otra obra cuyo título delimita una referencia temporal. La diferencia está en esa delimitación: 21 de Marzo señala una fecha concreta, mientras que Bitácora de un instante concentra su referencia en un momento sin fecha. Ambos títulos relacionan la escritura con una unidad de tiempo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387650452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0f6cc72e0284f586",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

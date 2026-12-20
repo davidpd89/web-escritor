@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca entender cómo reconfigurar el cerebro para cambiar hábitos y trabaja temas de autoayuda y salud. No encaja con quien espera una novela o un manual clínico, porque La revolución de los hábitos: Unos sencillos pasos para reconfigurar tu cerebro para lograr un poderoso cambio de hábitos (PSICOLOGÍA), de Dr. Gina Cleo, se mueve entre Desarrollo personal y Psicología.",
+      "texto": "Dr. Gina Cleo plantea este título para quienes buscan un cambio de hábitos apoyado en la psicología. Su enfoque encaja con lectores interesados en reconfigurar rutinas cotidianas desde una perspectiva práctica.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -14,25 +13,40 @@
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Incluye unos sencillos pasos para reconfigurar el cerebro orientados a un cambio de hábitos, planteados desde la psicología. Con 320 páginas en tapa blanda, sirve como lectura de consulta progresiva para aplicar en el día a día. Lo edita Ediciones Obelisco.",
+      "texto": "Trescientas veinte páginas en español articulan la propuesta de reconfigurar el cerebro mediante pasos sencillos. Funciona como referencia de consulta sobre hábitos y salud publicada por Ediciones Obelisco.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "idioma",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda entre los formatos disponibles, con 320 páginas que permiten subrayar y llevarlo de un sitio a otro. Es el formato que sostiene la relectura de ejercicios sin depender de pantalla.",
+      "texto": "Tapa blanda de Ediciones Obelisco S.l. es el único formato disponible en este catálogo para La revolución de los hábitos: Unos sencillos pasos para reconfigurar tu cerebro para lograr un poderoso cambio de hábitos (PSICOLOGÍA). Reúne 320 páginas fechadas el 2026-10-05.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "titulo",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro del cerebro: Hábitos, memoria e identidad, contados desde la vida real, de Miguel Ángel Gascón comparte el foco en los hábitos cerebrales, pero se apoya en relatos de vida real. Sanar el cerebro moderno: Nueve principios para desarrollar fortaleza mental y revitalizar tu mente (Divulgación), de Dr. Drew Ramsey gira en torno a nueve principios de fortaleza mental en lugar de centrarse en pasos de rutina.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409925476",
+        "isbn-9788449345456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "96082bc76ea502be",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

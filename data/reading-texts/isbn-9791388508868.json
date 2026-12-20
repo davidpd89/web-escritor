@@ -4,20 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la poesía en dosis breves y quieren probar la voz de MJ Escosura en Versátil. No encaja con quien busque una novela o una antología extensa, porque son 58 páginas de poesía.",
+      "texto": "Versátil reúne poesía de MJ Escosura en un volumen breve de 58 páginas. Quien busca un poemario contemporáneo en castellano encuentra aquí una lectura corta frente a antologías extensas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato ligero que se ajusta a sus 58 páginas y a la lectura en sesiones cortas. Se lleva bien en el bolso y se presta a la relectura de poemas sueltos.",
+      "texto": "Versátil, de MJ Escosura, sale solo en tapa blanda con Diversidad Literaria. Son 58 páginas en castellano para un poemario, de modo que la decisión no es entre encuadernaciones, sino si se busca un libro de poesía de esa extensión. No figuran tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alguna perla para un rosario, de María Goñi, y Lucha y huida, de Aiora Arrese Ayerbe, son otros poemarios breves del catálogo frente a Versátil, de MJ Escosura. Antología poética: 120 (Colección Literaria Ojo de Pez) se separa por su carácter de antología y por pertenecer a Colección Literaria Ojo de Pez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388508905",
+        "isbn-9791388508998",
+        "isbn-9788477894421"
       ]
     }
   ],

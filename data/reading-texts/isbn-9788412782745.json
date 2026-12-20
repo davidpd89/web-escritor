@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea breve de Claudia Salazar Jiménez, en una edición de 112 páginas. Quien prefiera una novela extensa o una lectura infantil encontrará aquí un formato mucho más corto y adulto.",
+      "texto": "Claudia Salazar Jiménez concentra La sangre de la aurora en 112 páginas. Esa brevedad define la propuesta para quien busca narrativa contemporánea en formato corto.",
       "evidencias": [
         "autores",
+        "titulo",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La sangre de la aurora, de Claudia Salazar Jiménez, se ofrece solo en tapa blanda en la edición de Malas Tierras Editorial. Con 112 páginas, es un volumen breve para terminar en pocas sesiones, llevar en el bolso y prestar sin que ocupe como una novela extensa. Quien busque leer en el móvil o escuchar la obra tendrá que conformarse aquí con el ejemplar físico en castellano.",
+      "texto": "Malas Tierras Editorial presenta 112 páginas en tapa blanda. Es el único formato disponible, sin alternativa en Kindle ni en audiolibro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Secretos de sangre / Blood Secrets, de Viviana Rivero, comparte la palabra sangre en el título. La sangre de la aurora la une a la aurora, mientras Secretos de sangre / Blood Secrets la une a los secretos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073872287"
       ]
     }
   ],

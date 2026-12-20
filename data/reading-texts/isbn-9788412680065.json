@@ -4,20 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que prefieren libros cortos, de 58 páginas, de Alberto Pérez Domínguez en In-verso Ediciones de Poesía. Permite una lectura completa en poco tiempo y relecturas parciales. No es para quien espera narrativa extensa, un manual práctico o una historia con capítulos largos.",
+      "texto": "El orador horadado presenta a Alberto Pérez Domínguez en In-verso Ediciones de Poesía, con fecha 2025-03-20. Quien sigue a esa editorial y busca un título breve en castellano, sin colección numerada anunciada, tiene aquí esa referencia.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el único formato disponible y basta para un volumen de 58 páginas. Se guarda en poco espacio, se transporta sin rigidez y se presta con facilidad. No hay alternativa en pantalla para quien lea poesía en el móvil.",
+      "texto": "58 páginas alcanza la tapa blanda identificada por 9788412680065. In-verso Ediciones de Poesía no añade Kindle a El orador horadado, de modo que la elección queda en esa edición impresa.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13",
+        "editorial",
+        "titulo"
       ]
     }
   ],

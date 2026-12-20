@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan aventuras con dos protagonistas, Nimué y Malosín, en un libro de 132 páginas. Quien prefiera relatos para adultos o sin personajes infantiles no encontrará aquí su lectura.",
+      "texto": "Nimué y Malosín protagonizan Las aventuras de Nimué y Malosín, de Guadalupe Castillo García. Quien busque una aventura infantil con dos personajes nombrados en portada tiene aquí esa referencia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Grupo Editorial Círculo Rojo para Las aventuras de Nimué y Malosín, de Guadalupe Castillo García. Son 132 páginas en castellano, un grosor manejable para llevar en la mochila y leer por capítulos sin perder el hilo. La edición es de 2026-10-22, por lo que quien prefiera Kindle o audiolibro deberá esperar a otra edición.",
+      "texto": "Las aventuras de Nimué y Malosín suma 132 páginas en tapa blanda. Grupo Editorial Círculo Rojo limita los formatos disponibles a esa encuadernación en castellano. Guadalupe Castillo García firma la edición con fecha editorial 2026-10-22.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "formato_edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las aventuras de Capo y Nata repite la fórmula de aventuras con dos nombres propios. Eva Castillo Reyes empareja a Capo y Nata; Guadalupe Castillo García empareja a Nimué y Malosín.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409959686"
       ]
     }
   ],

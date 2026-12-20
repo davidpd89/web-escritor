@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Agapito del Álamo Moreno reúne memoria y ensayo en 206 páginas entre los lugares que nombra el título. Quien busque ficción o una biografía de una figura pública conocida no es el lector de este volumen.",
+      "texto": "Entre consuegra y L’ horta sud, de Agapito del Álamo Moreno, pertenece al ámbito de las biografías y memorias. Su título reúne una referencia familiar y otra territorial, L’ horta sud, dentro de una publicación que también se identifica editorialmente como ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "206 páginas en tapa blanda de Grupo Editorial Círculo Rojo se leen por tramos sin que el volumen resulte pesado. Al ser el único formato disponible para Entre consuegra y L’ horta sud, la lectura queda ligada al papel, útil para prestar o guardar en la estantería. Quien prefiera leer en el móvil no tiene aquí esa opción.",
+      "texto": "Entre consuegra y L’ horta sud tiene una edición en tapa blanda de 206 páginas. El volumen de Agapito del Álamo Moreno está publicado en castellano por Grupo Editorial Círculo Rojo SL, con fecha editorial del 19 de junio de 2026.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores",
+        "idioma",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entre consuegra y L’ horta sud puede relacionarse con Crónicas de un Estudiante de Medicina, de Diego De la hoz López, por su vinculación con la escritura de experiencias personales. Agapito del Álamo Moreno introduce en su título una relación familiar y L’ horta sud, mientras que Diego De la hoz López identifica la etapa de estudiante de Medicina como asunto de sus crónicas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370606954"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "53784da39da1f061",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

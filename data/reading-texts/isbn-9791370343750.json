@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños curiosos por el cuidado del planeta y con familias que quieren leer sobre ese tema en casa. No es un manual para adultos ni una novela, sino un libro infantil de 128 páginas dentro de Planeta amigo.",
+      "texto": "Guardianes del planeta plantea el cuidado del planeta dentro de Planeta amigo, colección infantil de Susaeta Ediciones. También consta en divulgación científica. Se publica el 19 de junio de 2026 en castellano.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura aguanta bien el uso repetido, las manos pequeñas y la lectura en la cama o en el aula. Con 128 páginas, se presta a leerlo por capítulos y a volver a las partes que más interesen.",
+      "texto": "128 páginas en tapa dura tiene Susaeta - Guardianes del planeta (Planeta amigo), con ISBN 9791370343750. Susaeta Ediciones lo publica en castellano. No constan tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "isbn13",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Colores (Relieves y huecos) se centra en colores con relieves y huecos, frente al planeta de Susaeta - Guardianes del planeta (Planeta amigo). Susaeta - Números (Relieves y huecos) trabaja los números con ese mismo recurso.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370343866",
+        "isbn-9791370343897"
       ]
     }
   ],

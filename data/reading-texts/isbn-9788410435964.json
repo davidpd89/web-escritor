@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Best: El rebelde encantador: 02 (Cromos), de Ivano La Montagna, suma 96 páginas en biografías y memorias y ocio y aficiones. Quien no siga a Best o prefiera una novela extensa no tiene aquí su libro.",
+      "texto": "Ivano La Montagna dedica la entrega 02 de Cromos a Best, presentado como El rebelde encantador. Son 96 páginas en castellano, un retrato breve dentro de una serie numerada. Altamarea Ediciones lo publica el 18 de marzo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "96 páginas en Tapa blanda convierten Best: El rebelde encantador: 02 (Cromos) en un volumen corto, fácil de hojear y de regalar en papel. Sin Kindle entre los formatos disponibles, la lectura es impresa.",
+      "texto": "Altamarea Ediciones ofrece Best: El rebelde encantador: 02 (Cromos) en tapa blanda y en Kindle. El impreso de Ivano La Montagna tiene 96 páginas en castellano. No figura audiolibro para esta entrega de Cromos.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ronaldo: El Fenómeno: 01 (Cromos), de Giovanni Salomone, abre la secuencia antes de la entrega 02 dedicada a Best por Ivano La Montagna. Cruyff: El holandés volador: 03 (Cromos), de Davide Steccanella, continúa justo después con otro protagonista y otro apodo en el título. Higuita: Locura y sentimiento: 04 (Cromos), de Claudio Metallo, prolonga esa misma serie numerada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410435995",
+        "isbn-9788410435957",
+        "isbn-9788410435971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15f4086d8e9e5b6d",
+  "fuente_hash": "a2d0ef04d523dbc8",
   "origen": "meta-web"
 }

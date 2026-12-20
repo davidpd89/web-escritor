@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Observaciones Relijiosas, Morales, Sociales, Políticas, Históricas Y Literarias..., de Louis-Gabriel-Ambroise Bonald, encaja con lectores interesados en el ensayo filosófico y político de corte clásico. Sus 344 páginas piden una lectura atenta y por temas. No encaja con quien busca una novela o un texto breve de divulgación.",
+      "texto": "Las relaciones entre religión, moral, sociedad y política forman parte de las materias tratadas en Observaciones Relijiosas, Morales, Sociales, Políticas, Históricas Y Literarias..., de Louis-Gabriel-Ambroise Bonald. La obra reúne reflexiones sobre distintos ámbitos del pensamiento y también incorpora cuestiones históricas y literarias.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, así que la elección es directa. Sus 344 páginas forman un volumen cómodo para leer en casa y releer pasajes. La tapa blanda facilita subrayar y llevarlo en la bolsa.",
+      "texto": "Observaciones Relijiosas, Morales, Sociales, Políticas, Históricas Y Literarias... tiene 344 páginas en la edición de tapa blanda de Legare Street Press. El volumen está publicado en castellano, lleva el ISBN 9781021297099 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aperturas al pensamiento político posfundacional (fuera de colección), de Laura Llevadot, comparte con Observaciones Relijiosas, Morales, Sociales, Políticas, Históricas Y Literarias... el interés por el pensamiento político, pero delimita su asunto al enfoque posfundacional. Contra la conciencia social (Serie ENDEBATE), de Anónimo García, también introduce una cuestión social, mientras que Louis-Gabriel-Ambroise Bonald extiende sus observaciones a la religión, la moral, la historia y la literatura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425454059",
+        "isbn-9791387904128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "70d2d92113459733",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

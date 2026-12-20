@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la literatura dramática y en conocer distintas obras de Federico García Lorca dentro de un mismo volumen. Su estructura teatral responde a intereses diferentes de los de quien busca una novela narrada en prosa.",
+      "texto": "Federico García Lorca reúne Bodas de sangre y Mariana Pineda: 85 (NUEVA FONTANA) en un solo volumen de teatro. Quien quiera leer ambas obras juntas dispone de 160 páginas con los dos títulos en portada.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne ambas obras en 160 páginas. Su extensión permite llevar el volumen durante los desplazamientos y utilizarlo como ejemplar de estudio en el que realizar anotaciones.",
+      "texto": "Olmak Trade publica Bodas de sangre y Mariana Pineda: 85 (NUEVA FONTANA) en tapa blanda, con 160 páginas en castellano. Esa es la única encuadernación entre los formatos disponibles de esta edición de Federico García Lorca.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Bodas de sangre (Contemporánea | Narrativa), que presenta por separado una de las obras reunidas en este volumen. La casa de Bernarda Alba (Contemporánea | Narrativa) permite ampliar la lectura de Federico García Lorca con una obra distinta, mientras que esta edición reúne dos títulos.",
+      "texto": "Teatro completo (Obras Completas), también de Federico García Lorca, amplía el alcance frente a Bodas de sangre y Mariana Pineda: 85 (NUEVA FONTANA). Este volumen se limita a las dos obras nombradas en el título, mientras que aquel se presenta como teatro completo.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466337878",
         "isbn-9791399165524",
-        "isbn-9791370093549",
-        "isbn-9788466337854"
+        "isbn-9788466337878",
+        "isbn-9791387605872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fa4c806173cd05be",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

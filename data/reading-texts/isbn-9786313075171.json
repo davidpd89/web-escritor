@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil que disfruta de las lecturas de fantasía y los elementos imaginarios. Sus 40 páginas permiten compartir la lectura con un adulto y ofrecen una extensión menor que la de una novela fantástica juvenil.",
+      "texto": "Del otro lado del arcoíris, de Beatrice Blue, se clasifica en Fantasía e Infantil y juvenil, con el arcoíris como imagen del título. Gato de Hojalata lo publica en castellano para público infantil. Sus 40 páginas marcan una lectura breve frente a una novela infantil extensa.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 40 páginas en castellano y facilita su conservación durante las lecturas repetidas. La extensión permite compartir el libro en sesiones breves, mientras que la encuadernación protege las páginas durante su manipulación.",
+      "texto": "Gato de Hojalata encuaderna en tapa dura las 40 páginas en castellano de Beatrice Blue. No hay tapa blanda, Kindle ni audiolibro entre los formatos disponibles. La edición lleva fecha 2026-11-05 e ISBN 9786313075171.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Little Dragons 7. La magia del arcoíris comparte el arcoíris y el público infantil. Se diferencia porque el título afín se identifica con el número 7 de Little Dragons, mientras Del otro lado del arcoíris no muestra número de serie en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408324966"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bb191e001f8b1656",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

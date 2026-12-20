@@ -1,27 +1,41 @@
 {
   "id": "isbn-9788411922784",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales de marketing, ventas y gestión empresarial interesados en incorporar inteligencia artificial a sus procesos comerciales entre empresas. Su enfoque resulta menos adecuado para quienes buscan una introducción general a esta tecnología sin relación con la actividad comercial.",
+      "texto": "Victor Modesto Gonzalez Perez, Sebastian Jimenez Molinillo y Guillermo Bermudez Gonzalez aplican inteligencia artificial a captación, conversión y retención de clientes. Acelera tu funnel b2b con IA pertenece a Libros profesionales de empresa.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 240 páginas en un volumen físico destinado a la lectura profesional. Este formato permite incorporar anotaciones personales, señalar apartados y recuperar conceptos durante la planificación de estrategias comerciales.",
+      "texto": "Esic Editorial publica Acelera tu funnel b2b con IA en Tapa blanda. 240 páginas componen la única edición recogida en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dirección de proyectos: Integrando modelos ágiles e inteligencia artificial (Libros profesionales de empresa) comparte colección e inteligencia artificial con Acelera tu funnel b2b con IA. Victor Modesto Gonzalez Perez trata captación de clientes y Francisco Javier Llamazares Robles trata dirección de proyectos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411922364"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "027b412fc8919ca8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ece34cf02451a0dd",
+  "origen": "meta-web"
 }

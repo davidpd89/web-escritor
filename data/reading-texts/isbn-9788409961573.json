@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren cocinar poco y disfrutar mucho, como plantea Guillermo Rodríguez García en el título, y aceptan un libro de cocina de 302 páginas para consultar por partes. No encaja con quien busca un recetario muy breve de bolsillo ni con quien no quiere dedicar tiempo a revisar opciones en la cocina.",
+      "texto": "Preparaciones con poco tiempo al fogón centran Cocinar Poco y Disfrutar Mucho: Querer es Poder, firmado por Guillermo Rodríguez García. Encaja con quienes buscan recetas prácticas dentro de una obra extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, práctica para tenerlo abierto en la cocina y pasar páginas con las manos ocupadas. Un volumen de 302 páginas se consulta mejor por apartados que de una sentada.",
+      "texto": "Tapa blanda de 302 páginas compone el ejemplar de Guillermo Rodríguez García en castellano. No figuran otras ediciones alternativas en el catálogo.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al micro y listo acota la preparación al microondas, un recurso distinto al planteamiento general de Cocinar Poco y Disfrutar Mucho: Querer es Poder. Cocina de Sevilla directo, la (Sin coleccion) ancla el recetario en un territorio concreto, rasgo que no comparte con la obra de Guillermo Rodríguez García.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467084757",
+        "isbn-9788496210936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e5df83ae0296f62",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

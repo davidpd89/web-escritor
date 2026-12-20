@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hasta la Muerte: Usque ad mortem, Menorca 1558 encaja con lectores interesados en novelas históricas vinculadas a lugares y fechas concretos. Su título sitúa la referencia en Menorca y 1558, mientras que la edición cuenta con 232 páginas. No responde a la búsqueda de una obra presentada como fantasía o ciencia ficción.",
+      "texto": "Menorca 1558 sitúa esta novela histórica de Sr. Josep Bosch, subtitulada Usque ad mortem. Hasta la Muerte: Usque ad mortem, Menorca 1558 concentra su ambientación en ese lugar y ese año.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hasta la Muerte: Usque ad mortem, Menorca 1558 puede leerse en tapa blanda o Kindle. La edición en papel de Voyage Of Discovery tiene 232 páginas y permite conservar un ejemplar físico; Kindle facilita transportar la lectura en un dispositivo compatible. La tapa blanda evita depender de una pantalla, mientras que la edición digital prescinde del volumen físico.",
+      "texto": "Voyage Of Discovery publica a Sr. Josep Bosch en tapa blanda y Kindle, en castellano. La novela sobre Menorca 1558 ocupa 232 páginas en papel, con fecha 2026-11-05 y sin audiolibro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "edicion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A orillas del destino: Cuando no se olvida el camino (Vidas pasadas), de Isabel Casco, sugiere por su título vidas pasadas y destino. Hasta la Muerte: Usque ad mortem, Menorca 1558 ancla en cambio su relato a Menorca en 1558.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409930098"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "737fdd1c277d0eeb",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791370633899",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas interesadas en los recuerdos personales vinculados a Venezuela que disfrutan de las actividades creativas. Se aleja de lo que busca quien prefiere una novela convencional o un estudio histórico, pues incorpora dibujos para colorear.",
+      "texto": "Venezuela se recorre aquí coloreando escenas ligadas a una venezolana común y a su historia reciente. María A. C. plantea VENEZUELA RANDOM: Ponle tu color desde la nostalgia y la reflexión.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite trabajar directamente sobre los dibujos y personalizar el ejemplar. Sus 146 páginas ofrecen espacio para distribuir la actividad en distintas sesiones de coloreado.",
+      "texto": "146 páginas para colorear forman VENEZUELA RANDOM: Ponle tu color, de María A. C., en tapa blanda de Letrame Grupo Editorial. Los dibujos remiten a una venezolana común y a la historia reciente de Venezuela. No consta Kindle para este libro participativo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brillo en el bosque (Color y brillo en la oscuridad) también es un libro para colorear. VENEZUELA RANDOM: Ponle tu color dibuja Venezuela y su historia reciente; el otro título se centra en el bosque y la vida que contiene.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410843264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30c7a86ada00fbce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e17c0619e2aa400e",
+  "origen": "meta-web"
 }

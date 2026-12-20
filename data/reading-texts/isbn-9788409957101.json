@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeños sueños resbaladizos encaja con lectores de narrativa contemporánea que buscan una obra de extensión reducida. Sus 122 páginas permiten abordar la lectura en menos sesiones que una novela extensa, aunque se aleja de las preferencias de quienes buscan historias de largo recorrido.",
+      "texto": "Pequeños sueños resbaladizos, firmado por Lola Marcos, se dirige a quienes buscan una ficción breve de 122 páginas. El sello Medusa Books edita este título en castellano dentro de su catálogo de prosa actual.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 122 páginas en una edición manejable para leer fuera de casa o incorporar a una biblioteca personal. La versión Kindle permite ajustar el tamaño de letra y continuar la lectura desde dispositivos compatibles sin transportar el ejemplar físico.",
+      "texto": "Kindle y tapa blanda conviven en la oferta de Pequeños sueños resbaladizos. La edición impresa de Medusa Books suma 122 páginas en castellano, publicada el 30 de noviembre de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro de los sueños perdidos (Narrativa) dialoga con Pequeños sueños resbaladizos desde la presencia de los sueños en el propio título. La propuesta de Lola Marcos queda en 122 páginas bajo Medusa Books, con un planteamiento distinto al recorrido ciclista de Beatus Iberus.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388122323",
+        "isbn-9791399308334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "685830663ff78dc4",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

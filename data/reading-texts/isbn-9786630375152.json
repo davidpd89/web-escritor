@@ -1,44 +1,42 @@
 {
   "id": "isbn-9786630375152",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va dirigido a quien necesita en castellano un manual de 316 páginas sobre Ecotoxicología acuática: Fundamentos, bioindicadores y experimentación. El libro de Maria Carolina Talio y Fernando Ángel Giannini pertenece a Manuales y formación, así que no encaja con quien busque una novela o una lectura infantil breve.",
+      "texto": "Maria Carolina Talio y Fernando Ángel Giannini firman Ecotoxicología acuática: Fundamentos, bioindicadores y experimentación. Quien estudia ecotoxicología acuática tiene aquí fundamentos, bioindicadores y experimentación en el subtítulo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda en la edición de Editorial Academica Espanola. Con 316 páginas, el formato facilita subrayar, llevar a prácticas y consultar tablas de bioindicadores y experimentación sin depender de pantalla.",
+      "texto": "Editorial Academica Espanola publica Ecotoxicología acuática: Fundamentos, bioindicadores y experimentación, de Maria Carolina Talio y Fernando Ángel Giannini, en tapa blanda. Son 316 páginas en castellano. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Calidad química de infusiones y bebidas de consumo cotidiano: Composición, contaminantes, propiedades funcionales y métodos de análisis, de la misma Maria Carolina Talio, ambos son trabajos técnicos en castellano, pero este trata ecotoxicología acuática y el otro se centra en bebidas. Con Química Analítica Verde: Fundamentos, métricas y metodologías sostenibles comparte autora y vocación formativa, aunque uno aborda fundamentos y bioindicadores acuáticos y el otro métricas sostenibles en química analítica.",
+      "texto": "Química Analítica Verde: Fundamentos, métricas y metodologías sostenibles, de Maria Carolina Talio, comparte autora y vocación de fundamentos. Ecotoxicología acuática se centra en el medio acuático, los bioindicadores y la experimentación.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786630345650",
         "isbn-9786630343090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8455a5b7546497cb",
+  "fuente_hash": "7bbb697fdb5a2165",
   "origen": "meta-web"
 }

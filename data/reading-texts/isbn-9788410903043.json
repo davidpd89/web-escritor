@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos interesados en diagnóstico, terapia manual y dolor, los tres ejes que anuncia el título de Álvaro Alameda Fernández. Sus 88 páginas lo sitúan como lectura breve y directa, más cercana a consulta práctica que a tratado extenso. No encaja con quien busque autoayuda general, dieta o una novela.",
+      "texto": "Álvaro Alameda Fernández reúne diagnóstico, terapia manual y dolor en un texto de 88 páginas publicado por Editorial Letra Minúscula el 2025-06-18. Esos tres términos del título delimitan su campo profesional. La edición es en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda sirve para consulta rápida y anotaciones junto al trabajo. En Kindle, sus 88 páginas se llevan en el móvil sin cargar el ejemplar.",
+      "texto": "Editorial Letra Minúscula fecha el 2025-06-18 un impreso en tapa blanda de 88 páginas. Kindle consta además como presentación digital. Diagnóstico, terapia manual y dolor puede comprarse así en papel o en digital.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conversaciones con el monje sabio: El secreto de la salud plantea la salud como conversación. Diagnóstico, terapia manual y dolor, de Álvaro Alameda Fernández, la plantea desde diagnóstico y terapia manual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410907706"
       ]
     }
   ],

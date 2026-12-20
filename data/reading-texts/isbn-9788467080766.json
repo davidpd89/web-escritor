@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en la historia de España y su patrimonio fortificado, con especial atención a los castillos. Encaja menos con quienes buscan una novela de aventuras ambientada en fortalezas o una lectura centrada exclusivamente en el diseño arquitectónico.",
+      "texto": "Vicente G. Olaya cuenta 20 historias de castillos de España, empezando por el emir que se apellidaba Martínez. Quien prefiere historia en episodios breves y lugares concretos encuentra ese formato aquí.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 200 páginas que puede llevarse durante desplazamientos o visitas a lugares históricos. Kindle facilita la consulta desde dispositivos compatibles y permite adaptar el tamaño del texto.",
+      "texto": "Editorial Espasa edita 200 páginas en tapa blanda y también en Kindle. Con 20 historias, el impreso permite saltar entre castillos por el índice físico y el Kindle mantiene la misma división en episodios.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Damas, torres y leones. Los íberos a través de su escultura (Ilustrados), de Jesús Robles, también acerca el pasado español mediante objetos y lugares. Vicente G. Olaya se concentra en castillos e historias; Jesús Robles, en los íberos y su escultura.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399078893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f0046ac2f6ca0fc8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

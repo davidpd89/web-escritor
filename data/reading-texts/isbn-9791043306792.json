@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y cómic y novela gráfica que siguen la serie Shojo - Fukuneko y buscan historias de gatos. No encaja con quien no lee manga en tapa dura o no quiere continuar una colección, porque el título lo identifica como el n.º 4.",
+      "texto": "Fukuneko. Los gatos de la felicidad, 4 (Shojo - Fukuneko) continúa la colección fantástica de Mari Matsuzawa; el título lo identifica como el n.º 4. Su combinación de cómic, fantasía y temática felina sitúa esta entrega entre las lecturas infantiles y juveniles de la serie.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "editorial",
-        "formato_edicion"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fukuneko. Los gatos de la felicidad, 4 (Shojo - Fukuneko), de Mari Matsuzawa, solo está en Tapa dura, con 176 páginas en castellano de Pika Ediciones. La tapa dura protege mejor el dibujo y las guardas y aguanta el paso entre lectores y la relectura del manga de fantasía.",
+      "texto": "Las 176 páginas de Fukuneko. Los gatos de la felicidad, 4 (Shojo - Fukuneko) se presentan en tapa dura. Pika Ediciones publica esta entrega en castellano, con fecha del 15 de octubre de 2026 e ISBN 9791043306792.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fukuneko. Los gatos de la felicidad, 2 (Seinen) es la referencia más cercana para comparar esta entrega de Mari Matsuzawa. Ambas comparten la colección Fukuneko y su temática fantástica, pero los títulos las distinguen mediante los números 2 y 4 y las denominaciones Seinen y Shojo - Fukuneko.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791043306778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "15321eadfc83d902",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

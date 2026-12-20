@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien ya sigue a Harry Potter y busca fantasía en formato teatral encuentra aquí Partes uno y dos reunidas en 368 páginas. Quien prefiera una novela narrativa al uso o empiece sin conocer la saga tendrá menos referencias para situarse.",
+      "texto": "Harry Potter y el legado maldito pertenece al ámbito teatral de Harry Potter y se presenta dividido en dos partes. El título lo identifica como el n.º 8 de la serie, por lo que interesa a lectores que buscan continuar con esta entrega de J.K. Rowling en un formato distinto al de la novela narrativa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 368 páginas en tapa blanda de Penguin Bolsillo resultan manejables para llevar y releer sin el peso de un volumen rígido. Ese formato único concentra la lectura en papel y deja fuera la lectura en móvil.",
+      "texto": "Penguin Bolsillo publica Harry Potter y el legado maldito (Harry Potter 8): Partes uno y dos en tapa blanda, como libro de bolsillo. La edición tiene 368 páginas en castellano y fecha editorial de 2026-07-16, con ambas partes reunidas en el mismo volumen.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter), de J.K. Rowling, comparte autora y mundo mágico, pero funciona como compendio sobre animales. Harry Potter y el legado maldito (Harry Potter 8): Partes uno y dos se centra en cambio en una pieza dividida en dos partes.",
+      "texto": "Los crimenes de Grindelwald: Guion original de la película: 2 (Harry Potter) es una comparación pertinente por su relación con textos concebidos para la representación dentro del universo de J.K. Rowling. El título afín identifica expresamente un guion cinematográfico, mientras que Harry Potter y el legado maldito pertenece al teatro y está dividido en dos partes.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466395687",
-        "isbn-9788418796746"
+        "isbn-9788498389081"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a9c9adef785f4412",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

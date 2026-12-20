@@ -4,24 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos de humor en un volumen amplio, firmado por Varias Autoras. Quien prefiera una novela continuada o una sola voz autoral encontrará aquí una propuesta distinta, organizada como relatos.",
+      "texto": "Piscolabis de humor reúne relatos independientes de Varias Autoras que utilizan el humor para tratar situaciones cotidianas y extraordinarias. La amistad, los concursos para séniors, las cenas y las investigaciones detectivescas forman parte de una antología orientada a lectores adultos interesados en historias breves de temática variada.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en una edición de 400 páginas. Ese formato facilita llevarlo y abrirlo por piezas sueltas, aunque exige más cuidado si se va a prestar o releer con frecuencia.",
+      "texto": "Piscolabis de humor tiene 400 páginas y se presenta en tapa blanda, en castellano. Editorial Maluma publica esta antología de Varias Autoras el 15 de diciembre de 2026, con relatos que abordan diferentes situaciones mediante el humor.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historias de mi tío Alfredo (Ilustrados) comparte con Piscolabis de humor el uso del relato breve para desarrollar situaciones humorísticas, pero reúne 50 microrrelatos de Jorge Salvador Galindo centrados en el surrealismo y el humor irreverente. El Club de la Derrota parte de una condición concreta para pertenecer a un grupo, mientras Piscolabis de humor distribuye sus historias entre personajes y situaciones independientes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387811693",
+        "isbn-9791388299513"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: copia 8 palabras seguidas de la sinopsis",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
-  "fuente_hash": "d15c76c87bac58f8",
-  "origen": "meta-web"
+  "fuente_hash": "ae5f2b703f2df7e6",
+  "origen": "copilot-web"
 }

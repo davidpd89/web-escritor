@@ -4,20 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historia centrada en Tanger y firmada por D Fernando de Menezes. Tiene 260 páginas, una extensión media; no encaja con quien prefiera ficción o un panorama general sin foco en un lugar.",
+      "texto": "Tanger es el objeto de Historia De Tanger..., de D Fernando de Menezes. Quien busca historia centrada en un lugar concreto, y no una crónica de reyes, encuentra aquí ese foco geográfico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, formato suficiente para una lectura continuada de 260 páginas. Resulta llevadero para consultar fuera de casa, con el cuidado propio de una cubierta flexible.",
+      "texto": "260 páginas tiene Historia De Tanger... en tapa blanda de Legare Street Press. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónica De Los Señores Reyes Católicos Don Fernando Y Doña Isabel De Castilla Y De Aragón... sigue a Don Fernando y Doña Isabel, no a una ciudad. Historia De Tanger... pone en cambio Tanger en el centro del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021214751"
       ]
     }
   ],

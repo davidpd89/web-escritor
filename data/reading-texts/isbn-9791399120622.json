@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografía e historia interesados en la vida y el legado del marqués de Morès. Quien busque una lectura corta o ficción debe tener en cuenta que son 640 páginas sobre una figura histórica concreta.",
+      "texto": "Sergio Luzzatto reconstruye la vida y el legado del marqués de Morès en El primer fascista: La fascinante vida y el oscuro legado del marqués de Morès (HISTORIA). Sus 640 páginas piden interés por esa biografía histórica extensa.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, de Editorial Pasado y Presente. Para un volumen de 640 páginas, la tapa dura protege mejor el lomo en la estantería y en consultas repetidas.",
+      "texto": "Editorial Pasado y Presente edita El primer fascista: La fascinante vida y el oscuro legado del marqués de Morès (HISTORIA) en tapa dura. La edición en castellano llega a 640 páginas y no ofrece otro formato.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El marqués de la Ensenada: El secretario de todo: 5 (Historia y pensamiento), de José Luis Gómez Urdáñez, también se centra en un marqués, pero en el de la Ensenada. Mi familia nazi: Un relato íntimo sobre la culpa, la herencia y la importancia de no olvidar el pasado para comprender el presente, de Bas von Benda-Beckmann, parte de una familia concreta.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081602",
+        "isbn-9788412747614"
       ]
     }
   ],

@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que aceptan una mezcla de misterio y fantasía, con un título tan directo como PIZZA, TWITTER y 23 días en el INFIERNO, de José María Palazón Molina. No encaja con quien busca una novela histórica o un relato realista sin elementos fantásticos, y sus 331 páginas piden una lectura continuada.",
+      "texto": "23 días en el INFIERNO, con PIZZA y TWITTER en el título, marcan el tono cómico y de aventura de José María Palazón Molina. La novela suma 331 páginas y fecha editorial del 31 de marzo de 2026.",
       "evidencias": [
         "titulo",
+        "categorias",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, formato suficiente para una novela de 331 páginas que se lee de forma seguida o por sesiones. Esa edición resulta práctica para transportarla y para prestarla después sin el peso de un volumen rígido.",
+      "texto": "331 páginas en tapa blanda forman la única presentación disponible de PIZZA, TWITTER y 23 días en el INFIERNO. No figuran tapa dura, Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Blackout Europa, de José María Palazón Molina, comparte autor y cambia pizza y TWITTER por Europa en el título. Casi rocanrol, de Paul Alonso Pachas, nombra el rocanrol como referencia, distinta del INFIERNO del título principal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409741489",
+        "isbn-9791399165630"
       ]
     }
   ],

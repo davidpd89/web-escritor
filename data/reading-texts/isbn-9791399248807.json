@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil que disfruta de las historias de aventuras en lecturas breves. Sus 40 páginas permiten plantear sesiones de lectura compartida y encajan menos con quienes buscan una novela extensa.",
+      "texto": "Nina Hultsch sitúa En una noche de luna dentro de Rosa y manzana, colección que también aparece en el título. Son 40 páginas infantiles que la editorial incluye en aventuras e infantil, publicadas por Lóguez Ediciones.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
+        "numero_paginas",
         "sinopsis_editorial",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 40 páginas durante las sucesivas lecturas y la manipulación infantil. Es una encuadernación adecuada tanto para conservar el ejemplar en la biblioteca familiar como para utilizarlo en sesiones de lectura compartida.",
+      "texto": "40 páginas en castellano forman En una noche de luna (Rosa y manzana) en tapa dura de Lóguez Ediciones. No hay tapa blanda, Kindle ni audiolibro para Nina Hultsch en este álbum infantil.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "titulo",
+        "edicion",
+        "editorial",
+        "formatos_disponibles",
+        "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La reina de los colores (Rosa y manzana) comparte colección con En una noche de luna (Rosa y manzana). Jutta Bauer firma La reina de los colores y Nina Hultsch sitúa su historia en una noche de luna, en 40 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788489804609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d762c01b403e1f08",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

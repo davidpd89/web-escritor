@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emma Orczy sitúa a Lady Molly en Scotland Yard en un libro de relatos de 336 páginas para lector adulto. Quien busque una única investigación larga o una historia ambientada en el presente encontrará aquí casos breves y un marco clásico.",
+      "texto": "Lady Molly de Scotland Yard (Grandes Clásicos), de Emma Orczy, presenta una ficción de misterio vinculada a Scotland Yard. Su clasificación incluye relatos y clásicos, por lo que combina el interés por las investigaciones con una estructura narrativa asociada al relato. Lady Molly es la figura que da nombre a la obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "336 páginas en tapa blanda dan un volumen cómodo para leer en transporte y guardar en estantería sin peso extra. Para regalar a quien colecciona clásicos, la cubierta flexible resulta menos vistosa que una encuadernación rígida.",
+      "texto": "Las 336 páginas de Lady Molly de Scotland Yard (Grandes Clásicos) se presentan en tapa blanda. Editorial Funambulista publica esta edición en castellano de la obra de Emma Orczy. El ejemplar lleva el ISBN 9791399161311.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El candor del padre Brown (El libro de bolsillo - Literatura) comparte con Lady Molly de Scotland Yard (Grandes Clásicos) el protagonismo de personajes asociados al misterio clásico. La diferencia está en sus figuras centrales: Emma Orczy presenta a Lady Molly vinculada a Scotland Yard, mientras que G. K. Chesterton sitúa al padre Brown en el centro de su obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4774254a7cd22a42",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

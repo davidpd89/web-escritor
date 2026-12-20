@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Benedicto XVI es el autor de las homilías privadas reunidas en este estuche de dos libros, Vol.. I y II. El Señor nos lleva de la mano acompaña a Dios es la verdadera realidad. Ediciones Encuentro lo presenta como legado de su intimidad espiritual, en Promociones especiales.",
+      "texto": "Homilías privadas de Benedicto XVI, reunidas en dos volúmenes dentro de un estuche, marcan esta lectura. Quien prefiere textos breves de oración y teología frente a un tratado continuo encuentra aquí El Señor nos lleva de la mano junto a otro tomo.",
       "evidencias": [
         "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las homilías privadas articulan el contenido, con fe y sabiduría teológica como ejes señalados por Ediciones Encuentro. El enfoque es íntimo y espiritual, procedente de textos no pensados como obra pública unitaria.",
+      "evidencias": [
         "sinopsis_editorial",
-        "titulo",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "724 páginas en tapa blanda suma el pack de Ediciones Encuentro. Dios de la verdadera realidad ( pack 2 libros).: Vol.. I y II: 22 (Promociones especiales) no consta en otro formato.",
+      "texto": "724 páginas suma este pack de 2 libros en tapa blanda de Ediciones Encuentro. No consta Kindle ni audiolibro entre los formatos disponibles para esta referencia.",
       "evidencias": [
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "titulo",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alquimia espiritual, de Nicomedes Zuloaga, comparte el terreno espiritual, pero no reúne homilías privadas de Benedicto XVI. Apariencia y vacuidad: 09 (Biblioteca de Sabiduría y Compasión), de Dalai Lama y Thubten Chodron, plantea otra tradición frente a El Señor nos lleva de la mano.",
+      "texto": "Alquimia espiritual, de Nicomedes Zuloaga, comparte vecindad de lectura espiritual con este estuche. La diferencia está en la autoría y la forma: Benedicto XVI aporta homilías privadas repartidas en dos volúmenes, no una obra única de Nicomedes Zuloaga.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9780557510078",
-        "isbn-9788495094995"
+        "isbn-9780557510078"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: repite otro bloque",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "c38bfbf55a39148c",
   "origen": "meta-web"

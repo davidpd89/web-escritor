@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción que aceptan una novela de 376 páginas de Héctor Díez Gutiérrez. Quien prefiera narrativa realista o libros cortos para público infantil no encontrará aquí ese planteamiento.",
+      "texto": "La máquina frente al sueño estructura el título Elysia. La máquina y el sueño, de Héctor Díez Gutiérrez. Sus 376 páginas de ciencia ficción se dirigen a quien busca ese contraste entre máquina y sueño alrededor de Elysia, en una novela extensa. Terra Ignota Ediciones la publica en castellano.",
       "evidencias": [
+        "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, práctica para transportar una novela de 376 páginas y leer en trayectos. La cubierta flexible pide más cuidado si se quiere guardar o prestar varias veces.",
+      "texto": "Terra Ignota Ediciones publica las 376 páginas en tapa blanda y en castellano. Elysia. La máquina y el sueño no aparece en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crónicas de Gaia, de Robert García, anuncia crónicas vinculadas a Gaia ya desde el título. Elysia. La máquina y el sueño, de Héctor Díez Gutiérrez, cambia ese marco por Elysia y por la oposición entre máquina y sueño en 376 páginas de ciencia ficción. La diferencia útil está en el eje elegido: Gaia frente a máquina y sueño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388292170"
       ]
     }
   ],

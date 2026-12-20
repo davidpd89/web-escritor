@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aegyptos. Mitos y verdades del antiguo Egipto encaja con lectores interesados en la historia egipcia y en distinguir relatos tradicionales de hechos históricos. Sus 180 páginas y su orientación histórica permiten situarlo como una lectura de divulgación sobre el antiguo Egipto. No responde a la búsqueda de una novela de aventuras ambientada en esa civilización.",
+      "texto": "Aegyptos. Mitos y verdades del antiguo Egipto, de José Luis Negro, plantea separar mitos y verdades sobre el antiguo Egipto en 180 páginas. Ese enfoque lo diferencia de una guía de una ciudad egipcia o de una biografía de un personaje concreto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aegyptos. Mitos y verdades del antiguo Egipto está disponible en tapa blanda, con 180 páginas en castellano. La extensión permite manejarlo como un volumen físico relativamente breve y consultar apartados durante el estudio de la historia egipcia. La edición corresponde a Editorial Dilema.",
+      "texto": "Aegyptos. Mitos y verdades del antiguo Egipto, de José Luis Negro, sale con Editorial Dilema solo en tapa blanda, sin tapa dura, Kindle ni audiolibro. Tiene 180 páginas en castellano, fecha del 2 de diciembre de 2026 e ISBN 9788498277623.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amarna. Guía de la antigua ciudad de Akhetatón se acota a una ciudad, Akhetatón, mientras Aegyptos. Mitos y verdades del antiguo Egipto abarca mitos y verdades del antiguo Egipto. Comparten escenario egipcio, con alcance distinto.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498277609"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1a9875290276c753",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

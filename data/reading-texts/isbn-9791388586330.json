@@ -1,40 +1,46 @@
 {
   "id": "isbn-9791388586330",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su temática encaja con profesionales del sector agrícola y estudiantes interesados en la aplicación de tecnologías conectadas al seguimiento de la actividad agraria. Responde a una necesidad de formación técnica diferente de la que tienen los aficionados a la jardinería doméstica.",
+      "texto": "IOT aplicado a monitorizar agricultura da nombre al AGAU45 de Elsa Rubio Duce. Interesa a quien sigue datos del campo mediante esa tecnología conectada, en un manual de 160 páginas de Ediciones Playa Blanca. Salió el 2026-10-15 y el título une monitorización agrícola e IOT.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El manual se presenta en tapa blanda y tiene 160 páginas. El formato físico permite distribuir el estudio en varias sesiones, marcar términos técnicos y mantener el ejemplar a mano durante actividades de formación.",
+      "texto": "160 páginas en tapa blanda edita Ediciones Playa Blanca para Monitorización agrícola e IOT-AGAU45, en castellano. Elsa Rubio Duce firma la edición de fecha 2026-10-15. AGAU45 no figura en Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abonado y fertilización en agricultura ecológica-AGAU001PO comparte con este manual la autoría de Elsa Rubio Duce y su orientación hacia la formación agrícola. Ambos se distinguen por su especialización: la fertilización de cultivos ecológicos frente al seguimiento tecnológico de la actividad agraria.",
+      "texto": "Supervisión agrícola mediante imágenes y drones-AGAU42 observa también el campo con tecnología y firma Elsa Rubio Duce. AGAU45 nombra monitorización e IOT; AGAU42, supervisión con imágenes y drones. La diferencia práctica está en seguir datos conectados o mirar cultivos desde imágenes.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388586422"
+        "isbn-9791388586156"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a1f198283681228",
-  "origen": "chatgpt-web"
+  "fuente_hash": "77e9c519cf2a51ca",
+  "origen": "meta-web"
 }

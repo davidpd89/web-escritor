@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ioana Stăncescu firma narrativa contemporánea en 232 páginas, una extensión contenida para una novela actual. Quien busque género fantástico, terror o una saga larga encontrará aquí una propuesta distinta en tono y tamaño.",
+      "texto": "Primero llega el silencio, de Ioana Stăncescu, es una obra de narrativa contemporánea de 232 páginas. Su título sitúa el silencio como elemento inicial y pertenece al catálogo de ficción de Impedimenta.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "232 páginas se transportan bien en tapa blanda para leer fuera de casa sin un volumen pesado. Kindle permite llevar Primero llega el silencio en el móvil y retomar la lectura en cualquier momento.",
+      "texto": "Primero llega el silencio puede leerse en tapa blanda o Kindle. Impedimenta publica la edición impresa de Ioana Stăncescu con 232 páginas en castellano, mientras que Kindle ofrece la alternativa digital de esta obra de narrativa contemporánea.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El silencio detrás del ghosting comparte con Primero llega el silencio la presencia del silencio como concepto central del título. Rosa María Cuellar Gutierrez y Guillermo Cruz González lo relacionan expresamente con el ghosting, mientras que Ioana Stăncescu lo presenta como un elemento que aparece primero, dentro de una obra de narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388349867"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "95fe1abab796ec0f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

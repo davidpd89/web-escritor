@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores juveniles que disfrutan de las aventuras y la ciencia ficción narradas mediante viñetas. El título lo identifica como el n.º 01, por lo que encaja con quienes buscan comenzar una colección antes que adquirir una entrega posterior.",
+      "texto": "Makoto Todo firma Meteoria Núm. 01: 1, identificado por el título como el n.º 01 de su numeración. Devir lo clasifica entre cómic, novela juvenil y relatos, con 192 páginas. Quien empieza una serie por su primer número tiene aquí ese punto de entrada numerado.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 192 páginas de narrativa gráfica en castellano. El soporte impreso permite apreciar la composición de las viñetas y facilita la incorporación del volumen a una colección física.",
+      "texto": "192 páginas en tapa blanda forman Meteoria Núm. 01: 1, de Makoto Todo, en Devir. La presentación en castellano lleva fecha de 2026-10-21 e ISBN 9791370520199. No consta tapa dura ni Kindle. El tomo numerado como 01 solo aparece en esa encuadernación blanda.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias",
-        "idioma"
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kaiju 8 Side B nº 01: 1 (Manga Shonen), de Naoya Matsumoto, también abre numeración con nº 01 y se etiqueta Manga Shonen. Meteoria Núm. 01: 1 es de Makoto Todo, sale en Devir y suma 192 páginas. La comparación útil es entre dos arranques numerados de manga juvenil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387919016"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e2fd41d4bffdd82d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

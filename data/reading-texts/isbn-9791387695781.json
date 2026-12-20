@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores infantiles que disfrutan de las historias de aventuras con componentes de misterio. Su orientación hacia el público infantil lo diferencia de las novelas de suspense concebidas para lectores adultos.",
+      "texto": "La Martuky firma Es mi momento dentro de Lo más viral, con aventuras e infantil como referencias editoriales. Quien sigue a La Martuky tiene aquí un libro de 160 páginas protagonizado por su nombre.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 160 páginas en castellano. La cubierta rígida aporta protección frente al desgaste del uso frecuente, una característica práctica cuando el ejemplar se comparte entre varios lectores infantiles o se conserva para futuras relecturas.",
+      "texto": "Ediciones B publica La Martuky - Es mi momento (Lo más viral), de La Martuky, en tapa dura y en castellano, con 160 páginas. La fecha editorial es el 21 de mayo de 2026 y la clasificación editorial lo sitúa en aventuras e infantil. Tapa dura es el único formato de esta edición de Ediciones B, sin versión en tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado y Bárbara Montes, plantea una herencia como conflicto inicial. La Martuky - Es mi momento (Lo más viral) se apoya en cambio en La Martuky y en Lo más viral, no en una serie numerada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1686c02f26491d28",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pandilla Paloma 3 - El misterio del ladrón de nidos (Mi primer cómic), de Andrew McDonald, Ben Wood, encaja con niños que empiezan con el cómic y les gustan los misterios con animales y humor. Con 224 páginas, no encaja con quien busca un cuento corto para leer en una sola sentada.",
+      "texto": "El misterio del ladrón de nidos pone a la Pandilla Paloma ante un caso infantil de Andrew McDonald y Ben Wood. El título lo identifica como el n.º 3 y lo incluye en Mi primer cómic.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pandilla Paloma 3 - El misterio del ladrón de nidos (Mi primer cómic) solo está en tapa blanda, en la edición de Beascoa. Con 224 páginas en castellano, se lee bien por capítulos y se lleva en la mochila del colegio. La tapa blanda lo hace ligero para la lectura diaria y fácil de prestar.",
+      "texto": "Beascoa ofrece Pandilla Paloma 3 - El misterio del ladrón de nidos (Mi primer cómic) en tapa blanda y en Kindle. Andrew McDonald y Ben Wood ocupan 224 páginas en el ejemplar impreso, publicado el 2022-02-10. El ISBN 9788448859732 corresponde a esa edición en castellano.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "editorial",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pandilla Paloma 1 - El misterio de las migas de pan (Mi primer cómic), de los mismos Andrew McDonald, Ben Wood, es el inicio de la serie, así que conviene empezar por ahí. Pandilla Paloma 2 - El misterio del avestruz fugado (Mi primer cómic), también de Andrew McDonald, Ben Wood, es la entrega anterior a esta tercera.",
+      "texto": "Pandilla Paloma 1 - El misterio de las migas de pan (Mi primer cómic) comparte autores y colección, pero su caso gira sobre las migas de pan y no sobre un ladrón de nidos. InvestiGators 1 - Agentes con muchos dientes (Misterios y risas), de John Patrick Green, también une misterio y animales, con agentes con muchos dientes.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788448873554",
-        "isbn-9788448871796"
+        "isbn-9788410190139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f63f168130573a28",
+  "fuente_hash": "81a71bee090d9264",
   "origen": "meta-web"
 }

@@ -1,33 +1,36 @@
 {
   "id": "isbn-9791388200601",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para lectores de Obra musical eme moragues: Vol. XVI + Claude debussy de Eme Moragues interesados en la entrega dedicada a Claude debussy. Con 64 páginas en tapa blanda, es un volumen corto de arte y diseño centrado en un autor concreto. No es el punto de entrada para quien quiera panorama general de música clásica sin seguir la colección.",
+      "texto": "Vol. XVI + Claude debussy conviene a quien busca a Claude debussy en Obra musical eme moragues por el nombre del título. Eme Moragues numera esta entrega como XVI, en castellano y con fecha 2026-10-01.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, la edición de El Séptimo Cielo en castellano de 64 páginas. El formato ligero facilita la lectura breve y el archivo junto a otros volúmenes de Eme Moragues. No consta en otros formatos, así que la decisión es esa edición.",
+      "texto": "64 páginas alcanza el Vol. XVI en tapa blanda de El Séptimo Cielo, con ISBN 9791388200601 y edición en castellano. Claude debussy se recoge solo en esa tapa blanda dentro de los formatos. La entrega de Eme Moragues tiene fecha editorial 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "isbn13",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección con Obra musical eme moragues: Vol VIII + Franz Schubert de Eme Moragues. Este volumen trata sobre Claude debussy, mientras el otro se centra en Franz Schubert, dentro de la misma serie de arte y diseño.",
+      "texto": "Obra musical eme moragues: Vol. I + ludwig van Beethoven abre la serie con otro compositor en el título. Obra musical eme moragues: Vol VIII + Franz Schubert también nombra a un compositor distinto de Claude debussy.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
@@ -41,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af530810ff4fda1e",
+  "fuente_hash": "405a0c98b1f894e2",
   "origen": "meta-web"
 }

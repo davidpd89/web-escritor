@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca romance en castellano de jennifer Fernández Segador; la editorial lo incluye en romance. No encaja con quien evita las historias centradas en la relación amorosa como eje del libro.",
+      "texto": "El romance de jennifer Fernández Segador, Nubes Rotas, apunta a lectores que prefieran historias sentimentales en castellano. Su extensión de 338 páginas lo sitúa en un tramo medio dentro de la narrativa romántica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, que con sus 338 páginas de la edición de Jennifer Fernandez Segador resiste mejor el uso y el regalo. Al ser tapa dura, ocupa más en la mochila que otras opciones.",
+      "texto": "Tapa dura · Jennifer Fernandez Segador identifica la única edición disponible de Nubes Rotas, con ISBN 9788409937356 y 338 páginas en castellano. Al no figurar tapa blanda, Kindle ni audiolibro en el catálogo, la compra pasa por este volumen físico publicado el 2026-11-15. Quien busque lectura digital o una alternativa de encuadernación más ligera no encontrará otra variante registrada en esta ficha.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "formato_edicion",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde se posan las mariposas, de Tamara Fernández Zamora se aproxima a Nubes Rotas por su adscripción al romance en lengua española. Cada novela mantiene su propia voz autoral y el marco de 338 páginas que presenta jennifer Fernández Segador.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419585615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6853519e8180b84a",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

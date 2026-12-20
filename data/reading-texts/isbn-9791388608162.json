@@ -1,39 +1,41 @@
 {
   "id": "isbn-9791388608162",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con alumnado y profesorado de 2º de Mecatrónica Industrial que necesite trabajar el proyecto intermodular del curso. No encaja con quien busque una introducción general a la mecatrónica, porque el libro se centra en ese proyecto concreto de segundo curso.",
+      "texto": "2º de Mecatrónica Industrial marca el nivel de Proyecto Intermodular, de María Desamparados Hernáiz Pérez. Quien cursa ese módulo intermodular tiene el destinatario nombrado en el título.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 176 páginas que permiten seguir el proyecto con el libro abierto junto al trabajo práctico. Ese formato resulta manejable para consultar durante el desarrollo del proyecto en el aula o en el taller.",
+      "texto": "176 páginas en tapa blanda reúne Proyecto Intermodular en 2º de Mecatrónica Industrial. Palmito Books publica a María Desamparados Hernáiz Pérez en castellano. La fecha editorial es 2026-11-06, distinta de otros manuales suyos del lote.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casos prácticos resueltos mediante GRAFCET: Lógica y Seguridad en la Automatización Industrial, de la misma autora, también aborda la automatización industrial, pero lo hace mediante casos resueltos de GRAFCET. Proyecto Intermodular en 2º de Mecatrónica Industrial se diferencia porque organiza el trabajo en torno a un proyecto intermodular de segundo curso.",
+      "texto": "Gestión y mantenimiento de instalaciones electromecánicas. Operaciones, diagnosis y planes preventivos. aborda mantenimiento electromecánico concreto. Proyecto Intermodular en 2º de Mecatrónica Industrial se organiza como proyecto de curso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388608025"
+        "isbn-9791388608049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7bbc39778242245",
+  "fuente_hash": "16ba089ff8212f69",
   "origen": "meta-web"
 }

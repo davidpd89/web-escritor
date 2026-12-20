@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Matteo. Edición integral: 1 encaja con quien sigue a Jean-Pierre Gibrat y busca cómic y novela gráfica de corte Novela histórica. Con 448 páginas en tapa dura, requiere sentarse con tiempo para la imagen y el texto. Quien busque una novela breve en prosa o una historia actual de instituto no lo encontrará aquí.",
+      "texto": "Jean-Pierre Gibrat reúne en Matteo. Edición integral: 1 una obra de cómic y novela gráfica con enfoque de novela histórica. El propio título lo identifica como el n.º 1, pensado para quienes prefieren arrancar desde el primer tomo recopilado. Sus 448 páginas ofrecen un volumen denso editado por Norma Editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, con 448 páginas de Norma Editorial. La edición integral en cartoné sostiene bien las 448 páginas y luce en estantería para regalo. No hay en este catálogo versión en tapa blanda ni en Kindle para lectura en el móvil.",
+      "texto": "Tapa dura define la edición de Matteo. Edición integral: 1 en el catálogo de Norma Editorial. Cuenta con 448 páginas en castellano y figura bajo la referencia Tapa dura · Norma Editorial, fechada el 2026-10-23.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo), de Xavier Dorison, Thimothee Montaigne: 1629...O la horrible historia de los náufragos del yakarta. coincide en el terreno del cómic europeo de ambientación histórica, pero Matteo. Edición integral: 1 se presenta como recopilación de 448 páginas. Respecto a Issak 17, de Shinji Makari, DOUBLE-S: Issak 17, de Shinji Makari, DOUBLE-S., la diferencia parte de su numeración avanzada frente a un primer tomo integral.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788467981971",
+        "isbn-9788467982572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7ae9a9301aea8af8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

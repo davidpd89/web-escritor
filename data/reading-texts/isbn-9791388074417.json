@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan terror en una novela de 336 páginas de Eloy M. Cebrián. Quien prefiera lecturas infantiles, juveniles o de no ficción encontrará aquí un planteamiento distinto, centrado en ese género.",
+      "texto": "Eloy M. Cebrián pone a una guardiana en el centro de La guardiana (Plan b), con un plan alternativo ya anunciado en el título. Sus 336 páginas piden una lectura adulta y sostenida, no un relato breve para público infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Pazuzu en castellano, con 336 páginas. Para una novela de terror de esa extensión, la cubierta flexible facilita llevarla en un bolso o mochila y leerla fuera de casa. A cambio, quien la relea o la preste a menudo deberá cuidar más las esquinas y el lomo que con una encuadernación rígida.",
+      "texto": "Pazuzu edita La guardiana (Plan b) en tapa blanda, con 336 páginas en castellano. Los formatos disponibles se limitan a esa encuadernación, sin alternativa en tapa dura, Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desértica (SIN COLECCION), de Alba Quintas Garciandia, sirve como contraste de título único frente a La guardiana (Plan b), que añade Plan b entre paréntesis. Caos: (Libro 2: La Saga de Orden y Caos), de Javier F. Rodríguez, se diferencia porque su título lo identifica como el n.º 2 de una saga.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409960965",
+        "isbn-9788419472298"
       ]
     }
   ],

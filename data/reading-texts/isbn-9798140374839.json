@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los cambios de forma de vida, la libertad personal y la literatura de viajes. El paso de camarero a hippie anunciado en el título plantea una búsqueda vital distinta de la consulta de una guía turística centrada en destinos e itinerarios.",
+      "texto": "De Camarero a Hippie: Un salto al vacío en busca de la libertad, de Juan Diaz, cruza viajes, ensayo y arte y diseño en 206 páginas. Conecta con quienes leen relatos de ruptura vital y observación cultural en primera o tercera persona. Su publicación independiente en castellano prioriza el testimonio sobre la guía práctica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 206 páginas, una extensión que permite llevar el ejemplar durante una escapada y repartir la lectura en varias sesiones. Kindle permite acceder al libro desde un dispositivo electrónico sin añadir otro volumen al equipaje.",
+      "texto": "Tapa blanda y Kindle conviven como formatos de De Camarero a Hippie: Un salto al vacío en busca de la libertad. La edición impresa de Independently Published suma 206 páginas en castellano, mientras que Kindle traslada el contenido a lectura digital.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Turismo Dark. Edición actualizada (ENIGMAS Y CONSPIRACIONES), de Míriam del Río se empareja con De Camarero a Hippie: Un salto al vacío en busca de la libertad por tratar el desplazamiento fuera de los circuitos convencionales. Respecto a Madrid en el Prado (NO FICCIÓN), de Sonia Taravilla, este libro no acota su mirada a un museo concreto sino a un giro vital.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467082210",
+        "isbn-9791387667580"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a024828cee744975",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

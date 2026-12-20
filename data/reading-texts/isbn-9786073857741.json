@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en Natalia Lafourcade y en libros que combinan biografías y memorias con arte y diseño. Quien busque una novela o un manual técnico de música encontrará otro planteamiento en sus 224 páginas.",
+      "texto": "Natalia Lafourcade firma De todas las flores / Of All the Flowers, con título bilingüe y 224 páginas. Quien sigue su trayectoria y busca un libro firmado por ella, entre biografías y memorias y arte y diseño, tiene aquí esa pieza concreta.",
       "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De todas las flores / Of All the Flowers se edita en tapa blanda, con 224 páginas. La cubierta flexible facilita llevarlo y hojearlo, aunque exige más cuidado si se quiere conservar como objeto de arte y diseño.",
+      "texto": "Penguin Random House Grupo Editorial lo publica solo en tapa blanda, con 224 páginas en castellano. No hay Kindle ni audiolibro entre los formatos de De todas las flores / Of All the Flowers.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El patio / The Playground, de Isaac Hernández, comparte el título bilingüe y el cruce entre arte y memoria personal. Julio Iglesias. La biografía: La Biografía/ the Biography (Best Seller | Ficción), de Óscar García Blesa, se diferencia porque es una biografía sobre Julio Iglesias escrita por otra persona.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073881975",
+        "isbn-9788466376259"
       ]
     }
   ],

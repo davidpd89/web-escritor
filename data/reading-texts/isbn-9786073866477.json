@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 208 páginas, la propuesta de Vania Bachur cruza Desarrollo personal, Humor y el ámbito juvenil. Sirve a quien prefiere un tono irónico sobre la vida adulta y no convence a quien busca guías formales o narrativa de ficción.",
+      "texto": "15 consejos malvados para ser un adulto independiente con gustos bien dementes / 15 Wicked Tips to Be an Independent Adult with Totally Insane Tastes ordena el libro de Vania Bachur en 15 consejos. Es humor y desarrollo personal en 208 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -13,19 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para 15 consejos malvados para ser un adulto independiente con gustos bien dementes / 15 Wicked Tips to Be an Independent Adult with Totally Insane Tastes, Penguin Random House Grupo Editorial publica una edición en castellano de 208 páginas fechada el 21 de abril de 2026. El papel en tapa blanda funciona bien como regalo desenfadado o para marcar pasajes en una mesa de trabajo. No hay edición en Kindle ni versión en audiolibro para quienes leen en pantalla o escuchan.",
+      "texto": "Penguin Random House Grupo Editorial edita el libro de Vania Bachur solo en tapa blanda. Son 208 páginas en castellano, sin otro formato en la lista.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "fecha_publicacion",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hasta el toto: 30 cosas por las que ya no paso, de Sara López (Sarusqui), también enumera en el título, con 30 cosas frente a los 15 consejos de Vania Bachur. Curvy, de Covadonga D'Lom, Flavita Banana, no usa esa enumeración.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387809102",
+        "isbn-9788426402820"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3f22fd8a0ce97114",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

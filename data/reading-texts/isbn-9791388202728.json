@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca poesía en castellano de Alba Vidal y conecta con Todas las diosas que habitan en mí. No encaja con quien evita poemarios breves o busca narrativa larga, porque son 124 páginas en tapa blanda.",
+      "texto": "Todas las diosas que habitan en mí, de Alba Vidal, pertenece a la poesía y utiliza la imagen de varias diosas interiores como referencia central. El título relaciona esas figuras con la identidad personal mediante la expresión habitan en mí. Su clasificación poética sitúa la obra entre las lecturas de creación literaria centradas en esa imagen.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 124 páginas en la edición de Editorial Cuadranta. Ese formato hace que el libro se sostenga abierto para relectura de poemas y funcione bien como regalo.",
+      "texto": "Todas las diosas que habitan en mí tiene 124 páginas en tapa blanda. Editorial Cuadranta publica esta edición de Alba Vidal en castellano, identificada con el ISBN 9791388202728. El volumen reúne la obra poética presentada bajo ese título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "autores",
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desde la grieta, de Sheila Buendía Miranda, comparte con Todas las diosas que habitan en mí su utilización de una imagen simbólica para presentar una experiencia personal. El primero toma una grieta como referencia, mientras que la obra de Alba Vidal recurre a diosas que habitan en el interior de la voz expresada en el título. La diferencia está entre una imagen de fractura y otra de pluralidad interior.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388202872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2d8a3ad0800ea032",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

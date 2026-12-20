@@ -1,35 +1,35 @@
 {
   "id": "isbn-9791370273187",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va dirigido a quien prepara el certificado AGA_A_0479_06 y necesita reconocer los riesgos de productos químicos fitosanitarios por composición y mecanismos de acción. AGA_A_0479_06. Reconocimiento de los riesgos derivados de la utilización de productos químicos fitosanitarios en función de su composición y mecanismos de acción. AGA_C_008_4B, de Luna Cerón Torres, no encaja con quien busque divulgación general o narrativa.",
+      "texto": "Reconocer riesgos por composición y mecanismos de acción es el asunto de Luna Cerón Torres en AGA_A_0479_06. Reconocimiento de los riesgos derivados de la utilización de productos químicos fitosanitarios en función de su composición y mecanismos de acción. AGA_C_008_4B. Forma parte del bloque AGA_C_008_4B.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 90 páginas de IC Editorial sirven para estudio lineal y subrayado en aula. En Kindle, el mismo contenido se consulta rápido en campo o transporte y permite búsquedas de términos.",
+      "texto": "Luna Cerón Torres firma 90 páginas publicadas por IC Editorial el 2026-09-01, dentro de AGA_C_008_4B. Puede elegirse en tapa blanda o en Kindle, en castellano; la tapa dura no figura.",
       "evidencias": [
+        "autores",
         "numero_paginas",
         "editorial",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "titulo",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a AGA_A_0479_02. Almacenamiento y manipulación de los productos químicos fitosanitarios. AGA_C_008_4B, comparte editorial, serie y planteamiento en 90 páginas en tapa blanda, pero aquel trata almacenamiento y manipulación y este trata reconocimiento de riesgos por composición y mecanismos de acción. Los dos pertenecen a Manuales y formación y funcionan como piezas complementarias del mismo certificado.",
+      "texto": "AGA_A_0479_02. Almacenamiento y manipulación de los productos químicos fitosanitarios. AGA_C_008_4B comparte autora, productos químicos fitosanitarios y código AGA_C_008_4B. Aquí el foco pasa del almacenamiento al reconocimiento de riesgos.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791370273538"
@@ -38,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8dbaaf01dc6e629b",
+  "fuente_hash": "4e2578eabd0fd928",
   "origen": "meta-web"
 }

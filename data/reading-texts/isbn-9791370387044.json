@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El futuro de los humanos con la IA (Ágora), de Andrés Pedreño Muñoz, encaja con quien busca ensayo sobre ciencia, política y actualidad en formato breve. No encaja con quien espera ficción o manual técnico, porque la editorial lo sitúa en ensayo.",
+      "texto": "El futuro de los humanos con la IA (Ágora), de Andrés Pedreño Muñoz, se ocupa de la relación entre la inteligencia artificial y el porvenir humano. Su clasificación como ensayo y obra vinculada a la actualidad política sitúa la lectura en el terreno de la reflexión sobre las consecuencias sociales de esta tecnología.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda. Con 148 páginas, es un volumen corto que se lee en pocas sesiones y se subraya con facilidad.",
+      "texto": "El futuro de los humanos con la IA (Ágora) cuenta con una edición de 148 páginas en tapa blanda. Tirant Humanidades publica el volumen de Andrés Pedreño Muñoz en castellano, identificado mediante el ISBN 9791370387044 y perteneciente a la colección Ágora.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sociedad de los pixeles. Descripción crítica de la sociedad tecnológica global (Plural -Colombia-), de Gabriel Andrés Arévalo-Robles, comparte con El futuro de los humanos con la IA (Ágora) el interés por la relación entre tecnología y sociedad. Gabriel Andrés Arévalo-Robles plantea una descripción crítica de la sociedad tecnológica global; Andrés Pedreño Muñoz concentra su reflexión en el futuro humano asociado a la inteligencia artificial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370387624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f9a2de22249a7cac",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela histórica breve centrada en Billy el Niño. Los desesperados: Una historia de Billy el Niño (Andanzas), de Éric Vuillard, tiene 152 páginas y la editorial lo sitúa en aventuras e historia, así que no encaja con quien espera un manual documental extenso.",
+      "texto": "Los desesperados: Una historia de Billy el Niño (Andanzas), de Éric Vuillard, se centra en una narración vinculada a Billy el Niño. La obra combina novela histórica y aventuras dentro de la colección Andanzas. Su planteamiento corresponde a una ficción construida alrededor de una figura histórica identificada en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda y en Kindle. La tapa blanda de Tusquets Editores sirve para subrayar y prestar las 152 páginas; el Kindle permite llevar Los desesperados: Una historia de Billy el Niño (Andanzas) entero en el móvil y leer sin peso.",
+      "texto": "Los desesperados: Una historia de Billy el Niño (Andanzas) ofrece tapa blanda y Kindle. El ejemplar impreso de Tusquets Editores reúne 152 páginas en castellano. Kindle constituye la alternativa digital para esta obra de Éric Vuillard.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El trono vacante (VIII) -: Sajones, vinkingos y normandos: 514 comparte con Los desesperados: Una historia de Billy el Niño (Andanzas) su vinculación con la narrativa histórica y las aventuras. La diferencia está en sus referencias: Bernard Cornwell sitúa su título entre sajones, vinkingos y normandos, mientras que Éric Vuillard centra el suyo en Billy el Niño. También pertenecen a colecciones editoriales diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788435021685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e5c48661aea5b5ec",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

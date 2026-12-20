@@ -1,27 +1,49 @@
 {
   "id": "isbn-9788410920071",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a estudiantes, docentes y profesionales que necesitan aplicar conocimientos de ingeniería química mediante la resolución de problemas. Su contenido matemático y computacional se aparta de las introducciones divulgativas dirigidas a lectores sin formación técnica.",
+      "texto": "Con MATLAB y GNU Octave como herramientas de cálculo, Pablo Barroso Rodríguez reúne ejercicios ya resueltos de difusión, cinética química, reactores y destilación. Su público natural está en aulas y despachos de ingeniería química que trabajan con modelos.",
       "evidencias": [
         "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Cuatro bloques ordenan el recorrido: difusión y transferencia de materia, velocidades de reacción, balances en reactores y destilación, absorción o extracción. Cada problema trabaja formulación, resolución e interpretación de modelos con métodos numéricos y simulación computacional.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 634 páginas de contenido técnico y problemas resueltos. El formato impreso permite mantener los ejercicios a la vista junto al ordenador mientras se reproducen los cálculos y se comprueban los modelos mediante MATLAB.",
+      "texto": "634 páginas en tapa blanda de Bod - Books On Demand reúnen en castellano la recopilación de Pablo Barroso Rodríguez, formada por cuatro obras anteriores sobre difusión, cinética química, reactores y destilación. Los problemas resueltos con MATLAB y GNU Octave quedan así en un único volumen impreso, sin Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Seguridad en la aviación. De la gestión de riesgos al impacto ambiental (Alfaomega), también técnico, este volumen se centra en resolver modelos químicos con MATLAB. Aquel título pone el foco en riesgos e impacto ambiental en aviación, no en reactores ni separación.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426742810"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebb0e5a858be03f7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d2f11ccdc67bdaea",
+  "origen": "meta-web"
 }

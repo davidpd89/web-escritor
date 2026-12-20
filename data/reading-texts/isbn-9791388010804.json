@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una guía breve de Jaime Barrio Alarcón sobre cambio de hábitos, con La biblia de los ExGordos de 56 páginas incluida en desarrollo personal y nutrición y bienestar. No encaja con quien quiere recetario extenso o novela, porque el contenido es práctico y directo.",
+      "texto": "Jaime Barrio Alarcón titula su libro La biblia de los ExGordos y la editorial lo sitúa en autoayuda y psicología. Es una lectura breve sobre ese cambio personal que anuncia el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La biblia de los ExGordos circula en Tapa blanda, con 56 páginas que se consultan rápido. Ese formato de Universo de Letras cabe en cualquier bolso y permite subrayar sin preocuparse por el lomo.",
+      "texto": "56 páginas en tapa blanda de Universo de Letras forman una edición muy corta en castellano. No hay alternativa en Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comer puede ser maravilloso: Cómo entender y reparar tu relación con la comida (Salud natural), de Pixie Turner, aborda la relación con la comida desde su subtítulo. La biblia de los ExGordos, de Jaime Barrio Alarcón, pone el acento en la identidad de exgordo que declara su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411192286"
       ]
     }
   ],

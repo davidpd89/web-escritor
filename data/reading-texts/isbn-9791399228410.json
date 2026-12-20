@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Monte Grande: 37 encaja con lectores de poesía y de narrativa breve que buscan un volumen de 68 páginas para leer de una sentada o por tramos. Conviene menos a quien espera una novela con arco argumental largo, un ensayo doctrinal o una guía práctica paso a paso. Es una opción manejable si apetece un acercamiento directo a la obra de Natalí Aranda.",
+      "texto": "Monte Grande: 37, de Natalí Aranda, es un libro de Poesía publicado por Editorial Ultramarina C&d. El título lo identifica como el n.º 37, de modo que quien coleccione esa numeración o busque a Natalí Aranda dentro de ella tiene ahí la referencia exacta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Monte Grande: 37 acompaña bien la lectura pausada o la relectura salteada de sus 68 páginas, tanto en casa como en desplazamientos cortos. Publicado por Editorial Ultramarina C&d en castellano, resulta práctico como regalo sencillo y de envío fácil. Sin edición en tapa dura, Kindle ni audiolibro, obliga a decidirse por el papel si se quiere leer en esta ficha.",
+      "texto": "Editorial Ultramarina C&d edita Monte Grande: 37 en tapa blanda, con 68 páginas en castellano. Natalí Aranda firma ese poemario breve sin edición Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "idioma",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cancionero: 28, de Patricio Contreras Navarrete, y Bazar de estados fallidos: 13 (México Ultramarino), de Karim Hauser, también llevan un número tras el título. Monte Grande: 37, de Natalí Aranda, se distingue por su número, 37, y por no añadir en el título una colección entre paréntesis como México Ultramarino.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399056761",
+        "isbn-9788412861679"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7f8fc5699c7fa233",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

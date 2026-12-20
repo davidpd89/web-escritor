@@ -1,32 +1,30 @@
 {
   "id": "isbn-9788419779113",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el estudio de la Biblia y la tradición cristiana. Sus 2240 páginas responden mejor a una lectura continuada o de consulta que a la búsqueda de una introducción breve a la religión.",
+      "texto": "Matthew Henry y el estudio bíblico marcan el uso de esta Biblia de José María de Rus Martínez. Su interior a dos colores y Comfort Print apuntan a una lectura de consulta continuada, no a una edición breve de bolsillo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Clie figura en tapa blanda, aunque el título anuncia tapa dura. Sus 2240 páginas hacen que resulte más práctica para la consulta en casa que para llevarla habitualmente durante los desplazamientos.",
+      "texto": "Clie reúne 2240 páginas en tapa blanda para esta edición. El título menciona tapa dura, pero los formatos disponibles solo recoge tapa blanda, con interior a dos colores y Comfort Print.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y propósito de estudio bíblico con Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores (con Índice) Comfort Print. La diferencia anunciada en los títulos está en el tipo de cubierta y la incorporación expresa de un índice en la edición Leathersoft, un elemento útil para localizar pasajes durante la consulta.",
+      "texto": "Frente a Biblia de estudio Matthew Henry Legado cristiano, Leathersoft, Interior a dos colores (con Índice) Comfort Print, esta versión cambia la cubierta Leathersoft por la presentación indicada en su título. Ambas comparten Matthew Henry, interior a dos colores y Comfort Print; la afín añade índice en su denominación.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47fa88ffa0b976cc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c4c44ad56a0209ae",
+  "origen": "meta-web"
 }

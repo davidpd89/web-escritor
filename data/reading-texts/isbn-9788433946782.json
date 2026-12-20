@@ -4,24 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poemas en libros breves y quiere detenerse en textos cortos de Natalia Litvinova, en solo 88 páginas en castellano. Se puede leer de una sentada o volver a poemas sueltos en ratos cortos. No encaja con quien busque personajes, trama continua o una historia que avance capítulo a capítulo.",
+      "texto": "Amarilis es un libro de poesía de Natalia Litvinova, publicado por La Bella Varsovia. Con 88 páginas, presenta una extensión breve dentro del género poético y está editado en castellano.",
       "evidencias": [
+        "titulo",
         "autores",
+        "categorias",
+        "editorial",
         "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se guarda y se regala como ejemplar físico de 88 páginas. En Kindle se lleva en el móvil para leer poemas sueltos en ratos cortos.",
+      "texto": "Amarilis cuenta con una edición en tapa blanda de 88 páginas publicada por La Bella Varsovia y también figura en formato Kindle. La edición impresa tiene el ISBN 9788433946782 y fecha de publicación 2025-06-04.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amarilla, de Marta Sanz, y Amarilis, de Natalia Litvinova, aparecen vinculados a la poesía en este catálogo. La diferencia identificable está en sus autorías y títulos: Amarilis es el volumen de 88 páginas publicado por La Bella Varsovia, mientras que Amarilla corresponde a Marta Sanz.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433947727"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "35dc47f5eb3e6b4a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

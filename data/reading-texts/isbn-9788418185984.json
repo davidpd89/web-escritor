@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El viaje inesperado y el aprendizaje de unas reglas poco convencionales son los ejes de Siempre ocurre algo maravilloso: Un viaje inesperado y el aprendizaje de las no reglas básicas. Por su planteamiento narrativo y sus 424 páginas, encaja con lectores adultos interesados en historias de cambio personal; se aleja de quienes buscan una guía práctica de instrucciones.",
+      "texto": "Gianluca Gotto plantea un viaje inesperado y el aprendizaje de las no reglas básicas. Siempre ocurre algo maravilloso: Un viaje inesperado y el aprendizaje de las no reglas básicas se desarrolla en 424 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 424 páginas de Siempre ocurre algo maravilloso: Un viaje inesperado y el aprendizaje de las no reglas básicas pueden leerse en tapa blanda o Kindle, mientras que el audiolibro permite escucharlo. La edición física de Embolsillo ofrece un volumen en castellano; Kindle evita transportar el libro y el audiolibro permite seguirlo sin leer en pantalla.",
+      "texto": "Embolsillo lo tiene en tapa blanda, Kindle y audiolibro. Quien elija papel tendrá un volumen de 424 páginas de Gianluca Gotto.",
+      "evidencias": [
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El viaje de los niños sin nombre (Narrativa), de Yolanda Izard, comparte el viaje como motor narrativo. Gianluca Gotto lo vincula al aprendizaje de las no reglas básicas, un eje distinto del título afín.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387753993"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "766b50861e761f01",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

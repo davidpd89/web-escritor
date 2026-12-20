@@ -1,28 +1,48 @@
 {
   "id": "isbn-9791399162059",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a quien sigue el trabajo de Lucila Bodelón y busca piezas breves vinculadas a arte y diseño. Quien espere una novela de trama extensa o un manual paso a paso quedará fuera de su terreno.",
+      "texto": "Diario de obra, de Lucila Bodelón, se sitúa entre el arte y la escritura ensayística. El título adopta la referencia a un diario vinculado a una obra, lo que lo distingue de publicaciones artísticas identificadas por una técnica o disciplina concreta. Su clasificación incluye arte y diseño, además de ensayo.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editado en tapa blanda por Non Finito Ediciones, Diario de obra concentra 60 páginas fáciles de consultar de una sentada. Su encuadernación flexible encaja bien en carpetas de estudio, sin alternativa en Kindle ni audiolibro.",
+      "texto": "El volumen Diario de obra contiene 60 páginas encuadernadas en tapa blanda. Non Finito Ediciones publica esta obra de Lucila Bodelón en castellano, con fecha editorial de 2026-09-30. La edición está identificada con el ISBN 9791399162059.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vacío y Espesura comparte con Diario de obra la autoría de Lucila Bodelón y su pertenencia al ámbito artístico. Vacío y Espesura presenta una oposición entre conceptos relacionados con el espacio, mientras que Diario de obra utiliza la estructura nominal de un registro de trabajo. Ambos títulos están publicados por Non Finito Ediciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399162042"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f90cade9a1687124",
-  "origen": "gemini-web"
+  "fuente_hash": "86a09a73a7f6b04f",
+  "origen": "copilot-web"
 }

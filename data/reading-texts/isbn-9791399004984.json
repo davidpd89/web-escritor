@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en viajes, historia y psicología que aceptan un volumen extenso de 597 páginas sobre 80 manicomios. No encaja con quien busque una guía turística al uso o una lectura breve.",
+      "texto": "Blas Curado recorre 80 manicomios en La Vuelta al Mundo en 80 Manicomios. Quien se interesa por viajes, psicología e historia de esas instituciones tiene aquí ese itinerario.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Vuelta al Mundo en 80 Manicomios, de Blas Curado, se ofrece en tapa blanda con 597 páginas, un tomo grueso para leer apoyado y por partes. La cubierta flexible ayuda a abrir un volumen de esa extensión, aunque su peso lo hace poco práctico para llevarlo a diario. Encaja mejor como libro de casa, de consulta y lectura por sesiones que como lectura de transporte.",
+      "texto": "597 páginas en tapa blanda de Basconfer forman un volumen extenso. No consta Kindle ni audiolibro para La Vuelta al Mundo en 80 Manicomios.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al lago: Un viaje balcánico de guerra y paz: 6 (Ensayo), de Kapka Kassabova, también es viaje narrado. La Vuelta al Mundo en 80 Manicomios amplía el recorrido a 80 manicomios frente al lago balcánico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418994692"
       ]
     }
   ],

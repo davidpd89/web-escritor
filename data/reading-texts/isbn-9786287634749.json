@@ -4,35 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan recetas sencillas para preparar en casa. Su orientación práctica responde a intereses culinarios, más que a los de quienes buscan información sobre nutrición o alimentación desde una perspectiva científica.",
+      "texto": "Paola Rey reúne 40 recetas en Cocina con Paola. Quien quiere cocinar siguiendo a Paola Rey tiene aquí ese recetario de 160 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El recetario de Paola Rey reúne 40 preparaciones de cocina orientadas a la facilidad de elaboración. Sus 160 páginas ofrecen una proporción media de cuatro páginas por receta, contando el conjunto del volumen. La edición está escrita en castellano y puede utilizarse como libro de consulta para ampliar el repertorio de platos caseros sin buscar preparaciones especialmente complejas.",
+      "texto": "Cuarenta recetas componen el contenido anunciado en el subtítulo, también en inglés como Cook with Paola. El libro se organiza como recetario de Paola Rey.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 160 páginas del recetario en un soporte físico. Permite consultar las preparaciones mientras se cocina y señalar las recetas que se desean repetir.",
+      "texto": "La única opción registrada suma 160 páginas. Su encuadernación es blanda y corresponde a la edición del 22 de julio de 2025.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esto es ciencia y cocina / This Is Science and Cooking une ciencia y cocina, mientras Cocina con Paola se presenta como 40 recetas de Paola Rey. Uno explica desde la ciencia y el otro se ordena como recetario personal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073865975"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e0db026fce8fb0c3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

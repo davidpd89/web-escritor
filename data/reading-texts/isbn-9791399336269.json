@@ -1,32 +1,33 @@
 {
   "id": "isbn-9791399336269",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de hostelería y profesionales interesados en la gestión de existencias de un bar. Su enfoque formativo responde a necesidades de aprovisionamiento y conservación de productos, distintas de las de quien busca recetas o técnicas culinarias domésticas.",
+      "texto": "Alimentos y bebidas en el bar se abordan desde aprovisionar y almacenar, el contenido exacto de UF0060. Manuel Liberal García firma 95 páginas sin el rótulo de guía del docente en el título.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 95 páginas dedicadas al aprovisionamiento y almacenamiento de productos en el bar. Su extensión facilita llevar el manual a las clases y reservar el ejemplar impreso para anotaciones sobre la materia durante la formación.",
+      "texto": "95 páginas en tapa blanda publica Liberial para UF0060, con Kindle también disponible. Esa doble vía distingue este título de otras guías del mismo autor que solo constan en papel.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y materia con Guía del docente UF0060. Aprovisionamiento y almacenaje de alimentos y bebidas en el bar. La diferencia reside en el destinatario: el manual aborda la materia formativa, mientras que la guía está orientada al profesorado encargado de impartirla.",
+      "texto": "Guía del docente UF0060. Aprovisionamiento y almacenaje de alimentos y bebidas en el bar, de Manuel Liberal García, añade el destino docente al mismo código y tema. Este título se presenta solo como UF0060, sin esa indicación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b2a3a8cc25eebc4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "790ea735ff4b21b2",
+  "origen": "meta-web"
 }

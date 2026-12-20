@@ -1,42 +1,47 @@
 {
   "id": "isbn-9791387911676",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro de viajes en castellano de Josefina Martos Peregrín, Estampas japonesas: 37 (Arrayanes), con 189 páginas. El título lo identifica como el n.º 37 de Arrayanes, útil para ubicarlo en esa serie. No encaja con quien busca una novela o una guía infantil.",
+      "texto": "Estampas japonesas: 37 (Arrayanes) encaja con quienes siguen colecciones breves de viajes y estampas. Josefina Martos Peregrín firma esta entrega de 189 páginas editada por Editorial Nazarí el 2026-11-18. El título lo identifica como el n.º 37 dentro de Arrayanes.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en edición de Editorial Nazarí de 189 páginas. En papel se lee en casa o de viaje sin batería y se puede prestar. No consta en Kindle, así que no sirve para llevarlo solo en el móvil.",
+      "texto": "Editorial Nazarí S.l. edita Estampas japonesas: 37 (Arrayanes) únicamente en tapa blanda, con 189 páginas en castellano. La publicación data del 2026-11-18 y no incorpora alternativas en Kindle ni en audiolibro. Todo el conjunto de estampas queda reunido en ese volumen impreso.",
       "evidencias": [
+        "edicion",
+        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Ejemplares vivos a la luz de la luna, de Josefina Martos Peregrín, por compartir autora. Se diferencia porque este lleva estampas japonesas en el título y se incluye en viajes.",
+      "texto": "En comparación con Ejemplares vivos a la luz de la luna, de Josefina Martos Peregrín, esta obra se distingue por su numeración dentro de Arrayanes frente a ese otro título de la misma autora. Respecto a 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA), de Arantxa Neyra, cambia el formato de guía localizada por una serie de estampas. Ambas propuestas comparten su presencia en el catálogo de viajes.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "titulo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788412408065"
+        "isbn-9788412408065",
+        "isbn-9791388015946"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08ed8fa6fd3b9efd",
-  "origen": "meta-web"
+  "fuente_hash": "99a9af5d6c31cb6b",
+  "origen": "gemini-web"
 }

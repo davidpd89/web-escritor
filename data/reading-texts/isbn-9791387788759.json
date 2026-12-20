@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "encaja con quien busca una novela de Charlotte Brontë centrada en Jane Eyre, en 416 páginas. no encaja con quien espera una historia breve o una autora actual, porque la firma es Charlotte Brontë y la extensión exige varias sesiones.",
+      "texto": "Jane Eyre da nombre a la protagonista en Jane Eyre (VINTAGE), de Charlotte Brontë. Newton Compton Editores publica esta versión en 416 páginas para quien busca esa novela con la indicación VINTAGE.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "consta en tapa dura, con 416 páginas de Jane Eyre, de Charlotte Brontë. es una edición para conservar, prestar o regalar con la cubierta protegida, y su grosor aún permite leerla sin el peso de las ediciones más extensas. para llevarla a diario en un bolso pequeño resulta menos práctica que una tapa blanda.",
+      "texto": "Newton Compton Editores publica Jane Eyre (VINTAGE), de Charlotte Brontë, en tapa dura de 416 páginas con fecha del 2026-07-06. Es el único formato disponible y el texto está en castellano.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La señora Dalloway (VINTAGE), de Virginia Woolf, comparte la indicación VINTAGE y titula con otra protagonista nombrada. El profesor (Clásicos románticos), de Charlotte Brontë, mantiene la autora, pero cambia el nombre propio por una profesión.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370310493",
+        "isbn-9791387788810"
       ]
     }
   ],

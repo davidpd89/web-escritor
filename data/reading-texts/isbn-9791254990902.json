@@ -1,41 +1,40 @@
 {
   "id": "isbn-9791254990902",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes quieren aprender a utilizar Gemini, NotebookLM y Deep Research para estudiar, buscar información o crear contenidos. Su orientación hacia el manejo de herramientas concretas encaja menos con quienes buscan una explicación teórica sobre la inteligencia artificial.",
+      "texto": "Gemini, NotebookLM y Deep Research articulan el recorrido de Bonaventura Di Bello para estudio, búsquedas y contenidos. También abarca imágenes, videos, aplicaciones y herramientas de productividad dentro del entorno de Google.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite consultar sus 240 páginas mientras se trabaja con las aplicaciones en el ordenador. El soporte impreso también permite marcar instrucciones y localizar posteriormente los apartados dedicados a cada herramienta.",
+      "texto": "Con 240 páginas en castellano, Hoepli Ediciones presenta IA de Google & Gemini para Dummies en tapa blanda. No figura otra encuadernación ni edición digital entre las opciones recogidas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y orientación formativa con ChatGPT para Dummies, aunque este volumen se centra en las herramientas de inteligencia artificial de Google. Escribir prompts eficaces para Dummies: Técnicas de prompting adaptadas a cualquier IA - Generar prompts eficaces utilizando los metaprompts, también de Bonaventura Di Bello, aborda la formulación de instrucciones aplicables a distintas plataformas.",
+      "texto": "ChatGPT para Dummies comparte autor, Bonaventura Di Bello, pero cambia el ecosistema tratado. Aquí el centro son Gemini, NotebookLM y Deep Research, mientras que aquel título se limita por nombre a ChatGPT.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791254990124",
-        "isbn-9791254990926"
+        "isbn-9791254990124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e455cb5b699be75",
-  "origen": "chatgpt-web"
+  "fuente_hash": "724170eccf5a9a69",
+  "origen": "meta-web"
 }

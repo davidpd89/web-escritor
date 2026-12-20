@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788412991338",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en psicología y manuales y formación que sigan a Francesc Sainz Bermejo y su Estructuras basales y multiplicidad del self en la salud y la psicopatología: 13 (Pensamiento Relacional). No encaja con quien busque autoayuda breve o ficción clínica, porque propone un marco teórico sobre estructuras basales y multiplicidad del self.",
+      "texto": "Las estructuras basales y la multiplicidad del self son los conceptos centrales de Estructuras basales y multiplicidad del self en la salud y la psicopatología: 13 (Pensamiento Relacional). Francesc Sainz Bermejo sitúa estas cuestiones en el ámbito de la salud psicológica y la psicopatología, con una orientación temática especializada.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible únicamente en Tapa blanda, con 356 páginas en la edición de Agora Relacional, S.l. Ese desarrollo extenso pide una lectura con notas y marca páginas, más cómoda en papel.",
+      "texto": "Las 356 páginas de Estructuras basales y multiplicidad del self en la salud y la psicopatología: 13 (Pensamiento Relacional) se presentan en tapa blanda. Agora Relacional, S.l. publica el volumen en castellano, con fecha editorial del 28 de septiembre de 2026 y el ISBN 9788412991338.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conversaciones con Giovanni Liotti sobre trauma y disociación: Volumen 1 comparte con Estructuras basales y multiplicidad del self en la salud y la psicopatología: 13 (Pensamiento Relacional) el interés por cuestiones relacionadas con la organización y las alteraciones de la experiencia psicológica. El primero aborda el trauma y la disociación mediante conversaciones; Francesc Sainz Bermejo centra su obra en las estructuras basales y la multiplicidad del self.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399267235"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "947f0db2f1fe9975",
-  "origen": "meta-web"
+  "fuente_hash": "4421cf2a34a4b9bb",
+  "origen": "copilot-web"
 }

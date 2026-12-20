@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791388389030",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca ocio de investigación criminal en formato archivo, con un caso cerrado en 208 páginas. Encaja con lectores de tiempo libre que prefieren resolver pistas a leer una novela larga, y no con quien espera una biografía o una historia de ficción al uso.",
+      "texto": "Archivo Criminal es la colección de El asesino está entre nosotros, de Nate Blackwell. La propuesta gira en torno a localizar al asesino entre nosotros, como anuncia el propio título.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, y sus 208 páginas lo hacen manejable para abrir, desplegar pruebas y anotar. Ese formato de Editorial Alma se transporta y se guarda como un juego de mesa ligero.",
+      "texto": "El asesino está entre nosotros (Archivo Criminal), de Nate Blackwell, tiene 208 páginas en tapa blanda en Editorial Alma, en castellano. Es el único formato registrado para este título de Archivo Criminal. No consta Kindle, tapa dura ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El asesino NO es Moriarty (Archivo Criminal) comparte la colección Archivo Criminal y formula la búsqueda en negativo. El asesino no es Alice: El librojuego con más de 46.600 sospechosos (Voces de hoy) cambia de colección y cuantifica los sospechosos en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388389023",
+        "isbn-9791388279201"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4177e18f0ba9d2c7",
+  "fuente_hash": "e444f4c6b5441f2a",
   "origen": "meta-web"
 }

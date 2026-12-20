@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Novela histórica y Misterio y thriller que siguen a Adrián Fonseca y quieren Alarcón y el caso protestante en 240 páginas. No encaja con quien busque un ensayo académico o un álbum infantil.",
+      "texto": "La investigación de un caso identificado como protestante constituye el punto de partida de Alarcón y el caso protestante, de Adrián Fonseca. La obra combina misterio y referencias históricas, dentro de una propuesta que la editorial vincula con la novela juvenil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Alarcón y el caso protestante de Adrián Fonseca presenta 240 páginas en edición de Platero CoolBooks ligera para leer fuera de casa. Al ser el único formato disponible, es el que se presta, se guarda en mochila y se regala sin ocupar mucho.",
+      "texto": "Alarcón y el caso protestante tiene 240 páginas y se publica en tapa blanda. Platero CoolBooks edita esta novela de Adrián Fonseca en castellano, con fecha del 17 de septiembre de 2026 e ISBN 9791388290671.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las aventuras de Enola Holmes 5 - El caso del pictograma (Ficción juvenil), de Nancy Springer, comparte con Alarcón y el caso protestante el planteamiento de un caso como eje de una narración juvenil de misterio. El primero identifica expresamente un pictograma como objeto del caso, mientras que Adrián Fonseca introduce una referencia protestante y sitúa su obra también en el ámbito de la novela histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427260566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aef55f733721b917",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

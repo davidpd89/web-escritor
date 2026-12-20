@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos breves de ambientación urbana y fantasía y quiere ¿Dónde estabas? Cuentos citadinos y otros relatos de Nahuí Ollín. No encaja con quien quiere una novela larga de un solo arco, porque el libro reúne cuentos y consta de 172 páginas.",
+      "texto": "Los cuentos citadinos de Nahuí Ollín en ¿Dónde estabas? Cuentos citadinos y otros relatos encajan con lectores de narrativa breve que buscan piezas de fantasía ligadas a entornos urbanos. Publicado por Editorial Salto Al Reverso en noviembre de 2026, el volumen reúne 172 páginas de ficción en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en Tapa blanda de Editorial Salto Al Reverso reúne las 172 páginas de ¿Dónde estabas? Cuentos citadinos y otros relatos de Nahuí Ollín en castellano. Al ser tapa blanda pesa poco para llevar en mochila y el formato de relato breve invita a leer un cuento suelto entre trayectos. Al haber solo Tapa blanda, es también la opción para subrayar y para regalo en papel.",
+      "texto": "Con encuadernación en rústica, ¿Dónde estabas? Cuentos citadinos y otros relatos se presenta en una única edición impresa de 172 páginas bajo el sello Editorial Salto Al Reverso. La ficha registra su lanzamiento en noviembre de 2026.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cuentos desde el Reino Peligroso (NE en rústica) (Biblioteca J. R. R. Tolkien), ¿Dónde estabas? Cuentos citadinos y otros relatos traslada el componente fantástico al terreno urbano con relatos breves de Nahuí Ollín. En comparación con El árbol de los cuervos: Los cuentos del fénix II.: 2, este título se centra en piezas cortas sin el anclaje explícito de serie numerada de Andrea Manfredini Font.",
+      "evidencias": [
         "titulo",
         "autores",
-        "idioma",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445019467",
+        "isbn-9791399315707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "acaeaed50dfd0e49",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

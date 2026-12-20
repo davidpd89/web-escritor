@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Poesía que buscan La última batalla de mazinger z: 2 (Premio internacional de poesía «Motril, Puerto de la Alhambra») de Marta Giménez Martínez. Es un libro breve de 64 páginas en tapa blanda. No encaja con quien busque narrativa extensa o manual práctico.",
+      "texto": "Mazinger z entra en el título poético de Marta Giménez Martínez, vinculado al Premio internacional de poesía «Motril, Puerto de la Alhambra». Son 64 páginas de poesía en Puerta Granada.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
         "numero_paginas",
-        "formato_edicion",
+        "categorias",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está recogido en Tapa blanda en los formatos disponibles. Con 64 páginas, es un volumen ligero que se lee en una sentada y se guarda en cualquier estante. La tapa blanda facilita llevarlo y releer poemas sueltos.",
+      "texto": "Puerta Granada edita en papel blando las 64 páginas de Marta Giménez Martínez. El ISBN 9791399305364, en castellano, lleva fecha de 2026-11-24. La última batalla de mazinger z no consta en Kindle, audiolibro ni tapa dura.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "isbn13",
+        "idioma",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Flores del destino, de Beatriz Parra Martínez, titula con una imagen floral. Marta Giménez Martínez titula en cambio con la última batalla de mazinger z y con la mención al Premio internacional de poesía «Motril, Puerto de la Alhambra».",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399305371"
       ]
     }
   ],

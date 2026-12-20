@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El enemigo de Europa y el destino de Estados Unidos, de Francis Parker Yockey, encaja con lectores interesados en poder y política e historia contemporánea. No encaja con quien busca manual práctico o ficción, porque la editorial lo incluye en historia, poder y política y tiene 154 páginas de ensayo.",
+      "texto": "Francis Parker Yockey pone en el título a Europa y a Estados Unidos, en un texto incluido en poder y política y en ensayo. Son 154 páginas, una extensión breve para seguir ese planteamiento sobre Europa y Estados Unidos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda, edición de Omnia Veritas Ltd publicada el 2026-10-25. Con 154 páginas, ese formato permite subrayar y consultar notas sin depender de batería o pantalla.",
+      "texto": "Omnia Veritas Ltd edita El enemigo de Europa y el destino de Estados Unidos en tapa blanda y en castellano. El volumen suma 154 páginas y no figura en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "fecha_publicacion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La reina sin imperio: Europa, el declive de la civilización que dominó el mundo también sitúa a Europa en el centro, con el declive como eje del título. El enemigo de Europa y el destino de Estados Unidos añade a Estados Unidos como segundo foco, frente a ese enfoque en la civilización europea.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440807"
       ]
     }
   ],

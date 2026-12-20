@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Toda esa mierda a fake american novel, de Eduardo Lagar, es una obra de narrativa contemporánea en castellano. Encaja con quien busca una novela de 432 páginas publicada por KRK Ediciones; no encaja con quien quiere un manual técnico o un ensayo histórico.",
+      "texto": "Narrativa de Eduardo Lagar con guiño metaliterario en su propio título, Toda esa mierda a fake american novel se dirige a lectores de ficción contemporánea atraídos por ese cruce. Su extensión de 432 páginas marca una novela de largo aliento dentro del catálogo de KRK Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 432 páginas en castellano. Ese formato sostiene bien la lectura larga en casa y el préstamo, sin versión Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Con 432 páginas, la edición de KRK Ediciones de Toda esa mierda a fake american novel, de Eduardo Lagar, se publica en castellano con encuadernación en tapa blanda. En el catálogo no hay alternativa en e-book ni audiolibro, de modo que todo el recorrido de narrativa contemporánea pasa por este volumen impreso. Su fecha de publicación editorial figura como 2026-11-04 bajo el ISBN 9788483679081.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "formato_edicion"
+        "isbn13",
+        "categorias",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8bfaa5deff21edd9",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

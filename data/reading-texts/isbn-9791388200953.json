@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388200953",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores con interés por los crooners y la producción musical de Flor de Espino. El título lo identifica como el n.º IV, por lo que su temática es más específica que la de una obra introductoria sobre distintos estilos musicales.",
+      "texto": "Obra musical flor de espino: Vol. IV + los crooners IV, de Flor de Espino, se integra en una serie dedicada a la obra musical y los crooners. El título lo identifica como el n.º IV, una referencia útil para quienes siguen las distintas entregas de esta producción artística.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,32 +13,36 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física consta de 105 páginas encuadernadas en tapa blanda. Su extensión contenida facilita el manejo durante las consultas y permite incorporarla a una colección de publicaciones musicales del mismo autor.",
+      "texto": "Las 105 páginas de Obra musical flor de espino: Vol. IV + los crooners IV se presentan en tapa blanda. El Séptimo Cielo publica esta entrega de Flor de Espino en castellano, identificada con el ISBN 9791388200953, correspondiente al volumen IV.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "afines_catalogo"
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Obra musical flor de espino: Vol. III - los crooners III y Obra musical flor de espino: Vol. IX + los crooners IX comparten con este libro la autoría de Flor de Espino y el interés por los crooners. Sus respectivas numeraciones permiten distinguir las publicaciones al reunir los diferentes volúmenes.",
+      "texto": "Obra musical flor de espino: Vol. III - los crooners III comparte con Obra musical flor de espino: Vol. IV + los crooners IV su autoría, su referencia a los crooners y su pertenencia a la misma serie. El primero se identifica como volumen III y utiliza un guion antes de los crooners; el segundo aparece como volumen IV y emplea el signo + en su título.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388200922",
         "isbn-9791388200939",
         "isbn-9791388200946",
-        "isbn-9791388476334"
+        "isbn-9791388476334",
+        "isbn-9791388200960"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ec33aed9df1eb7c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4e159bd1a736c6de",
+  "origen": "copilot-web"
 }

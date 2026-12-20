@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un misterio de Tania Huelga Bardo y sigue la Colección Salem por su séptimo volumen. Quien prefiera empezar una serie desde el principio tendrá que buscar antes los volúmenes anteriores.",
+      "texto": "Colección Salem acoge Estrellas de sangre: 7 (Colección Salem), de Tania Huelga Bardo. Su lugar en misterio y el número del título orientan a quien sigue esa colección de Apache Libros.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, un formato manejable para sus 187 páginas y cómodo para leer fuera de casa. La tapa blanda también facilita guardarlo junto a los demás volúmenes de la colección.",
+      "texto": "9791399195675 corresponde a Estrellas de sangre: 7 (Colección Salem), de Tania Huelga Bardo, publicado por Apache Libros el 15 de mayo de 2026. El volumen en castellano suma 187 páginas y consta solo en tapa blanda, sin Kindle ni audiolibro registrados. Seguir Colección Salem con este título de misterio exige el ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "isbn13",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde nunca nos encuentren (Salem), de Dioni Arroyo y Javier Rauela, comparte Salem con Estrellas de sangre: 7 (Colección Salem). Tania Huelga Bardo firma este volumen numerado, mientras Dioni Arroyo y Javier Rauela firman el otro título de Salem.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399022087"
       ]
     }
   ],

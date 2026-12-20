@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La noche de los sustos se dirige al público infantil y, por su título, puede despertar el interés de quienes sienten curiosidad por los sobresaltos nocturnos. Sus 34 páginas permiten plantear sesiones breves de lectura compartida, frente a las necesidades de quienes buscan obras juveniles de mayor extensión.",
+      "texto": "Infantil es la adscripción editorial de La noche de los sustos, de Servando Martínez Huici, con 34 páginas en castellano. Esa extensión breve y el asunto anunciado en el título, una noche de sustos, lo sitúan como lectura corta para niños. Lirula lo publica en tapa blanda.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 34 páginas, una extensión que permite manejar un ejemplar de poco grosor durante la lectura infantil. El soporte físico facilita compartir el libro entre adultos y niños, llevarlo fuera de casa o incorporarlo a una rutina de lectura breve.",
+      "texto": "Lirula presenta en castellano, con fecha editorial 2026-10-30, las 34 páginas en tapa blanda de La noche de los sustos. Es el libro infantil de Servando Martínez Huici identificado por el ISBN 9791399318500. No se citan Kindle ni audiolibro, así que la única presentación disponible es ese impreso breve de 34 páginas.",
       "evidencias": [
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Candela y el cocinero de sueños (Las aventuras de Candela), de Reyes Maria Martínez Hernández, también es lectura infantil con protagonista nombrada. La noche de los sustos pone el foco en la noche y los sustos, sin anunciar serie en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410860230"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "44935da9814a54da",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

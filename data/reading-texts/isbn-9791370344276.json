@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con peques que disfrutan de libros juego con caña magnética y puzles, con Cinco traviesos tiburones de Susaeta Ediciones en 10 páginas de tapa dura. No encaja si buscas una historia larga para leer sin manipular o un libro sin piezas para encajar.",
+      "texto": "Pescar tiburones con caña magnética y encajarlos en un puzle define Cinco traviesos tiburones para público infantil. Susaeta Ediciones lo incluye en infantil, en castellano, con publicación el 2026-11-10.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, con 10 páginas pensadas para manos pequeñas y uso repetido con caña magnética y zona de puzle. La tapa dura de Susaeta Ediciones aguanta mejor el juego, el encaje y el regalo.",
+      "texto": "9791370344276 corresponde a Cinco traviesos tiburones en Tapa dura, con 10 páginas para pescar y encajar en cada una. No consta una segunda presentación de Susaeta Ediciones para ese código.",
       "evidencias": [
+        "isbn13",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion",
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tren de la Navidad (¡Chucu-chu!) también usa piezas de puzle, según su descripción, pero monta un tren de la Navidad frente a la pesca de tiburones. El espacio (Pequelaberinto) propone explorar el espacio con un personaje, sin caña magnética citada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370346225",
+        "isbn-9791370344122"
       ]
     }
   ],

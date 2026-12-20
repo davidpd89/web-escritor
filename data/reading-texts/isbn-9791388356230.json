@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en la reflexión sobre el propio lenguaje poético, planteamiento que sugiere el título. Quienes prefieran una novela con personajes y una trama argumental encontrarán una propuesta de naturaleza distinta.",
+      "texto": "Cartas a safo marca el gesto de La metafísica del verso, de Mercedes Ibáñez Manjón, dentro del número 621. Quien lee poesía en forma epistolar y con referencia clásica en el subtítulo tiene aquí esa combinación concreta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 122 páginas en castellano. Su extensión facilita llevar el volumen durante los desplazamientos y alternar sesiones breves de lectura poética con relecturas de pasajes concretos.",
+      "texto": "Valparaíso Ediciones publica La metafísica del verso en tapa blanda con 122 páginas. Los formatos disponibles no incluyen Kindle ni audiolibro para estos versos de Mercedes Ibáñez Manjón.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "66 noches con Luna: 1 (Poesía), de Mercedes Morón Alonso, comparte brevedad poética y numeración de colección. La diferencia está en el destinatario: Safo en las cartas de Ibáñez Manjón frente a la Luna del título de Morón Alonso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494901331"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c802d8b4c6ff9977",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

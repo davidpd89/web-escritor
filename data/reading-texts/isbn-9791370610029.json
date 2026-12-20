@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791370610029",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja temas de territorio y América Latina y quiere un enfoque de Estudios. No encaja con quien espera una guía jurídica al uso, porque Geografías del Cambio Global en América Latina (Estudios), de Francisco Javier Jover Martí y otros, tiene 400 páginas y la editorial la incluye en derecho.",
+      "texto": "Los cambios globales observados desde una perspectiva geográfica en América Latina constituyen el asunto de Geografías del Cambio Global en América Latina (Estudios). Francisco Javier Jover Martí, Nieves López Estébanez, Juan José Natera Rivas, Marta Gemma Nel·lo Andreu y Yamilé Pérez Guilarte firman una obra académica centrada en esa región y sus transformaciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Geografías del Cambio Global en América Latina (Estudios) facilita la consulta de sus 400 páginas y el trabajo con notas. Solo consta Tapa blanda, editada por Aranzadi.",
+      "texto": "Las 400 páginas de Geografías del Cambio Global en América Latina (Estudios) se presentan en tapa blanda. Aranzadi publica esta edición en castellano, con el ISBN 9791370610029 y fecha editorial del 28 de septiembre de 2026.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sostenibilidad social y territorial: oportunidades de empleo desde la economía social (monografico) comparte con Geografías del Cambio Global en América Latina (Estudios) el interés por las transformaciones de los territorios. La obra afín vincula la sostenibilidad territorial con el empleo y la economía social; Francisco Javier Jover Martí y sus colaboradores sitúan el cambio global y su dimensión geográfica en América Latina como centro de su estudio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370116293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ffb5339223178fba",
-  "origen": "meta-web"
+  "fuente_hash": "2905444350d93583",
+  "origen": "copilot-web"
 }

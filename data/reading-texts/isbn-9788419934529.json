@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788419934529",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Hidalgo Togores se ocupa de la poda en vaso tradicional dentro de Enología, Viticultura. Quien no trabaje con viña o busque una introducción general al vino encontrará un manual técnico muy concreto.",
+      "texto": "La poda en vaso tradicional es la técnica específica que estudia Poda en vaso tradicional (Enología, Viticultura), de José Hidalgo Togores. El manual pertenece al ámbito de la viticultura y se centra en una modalidad concreta de poda, dentro de la formación relacionada con el cultivo de la vid.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Poda en vaso tradicional (Enología, Viticultura), de José Hidalgo Togores, suma 202 páginas en tapa blanda de Ediciones Mundi-prensa. Sirve como manual de papel para consultar antes de salir a la viña y revisar en despacho con notas al margen. Sin Kindle, no hay opción de ampliar páginas en pantalla ni de llevarlo en el móvil.",
+      "texto": "Poda en vaso tradicional (Enología, Viticultura) se presenta en un volumen de 202 páginas con encuadernación de tapa blanda. Ediciones Mundi-prensa publica esta edición en castellano, fechada el 26 de enero de 2026 e identificada con el ISBN 9788419934529.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bioagroquímicos para una agricultura sostenible comparte con Poda en vaso tradicional (Enología, Viticultura) su vinculación con las prácticas agrícolas. Simón Navarro García, Ginés Navarro García y Gabriel Pérez Lucas centran su obra en los bioagroquímicos y la sostenibilidad agrícola, mientras que José Hidalgo Togores delimita su manual a una técnica de poda utilizada en viticultura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419934543"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94180a393a8fe631",
-  "origen": "meta-web"
+  "fuente_hash": "d9c6adbb97f8b86e",
+  "origen": "copilot-web"
 }

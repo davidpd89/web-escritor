@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue narrativa contemporánea en castellano y busca Epifanía, de Jorge Pol, en edición de Ibera. No encaja con quien espera religión y espiritualidad o desarrollo personal, porque la editorial la ubica en narrativa contemporánea.",
+      "texto": "Jorge Pol titula Epifanía una obra de narrativa contemporánea de 388 páginas publicada por Ibera. No hay subtítulo, número de serie ni nombre de protagonista en la cubierta que anticipen el escenario. La extensión de 388 páginas lo sitúa como novela larga frente a relatos breves.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Epifanía consta de 388 páginas y está disponible en Tapa blanda y Kindle. La tapa blanda de Ibera conserva el objeto físico de 388 páginas; el Kindle permite llevar ese mismo texto en el móvil para lectura continuada.",
+      "texto": "388 páginas en tapa blanda conviven con la opción Kindle en Ibera. Esas dos presentaciones cubren Epifanía de Jorge Pol, sin audiolibro disponible.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Impalpable también es un título breve de una palabra dentro de la narrativa cercana a Epifanía. La autoría cambia: Impalpable es de João Paulo Mendes Gonçalves y Epifanía, de Jorge Pol con 388 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789893809686"
       ]
     }
   ],

@@ -1,29 +1,33 @@
 {
   "id": "isbn-9788412835656",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo sobre western, como American western en españa (Moviola) de Carlos Aguilar. No encaja con quien espera una novela del oeste, porque la editorial lo incluye en arte y diseño.",
+      "texto": "American western en españa (Moviola) pone el foco en el western vinculado a españa, según anuncia el título de Carlos Aguilar. Quien colecciona Moviola encuentra aquí otro volumen de cine de género en Desfiladero Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, American western en españa (Moviola) reúne 264 páginas en la edición de Desfiladero Ediciones, cómodo para lectura y anotación. Su formato facilita la consulta de títulos y nombres propios.",
-      "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
-        "titulo",
         "editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "American western en españa (Moviola), de Carlos Aguilar, suma 264 páginas en tapa blanda en Desfiladero Ediciones. Su fecha es 2025-02-07, posterior a otros títulos de Moviola del catálogo, y su ISBN es 9788412835656. La edición en castellano no tiene versión Kindle recogida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cine y jazz (Signo e imagen), de Carlos Aguilar, American western en españa (Moviola) del mismo autor coincide en el ensayo sobre cine pero desplaza el foco del jazz al western rodado en España. Ambos constan como afines en el catálogo con distinta temática dentro del cine.",
+      "texto": "Cine y jazz (Signo e imagen), de Carlos Aguilar, une cine y jazz desde el título, mientras American western en españa (Moviola) se ciñe al western. Ambos comparten autor, pero cambian de colección: Signo e imagen frente a Moviola.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -36,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d9fd51fcf0a6a72",
+  "fuente_hash": "e7fc41f5957e3c4a",
   "origen": "meta-web"
 }

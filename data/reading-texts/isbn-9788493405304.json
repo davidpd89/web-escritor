@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788493405304",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Santiago Eximeno publicó Imágenes en Ediciones Parnaso como novela juvenil, según la clasificación editorial. La fecha es 2009-01-01 y el título se reduce a Imágenes, sin subtítulo que concrete lugar o personaje.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "180 páginas componen Imágenes en tapa blanda. Ediciones Parnaso publica la edición en castellano.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En los acantilados comparte autor, Santiago Eximeno, y sitúa su título en los acantilados. Imágenes se presenta como novela juvenil y concentra su título en las imágenes, sin un lugar nombrado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412754704"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "f783ea974d8410aa",
+  "origen": "meta-web"
+}

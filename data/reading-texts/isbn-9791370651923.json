@@ -1,30 +1,40 @@
 {
   "id": "isbn-9791370651923",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita una guía práctica de derecho sobre la acción social contra administradores y trabaja con sociedades de capital. No encaja si busca narrativa o una introducción general alejada del enfoque paso a paso de 172 páginas que firma Departamento de Documentación Iberley.",
+      "texto": "Administradores de sociedades de capital y reparación del daño causado son el núcleo de la acción social de responsabilidad. El planteamiento paso a paso se orienta a reclamar esa reparación frente a administradores de una sociedad. Departamento de Documentación Iberley firma el volumen.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Acción social de responsabilidad contra los administradores de una sociedad. Paso a paso: Conoce cómo reclamar la reparación del daño causado al ... administradores de las sociedades de capital está en Tapa blanda, con 172 páginas de Colex. Ese formato permite consultar, subrayar y tener a mano los pasos durante el trabajo.",
+      "texto": "172 páginas publica Colex en tapa blanda y castellano. Departamento de Documentación Iberley firma el volumen sobre administradores de una sociedad.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formatos_disponibles",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo reclamar deudas dinerarias mediante monitorio. Paso a paso: Requisitos y especialidades para la reclamación de deudas dinerarias por la vía monitoria comparte la reclamación como problema práctico. La vía monitoria para deudas difiere de la acción social contra administradores de sociedades de capital.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370650100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7750f568fe2b621",
+  "fuente_hash": "e01cdb89cbbd50d1",
   "origen": "meta-web"
 }

@@ -1,45 +1,55 @@
 {
   "id": "isbn-9788430629077",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Repensar la pobreza está dirigido a adultos interesados en la economía del desarrollo, la desigualdad y el diseño de políticas públicas. Esther Duflo y Abhijit Banerjee examinan decisiones económicas de personas con pocos recursos; no es una guía de finanzas personales ni un manual para gestionar empresas.",
+      "texto": "Los mecanismos económicos de quienes viven con menos de un dólar al día orientan Repensar la pobreza hacia lectores adultos, responsables de políticas y activistas. Esther Duflo y Abhijit Banerjee examinan decisiones reales sobre salud, escolaridad y crédito.",
       "evidencias": [
         "titulo",
         "autores",
         "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Microcréditos, campañas de vacunación y elección de calorías centran el análisis de Esther Duflo y Abhijit Banerjee. El libro parte de la observación directa de economistas del MIT para cuestionar supuestos habituales en el diseño de ayudas.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Repensar la pobreza puede leerse en tapa blanda con solapas o Kindle, y también está disponible como audiolibro. La edición impresa de Taurus reúne 480 páginas para consultar y releer sus argumentos; Kindle facilita transportar el texto y el audiolibro permite seguirlo mediante escucha.",
+      "texto": "Taurus edita Repensar la pobreza en tapa blanda con solapas de 480 páginas, además de en Kindle y audiolibro. Quien busque una obra extensa en papel cuenta con 480 páginas, mientras Kindle y audiolibro ofrecen lectura o escucha sin ese volumen.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Repensar la pobreza y Turismo de terror examinan problemas sociales mediante la observación de realidades concretas, aunque desde ámbitos distintos. Esther Duflo y Abhijit Banerjee estudian decisiones económicas y políticas contra la pobreza, mientras que Andy Robinson aborda las consecuencias del turismo contemporáneo mediante crónicas de viaje por América.",
+      "texto": "Frente a Buena economía para tiempos difíciles: En busca de mejores soluciones a nuestros mayores problemas (Pensamiento), de los mismos autores, Repensar la pobreza se detiene con mayor amplitud en la microeconomía cotidiana de la carencia. Se aparta asimismo de Turismo de terror, centrado en crónicas de viaje sobre el impacto del turismo en América.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788430619832",
         "isbn-9788425372759"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b083756e564954ad",
-  "origen": "chatgpt-web"
+  "fuente_hash": "98cf721c29f93f97",
+  "origen": "gemini-web"
 }

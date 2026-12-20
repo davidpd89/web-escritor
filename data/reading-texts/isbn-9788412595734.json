@@ -4,22 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una espía en la casa del amor (Híbrida), de Anaïs Nin, encaja con quien busca narrativa contemporánea con componente de romance, según la inclusión editorial. No encaja con quien quiere solo novela de género fantástico o un ensayo, ni con quien evita tramas centradas en relaciones amorosas.",
+      "texto": "Anaïs Nin firma Una espía en la casa del amor (Híbrida) con un registro de narrativa contemporánea que la editorial vincula al romance. Quien busque una obra breve de 192 páginas publicada el 14 de octubre de 2026 por Bamba Editorial encontrará aquí su edición en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Una espía en la casa del amor (Híbrida) tiene 192 páginas y resulta manejable para lectura en trayectos cortos. Es el formato disponible de Bamba Editorial publicado el 2026-10-14.",
+      "texto": "Bamba Editorial publica 192 páginas en tapa blanda para Una espía en la casa del amor (Híbrida). Es el único formato disponible en este catálogo, con ISBN 9788412595734 y fecha de publicación del 14 de octubre de 2026.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
+        "isbn13",
         "fecha_publicacion"
       ]
     }
@@ -27,5 +32,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "b39ecd11168c5b23",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

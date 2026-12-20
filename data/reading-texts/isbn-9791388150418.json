@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores infantiles que disfrutan de los cuentos, los escenarios imaginarios y las aventuras fantásticas. Sus 53 páginas encajan mejor con la lectura breve o compartida que con la búsqueda de una novela extensa de fantasía.",
+      "texto": "Lugares mágicos para contar anuncia RATITOS DANZADOS: Lugares mágicos para contar: 0 (TRICERATOPS), de Judit Vabad. El título lo identifica con el número 0 dentro de TRICERATOPS y orienta la lectura a contar lugares.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 53 páginas del volumen durante las lecturas repetidas y la manipulación infantil. Su extensión permite utilizarlo en momentos de lectura compartida, mientras que la encuadernación rígida favorece su conservación como regalo.",
+      "texto": "TRICERATOPS acoge este volumen en tapa dura de Editorial Rimpompante, con 53 páginas de Judit Vabad. Publicado en diciembre de 2026 en castellano, su ISBN 9791388150418 no tiene presentación alternativa.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos para Niños de 6 Años: Aventuras Encantadas, Un Viaje de Cuentos para Pequeños Soñadores de 3 a 7 Años explicita edades en el título, dato que RATITOS DANZADOS: Lugares mágicos para contar: 0 (TRICERATOPS) sustituye por lugares mágicos. Historias fantásticas de unicornios (Cambiando el mundo) nombra unicornios, frente a los ratitos del título de Judit Vabad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788367484770",
+        "isbn-9791370342203"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f8eb46458b1a4779",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

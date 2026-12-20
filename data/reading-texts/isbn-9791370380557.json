@@ -1,38 +1,44 @@
 {
   "id": "isbn-9791370380557",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la gestión público-privada del Patrimonio Cultural en el siglo XXI. No encaja con quien busca una lectura general sobre arte, porque reúne a numerosos autores y suma 442 páginas.",
+      "texto": "Patrimonio Cultural y gestión público-privada en el siglo XXI reúnen a Javier Sánchez-Rivas García y una larga nómina de autores en Plural. El interés está en los retos de esa gestión compartida.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato manejable para consultar sus 442 páginas en papel. Para subrayar, anotar al margen o llevarlo a sesiones de trabajo, esa edición es la opción disponible.",
+      "texto": "Plural acoge 442 páginas en tapa blanda de Tirant Humanidades, en castellano, para Retos de la gestión público-privada del Patrimonio Cultural en el siglo XXI. La obra colectiva de Javier Sánchez-Rivas García y demás autores solo figura en ese formato. Publicación editorial: 2026-10-06.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Técnicas y Herramientas para la Planificación y Gestión Económica de Destinos Turísticos (Estudios de economia y sociologia) por el interés compartido en gestión y por firmantes comunes como Juan Ignacio Pulido Fernández. Se diferencia porque aquel se centra en destinos turísticos y este en el Patrimonio Cultural.",
+      "texto": "Técnicas y Herramientas para la Planificación y Gestión Económica de Destinos Turísticos (Estudios de economia y sociologia) comparte autores como Juan Ignacio Pulido Fernández y el interés por la gestión. Se orienta a destinos turísticos, no al Patrimonio Cultural. Elección Pública: Un Manual para los Políticamente Sobrios, de John Cobin, aborda lo público desde otro planteamiento.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370386382"
+        "isbn-9791370386382",
+        "isbn-9798905937378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4fdc5b780bcf5966",
+  "fuente_hash": "995c64ae058b55c7",
   "origen": "meta-web"
 }

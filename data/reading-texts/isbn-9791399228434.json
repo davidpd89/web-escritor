@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que quieran leer Amarus - Quimeras 2a Ed, de Lawrence Carrasco, en lecturas breves y repetidas. No encaja con quien busque narrativa o ensayo, porque el libro se presenta como poesía.",
+      "texto": "Amarus - Quimeras 2a Ed, de Lawrence Carrasco, pertenece al ámbito de la poesía. El título identifica una segunda edición de Quimeras, presentada en un volumen de 118 páginas dentro de este género literario.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato ligero para un libro de 118 páginas que se lleva bien en el bolso. Esa extensión permite releer poemas sueltos sin abrir un volumen extenso.",
+      "texto": "Editorial Ultramarina C&d publica Amarus - Quimeras 2a Ed en tapa blanda, con 118 páginas en castellano. Esta edición de Lawrence Carrasco está identificada mediante el ISBN 9791399228434 y tiene fecha de publicación del 2026-11-01.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra Aurora Revólver/Las espigas y la espigadora: 6 (Saltamontes) ofrece una comparación con Amarus - Quimeras 2a Ed por su vinculación con la poesía y el uso de imágenes en sus títulos. Aurora Báez Boza presenta una obra identificada con el número 6 de Saltamontes, mientras que Lawrence Carrasco reúne su propuesta bajo el título Amarus - Quimeras 2a Ed.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412861693"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fd490ec9c85680e2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

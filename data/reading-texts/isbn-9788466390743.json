@@ -4,19 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores adultos de narrativa contemporánea que buscan una novela de 224 páginas de David Foenkinos. Quien prefiera novela histórica o una lectura por entregas en cómic encontrará aquí otro registro.",
+      "texto": "La delicadeza sirve como referencia en el subtítulo de Número dos, de David Foenkinos. Es narrativa contemporánea de 224 páginas en castellano. Penguin Bolsillo lo presenta dentro de Best Seller | Ficción.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle, así que se puede leer en papel o llevarlo entero en un dispositivo. Con 224 páginas, la tapa blanda sigue siendo manejable para el transporte diario.",
+      "texto": "224 páginas en libro de bolsillo tiene Número dos en Penguin Bolsillo, en tapa blanda. También figura Kindle entre los formatos disponibles, con fecha 2026-02-12. No consta audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Charlotte (Best Seller | Ficción) comparte autor, David Foenkinos, y colección Best Seller | Ficción con Número dos. Este se anuncia como libro del autor de La delicadeza y aquel se anuncia con el nombre Charlotte. La extensión también ayuda a decidir: Número dos tiene 224 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788466391603"
       ]
     }
   ],

@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791399001761",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca lugares concretos de Zamora para preparar una visita o recorrer la zona por paradas. Alberto Hernández Valle y Eduardo Cabrero Alonso reúnen 50 lugares en 240 páginas. No encaja con quien busca una novela o un recorrido general sin paradas concretas.",
+      "texto": "Zamora concentra los 50 lugares mágicos que reúnen Alberto Hernández Valle y Eduardo Cabrero Alonso. 50 lugares mágicos de Zamora: 38 (viajar) se ordena como selección de lugares de una provincia concreta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, un formato manejable para consultar las 240 páginas antes de salir y llevarlo en la mochila. Para regalarlo o guardarlo como referencia de Zamora, esa misma edición es la opción de compra.",
+      "texto": "240 páginas en castellano dedican Alberto Hernández Valle y Eduardo Cabrero Alonso a 50 lugares mágicos de Zamora: 38 (viajar). Cydonia lo edita en tapa blanda con fecha 2026-03-19. El 38 de viajar y los 50 lugares de Zamora identifican esta guía frente a otros destinos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "autores",
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La guía no oficial de lugares mágicos para fans de Harry Potter: Un viaje por los escenarios reales de la saga también habla de lugares mágicos, pero ligados a Harry Potter. Lo mejor de Hawái 1: Experiencias y lugares auténticos (Guías Lo mejor de Región Lonely Planet) cambia Zamora por Hawái.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408320814",
+        "isbn-9788408179542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "936f6a5597dca7ea",
+  "fuente_hash": "a67375c8be5e0e03",
   "origen": "meta-web"
 }

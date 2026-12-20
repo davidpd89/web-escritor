@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Biografías y memorias en cómic y novela gráfica, con Harlem de MIKAEL en 136 páginas. No encaja con quien quiere una biografía solo textual, porque es edición en tapa dura de Norma Editorial planteada como obra gráfica.",
+      "texto": "MIKAEL titula Harlem una novela gráfica cuyo nombre remite a un lugar concreto y cuya clasificación editorial combina biografías y memorias con cómic y novela gráfica. Quien busca cómic con un topónimo como título y autoría única tiene esa identificación directa. Harlem se presenta sin numeración de volumen, a diferencia de una entrega seriada identificada por un número.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, con 136 páginas editadas por Norma Editorial en castellano el 2026-09-18. La tapa dura aguanta mejor la relectura y el regalo y mantiene planas las ilustraciones, mientras que para lectura en movilidad pesaría más que la blanda.",
+      "texto": "Harlem, de MIKAEL, suma 136 páginas en tapa dura dentro de la edición de Norma Editorial. Su ISBN 9788467985559 y su fecha 2026-09-18 corresponden a esta presentación en castellano. No figura en tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "isbn13",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fuerza (Comic europeo), de Ferran Vidal, comparte la presentación como cómic europeo y un título de una palabra. Harlem se diferencia por MIKAEL y por nombrar un lugar, frente al sustantivo Fuerza (Comic europeo).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467970555"
       ]
     }
   ],

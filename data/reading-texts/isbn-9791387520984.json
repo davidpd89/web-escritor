@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cocina en casa y busca dulces y bebidas calientes para momentos tranquilos. No encaja con quien necesite platos salados, menús completos o recetas pensadas específicamente para niños.",
+      "texto": "Dulces y bebidas calientes para saborear definen el recetario de Marine Girez, publicado por Larousse. Su título Recetas cozy para días bonitos acota la cocina a preparaciones dulces y bebidas calientes, sin platos salados en el subtítulo.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Reúne recetas de dulces y bebidas calientes en 144 páginas, según indica el título Recetas cozy para días bonitos: Dulces y bebidas calientes para saborear. Sirve como recetario de consulta para preparar ese tipo de elaboraciones en casa.",
+      "texto": "Larousse reúne en 144 páginas recetas de dulces y bebidas calientes de Marine Girez. El subtítulo marca ese contenido concreto y deja fuera la cocina general, porque anuncia solo Dulces y bebidas calientes para saborear.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Larousse es en Tapa dura, en castellano y tiene 144 páginas, pensada para quedarse en la cocina mientras se preparan los dulces y las bebidas calientes de Marine Girez. La cubierta rígida ayuda a apoyarlo abierto sobre la encimera, pasar páginas con las manos ocupadas y resistir mejor el uso repetido que una cubierta flexible. También se conserva bien en una estantería de recetarios y sirve como regalo para quien cocina repostería en casa.",
+      "texto": "144 páginas en tapa dura es la presentación de Larousse para Marine Girez, con fecha editorial 2026-10-22. No figura Kindle ni audiolibro entre los formatos disponibles de Recetas cozy para días bonitos.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "sinopsis_editorial",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Disfruta de la repostería: Recetas dulces que siempre salen bien (No Ficción) se limita a repostería dulce de Alma Obregón. Recetas cozy para días bonitos: Dulces y bebidas calientes para saborear añade bebidas calientes a los dulces.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408284635"
       ]
     }
   ],

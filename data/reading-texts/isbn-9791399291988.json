@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En la flor de la muerte se dirige a lectores adultos que buscan ficción de misterio vinculada a la narrativa contemporánea. La obra de Miquel Sanz Gabín tiene 408 páginas, una extensión que permite una lectura prolongada. Por su clasificación temática, no responde a quien busca principalmente romance, fantasía o literatura infantil.",
+      "texto": "El Carmel, barrio de Barcelona, reúne a un periodista de necrológicas, una forense, una plañidera y un tanatopractor. Miquel Sanz Gabín compone con ellos una novela coral sobre la pérdida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Carmel, en Barcelona, enlaza a un periodista de necrológicas anticipadas, una forense, una plañidera incapaz de llorar y un tanatopractor con una maldición. Un adolescente redacta cartas de los muertos mientras unos funerarios dudan de varias muertes. Esa coralidad convierte la pérdida en el eje común.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En la flor de la muerte se presenta en tapa blanda, con 408 páginas en castellano. Es una edición física de Editorial Maluma que permite leer la novela sin dispositivos electrónicos y conservarla en papel. Su extensión es un dato relevante para quien prefiere llevar libros de bolsillo o leer durante desplazamientos.",
+      "texto": "408 páginas en tapa blanda dan espacio a la novela coral de Miquel Sanz Gabín en el Carmel. Editorial Maluma firma esa edición de En la flor de la muerte. No se lista Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial",
         "editorial",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Causa de muerte (Doctora Kay Scarpetta 7) es la séptima entrega protagonizada por la doctora forense Kay Scarpetta. En la flor de la muerte reparte el peso entre varios personajes del Carmel, incluida una forense.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387871925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32bbc43509193923",
-  "origen": "copilot-web"
+  "fuente_hash": "44292ec10fcf3c45",
+  "origen": "meta-web"
 }

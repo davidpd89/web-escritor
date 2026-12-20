@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Narrativa contemporánea de 256 páginas, Espero que seas feliz, de Fíona Scarlett, encaja con quien busca una lectura breve y actual en castellano; no es la opción más directa para quien persiga fantasía o ciencia ficción. Su extensión facilita terminarla en pocos días.",
+      "texto": "Espero que seas feliz, de Fíona Scarlett, pertenece a la narrativa contemporánea y utiliza una expresión de deseo dirigida a otra persona como título. Su formulación sitúa las relaciones personales y la idea de felicidad entre las expectativas temáticas que puede despertar esta lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre tapa blanda y Kindle, la primera conviene para subrayar, prestar o regalar un libro de 256 páginas en papel. El formato Kindle resulta más cómodo para viajar ligero o leer en el móvil sin sumar volumen.",
+      "texto": "Plata publica Espero que seas feliz en tapa blanda y también ofrece una versión Kindle. La edición impresa de Fíona Scarlett tiene 256 páginas en castellano, está identificada con el ISBN 9788410439368 y tiene fecha de publicación editorial 2026-07-14.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un suave suspiro, de Nanae Aoyama, comparte con Espero que seas feliz una formulación titular breve relacionada con la expresión de sentimientos. La diferencia está en el punto de vista sugerido: Nanae Aoyama utiliza la imagen de un suspiro, mientras Fíona Scarlett presenta un deseo de felicidad dirigido a otra persona.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410439351"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "12ae8faee0c92e0b",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

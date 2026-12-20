@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Unicornia 9 - Una piscina arcoíris: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia), de Ana Punset, encaja con lectores infantiles que disfrutan de la fantasía y las aventuras en el universo Unicornia. Quien busque una historia independiente puede notar que forma parte de una serie numerada.",
+      "texto": "Una piscina arcoíris nombra la aventura infantil de Ana Punset. Unicornia 9 - Una piscina arcoíris: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) une fantasía y aventuras.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,14 +13,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Unicornia 9 - Una piscina arcoíris: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia), de Ana Punset, solo está en tapa blanda de Montena, en castellano y con 128 páginas. El formato ligero facilita la lectura en casa y el transporte en la mochila. Quien busque tapa dura o lectura digital no encontrará esas opciones para este título.",
+      "texto": "128 páginas en tapa blanda componen el volumen 9 de Montena fechado el 2024-05-30. La cubierta con purpurina y el ISBN 9788419848918 identifican esta presentación en castellano, única disponible.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
-        "idioma",
-        "numero_paginas"
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unicornia 16 - Un mar de colores: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) también juega con el color en el título. Aquí el color se liga a una piscina arcoíris, no a un mar de colores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387973056"
       ]
     }
   ],

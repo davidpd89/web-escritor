@@ -1,25 +1,41 @@
 {
   "id": "isbn-9781021221469",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una flora fanerogámica gallega con indicaciones sobre usos médicos de las especies descritas. No encaja con quien busca una guía actual de campo con claves rápidas.",
+      "texto": "Flora fanerogámica gallega y usos médicos de las especies descritas se combinan en el ensayo de José Planellas Giralt. Quien busca plantas gallegas con indicaciones médicas encuentra aquí ambas cosas reunidas.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 456 páginas. Su tamaño pide lectura de consulta, con espacio para comparar especies y usos.",
+      "texto": "456 páginas en tapa blanda contienen el Ensayo De Una Flora Fanerogámica Gallega de José Planellas Giralt, con indicaciones sobre usos médicos de las especies descritas. Legare Street Press lo edita en castellano el 2023-07-18 y no ofrece otro formato para esa flora gallega.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Origen Poliédrico De As Especies: Unidad, Origen, Reproducción Y Sintesis De Las Formas... también habla de especies, pero desde su origen y reproducción. Este ensayo describe una flora fanerogámica gallega y añade usos médicos de las especies.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021237538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86a62f0c0f10e009",
+  "fuente_hash": "64e078a5333763c8",
   "origen": "meta-web"
 }

@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de biografías y memorias interesados en un texto breve de Dr. A.H. Yurvati. Quien busque ficción o un ensayo teórico extenso no encajará con sus 114 páginas.",
+      "texto": "Mojarme Las Manos, de Dr. A.H. Yurvati, se presenta como biografías y memorias en 114 páginas. Quien busca un relato de vida breve en castellano encuentra aquí esa extensión contenida.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mojarme Las Manos se ofrece en tapa blanda y Kindle, en la edición de Writers Branding LLC de 114 páginas. La tapa blanda deja un ejemplar en papel para conservar, prestar o marcar pasajes; el Kindle permite leer en móvil o lector en esperas y trayectos sin llevar peso. Al ser breve, en ambos formatos se retoma fácil tras una pausa y se termina sin una lectura prolongada.",
+      "texto": "Writers Branding LLC lo edita en tapa blanda con 114 páginas. Kindle es la otra opción registrada para Mojarme Las Manos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sueño con tsunamis: Crónicas desde el abismo, de Joaquín Sánchez Mariño, pone las crónicas en el subtítulo frente al título sin subtítulo de Mojarme Las Manos. 12 canastas: 1 (Autor), de Carlos Álvarez, se numera como 1 y remite al baloncesto en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399176414",
+        "isbn-9791387719883"
       ]
     }
   ],

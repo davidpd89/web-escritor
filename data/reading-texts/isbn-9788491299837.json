@@ -4,22 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de romance y narrativa contemporánea que buscan una novela larga de Rainbow Rowell. Con 472 páginas, quien prefiera lecturas breves o de otro género tendrá un encaje menor.",
+      "texto": "Rainbow Rowell firma Cherry Baby, clasificado en narrativa contemporánea y romance, con 472 páginas que lo sitúan en una novela extensa. Suma de Letras lo publica en castellano, sin numeración de serie en el título. Su fecha editorial registrada es 2026-04-30.",
       "evidencias": [
         "autores",
-        "categorias",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cherry Baby, de Rainbow Rowell, se ofrece en tapa blanda y en Kindle, con 472 páginas en la edición impresa. La tapa blanda conviene para leer en casa, prestar el ejemplar o regalarlo, aunque su grosor lo hace menos práctico para llevarlo a diario. En Kindle se lee en el móvil o en un lector sin cargar ese volumen, opción más útil para trayectos y para retomar la lectura en cualquier momento.",
+      "texto": "Suma de Letras ofrece Cherry Baby, ISBN 9788491299837, en tapa blanda y Kindle, sin audiolibro entre los formatos disponibles. Rainbow Rowell ocupa 472 páginas en la edición impresa en castellano. La fecha editorial registrada es 2026-04-30.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "isbn13",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo escribir una historia de amor, de Catherine Walsh, plantea la historia de amor como objeto de escritura. Cherry Baby, de Rainbow Rowell, se presenta como novela de romance, sin ese enfoque de escritura anunciado en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491297451"
       ]
     }
   ],

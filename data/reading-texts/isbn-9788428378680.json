@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788428378680",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a personas que necesitan preparar materiales educativos y gestionar los medios empleados en la formación profesional. Su enfoque es técnico y metodológico, por lo que se diferencia de los libros sobre educación destinados a la lectura divulgativa general.",
+      "texto": "La selección, el diseño y la gestión de recursos didácticos son el eje de este manual de Mónica Suárez Martínez y Mario Corrales Álvarez. Su contenido corresponde al Certificado de Competencia SSC_B_1706, de 90 horas, y aborda las decisiones técnicas y pedagógicas necesarias para organizar materiales, espacios y medios de enseñanza en los grados A, B y C de Formación Profesional.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El manual permite trabajar cinco aspectos de la gestión didáctica: selección de materiales, diseño de recursos, organización de espacios y tiempos, utilización de medios audiovisuales y evaluación de los recursos empleados. También incorpora criterios de seguridad y salud laboral para el uso de medios técnicos y multimedia. Su contenido está asociado al Estándar de Competencia ECP1443_3.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 342 páginas y permite utilizar el manual como material de estudio impreso. El lector puede señalar contenidos relacionados con la selección de recursos, anotar criterios metodológicos y consultar apartados durante la preparación de actividades formativas.",
+      "texto": "Las 342 páginas de 1706 Gestión de materiales, medios y recursos didácticos (Servicios Socioculturales y a la Comunidad) se presentan en tapa blanda. Ediciones Paraninfo publica esta edición en castellano, con fecha de publicación del 10 de noviembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Está relacionado con 1705 Programación didáctica de los Grados A/B/C (Servicios Socioculturales y a la Comunidad), escrito por los mismos autores. La diferencia reside en el objeto de estudio: este manual se centra en los materiales y medios educativos, mientras que el otro aborda la planificación didáctica.",
+      "texto": "1705 Programación didáctica de los Grados A/B/C (Servicios Socioculturales y a la Comunidad) comparte con este manual el ámbito de la Formación Profesional, pero se centra en programar la enseñanza. En cambio, 1706 Gestión de materiales, medios y recursos didácticos (Servicios Socioculturales y a la Comunidad) desarrolla la selección, organización y evaluación de los recursos necesarios para impartirla.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -34,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5461c80916937ea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6fa382e46aec05fa",
+  "origen": "copilot-web"
 }

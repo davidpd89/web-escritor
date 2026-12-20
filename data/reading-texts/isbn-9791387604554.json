@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando Díaz San Miguel firma un poemario de 96 páginas titulado Libro de la sed: 241 (Poesía). Quien lea poesía actual puede abordarlo por partes; quien busque una historia continuada no hallará ese desarrollo.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Libro de la sed: 241 (Poesía), de Fernando Díaz San Miguel, llega en tapa blanda con 96 páginas de Vaso Roto Ediciones. El formato favorece abrirlo por cualquier poema, marcar páginas y releer sin cargar un volumen grueso. Como regalo, conviene a quien ya lee poesía y prefiere un poemario corto antes que una antología amplia.",
+      "texto": "Libro de la sed: 241 (Poesía), de Fernando Díaz San Miguel, salió en Vaso Roto Ediciones el 2026-04-06. Es poesía en castellano de 96 páginas, identificable por el 241 que acompaña al título.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Vaso Roto Ediciones ofrece Libro de la sed: 241 (Poesía) en tapa blanda. Son 96 páginas y no hay otro formato entre los disponibles.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El escombro perfecto, de Miguel Ángel Cañada, comparte el terreno poético con una imagen de escombro. Libro de la sed: 241 (Poesía), de Fernando Díaz San Miguel, se reconoce por la sed y por el número 241.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399296600"
       ]
     }
   ],

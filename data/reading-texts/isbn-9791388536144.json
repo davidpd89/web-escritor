@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las cartas que nunca envié de A. F. Ramírez encaja con quien busca poesía en castellano en formato breve. No encaja con quien espera novela o ensayo, porque la editorial la incluye en poesía y consta de 126 páginas.",
+      "texto": "Las cartas que nunca envié pertenece a la poesía y utiliza la correspondencia no enviada como motivo literario. La obra de A. F. Ramírez interesa a lectores atraídos por la expresión poética de las palabras que permanecen sin comunicar.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda. Con 126 páginas de Talón de Aquiles resulta ligero para llevar y manejar. La edición es tapa blanda · Talón de Aquiles publicada el 2026-09-07.",
+      "texto": "Las cartas que nunca envié tiene 126 páginas en tapa blanda. Talón de Aquiles publica el volumen en castellano con el ISBN 9791388536144.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bitácora de un instante, de Miguel Ángel Guinea Cabrera, comparte con Las cartas que nunca envié el uso de una forma de escritura personal como referencia poética. La diferencia está en la imagen central: Miguel Ángel Guinea Cabrera recurre a una bitácora vinculada a un instante, mientras que A. F. Ramírez utiliza cartas que nunca llegaron a enviarse.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387650452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f7497f981cc0476d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

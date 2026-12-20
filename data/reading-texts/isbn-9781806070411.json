@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Viva el verano! (Visto a mis amigas), de Fiona Watt, es un libro infantil de 44 páginas ligado al verano y a las amigas que nombra el título. Su extensión breve encaja con ratos cortos de actividad y con lectores que aún no sostienen novelas largas. Para quien ya pide historias de cientos de páginas, se quedará corto en una sentada.",
+      "texto": "Fiona Watt firma ¡Viva el verano! (Visto a mis amigas), un libro infantil de 44 páginas sobre el verano. La serie Visto a mis amigas, citada entre paréntesis, orienta sobre el grupo de amigas del título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "44 páginas en tapa blanda de Ediciones Usborne hacen un cuadernillo ligero para meter en la mochila de vacaciones sin que abulte. Es el único formato disponible y se usa en papel, sobre la mesa o en el suelo. Si se busca algo para pantalla durante un trayecto, esta edición no ofrece esa vía.",
+      "texto": "¡Viva el verano! (Visto a mis amigas), de Fiona Watt, salió el 2026-06-10 en Ediciones Usborne solo en tapa blanda. Son 44 páginas infantiles en castellano dentro de Visto a mis amigas. Kindle y audiolibro no figuran entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "editorial",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprendo a dibujar (Biblioteca creativa), de Equipo Susaeta, propone dibujar, mientras ¡Viva el verano! (Visto a mis amigas) se centra en el verano y las amigas. Super enigmas de fútbol: Más de 50 juegos y misterios para poner a prueba tu ingenio (Libros de deportes), de Varios autores, cambia el tema al fútbol y a los enigmas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387994204",
+        "isbn-9791370342296"
       ]
     }
   ],

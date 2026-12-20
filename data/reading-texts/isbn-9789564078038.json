@@ -1,28 +1,47 @@
 {
   "id": "isbn-9789564078038",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de Derecho, profesionales jurídicos y lectores interesados en el concepto de verdad procesal. Su temática especializada queda alejada de los intereses de quienes buscan narrativa de ficción o lecturas de entretenimiento.",
+      "texto": "La verdad procesal es el tema de La Verdad( Procesal) Ha Muerto, de Franco Arrieta Cano. El título plantea una afirmación crítica sobre ese concepto jurídico, por lo que la obra se vincula con el estudio y la reflexión sobre el derecho procesal. Su enfoque corresponde a lectores interesados en cuestiones jurídicas relacionadas con la verdad.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 204 páginas en formato Bunko. Su extensión permite utilizarla como material de consulta jurídica, subrayar conceptos y añadir anotaciones manuscritas durante el estudio.",
+      "texto": "Ediciones Olejnik publica La Verdad( Procesal) Ha Muerto en tapa blanda, con presentación Bunko y 204 páginas. La edición en castellano de Franco Arrieta Cano lleva el ISBN 9789564078038. El volumen corresponde a la publicación del 11 de junio de 2026.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho Procesal Civil, de Ugo Rocco, comparte con La Verdad( Procesal) Ha Muerto, de Franco Arrieta Cano, el interés por el ámbito procesal del derecho. La diferencia está en el alcance anunciado: Ugo Rocco se centra expresamente en el proceso civil, mientras que Franco Arrieta Cano toma la verdad procesal como objeto de reflexión. El primero identifica una rama jurídica; el segundo plantea una afirmación sobre uno de sus conceptos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564076973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46474d39667616c7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6b884f192ea368a3",
+  "origen": "copilot-web"
 }

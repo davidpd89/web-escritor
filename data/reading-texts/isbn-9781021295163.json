@@ -1,28 +1,45 @@
 {
   "id": "isbn-9781021295163",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Inmunidad Parlamentaria Como Excepción Judicial: Estudio Jurídico-constitucional..., de Benigno Guzmán, encaja con quien estudia la inmunidad parlamentaria desde el derecho constitucional. Sus 82 páginas permiten una lectura concentrada en un solo tema. Quien busque un manual amplio de derecho parlamentario necesitará otras obras.",
+      "texto": "Inmunidad parlamentaria como excepción judicial es el problema único del estudio jurídico-constitucional de Benigno Guzmán. Sus 82 páginas lo separan de cursos amplios como el de derecho diplomático. Lo consulta quien necesita esa excepción parlamentaria, no un repertorio de formularios.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En esta edición solo está disponible en tapa blanda. Con 82 páginas, es un volumen ligero para leer en una o dos sesiones y para llevar en la cartera. La tapa blanda resulta suficiente para un estudio breve y de consulta puntual.",
+      "texto": "82 páginas en tapa blanda contienen La Inmunidad Parlamentaria Como Excepción Judicial de Benigno Guzmán. Legare Street Press editó el estudio en castellano el 2023-07-18. Es una presentación única y breve para un tema constitucional concreto.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho Diplomático: Curso. Negociaciones Diplomáticas, Congresos, Extradicción (sic), Reglamento Y Convenciones Consulares, Politica General, Y Arbitraje..., de José Pardo Y Barreda, abarca un curso diplomático amplio. Benigno Guzmán se concentra en una sola excepción judicial, la inmunidad parlamentaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021297556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81d81ed46965e648",
+  "fuente_hash": "11565ce223694c62",
   "origen": "meta-web"
 }

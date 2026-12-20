@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles aficionados al manga romántico centrado en relaciones entre chicas. El título lo identifica como el n.º 06 de una serie de 06 entregas, por lo que resulta menos adecuado para quienes buscan comenzar una historia independiente.",
+      "texto": "Cerrar la numeración 06/06 es el dato decisivo de Un amor de tinta y espuma n? 06/06 (Manga Yuri), de Yuama. Es romance juvenil en Manga Yuri, pensado para quien ya viene de los tomos 03/06, 04/06 y 05/06. Empezar por este volumen supone entrar por el final nominal de la serie.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 224 páginas de manga en un volumen físico. Este formato permite seguir la narración mediante sus viñetas y conservar el ejemplar junto al resto de las entregas.",
+      "texto": "224 páginas distinguen este volumen final frente a entregas más breves de la misma serie. Planeta Cómic lo publica en tapa blanda como único formato disponible.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un amor de tinta y espuma nº 05/06: 5 (Manga Yuri) es el paso previo dentro de la serie de Yuama. Café Liebe nº 12 (Manga Yuri), de Miman, permite seguir en Manga Yuri con otra autora y otra numeración.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387919924",
+        "isbn-9791387921880"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d0e1503bd536e7e5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

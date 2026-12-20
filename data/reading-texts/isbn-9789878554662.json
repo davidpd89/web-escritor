@@ -1,10 +1,10 @@
 {
   "id": "isbn-9789878554662",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien explora coincidencias y sentidos invisibles de la vida desde un enfoque ensayístico breve, como propone El lenguaje de las coincidencias: Una mirada sobre los hilos invisibles de la vida, de Carlos Cruz Villarroel Marquez. No encaja si espera novela o biografía al uso, porque el texto se mueve entre desarrollo personal y ensayo.",
+      "texto": "Las coincidencias y su posible significado en la experiencia humana constituyen el interés principal de El lenguaje de las coincidencias: Una mirada sobre los hilos invisibles de la vida. Carlos Cruz Villarroel Marquez plantea un asunto relacionado con la reflexión filosófica y espiritual sobre las conexiones entre acontecimientos vitales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle, con 119 páginas en edición de Editorial Dunken. La tapa blanda deja subrayar esa mirada sobre hilos invisibles; el Kindle concentra las 119 páginas en el móvil para releer fragmentos.",
+      "texto": "El lenguaje de las coincidencias: Una mirada sobre los hilos invisibles de la vida cuenta con edición en tapa blanda y formato Kindle. Editorial Dunken publica el volumen impreso en castellano, con 119 páginas y fecha editorial del 29 de septiembre de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Confesiones, de San Agustin, permite relacionar la reflexión sobre la propia existencia con El lenguaje de las coincidencias: Una mirada sobre los hilos invisibles de la vida. La obra de Carlos Cruz Villarroel Marquez centra su planteamiento en las coincidencias y las conexiones invisibles entre experiencias, mientras que Confesiones pertenece a la tradición de la reflexión autobiográfica y espiritual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399300925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1ea4cedd14f8442",
-  "origen": "meta-web"
+  "fuente_hash": "88156a0e869641fe",
+  "origen": "copilot-web"
 }

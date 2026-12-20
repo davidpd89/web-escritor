@@ -4,34 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de las biografías breves y de la historia contada a través de personajes curiosos como reyes, monjas o panaderos. La edición de Ediciones B lo sitúa en biografías y memorias e historia, un registro de no ficción que no busca lector infantil ni juvenil.",
+      "texto": "Quienes buscan biografías y anécdotas de personajes singulares de la historia universal tienen en María Dabán a su autora. Con 256 páginas publicadas por Ediciones B, la obra se dirige a lectores adultos interesados en la historia y las biografías.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Cada loco con su Historia reúne figuras como reyes a dieta, monjas con espada y panaderos salvadores para repasar episodios de la historia universal. El enfoque parte de María Dabán y del subtítulo de la obra, que presenta a otros extraordinarios personajes más allá del relato habitual.",
+      "texto": "Reyes a dieta, monjas con espada y panaderos salvadores protagonizan este recorrido de María Dabán por figuras llamativas de la historia universal. Ediciones B encuadra estas 256 páginas en no ficción, combinando el enfoque histórico con el retrato biográfico.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 256 páginas manejables para subrayar y prestar; ocupa poco en la mochila. En Kindle se lleva entero en el móvil y permite búsquedas, y en audiolibro la misma edición de Ediciones B se escucha sin depender del papel.",
+      "texto": "Ediciones B pone estas 256 páginas en castellano a disposición en tapa blanda, Kindle y audiolibro. El audiolibro permite escuchar el repaso histórico de María Dabán, mientras que las versiones en tapa blanda y Kindle mantienen el texto escrito fechado el 2026-06-04.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mientras que Hijos de España: Los grandes personajes que han construido el legado de nuestra nación (No ficción), de Antonio Pérez Henares, se centra en el legado de grandes figuras de España, María Dabán reúne perfiles de la historia universal como reyes a dieta o monjas con espada. También se distingue de El caso sor Patrocinio: Una feroz batalla entre la luz y la oscuridad (No ficción), de Juan Valderrama, dedicado a un solo caso histórico frente al conjunto de personajes de Cada loco con su Historia: Reyes a dieta, monjas con espada, panaderos salvadores y otros extraordinarios personajes de la historia universal (No ficción).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466684439",
+        "isbn-9791387905668"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0c8dc8b9ad3795f1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

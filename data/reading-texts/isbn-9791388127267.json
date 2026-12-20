@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en Federico García Lorca, el flamenco y las relaciones entre cultura popular y creación artística. Su planteamiento ensayístico se aleja de quienes buscan poesía, teatro o una obra narrativa del autor.",
+      "texto": "Juego y teoría del duende se sitúa en el ensayo sobre flamenco y cultura popular de Federico García Lorca. Su enfoque permite abordar la reflexión del autor sobre estas materias, en lugar de presentar una recopilación de sus poemas o una de sus obras teatrales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 296 páginas en un volumen físico dedicado a la reflexión cultural. Es la única edición disponible en este formato, adecuada para quien prefiere leer y consultar el texto en papel.",
+      "texto": "Las 296 páginas de Juego y teoría del duende se presentan en tapa blanda. Athenaica Ediciones publica este volumen de Federico García Lorca en castellano, dentro de Flamenco y cultura popular, con el ISBN 9791388127267.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "edicion",
+        "editorial",
+        "autores",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cancionero popular: Obra musical (Biblioteca Lorca) comparte autor y su acercamiento a la cultura popular, aunque se presenta desde la obra musical. La soledad insegura: Lorca en torno a Góngora: 11 (Bolsilibros Clásicos) también aborda la trayectoria intelectual de Federico García Lorca, pero se centra en su relación con Góngora.",
+      "texto": "Cancionero popular: Obra musical (Biblioteca Lorca) comparte con Juego y teoría del duende el interés por la dimensión musical y popular de Federico García Lorca. La diferencia está en el enfoque: Cancionero popular se presenta como obra musical, mientras que Juego y teoría del duende pertenece al ensayo y se publica dentro de Flamenco y cultura popular.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387766283",
-        "isbn-9791399016178"
+        "isbn-9791387766283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "88008037223ee4bf",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788425453892",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La reflexión teológica sobre la esperanza es el eje de Teología de la esperanza, de Emmanuel Durand. Sus 168 páginas se orientan a lectores interesados en el pensamiento religioso y las cuestiones espirituales. Quien busque una novela, una historia de aventuras o una lectura centrada en personajes encontrará aquí un enfoque distinto.",
+      "texto": "Emmanuel Durand firma Teología de la esperanza en Herder Editorial, con la esperanza tratada desde la teología. El título descarta un enfoque genérico y sitúa la pregunta en ese terreno teológico. Sus 168 páginas acotan además la extensión del planteamiento.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 168 páginas de Teología de la esperanza pueden leerse en tapa blanda o en Kindle. La primera permite consultar y marcar pasajes sobre papel; Kindle facilita llevar el texto completo en un dispositivo y cambiar el tamaño de letra. Ambas opciones mantienen la misma extensión de referencia.",
+      "texto": "168 páginas tiene la edición en tapa blanda de Herder Editorial. Kindle figura además entre los formatos de Teología de la esperanza.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comienza con la oración: 250 Oraciones de esperanza y fortaleza comparte la esperanza como eje con Teología de la esperanza. Max Lucado la trabaja mediante oraciones; Emmanuel Durand la plantea como teología.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781400239924"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "692baf295d960653",
-  "origen": "copilot-web"
+  "fuente_hash": "8391c0a95834e256",
+  "origen": "meta-web"
 }

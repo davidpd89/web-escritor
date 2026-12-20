@@ -1,34 +1,45 @@
 {
   "id": "isbn-9788499502656",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos interesados en teosofía y en la formación del sistema solar, de Arthur Powell. Quien busque astronomía divulgativa sin ese marco espiritual no encaja con el subtítulo TEOSOFÍA.",
+      "texto": "El volumen 49 de TEOSOFÍA, de Arthur Powell, se dedica al sistema solar, su formación y evolución. Añade además la Tierra y la historia de sus civilizaciones, según el subtítulo completo. Son 372 páginas publicadas por Ediciones Librería Argentina el 2025-10-15.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Formación y evolución del sistema solar abren el planteamiento de Arthur Powell. El segundo eje anunciado es la Tierra junto a la historia de sus civilizaciones. Todo ello se ordena como entrega 49 de TEOSOFÍA.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El sistema solar: Su formación y evolución.: SU FORMACIÓN Y EVOLUCIÓN Y LA TIERRA Y LA HISTORIA DE SUS CIVILIZACIONES: 49 (TEOSOFÍA), de Arthur Powell, se ofrece en tapa blanda de Ediciones Librería Argentina, con 372 páginas para una lectura pausada en papel. Ese grosor pide mesa o sillón más que lectura de pie en transporte. Kindle y audiolibro quedan fuera de los formatos disponibles.",
+      "texto": "372 páginas en tapa blanda componen el tomo 49 de TEOSOFÍA de Arthur Powell. Ediciones Librería Argentina lo publica en castellano, sin otro formato recogido. La fecha indicada es 2025-10-15.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a El Cuerpo causal y el ego: El cuerpo inmortal.: 44 (TEOSOFÍA), también de Arthur Powell y de la misma serie TEOSOFÍA. Este se centra en el sistema solar y la Tierra, y aquel en el cuerpo causal y el ego.",
+      "texto": "El Cuerpo causal y el ego: El cuerpo inmortal.: 44 (TEOSOFÍA), también de Arthur Powell, pertenece a la misma colección numerada. El sistema solar: Su formación y evolución.: SU FORMACIÓN Y EVOLUCIÓN Y LA TIERRA Y LA HISTORIA DE SUS CIVILIZACIONES: 49 (TEOSOFÍA) desplaza el foco del ego al sistema solar y la Tierra.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788499502571"
@@ -37,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52c4504bfc33812d",
+  "fuente_hash": "34530d139a8ff142",
   "origen": "meta-web"
 }

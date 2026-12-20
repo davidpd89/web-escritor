@@ -1,33 +1,46 @@
 {
   "id": "isbn-9781021182579",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual De Zootecnia General Y Especial..., de Louis Pautet, encaja con lectores interesados en la zootecnia general y especial. No encaja con quien busque una novela o una obra de divulgación general.",
+      "texto": "Zootecnia general y especial es el objeto del manual de Louis Pautet, en 438 páginas. La doble escala, general y especial, marca el alcance anunciado en el título. Legare Street Press lo publicó en castellano el 2023-07-18.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Legare Street Press, en castellano, con 438 páginas, publicada el 2023-07-18. Esa extensión corresponde a un manual de zootecnia general y especial que se consulta por partes. En la mesa de estudio, el formato permite volver sobre cada parte, y fuera de casa supone un volumen amplio para llevar.",
+      "texto": "Louis Pautet aparece en tapa blanda con 438 páginas sobre zootecnia general y especial. Legare Street Press editó el volumen en castellano el 2023-07-18. Los formatos disponibles se limitan a esa tapa blanda.",
       "evidencias": [
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
         "titulo",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
         "idioma",
-        "categorias",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario De Medicina Veterinaria Práctica... se organiza como diccionario de medicina veterinaria. Manual De Zootecnia General Y Especial... se organiza como manual general y especial de zootecnia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021231017"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f47a2a83649b8fdc",
+  "fuente_hash": "bb13eb51f1ff91ec",
   "origen": "meta-web"
 }

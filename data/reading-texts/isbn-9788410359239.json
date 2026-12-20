@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de novela histórica que aceptan una lectura de 448 páginas de Anna Stuart. Quien busque un libro corto o ambientado en el presente encontrará un encaje menor.",
+      "texto": "Anna Stuart firma La mujer con el tatuaje, una novela de 448 páginas centrada en una mujer identificada por su tatuaje. Quien busca ficción ambientada en el pasado y de extensión amplia encuentra aquí ese planteamiento en Newton Compton Editores.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hay tapa blanda y Kindle para una novela histórica de 448 páginas de Anna Stuart. La tapa blanda da un volumen físico para prestar, subrayar o colocar en la estantería, aunque ocupa y pesa en la mochila. Kindle evita cargar ese grosor, permite ajustar la letra y seguir en el móvil o la tableta donde se dejó la lectura.",
+      "texto": "La mujer con el tatuaje, de Anna Stuart, puede elegirse en tapa dura, tapa blanda o Kindle de Newton Compton Editores. La edición descrita en tapa blanda tiene 448 páginas, fecha 2025-01-13 e isbn13 9788410359239.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "categorias",
-        "autores"
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa es La huérfana de Auschwitz (KING), también de Anna Stuart, por compartir autora y marco de novela histórica. Este libro suma 448 páginas y se presenta con otro título y otro personaje en primer plano, la mujer con el tatuaje.",
+      "texto": "La huérfana de Auschwitz (KING), también de Anna Stuart, comparte autora y ambientación en el pasado con La mujer con el tatuaje. Se diferencia en el centro del título: una huérfana vinculada a Auschwitz frente a una mujer definida por un tatuaje.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791387788193"
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "820cec4de75e5bd7",
+  "fuente_hash": "d020896b2ca250a2",
   "origen": "meta-web"
 }

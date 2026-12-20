@@ -4,18 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la trilogía iniciada con Ciudad en llamas y quiere leer su cierre. Quien no haya leído las entregas anteriores puede perderse parte de la historia, porque el título lo identifica como el cierre de la trilogía.",
+      "texto": "Cerrar la trilogía iniciada con Ciudad en llamas es lo que hace Ciudad en ruinas: El esperado cierre de la trilogía iniciada con Ciudad en llamas (HARPERBOLSILLO), de Don Winslow. Quien ya leyó el inicio encuentra aquí el desenlace anunciado.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 464 páginas se leen con calma en casa y se guardan bien en la estantería. En Kindle se lleva entero en el móvil y facilita continuar la lectura larga fuera de casa.",
+      "texto": "Harper Bolsillo reúne 464 páginas en tapa blanda, con opción Kindle. Ciudad en ruinas: El esperado cierre de la trilogía iniciada con Ciudad en llamas (HARPERBOLSILLO) no figura en audiolibro.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Muerte en Cornualles (HARPERBOLSILLO) sitúa la muerte en Cornualles; Ciudad en ruinas: El esperado cierre de la trilogía iniciada con Ciudad en llamas (HARPERBOLSILLO) cierra una trilogía urbana. Comparten colección y misterio, con lugar británico en uno y cierre de saga en el otro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410644076"
       ]
     }
   ],

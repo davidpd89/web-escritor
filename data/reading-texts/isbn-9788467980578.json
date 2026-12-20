@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 48 páginas de fantasía ilustrada firmadas por Mikey Please, resulta accesible para lectores jóvenes o para una sesión breve; no encaja con quien busca una novela larga ni tramas de adultos. La edición de Norma Editorial mantiene el castellano como idioma de lectura.",
+      "texto": "Mikey Please plantea La cueva cercana al cafe como cómic infantil de fantasía de 48 páginas. Su brevedad lo sitúa en una lectura completa corta, distinta de una novela infantil extensa.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La cueva cercana al cafe se ofrece en Tapa dura, un acabado resistente para 48 páginas que soporta bien el uso repetido y el regalo. No dispone de edición en tapa blanda, Kindle ni audiolibro en el catálogo actual.",
+      "texto": "Norma Editorial lo edita en tapa dura y suma 48 páginas en castellano. Es el único formato disponible para La cueva cercana al cafe.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mía Fantasía 10. La cueva de los monstruos: Volume 10 comparte la cueva como elemento del título, pero es el volumen 10 de Elisenda Roca. Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids) abre una serie numerada, mientras que La cueva cercana al cafe no lleva número en el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411583572",
+        "isbn-9788427223516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0060cb3d0c5f41f3",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

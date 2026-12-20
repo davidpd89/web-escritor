@@ -1,47 +1,42 @@
 {
   "id": "isbn-9791388586309",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va dirigido a quien gestiona transporte en empresa y quiere un manual específico de 180 páginas. No encaja con lectores de ficción o de ensayo general, porque su contenido es técnico y operativo.",
+      "texto": "La gestión empresarial de los desplazamientos constituye el ámbito de formación de este manual. El contenido COML0005 interesa a profesionales con responsabilidades en la organización de esta actividad dentro de una empresa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gestión del transporte en la empresa-COML0005, de Miguel Ángel Cañedo Fernández, se presenta en tapa blanda según los formatos disponibles. Con 180 páginas en la edición de Ediciones Playa Blanca en castellano, publicada el 2026-10-15, resiste el uso diario en oficina y formación, con espacio para notas y esquemas de rutas.",
+      "texto": "Con 180 páginas, el manual COML0005 se publica como un volumen de tapa blanda. Ediciones Playa Blanca presenta el texto de Miguel Ángel Cañedo Fernández en castellano, con fecha de publicación de octubre de 2026.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "formatos_disponibles",
         "editorial",
-        "edicion",
+        "autores",
         "idioma",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Atención al cliente con discapacidad en transporte de viajeros-COMT0007, de Miguel Ángel Cañedo Fernández, comparte autor y ámbito del transporte, pero este es gestión general y el otro atención a viajeros. Respecto a Protocolo de evacuación y primeros auxilios en autobuses-AFDP02, ambos son del mismo autor, uno enfocado a organización empresarial y otro a protocolos de seguridad.",
+      "texto": "Protocolo de actuación para conductores ante un accidente de tráfico-TMVI0028 comparte con COML0005 el ámbito profesional de la movilidad. TMVI0028 se especializa en la respuesta del conductor ante un siniestro vial, mientras que COML0005 estudia la gestión de la actividad desde la perspectiva empresarial.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388586262",
-        "isbn-9791388586132"
+        "isbn-9788411354738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b028166ba5dff14",
-  "origen": "meta-web"
+  "fuente_hash": "9fd10a55ccf9fe32",
+  "origen": "chatgpt-web"
 }

@@ -4,33 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los bosques, la naturaleza y la mirada de los naturalistas sobre un entorno concreto. Su atención al Hayedo de Montejo lo diferencia de una obra de divulgación científica que recorra múltiples ecosistemas o disciplinas.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El Hayedo de Montejo constituye el centro de una obra dedicada a un bosque singular. Antonio López Lillo y Andrés Bermejo García plantean el acercamiento desde la perspectiva de dos naturalistas, en una edición perteneciente a la colección Ilustrados.",
+      "texto": "Antonio López Lillo y Andrés Bermejo García, dos naturalistas, recorren el Hayedo de Montejo en este volumen ilustrado. Su centro es ese bosque singular concreto, no una guía general de bosques.",
       "evidencias": [
         "titulo",
         "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Lunwerg Editores ofrece una edición en tapa dura de 128 páginas, incluida en la colección Ilustrados. La encuadernación rígida facilita conservar el volumen y consultarlo en papel, tanto por su contenido naturalista como por su presentación editorial.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Un bosque singular, el Hayedo de Montejo, se aborda desde el paseo de dos naturalistas, Antonio López Lillo y Andrés Bermejo García. Ilustrados marca el enfoque visual de Un paseo por el Hayedo de Montejo, publicado por Lunwerg Editores. La editorial lo incluye en ciencia, además de situarlo entre sus títulos ilustrados.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "128 páginas en tapa dura componen la edición de Lunwerg Editores. No consta tapa blanda ni Kindle para Un paseo por el Hayedo de Montejo: Dos naturalistas en un bosque singular (Ilustrados).",
+      "evidencias": [
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pequeño libro de la ecologia también se acerca a la naturaleza, desde la ecología en general. Este volumen se estrecha al Hayedo de Montejo y al paseo de Antonio López Lillo y Andrés Bermejo García.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467949193"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c6b184953a876705",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

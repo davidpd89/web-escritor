@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788468589480",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Educación para la seguridad vial, de Héctor Moreno Morillo, encaja con quien busca ensayo breve de 79 páginas sobre seguridad vial. Si no te interesa el ensayo sobre tráfico y educación vial, no encaja.",
+      "texto": "Seguridad vial y educación son los dos términos de Educación para la seguridad vial. Héctor Moreno Morillo firma este manual de formación de 79 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,31 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Educación para la seguridad vial está en Tapa blanda con 79 páginas de Bubok Publishing. Al ser breve, ese formato permite llevarlo al coche o al aula y consultarlo rápido.",
+      "texto": "79 páginas en tapa blanda forman Educación para la seguridad vial, de Héctor Moreno Morillo, en Bubok Publishing. La edición en castellano lleva fecha del 1 de diciembre de 2026. Es la única presentación recogida, sin Kindle ni tapa dura.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y tema con La unidad aérea policial como herramienta de intervención, de Héctor Moreno Morillo, pero Educación para la seguridad vial se centra en educación vial y no en medios aéreos. Frente a Perros potencialmente peligrosos, de Héctor Moreno Morillo, mantiene el tono de ensayo técnico y cambia el objeto de estudio.",
+      "texto": "Perros potencialmente peligrosos comparte la firma de Héctor Moreno Morillo con Educación para la seguridad vial. Aquel título se centra en perros potencialmente peligrosos; este, en educar para la seguridad vial.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788468586939",
         "isbn-9788468593241"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc068dedfecce036",
+  "fuente_hash": "652da57e6de8dd83",
   "origen": "meta-web"
 }

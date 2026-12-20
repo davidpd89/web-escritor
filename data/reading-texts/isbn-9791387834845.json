@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que empieza con libros breves, porque El gran viaje, de Chris Saunders, tiene 40 páginas. No encaja con quien ya busca capítulos largos o una novela infantil extensa.",
+      "texto": "El gran viaje, de Chris Saunders, está destinado al público infantil. Su título presenta un viaje como asunto central y Nubeocho lo publica dentro de su catálogo para niños. La obra se presenta en castellano y pertenece al ámbito de la literatura infantil.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El gran viaje, de Chris Saunders, viene en tapa dura, el formato que mejor aguanta un libro infantil de 40 páginas que se abre muchas veces. La cubierta rígida protege las esquinas en la mochila y ayuda a apoyarlo para mirar las páginas con calma. Es la única opción disponible, sin edición para pantalla.",
+      "texto": "El gran viaje cuenta con 40 páginas y encuadernación en tapa dura. Nubeocho publica esta edición infantil en castellano de Chris Saunders, identificada mediante el ISBN 9791387834845. El volumen corresponde a la publicación fechada el 2026-10-05.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cata la suricata. Un viaje misterioso. Vol.2: UN VIAJE MISTERIOSO (Álbumes ilustrados), de Mireia Aleu, comparte con El gran viaje el motivo narrativo del desplazamiento. Mireia Aleu añade expresamente un componente misterioso y una protagonista identificada como Cata la suricata; Chris Saunders utiliza un título centrado en la dimensión del viaje. La comparación diferencia una aventura con personaje y misterio anunciados de otra identificada por el recorrido.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788484707028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fdcd452595f3c676",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

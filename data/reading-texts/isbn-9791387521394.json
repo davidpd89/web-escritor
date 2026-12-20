@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jorge Mínguez firma Miro pasar el Río para quien lee ensayo y filosofía en castellano. Quien busque una trama novelada con personajes y desenlace quedará fuera de ese planteamiento.",
+      "texto": "Miro pasar el Río convierte la mirada sobre un río en punto de partida del ensayo. Jorge Mínguez escribe 232 páginas situadas entre el ensayo y la filosofía. Abada Editores lo publicó en castellano el 17 de febrero de 2026.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias"
+        "categorias",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "232 páginas de Miro pasar el Río, de Jorge Mínguez, caben en tapa blanda de Abada Editores para leer ensayo y filosofía con lápiz en la mano. Al ser el único formato disponible, quien quiera consultarlo en el móvil o escucharlo tendrá que conformarse con el papel, ligero para mochila y para volver atrás sin perder el hilo.",
+      "texto": "Abada Editores fecha Miro pasar el Río el 17 de febrero de 2026. Jorge Mínguez aparece en tapa blanda, con 232 páginas en castellano y ISBN 9791387521394. No figura otra presentación entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "titulo",
+        "sinopsis_editorial",
         "autores",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de una lucidez incómoda, de Javier Del Campo Rupérez, adopta la forma de diario anunciada en el título, frente a la mirada al río de Jorge Mínguez. De lo que no se puede hablar (Narrativa), de Ángel Barahona Plaza, pone el límite del lenguaje en primer plano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788494733956",
+        "isbn-9791388449154"
       ]
     }
   ],

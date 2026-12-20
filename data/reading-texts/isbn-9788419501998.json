@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños que siguen Unicornia y disfrutan de la fantasía y los bailes con magia. No encaja con quien busca una lectura para adultos ni un libro independiente, porque el título lo identifica como el n.º 6.",
+      "texto": "Un baile hechizado es el motivo infantil que anuncia Ana Punset. Unicornia 6 - Un baile hechizado: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) pertenece a Universo Unicornia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,11 +13,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Montena. Con 128 páginas y purpurina en la cubierta, es un volumen ligero para llevar y leer en ratos sueltos.",
+      "texto": "Fechado el 2023-09-07, el volumen 6 de Montena tiene 128 páginas en tapa blanda. Su cubierta con purpurina y su ISBN 9788419501998 corresponden a la única opción entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "fecha_publicacion",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Unicornia 10 - Una fiesta de pijamas: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) también gira en torno a una celebración. Aquí la celebración es un baile hechizado, no una fiesta de pijamas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419975676"
       ]
     }
   ],

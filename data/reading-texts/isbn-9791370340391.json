@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con pequeños lectores interesados en los animales y la temática detectivesca. Sus 10 páginas de cartón están orientadas a las primeras experiencias con los libros, más que a quienes buscan una novela de misterio extensa.",
+      "texto": "Misterio con una llama detective es la propuesta que anuncia La llama detective (Camino misterioso) para público infantil. Susaeta Ediciones lo publicó en castellano el 13 de febrero de 2026.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro permite organizar una actividad de lectura compartida alrededor de la figura de una llama detective. Un adulto puede acompañar al pequeño mientras pasa las páginas y plantearle preguntas relacionadas con el misterio que sugiere el título.",
+      "texto": "Acompañar a la llama detective por el Camino misterioso permite anticipar qué pista o desvío traerá la página siguiente antes de girarla. El trayecto se reparte en 10 páginas de cartón, así que cada avance ocupa una parte breve del recorrido. Al terminar, volver al inicio permite rehacer el camino fijándose en lo que antes pasó desapercibido.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "categorias"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con páginas de cartón facilita el manejo del ejemplar por manos pequeñas. Su extensión de 10 páginas permite incorporarlo a una rutina de lectura breve y repetir la actividad con frecuencia.",
+      "texto": "La referencia 9791370340391 corresponde a Tapa dura y no admite una segunda presentación registrada. Esa es, por tanto, la edición de La llama detective (Camino misterioso) que ofrece Susaeta Ediciones.",
       "evidencias": [
+        "isbn13",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El unicornio perdido (Camino misterioso) comparte Camino misterioso con La llama detective, aunque su centro es un unicornio perdido. La sirena curiosa (Camino misterioso) conserva la colección y sustituye a la llama por una sirena.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370340414",
+        "isbn-9791370340407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "997d2a2ccb5589c8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

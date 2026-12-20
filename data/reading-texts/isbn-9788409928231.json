@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788409928231",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a odontólogos, responsables de clínicas dentales y personal interesado en incorporar herramientas de inteligencia artificial a su actividad profesional. La protección de los datos de pacientes delimita su enfoque frente a los manuales generales de informática o programación.",
+      "texto": "Clínica dental y ChatGPT se cruzan en el libro de María Peñarrocha Diago, dentro de Colección Inteligencia Clínica. El subtítulo pone el foco en proteger datos de pacientes al usar inteligencia artificial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 200 páginas en castellano y puede utilizarse como material de consulta en la clínica, con anotaciones sobre su aplicación profesional. Kindle permite localizar conceptos relacionados con la inteligencia artificial y la privacidad de los pacientes desde un dispositivo electrónico.",
+      "texto": "María Peñarrocha Diago publica ChatGPT para tu clínica dental en tapa blanda y Kindle dentro de Colección Inteligencia Clínica. El impreso de Ediciones G10 suma 200 páginas en castellano, con ISBN 9788409928231.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "titulo"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gestión de Procesos de Negocio (BPM). De la estrategia a la automatización inteligente con inteligencia artificial aplica inteligencia artificial a procesos de negocio. ChatGPT para tu clínica dental la traslada a una clínica dental y a datos de pacientes.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388349799"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a51e9b3c1f7e844f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dff244dcea2b5f59",
+  "origen": "meta-web"
 }

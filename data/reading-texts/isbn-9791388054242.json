@@ -4,19 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en sesiones breves y disfruta de un libro que se puede retomar poema a poema. Sus 156 páginas lo hacen accesible, aunque no encaja con quien busca una narración continua con argumento.",
+      "texto": "Susana Benet contrapone en Buenos días, medianoche (La Cruz del Sur) el saludo de la mañana y la medianoche ya desde el título. Es un volumen de poesía de 156 páginas publicado por Editorial Pre-Textos en La Cruz del Sur, con fecha del 2026-06-03. Quien lea poesía en castellano y siga esa colección encuentra aquí el poemario de Susana Benet.",
       "evidencias": [
+        "autores",
         "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, un formato ligero para llevar el libro en el bolso y leerlo en ratos sueltos. Sus 156 páginas se prestan a la lectura pausada y a volver a los poemas.",
+      "texto": "Editorial Pre-Textos presenta Buenos días, medianoche (La Cruz del Sur) en castellano y en tapa blanda. La edición de Susana Benet suma 156 páginas, salió el 2026-06-03 y lleva el ISBN 9791388054242. No hay Kindle ni audiolibro entre los formatos disponibles para este título de La Cruz del Sur.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chico católico (La Cruz del Sur), de Justo Navarro, comparte la colección La Cruz del Sur con Buenos días, medianoche (La Cruz del Sur). Susana Benet se apoya en el contraste horario del título, frente al chico católico de Justo Navarro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388054020"
       ]
     }
   ],

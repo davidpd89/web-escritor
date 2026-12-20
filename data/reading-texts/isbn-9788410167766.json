@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788410167766",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La abogacía en la promoción y protección de los derechos de las personas con discapacidad reúne estudios en homenaje a Óscar Moral Ortega para perfiles jurídicos. Quien no trabaje ni estudie derecho encontrará un enfoque especializado, con 400 páginas.",
+      "texto": "Óscar Moral Ortega recibe el homenaje de estos estudios sobre abogacía y derechos de las personas con discapacidad. CERMI (Comité Español de Representantes de Personas con Discapacidad) firma un volumen de derecho de 400 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para consultar estudios sobre abogacía y derechos de las personas con discapacidad, las 400 páginas en tapa dura de Ediciones Cinca se abren mejor sobre una mesa y resisten volver una y otra vez al mismo capítulo. Entre los formatos disponibles figura únicamente esa edición rígida, sin alternativa en tapa blanda para llevarla ligera ni en Kindle para buscar texto en pantalla. Quien lo compre para despacho, biblioteca o regalo profesional gana durabilidad y pierde comodidad de transporte.",
+      "texto": "Ediciones Cinca presenta en tapa dura La abogacía en la promoción y protección de los derechos de las personas con discapacidad: Estudios en homenaje a Óscar Moral Ortega: 95 (Cermi.es). Son 400 páginas y no consta otro formato disponible.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Protección de las personas con discapacidad electrodependientes ante emergencias del suministro energético: 97 (Cermi.es), de Gloria Álvarez Ramírez, comparte colección Cermi.es y tema de discapacidad. Diferencias y desigualdades. A propósito de las Observaciones generales del Comité sobre los derechos de las personas con discapacidad, de Begoña Consuegra Cano, se centra en las Observaciones generales, frente al homenaje a Óscar Moral Ortega.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388556029",
+        "isbn-9791370477127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27a4d468647b528f",
+  "fuente_hash": "7f005de1feda7f76",
   "origen": "meta-web"
 }

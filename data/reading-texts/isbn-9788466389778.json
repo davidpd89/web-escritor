@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jano García plantea en el subtítulo que la ignorancia es más peligrosa que la maldad, una tesis de ensayo y política para quien discute ideas públicas. Quien busque una novela con personajes o un manual práctico paso a paso no tiene aquí ese tipo de lectura.",
+      "texto": "La relación entre ignorancia, maldad y poder constituye el eje anunciado de El triunfo de la estupidez: Por qué la ignorancia es más peligrosa que la maldad (Best Seller | Ficción). Jano García presenta un ensayo vinculado con la política y la historia, cuyo planteamiento central cuestiona el peligro que representa la ignorancia.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "304 páginas en libro de bolsillo de Penguin Bolsillo se prestan a leer y subrayar en desplazamientos sin cargar una edición grande. La tapa blanda disponible es la opción para guardar El triunfo de la estupidez: Por qué la ignorancia es más peligrosa que la maldad (Best Seller | Ficción) junto a otros ensayos.",
+      "texto": "El triunfo de la estupidez: Por qué la ignorancia es más peligrosa que la maldad (Best Seller | Ficción) cuenta con 304 páginas en formato de bolsillo. Penguin Bolsillo publica esta edición de tapa blanda en castellano, con ISBN 9788466389778.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "edicion",
+        "formato_edicion",
         "editorial",
-        "formatos_disponibles",
-        "titulo"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ocaso de la democracia: La seducción del autoritarismo (Best Seller | Ficción) y El triunfo de la estupidez: Por qué la ignorancia es más peligrosa que la maldad (Best Seller | Ficción) relacionan comportamientos humanos con problemas políticos. Anne Applebaum sitúa el foco en el atractivo del autoritarismo; Jano García plantea la ignorancia como un peligro mayor que la maldad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466376105"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c5bafd82f6810780",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

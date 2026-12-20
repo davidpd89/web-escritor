@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que buscan misterio, coraje y amistad en el universo Labubu. Con 176 páginas, no es un álbum breve para primeros lectores ni una novela para adultos.",
+      "texto": "Labubu protagoniza una novela de misterio, coraje y amistad escrita por Mélysie Delaine. El universo Labubu marca la diferencia frente a una aventura infantil sin personaje previo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Labubu al rescate. El universo Labubu en una novela llena de misterio, coraje y amistad (FICCIÓN), de Mélysie Delaine, viene en tapa dura con 176 páginas en castellano. La cubierta rígida protege mejor un libro infantil que se relee, se presta o viaja en la mochila del colegio. A cambio, pesa más que una edición blanda y no hay opción en Kindle entre los formatos disponibles para leerlo en pantalla.",
+      "texto": "Magazzini Salani publica 176 páginas en tapa dura. También hay Kindle para leer Labubu al rescate en pantalla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arta Máximo Squad 2 - Misterio en el maldito campamento (Lo más visto) también sitúa el misterio en el centro. Labubu al rescate. El universo Labubu en una novela llena de misterio, coraje y amistad (FICCIÓN) se apoya en Labubu, no en un campamento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419501929"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "341ed1b3f1194dbc",
+  "fuente_hash": "dd778a4aee078ac9",
   "origen": "meta-web"
 }

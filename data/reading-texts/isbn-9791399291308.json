@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 6 de Las aventuras de sira y encaja con lectores que buscan aventuras en castellano de 144 páginas con protagonista infantil. No encaja con quien busca ensayo para adultos o novela extensa, porque el libro se mueve en Aventuras e Infantil y juvenil.",
+      "texto": "Sira y el secreto de una momia dan título a esta aventura de Emmanuel Montiel dentro de Las aventuras de sira. El título lo identifica como el n.º 6, un dato clave si se sigue la serie en orden. Está clasificado en aventuras e infantil y juvenil, con 144 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, con 144 páginas de Travel Bug que resisten mejor el uso en mochila y el préstamo. No hay en esta ficha edición en tapa blanda, Kindle o audiolibro para este título.",
+      "texto": "Travel Bug publica Sira. El secreto de la momia: 6 (Las aventuras de sira) en tapa dura. Son 144 páginas en castellano y no consta otro formato.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto del volcán, de Nathalie Pons, comparte la fórmula del secreto, pero cambia la momia por un volcán. Cleopatra en el espacio 3 - El secreto de las tablas del tiempo (Ficción Kids), de Mike Maihack, desplaza ese secreto al espacio y a las tablas del tiempo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427222847",
+        "isbn-9791388238246"
       ]
     }
   ],

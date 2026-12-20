@@ -1,27 +1,41 @@
 {
   "id": "isbn-9789566260295",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cultiva en maceta o contenedores y quiere una guía práctica de huertos urbanos, como indica el título de Paula Rosales. Quien no tenga plantas ni espacio para cultivar le sacará menos partido a sus 196 páginas.",
+      "texto": "Paula Rosales se centra en cosechar en maceta y contenedores en Huertos urbanos: Cosecha en maceta y contenedores. Quien cultiva en ciudad sin parcela y necesita ese formato concreto de huerto tiene 196 páginas sobre ello.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se puede consultar junto a las macetas y volver a los apartados que hagan falta. En Kindle se lleva en el móvil para revisar un dato mientras se trabaja en el huerto.",
+      "texto": "Mercurio Editorial ofrece 196 páginas en tapa blanda y también en Kindle. La diferencia para Huertos urbanos: Cosecha en maceta y contenedores es el soporte; no hay audiolibro ni tapa dura.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche La Ordenatriz (Limpieza, orden y felicidad + Los trucos de La Ordenatriz: Las tareas del hogar son infinitas, pero con La Ordenatriz tendrás la vida más fácil (Prácticos), de Bego La Ordenatriz, es práctico y doméstico como el huerto en maceta, pero trata de limpieza y orden. Guía de supervivencia nupcial: Organiza tu boda paso a paso, planifica con método y celébralo a lo grande (Aprender hoy) también organiza paso a paso, aunque una boda y no un cultivo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408294450",
+        "isbn-9791387869793"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abdc398db3f48a5f",
+  "fuente_hash": "8232267d35075718",
   "origen": "meta-web"
 }

@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores de poesía interesados en la expresión literaria del amor platónico. Su naturaleza de poemario lo diferencia de las novelas románticas, por lo que encaja menos con quienes buscan una relación amorosa desarrollada mediante una trama narrativa.",
+      "texto": "Un amar platónico ordena este poemario de Neblina Ninel Vega Salazar. Quien lea poesía amorosa breve encontrará esa materia anunciada ya en Mi Gigante: Poemario de un amar platónico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 78 páginas de la edición en tapa blanda permiten alternar una lectura completa con la relectura pausada de poemas concretos. El ejemplar físico también puede utilizarse como regalo vinculado a la temática amorosa del libro.",
+      "texto": "Casa Editorial Vésá lo edita en tapa blanda con 78 páginas. Es el único formato disponible para esta edición en castellano.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la noche, de Ugo Foscolo, comparte el terreno poético, pero su título remite a la noche y no a un amar platónico. Mi Gigante concentra su propuesta en esa figura del gigante y en el amor no correspondido que anuncia el subtítulo.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370332082"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "69cd8ebd871c9c12",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

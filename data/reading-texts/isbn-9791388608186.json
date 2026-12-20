@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791388608186",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personal sanitario que necesita pautas de protección, bioseguridad y salud ocupacional en el entorno asistencial. No encaja con quien busque un tratado extenso, porque su contenido se concentra en 32 páginas de consulta directa para el trabajo diario.",
+      "texto": "Personal sanitario es el destinatario nombrado en Prevención de riesgos laborales para el personal sanitario: Protección, bioseguridad y salud ocupacional en el entorno asistencial. Zenaida Paulina Jiménez Romero, Yomar de Jesús Galarza Chacón y Nour Iman Hasane acotan el tema a protección y bioseguridad en el entorno asistencial.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 32 páginas, un formato ligero para llevar en el bolsillo de la bata o dejar en el puesto de trabajo. Esa brevedad lo hace útil como referencia rápida durante la jornada asistencial.",
+      "texto": "Palmito Books reúne en 32 páginas en tapa blanda la protección, la bioseguridad y la salud ocupacional del personal sanitario. Zenaida Paulina Jiménez Romero, Yomar de Jesús Galarza Chacón y Nour Iman Hasane firman esta edición en castellano, fechada el 2026-11-13.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Principios básicos en la prevención de riesgos laborales, de Margarita Sánchez Ibáñez, trata la prevención sin limitarla en el título al personal sanitario. Comunicación efectiva en salud: Guía práctica para el personal sanitario., de Hanan El Founti Akhayad, Namira Sbai Boumara y Amina Mohamed Mohamed, comparte destinatario, pero se centra en comunicación y no en bioseguridad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388535512",
+        "isbn-9791388502811"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "665797b85e12c41b",
+  "fuente_hash": "348af2bfb5b5c0b5",
   "origen": "meta-web"
 }

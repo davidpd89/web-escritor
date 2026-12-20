@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788484554769",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quien busca el texto del pregón de Navidad de Sevilla de 2026. Encaja con lectores de Religión y espiritualidad que siguen a Andrés Luque Teruel; no encaja con quien busca una novela o un ensayo largo, porque consta de 34 páginas.",
+      "texto": "Andrés Luque Teruel firma Xilx pregón navidad Sevilla 2026 como una pieza breve de 34 páginas vinculada a la Navidad en Sevilla. Encaja con quien busca el texto de un pregón local antes que un tratado extenso. Su extensión reducida limita el desarrollo doctrinal frente a obras de mayor aliento.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,29 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda en edición grapada de Fundación Cajasol. Con 34 páginas, es un formato ligero para guardar el programa del acto y llevarlo a la lectura del pregón.",
+      "texto": "Treinta y cuatro páginas reúne la edición de Fundación Cajasol en grapado, catalogada en tapa blanda como única opción disponible. El ejemplar apareció en castellano el 2026-11-09 bajo el ISBN 9788484554769, sin edición Kindle ni audiolibro. Esa encuadernación ligera define su presencia en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "edicion",
+        "formato_edicion",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Juan Martínez Montañés: Un maestro determinante visto desde otra perspectiva, de Andrés Luque Teruel, comparte autoría con Xilx pregón navidad Sevilla 2026. Uno aborda imaginería y estudio histórico-artístico, el otro un pregón navideño; el enfoque cambia de investigación a texto de ocasión dentro de la misma editorial.",
+      "texto": "En contraste con Juan Martínez Montañés: Un maestro determinante visto desde otra perspectiva, de Andrés Luque Teruel, aquí pesa el formato de pregón festivo y no la monografía artística del mismo autor. Tampoco coincide en alcance con Auténtico: El Viaje Hacia Tu Verdadero Ser, de Yoelvin Andres Molina, al apoyarse en una cita concreta de Sevilla.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399033342"
+        "isbn-9791399033342",
+        "isbn-9781735229089"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef0478a60b849fe5",
-  "origen": "meta-web"
+  "fuente_hash": "13f00bc7a8fcff23",
+  "origen": "gemini-web"
 }

@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer Memorias de un solterón, de Emilia Pardo Bazán, en castellano y dentro de clásicos y narrativa contemporánea. Con 224 páginas en tapa blanda de Editorial Balduque, encaja menos si no se lee clásicos en este formato o no se busca edición breve.",
+      "texto": "El giro irónico de un narrador que se contradice al escribir atrae a quienes leen Memorias de un solterón de Emilia Pardo Bazán. Mauro Pareja empieza defendiendo las ventajas de vivir solo, pero Feíta Neira desplaza el centro de sus notas. Ella trabaja dando clases y se mueve con independencia.",
       "evidencias": [
         "titulo",
         "autores",
-        "idioma",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como una comedia de costumbres articulada en primera persona, donde la defensa inicial de la soltería se desarma por dentro. La tensión nace de la distancia entre la teoría del protagonista y la presencia de Feíta.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, único formato. Las 224 páginas de la edición de Editorial Balduque se llevan fácil y se abren con comodidad para lectura continuada sin necesidad de Kindle.",
+      "texto": "Tapa blanda es el soporte fijado por Editorial Balduque S.l. para estas 224 páginas en español, anunciadas para enero de 2027. El ISBN 9791399337679 delimita esta edición sin variantes de tapa dura ni audio en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Insolación, de Emilia Pardo Bazán, comparte autora y la inclusión en clásicos y narrativa contemporánea, con extensión distinta. Respecto a La Tribuna (Clásicos), de Emilia Pardo Bazán, también de Emilia Pardo Bazán, coincide en época y editorial y se diferencia por ser Memorias de un solterón una novela más corta de 224 páginas.",
+      "texto": "Frente a Insolación, de Emilia Pardo Bazán, que sigue a Asís Taboada en la feria de San Isidro, Memorias de un solterón adopta el formato confesional de Mauro Pareja. Con La Tribuna (Clásicos), de Emilia Pardo Bazán, comparte época y autora pero abandona el foco en el discurso de la soltería.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399337624",
@@ -43,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fab11ab49bbf0933",
-  "origen": "meta-web"
+  "fuente_hash": "26aaa893ab112700",
+  "origen": "gemini-web"
 }

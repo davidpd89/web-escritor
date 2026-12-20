@@ -4,23 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica que aceptan una lectura larga de 512 páginas. No encaja con quien busque una novela breve o ambientada solo en el presente.",
+      "texto": "La frontera lleva su nombre (Ficción) pertenece a la novela histórica y sitúa la idea de frontera en el centro de su título. Elena Moreno Scheredre firma una obra de ficción que la editorial vincula también con la narrativa contemporánea y los asuntos familiares. Su extensión es de 512 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se puede leer en tapa blanda o Kindle, y con 512 páginas esa elección pesa de verdad. En papel se subraya y se deja en estantería, pero abulta en bolso y cansa en trayectos; en Kindle se lleva entera en el móvil y se retoma en cualquier sitio. Para regalo, la tapa blanda se entrega mejor; para leer a diario fuera de casa, gana el digital.",
+      "texto": "La frontera lleva su nombre (Ficción) puede elegirse en tapa blanda o Kindle. La versión impresa de Grijalbo tiene 512 páginas y está publicada en castellano; Kindle constituye la alternativa digital de esta novela de Elena Moreno Scheredre.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de La Perfección: Un puente de historia y sentimientos entre Galicia y América (HARPERBOLSILLO) comparte con La frontera lleva su nombre (Ficción) el interés por la ficción histórica y los espacios geográficos que condicionan las relaciones humanas. Lola Fernández Pazos identifica expresamente Galicia y América como extremos de su historia, mientras que Elena Moreno Scheredre utiliza la frontera como referencia central sin concretar un territorio en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410644083"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f0c09847d58b7e08",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack Nieve en verano, vol. 1 y 2, de Haruka Kawachi, reúne dos volúmenes dentro del cómic y la novela gráfica. Sus 368 páginas se orientan a lectores que prefieren la narración gráfica y buscan una obra vinculada al romance y la fantasía. Quien quiera una novela convencional escrita principalmente en prosa encontrará otro tipo de lectura.",
+      "texto": "Haruka Kawachi reúne los volúmenes 1 y 2 de Nieve en verano en un pack. Quien empieza la serie obtiene aquí esos dos volúmenes juntos, según indica el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los dos volúmenes de Pack Nieve en verano, vol. 1 y 2 se ofrecen juntos en tapa blanda, con 368 páginas en total. El formato físico permite consultar las páginas ilustradas directamente sobre papel y conservar ambos volúmenes como conjunto. La compra corresponde al pack identificado en el título, no a un volumen individual.",
+      "texto": "Ediciones Tomodomo agrupa 368 páginas en tapa blanda. Pack Nieve en verano, vol. 1 y 2 consta en ese único formato.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Castillos en el mar, volumen 2, de Wendy Martin, comparte la lectura por volúmenes con Pack Nieve en verano, vol. 1 y 2. Wendy Martin ofrece un volumen 2 suelto; Haruka Kawachi junta los volúmenes 1 y 2 en un pack.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388034633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3afed857fbe5c349",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

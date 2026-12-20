@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que disfrutan de la ciencia ficción combinada con elementos humorísticos. Esa combinación de géneros lo distancia de las lecturas destinadas a quienes prefieren una ficción estrictamente realista o un tratamiento exclusivamente solemne de sus temas.",
+      "texto": "Ciencia ficción y humor se cruzan en Cuna de Gato / Cat's Cradle, de Kurt Vonnegut. El doble título, en castellano e inglés, identifica esta edición de Blackie Books.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La versión en tapa blanda reúne 312 páginas escritas en castellano. Su encuadernación flexible permite transportar el volumen durante los desplazamientos y mantener una lectura continuada en papel sin recurrir a dispositivos electrónicos.",
+      "texto": "312 páginas en tapa blanda forman Cuna de Gato / Cat's Cradle, de Kurt Vonnegut, en Blackie Books. La edición en castellano del 2026-06-23 se limita a ese impreso. Kindle no aparece entre los formatos disponibles, así que la compra es en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Madre Noche, de Kurt Vonnegut, comparte autor con Cuna de Gato / Cat's Cradle. La diferencia visible está en el encuadre: ciencia ficción y humor aquí, frente al título único de Madre Noche.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387748838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7cc3d1c7eccc204e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

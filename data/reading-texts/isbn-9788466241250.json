@@ -1,38 +1,53 @@
 {
   "id": "isbn-9788466241250",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes desean aprender a dibujar cómics mediante ejemplos visuales. Su finalidad didáctica lo diferencia de las novelas gráficas destinadas a lectores que buscan seguir una historia.",
+      "texto": "Dibujar cómic practicando con más de 1.500 ilustraciones de ejemplo es el trabajo que plantean Curtis y Tappenden. El título lo identifica como el n.º 3 de El Comic, con 256 páginas para quien busca una guía visual y no solo teoría.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Libsa reúne 256 páginas en castellano y presenta una encuadernación en tapa dura. El título anuncia más de 1.500 ilustraciones de ejemplo destinadas al aprendizaje del dibujo.",
+      "texto": "Libsa fechó el 2019-06-03 esta Guía Práctica del Cómic en tapa dura y castellano. Sus 256 páginas se distinguen por anunciar más de 1.500 ilustraciones de ejemplo y por llevar el n.º 3 de El Comic en el título.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
+        "fecha_publicacion",
+        "titulo",
+        "edicion",
         "idioma",
-        "formato_edicion",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura resulta funcional para consultar repetidamente las ilustraciones durante las sesiones de dibujo. Sus 256 páginas conforman un volumen de trabajo que puede mantenerse junto al material utilizado para practicar.",
+      "texto": "Curtis y Tappenden ocupan 256 páginas en tapa dura de Libsa, pensadas para mirar las más de 1.500 ilustraciones de ejemplo. No hay Kindle ni audiolibro recogidos para esta guía de dibujo.",
       "evidencias": [
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bestiario Yokai: Aprende a dibujar seres terroríficos y encantadores de la mitología japonesa. (DIBUJAR Y PINTAR), de Lance Red, acota el aprendizaje a seres de la mitología japonesa. Guía Práctica del Cómic amplía el foco al dibujo de cómic con más de 1.500 ilustraciones de ejemplo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789464991710"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb161dac377381f3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8a17cd9269569887",
+  "origen": "meta-web"
 }

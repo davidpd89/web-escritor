@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiera leer La Coquito, Novela, de Belda Joaquín, situada por la editorial en novela histórica. Quien busque un libro de chistes actuales no encontrará ese formato, porque se trata de una novela de 332 páginas.",
+      "texto": "Belda Joaquín firma La Coquito, Novela, clasificada por la editorial en novela histórica y escrita en castellano. Son 332 páginas de narración novelesca, una extensión de novela completa y no de relato breve. El título pone a La Coquito en el centro de esa propuesta.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El ISBN 9781021290762 corresponde a la salida en tapa blanda de Legare Street Press fechada el 2023-07-18. Reúne las 332 páginas en castellano en un solo volumen. No figura otra encuadernación entre los formatos disponibles.",
+      "evidencias": [
+        "isbn13",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda de Legare Street Press, en castellano y con fecha de publicación 2023-07-18. Con 332 páginas, la novela de Belda Joaquín se lee por capítulos en casa y se traslada bien en una bolsa para seguirla fuera. Al haber un solo formato, la elección es ese ejemplar en papel, pensado para la lectura seguida y para guardarlo en la estantería.",
+      "modulo": "lecturas_afines",
+      "texto": "La contaduria: Pasillo cómico en un acto y en verso se presenta como pieza breve en verso, mientras La Coquito, Novela es una novela. Comparten el tono cómico que anuncia el pasillo, pero difieren en forma: acto único frente a narración novelesca.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas",
-        "autores"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021201720"
       ]
     }
   ],

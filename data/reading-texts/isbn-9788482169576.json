@@ -1,33 +1,42 @@
 {
   "id": "isbn-9788482169576",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara paseos por bosques de Navarra y quiere una guía centrada en ese territorio, escrita por Iñaki Vigor Magallón. No encaja con quien busque una novela o una lectura de ficción, porque es un libro de viajes y tiempo libre de 152 páginas.",
+      "texto": "Navarra y sus bosques ordenan los paseos de Iñaki Vigor Magallón en el volumen 73 de Euskal Herria liburuak. La propuesta se sitúa en viajes y tiempo libre, con un territorio concreto como eje.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Sua Edizioak tiene 152 páginas en castellano sobre paseos por los bosques de Navarra, de Iñaki Vigor Magallón. En papel se puede consultar en casa para elegir el paseo, marcar la página y llevarla después en la mochila para revisarla durante la salida. Su extensión contenida la hace más práctica para transportar que una guía voluminosa de viajes.",
+      "texto": "Sua Edizioak publica Paseos por los bosques más bellos de Navarra: 73 (Euskal Herria liburuak) en tapa blanda. La edición tiene 152 páginas en castellano y no suma Kindle a los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sendero litoral de la costa de Barcelona: De Barcelona a la Costa Brava: 28 (Catalunya), de Argemir Gonzalez Estevez, también organiza el recorrido por un territorio nombrado. Sierra de la Albera y Cap de Creus: Guia de viaje y rutas de montaña: 73 (El mundo de los Pirineos), de Jordi Bastart i Casse, cambia los bosques de Navarra por rutas de montaña.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788482169552",
+        "isbn-9788482169538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed85736e0f3b6185",
+  "fuente_hash": "9a30c20d6a1e8a49",
   "origen": "meta-web"
 }

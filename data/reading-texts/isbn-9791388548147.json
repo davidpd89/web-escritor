@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el desarrollo personal y en planteamientos articulados en torno a una imagen central, los cuatro templos del título. Quien busque una novela o un ensayo académico encontrará un enfoque distinto. Tiene 258 páginas y está escrito en castellano por Anton Petrov Ivanov.",
+      "texto": "Anton Petrov Ivanov plantea en Los Cuatro Templos del Destino un recorrido de crecimiento personal estructurado en cuatro ejes simbólicos. Resulta adecuado para quienes buscan marcos conceptuales propios antes que técnicas conductuales aisladas.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas",
-        "idioma",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda de Templo Vivo Ediciones. Con 258 páginas, es un libro de papel pensado para leer por partes y retomar capítulos. Su tamaño lo hace más cómodo en casa que para llevar a diario en un bolsillo.",
+      "texto": "De 258 páginas en tapa blanda, Los Cuatro Templos del Destino se sitúa en un tramo intermedio entre el folleto y el tratado largo. Templo Vivo Ediciones firma tanto el sello editorial como la referencia Tapa blanda · Templo Vivo Ediciones. No convive con edición digital ni alternativa en el catálogo; su registro indica idioma es, ISBN 9791388548147 y fecha 2026-12-15.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Casi siempre me caigo bien: Guía práctica y cuaderno de trabajo para superar la inseguridad y reconstruir tu autoestima, de Maria Romar, prescinde del formato de cuaderno de ejercicios centrado en la autoestima. Con El dinero también se educa: Herramientas y valores para una vida más plena, de Álvaro Chamorro, coincide en la voluntad orientadora, pero no enfoca el problema en la educación financiera.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409954193",
+        "isbn-9791399319125"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "09a496e495663847",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

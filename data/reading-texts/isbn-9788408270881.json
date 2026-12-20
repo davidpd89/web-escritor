@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien quiere acercarse a Don Quijote de la Mancha (cómic), de Miguel de Cervantes, en 64 páginas de aventuras pensadas para público juvenil. Funciona como puerta de entrada visual al personaje antes de abordar ediciones más extensas. No encaja si se necesita el texto completo, notas de estudio o una lectura larga de Miguel de Cervantes.",
+      "texto": "Don Quijote de la Mancha (cómic) lleva a Miguel de Cervantes a un volumen de 64 páginas de Austral Editorial. La fecha citada es 2023-04-12. El paréntesis (cómic) y la brevedad lo separan de ediciones extensas del mismo título.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta práctica para hojear las 64 páginas y compartir el ejemplar. El Kindle conviene para leerlo en el móvil y guardarlo con otros cómics digitales.",
+      "texto": "Austral Editorial edita Don Quijote de la Mancha (cómic) con 64 páginas en tapa blanda. Kindle aparece como alternativa citada y no figura audiolibro. Miguel de Cervantes consta como autor en la edición del 2023-04-12.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Don Quijote de la Mancha: 1 (Cómic Clásico), también de Miguel de Cervantes, esta opción se presenta con el título Don Quijote de la Mancha (cómic). Don Quijote de la Mancha (Clásicos ilustrados) comparte protagonista y autor, pero su presentación no indica cómic en el título.",
+      "texto": "Don Quijote de la Mancha: 1 (Cómic Clásico), de Miguel de Cervantes, también anuncia cómic en el título. Frente a ese n.º 1, el volumen de Austral Editorial se titula solo Don Quijote de la Mancha (cómic).",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788466242851",
-        "isbn-9791387752385",
-        "isbn-9788468025384"
+        "isbn-9788466242851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "256200bac303333c",
+  "fuente_hash": "896c916f49e6e531",
   "origen": "meta-web"
 }

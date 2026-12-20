@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ritual de vida encaja con lectores que buscan narrativa contemporánea en castellano y disponen de tiempo para una lectura extensa. Sus 478 páginas se ajustan menos a quienes prefieren relatos breves o libros que puedan terminar en pocas sesiones.",
+      "texto": "Ritual de vida, de Lázaro García, se presenta como narrativa contemporánea de 478 páginas. La extensión y ese título de ritual cotidiano orientan a quien busca una novela larga, no un relato breve.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La versión Kindle evita transportar un volumen de 478 páginas y permite adaptar el tamaño de letra durante sesiones prolongadas. La tapa blanda ofrece una alternativa física para quienes prefieren utilizar marcapáginas y realizar anotaciones directamente sobre el papel.",
+      "texto": "Ritual de vida, de Lázaro García, puede leerse en tapa blanda o en Kindle, ambos de Editorial Letra Minúscula. El impreso en castellano tiene 478 páginas y fecha editorial del 26 de noviembre de 2026; el Kindle es la opción digital de la misma novela.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "David y el hombre que no existe, de Braulio Calle, plantea en su título un personaje ausente o irreal. Ritual de vida, en cambio, nombra una práctica repetida de la vida, sin un protagonista señalado en la cubierta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410909168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "83331dd73073a428",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

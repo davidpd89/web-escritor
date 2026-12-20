@@ -1,31 +1,48 @@
 {
   "id": "isbn-9791388476280",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su público potencial incluye aficionados a las grandes formaciones musicales y lectores que siguen las publicaciones de Eme Moragues. La referencia a las big bands distingue este volumen de los dedicados a compositores individuales. Su temática artística no corresponde a una lectura de entretenimiento narrativo.",
+      "texto": "Vol.Li + the Big bands III conviene a quien sigue the Big bands dentro de Obra musical eme moragues y quiere avanzar en orden tras la segunda entrega. Eme Moragues lo publica con El Séptimo Cielo en castellano, con fecha editorial 2026-10-01. Sus 101 páginas lo hacen más extenso que una entrega corta de la serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 101 páginas en una edición en castellano. Es una presentación manejable para alternar su consulta con otros volúmenes musicales del autor y mantener reunidas las publicaciones dedicadas a diferentes referencias artísticas.",
+      "texto": "101 páginas forman esta entrega en tapa blanda de El Séptimo Cielo, con ISBN 9791388476280. Es el único formato que consta para the Big bands III, sin versión Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "autores",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical eme moragues: Vol. L + the Big bands II es la entrega anterior de la misma subserie. Obra musical eme moragues: Vol. LII + the Big bands IV continúa después con el número siguiente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388476273",
+        "isbn-9791388476297",
+        "isbn-9791388476303",
+        "isbn-9791388476310",
+        "isbn-9791388476266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ede3dc60269b366",
-  "origen": "chatgpt-web"
+  "fuente_hash": "495078e17cfb27a0",
+  "origen": "meta-web"
 }

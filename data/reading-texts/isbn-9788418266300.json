@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que leen cómic y se interesan por una historia sobre la ansiedad, como anuncia el título. Tereza Kopecká y Tomáš Kopecký lo cuentan en 128 páginas; quien busque una novela solo en texto encontrará otro formato.",
+      "texto": "128 páginas de cómic juvenil cuentan en Pura locura: Anna supera la ansiedad (Cómic), de Tereza Kopecká y Tomáš Kopecký, cómo Anna supera la ansiedad. Dibbuks lo incluye también en autoayuda, novela juvenil y narrativa contemporánea, además de cómic y novela gráfica.",
       "evidencias": [
+        "numero_paginas",
+        "categorias",
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Dibbuks, así que la lectura de las 128 páginas se hace en papel siguiendo las viñetas de Tereza Kopecká y Tomáš Kopecký. Ese formato facilita volver atrás para revisar cómo Anna afronta la ansiedad, compartir el ejemplar con otro lector juvenil o regalarlo ya cerrado como cómic. Quien prefiera leer en el móvil o en un lector electrónico no tiene aquí esa alternativa.",
+      "texto": "Dibbuks edita Pura locura: Anna supera la ansiedad (Cómic), de Tereza Kopecká y Tomáš Kopecký, en Tapa blanda de 128 páginas, en castellano, el 11 de marzo de 2026. No hay Kindle para este cómic juvenil sobre la ansiedad de Anna.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El león de marzo núm. 03: 3 numera su entrega y nombra un león de marzo, mientras Pura locura: Anna supera la ansiedad (Cómic) nombra a Anna y su ansiedad. El león de marzo núm. 18 avanza esa numeración frente al volumen único de Anna.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387885359",
+        "isbn-9791387885731"
       ]
     }
   ],

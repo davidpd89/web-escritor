@@ -1,27 +1,43 @@
 {
   "id": "isbn-9788427242296",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca no ficción de tiempo libre centrada en recuerdos, según anuncia Desbloqueando recuerdos (No ficción crossover). No es la elección de quien espera una novela con personajes y trama continuada de Laura Rincón.",
+      "texto": "Desbloqueando recuerdos (No ficción crossover), de Laura Rincón, se ubica en ocio y aficiones con 160 páginas. El paréntesis No ficción crossover avisa de que no es una novela de Laura Rincón.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, formato que protege mejor un libro de 160 páginas pensado para consultarlo y conservarlo. Para regalo, esa encuadernación presenta el ejemplar con más presencia que una rústica.",
+      "texto": "Molino edita Desbloqueando recuerdos (No ficción crossover), de Laura Rincón, en tapa dura de 160 páginas. Los formatos disponibles se quedan en esa tapa dura, sin tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "365 curiosidades asombrosas sobre los mundiales de fútbol: ¡Conviértete en el mayor experto en mundiales y descubre los datos, las anécdotas y los ... de la historia! (No ficción infantil), de Diana Seguí Jiménez, gira sobre mundiales de fútbol. Desbloqueando recuerdos (No ficción crossover), de Laura Rincón, apunta en cambio a los recuerdos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427256224"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0278d871a39560af",
+  "fuente_hash": "09623d8aadf0c341",
   "origen": "meta-web"
 }

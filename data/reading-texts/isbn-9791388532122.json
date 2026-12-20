@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca (B)andadas como lectura de poesía en castellano firmada por David Rejas Plazas. Editorial Autografía lo incluye en poesía y sus 80 páginas se prestan a lectura breve y pausada. No encaja con quien espera novela, ensayo argumentativo o manual con pasos.",
+      "texto": "David Rejas Plazas titula su libro de poesía (B)andadas, con la B entre paréntesis. Ese juego gráfico distingue el título sin indicar colección, serie ni tema territorial. Editorial Autografía lo publica en castellano el 2026-10-22.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, (B)andadas con 80 páginas resulta ligero para llevar y para anotar versos al margen. Es el único entre los formatos disponibles y funciona bien para lectura en mesa y para regalo. La edición de Editorial Autografía en tapa blanda mantiene el objeto manejable.",
+      "texto": "(B)andadas, de David Rejas Plazas, aparece en Editorial Autografía solo en tapa blanda. Son 80 páginas en castellano de poesía, publicadas el 2026-10-22. Sin Kindle ni audiolibro, el único modo de leerlo es ese impreso de 80 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canto a mi tierra, de Juan Pérez García, orienta su título hacia la tierra propia. (B)andadas, de David Rejas Plazas, opta por una palabra partida con paréntesis y sin referencia territorial en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388532344"
       ]
     }
   ],

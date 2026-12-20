@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños pequeños que muestran interés por el fútbol y disfrutan manipulando libros. Las ruedas y las solapas favorecen una experiencia de juego físico, distinta de la lectura que buscan quienes quieren conocer las reglas o la historia de este deporte.",
+      "texto": "Pequeñas manitas y el fútbol definen el destinatario infantil de Ban Ban Bani - ¡Juego al fútbol! Carys Bexington lo plantea como libro de cartón con solapas, no como guía de reglas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "edicion"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El juego consiste en pasar las páginas, manipular las ruedas y levantar las solapas. Sus 12 páginas permiten alternar la exploración autónoma con momentos de lectura acompañada en los que el adulto puede conversar con el niño sobre el fútbol.",
+      "texto": "Ruedas en cada página y solapas marcan el juego en Ban Ban Bani - ¡Juego al fútbol! (Pequeñas manitas). Se manipula página a página en sus 12 páginas de cartón, siguiendo el desplazamiento que anuncia el título.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -22,17 +22,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura y cartón está concebida para la manipulación infantil. Sus 12 páginas incorporan elementos móviles cuyo uso requiere el soporte físico, especialmente durante las sesiones de juego compartido.",
+      "texto": "Penguin Kids lo edita como libro de cartón, registrado en tapa dura entre los formatos disponibles. Son 12 páginas en castellano, coherentes con las ruedas y las solapas de cada página.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "edicion",
+        "formatos_disponibles",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juego de busca y encuentra. Los colores - pequeñas manitas comparte la referencia a pequeñas manitas, pero su juego es buscar colores y no seguir ruedas de fútbol. El fútbol - Guía para superfans (Pequeñas guías) coincide en el fútbol y se diferencia al presentarse como guía para superfans.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781806070275",
+        "isbn-9791039583497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6ea072a31c40f37a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

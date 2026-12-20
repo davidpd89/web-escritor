@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que lee álbumes ilustrados, como indica el título de Alice Melvin, William Snow, Elena Gallo Krahe. Sus 34 páginas no encajan con quien busque una novela infantil larga.",
+      "texto": "Ratón va a la montaña (Álbumes ilustrados) es una obra infantil centrada en un ratón y su desplazamiento hacia la montaña. Alice Melvin, William Snow y Elena Gallo Krahe presentan esta historia dentro de Álbumes ilustrados, con una extensión de 34 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura cuida un álbum ilustrado de 34 páginas de Alice Melvin, William Snow, Elena Gallo Krahe, pensado para mirar y releer. La cubierta rígida sostiene mejor el ejemplar cuando se lee en compañía y protege las esquinas en la estantería infantil. Al ser breve, el peso no estorba para llevarlo de una habitación a otra.",
+      "texto": "Las 34 páginas de Ratón va a la montaña (Álbumes ilustrados) se presentan en tapa dura. Editorial Luis Vives publica esta edición en castellano de Alice Melvin, William Snow y Elena Gallo Krahe, con fecha del 15 de octubre de 2026 y el ISBN 9788414074107. El volumen pertenece a Álbumes ilustrados.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
         "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La increíble casa del bosque (Álbumes ilustrados), de Elena Selena, comparte con Ratón va a la montaña (Álbumes ilustrados) la presencia de un entorno natural y su pertenencia a Álbumes ilustrados. La primera sitúa el interés en una casa del bosque; la obra de Alice Melvin, William Snow y Elena Gallo Krahe presenta a un ratón que se dirige a la montaña.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788414065266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "22deea20db528e1d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788418086748",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien organiza su estancia en Tanzania y busca una guía en castellano de 408 páginas. Tanzania (Petit Futé), de Alhena Fábrica de Contenidos S.L Alhenamedia, pertenece a la colección Petit Futé. Quien busque una novela o un relato, y no una guía práctica, puede no encontrar aquí lo que busca.",
+      "texto": "Tanzania es el destino que cubre Tanzania (Petit Futé), una guía de viajes de Alhena Fábrica de Contenidos S.L Alhenamedia. Su pertenencia a Petit Futé la sitúa dentro de una colección de guías geográficas centradas en destinos concretos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato que facilita llevar las 408 páginas en la maleta y consultarla durante el viaje. Sirve para marcar rutas, alojamientos y lugares que visitar. No hay edición en tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Alhenamedia publica Tanzania (Petit Futé) en tapa blanda, con 408 páginas en castellano. La edición lleva el ISBN 9788418086748 y tiene fecha de publicación editorial del 2026-07-02, datos que identifican este volumen de la colección Petit Futé.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Albania (Petit fute) comparte con Tanzania (Petit Futé) su pertenencia a una colección de guías de viaje centradas en países concretos. La primera, firmada por Varios autores, está dedicada a Albania; la segunda, de Alhena Fábrica de Contenidos S.L Alhenamedia, se centra en Tanzania y cuenta con 408 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418086793"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b169143033622ac8",
-  "origen": "meta-web"
+  "fuente_hash": "a70310890944b199",
+  "origen": "copilot-web"
 }

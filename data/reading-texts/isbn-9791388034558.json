@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Northranger, de Rey Terciero, combina romance, público juvenil y cómic y novela gráfica en 240 páginas. Quien busque solo texto sin dibujo, una historia adulta o una novela larga en prosa puede mirar otro título.",
+      "texto": "Northranger, de Rey Terciero, es una novela gráfica de romance juvenil. Su propuesta combina una historia romántica con narración gráfica, por lo que el componente visual forma parte de la lectura. Hachette publica la obra en castellano dentro de su oferta de cómic juvenil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "240 páginas en tapa blanda permiten ver las viñetas en papel y compartir el ejemplar. Kindle facilita llevarlo en un dispositivo, con la lectura ligada a la pantalla.",
+      "texto": "Northranger puede elegirse en tapa blanda o Kindle. La edición impresa de Hachette tiene 240 páginas, mientras que Kindle ofrece la alternativa digital de esta novela gráfica de Rey Terciero. La extensión indicada corresponde a la versión en papel.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bloom nº 01 (Cómic infantil juvenil), de Kevin Panetta, Savanna Ganucheau, comparte con Northranger la narración gráfica dirigida al público juvenil. La diferencia está en su presentación: Bloom nº 01 (Cómic infantil juvenil) se identifica como una entrega numerada, mientras que Northranger se presenta como una obra de romance juvenil sin numeración en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413426129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b9592dc59e3ff35d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

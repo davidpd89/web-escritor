@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Khaled Hosseini es el autor de Cometas en el cielo / The Kite Runner, narrativa contemporánea en castellano. Quien prefiera lecturas breves o de género fantástico tendrá aquí una novela de 384 páginas.",
+      "texto": "Khaled Hosseini firma Cometas en el cielo / The Kite Runner, narrativa contemporánea en castellano. La edición alcanza 384 páginas.",
       "evidencias": [
         "autores",
         "titulo",
         "categorias",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Penguin Random House Grupo Editorial lo publica en tapa blanda, formato cómodo para sesiones largas. Sus 384 páginas piden mochila o bolso amplio si se lleva fuera de casa.",
+      "texto": "Penguin Random House Grupo Editorial publica Cometas en el cielo / The Kite Runner en tapa blanda. Son 384 páginas, sin otro formato disponible.",
       "evidencias": [
         "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El jardín de las obedientes / The Garden of the Obedient, de Mónica Castellanos, comparte la presentación bilingüe del título, aunque cambia las cometas por un jardín. Esos huesos bajo la Ceiba / Those Bones Under the Ceiba, de Susana Corcuera, también ofrece título en castellano e inglés con una imagen muy distinta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073880374",
+        "isbn-9786073876193"
       ]
     }
   ],

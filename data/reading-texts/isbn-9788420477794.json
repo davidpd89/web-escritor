@@ -4,19 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una obra breve de Ariel Florencia Richards. Sus 168 páginas dejan fuera a quien prefiera una novela extensa o una lectura infantil.",
+      "texto": "Ariel Florencia Richards publica Inacabada dentro de Mapa de las lenguas e Hispánica. Quien sigue narrativa contemporánea en esa colección de Alfaguara tiene aquí un título breve de 168 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, un formato manejable para sus 168 páginas y para llevarlo fuera de casa. Quien busque leer en el móvil o escuchar no tiene aquí esa opción entre los formatos disponibles.",
+      "texto": "168 páginas en tapa blanda tiene Inacabada (Mapa de las lenguas) (Hispánica) en Alfaguara, desde el 2024-03-07. Ariel Florencia Richards queda en ese impreso identificado como Tapa blanda · Alfaguara, dentro de Mapa de las lenguas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La víspera (Hispánica), de Manuel Jabois, comparte la colección Hispánica con Inacabada. Ariel Florencia Richards firma un título de una palabra, frente a La víspera (Hispánica) de Manuel Jabois.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410299887"
       ]
     }
   ],

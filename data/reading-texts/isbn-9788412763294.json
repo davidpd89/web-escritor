@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee narrativa contemporánea adulta y quiere Appius y Virginia, de Gertrude Eileen Trevelyan, en una edición de Editorial Tránsito de 292 páginas. No encaja igual con quien busque cómic, poesía, lectura infantil o una novela juvenil breve.",
+      "texto": "Gertrude Eileen Trevelyan pone a Appius y Virginia en el título de esta narrativa contemporánea publicada el 2024-03-20. La novela se extiende durante 292 páginas y se apoya en esos dos nombres propios como centro de la propuesta.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Appius y Virginia, de Gertrude Eileen Trevelyan, consta solo en tapa blanda de Editorial Tránsito, en castellano y con 292 páginas de narrativa contemporánea. El papel cabe en una bolsa para leer fuera de casa y permite marcar el punto con un papel, pero no hay Kindle ni audiolibro para seguir en el móvil o escuchando en un trayecto.",
+      "texto": "Editorial Tránsito edita Appius y Virginia en tapa blanda, sin Kindle ni audiolibro entre los formatos disponibles. Esa presentación impresa suma 292 páginas en castellano y data del 2024-03-20.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro vacío / Los años falsos (SIN COLECCION) comparte el terreno narrativo con Appius y Virginia. Josefina Vicens reúne dos títulos en uno; Gertrude Eileen Trevelyan nombra a Appius y Virginia.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412440171"
       ]
     }
   ],

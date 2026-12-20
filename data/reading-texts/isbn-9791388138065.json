@@ -1,34 +1,36 @@
 {
   "id": "isbn-9791388138065",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales y estudiantes que necesitan el Tratado de Farmacoepidemiología y Farmacovigilancia. Volumen II: Farmacovigilancia: 56 (Otras publicaciones) de Francisco J. de Abajo Iglesias y Gabriela Alonso Martínez. No encaja con quien busca manuales generales de tiempo libre, porque son 728 páginas centradas en farmacovigilancia.",
+      "texto": "El estudio de la seguridad de los medicamentos mediante la farmacovigilancia centra el interés formativo de este volumen. El tratado de Francisco J. de Abajo Iglesias y Gabriela Alonso Martínez corresponde al ámbito universitario y profesional de las ciencias de la salud.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 728 páginas en edición de Editorial Universidad de Alcalá sirven para estudio prolongado y consulta con notas al margen. Al ser el único formato disponible, no ofrece lectura ligera en el móvil ni escucha.",
+      "texto": "Con 728 páginas, el volumen II presenta una encuadernación en tapa blanda bajo el sello Editorial Universidad de Alcalá. Su publicación en castellano corresponde al 13 de octubre de 2026 dentro de Otras publicaciones.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
+        "formato_edicion",
         "editorial",
-        "edicion"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Tratado de Farmacoepidemiología y Farmacovigilancia. Volumen I: Farmacoepidemiología: 56 (Otras publicaciones), del mismo equipo, este Volumen II se centra solo en Farmacovigilancia. Comparten autoría y carácter técnico, pero el Volumen I cubre farmacoepidemiología y este segundo volumen desarrolla la vigilancia posterior.",
+      "texto": "Tratado de Farmacoepidemiología y Farmacovigilancia. Volumen I: Farmacoepidemiología: 56 (Otras publicaciones) constituye la otra parte temática del mismo tratado. Ambos estudian disciplinas vinculadas a los medicamentos, pero el volumen I se ocupa de la farmacoepidemiología y el volumen II de la farmacovigilancia.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -39,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e79e7762ebe519e",
-  "origen": "meta-web"
+  "fuente_hash": "442ce2d061893cad",
+  "origen": "chatgpt-web"
 }

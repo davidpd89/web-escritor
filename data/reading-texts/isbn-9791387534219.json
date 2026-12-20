@@ -4,19 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en cómo los móviles alteran nuestro comportamiento, como anuncia el subtítulo de Aarón Fernández del Olmo. Sus 344 páginas piden una lectura seguida sobre hábitos y atención. No encaja con quien busca instrucciones técnicas para configurar un teléfono.",
+      "texto": "Cómo los móviles alteran nuestro comportamiento es la pregunta de Aarón Fernández del Olmo. El cerebro hackeado: Cómo los móviles alteran nuestro comportamiento une cerebro y móviles desde el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 344 páginas se prestan a subrayar y volver a capítulos concretos en casa. En Kindle se lleva en el móvil o en el lector electrónico y se lee por tramos fuera de casa.",
+      "texto": "Kailas Editorial ofrece 344 páginas en tapa blanda y edición Kindle. No consta audiolibro entre los formatos de El cerebro hackeado: Cómo los móviles alteran nuestro comportamiento.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cerebro en reposo: Descubre cómo la ciencia y el arte de no hacer nada pueden mejorar tu vida (Divulgación) opone reposo y no hacer nada al cerebro hackeado por los móviles. Dormir para vivir: La ciencia del descanso en la era del cansancio desplaza el tema al descanso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387534271",
+        "isbn-9788449345685"
       ]
     }
   ],

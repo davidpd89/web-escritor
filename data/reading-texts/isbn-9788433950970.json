@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primera sangre (Compactos) de Amélie Nothomb encaja con lectores de narrativa contemporánea que quieren una novela breve de 152 páginas. No encaja con quien busque fantasía o terror, porque la editorial la sitúa en familia y crianza, historia y narrativa contemporánea.",
+      "texto": "Primera sangre (Compactos) pertenece a la narrativa contemporánea de Amélie Nothomb y se relaciona también con la historia y los asuntos familiares. Su publicación dentro de Compactos, de Editorial Anagrama, sitúa la obra en una colección narrativa de la autora.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Primera sangre (Compactos) con 152 páginas se lleva con poco peso y se lee en pocas sentadas. Al estar disponible en Tapa blanda, es el formato previsto por Editorial Anagrama para esta edición en castellano.",
+      "texto": "Primera sangre (Compactos) tiene 152 páginas en tapa blanda, dentro de la colección Compactos de Editorial Anagrama. Esta edición en castellano mantiene el formato impreso de la colección para una obra de Amélie Nothomb vinculada también a la historia y los asuntos familiares. Su publicación está fechada el 2026-09-30 y su ISBN es 9788433950970.",
       "evidencias": [
         "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sabotaje amoroso: 689 (Compactos) comparte con Primera sangre (Compactos) la autoría de Amélie Nothomb y su pertenencia a Compactos. Los títulos señalan asuntos diferentes: El sabotaje amoroso introduce una referencia sentimental, mientras que Primera sangre utiliza una expresión vinculada a la violencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433977939"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "260c52f5e1df948a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

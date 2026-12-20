@@ -1,33 +1,43 @@
 {
   "id": "isbn-9788411186766",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corazón, envejecimiento y ejercicio: 123 (Educació. Sèrie Materials), de Francisco Javier Chorro Gascó y José Viña Ribes, trata materias relacionadas con la salud y la ciencia. Sus 436 páginas y su clasificación como manual lo orientan hacia lectores interesados en estudiar esas disciplinas. No responde al perfil de quien busca una novela o una lectura de ficción.",
+      "texto": "Corazón, envejecimiento y ejercicio: 123 (Educació. Sèrie Materials) trata la relación entre corazón, envejecimiento y ejercicio. Francisco Javier Chorro Gascó y José Viña Ribes firman un manual de 436 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para estudiar sus 436 páginas, Corazón, envejecimiento y ejercicio: 123 (Educació. Sèrie Materials) ofrece una edición física de cubierta flexible. Publicacions de la Universitat de València publica este volumen en tapa blanda, un formato que permite subrayar, añadir notas y consultar contenidos durante el estudio. Su extensión aconseja utilizar una mesa cuando se necesite trabajar con el libro abierto durante periodos prolongados.",
+      "texto": "436 páginas en tapa blanda forman el volumen 123 de Educació. Sèrie Materials. Publicacions de la Universitat de València lo edita en castellano con ISBN 9788411186766. La fecha consignada es el 3 de febrero de 2026.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
         "editorial",
-        "edicion",
-        "categorias"
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Género, ejercicio, salud y calidad de vida en el envejecimiento: Guía de la Red de Investigación HEALTHY-AGE comparte los ejes de ejercicio y envejecimiento. Corazón, envejecimiento y ejercicio: 123 (Educació. Sèrie Materials) añade el corazón como foco explícito y forma parte de Educació. Sèrie Materials.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370477677"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "221905919c0828b8",
-  "origen": "copilot-web"
+  "fuente_hash": "d7d3128634190841",
+  "origen": "meta-web"
 }

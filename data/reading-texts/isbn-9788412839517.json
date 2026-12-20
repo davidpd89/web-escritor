@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para público infantil, con Ludwig y un rinoceronte como protagonistas del título de Noemi Schneider. Sus 40 páginas lo sitúan en lecturas breves, no en una novela infantil larga.",
+      "texto": "Noemi Schneider reúne a Ludwig y un rinoceronte en un libro infantil de la colección Rosa y manzana. Lóguez Ediciones lo publica el 2025-06-12 con 40 páginas en castellano. Esa extensión breve y la pareja del título definen su propuesta.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ludwig y el rinoceronte (Rosa y manzana), de Noemi Schneider, se presenta en tapa dura de Lóguez Ediciones. Para un libro infantil de 40 páginas, esa cubierta rígida protege mejor las esquinas en lecturas repetidas y al guardarlo en la estantería del peque. También se presta a regalo, mientras que su brevedad hace innecesaria una edición digital para transportarlo.",
+      "texto": "Lóguez Ediciones encuaderna en tapa dura las 40 páginas de Ludwig y el rinoceronte (Rosa y manzana). La salida está fechada el 2025-06-12 y es en castellano. No consta otra presentación.",
       "evidencias": [
         "titulo",
-        "autores",
-        "formatos_disponibles",
         "editorial",
-        "categorias",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caminos de la filosofía (ASTROLABIO FILOSOFIA) plantea la filosofía para otro tipo de lectura. Ludwig y el rinoceronte (Rosa y manzana) la acerca en formato infantil de 40 páginas con Ludwig y un rinoceronte.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431328054"
       ]
     }
   ],

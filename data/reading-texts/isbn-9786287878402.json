@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de ensayo interesados en las teorías conspirativas desde el ámbito de la no ficción. Por su temática y orientación editorial, se distingue de las novelas de suspense que utilizan las conspiraciones como argumento narrativo.",
+      "texto": "Gabriel León aborda las teorías conspirativas en 144 páginas, entre psicología y divulgación científica. Es una lectura adulta breve para quien quiere entender ese fenómeno sin un tratado extenso.",
       "evidencias": [
+        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones B publica este ensayo sobre teorías conspirativas en tapa blanda, con 144 páginas en castellano. Su extensión permite repartir la lectura entre varias sesiones sin manejar un volumen demasiado grueso. El formato en papel facilita subrayar argumentos, señalar conceptos y volver a determinados pasajes para contrastarlos con otras lecturas sobre el mismo tema.",
+      "texto": "144 páginas en tapa blanda publica Ediciones B para Teorías conspirativas / Conspiracy Theories, de Gabriel León. El título bilingüe se mantiene en esta edición en castellano, entre psicología y divulgación científica. Los formatos disponibles no incluyen Kindle.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "editorial",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cerebro en reposo: Descubre cómo la ciencia y el arte de no hacer nada pueden mejorar tu vida (Divulgación) se centra en no hacer nada, frente a las teorías conspirativas. La trampa de la emoción: Neurociencia para recuperar la razón y proteger el cerebro en la era del caos (Imago Mundi) pone el acento en emoción y neurociencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788449345685",
+        "isbn-9788423369751"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "548f408634912cd4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

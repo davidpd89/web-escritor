@@ -1,28 +1,43 @@
 {
   "id": "isbn-9786123186067",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en infraestructura y necesita pasar de la estrategia empresarial a la ejecución de obra con contratos. No encaja si busca ficción o divulgación general, porque Gestión de contratos en proyectos de infraestructura: De la estrategia empresarial a la ejecución de obra es de Jorge Kuong Rodríguez y la editorial lo incluye en ciencia.",
+      "texto": "Gestión de contratos en proyectos de infraestructura: De la estrategia empresarial a la ejecución de obra, de Jorge Kuong Rodríguez, se centra en la gestión contractual durante el desarrollo de proyectos de infraestructura. Su enfoque interesa a profesionales y estudiantes de gestión de proyectos que necesitan relacionar las decisiones empresariales con la fase de ejecución de obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La tapa blanda, con 216 páginas, sirve para consultar en obra y anotar cláusulas; el Kindle permite llevarlo entero en el móvil y buscar términos de contratación.",
+      "texto": "Gestión de contratos en proyectos de infraestructura: De la estrategia empresarial a la ejecución de obra se ofrece en tapa blanda y Kindle. La edición impresa de Editorial UPC tiene 216 páginas y está publicada en castellano. Kindle constituye la alternativa digital, mientras que el ejemplar en papel lleva el ISBN 9786123186067.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La pmo invisible: Gestión de proyectos holónica para despachos de arquitectura, ingeniería y consultoría de 15 a 50 personas, de Jordi Folch Ayuso, comparte con Gestión de contratos en proyectos de infraestructura: De la estrategia empresarial a la ejecución de obra su orientación hacia la gestión de proyectos técnicos. El primero se centra en la organización de despachos profesionales, mientras que el segundo aborda los contratos desde la estrategia empresarial hasta la ejecución de obra.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409935536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e6518edef8cb2cb",
-  "origen": "meta-web"
+  "fuente_hash": "28351d7f3ef76e6f",
+  "origen": "copilot-web"
 }

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a quienes buscan una lectura poética en castellano y prefieren alternar este género con otras lecturas. Sus 90 páginas responden a un interés literario diferente del de quienes buscan una novela con personajes y una trama continuada.",
+      "texto": "Lectores de poesía breve vinculados a la serie Baños del Carmen tienen en Último refugio: 1123 (Baños del Carmen) una entrega de Josep Anton Soldevila. La obra se inscribe en la lírica en castellano editada por Ediciones Vitruvio. Encaja con quien busca composiciones condensadas antes que tramas extensas o crónica histórica.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 90 páginas de poesía en castellano. Su extensión permite llevar el ejemplar consigo, distribuir la lectura en distintos momentos del día y volver a los textos ya leídos.",
+      "texto": "Abarca 90 páginas en tapa blanda dentro del catálogo de Ediciones Vitruvio, fechado el 23 de noviembre de 2026. El registro no contempla alternativas en tapa dura, e-book ni audio para este título. Sus 90 páginas concentran el poemario en una tirada compacta.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Poesía completa: 1041 (Baños del Carmen), de Álvaro Pombo, comparte la adscripción a Baños del Carmen, pero se aparta por su extensión de 90 páginas frente a un corpus completo. Respecto a Andamios invisibles, de Manuel Pinos Quílez, mantiene el terreno poético con una numeración y un sello editorial propios.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399003284",
+        "isbn-9788410241886"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a4d34a1c7c4c7809",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

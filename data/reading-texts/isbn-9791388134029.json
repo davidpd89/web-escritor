@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que buscan una obra de José Vicente Rubio Eire de 266 páginas, publicada por Distrito 93. La presentación editorial la relaciona también con narrativa contemporánea. Quien prefiera lecturas muy breves o alejadas de la novela histórica deberá contar con esa extensión y ese enfoque.",
+      "texto": "Novela histórica y narrativa contemporánea son las dos etiquetas que Distrito 93 asigna a El ruido de las sombras. José Vicente Rubio Eire lo firma en solitario, en castellano y con publicación del 1 de diciembre de 2025. Quien busca ficción histórica reciente, fuera de una serie anunciada en el título, tiene aquí esos datos para situarlo.",
       "evidencias": [
-        "categorias",
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
         "editorial",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Distrito 93. Sus 266 páginas de novela histórica se llevan mejor en ese formato para leer El ruido de las sombras en trayectos o fuera de casa. Si se va a releer o prestar, una tapa dura protegería más, pero no consta esa opción.",
+      "texto": "266 páginas suma la rústica de Distrito 93 para El ruido de las sombras. Su ISBN 9791388134029 corresponde a esa tapa blanda en castellano, sin Kindle ni audiolibro registrados. Tampoco consta una versión en tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "editorial",
+        "titulo",
+        "isbn13",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La doncella guerrera, de Teresa Ruiz de Azúa, se acerca por el terreno histórico que sugiere su título. El ruido de las sombras se separa por la firma de José Vicente Rubio Eire y por no llevar subtítulo de serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409947737"
       ]
     }
   ],

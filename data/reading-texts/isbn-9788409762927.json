@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gato, la rosa y la muerte, de Joe Ryder, reúne relatos de terror y misterio en 258 páginas de Editorial Runaris. Encaja con quien prefiere piezas breves y un tono oscuro para leer a ratos, sin comprometerse con una única trama larga. Quien busque romance o una novela extensa con un solo arco encontrará otro tipo de lectura.",
+      "texto": "Joe Ryder reúne en El gato, la rosa y la muerte un libro incluido en relatos por Editorial Runaris. El gato, la rosa y la muerte del título marcan los tres elementos que quien lo abra va a encontrar anunciados.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Joe Ryder aparece en tapa blanda de Editorial Runaris con 258 páginas de relatos. Ese soporte permite cerrar un relato, dejar un marcador y retomar el siguiente sin peso excesivo en la mesilla o en el bolso. No figura Kindle entre los formatos disponibles, así que no se puede leer en el móvil entre sesiones.",
+      "texto": "Editorial Runaris lo incluye en relatos y lo encuaderna en tapa blanda con 258 páginas en castellano: El gato, la rosa y la muerte, de Joe Ryder. La fecha editorial registrada es el 2026-02-12 y el ISBN 9788409762927 corresponde a esa edición. Sin Kindle ni audiolibro, no hay forma digital de leer esos relatos en esta ficha.",
       "evidencias": [
-        "autores",
         "editorial",
-        "numero_paginas",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El guardián de Chamberí: Relatos de terror y misterio comparte el formato de relatos con El gato, la rosa y la muerte. Aquel anuncia terror y misterio en el subtítulo y varios autores; este firma Joe Ryder en solitario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387643645"
       ]
     }
   ],

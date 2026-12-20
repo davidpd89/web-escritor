@@ -1,34 +1,36 @@
 {
   "id": "isbn-9791388476211",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al jazz y lectores que siguen las publicaciones musicales de Eme Moragues. Su temática resulta menos adecuada para quienes prefieren historias de ficción o buscan lecturas ajenas al ámbito musical.",
+      "texto": "Vol. XLIV + el jazz XI sirve a quien recorre el jazz por entregas numeradas en Obra musical eme moragues y busca la XI. Eme Moragues la edita en castellano, con publicación editorial el 2026-10-01.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 94 páginas, la edición en tapa blanda ofrece un volumen musical de extensión contenida. El formato físico permite conservarlo junto a otras publicaciones del autor y manejarlo durante sesiones breves de lectura o consulta.",
+      "texto": "94 páginas componen el Vol. XLIV en tapa blanda de El Séptimo Cielo, con ISBN 9791388476211 y texto en castellano. el jazz XI aparece solo en esa tapa blanda dentro de los formatos disponibles. Con 94 páginas, la entrega de Eme Moragues se acerca a las cien.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "editorial",
+        "isbn13",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Obra musical eme moragues: Vol. I + ludwig van Beethoven y Obra musical eme moragues: Vol. II + Franz Joseph haydn pertenecen a la producción musical del mismo autor. Frente a las referencias a compositores de esos títulos, este volumen incorpora el jazz como elemento temático diferenciador.",
+      "texto": "Obra musical eme moragues: Vol. IV + Georg Friedrich Händel comparte serie, pero nombra a Georg Friedrich Händel en vez del jazz. Obra musical eme moragues: Vol. III + Johann Sebastian Bach también se organiza por compositor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388200526",
@@ -41,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b93a2d80c26f5c6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0814be5abe905068",
+  "origen": "meta-web"
 }

@@ -1,31 +1,43 @@
 {
   "id": "isbn-9791388017186",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La experiencia espiritual del amor es el eje temático anunciado por El fuego del amor: Incendium Amoris (Llama de amor viva), de Richard Rolle. Sus 222 páginas se orientan a lectores interesados en textos religiosos y en la reflexión sobre la espiritualidad. No es la elección correspondiente a quien busca una novela romántica convencional, pese a la presencia de la palabra amor en el título.",
+      "texto": "Richard Rolle y el Incendium Amoris sitúan la lectura en el fuego del amor como imagen espiritual. La mención Llama de amor viva refuerza ese eje para quien busca religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Cántico publica El fuego del amor: Incendium Amoris (Llama de amor viva) en tapa blanda, con 222 páginas. Esta presentación permite mantener el texto en papel para una lectura continuada o una consulta pausada de sus pasajes. Por extensión, se trata de un volumen manejable dentro de una colección personal de obras religiosas.",
+      "texto": "222 páginas en tapa blanda forman la edición de Editorial Cántico en castellano. No hay otro formato disponible para El fuego del amor: Incendium Amoris (Llama de amor viva).",
       "evidencias": [
         "titulo",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección) se centra en Alberto Iniesta y las periferias, frente al fuego del amor de Richard Rolle. Caer y levantarse. 12 razones para seguir ordena su propuesta en 12 razones, una estructura distinta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425439919",
+        "isbn-9788413685762"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f4be4c9b56539d9",
-  "origen": "copilot-web"
+  "fuente_hash": "02edf36caf796bb9",
+  "origen": "meta-web"
 }

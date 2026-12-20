@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de misterio y aventuras, según la clasificación editorial de Las sombras de la noche (Principar Noir) de Eva Björg. Tiene 360 páginas, una extensión propia de una novela para varias sesiones. No encaja con quien busque una lectura infantil o un relato breve.",
+      "texto": "Eva Björg firma Las sombras de la noche (Principar Noir), novela de 360 páginas que Principal de los Libros incluye en misterio y aventuras. Principar Noir anuncia el tono noir ya desde la colección. Quien busca una novela larga de misterio tiene aquí esa extensión y ese marco.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, en la edición de Principal de los Libros. Sus 360 páginas se transportan mejor en ese formato que en una edición rígida del mismo grosor. No consta opción en Kindle ni en audiolibro para leer o escuchar en el móvil.",
+      "texto": "360 páginas en tapa blanda suma Principal de los Libros para Las sombras de la noche (Principar Noir). Hay además Kindle, con publicación en castellano el 9 de marzo de 2026. Entre tapa blanda y Kindle se reparten los dos formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pacto de las sombras (Inspectora Julia Arrondo 3) (Éxitos) comparte las sombras en el título y suma una inspectora identificada. Destello azul, de Ann Cleeves, se aparta porque su título no anuncia serie ni inspectora.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424548",
+        "isbn-9788401036293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a08a2b29cffb287",
+  "fuente_hash": "87507ee64f0c9db0",
   "origen": "meta-web"
 }

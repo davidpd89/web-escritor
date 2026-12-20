@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía interesados en la exploración del cuerpo, el deseo homoerótico y los límites de lo tabú. No resulta adecuado para quienes buscan lírica amable o prefieren evitar imágenes de violencia y referencias explícitas a prácticas del BDSM.",
+      "texto": "Camilo Jaramillo convoca a un testigo del deseo en un poemario de sensibilidad homoerótica, cuerpo y hambre. La violencia, la mística y la animalidad aparecen como vías de ese apetito.",
       "evidencias": [
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Las hambres: 625, de Camilo Jaramillo, propone una lectura poética de tono crudo donde la voz lírica convierte el apetito carnal y espiritual en espectáculo. Sus versos se mueven entre la mística, el instinto animal y el erotismo transgresor para indagar en la psique y la redención.",
+      "texto": "Una voz poética interpela a quien lee como testigo de un deseo que transgrede la norma y a veces toma tonalidad caníbal. Camilo Jaramillo mueve ese hambre entre mística, animalidad, BDSM y una sensibilidad homoerótica centrada en el cuerpo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta obra se edita únicamente en tapa blanda por Valparaíso Ediciones, un formato ligero y manejable para sus 100 páginas de poesía en castellano. Al tener una extensión contenida, resulta práctico para leer en desplazamientos o subrayar y anotar directamente en el papel.",
+      "texto": "100 páginas en tapa blanda forman Las hambres: 625, de Camilo Jaramillo, en Valparaíso Ediciones. La edición en castellano está fechada el 2026-11-03 y no figura Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pensamientos estériles pregunta qué puede hacer un poema con el deseo, la sangre y el cuerpo que cambia. Las hambres: 625 comparte ese territorio corporal, pero lo ordena alrededor del hambre, la mística y una sensibilidad homoerótica.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433951403"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5851d7612c6e8b1a",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

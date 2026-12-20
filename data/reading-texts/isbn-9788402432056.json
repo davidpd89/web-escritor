@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguidores del humor gráfico y las aventuras en viñetas encuentran en Súper Humor Superlópez 19 - El trastero infinito | El Supergrupo contra el Papa Cósmico |Menguante una recopilación accesible en el ámbito infantil y juvenil. Quien busque prosa novelada o dramas realistas no encontrará aquí su registro. Bruguera reúne 144 páginas firmadas por Jan.",
+      "texto": "Jan reúne en Súper Humor Superlópez 19 tres historias tituladas El trastero infinito, El Supergrupo contra el Papa Cósmico y Menguante. El título lo identifica como el n.º 19, así que la lectura parte de Superlópez y del Supergrupo ya nombrados en la portada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial",
-        "numero_paginas",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura protege mejor las 144 páginas ilustradas ante el uso repetido y el paso a otras manos. En la ficha de Bruguera es la única opción disponible, adecuada para biblioteca familiar o regalo. La composición de página de cómic favorece el papel físico frente a pantallas pequeñas.",
+      "texto": "Bruguera publica este volumen de 144 páginas únicamente en tapa dura. Esas 144 páginas recogen las tres historias citadas en el título, sin versión en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mortadelo y Filemón. Contra Jimmy «El Cachondo» (Magos del Humor 166), de Francisco Ibáñez, comparte el humor gráfico con protagonistas seriados. La diferencia está en el reparto: aquí mandan Superlópez y el Supergrupo en tres historias, frente a Mortadelo y Filemón en el título afín.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402431998"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c029118d9aa8859c",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

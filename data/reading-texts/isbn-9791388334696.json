@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388334696",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien necesita abordar la transformación digital en la empresa desde el módulo (FCOI05) Gestión y apoyo a la transformación digital en la empresa de María José Rivas. Encaja con lectores de Economía y empresa que buscan un manual formativo; no encaja con quien busque narrativa o divulgación general.",
+      "texto": "(FCOI05) Gestión y apoyo a la transformación digital en la empresa está planteado para quienes buscan formación sobre la gestión y el acompañamiento de procesos de digitalización empresarial. María José Rivas identifica esta materia mediante el código FCOI05. El enfoque declarado combina transformación digital y gestión dentro del ámbito económico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,29 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda y suma 222 páginas. Ese acabado resulta práctico para subrayar, llevar a clase y consultarlo como manual de trabajo diario.",
+      "texto": "El manual (FCOI05) Gestión y apoyo a la transformación digital en la empresa tiene 222 páginas encuadernadas en tapa blanda. Ra-ma S.a. Editorial y Publicaciones firma la edición en castellano, fechada el 2026-09-29 e identificada mediante el ISBN 9791388334696.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y enfoque formativo con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital y con (ADGD352PO) Transformación digital de la empresa, ambos de María José Rivas. Mientras este título se centra en la gestión y apoyo según FCOI05, los afines abordan talento y transformación desde otros programas.",
+      "texto": "Transformación digital en la empresa. Gestión y aplicación práctica coincide con (FCOI05) Gestión y apoyo a la transformación digital en la empresa en su atención a la gestión de la digitalización. El título FCOI05 incorpora expresamente el apoyo a ese proceso, mientras que el otro destaca su aplicación práctica. Ambas publicaciones están firmadas por María José Rivas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388334726",
-        "isbn-9791388334429"
+        "isbn-9791388334405"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "733e4870599b1e09",
-  "origen": "meta-web"
+  "fuente_hash": "d128052ca1763ea8",
+  "origen": "copilot-web"
 }

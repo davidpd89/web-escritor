@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Idolatría de lo plano: 46 encaja con lectores habituales de poesía y con quienes buscan acercarse al género mediante un volumen de 86 páginas. Se distancia de las preferencias de quienes buscan una novela con una trama continuada o un ensayo expositivo.",
+      "texto": "Pedro Serrano firma este poemario brevísimo identificado como el n.º 46 en su título. Encaja con lectores habituales de poesía contemporánea en castellano que buscan piezas concisas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Idolatría de lo plano: 46 se presenta en tapa blanda y tiene 86 páginas. Su extensión permite transportar el ejemplar con facilidad, marcar pasajes y volver a distintas páginas durante sucesivas sesiones de lectura.",
+      "texto": "Ochenta y seis páginas forman el ejemplar de Chamán Ediciones en tapa blanda, único formato registrado en el catálogo. Su publicación del 2026-11-09 fija una edición impresa compacta en castellano.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "66 noches con Luna: 1 (Poesía) comparte la brevedad poética numerada, pero organiza su secuencia en torno a noches y fases lunares. Con Almendro Amargo coincide en el registro poético en castellano, mientras que Idolatría de lo plano: 46 conserva la numeración 46 de Pedro Serrano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494901331",
+        "isbn-9791399002584"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ab6edaea30ebd5cc",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

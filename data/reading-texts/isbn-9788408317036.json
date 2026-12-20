@@ -4,44 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viajes de Gulliver encaja con lectores adultos interesados en los clásicos de aventuras y en la fantasía literaria. La combinación de ambos géneros permite distinguirlo de una novela de aventuras realistas. Quien busque una historia contemporánea o una lectura breve debe tener en cuenta que esta edición de Jonathan Swift alcanza las 416 páginas.",
+      "texto": "Gulliver da nombre al viajero que Jonathan Swift pone en el centro de Viajes de Gulliver. Quien busque seguir un desplazamiento contado desde ese protagonista, con el viaje como hilo, tiene aquí su punto de entrada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 416 páginas de Viajes de Gulliver se presentan en tapa dura, en una edición de Austral Editorial publicada en castellano. Es una opción física para conservar en la biblioteca o regalar a quien coleccione clásicos. El volumen permite consultar y releer el texto sin depender de un dispositivo electrónico.",
+      "texto": "Viajes de Gulliver, de Jonathan Swift, suma 416 páginas en castellano en la edición de Austral Editorial. Su encuadernación es tapa dura y su fecha editorial es 2026-03-18. Quien compare ediciones de Gulliver debe fijarse en ese bloque de 416 páginas frente a versiones abreviadas con otro título.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Viajes De Gulliver/ Gulliver's Journey (Clasicos Para La Juventud / Youth Classics) es la comparación más directa con Viajes de Gulliver: ambos títulos corresponden a Jonathan Swift. La diferencia visible está en su presentación: el primero se identifica como un clásico para la juventud, mientras que Viajes de Gulliver pertenece a una edición de Austral Editorial en tapa dura de 416 páginas.",
+      "texto": "Los Viajes De Gulliver/ Gulliver's Journey (Clasicos Para La Juventud / Youth Classics) remite al mismo Gulliver, pero su título lo encuadra para la juventud. Tres enanos y pico: 2, de Ángel Sanchidrián, cambia de autor y lleva un 2 en el título.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9789871129485"
+        "isbn-9789871129485",
+        "isbn-9788408171133"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a0cbc6dbf0c9793",
-  "origen": "copilot-web"
+  "fuente_hash": "3596d5502ae2d944",
+  "origen": "meta-web"
 }

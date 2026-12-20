@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren usar el estoicismo para decidir en el día a día, como propone La vida estoica en No tomes decisiones con el reloj de otro: Manual estoico para el día a día (GROU). Su enfoque mezcla desarrollo personal y filosofía, así que no encaja con quien busque una novela ni con quien quiera un texto centrado solo en la teoría.",
+      "texto": "La aplicación cotidiana del estoicismo es el eje de No tomes decisiones con el reloj de otro: Manual estoico para el día a día (GROU). La vida estoica firma esta propuesta para lectores adultos interesados en relacionar la filosofía estoica con sus decisiones personales y su forma de organizar el día a día.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 192 páginas y el sello de Montena. Esa extensión permite avanzar en lecturas breves y retomar los consejos estoicos durante la semana. Al no haber versión Kindle ni audiolibro entre los formatos disponibles, la elección es entre llevar el ejemplar físico o no leerlo todavía.",
+      "texto": "Montena publica No tomes decisiones con el reloj de otro: Manual estoico para el día a día (GROU) en tapa blanda, con 192 páginas. Esta edición en castellano tiene fecha del 30 de abril de 2026 y se identifica con el ISBN 9791387809430.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte de ser feliz (3ª ed.): Explicado en cincuenta reglas para la vida (fuera de colección), de Arthur Schopenhauer, comparte con No tomes decisiones con el reloj de otro: Manual estoico para el día a día (GROU) la aplicación de ideas filosóficas a la vida cotidiana. La diferencia está en el método anunciado: Arthur Schopenhauer presenta cincuenta reglas, mientras que La vida estoica adopta el enfoque de un manual estoico sobre las decisiones diarias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425438929"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e732c17b6dc2c88d",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

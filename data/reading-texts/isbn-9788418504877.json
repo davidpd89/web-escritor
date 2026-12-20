@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una lectura breve de Mariana Orantes. Sus 176 páginas dejan fuera a quien prefiera novelas extensas o géneros como el misterio.",
+      "texto": "Mariana Orantes firma Caer bajo tierra: 106, narrativa contemporánea de 176 páginas en Candaya. Quien busca una novela breve con ese título de caída bajo tierra encaja con su extensión.",
       "evidencias": [
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caer bajo tierra: 106 solo consta en tapa blanda en la edición de Candaya, sin opción digital en los formatos disponibles. Con 176 páginas, es un volumen fino para llevar a diario, leer en sesiones cortas y prestar sin que ocupe mucho. Quien prefiera leer en el móvil tendrá que asumir el ejemplar impreso de Mariana Orantes.",
+      "texto": "Candaya lo edita en tapa blanda con 176 páginas en castellano. No hay Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desearás estar bajo tierra (Tezontle), de Marta Prieto, comparte la imagen de estar bajo tierra, pero Caer bajo tierra: 106 añade el 106 a su título. Arterial: 105, de María José Galé Moyano, lleva el 105, número contiguo al 106 de Mariana Orantes, con un título corporal distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418504860",
+        "isbn-9788437508443"
       ]
     }
   ],

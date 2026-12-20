@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de aventuras en tapa blanda y siguen la serie de Anh Do; el título lo identifica como el n.º 3. No encaja con quien busca novela para adultos o cómic, porque se mueve en infantil y juvenil con texto e ilustración.",
+      "texto": "¡Las aventuras de Hotdog! 3 - ¡Que empiece el espectáculo! (Peques) pertenece a una serie infantil de aventuras de Anh Do. El título lo identifica como el n.º 3 y anuncia el espectáculo como tema de esta entrega protagonizada por Hotdog.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en tapa blanda en los formatos disponibles, con 128 páginas ligeras para mochila y lectura en trayectos. Ese formato de Molino facilita que el ejemplar circule entre hermanos o en clase.",
+      "texto": "Las 128 páginas de ¡Las aventuras de Hotdog! 3 - ¡Que empiece el espectáculo! (Peques) corresponden a una edición en tapa blanda. Molino fija su publicación en castellano para el 24 de septiembre de 2026, dentro de la colección Peques.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ninja Kid 10 - ¡Héroes ninja! (Peques) comparte con ¡Las aventuras de Hotdog! 3 - ¡Que empiece el espectáculo! (Peques) el autor Anh Do, la colección Peques y el planteamiento de aventuras infantiles. La diferencia temática está en los héroes ninja del primer título y el espectáculo anunciado en la entrega de Hotdog; pertenecen a series distintas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427215030",
+        "isbn-9788427224384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1dc81a54147928c9",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,31 +1,44 @@
 {
   "id": "isbn-9788408232377",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien prepara la visita a Vietnam y quiere una guía de país en castellano de 416 páginas. La firman Brett Atkinson, Nick Ray, Iain Stewart, Katie Lockhart, James Pham, Diana Truong y Joshua Zukas, en Geoplaneta. No encaja con quien busque una novela ambientada allí o información de otro destino.",
+      "texto": "Vietnam es el país tratado en Vietnam 9 (Guías de País Lonely Planet), pensado para quien prepara una estancia allí con una guía de país. Brett Atkinson, Nick Ray, Iain Stewart, Katie Lockhart, James Pham, Diana Truong y Joshua Zukas firman esta edición de Geoplaneta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
         "autores",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 416 páginas se pueden llevar en la mochila y consultar sobre la marcha. La cubierta flexible facilita abrir la guía de Geoplaneta en transporte o en la calle. Para preparar rutas en casa, el grosor exige apoyarla sobre una mesa.",
+      "texto": "Vietnam 9 (Guías de País Lonely Planet) reúne a Brett Atkinson, Nick Ray, Iain Stewart, Katie Lockhart, James Pham, Diana Truong y Joshua Zukas en 416 páginas en tapa blanda de Geoplaneta. Publicada el 2024-02-07 en castellano, esta guía de país no se ofrece en Kindle ni en audiolibro, así que la elección queda en ese volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Turquía 9: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte colección y numeración, pero cambia el país de destino. Australia 4 (Guías de País Lonely Planet) mantiene el formato de guía de país, mientras aquí el territorio tratado es Vietnam.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408178965",
+        "isbn-9788408231271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "943ef21ce4b5a3d2",
+  "fuente_hash": "e7a5670260901ee8",
   "origen": "meta-web"
 }

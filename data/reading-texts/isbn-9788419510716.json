@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788419510716",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ambrosia Hawthorn dirige encantamientos esenciales a aprendices de brujas, en 234 páginas. Encaja con quien busca práctica espiritual de hechizos; no con quien quiere ficción fantástica o teología.",
+      "texto": "Ambrosia Hawthorn se dirige en el título a aprendices de brujas con encantamientos esenciales. Libro de hechizos para aprendices de brujas: Encantamientos esenciales que te cambiarán la vida. se clasifica en religión y espiritualidad.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Arkano Books lo vende en tapa blanda y en Kindle, con 234 páginas de Ambrosia Hawthorn. El papel sirve para consultar encantamientos en casa y señalar los que se quieran repetir; Kindle ayuda a llevarlos encima, buscar una palabra y leer sin mostrar la cubierta.",
+      "texto": "Ambrosia Hawthorn publica en Arkano Books 234 páginas en tapa blanda de Libro de hechizos para aprendices de brujas. Kindle es la alternativa digital a ese impreso de encantamientos esenciales, sin audiolibro ni tapa dura en la lista.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
         "autores",
-        "titulo"
+        "editorial",
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El templo interior Oráculo. comparte el terreno espiritual que sugiere su título de oráculo. Libro de hechizos para aprendices de brujas se diferencia porque anuncia hechizos y encantamientos para aprendices.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419510914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b176f83ee730324a",
+  "fuente_hash": "296f8800245b5f14",
   "origen": "meta-web"
 }

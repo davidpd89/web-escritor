@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien empieza o mantiene un jardín y busca una guía práctica que combine arte y ciencia, como propone Guía botánica para tu jardín: El arte y la ciencia de la jardinería para todos los públicos: 1 (Brotes) de Geoff Hodge. No es narrativa ni libro de recetas, sino un título incluido en tiempo libre y ciencia.",
+      "texto": "Jardinería para todos los públicos, entre arte y ciencia, es el planteamiento de Geoff Hodge. Quien tiene jardín y busca una guía botánica general, identificada como 1 en Brotes, encuentra aquí ese arranque de colección.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 266 páginas resisten la consulta en exterior y permiten abrir el libro sobre la mesa de trabajo. No hay versión en tapa blanda ni en Kindle entre los formatos disponibles.",
+      "texto": "Guía botánica para tu jardín, de Geoff Hodge, ocupa 266 páginas en tapa dura de Lectio Ediciones, identificada como 1 en Brotes. La encuadernación rígida acompaña a una guía de jardinería para todos los públicos de extensión media. Los formatos disponibles se limitan a esa tapa dura.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compañía botánica: La guía definitiva de la jardinería urbana acota su terreno a la jardinería urbana. Guía botánica para tu jardín: El arte y la ciencia de la jardinería para todos los públicos: 1 (Brotes) se presenta para un jardín propio y para todos los públicos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417338886"
       ]
     }
   ],

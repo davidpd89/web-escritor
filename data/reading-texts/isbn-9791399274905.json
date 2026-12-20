@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una novela de intriga firmada por Jose Abad y titulada Presa; tiene 302 páginas en tapa blanda de Estrella del Norte Ediciones. No encaja con quien evita las historias de persecución y tensión propias del misterio y prefiere relatos sin conflicto criminal.",
+      "texto": "Presa, de Jose Abad, pertenece al género de misterio y thriller. Su título introduce la idea de una presa como elemento central de identificación, mientras que Estrella del Norte Ediciones la clasifica dentro del misterio. Es una obra narrativa para lectores adultos interesados en ese género.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Presa figura solo en Tapa blanda entre los formatos disponibles, en la edición de Estrella del Norte Ediciones de 302 páginas. Esa tapa blanda permite llevar el libro, anotar y prestarlo sin depender de dispositivo.",
+      "texto": "Presa cuenta con 302 páginas en tapa blanda. Estrella del Norte Ediciones publica esta edición en castellano de Jose Abad, identificada mediante el ISBN 9791399274905. El volumen pertenece al ámbito del misterio y está fechado el 2026-10-06.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A ciegas: 51 (Noches Negras), de Josh Malerman, comparte con Presa su proximidad al misterio y a situaciones sugeridas por títulos de amenaza o vulnerabilidad. A ciegas introduce una limitación de percepción como referencia principal; Jose Abad utiliza en Presa una palabra asociada a quien puede ser perseguido o capturado. La comparación distingue dos formas de presentar una situación de peligro desde el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387690458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4f2e77304c26a5c2",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

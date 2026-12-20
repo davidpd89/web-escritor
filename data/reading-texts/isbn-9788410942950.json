@@ -1,45 +1,49 @@
 {
   "id": "isbn-9788410942950",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "BBVA-Sabadell. Secretos de una opa feroz: Así ganó Josep Oliu una enconada batalla financiera y política (ACTUALIDAD) se orienta a lectores adultos interesados en operaciones bancarias, economía y actualidad empresarial. Raquel Lander aborda una disputa financiera y política en 208 páginas. No es una novela de ficción ni un manual general para aprender conceptos básicos de economía.",
+      "texto": "Raquel Lander reconstruye la opa de BBVA sobre Sabadell y la batalla de Josep Oliu. Quien sigue finanzas y política española tiene aquí 208 páginas en ACTUALIDAD.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Josep Oliu y la opa feroz entre BBVA y Sabadell centran el relato de Raquel Lander. El subtítulo lo plantea como batalla financiera y política, no como manual de inversión.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 208 páginas de BBVA-Sabadell. Secretos de una opa feroz: Así ganó Josep Oliu una enconada batalla financiera y política (ACTUALIDAD) se presentan en tapa blanda. La edición de La Esfera de los Libros permite consultar en papel el relato de la operación bancaria y conservarlo junto a otros libros de economía. Su extensión es inferior a la de muchos estudios empresariales de varios cientos de páginas.",
+      "texto": "La Esfera de los Libros ofrece tapa blanda y Kindle para BBVA-Sabadell. Secretos de una opa feroz. La referencia impresa suma 208 páginas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "BBVA-Sabadell. Secretos de una opa feroz: Así ganó Josep Oliu una enconada batalla financiera y política (ACTUALIDAD) puede compararse con A toda máquina: China y la gran carrera por el futuro, de Dan Wang, por su atención a asuntos económicos con dimensión política. Raquel Lander se concentra en una opa bancaria, mientras que Dan Wang plantea desde el título una cuestión relacionada con China y el futuro. El primero delimita una operación empresarial concreta; el segundo anuncia un marco geográfico y temático más amplio.",
+      "texto": "Buena economía para tiempos difíciles: En busca de mejores soluciones a nuestros mayores problemas (Pensamiento), de Esther Duflo y Abhijit Banerjee, busca soluciones generales. Raquel Lander, en cambio, sigue una opa concreta, la de BBVA-Sabadell, y a Josep Oliu.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410424470"
+        "isbn-9788430619832"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "213ea2c6dbfc0ea8",
-  "origen": "copilot-web"
+  "fuente_hash": "2c8d05c694293974",
+  "origen": "meta-web"
 }

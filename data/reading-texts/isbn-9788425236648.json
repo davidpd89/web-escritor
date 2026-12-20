@@ -1,31 +1,44 @@
 {
   "id": "isbn-9788425236648",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o practica arte y diseño y quiere la mirada de Bruno Munari sobre forma y composición. No encaja con quien busca novela o poesía, porque Cuadrado Círculo Triángulo está incluido por Editorial GG en arte y diseño y ensayo.",
+      "texto": "Formas geométricas básicas como principio visual centran Cuadrado Círculo Triángulo, firmado por Bruno Munari. Interesa a lectores que buscan teoría visual y análisis formal aplicado al diseño.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda en castellano, con 288 páginas. Ese formato de Editorial GG conserva mejor las ilustraciones y permite hojearlo como libro de referencia visual.",
+      "texto": "Doscientas ochenta y ocho páginas en tapa blanda conforman la edición de Editorial GG para Cuadrado Círculo Triángulo. El catálogo solo contempla este formato en castellano, con fecha 2026-09-21 y ISBN 9788425236648.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 100 historias breves sobre diseño, de Cristóbal Páez, el volumen de Bruno Munari vertebra el discurso en torno a tres figuras geométricas concretas en lugar de viñetas sueltas. Frente a Pinceladas de Eternidad Cuatro genios que transformaron el arte Salvador Dalí, Joan Miro, Pablo Picasso,- Vincent Van Gogh, de Vicente Martinez Ruiz, prioriza el estudio formal sobre el recorrido biográfico por creadores.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370606947",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d71b57607af04695",
-  "origen": "meta-web"
+  "fuente_hash": "f33f4cb65ad94ab0",
+  "origen": "gemini-web"
 }

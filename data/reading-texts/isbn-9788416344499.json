@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca consultar Los signos del Zodiaco y el amor, de Linda Goodman, en un volumen de 1040 páginas. Es una lectura de consulta por temas, no una novela para seguir de principio a fin en pocos días. Quien prefiera ficción o un libro breve encontrará aquí una extensión muy distinta.",
+      "texto": "Los signos del Zodiaco y el amor, de Linda Goodman, cruza astrología y amor en 1040 páginas. Quien busca una obra extensa sobre los signos aplicada a las relaciones, clasificada en Religión y espiritualidad, tiene aquí esa amplitud. Kepler la publicó en castellano el 2024-02-06.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta la tapa blanda de Kepler, con 1040 páginas de Linda Goodman. Por su grosor funciona mejor como libro de consulta en casa, abierto sobre una mesa para buscar un signo concreto, que para llevar a diario. No constan Kindle ni audiolibro para buscar en pantalla o escuchar.",
+      "texto": "Kepler edita Los signos del Zodiaco y el amor en tapa blanda con 1040 páginas. No consta otro formato para Linda Goodman en esta edición en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía astrológica de Leo: Todos los secretos de tu signo del zodiaco (FUERA DE ESCENA), de Astrid Carvel, se centra en Leo. Los signos del Zodiaco y el amor, de Linda Goodman, abarca los signos en relación con el amor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410359970"
       ]
     }
   ],

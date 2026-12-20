@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788410312524",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales y estudiantes del ámbito farmacéutico interesados en la atención relacionada con el dolor agudo. Su orientación especializada encaja menos con quienes buscan una introducción general al cuidado de la salud o una lectura de entretenimiento.",
+      "texto": "Atención farmacéutica en dolor Agudo es el cometido de esta guía firmada por Alicia González Rodríguez, Verónica Hernández García, Daniel Reyes Estévez e Irene Jaraiz Magariños. Reúne ese contenido en 76 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 76 páginas, una extensión que facilita su transporte y consulta durante las jornadas de estudio. El soporte impreso permite subrayar conceptos y añadir anotaciones directamente en las páginas.",
+      "texto": "Sanidad y Ediciones SL publica en castellano la guía de 76 páginas en tapa blanda. Firman Alicia González Rodríguez, Verónica Hernández García, Daniel Reyes Estévez e Irene Jaraiz Magariños, con fecha 2026-10-28. No hay Kindle ni audiolibro.",
       "evidencias": [
+        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "50 Preguntas clave en: Analgesia multimodal en cirugía y dolor musculoesquelético también aborda el tratamiento del dolor. Se organiza en 50 preguntas sobre analgesia multimodal, mientras esta guía se limita a la atención farmacéutica en dolor Agudo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388501197"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55f1c5e56d4ac4cf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c4655adfb0ac69da",
+  "origen": "meta-web"
 }

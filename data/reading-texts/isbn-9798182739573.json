@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue temas de historia, poder y política y quiere la mirada de Sigmund Neumann y Nathaniel R Fridman. No encaja con quien busca ficción o un ensayo ligero de pocas páginas.",
+      "texto": "Sigmund Neumann y Nathaniel R Fridman firman Revolución permanente, un volumen de 540 páginas situado entre historia y política y actualidad. La extensión marca una lectura de fondo sobre el concepto de revolución permanente, no una síntesis breve. Hemingway Publishers lo presenta en castellano dentro de ese marco histórico y político.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aparece en tapa blanda y en Kindle, con 540 páginas en edición de Hemingway Publishers. La tapa blanda sostiene mejor una lectura larga; en Kindle permite llevar el volumen y buscar términos.",
+      "texto": "Revolución permanente puede elegirse en tapa blanda o en Kindle, ambas opciones de Hemingway Publishers. El impreso suma 540 páginas, una cifra que hace especialmente distinta la alternativa digital frente al volumen físico. No aparece audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fidel Castro y la Revolución, de Alberto Prieto, pone el foco en una figura y un proceso concretos. Revolución permanente plantea el asunto desde el concepto que da título al libro de Sigmund Neumann y Nathaniel R Fridman, con mayor extensión.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781925317282"
       ]
     }
   ],

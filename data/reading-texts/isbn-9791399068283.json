@@ -1,28 +1,39 @@
 {
   "id": "isbn-9791399068283",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que trabajan con entidades locales y necesitan estabilidad presupuestaria, regla de gasto y sostenibilidad financiera. No encaja con quien busque divulgación breve: son 500 páginas de José Manuel Farfán Pérez y Alfredo Velasco Zapata.",
+      "texto": "Entidades locales centran Estabilidad presupuestaria, regla de gasto y sostenibilidad financiera de las entidades locales. Firman José Manuel Farfán Pérez y Alfredo Velasco Zapata.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, en la edición de El Consultor de los Ayuntamientos. Con 500 páginas es un manual para consultar en despacho, más ligero que una tapa dura del mismo grosor.",
+      "texto": "500 páginas en tapa blanda forman el volumen de El Consultor de los Ayuntamientos. Estabilidad presupuestaria, regla de gasto y sostenibilidad financiera de las entidades locales consta solo en ese formato.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las subvenciones locales: marco normativo, procedimiento y control comparte ámbito local con Estabilidad presupuestaria, regla de gasto y sostenibilidad financiera de las entidades locales. Subvenciones frente a regla de gasto y sostenibilidad financiera distingue ambos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399118704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ee94a042fdde589",
+  "fuente_hash": "0621d232c75e8893",
   "origen": "meta-web"
 }

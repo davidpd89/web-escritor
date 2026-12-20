@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la literatura dramática y en la lectura de teatro fuera del escenario. Encaja menos con quienes prefieren exclusivamente novelas construidas mediante una voz narrativa continua.",
+      "texto": "Raymond Roussel firma Polvo de soles, incluido en teatro y también en arte y diseño. Quien busque una pieza teatral con esa doble clasificación tiene aquí 200 páginas, no un texto corto de una sentada breve. Absurda lo publica en castellano.",
       "evidencias": [
-        "categorias"
+        "autores",
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 200 páginas en tapa blanda permiten manejar el volumen durante la lectura individual o compartida. El soporte físico facilita marcar intervenciones y regresar a pasajes concretos durante el análisis del texto teatral.",
+      "texto": "Absurda lo edita en tapa blanda y en castellano, con 200 páginas. No figuran Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "categorias"
+        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Dramaturgia 25, de Germán Madrid Fernández, Polvo de soles comparte el terreno teatral, pero se presenta con un título de autor único, Raymond Roussel. Dämon: El funeral de Bergman: 64 (Libros robados), de Angélica Liddell, añade en cambio una referencia nominal a Bergman en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781257779222",
+        "isbn-9788418782527"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0e5634bdcf66c89c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

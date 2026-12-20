@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trenes y estaciones, en formato Libro linterna, es la propuesta infantil de Susaeta Ediciones. Son 12 páginas en libro de cartón.",
+      "texto": "Trenes y estaciones concentra el interés de este Libro linterna de Susaeta Ediciones. Quien busca vehículos sobre raíles para un lector infantil encuentra ese tema en 12 páginas de cartón.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,7 +14,7 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Alumbrar una parte de la estación, localizar el tren y nombrarlo antes de avanzar ordena cada escena del Libro linterna. Después, el adulto puede pedir otro elemento de la misma estación y repetir la búsqueda. Las 12 páginas de cartón mantienen esa secuencia de alumbrar, señalar y nombrar. Al terminar, volver a la primera estación permite comprobar qué nombres se recuerdan.",
+      "texto": "Trenes y estaciones se explora con el recurso de Libro linterna a lo largo de 12 páginas de cartón. La linterna sirve para buscar lo escondido en cada escena de trenes y estaciones que anuncia el título. Repetir la búsqueda página a página convierte la mirada en el juego principal.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -22,32 +22,31 @@
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Susaeta - Aviones y aeropuertos (Libro linterna) comparte el recurso de la linterna, pero cambia trenes por aviones. Susaeta - Trenes y estaciones (Libro linterna) se queda en estaciones y vías.",
+      "modulo": "que_formato_elegir",
+      "texto": "12 páginas de cartón en tapa dura forman Susaeta - Trenes y estaciones (Libro linterna), publicado por Susaeta Ediciones el 2026-09-09. El efecto linterna pertenece al ejemplar impreso, por lo que no se traslada a una pantalla. Los formatos disponibles se quedan en esa tapa dura.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
-      ],
-      "enlaces": [
-        "isbn-9791370340964"
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 12 páginas de cartón, adecuadas para la manipulación infantil. Su estructura rígida facilita el manejo durante las actividades de observación y las consultas repetidas.",
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - Aviones y aeropuertos (Libro linterna) comparte el recurso linterna, pero cambia raíles por aeropuertos. Susaeta - Trenes y estaciones (Libro linterna) se queda en trenes y estaciones, frente a Barcos, aviones y trenes (Huellas), que mezcla tres medios.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
         "titulo",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370340964",
+        "isbn-9791370343842"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "a680a73d4a650395",
   "origen": "meta-web"

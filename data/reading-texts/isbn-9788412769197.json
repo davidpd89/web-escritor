@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un libro infantil breve, de 36 páginas, firmado por Malena De Luca y Mara Piovesanel. No encaja con quien espera una lectura larga o una historia para adultos, porque su extensión es muy corta.",
+      "texto": "Mamá liviana, de Malena De Luca y Mara Piovesanel, pertenece al ámbito infantil y juvenil y sitúa la figura materna en el centro de su título. Sus 36 páginas corresponden a una publicación breve que puede interesar a lectores infantiles por su referencia directa a la madre.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, manejable para leer en casa y llevar en una mochila pequeña. Sus 36 páginas hacen que el ejemplar sea ligero y fácil de hojear de una sentada.",
+      "texto": "Querer Editorial publica Mamá liviana en tapa blanda, con 36 páginas en castellano. Esta edición de Malena De Luca y Mara Piovesanel reúne el contenido de la obra infantil en un volumen breve, identificado con el ISBN 9788412769197.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
         "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de la selva para los niños: Anotado, de Horacio Quiroga, comparte con Mamá liviana su orientación hacia el público infantil. La obra de Horacio Quiroga se identifica como una recopilación de cuentos ambientados en la selva y presentada en edición anotada, mientras que Malena De Luca y Mara Piovesanel sitúan la figura materna en el título de una publicación de 36 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9781648000508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a52cf003c4dd7e18",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

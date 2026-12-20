@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que siguen a Evelio Rosero y buscan una novela en castellano de 312 páginas. Quien busque un libro juvenil, un manual o una lectura de género con intriga policial encontrará aquí otro tipo de propuesta.",
+      "texto": "Evelio Rosero pone frailes dentro de la selva ya en Lluvia de frailes en la selva (Hispánica). Alfaguara lo clasifica como narrativa contemporánea, lo publica en castellano el 11 de junio de 2026 y le da 312 páginas. El encaje concreto es una novela de extensión media donde el escenario selvático choca con esos frailes del título. No es una obra breve ni una novela histórica declarada.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "categorias",
+        "sinopsis_editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 312 páginas ofrecen una lectura de novela completa en un formato manejable para llevar en la bolsa o la mochila. Es la única opción disponible entre los formatos recogidos para este título, sin versión Kindle en esta edición.",
+      "texto": "Alfaguara imprime las 312 páginas solo en tapa blanda, en castellano y con fecha de 11 de junio de 2026. Evelio Rosero no suma Kindle ni audiolibro para Lluvia de frailes en la selva (Hispánica). Queda un único ejemplar impreso dentro de Hispánica.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bariloche (Hispánica), de Andrés Neuman, comparte colección con la novela de Evelio Rosero. La diferencia inmediata está en el escenario que anuncia cada título: Bariloche frente a la selva con frailes.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788420403663"
       ]
     }
   ],

@@ -4,41 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que quieren un primer libro sobre el Ratoncito Pérez para contar la pérdida del diente. No encaja con quien busca una novela larga, porque es un libro de 14 páginas de Ignacio Hernández Fernández encuadrado en Infantil y juvenil.",
+      "texto": "Infantil y de solapas, El ratoncito Pérez. Libro con solapas (Libros con solapas y lengüetas) encaja con quienes buscan un acercamiento breve a la tradición en castellano. Ignacio Hernández Fernández firma este volumen publicado por Timun Mas Infantil el 2026-09-09.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se usa como libro con solapas, en libro de cartón de Timun Mas Infantil. El formato invita a levantar solapas para descubrir escenas y a una lectura breve de 14 páginas acompañada por un adulto.",
+      "texto": "El ratoncito Pérez. Libro con solapas (Libros con solapas y lengüetas) funciona mediante las solapas y lengüetas integradas en su estructura de cartón. Con 14 páginas, el recorrido es directo y se apoya en el manejo físico del ejemplar.",
       "evidencias": [
         "titulo",
         "edicion",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es tapa dura en libro de cartón de Timun Mas Infantil, el soporte que exige El ratoncito Pérez. Libro con solapas (Libros con solapas y lengüetas). Con 14 páginas y solapas que se levantan, resiste tirones y permite una lectura rápida de Ignacio Hernández Fernández en mano. No hay versión Kindle ni audiolibro que aproveche ese juego físico.",
+      "texto": "Timun Mas Infantil edita El ratoncito Pérez. Libro con solapas (Libros con solapas y lengüetas) como libro de cartón en tapa dura de 14 páginas. Es el único formato disponible en el catálogo para esta publicación en español.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "edicion",
         "titulo",
-        "numero_paginas",
         "editorial",
-        "autores"
+        "edicion",
+        "formato_edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los amigos del bosque. Libro con solapas (Libros con solapas y lengüetas), de Amy Adele comparte la presencia de solapas, mientras El ratoncito Pérez. Libro con solapas (Libros con solapas y lengüetas) se centra en el personaje de Ignacio Hernández Fernández. Frente a Los 12 meses del año. Un libro pop-up (Libros con solapas y lengüetas), de Peggy Nille, aquí no se plantea un formato desplegable pop-up sino un libro de cartón con solapas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408317791",
+        "isbn-9788408187127"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "716694c7d8055c59",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

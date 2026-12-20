@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ronaldo: El Fenómeno: 01 (Cromos), de Giovanni Salomone, ocupa 88 páginas dentro de biografías y memorias y ocio y aficiones. Quien no tenga interés por Ronaldo o busque una novela larga queda fuera.",
+      "texto": "Ronaldo: El Fenómeno: 01 (Cromos), de Giovanni Salomone, está centrado en la figura de Ronaldo y pertenece a la colección Cromos. El título lo identifica con el número 01, una referencia útil para lectores adultos interesados en libros sobre figuras deportivas y en los volúmenes de esta colección.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "88 páginas en Tapa blanda dan un volumen breve y ligero de Ronaldo: El Fenómeno: 01 (Cromos), cómodo para hojear y guardar. Sin Kindle entre los formatos disponibles, su uso es el del papel.",
+      "texto": "Ronaldo: El Fenómeno: 01 (Cromos) se ofrece en tapa blanda y Kindle. La edición impresa de Altamarea Ediciones tiene 88 páginas y está publicada en castellano, mientras Kindle constituye la alternativa digital de la obra de Giovanni Salomone.",
       "evidencias": [
         "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Best: El rebelde encantador: 02 (Cromos), de Ivano La Montagna, comparte con Ronaldo: El Fenómeno: 01 (Cromos) el enfoque sobre una figura deportiva y su pertenencia a Cromos. Los títulos identifican a sus protagonistas como Best y Ronaldo, respectivamente, y distinguen los volúmenes mediante los números 02 y 01.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410435964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82e53b1a7b81586a",
-  "origen": "meta-web"
+  "fuente_hash": "4773ddbc0f190c34",
+  "origen": "copilot-web"
 }

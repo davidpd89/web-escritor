@@ -1,30 +1,48 @@
 {
   "id": "isbn-9791388177002",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes se interesan por la astrología en un formato breve tienen en Judith Hurrell una introducción de 128 páginas. No convendrá a quien busque un tratado técnico exhaustivo o rechazo frontal a los temas esotéricos.",
+      "texto": "El pequeño libro de Astrología, de Judith Hurrell, se centra en la astrología desde una orientación divulgativa vinculada a la espiritualidad. Su clasificación editorial también lo relaciona con la autoayuda y el público juvenil, en una obra de 128 páginas publicada por NUU.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de NUU concentra 128 páginas en un objeto manejable para consulta puntual o regalo de bolsillo. Sin versión digital ni audio en esta ficha, queda descartado para quienes leen en móvil o escuchan narraciones.",
+      "texto": "El pequeño libro de Astrología tiene una edición de 128 páginas en tapa dura, publicada por NUU. El volumen de Judith Hurrell está editado en castellano y lleva fecha de publicación del 18 de marzo de 2026.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pequeño libro de la intuición., de Theresa Cheung, comparte con El pequeño libro de Astrología, de Judith Hurrell, el interés por cuestiones relacionadas con la percepción personal y la espiritualidad. La diferencia está en el asunto central: Theresa Cheung se ocupa de la intuición, mientras Judith Hurrell dedica su obra a la astrología.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411081986"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "177137c4055d4276",
-  "origen": "gemini-web"
+  "fuente_hash": "ac84afeb989cc4fc",
+  "origen": "copilot-web"
 }

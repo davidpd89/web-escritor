@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien quiere microrrelatos sobre la cuarentena en un libro muy breve, de 50 páginas, de Hernan Eliseo Becerra Salazar. Quien busque una novela larga o alejarse del tema covidiano puede descartarlo.",
+      "texto": "Hernan Eliseo Becerra Salazar agrupa 40 microrrelatos covidianos: Cuarentena de microrrelatos como relatos breves sobre la cuarentena. Quien prefiere piezas cortas y separadas, en lugar de una novela seguida, tiene aquí ese formato.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "40 microrrelatos covidianos: Cuarentena de microrrelatos, de Hernan Eliseo Becerra Salazar, consta en tapa blanda de Lulu Press. Con solo 50 páginas es un volumen ligero para leer en ratos cortos, llevar encima y terminar en pocas sesiones. No consta formato en Kindle.",
+      "texto": "50 páginas reúnen 40 microrrelatos covidianos: Cuarentena de microrrelatos en Lulu Press, en tapa blanda y en castellano. El isbn13 es 9781304312587 y la fecha editorial, 2024-06-13. Entre los formatos disponibles aparece únicamente tapa blanda, sin Kindle ni audiolibro.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "isbn13",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos Made In Chile, de Adolfo Val, comparte con 40 microrrelatos covidianos: Cuarentena de microrrelatos la lectura por piezas breves, cuentos frente a microrrelatos. Se diferencian en el marco del título: Chile en Cuentos Made In Chile y la cuarentena covidiana en el de Hernan Eliseo Becerra Salazar.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781458308962"
       ]
     }
   ],

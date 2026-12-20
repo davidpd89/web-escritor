@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía breve en castellano de María Jesús Bravo Pino, con un texto de 86 páginas que se lee en pocas sesiones. No encaja con quien busque una novela larga o relatos extensos, porque la obra se sitúa en poesía y relatos.",
+      "texto": "María Jesús Bravo Pino firma un libro breve titulado Lo que aprendí del vuelo, situado entre poesía y relatos. Su extensión de 86 páginas marca una lectura corta frente a una novela.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda en castellano, en edición de Grupo Editorial Círculo Rojo, con fecha de publicación 2026-10-19. Sus 86 páginas permiten leer completo Lo que aprendí del vuelo, de María Jesús Bravo Pino, en una o dos sesiones, sin un volumen pesado. Al ser poesía y relatos, la tapa blanda sirve para subrayar, llevarlo en el bolso y regalarlo sin buscar una edición de consulta.",
+      "texto": "María Jesús Bravo Pino reúne Lo que aprendí del vuelo en 86 páginas en tapa blanda. Grupo Editorial Círculo Rojo publica esa presentación breve, entre poesía y relatos. No consta Kindle ni tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "titulo",
         "autores",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Palabras en Sinfonía: Casi Poesía y Relatos se acerca por reunir poesía y relatos, como indica su propio título. Lo que aprendí del vuelo, en cambio, se presenta con un título en primera persona centrado en el vuelo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798397217422"
       ]
     }
   ],

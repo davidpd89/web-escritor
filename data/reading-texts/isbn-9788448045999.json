@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien cocina en casa y busca ideas de bikinis y sándwiches, como anuncia el subtítulo Los mejores sándwiches del mundo. No encaja con quien quiera recetas de otro tipo de platos ni con quien busque una novela.",
+      "texto": "Joan Gurguí reúne bikinis creativos presentados como los mejores sándwiches del mundo. Quien cocina bocadillos calientes y busca variantes concretas tiene aquí un recetario acotado a ese plato.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 144 páginas para consultar en la cocina y guardar junto a otros libros de recetas. Es la opción en papel para tenerlo a mano mientras se prepara un sándwich.",
+      "texto": "Bikinis creativos. Edición tapa blanda: Los mejores sándwiches del mundo (Cocina), de Joan Gurguí, se publica en Libros Cúpula con 144 páginas en tapa blanda. Es el único formato disponible, sin Kindle, para consultar sus sándwiches. La decisión queda entre comprar ese volumen impreso de Cocina o no tenerlo en digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cookies sin drama, de Gisela Cruz Prim, también acota la cocina a una preparación dulce y reconocible. Bikinis creativos se mueve en sándwiches salados, mientras Cookies y rolls demasie (Cocina) apunta a galletas y rolls.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467080964",
+        "isbn-9788448045975"
       ]
     }
   ],

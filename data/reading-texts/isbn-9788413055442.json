@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesados en la historia monárquica y las biografías documentadas hallarán en Ordoño IV «El malo». Rey de león (Historia Incógnita), de José María Manuel García-Osuna Rodríguez, un estudio de 286 páginas. Quedará fuera del gusto de quien busque novela ligera o relatos centrados en la actualidad.",
+      "texto": "Quienes se interesan por la historia de la monarquía leonesa encontrarán un volumen centrado en Ordoño IV. José María Manuel García-Osuna Rodríguez dedica el libro a este monarca, conocido con el sobrenombre de «El malo».",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 286 páginas en castellano editadas por Ediciones Nowtilus, Ordoño IV «El malo». Rey de león (Historia Incógnita) está disponible en tapa blanda. Su extensión media y la encuadernación flexible facilitan sostenerlo durante sesiones largas de consulta o transportarlo en el día a día.",
+      "texto": "Ediciones Nowtilus reúne en un volumen de 286 páginas y encuadernación en tapa blanda el estudio histórico de José María Manuel García-Osuna Rodríguez dedicado a Ordoño IV. Publicado en castellano dentro de Historia Incógnita, corresponde a la edición del 10 de octubre de 2026. Su ISBN es 9788413055442, que permite identificar esta presentación concreta del libro.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al-Mutamid de Sevilla: Un rey de leyenda (Otras narrativas) comparte con este libro el interés por una figura histórica vinculada a la monarquía. La diferencia temática reside en el protagonismo de Al-Mutamid de Sevilla frente al de Ordoño IV como rey de León.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410286511"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d69add1532d01bcb",
-  "origen": "gemini-web"
+  "origen": "chatgpt-web"
 }

@@ -1,27 +1,50 @@
 {
   "id": "isbn-9791388477553",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a formadores y profesionales interesados en incorporar actividades participativas a sus sesiones de aprendizaje. Encaja menos con quienes buscan una lectura exclusivamente teórica sobre innovación educativa, pues concede especial importancia a la aplicación práctica.",
+      "texto": "Formadores y facilitadores que diseñan sesiones participativas hallan en Marius Gil Mendoza una propuesta centrada en dinámicas prácticas. El planteamiento prioriza cuestionar rutinas previas mediante ejercicios aplicables en aula o taller.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Juegos, ejercicios y formatos orientados a convertir conceptos en práctica componen el repertorio de este manual. Editorial Numancia reúne pautas para estructurar dinámicas que estimulan la experimentación y la reflexión grupal.",
+      "evidencias": [
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 58 páginas y permite consultar los recursos formativos en un volumen de extensión reducida. El soporte impreso facilita añadir anotaciones junto a los ejercicios y preparar actividades antes de una sesión.",
+      "texto": "Editorial Numancia comercializa Des aprender para innovar únicamente en tapa blanda, con 58 páginas en castellano. Es una obra breve pensada para consultarse como repertorio de actividades sin ediciones alternativas en el catálogo.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Aprender jugando, de David Lobo Sánchiz, que aplica el juego a las matemáticas, Des aprender para innovar se orienta al diseño general de dinámicas formativas. Frente a 1784 Procesos para impartir acciones formativas (Servicios Socioculturales y a la Comunidad), de Mónica Suárez Martínez, prioriza el repertorio lúdico sobre el desarrollo normativo de un certificado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399201345",
+        "isbn-9788428378697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "952a8120836fdd57",
-  "origen": "chatgpt-web"
+  "fuente_hash": "891ad02e9ccead74",
+  "origen": "gemini-web"
 }

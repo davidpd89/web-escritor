@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca desarrollo personal centrado en el orden entre sentir y mente. Tu sentir, tu mente,: Ese es el orden, de Miguel Ángel Garcia Gutierrez, consta de 292 páginas y figura en autoayuda dentro de desarrollo personal. No encaja si se busca manual clínico o libro de ejercicios con pautas diarias.",
+      "texto": "Tu sentir, tu mente,: Ese es el orden, de Miguel Ángel Garcia Gutierrez, se centra en la relación entre las emociones y el pensamiento. El título establece una secuencia en la que el sentir precede a la mente. La obra pertenece al desarrollo personal y está clasificada editorialmente como autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 292 páginas de Editorial 7 Cielo sirven para subrayar y tener a mano; en Kindle se lleva entero en el móvil y permite búsquedas rápidas. Ambos formatos recogen el mismo texto en castellano, sin audiolibro listado.",
+      "texto": "Tu sentir, tu mente,: Ese es el orden ofrece tapa blanda y Kindle. La edición física de Editorial 7 Cielo reúne 292 páginas en castellano. Kindle constituye la alternativa digital para esta obra de Miguel Ángel Garcia Gutierrez.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo llevar una vida organizada: Cómo poner orden en tus espacios, tu mente y tus emociones comparte con Tu sentir, tu mente,: Ese es el orden el interés por la relación entre pensamiento y emociones. María Leániz amplía ese enfoque a la organización de los espacios, mientras que Miguel Ángel Garcia Gutierrez establece una prioridad del sentir respecto a la mente. Ambos títulos utilizan la idea de orden, aunque aplicada a ámbitos diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387852221"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e7ac5a099d0e2a0a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

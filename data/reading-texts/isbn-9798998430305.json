@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Va para quien lee Poesía y busca una colección breve de autor único, MADAME IVONNE: Poesía popular de Alberto Julián Pérez. Con 184 páginas, es lectura que se retoma por poemas sueltos; quien espere trama novelada o ensayo argumentativo no encaja aquí.",
+      "texto": "Alberto Julián Pérez firma MADAME IVONNE: Poesía popular, un volumen poético de 184 páginas. El subtítulo marca su registro como poesía popular frente a un poemario sin esa indicación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La tapa blanda de Editorial Letra Minúscula deja las 184 páginas a mano para subrayar; en Kindle se lleva entero en el móvil y permite buscar verso.",
+      "texto": "Editorial Letra Minúscula combina tapa blanda y Kindle para Alberto Julián Pérez, en castellano. MADAME IVONNE: Poesía popular suma 184 páginas en papel, con fecha 2026-11-05 y sin audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El corazón de cuarzo: Leyendas, rimas y ensayo, de Bella Roz, combina leyendas, rimas y ensayo según su título. MADAME IVONNE: Poesía popular se presenta solo como poesía popular de Alberto Julián Pérez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410904583"
       ]
     }
   ],

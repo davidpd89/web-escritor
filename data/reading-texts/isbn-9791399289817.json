@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca Romance en castellano y el título Algún día lloverá vino de Alejandro Íñiguez Yuste. No encaja con quien quiera un manual o un texto de no ficción, porque la editorial lo incluye en narrativa contemporánea y romance.",
+      "texto": "Alejandro Íñiguez Yuste firma en Algún día lloverá vino una obra de 314 páginas que la editorial sitúa en narrativa contemporánea y el catálogo vincula a Romance. Encaja con quien lea ficción breve o media en castellano, en una edición de Ediciones Hades publicada el 2026-11-02.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo Tapa blanda, con 314 páginas de Ediciones Hades. El papel sostiene bien una novela de esa extensión para leer y prestar, sin necesidad de dispositivo.",
+      "texto": "Trescientas catorce páginas componen la edición de Ediciones Hades en tapa blanda de Algún día lloverá vino, fechada el 2026-11-02 en castellano. Al figurar solo en tapa blanda dentro de los formatos disponibles, no hay alternativa digital ni en cartoné en esta ficha.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 25 citas y un café (ACTUAL), de Laura Alonso, Algún día lloverá vino carece en su ficha de un planteamiento explícito de encuentros o citas numeradas. También se separa de Cartas a Pierre, de Laura Redondo Sánchez, ya que no consta aquí una estructura epistolar definida.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399120578",
+        "isbn-9791399302516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dd4d4df11d84eaed",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

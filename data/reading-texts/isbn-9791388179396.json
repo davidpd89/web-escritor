@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la danza butoh y en la expresión literaria de una experiencia artística. Su origen en la reacción personal del autor ante una actuación lo distancia de las propuestas destinadas al aprendizaje técnico de la danza.",
+      "texto": "Juan Manuel Uría Iriarte parte de ver bailar butoh a Marianela León Ruiz un sábado 26 de septiembre del 2009, en un festival organizado por Aitor Izagirre. Ese recuerdo personal sostiene un libro breve, de 88 páginas, sobre Ankoku butoh.",
       "evidencias": [
-        "titulo",
+        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro explora la repercusión emocional de la danza butoh en quien la contempla. Su punto de partida es una actuación de Marianela León Ruiz que Juan Manuel Uría Iriarte presenció en 2009 y que dio origen a la creación de la obra.",
+      "texto": "Ankoku butoh se aborda desde una experiencia personal de Juan Manuel Uría Iriarte como espectador. Marianela León Ruiz bailaba en aquella función de 2009 que el autor sitúa en el origen del libro.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,17 +23,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 88 páginas, una extensión que permite abordar el volumen en sesiones breves. El ejemplar físico facilita detenerse en los pasajes, releerlos y anotar las impresiones que suscita su aproximación literaria a la danza.",
+      "texto": "La danza de la oscuridad (Ankoku butoh) consta solo en tapa blanda, con 88 páginas de Ediciones Trea y fecha 2026-06-01. No se registran Kindle ni audiolibro para este volumen en castellano.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El lento hacer. Ensayos sobre imagen y escritura comparte el terreno del ensayo sobre una práctica artística. La danza de la oscuridad (Ankoku butoh) se ancla en cambio en una bailarina concreta, Marianela León Ruiz, y en una fecha de 2009.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781961722125"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "714a7e0cc1ca88b2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

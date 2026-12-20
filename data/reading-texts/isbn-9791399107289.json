@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "1492 y el arte de navegar sitúan este libro de Alberto Casas en historia, con 124 páginas de recorrido breve. Quien busque diplomacia medieval o actas municipales de otro siglo tendrá temas distintos.",
+      "texto": "1492 y el arte de navegar marcan el asunto histórico de Alberto Casas en Editorial Niebla. Son 124 páginas en castellano para un título incluido en historia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "1492. El arte de navegar, de Alberto Casas, tiene 124 páginas en tapa blanda de Editorial Niebla. Ese tamaño permite leerlo como volumen histórico breve, llevarlo de viaje o prestarlo sin el peso de una obra de referencia. Para quien quiera subrayar fechas y pasajes sobre navegación, el papel flexible facilita anotar y volver atrás.",
+      "texto": "124 páginas en tapa blanda forman la edición de Editorial Niebla. Es el único formato disponible recogido.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brevísima Relación De La Destruición [Sic] De Las Indias comparte el horizonte de las Indias en el título. 1492. El arte de navegar se diferencia por anunciar el arte de navegar y la fecha 1492.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021169068"
       ]
     }
   ],

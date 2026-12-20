@@ -1,10 +1,18 @@
 {
   "id": "isbn-9791370202484",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Carlos Sánchez reúne 50 + 1 discos esenciales de la época dorada del rock duro español. Quien no siga ese género encontrará una selección muy específica, no una historia general de la música.",
+      "texto": "Juan Carlos Sánchez selecciona discos del rock duro español en Mi rollo es el Rock. Quien quiere una lista cerrada de esa época dorada, no una historia general del rock, encaja con la propuesta.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Juan Carlos Sánchez ordena su recorrido por el rock duro español en 50 + 1 discos esenciales de su época dorada. Mascarón no ficción enmarca esa selección, centrada en discos concretos más que en una cronología general.",
       "evidencias": [
         "autores",
         "titulo"
@@ -12,18 +20,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "50 + 1 discos esenciales ocupan 274 páginas en tapa blanda de Mascarón de Proa. Consultar una entrada, saltar a otra y marcar discos pendientes resulta directo en papel, sin abrir una aplicación. Juan Carlos Sánchez se ofrece solo en ese formato, útil también para dejarlo junto a la colección de discos.",
+      "texto": "Juan Carlos Sánchez selecciona 50 + 1 discos de rock duro español en tapa blanda de Mascarón de Proa. El libro suma 274 páginas en castellano dentro de Mascarón no ficción. Esa edición impresa es la recogida para Mi rollo es el Rock.",
       "evidencias": [
+        "autores",
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "autores"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La representación del flamenco en el cine musical español: de Embrujo a la Trilogía Flamenca de Carlos Saura también trata música española, pero flamenco y cine. Mi rollo es el Rock se ordena por discos de rock duro español.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399308938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9e5a4070a5d24ee",
+  "fuente_hash": "88f8ec13241c705d",
   "origen": "meta-web"
 }

@@ -4,20 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la vida de Anyelo Palacio contada por Milton Valderrama. No encaja con quien busque una novela, porque se presenta como biografía y memorias.",
+      "texto": "Anyelo Palacio es la persona nombrada en La vida de Anyelo Palacio: Un anillo más de la comunidad, escrita por Milton Valderrama. El subtítulo lo presenta como un anillo más de la comunidad, no como protagonista de una novela. Lulu Press lo publicó el 2024-04-04 con 142 páginas en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 142 páginas de Lulu Press forman un ejemplar ligero para leer en casa o prestar a otra persona. En Kindle se lleva en el móvil y se puede retomar en trayectos sin cargar el libro. Si se quiere conservar o regalar el objeto físico, el papel es la opción clara.",
+      "texto": "Lulu Press consigna tapa blanda y Kindle para La vida de Anyelo Palacio: Un anillo más de la comunidad. El impreso de Milton Valderrama suma 142 páginas y lleva fecha 2024-04-04. La referencia 9781304498748 corresponde a esa presentación en castellano.",
       "evidencias": [
         "editorial",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Che Guevara y la revolución latinoamericana también se organiza alrededor de una figura nombrada, pero la vincula a la revolución latinoamericana. La vida de Anyelo Palacio: Un anillo más de la comunidad, en cambio, presenta a su protagonista desde la comunidad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781920888855"
       ]
     }
   ],

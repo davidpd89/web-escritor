@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de Andrea Chapela que aceptan una novela de 320 páginas. Quien busque una lectura muy breve o infantil queda fuera de este título.",
+      "texto": "Andrea Chapela titula su novela Todos los fines del mundo / All the Ends of the World, con el fin multiplicado en plural. Esa formulación en castellano e inglés marca el eje para quien sigue su narrativa.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Penguin Random House Grupo Editorial. Las 320 páginas piden lectura en papel, sin opción de llevarlo en el móvil.",
+      "texto": "Penguin Random House Grupo Editorial publica Todos los fines del mundo / All the Ends of the World, de Andrea Chapela, en tapa blanda. Son 320 páginas en castellano, con fecha 2025-09-23 y título bilingüe. Los formatos disponibles se reducen a esa edición impresa.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juan sin nombre / Juan with No Name, de Diego Gómez Pickering, también presenta título bilingüe, pero lo centra en Juan. El valle de los mamuts / Valley of the Mammoths, de Igor Ramírez García-Peralta, comparte esa doble formulación y cambia los fines del mundo por un valle con mamuts.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073869492",
+        "isbn-9786073850001"
       ]
     }
   ],

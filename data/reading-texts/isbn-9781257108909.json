@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de filosofía y ensayo que quieran una obra breve, de 118 páginas, de Humberto Vilafuerte. Quien busque una novela o un programa práctico paso a paso encontrará un planteamiento reflexivo.",
+      "texto": "Humberto Vilafuerte sitúa Cuando los Caminos se Cruzan entre filosofía y ensayo, según la clasificación editorial. Quien busca una lectura de 118 páginas con esa doble adscripción tiene aquí el volumen de Lulu Press. Su fecha de publicación es el 2025-10-20.",
       "evidencias": [
+        "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Lulu Press sacó el 2025-10-20 Cuando los Caminos se Cruzan en tapa blanda. Humberto Vilafuerte reúne 118 páginas en castellano. Para decidir, el dato cerrado es un impreso breve de 118 páginas, sin Kindle ni audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "formatos_disponibles",
         "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Cuando los Caminos se Cruzan, de Humberto Vilafuerte, se ofrece solo en tapa blanda en la edición de Lulu Press. Sus 118 páginas en castellano forman un volumen ligero para leer en trayectos, anotar al margen y releer pasajes de filosofía y ensayo. No figura una alternativa digital entre los formatos disponibles.",
+      "modulo": "lecturas_afines",
+      "texto": "Antes de los espejos: Cuando dejamos de ver el mundo como un error, de Rafael Castro, comparte el cuando inicial y una mirada sobre el mundo. Conócete a ti mismo: una vida sin examen no es vida, de Felipe Andrés Salvador Cortés Santiago, pone el foco en el autoconocimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388424137",
+        "isbn-9791388241178"
       ]
     }
   ],

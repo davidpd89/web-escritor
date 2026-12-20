@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren una novela breve de 192 páginas de Hiromi Kawakami. Quien busque una saga extensa o literatura infantil encontrará otro tipo de lectura.",
+      "texto": "Hiromi Kawakami firma De pronto oigo la voz del agua (Best Seller | Ficción), de 192 páginas. Quien busca narrativa contemporánea breve de esta autora encuentra aquí un volumen de Penguin Bolsillo.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de bolsillo de Penguin Bolsillo hace muy portable esta novela de 192 páginas de Hiromi Kawakami para leer en trayectos cortos. En Kindle se lleva en el móvil, se ajusta la letra y no ocupa espacio en el bolso. Para una extensión tan breve, el papel apenas pesa y la pantalla gana en discreción.",
+      "texto": "De pronto oigo la voz del agua (Best Seller | Ficción), de Hiromi Kawakami, se presenta como libro de bolsillo de Penguin Bolsillo en tapa blanda y también consta en Kindle. El impreso tiene 192 páginas y fecha 2025-01-09, así que la alternativa es entre bolsillo en papel y lectura digital.",
       "evidencias": [
+        "titulo",
+        "autores",
         "edicion",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo El Ojo del Gran Pájaro / Under the Eye of the Big Bird también es de Hiromi Kawakami, como De pronto oigo la voz del agua (Best Seller | Ficción). Se diferencian en la imagen del título: la voz del agua frente al ojo del gran pájaro, y en el sello Penguin Bolsillo de este volumen.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "autores",
-        "formatos_disponibles"
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073871969"
       ]
     }
   ],

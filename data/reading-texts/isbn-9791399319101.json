@@ -1,28 +1,48 @@
 {
   "id": "isbn-9791399319101",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el ámbito artístico y en temas relacionados con la carretera y la memoria. Su orientación hacia el arte y el diseño responde a intereses distintos de los de quien busca instrucciones de conducción o información práctica sobre desplazamientos.",
+      "texto": "Miguel Conejero Lladró pone la carretera junto a la memoria en Carretera y memoria, clasificado por Peyper Ediciones en arte y diseño. Sus 180 páginas se orientan a esa relación entre desplazamiento y recuerdo que anuncia el título, dentro de una edición en castellano del 20 de noviembre de 2026.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 180 páginas en castellano. La cubierta flexible permite transportar el volumen y consultarlo fuera de casa, además de incorporarlo a una colección personal de publicaciones sobre arte y diseño.",
+      "texto": "Peyper Ediciones deja Carretera y memoria, de Miguel Conejero Lladró, en una única opción: tapa blanda. Son 180 páginas en castellano, con ISBN 9791399319101 y publicación editorial el 20 de noviembre de 2026; entre los formatos disponibles no figura Kindle, tapa dura ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Codex Vestigio: El tatuaje: memoria, identidad y poder a través de la historia, de Daniel Aranda, comparte la memoria como eje. Carretera y memoria la vincula a la carretera, no al tatuaje.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409902088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f19853eb96c7367a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ac035e8db322f61f",
+  "origen": "meta-web"
 }

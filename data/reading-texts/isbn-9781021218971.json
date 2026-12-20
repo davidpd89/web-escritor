@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Islas Filipinas se orienta a lectores adultos interesados en la historia de ese territorio. El libro de P Pedro Chirino tiene 274 páginas y pertenece al ámbito histórico. Quien busque una novela de ficción contemporánea o una guía práctica de viajes encontrará un enfoque distinto al que anuncia su título.",
+      "texto": "Las Islas Filipinas constituyen el ámbito geográfico de Islas Filipinas, de P Pedro Chirino. La obra pertenece al género histórico y concentra su interés en este territorio insular, por lo que responde a una búsqueda de lecturas sobre su historia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 274 páginas de Islas Filipinas se ofrecen en tapa blanda, en una edición de Legare Street Press publicada el 18 de julio de 2023. Es un formato físico que permite consultar el contenido y volver a pasajes concretos sin depender de una pantalla. También permite incorporar el volumen a una biblioteca de historia.",
+      "texto": "Islas Filipinas tiene 274 páginas en la edición de tapa blanda de Legare Street Press. El volumen está publicado en castellano, lleva el ISBN 9781021218971 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
+        "idioma",
+        "isbn13",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario Geográfico, Estadístico, Histórico De Las Islas Filipinas, Dedicado A S.m. El Rey, Volume 1..., de Manuel Buzeta y Felipe Bravo, comparte con Islas Filipinas, de P Pedro Chirino, el territorio estudiado. El primero organiza su contenido como diccionario geográfico, estadístico e histórico y se identifica como el volumen 1; la obra de P Pedro Chirino se presenta bajo el título general Islas Filipinas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021186638"
       ]
     }
   ],

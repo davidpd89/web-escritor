@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo y filosofía que prefieren un texto concentrado, de 128 páginas, centrado en Narciso según anuncia El sacrificio de Narciso: 66 (Historia y pensamiento). Pide interés por el pensamiento y por seguir un argumento, no por una panorámica general. No encaja con quien busca divulgación ligera, consejos prácticos o una historia narrada.",
+      "texto": "Quien busque reflexión filosófica y ensayo breve tiene en El sacrificio de Narciso: 66 (Historia y pensamiento) una obra firmada por Florencia Abadi. El volumen se inserta en el catálogo de Punto de Vista Editores dentro de la línea de historia y pensamiento.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Punto de Vista Editores lo presenta en tapa blanda, cómoda para anotar y transportar un ensayo de 128 páginas. La cubierta flexible ayuda a leerlo por partes, marcar pasajes y llevarlo a una conversación o seminario. Para conservación prolongada es menos rígido, pero a cambio resulta más manejable en uso diario.",
+      "texto": "Con un único formato en Tapa blanda, El sacrificio de Narciso: 66 (Historia y pensamiento) se edita en castellano con 128 páginas bajo el sello Punto de Vista Editores. La ficha recoge la mención Tapa blanda · Punto de Vista Editores, el ISBN 9791387624460 y la publicación editorial del 2026-10-14. Quien busque edición en Kindle o audiolibro no dispone de alternativa distinta a esta encuadernación en el catálogo.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "idioma",
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Concord 1845: Un paseo con Emerson y Thoreau: 61 (Historia y pensamiento), de Diego Cobo, comparte la serie Historia y pensamiento, pero parte de un recorrido biográfico y paisajístico distinto al planteamiento de Florencia Abadi. A diferencia de Aperturas al pensamiento político posfundacional (fuera de colección), de Laura Llevadot, aquí el foco no se sitúa en la teoría política posfundacional.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387624446",
+        "isbn-9788425454059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c58e8d5454d7a08b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

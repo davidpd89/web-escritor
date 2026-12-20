@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa juvenil y romance que buscan una novela de 240 páginas en castellano. No encaja con quien quiere un ensayo sobre poder y política, porque el libro se incluye en tiempo libre y novela juvenil.",
+      "texto": "Gabby Araya titula Good Rebels una historia pensada para público juvenil, con la rebeldía ya anunciada en inglés en la cubierta. Quien busca una lectura juvenil de 240 páginas encuentra aquí esa extensión y ese tono rebelde desde el título.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 240 páginas de Penguin Random House Grupo Editorial pesan poco y se prestan sin abultar. En Kindle, el mismo texto en castellano se lee en el móvil, con letra ajustable y marca de página sincronizada.",
+      "texto": "Penguin Random House Grupo Editorial ofrece Good Rebels, de Gabby Araya, en tapa blanda impresa y en Kindle, sin audiolibro entre los formatos disponibles. La edición en papel suma 240 páginas en castellano, con ISBN 9786073876773 y fecha editorial del 17 de noviembre de 2026. La decisión es entre ese volumen juvenil de 240 páginas de Gabby Araya y la lectura en pantalla mediante Kindle, manteniendo en ambos casos el título en inglés, Good Rebels.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Breathe Out (Silver Springs 1), de Alexandra Monet, comparte título en inglés con Good Rebels. Uno se identifica como Silver Springs 1 y el otro se presenta como Good Rebels, en 240 páginas de Gabby Araya.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387924430"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76ede061d8b4a3d4",
+  "fuente_hash": "fbeae6bd36ec0d7d",
   "origen": "meta-web"
 }

@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando dejó de llover, de Yago Gómez Duro, reúne relatos y poesía en 204 páginas de Valparaíso Ediciones. Encaja con quien lee por piezas y alterna poema y relato; no encaja con quien busque una novela continua, un ensayo argumental o una historia única que avance capítulo a capítulo.",
+      "texto": "Yago Gómez Duro firma Cuando dejó de llover, que la editorial incluye en relatos y poesía. Esa doble ubicación lo diferencia de un poemario presentado solo como poesía. Valparaíso Ediciones lo publica con 204 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "204 páginas en tapa blanda de Valparaíso Ediciones permiten abrir Cuando dejó de llover por una pieza suelta, marcarla y volver otro día. Al ser el único formato, el papel es la vía para regalarlo o anotarlo; no hay lectura en pantalla dentro de los formatos disponibles.",
+      "texto": "Valparaíso Ediciones publica Cuando dejó de llover en tapa blanda con 204 páginas. Está en castellano, con fecha de 2026-01-02. No consta Kindle ni audiolibro para el libro de Yago Gómez Duro.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología de la poesía taiwanesa contemporánea (Ediciones Especiales) también se sitúa en la poesía. Cuando dejó de llover es obra de Yago Gómez Duro, no una antología taiwanesa contemporánea.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387745615"
       ]
     }
   ],

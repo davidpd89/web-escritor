@@ -1,32 +1,42 @@
 {
   "id": "isbn-9791399111484",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se pregunta por qué compra lo que compra y qué papel juegan la influencia social y las marcas. Quien busque un manual fiscal o una novela sobre consumo no encontrará aquí ese tipo de libro.",
+      "texto": "Marc Perelló-Sobrepere pregunta ¿Me lo compro? y examina consumo, influencia social y marcas. Quien quiere entender por qué compra, más que gestionar una empresa, tiene ahí el foco.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Libros de Cabecera, con 206 páginas, es el formato disponible para el libro de Marc Perelló-Sobrepere sobre la realidad del consumo, la influencia social y el papel de las marcas. Su extensión permite una lectura seguida sobre economía, con margen para marcar los pasajes sobre consumo y marcas. Al tratarse de un ensayo de 206 páginas, la tapa blanda resulta cómoda para leerlo en casa y para volver a los ejemplos cuando se compara una compra.",
+      "texto": "Marc Perelló-Sobrepere publica ¿Me lo compro? en Libros de Cabecera, dentro de Temáticos, en tapa blanda con 206 páginas. El ensayo sobre consumo, influencia social y marcas queda en esa edición impresa en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial",
-        "categorias"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Branding con criterio: Una novela-ensayo que, como brújula de arena, nos interpela (TEMATICOS), de Cristián Saracco, comparte la colección TEMATICOS. Marc Perelló-Sobrepere se centra en el consumo y las marcas desde la pregunta de comprar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399168648"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85a77ff2a745124a",
+  "fuente_hash": "f2182da307d2275c",
   "origen": "meta-web"
 }

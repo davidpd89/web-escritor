@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y thriller que siguen a la doctora Kay Scarpetta. El título lo identifica como el n.º 10, así que quien prefiera empezar una serie por el principio puede tenerlo en cuenta.",
+      "texto": "El título lo identifica como el n.º 10 dentro de la serie de Patricia Cornwell, Identidad desconocida (Doctora Kay Scarpetta 10) (Best Seller | Ficción). Quien siga esa secuencia de misterio y thriller encontrará aquí una entrega publicada el 2026-03-06. Sus 448 páginas sitúan el volumen dentro de un desarrollo extenso propio del catálogo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, como libro de bolsillo de Penguin Bolsillo y en castellano. Sus 448 páginas caben en ese formato pensado para llevar Identidad desconocida (Doctora Kay Scarpetta 10) (Best Seller | Ficción) en el bolso o la mochila. Quien coleccione la serie en tapa dura encontrará aquí una edición distinta en presentación.",
+      "texto": "Penguin Bolsillo publica esta entrega con 448 páginas en libro de bolsillo. Entre las opciones registradas figura Tapa blanda como único formato disponible. Su fecha de publicación es 2026-03-06 en castellano bajo el ISBN 9791388147227.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "edicion",
-        "idioma",
         "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría de Patricia Cornwell con Cruel y extraño (Doctora Kay Scarpetta 4) (Best Seller | Ficción), de Patricia Cornwell y El libro de los muertos (Doctora Kay Scarpetta 15) (Best Seller | Ficción), de Patricia Cornwell. En el catálogo, el título lo identifica como el n.º 10, frente al n.º 4 y el n.º 15 de esas referencias. Las tres fichas mantienen la misma etiqueta de Best Seller | Ficción.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387871918",
+        "isbn-9791388147142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e305948579242e35",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

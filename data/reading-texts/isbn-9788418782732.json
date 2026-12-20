@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wajdi Mouawad reúne Litoral, Incendios, Bosques y Cielos en 508 páginas de teatro. Quien lea textos dramáticos o prepare una puesta en escena encaja; quien busque una novela encontrará diálogos y estructura teatral.",
+      "texto": "La sangre de las promesas: Litoral - Incendios - Bosques - Cielos: 74 (Libros robados), de Wajdi Mouawad, reúne Litoral, Incendios, Bosques y Cielos. Son 508 páginas de teatro, no una sola pieza breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "508 páginas en tapa blanda de Ediciones la Uña Rota reúnen Litoral, Incendios, Bosques y Cielos, de Wajdi Mouawad. Ese volumen de teatro se maneja mejor apoyado en casa o en un ensayo, para seguir diálogos y volver a una escena, que en traslado diario. Es el único formato disponible, así que la lectura y el trabajo con el texto serán en papel.",
+      "texto": "508 páginas en tapa blanda reúnen Litoral, Incendios, Bosques y Cielos en La sangre de las promesas: Litoral - Incendios - Bosques - Cielos: 74 (Libros robados), de Wajdi Mouawad. Ediciones la Uña Rota lo publica con fecha 2026-02-23. Solo consta tapa blanda entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trilogía del infinito (LIBROS ROBADOS), de Angélica Liddell, comparte colección y agrupación en trilogía, frente a los cuatro títulos de Wajdi Mouawad. Dämon: El funeral de Bergman: 64 (Libros robados) se centra en un funeral y en Bergman.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418782527",
+        "isbn-9788495291462"
       ]
     }
   ],

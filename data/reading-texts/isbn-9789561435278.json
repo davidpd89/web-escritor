@@ -1,29 +1,44 @@
 {
   "id": "isbn-9789561435278",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja con frutales o estudia la producción de la fruta y necesita un volumen de consulta sobre Fruticultura: La produccion de la fruta, de Gonzalo Gil. Quien busque una lectura breve de entretenimiento sobre el campo no encontrará aquí ese planteamiento, porque el libro reúne 782 páginas de materia.",
+      "texto": "Gonzalo Gil trata la produccion de la fruta en Fruticultura: La produccion de la fruta, incluido en Manuales y formación. Las 782 páginas de Ediciones Ucsh indican una consulta técnica extensa, no una guía breve de ocio.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato más manejable para llevar sus 782 páginas al campo, al aula o a la biblioteca de trabajo. La edición de Ediciones Ucsh se presta a la consulta por temas y a marcar páginas, más que a la lectura seguida de una sentada.",
+      "texto": "782 páginas en tapa blanda forman la edición de Ediciones Ucsh de Fruticultura: La produccion de la fruta. Gonzalo Gil lo publica en castellano y los formatos disponibles se reducen a esa tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Análisis capilar (CFGM PELUQUERÍA Y COSMETICA CAPILAR) es un manual de peluquería, mientras Fruticultura trata la produccion de la fruta. Comparten carácter formativo y difieren por completo en materia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788415309130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ba13b8f8f8450e4",
+  "fuente_hash": "e7b560db5767d65e",
   "origen": "meta-web"
 }

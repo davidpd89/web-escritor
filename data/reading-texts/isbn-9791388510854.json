@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791388510854",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos que siguen la regulación de las actividades extractivas y los concursos mineros sostenibles. Consuelo Doncel Rodríguez desarrolla el tema en 456 páginas, una extensión propia de un estudio especializado. Quien busque una lectura breve o general sobre minería encontrará un enfoque jurídico y extenso.",
+      "texto": "Actividades extractivas y concursos mineros sostenibles definen el objeto de Consuelo Doncel Rodríguez. Adjudicación estratégica de las actividades extractivas se desarrolla en 456 páginas de derecho. La extensión indica un tratamiento amplio de la adjudicación, no una nota breve sobre minería.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda pese a sus 456 páginas, por lo que conviene tratarlo como libro de consulta en mesa más que de transporte diario. Ese formato reduce rigidez, pero un volumen así pide apoyo al leerlo. No figuran otros formatos entre los disponibles.",
+      "texto": "456 páginas en tapa blanda edita Atelier Libros para Consuelo Doncel Rodríguez. Adjudicación estratégica de las actividades extractivas: los concursos mineros sostenibles se ofrece en castellano y solo en papel. No hay Kindle ni audiolibro para este volumen extenso.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Desafios poshumanistas del derecho internacional en la era digital comparte mirada jurídica amplia, hacia lo digital. Adjudicación estratégica de las actividades extractivas: los concursos mineros sostenibles baja a actividades extractivas y concursos mineros.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388510908"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc245ef69fcdf0fd",
+  "fuente_hash": "411e94ea96988df0",
   "origen": "meta-web"
 }

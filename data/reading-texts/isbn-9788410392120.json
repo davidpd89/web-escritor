@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788410392120",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a adultos interesados en arte y en la obra de Paloma Soler Espiauba, analizada por Félix Ruiz. Quien busque técnicas prácticas de dibujo encontrará un enfoque más centrado en una artista concreta.",
+      "texto": "Félix Ruiz estudia el color y el corazón en la obra de Paloma Soler Espiauba. Quien sigue a esa artista o lee sobre pintura desde una obra concreta encuentra aquí un acercamiento breve, de 94 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Puede leerse en tapa blanda o en Kindle, con 94 páginas centradas en el color y el corazón en la obra de Paloma Soler Espiauba. El papel facilita hojearlo, volver atrás y compararlo junto a otros libros de arte; el Kindle resulta más práctico para llevar el texto de Félix Ruiz en el móvil y leerlo en trayectos cortos.",
+      "texto": "Editorial Letra Minúscula ofrece El color y el corazón en la obra de Paloma Soler Espiauba, de Félix Ruiz, en tapa blanda y en Kindle, en castellano, con ISBN 9788410392120 para la edición impresa. Esa edición suma 94 páginas, con fecha editorial de 2024-06-05, un estudio breve sobre el color en la obra de Paloma Soler Espiauba. Frente a ese tomo de 94 páginas, la única alternativa recogida es Kindle; no hay audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
         "titulo",
-        "autores"
+        "autores",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "isbn13",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Combinaciones De Color: Un manual con más de 2.500 ejemplos de esquemas cromáticos funciona como manual de esquemas de color. El color y el corazón en la obra de Paloma Soler Espiauba, de Félix Ruiz, no enseña combinaciones generales, sino que mira la obra de Paloma Soler Espiauba.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425236754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e910596a8e1b654c",
+  "fuente_hash": "8a614b01240135b7",
   "origen": "meta-web"
 }

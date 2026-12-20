@@ -1,10 +1,18 @@
 {
   "id": "isbn-9789464991574",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mariposas y otros insectos, hasta 55, se dibujan siguiendo 10 pasos en la propuesta de Justine Lecouffe. No encaja con quien busque aves, personajes de manga o una lectura sin práctica de dibujo.",
+      "texto": "Mariposas y otros insectos, dibujados en 10 pasos, son el motivo para quien sigue a Justine Lecouffe en esta práctica. El repertorio llega a 55 insectos, dato que acota lo que se va a dibujar. No es una guía de identificación de insectos, sino un método gráfico por pasos.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "55 insectos componen el repertorio que Justine Lecouffe enseña a dibujar en solo 10 pasos. Mariposas y otros insectos delimitan los modelos, así que cada ejercicio cambia de motivo manteniendo el procedimiento. Esa repetición de pasos ordena el uso del libro modelo a modelo.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,28 +20,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 128 páginas en tapa blanda, puede dejarse abierto sobre la mesa mientras se siguen los pasos. Esa presentación única sirve tanto para practicar en casa como para transportarlo con un cuaderno.",
+      "texto": "128 páginas en tapa blanda forman la edición de Librero IBP fechada el 2026-02-02. En ese volumen caben los 55 insectos para dibujar en 10 pasos con Justine Lecouffe. La lista de formatos se limita a esa tapa blanda, sin Kindle ni audiolibro.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dibujar en 10 pasos aves: Cómo dibujar más de 50 aves en solo 10 pasos., también de Justine Lecouffe, usa el mismo método con aves en lugar de insectos. Arte en 15 minutos. Dibujo a tinta: Aprende a dibujar con tinta y plumilla en seis pasos o menos cambia el foco hacia la tinta y la plumilla.",
+      "texto": "Dibujar en 10 pasos aves: Cómo dibujar más de 50 aves en solo 10 pasos., de Justine Lecouffe, comparte método, autora y estructura por pasos. La diferencia está en el repertorio: aquí 55 insectos, con mariposas y otros insectos; allí más de 50 aves. Elegir entre ambos depende del motivo que se quiera dibujar, no del procedimiento.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9789464991598",
-        "isbn-9788425236266"
+        "isbn-9789464991598"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c83389047d7661a",
+  "fuente_hash": "643caca6ae677be2",
   "origen": "meta-web"
 }

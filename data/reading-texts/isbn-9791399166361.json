@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de narrativa contemporánea que siguen series cortas. El título lo identifica como el n.º 3 (enrrarecida), así que quien llegue nuevo a La tierra firme: 3 (enrrarecida), de Luis Fraga Lo Curto, puede necesitar contexto previo.",
+      "texto": "El título lo identifica como el n.º 3 de enrrarecida: La tierra firme: 3 (enrrarecida), de Luis Fraga Lo Curto. Conviene tener presente ese lugar en la serie antes de empezar por este volumen de 160 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, 160 páginas, de Lecturas de Arraigo. Al ser 160 páginas, La tierra firme: 3 (enrrarecida), de Luis Fraga Lo Curto, se lee en pocas sentadas y la edición en rústica se conserva bien en estantería junto a los números anteriores.",
+      "texto": "Lecturas de Arraigo firma una edición en tapa blanda de 160 páginas. No aparecen Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion",
-        "titulo",
-        "autores"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las últimas voluntades (Tierra Firme) comparte las palabras tierra firme en el título, pero pertenece a Tierra Firme y no a enrrarecida. Los acontecimientos (Tierra Firme) también se vincula a Tierra Firme, frente al n.º 3 de enrrarecida que indica este título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788437508627",
+        "isbn-9788437508559"
       ]
     }
   ],

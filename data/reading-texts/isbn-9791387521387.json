@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en textos clásicos y en filosofía antigua, en una edición de Alberto Bernabé y Valeria Piano. No encaja con quien busca una introducción breve o una lectura de divulgación rápida. Sus 536 páginas exigen tiempo y atención sostenida.",
+      "texto": "Papiro de Derveni (Clásicos de la Literatura), de Alberto Bernabé y Valeria Piano, se sitúa en el estudio de un texto clásico relacionado con la filosofía y la religión. Su enfoque combina el interés por el pensamiento filosófico con las cuestiones religiosas asociadas al Papiro de Derveni. La obra pertenece a Clásicos de la Literatura.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, más ligera para un volumen de 536 páginas que se consulta por partes. Conviene para estudiar en mesa y anotar, y resulta menos práctica para leer de pie o llevar a diario en un bolso pequeño.",
+      "texto": "Las 536 páginas de Papiro de Derveni (Clásicos de la Literatura) se presentan en tapa blanda. Abada Editores publica esta edición en castellano de Alberto Bernabé y Valeria Piano. El volumen lleva el ISBN 9791387521387.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Catolicismo romano y forma política: Römischer katholizismus und politische form (Clásicos - Clásicos del Pensamiento), de Carl Schmitt, comparte con Papiro de Derveni (Clásicos de la Literatura) el interés por las relaciones entre pensamiento y religión. La diferencia está en el objeto de estudio: Alberto Bernabé y Valeria Piano se ocupan del Papiro de Derveni, mientras que Carl Schmitt aborda el catolicismo romano y su relación con la forma política.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430952045"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c80e1402441dd1c4",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

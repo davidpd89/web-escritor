@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Princesita De Los Brezos..., de E Marlitt, encaja con quien lee romance y novela histórica con protagonistas en paisajes de brezos. Sus 440 páginas no encajan con quien busque una novela corta o un romance contemporáneo.",
+      "texto": "E Marlitt centra la novela en la princesita de los brezos, con el romance como eje y 440 páginas de recorrido. Quien lee historias sentimentales ligadas a una protagonista y a un paisaje de brezos encuentra aquí esa combinación. La extensión pide seguir a esa princesita durante una novela larga.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 440 páginas se prestan a la lectura larga en casa y a la relectura por capítulos. Es la única opción disponible, por lo que no hay que decidir entre tapa dura, Kindle o audiolibro.",
+      "texto": "440 páginas suma la edición en tapa blanda de Legare Street Press. La novela se ofrece en castellano en ese único formato.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A Sir Phillip con amor anuncia su romance mediante una dedicatoria a Sir Phillip. La Princesita De Los Brezos... presenta en cambio a su protagonista ligada a los brezos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410391536"
       ]
     }
   ],

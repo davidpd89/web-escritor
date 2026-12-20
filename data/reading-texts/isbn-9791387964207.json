@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La biblioteca de los siete mares: Una travesía con Odiseo, Robinson Crusoe y los capitanes de Jane Austen por el océano de la literatura: 523 encaja con lectores adultos aficionados al ensayo literario y a las aventuras vinculadas con la literatura. No encaja con quienes buscan una novela al uso o una lectura técnica.",
+      "texto": "Odiseo, Robinson Crusoe y los capitanes de Jane Austen guían La biblioteca de los siete mares de Alexander Pechmann. Sus 320 páginas encajan con quien lee ensayo sobre literatura y océano.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Alexander Pechmann plantea en este ensayo una travesía literaria que reúne figuras como Odiseo, Robinson Crusoe y los capitanes de Jane Austen. El libro se enmarca en el ensayo y las aventuras, con una extensión de 320 páginas editadas en castellano por Editorial Acantilado.",
+      "texto": "Una travesía por el océano de la literatura conecta a Odiseo con Robinson Crusoe y los capitanes de Jane Austen. Alexander Pechmann ordena La biblioteca de los siete mares como recorrido entre esos nombres.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En esta ficha figura únicamente el formato Tapa blanda, publicado por Editorial Acantilado. Sus 320 páginas en tapa blanda ofrecen un equilibrio práctico entre manejo ligero para lectura continuada y conservación en estantería.",
+      "texto": "Editorial Acantilado publica La biblioteca de los siete mares en tapa blanda, con 320 páginas. No constan Kindle ni audiolibro entre los formatos disponibles de Alexander Pechmann.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 reúne perfiles inconformistas y rebeldes de María Belmonte. La biblioteca de los siete mares, de Alexander Pechmann, sigue en cambio a Odiseo, Robinson Crusoe y los capitanes de Jane Austen por la literatura del océano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e982a2b374c46848",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

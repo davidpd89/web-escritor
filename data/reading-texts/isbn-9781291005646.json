@@ -1,28 +1,41 @@
 {
   "id": "isbn-9781291005646",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien necesita una guía práctica de 90 páginas sobre Bases de Datos y Lenguaje SQL con ejercicios en Oracle Database, firmada por Ernesto Alexander Calderon Peraza. No encaja con quien busque narrativa o poesía, porque su enfoque es técnico y formativo.",
+      "texto": "SQL y Oracle® Database marcan la guía de ejercicios de Ernesto Alexander Calderon Peraza. Quien practica bases de datos en ese entorno tiene aquí ejercicios, no teoría general de informática.",
+      "evidencias": [
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Guía de ejercicios es la forma declarada para Bases de Datos y Lenguaje SQL de Ernesto Alexander Calderon Peraza. El uso se orienta a practicar en Oracle® Database, dentro de manuales y formación. Ejercicios y entorno concreto definen su utilidad frente a un tratado teórico.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 90 páginas, resulta manejable para tener al lado del ordenador y hacer ejercicios. Al ser la única edición, sirve bien para consulta rápida y para llevar a clase.",
+      "texto": "90 páginas suma Bases de Datos y Lenguaje SQL en Lulu Press, en tapa blanda desde 2012-08-02. Ernesto Alexander Calderon Peraza consta únicamente en ese impreso breve en castellano, ISBN 9781291005646, pensado como guía de ejercicios en Oracle® Database. Kindle y audiolibro no aparecen entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se complementa con Estructuras y Fundamentos de Datos. Guía de ejercicios prácticos, de Ernesto Alexander Calderon Peraza, del mismo autor y línea formativa, aunque Bases de Datos y Lenguaje SQL. Guía de ejercicios en Oracle® Database se centra en SQL y Oracle. Ambos comparten enfoque de manual breve en tapa blanda.",
+      "texto": "Estructuras y Fundamentos de Datos. Guía de ejercicios prácticos, de Ernesto Alexander Calderon Peraza, comparte autor y guía de ejercicios, pero trata estructuras de datos frente a SQL en Oracle® Database. Ambos volúmenes se leen como práctica aplicada.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -35,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff39d08145371017",
+  "fuente_hash": "4e1a0997a4394a4a",
   "origen": "meta-web"
 }

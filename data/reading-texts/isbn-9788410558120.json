@@ -4,35 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta su lectura a los primeros años de infancia, con un planteamiento centrado en animales de granja y deportes. No encaja con lectores que busquen argumentos complejos ni con quienes prefieran textos extensos.",
+      "texto": "Doce páginas bastan para que Ant Parker ponga al pollo Pepe y a sus amigos a practicar distintos deportes. El componente sonoro reproduce animales de la granja donde vive Pepe, rasgo central para decidir frente a un álbum sin sonidos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Funciona como una lectura en voz alta apoyada en los sonidos de los animales mientras practican distintas disciplinas. Ant Parker plantea una dinámica breve para repetir y participar.",
-      "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Su formato en tapa dura de 12 páginas, editado por Ediciones SM, ofrece mayor resistencia para el manejo diario y el regalo infantil. La encuadernación rígida soporta mejor las aperturas repetidas de los más pequeños.",
+      "modulo": "como_se_utiliza",
+      "texto": "Escuchar los sonidos de los animales de la granja mientras se sigue la práctica de deportes es el juego que propone este título. Cada página forma parte de un volumen breve de 12 páginas protagonizado por el pollo Pepe y sus amigos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Ediciones SM publica El pollo Pepe y los deportes (El pollo Pepe y sus amigos) en tapa dura, con 12 páginas. No figuran otros formatos, así que el libro con sonidos se presenta en esa única edición.",
+      "evidencias": [
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En la granja (Dibuja en la pizarra) también combina granja y sonidos, con 12 sonidos distintos, pero añade dibujar en la pizarra con el rotulador incluido. Animales de la granja se centra en los animales, mientras aquí el pollo Pepe y sus amigos practican deportes.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370344160",
+        "isbn-9791370342357",
+        "isbn-9791370342968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b01eae2a1640444d",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

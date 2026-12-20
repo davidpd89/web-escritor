@@ -1,33 +1,45 @@
 {
   "id": "isbn-9791399207347",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un manual de ciencia publicado por Grupo ICM de Comunicación dentro de Manuales y formación, con 192 páginas en tapa blanda. No encaja con quien busca ficción o narrativa, porque este libro de 192 páginas se centra en terapia visual.",
+      "texto": "Los profesionales interesados en aplicar protocolos de terapia visual basados en investigación científica son el público de Protocolos de terapia visual en base a la evidencia cientifica, de David Pablo Piñero Llorens. La obra se centra en procedimientos de terapia visual y en su fundamentación científica, dentro del ámbito de la formación especializada.",
       "evidencias": [
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo figura solo en Tapa blanda, con 192 páginas en castellano de Grupo ICM de Comunicación. Ese formato de tapa blanda permite llevarlo a consulta y anotar, sin edición en Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "Protocolos de terapia visual en base a la evidencia cientifica cuenta con 192 páginas en tapa blanda. Grupo ICM de Comunicación publica esta edición de David Pablo Piñero Llorens en castellano, fechada el 25 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Efectividad de la Terapia de Presión Negativa Frente a la Cura Húmeda Convencional en la Cicatrización de las Úlceras de Pie Diabético, de Óscar Armengol Sanz, comparte con Protocolos de terapia visual en base a la evidencia cientifica el interés por procedimientos terapéuticos y su fundamentación científica. Óscar Armengol Sanz plantea una comparación entre tratamientos para úlceras de pie diabético, mientras que David Pablo Piñero Llorens centra su obra en protocolos de terapia visual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387932763"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc8a9d5360c0d159",
-  "origen": "meta-web"
+  "fuente_hash": "897b6621865d0a19",
+  "origen": "copilot-web"
 }

@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la divulgación histórica que disfrutan de las curiosidades y prefieren avanzar en sesiones breves. La reunión de 35 curiosidades en 144 páginas responde mejor a ese interés que a la búsqueda de una investigación histórica extensa y especializada.",
+      "texto": "35 curiosidades para leer sin prisas forman Verdades con chanclas, de Antonio Fagundo, en Divulgación. Quien busca historia en piezas breves y numeradas encuentra aquí esa estructura anunciada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 144 páginas que ocupa poco espacio en el equipaje y permite consultar sus 35 curiosidades durante el tiempo libre. La versión Kindle facilita repartir la lectura entre distintos momentos del día desde un lector electrónico o un teléfono móvil.",
+      "texto": "Oberon edita Verdades con chanclas en tapa blanda de 144 páginas y también en Kindle. La elección es entre ese impreso breve y la versión Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "321 curiosidades que todo el mundo debería conocer sobre la historia (Ilustrados) multiplica el número de curiosidades históricas frente a las 35 de Verdades con chanclas. Ambos usan curiosidades, pero este título reduce la selección y la presenta para leer sin prisas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408324775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "175e7fd882cd26f8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

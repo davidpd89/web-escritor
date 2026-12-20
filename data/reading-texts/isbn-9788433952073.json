@@ -4,40 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una introducción directa a la pregunta que plantea el título, en 248 páginas. No encaja con quien busque ficción o desarrollo personal aplicado, porque Editorial Anagrama lo incluye en filosofía y ensayo.",
+      "texto": "¿Qué es la filosofía? (Argumentos) examina la actividad filosófica como creación de conceptos y su relación con otras formas de pensamiento. Gilles Deleuze y Félix Guattari desarrollan cuestiones sobre inmanencia, ciencia, arte y lógica, dirigidas a lectores interesados en los fundamentos teóricos de la filosofía contemporánea.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La creación de conceptos distingue la filosofía de las actividades científicas, artísticas y comerciales en ¿Qué es la filosofía? (Argumentos). Gilles Deleuze y Félix Guattari explican el plano de inmanencia y los personajes conceptuales, mientras diferencian las funciones científicas de los perceptos y afectos artísticos. Su análisis relaciona estas formas de pensamiento con distintas maneras de afrontar el caos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 248 páginas. Ese formato de ¿Qué es la filosofía? (Argumentos) de Gilles Deleuze y Félix Guattari facilita la lectura con notas al margen y la conservación en estantería.",
+      "texto": "Editorial Anagrama publica ¿Qué es la filosofía? (Argumentos) en tapa blanda, con 248 páginas en castellano. Esta edición de Gilles Deleuze y Félix Guattari, fechada el 2027-01-27, pertenece a Argumentos y reúne su estudio sobre la naturaleza creativa del pensamiento filosófico.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Lógica del sentido: Prólogo de Miguel Morey (Contemporánea), de Gilles Deleuze, comparte autoría y editorial de referencia, pero este título formula la cuestión general de la disciplina. Con Spinoza: filosofía práctica (Condición Humana), de Gilles Deleuze, coincide en el enfoque filosófico, aunque uno parte de un autor concreto y el otro de una pregunta abierta.",
+      "texto": "Lógica del sentido: Prólogo de Miguel Morey (Contemporánea) comparte con ¿Qué es la filosofía? (Argumentos) la autoría de Gilles Deleuze y el interés por los conceptos filosóficos. La primera identifica el sentido como objeto de estudio y cuenta con un prólogo de Miguel Morey; la segunda, escrita con Félix Guattari, examina cómo se producen los conceptos y qué distingue a la filosofía de la ciencia y el arte.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408325840",
-        "isbn-9788411077941"
+        "isbn-9788408325840"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3879bcda293154f6",
-  "origen": "meta-web"
+  "fuente_hash": "1afe35aeff87a4e8",
+  "origen": "copilot-web"
 }

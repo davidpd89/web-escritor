@@ -4,45 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia y arqueología interesados en la red hidráulica de Las médulas. Quien busque divulgación breve encontrará un volumen de 415 páginas en una serie de anejos, con planteamiento especializado.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El centro no es una visita general a Las médulas, sino su red hidráulica, estudiada por F. Javier Sánchez-Palencia y Almudena Orejas. Aparece como número 102 de los Anejos de Archivo Español de Arqueología, así que el planteamiento es el de una monografía histórica y arqueológica para consultar con calma, no el de una guía breve del yacimiento.",
+      "texto": "Arqueología e historia de la ingeniería hidráulica articulan Las médulas y su red hidráulica: 102 (Anejos de Archivo Español de Arqueología), obra de F. Javier Sánchez-Palencia y Almudena Orejas. Sus 415 páginas, publicadas el 10 de septiembre de 2026, encajan con quien busca investigación especializada.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "fecha_publicacion",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición del Consejo Superior de Investigaciones Científicas. Con 415 páginas es un volumen grueso para llevar en una mochila a diario, pero la cubierta flexible facilita abrirlo sobre la mesa, pasar de una parte a otra y transportarlo a una biblioteca o a un despacho sin el peso añadido de una tapa dura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El estudio se centra en Las médulas y su red hidráulica: 102 (Anejos de Archivo Español de Arqueología) dentro de la serie Anejos de Archivo Español de Arqueología. El enfoque combina registro histórico y documentación técnica en castellano bajo el sello del Consejo Superior de Investigaciones Científicas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Tapa blanda define la única edición registrada de Las médulas y su red hidráulica: 102 (Anejos de Archivo Español de Arqueología), con 415 páginas. Consejo Superior de Investigaciones Científicas publica este volumen en castellano sin edición alternativa en tapa dura ni electrónica.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte terreno histórico con 1500-900 cal AC: las últimas sociedades de la Edad del Bronce en la península ibérica: Homenaje a Mauro S. Hernández Pérez. Se diferencia en el objeto: aquí manda una red hidráulica concreta y allí unas sociedades de la Edad del Bronce.",
+      "texto": "Estatuas divinas. Un estudio de sus dedicaciones y contexto a través de la epigrafía hispana: 45 (Anejos de Veleia. Series Minor) comparte con Las médulas y su red hidráulica: 102 (Anejos de Archivo Español de Arqueología) el marco de estudio arqueológico hispano, pero prioriza la epigrafía frente a la infraestructura hidráulica. TUSCULUM VIII: Gli scavi nell' area meridionale del foro e le ricerche 2019-2022: 23 (Serie Arqueológica) se aproxima por su vocación de memoria de excavación, aunque en otro ámbito geográfico y lingüístico.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788413023786"
+        "isbn-9788400115784",
+        "isbn-9788413197739"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "28d7065c5c1f529b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

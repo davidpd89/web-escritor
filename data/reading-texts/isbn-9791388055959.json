@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The bugle call, vol. 3 de Mozuku Sora, Higoro Tômori encaja con lectores de cómic y novela gráfica que siguen fantasía y aventuras en serie. Quien no lea manga o busque ensayo o manual no encaja, porque es una entrega de 208 páginas en tapa blanda dentro de fantasía juvenil.",
+      "texto": "The bugle call, vol. 3, de Mozuku Sora y Higoro Tômori, pertenece al cómic de fantasía y aventuras de orientación juvenil. El título lo identifica como el n.º 3, por lo que interesa especialmente a quienes siguen esta serie. Su combinación de fantasía y aventuras determina el tipo de ficción que ofrece.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 208 páginas de The bugle call, vol. 3 se leen y guardan como tomo de colección, con lomo a la vista en la estantería. Es el único formato de los formatos disponibles recogido para este volumen, sin edición en tapa dura, Kindle o audiolibro en lo listado.",
+      "texto": "Milky Way Ediciones publica The bugle call, vol. 3 en tapa blanda, con 208 páginas en castellano. Esta entrega tiene el ISBN 9791388055959 y fecha de publicación del 29 de septiembre de 2026.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The bugle call, vol. 4, de Mozuku Sora y Higoro Tômori, es la comparación directa por pertenecer a la misma serie. El título identifica The bugle call, vol. 3 como el n.º 3 y The bugle call, vol. 4 como el n.º 4. En este último, Lucas y sus compañeros llegan a Limoges y acuerdan colaborar con el bando monárquico para liberar la ciudad del control de los partidarios del Espejo, lo que permite reconocer el conflicto de esa entrega.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495267"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3e6620e2d740c2af",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,32 +1,61 @@
 {
   "id": "isbn-9788410632653",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca La Biblia Latinoamérica Español & English - Letra grande: [edición símil piel] de Bernardo Hurault en español e inglés con letra grande. Encaja con lectores de religión y espiritualidad que quieren el texto completo en un volumen de 2592 páginas en tapa dura; no encaja con quien necesita un devocional breve o un estudio temático.",
+      "texto": "La Biblia Latinoamérica Español & English - Letra grande: [edición símil piel] permite consultar el texto bíblico en español e inglés con ambas versiones enfrentadas. La obra de Bernardo Hurault reúne los pasajes correspondientes en una misma página, lo que facilita seguir las diferencias de redacción entre los idiomas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "El acabado símil piel distingue La Biblia Latinoamérica Español & English - Letra grande: [edición símil piel] dentro de las presentaciones de Editorial Verbo Divino. Esta versión conserva la disposición paralela de los textos bíblicos en español e inglés y utiliza una encuadernación identificada expresamente como símil piel.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La Biblia Latinoamérica Español & English - Letra grande: [edición símil piel] combina el texto español de La Biblia Latinoamérica con el inglés de la Christian Community Bible. Las notas corresponden a La Biblia Latinoamérica y acompañan una presentación bilingüe que permite contrastar directamente ambos textos.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura. Las 2592 páginas en tapa dura con acabado símil piel de Editorial Verbo Divino aguantan el uso frecuente y protegen el bloque; es la edición publicada el 22 de enero de 2027.",
+      "texto": "Editorial Verbo Divino publica La Biblia Latinoamérica Español & English - Letra grande: [edición símil piel] en tapa dura. Esta presentación de Bernardo Hurault contiene 2592 páginas, está fechada el 22 de enero de 2027 y combina la encuadernación rígida con el acabado símil piel indicado en el título.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial",
         "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Santa Biblia RVR 1960 letra grande tamaño manual, Símil piel Blanca (Boda, Quinceañera) / Spanish Bible RVR 1960 Handy Size Large Print White Leathersoft comparte con La Biblia Latinoamérica Español & English - Letra grande: [edición símil piel] el acabado símil piel y la tipografía grande. La primera utiliza la versión RVR 1960 y se identifica como tamaño manual; la segunda combina los textos de La Biblia Latinoamérica y la Christian Community Bible.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798890989581"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10a0f5f814356761",
-  "origen": "meta-web"
+  "fuente_hash": "d1d857b958876f44",
+  "origen": "copilot-web"
 }

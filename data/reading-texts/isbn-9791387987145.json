@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos que prefieren fragmentos breves sobre vida cotidiana y literatura, escritos por Silvia Salgado. No encaja con quien busque una novela con una trama única y continua de principio a fin.",
+      "texto": "La relación entre la vida cotidiana y la literatura constituye el asunto de Antes del lunes: Fragmentos de vida cotidiana y literatura, de Silvia Salgado. El título anuncia una composición mediante fragmentos y sitúa la experiencia diaria junto a la reflexión literaria. Su clasificación como ensayo permite distinguirlo de una narración centrada en una trama única.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, en la edición de Hércules de 184 páginas. Los fragmentos de vida cotidiana y literatura se prestan a leerlos en tandas cortas, y el volumen cabe en un bolso o en la mesilla sin ocupar como una novela extensa. Es formato de lectura a ratos, no de consulta con láminas ni de regalo en edición rígida.",
+      "texto": "Antes del lunes: Fragmentos de vida cotidiana y literatura tiene 184 páginas y se publica en tapa blanda. Hércules firma esta edición en castellano de la obra de Silvia Salgado. El volumen está identificado con el ISBN 9791387987145.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas gallegas: Una mirada hacia la Galicia interior: 3 (vía postal), de María Ramos Salgado, comparte con Antes del lunes: Fragmentos de vida cotidiana y literatura una aproximación a la experiencia mediante formas de escritura personal. La diferencia está en la estructura anunciada: María Ramos Salgado utiliza las cartas y una mirada hacia Galicia, mientras que Silvia Salgado reúne fragmentos relacionados con la vida cotidiana y la literatura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412848588"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f2fafc6b6aeaad9f",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

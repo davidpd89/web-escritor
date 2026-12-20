@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la literatura de carácter histórico y en las obras vinculadas a círculos literarios. Su orientación hacia el ingenio literario y los Arcades de Roma encaja menos con quien busca una novela de argumento continuo o una introducción general a la historia.",
+      "texto": "Teofildo Pallanzio, entre los Arcades De Roma, identifica a León Maria Carbonero Y Sol Y Merás en estos Esfuerzos Del Ingenio Literario. Quien sigue esa producción literaria con firma arcádica encuentra aquí el volumen completo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El eje de la obra es el ingenio literario de León Maria Carbonero Y Sol Y Merás, relacionado en el título con los Arcades de Roma. Su clasificación editorial combina ensayo e historia, lo que sitúa la lectura en el ámbito de la producción literaria y su contexto cultural.",
+      "texto": "El ingenio literario es la cuestión declarada, firmada como Teofildo Pallanzio entre los Arcades De Roma. Esa identidad arcádica marca el enfoque frente a una obra firmada solo como León Maria Carbonero Y Sol Y Merás.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda, publicada por Legare Street Press, con 492 páginas en castellano. El volumen físico permite una lectura prolongada y la consulta de pasajes en papel, especialmente para quienes estudian literatura e historia cultural.",
+      "texto": "Esfuerzos Del Ingenio Literario suma 492 páginas en tapa blanda de Legare Street Press, en castellano desde el 2023-07-18. El ISBN 9781021214812 distingue esa edición de León Maria Carbonero Y Sol Y Merás. No hay Kindle ni audiolibro disponibles, por lo que un texto extenso queda limitado al ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "titulo",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "categorias",
-        "titulo"
+        "fecha_publicacion",
+        "isbn13",
+        "autores",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Compendio De Mitologia Y De Las Metamorfosis De Ovidio: Con Un Extracto De La Historia Romana... ordena mitología e historia romana, mientras Esfuerzos Del Ingenio Literario se presenta bajo el nombre Teofildo Pallanzio. Una resume materias clásicas y la otra reúne esfuerzos literarios de su autor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021245953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "55ccb38f91f600be",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

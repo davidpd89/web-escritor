@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quienes leen novela histórica de extensión media y queda lejos de quien busca ensayo, poesía o tramas contemporáneas breves. Malavecina (Áncora & Delfín), escrita por Martí Gironell y editada por Ediciones Destino, suma 288 páginas. Su medida resulta manejable para quienes prefieren un desarrollo contenido.",
+      "texto": "Malavecina (Áncora & Delfín) es novela histórica de Martí Gironell en Ediciones Destino. La ficha lo incluye en historia y novela histórica, con 288 páginas en castellano. Áncora & Delfín es la colección que lo acoge, junto a otros títulos históricos del catálogo.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "autores",
         "editorial",
         "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre Tapa dura y Kindle, Malavecina (Áncora & Delfín) se resuelve según el uso deseado en sus 288 páginas. La tapa dura encaja mejor en estantería o como obsequio físico, y Kindle resulta práctica para desplazamientos o lectura en dispositivos ligeros. No figura edición en tapa blanda ni audiolibro.",
+      "texto": "288 páginas en tapa dura componen Malavecina (Áncora & Delfín) en Ediciones Destino. También consta en Kindle para esta novela histórica de Martí Gironell en castellano. No figura tapa blanda entre sus formatos disponibles.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tierra de sueños (Áncora & Delfín) comparte colección Áncora & Delfín con Malavecina (Áncora & Delfín). Martí Gironell titula con un nombre propio, Malavecina; Félix G. Modroño titula con tierra y sueños.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788423369010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "63db42bbb43a7e7f",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

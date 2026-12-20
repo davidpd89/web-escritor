@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de El pañuelo rosa de mamá: V Premio Hortensia Roig de literatura infantil de Silvia Flor que buscan Infantil y juvenil en formato de 64 páginas para lectura guiada. No encaja con quien busca una novela juvenil extensa o un libro de no ficción con datos, porque es un cuento ilustrado breve.",
+      "texto": "Distinguido como V Premio Hortensia Roig de literatura infantil, este relato de Silvia Flor está pensado para lectores infantiles y para lectura compartida en familia. Plataforma Editorial lo publicó en castellano el 2026-10-14.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 64 páginas de El pañuelo rosa de mamá: V Premio Hortensia Roig de literatura infantil de Silvia Flor se sostienen bien para leer en voz alta y dejar a mano. En Kindle, el mismo texto de Plataforma Editorial viaja entero en el móvil y permite ajustar el tamaño de letra.",
+      "texto": "Con 64 páginas en castellano, la edición impresa de Plataforma Editorial para El pañuelo rosa de mamá: V Premio Hortensia Roig de literatura infantil se limita a tapa blanda, junto a la alternativa digital en Kindle. Para quien busque encuadernación rígida o versión en audiolibro, la ficha del ISBN 9791388080982 no contempla esas variantes desde su publicación el 2026-10-14. La combinación de 64 páginas y formato Kindle permite elegir entre ejemplar físico o descarga electrónica para la misma obra de Silvia Flor.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "editorial"
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El robo de la Copa del Mundial. Un misterio futbolero (LITERATURA INFANTIL - Narrativa infantil), de Angela Cervantes, este libro no se apoya en una trama de enigma deportivo. En comparación con El viaje de Lumi: La flor del amanecer, de Carolina Vides, sitúa su motivo central en un objeto cotidiano vinculado a la madre.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414360002",
+        "isbn-9791399326604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5cf9e8eb32d1c193",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

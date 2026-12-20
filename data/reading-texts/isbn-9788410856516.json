@@ -1,27 +1,41 @@
 {
   "id": "isbn-9788410856516",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien necesita consultar la práctica del proceso penal en un tratado extenso, de 1500 páginas. No encaja con quien busca una introducción breve, porque la obra de Francisco Jose Sospedra Navas se presenta como Gran tratado.",
+      "texto": "Francisco Jose Sospedra Navas firma Práctica del Proceso Penal (Gran tratado) en Aranzadi. Sus 1500 páginas lo sitúan como consulta extensa sobre la práctica del proceso penal. La etiqueta Gran tratado distingue ese planteamiento de una monografía centrada en un procedimiento concreto.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, un formato pensado para un volumen de 1500 páginas que se consulta repetidamente en mesa. Para llevarlo a diario resulta pesado por extensión, así que su uso natural es el estudio o el despacho.",
+      "texto": "Tapa dura y 1500 páginas definen el ejemplar de Aranzadi. Práctica del Proceso Penal (Gran tratado) aparece solo en ese formato.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Menores, jóvenes y adicciones (Gran tratado) comparte Gran tratado con Práctica del Proceso Penal (Gran tratado). Uno se ocupa de menores, jóvenes y adicciones; el otro, de la práctica del proceso penal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410857131"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bd47ddb5021ec51",
+  "fuente_hash": "3dfe6865abc3e459",
   "origen": "meta-web"
 }

@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic de terror interesados en conflictos personales marcados por el acoso y sus consecuencias emocionales. Se aleja de los gustos de quienes buscan una historia romántica ligera o prefieren evitar situaciones de intimidación.",
+      "texto": "Venganza tras el acoso a Naoko Kirino sitúa a Pumpkin night 02 entre los títulos de terror gráfico orientados a lectores habituados a tramas oscuras. El título lo identifica como el n.º 02 de la serie firmada por Masaya Hokazono y Seima Taniguchi.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Pumpkin night 02 combina el terror con un conflicto sentimental condicionado por episodios de acoso. La relación entre Naoko Kirino y Kazuya adquiere importancia cuando este conoce lo sucedido y decide expresar sus sentimientos.",
+      "texto": "Terror en viñetas define la propuesta de Pumpkin night 02 a partir del giro que toma la confesión de Kazuya. La obra cruza intriga y violencia dentro del catálogo de cómic y novela gráfica.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -21,17 +22,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 356 páginas en formato Bunko. Su presentación física permite leer el cómic respetando la distribución de las viñetas y conservar el volumen junto al resto de la colección.",
+      "texto": "Tapa blanda (Bunko) · Arechi reúne en 356 páginas la edición en castellano de Pumpkin night 02, la única recogida en el catálogo. Publicada por Arechi el 2026-11-12, concentra el tomo en encuadernación bunko.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "editorial",
         "edicion",
-        "categorias"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carne desgarrada, de Taro Bonten, comparte con Pumpkin night 02 la proximidad al terror gráfico, aunque esta entrega parte de un episodio de acoso escolar ligado a Halloween. Frente a Cthulhu 33, de Marc Gras, Manuel Sanjulian, Juan Serrano, SANTIPEREZ, el volumen de Masaya Hokazono y Seima Taniguchi prescinde del mito lovecraftiano en favor de un conflicto de represalia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387995416",
+        "isbn-9791387995270"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "24803e7a526de57f",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

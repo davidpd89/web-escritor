@@ -1,10 +1,10 @@
 {
   "id": "isbn-9798896765899",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca testimonio de fe en primera persona desde una perspectiva cristiana. No encaja con quien espera ficción o ensayo laico, porque Un Llamado Inevitable: Dios se ha empeñado conmigo de Pastor Elizabeth Hernandez se incluye en religión y espiritualidad.",
+      "texto": "Pastor Elizabeth Hernandez presenta Un Llamado Inevitable: Dios se ha empeñado conmigo como lectura religiosa. Quien busque un testimonio articulado como llamado tiene ese planteamiento en el título.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un Llamado Inevitable: Dios se ha empeñado conmigo de Pastor Elizabeth Hernandez solo está en Tapa blanda. Con 146 páginas, la edición de Arpress se lee en dos o tres sesiones y deja espacio para anotaciones. Al ser tapa blanda, se puede prestar y dedicar como regalo sin la rigidez de la tapa dura.",
+      "texto": "Un Llamado Inevitable: Dios se ha empeñado conmigo, de Pastor Elizabeth Hernandez, consta en tapa blanda con Arpress. Reúne 146 páginas en castellano, fechadas el 19 de octubre de 2026, y no ofrece otro formato disponible.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El testimonio de un guerrero, de Pastor Nelson Basilio, comparte la firma con Pastor ante el nombre. Un Llamado Inevitable: Dios se ha empeñado conmigo se formula como llamado, mientras el otro título se formula como testimonio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781506538129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f3890fc0c438871",
+  "fuente_hash": "fb61de3041261c2b",
   "origen": "meta-web"
 }

@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sigifredo Benavides Fernández escribe El escondite de El Carbachón: 1 (No ficción) dentro de historia. Interesa a quien lee no ficción histórica extensa; quien busque una novela breve o divulgación ligera tendrá 544 páginas por delante.",
+      "texto": "Sigifredo Benavides Fernández firma El escondite de El Carbachón: 1 (No ficción), historia de 544 páginas. Quien se interesa por El Carbachón y su escondite tiene ese lugar y ese personaje como centro anunciado.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "544 páginas en tapa blanda de Letrame hacen de El escondite de El Carbachón: 1 (No ficción), de Sigifredo Benavides Fernández, un tomo histórico grueso para leer en casa. El papel ayuda a poner marcadores y volver a secciones concretas durante una lectura larga. Llevarlo a diario resulta incómodo por volumen; su sitio natural es la mesa o la estantería de consulta.",
+      "texto": "544 páginas en tapa blanda tiene El escondite de El Carbachón: 1 (No ficción), de Sigifredo Benavides Fernández, editado por Letrame. Publicado el 29 de enero de 2026 en castellano, este volumen extenso de historia solo figura en esa encuadernación, sin tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las brigadas internacionales en la guerra civil española, de Alfredo Albero Vilaplana, también se sitúa en historia española. El escondite de El Carbachón: 1 (No ficción) se concentra en cambio en El Carbachón, no en las brigadas internacionales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410059788"
       ]
     }
   ],

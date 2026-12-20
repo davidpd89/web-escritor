@@ -1,41 +1,47 @@
 {
   "id": "isbn-9786630232813",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el mercurio desde la química, la biología, la toxicología y las ciencias ambientales. No encaja con quien busca un texto breve de divulgación general. Mercurio: El metal líquido: una visión integral desde la química, la biología, la toxicología y las ciencias ambientales de Maria Carolina Talio es un manual especializado.",
+      "texto": "Mercurio: El metal líquido: una visión integral desde la química, la biología, la toxicología y las ciencias ambientales, de Maria Carolina Talio, cruza cuatro campos en el propio subtítulo. Quien necesite ese metal tratado a la vez desde química y toxicología, y no solo desde ciencias ambientales, encuentra aquí el planteamiento. Son 216 páginas en Manuales y formación.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 216 páginas que dan espacio para el enfoque integral que indica el título. La edición de Editorial Academica Espanola se maneja como libro de referencia.",
+      "texto": "216 páginas en tapa blanda, en castellano, componen Mercurio: El metal líquido: una visión integral desde la química, la biología, la toxicología y las ciencias ambientales, de Maria Carolina Talio, en Editorial Academica Espanola. El subtítulo reúne química, biología, toxicología y ciencias ambientales en un solo volumen de Manuales y formación. La fecha editorial consta el 24 de agosto de 2026; entre los formatos disponibles solo figura Tapa blanda, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "editorial"
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Selenio: Un enfoque interdisciplinario desde la química hasta la salud, de Maria Carolina Talio, comparte el esquema interdisciplinar por elemento y cambia el elemento estudiado. Con Calidad química de infusiones y bebidas de consumo cotidiano: Composición, contaminantes, propiedades funcionales y métodos de análisis, coincide en autora y base química y se diferencia por abordar un metal líquido en lugar de bebidas.",
+      "texto": "Selenio: Un enfoque interdisciplinario desde la química hasta la salud, también de Maria Carolina Talio, cambia el elemento estudiado y lleva el recorrido hasta la salud. Ecotoxicología acuática: Fundamentos, bioindicadores y experimentación se centra en lo acuático, frente al mercurio como metal líquido.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9786630345650",
-        "isbn-9786630235371"
+        "isbn-9786630235371",
+        "isbn-9786630375152"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e90f86228e937e4",
+  "fuente_hash": "91e48b05c65f0dad",
   "origen": "meta-web"
 }

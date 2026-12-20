@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Candela (Rara Avis) encaja con lectores que buscan poesía de autor en castellano. Su pertenencia al género poético responde a un interés literario diferente del de quienes prefieren novelas centradas en el desarrollo de una trama.",
+      "texto": "Daniel Gómez reúne poesía en Candela (Rara Avis), un volumen de 120 páginas publicado por Los Libros del Gato Negro. Rara Avis aparece entre paréntesis en el título, dato útil para distinguir esta edición de otros libros llamados Candela.",
       "evidencias": [
-        "titulo",
+        "autores",
         "categorias",
-        "idioma"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los Libros del Gato Negro publica este volumen de poesía en tapa blanda, con 120 páginas en castellano. El formato físico permite señalar composiciones, regresar a determinados pasajes y distribuir la lectura en sesiones independientes sin necesidad de mantener una continuidad narrativa.",
+      "texto": "En castellano y en tapa blanda llega Candela (Rara Avis), con 120 páginas y fecha editorial 2026-11-09. Los Libros del Gato Negro no ofrece Kindle ni audiolibro para este título.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las antípodas de un hombre (Rara Avis) comparte el paréntesis Rara Avis con Candela (Rara Avis). Aquel título pone a un hombre y sus antípodas en primer plano, mientras este se titula con una sola palabra, Candela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399087536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "38a54b4d8e82c854",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

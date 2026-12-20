@@ -4,31 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia historia universitaria y organización de empresas en la Universitat de València. El trabajo recorre cuatro décadas de docencia, investigación y transferencia del conocimiento en 454 páginas. No encaja con quien busque consejos prácticos de gestión para aplicar de inmediato.",
+      "texto": "Joan R. Sanchis-Palacio y Ana T. Ejarque-Catalá recorren cuatro décadas de docencia, investigación y transferencia del conocimiento en La organización de empresas en la Universitat de València. Interesa a quien siga la trayectoria institucional de ese departamento y su vínculo con la economía.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda cuatro décadas de docencia, investigación y transferencia del conocimiento en la organización de empresas. El enfoque es institucional y se centra en la Universitat de València, no en una empresa concreta. Esa delimitación lo sitúa entre la historia universitaria y la economía.",
+      "texto": "Cuatro décadas de actividad académica en la Universitat de València sirven de hilo conductor a este volumen de 454 páginas. El sello Universitat de València lo sitúa en la intersección entre historia y economía.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que la elección es el ejemplar físico de 454 páginas. Ese formato facilita consultar capítulos, marcar páginas y tenerlo junto a otros libros de estudio. Para leerlo fuera de casa conviene contar con su extensión antes de llevarlo en la mochila.",
+      "texto": "Universitat de València edita La organización de empresas en la Universitat de València: Cuatro décadas de docencia, investigación y transferencia del conocimiento en tapa blanda de 454 páginas. El registro corresponde al idioma es, con ISBN 9788491339182 y publicación prevista para 2026-11-12. Tapa blanda es el único formato listado en el catálogo, sin ediciones Kindle ni audiolibro asociadas.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 1929: La historia de la mayor crisis del capitalismo en el siglo XX, de Andrew Ross Sorkin, centrada en un colapso bursátil, aquí pesa el seguimiento universitario valenciano. En relación con Mujer moderna, mujer turista. Dimensiones socioculturales y económicas de la figura femenina en el desarrollo turístico español, 1900-1960 (Investigación en Humanidades), de Beatriz Correyero Ruiz, Elvira Lindoso Tato, Carlos Larrinaga Rodríguez, comparten marco histórico español pero con distinto objeto de estudio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387540708",
+        "isbn-9791387904548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4081e3669afc774b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

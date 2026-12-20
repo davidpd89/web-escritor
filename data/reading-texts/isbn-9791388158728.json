@@ -1,33 +1,32 @@
 {
   "id": "isbn-9791388158728",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Las damas del Bolero, de Federico Garcia Antonio, una lectura breve de 100 páginas centrada en arte y diseño alrededor del bolero. No encaja con quien espera novela o biografía extensa, porque el planteamiento es monográfico y visual.",
+      "texto": "Federico Garcia Antonio firma Las damas del Bolero dentro de una línea de trabajo vinculada al arte y diseño. El catálogo lo sitúa junto a otras obras del mismo autor en Ceiba World Music, por lo que encaja con lectores interesados en ese enfoque.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Las damas del Bolero mantiene sus 100 páginas en formato manejable para hojear y consultar imágenes. Al estar solo en tapa blanda, no hay versión Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "Cien páginas reúne la edición de Las damas del Bolero en tapa blanda publicada por Ceiba World Music. Es el único formato registrado para esta ficha, sin variante digital ni rígida.",
       "evidencias": [
         "titulo",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a El rastro en imágenes, de Federico Garcia Antonio, por compartir autor y planteamiento desde arte y diseño, aunque Las damas del Bolero se centra en el bolero y sus intérpretes. Frente a Ceremonias de los santos I, de Federico Garcia Antonio, Antonio Rodríguez Valdés, coincide en autoría y se diferencia por tratar ceremonias en lugar de bolero.",
+      "texto": "El rastro en imágenes, de Federico Garcia Antonio comparte autoría y enfoque visual con Las damas del Bolero dentro del catálogo. Ceremonias de los santos I, de Federico Garcia Antonio, Antonio Rodríguez Valdés amplía el marco de firmas, aunque con un planteamiento más coral en la autoría.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -38,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "150606e83a35587c",
-  "origen": "meta-web"
+  "fuente_hash": "91f74ce66c60671a",
+  "origen": "gemini-web"
 }

@@ -4,23 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amaia: Plano secuencia, de Luis Álvarez Borrero, encaja con lectores adultos de biografías y memorias con interés por el arte y el diseño. Quien busque ficción encontrará un libro de no ficción de 274 páginas.",
+      "texto": "Amaia ocupa el centro de este libro de Luis Álvarez Borrero, subtitulado Plano secuencia. Quien sigue su trayectoria y busca un retrato extenso en clave artística encuentra aquí ese enfoque monográfico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Amaia: Plano secuencia, de Luis Álvarez Borrero, solo consta en tapa blanda, con 274 páginas que se llevan fuera de casa sin el peso de una edición rígida. Ese formato encaja con una lectura biográfica continuada en trayectos o en ratos sueltos, y también permite marcar páginas si se vuelve a pasajes concretos. Para regalo, ofrece menos presencia física que una tapa dura, pero gana en ligereza.",
+      "texto": "Sílex Ediciones lo publica en tapa blanda con 274 páginas. No consta versión en Kindle ni en audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ramoncín: No apartes la vista de la carretera. Diario de una gira comparte el retrato de una figura musical, pero se presenta como diario de una gira. Amaia: Plano secuencia, en cambio, organiza su acercamiento con esa referencia cinematográfica del subtítulo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694920"
       ]
     }
   ],

@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles interesados en las historias sobre nuevos colegios, amistades y retos escolares. Su presentación como novela gráfica encaja menos con quienes prefieren relatos escritos sin viñetas.",
+      "texto": "Gale Galligan plantea en Empezar de cero: Nuevo colegio. Nuevos amigos. Nuevos retos (Novela gráfica) el tránsito a un entorno escolar desconocido mediante viñetas. La obra se sitúa en el cruce de novela gráfica y lectura infantil y juvenil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar con comodidad una novela gráfica de 288 páginas durante sesiones de lectura prolongadas. El soporte impreso facilita recorrer las viñetas y volver a escenas anteriores sin depender de una pantalla.",
+      "texto": "Maeva Ediciones distribuye Empezar de cero: Nuevo colegio. Nuevos amigos. Nuevos retos (Novela gráfica) en una única edición en castellano de tapa blanda con 288 páginas. La ficha registra la referencia Tapa blanda · Maeva Ediciones, publicada el 2026-10-07 bajo el ISBN 9791388136429. Al no figurar alternativa digital ni cartoné en el catálogo, la decisión se reduce a esa tirada impresa de extensión media.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias"
+        "formato_edicion",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Fiesta de fin de curso (Novela gráfica), este volumen se concentra en el inicio en un centro escolar distinto más que en el cierre del curso. Frente a La chica nueva 2: El primer crush (Novela gráfica), el título pone el acento en los cambios y desafíos generales del traslado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136108",
+        "isbn-9791388136122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63ec456c119d813e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9c00d384c4812d15",
+  "origen": "gemini-web"
 }

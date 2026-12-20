@@ -1,41 +1,32 @@
 {
   "id": "isbn-9791388586415",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su público comprende profesionales del transporte de pasajeros y personas que desean formarse en este ámbito laboral. El asunto central son las particularidades de determinados viajeros, frente a cuestiones generales de conducción o transporte de mercancías.",
+      "texto": "TMVI0023 identifica el manual de Miguel Ángel Cañedo Fernández sobre viajeros con características especiales. Sus 128 páginas lo sitúan como material formativo con código propio, no como lectura general.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El manual consta de 128 páginas en tapa blanda y está escrito en castellano. La presentación impresa permite consultarlo durante las sesiones de formación y conservar anotaciones personales junto al contenido estudiado.",
+      "texto": "128 páginas en tapa blanda forman la edición de Ediciones Playa Blanca para TMVI0023. Ningún formato digital acompaña a ese impreso.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Atención al cliente con discapacidad en transporte de viajeros-COMT0007 comparte autor y ámbito profesional con este manual, aunque delimita su materia a la atención de personas con discapacidad. Gestión del transporte en la empresa-COML0005 aborda el mismo sector desde la organización empresarial.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791388586262",
-        "isbn-9791388586309"
+        "editorial",
+        "titulo"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "lecturas_afines: «transporte» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
+    "faltan módulos: lecturas_afines"
+  ],
   "version": 3,
-  "fuente_hash": "8e908102d7fe029b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "77aee11e10531bc9",
+  "origen": "meta-web"
 }

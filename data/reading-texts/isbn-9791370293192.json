@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía en formato corto, con relatos vinculados a Crónicas del Despertar. No encaja con quien espera una novela larga de mundo abierto, porque Relatos del pergamino (Crónicas del Despertar) de Tony Rey García tiene 112 páginas.",
+      "texto": "Relatos del pergamino se presenta dentro de Crónicas del Despertar, con firma de Tony Rey García. Su clasificación en fantasía, poesía y relatos anticipa piezas breves más que una novela continua.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda y en Kindle. La tapa blanda de 112 páginas sirve para regalo y lectura pausada; el Kindle permite llevarlo entero en el móvil y retomar los relatos en trayectos.",
+      "texto": "112 páginas en tapa blanda o edición en Kindle son las dos opciones de Relatos del pergamino (Crónicas del Despertar), de Tony Rey García. Letrame Grupo Editorial publica en castellano este volumen vinculado a Crónicas del Despertar.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El corazón de cuarzo: Leyendas, rimas y ensayo, de Bella Roz, comparte la mezcla de formas breves. Relatos del pergamino se distingue por vincularse a Crónicas del Despertar y por el pergamino del título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410904583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7049186520e84097",
+  "fuente_hash": "7ad334e75064a5f6",
   "origen": "meta-web"
 }

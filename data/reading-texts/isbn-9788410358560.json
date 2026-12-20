@@ -1,26 +1,49 @@
 {
   "id": "isbn-9788410358560",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la espiritualidad femenina y en las distintas maneras de integrar las creencias religiosas en la vida cotidiana. Se aleja de lo que busca quien prefiere un manual de meditación con instrucciones concretas o centrado exclusivamente en una tradición religiosa.",
+      "texto": "Doce maestras hablan con Erica Bassani desde caminos tan distintos como el budismo, el taoísmo, el hinduismo o el judaísmo. Entre las voces citadas están Tenzin Palmo, Elena Brower y Julia Watts Belser.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Duelo, deseo, cuerpo, oración, vulnerabilidad y silencio atraviesan las conversaciones reunidas por Erica Bassani. El recorrido pasa por el Himalaya, el Ganges, Florencia y Estados Unidos.",
+      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 224 páginas y permite marcar pasajes o tomar anotaciones durante la lectura. El formato Kindle facilita la consulta de las conversaciones desde un lector electrónico o un dispositivo móvil.",
+      "texto": "224 páginas en tapa blanda recogen en Ediciones Koan las conversaciones de Erica Bassani, y también hay Kindle. Las dos opciones contienen los encuentros con doce maestras de tradiciones distintas.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lojong: La práctica tibetana para transformar tu mente (Sabiduría perenne) se centra en meditaciones breves y aforismos sobre la compasión. Mujeres enamoradas de lo divino amplía el foco a doce tradiciones mediante conversaciones.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411214841"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5b71b4012bc6465",
-  "origen": "chatgpt-web"
+  "fuente_hash": "00ddaba33b04c664",
+  "origen": "meta-web"
 }

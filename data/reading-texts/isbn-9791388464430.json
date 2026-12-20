@@ -1,28 +1,46 @@
 {
   "id": "isbn-9791388464430",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a alumnado y docentes de formación profesional relacionados con la actividad comercial y el enoturismo. Su finalidad formativa lo distingue de los libros sobre consumo de vino o turismo de carácter recreativo.",
+      "texto": "La formación para el Certificado de Competencia HOT_B_1232 de Procesos de venta es la finalidad de este manual de Miguel Ángel Ladrón de Guevara. Su contenido prepara para identificar decisiones de compra, organizar operaciones comerciales y desarrollar entrevistas con posibles clientes, dentro del ámbito del enoturismo.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El manual se presenta en tapa blanda con 284 páginas. El soporte impreso permite tomar anotaciones durante las clases, señalar contenidos y consultar los apartados relacionados con las actividades formativas.",
+      "texto": "Procesos de venta. HOT_B_1232. (Enoturismo) se publica en tapa blanda, con 284 páginas en castellano. Tutor Formación edita este manual de Miguel Ángel Ladrón de Guevara, identificado con el ISBN 9791388464430; incluye actividades y un examen final cuyas soluciones pueden solicitarse a la editorial.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "editorial",
+        "autores",
+        "isbn13",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "COM_A_3005_02. Proceso de venta o prestación del servicio. COM_C_002_3B comparte con Procesos de venta. HOT_B_1232. (Enoturismo) el estudio formativo de las operaciones comerciales. Natalia López Ligero aborda el proceso de venta o prestación de servicios, mientras Miguel Ángel Ladrón de Guevara desarrolla las competencias HOT_B_1232, incluidas la organización comercial y las entrevistas a clientes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370274252"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "507675c31e19c277",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1a522902a0933c2b",
+  "origen": "copilot-web"
 }

@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una guía de referencia sobre la antigua ciudad de Akhetatón, en Amarna, con interés por historia. Amarna. Guía de la antigua ciudad de Akhetatón, de Ana Stevens, ofrece 284 páginas en tapa blanda centradas en esa ciudad. No encaja con quien espera novela juvenil narrativa, porque su contenido es de guía histórica.",
+      "texto": "Akhetatón y Amarna son el doble foco de la guía de Ana Stevens, con 284 páginas dedicadas a la antigua ciudad. La clasificación en historia y guías y referencia marca un uso de consulta sobre ese enclave. No es una novela ambientada allí, sino una guía con ese destino único.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 284 páginas. Ese formato facilita llevar la guía, subrayar y consultar durante estudio. Al no listar tapa dura, no tiene la resistencia extra de cubierta rígida, y no hay Kindle ni audiolibro recogidos.",
+      "texto": "284 páginas en tapa blanda componen la guía de Ana Stevens publicada por Editorial Dilema. El volumen en castellano se centra en Amarna y Akhetatón sin alternativa Kindle ni audiolibro. Esa es la única presentación recogida.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas histórico y geográfico universitario (UNIDAD DIDÁCTICA) comparte la función de referencia histórica y geográfica. Amarna. Guía de la antigua ciudad de Akhetatón se concentra en una ciudad antigua; el atlas anuncia un alcance universitario y general.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788436281712"
       ]
     }
   ],

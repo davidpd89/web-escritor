@@ -1,40 +1,42 @@
 {
   "id": "isbn-9791387708771",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes disfrutan resolviendo acertijos en compañía y compitiendo por encontrar las respuestas correctas. Su dinámica de juego por turnos se aleja de lo que busca un lector interesado en una novela de misterio.",
+      "texto": "Mini enigmas propone acertijos de detective en cartas que se sacan por turnos y se leen en voz alta a amigos. Gana quien resuelva correctamente más misterios, según las reglas descritas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de 50 páginas permite conservar el contenido en formato físico para sucesivas sesiones de juego. Su presentación favorece el uso compartido durante reuniones con amigos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Mini enigmas comparte con ¡GUAU! ¡GUAUUU! Escucha a las mascotas (Imagina) la autoría de ImageBooks y el componente interactivo. Mientras el primero plantea acertijos competitivos, el segundo incorpora pestañas y sonidos relacionados con las mascotas.",
+      "modulo": "que_formato_elegir",
+      "texto": "50 páginas en tapa dura componen Mini enigmas, de ImageBooks, con cartas de acertijos para leer en voz alta por turnos. LU Ediciones consta como editorial de la edición en castellano. No figura tapa blanda, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
         "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Super enigmas de fútbol: Más de 50 juegos y misterios para poner a prueba tu ingenio (Libros de deportes), de Varios autores, comparte enigmas pero los limita al fútbol. Desafío musical, de Studio Imagebooks, cambia los misterios por un desafío musical.",
+      "evidencias": [
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399150261"
+        "isbn-9791387994204",
+        "isbn-9791387708788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a2a74951d0cf5f6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ebd3af89eff299a1",
+  "origen": "meta-web"
 }

@@ -1,30 +1,40 @@
 {
   "id": "isbn-9791370610562",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anuario de Derecho Administrativo Sancionador 2026 (Estudios y Comentarios) está dirigido a lectores interesados en el estudio jurídico de las potestades sancionadoras y sus principios. Su contenido aborda cuestiones doctrinales, jurisprudenciales y comparadas, por lo que se orienta al estudio y la consulta especializada, no a la lectura narrativa.",
+      "texto": "Tomás Cano Campos examina el Derecho administrativo sancionador desde doctrina, jurisprudencia y comparación, con el Tribunal de Justicia de la Unión Europea de fondo. También trata legalidad, proporcionalidad, doble sanción, informante y personas jurídicas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura concentra sus 1000 páginas en un volumen físico de consulta jurídica. Es el formato disponible en esta edición de Civitas, adecuado para quien trabaja con un ejemplar de referencia y necesita revisar sus contenidos en papel.",
+      "texto": "Civitas edita Anuario de Derecho Administrativo Sancionador 2026 (Estudios y Comentarios) en un volumen de 1000 páginas. La encuadernación indicada es tapa dura.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Compliance en la era de la IA: La gestión de los riesgos jurídicos tras la irrupción de la IA en las empresas (Gran tratado) sigue el cumplimiento normativo desde el Código Penal y las personas jurídicas. Este anuario, en cambio, se ordena por sanción administrativa, tipificación y buena administración.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f862c98f1d24d6ff",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b4f2af101f21ec8a",
+  "origen": "meta-web"
 }

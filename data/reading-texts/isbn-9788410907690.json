@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mis dos castallas encaja con quien busca historia y ensayo sobre memoria personal vinculada a lugares. Con 383 páginas en tapa dura, pide lector de no ficción que sostenga lectura reflexiva; no encaja con quien busca solo narrativa contemporánea de ficción.",
+      "texto": "José Luis Rodríguez Vincent reúne en Mis dos castallas 383 páginas publicadas por Editorial Letra Minúscula el 2026-11-17. El cruce entre historia y ensayo marca el tono de una obra en castellano de extensión media-alta. Encaja con lectores atentos a la prosa reflexiva vinculada a episodios históricos.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mis dos castallas está en tapa dura, con 383 páginas. La tapa dura protege el lomo en estantería y aguanta consulta intermitente; al ser volumen medio, sigue siendo manejable para lectura en mesa.",
+      "texto": "Tapa dura es el formato de Mis dos castallas en Editorial Letra Minúscula, con 383 páginas en castellano. El registro corresponde al ISBN 9788410907690 y no incorpora variantes de lectura digital ni sonora.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Benito Arias Montano: En la escondida senda (Ensayo), de Luis Gómez Canseco, Benito Arias Montano comparte el peso ensayístico de Mis dos castallas, aunque centrado en una figura concreta. Europeana: Una breve historia del siglo XX: 24 (Serie menor), de Patrik Ouredník adopta un formato de serie y síntesis distinta a las 383 páginas de José Luis Rodríguez Vincent. Así se separa el enfoque de Editorial Letra Minúscula de otras aproximaciones históricas del catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388127298",
+        "isbn-9788410171947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "863c9030563288b6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

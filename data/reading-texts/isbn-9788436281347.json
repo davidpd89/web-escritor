@@ -1,30 +1,54 @@
 {
   "id": "isbn-9788436281347",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y lectores adultos de formación en química experimental. Técnicas experimentales de química (UNIDAD DIDÁCTICA) tiene 399 páginas y no encaja con quien busca divulgación científica general sin trabajo de laboratorio.",
+      "texto": "Arturo Horta Zubiaga, Soledad Esteban Santos, Raquel Navarro Delgado, Pilar Cornago Ramírez y Concepción Barthelemy González firman esta unidad didáctica de química. Quien cursa técnicas experimentales tiene aquí el manual de Uned.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "UNIDAD DIDÁCTICA identifica este volumen de Técnicas experimentales de química firmado por Arturo Horta Zubiaga, Soledad Esteban Santos, Raquel Navarro Delgado, Pilar Cornago Ramírez y Concepción Barthelemy González. Sus 399 páginas sirven como material de estudio de esas técnicas. Uned lo publicó el 2025-09-05.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Técnicas experimentales de química (UNIDAD DIDÁCTICA) consta solo en tapa blanda en la edición de Uned. Sus 399 páginas lo orientan a uso de estudio en mesa, consultando procedimientos y volviendo atrás cuando un paso exige revisar el anterior. Es un volumen grueso para llevar a diario, y no consta Kindle para consultarlo en pantalla.",
+      "texto": "399 páginas en tapa blanda componen la UNIDAD DIDÁCTICA de química de Uned. La edición en castellano se publicó el 2025-09-05 con cinco firmantes, entre ellos Arturo Horta Zubiaga y Soledad Esteban Santos. El estudio se hace sobre esa presentación impresa.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "idioma",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas histórico y geográfico universitario (UNIDAD DIDÁCTICA) comparte formato de unidad didáctica, pero su materia es histórica y geográfica. Este volumen se limita a las técnicas experimentales de química.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788436281712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfe95064589a4b01",
+  "fuente_hash": "010d5588119709fc",
   "origen": "meta-web"
 }

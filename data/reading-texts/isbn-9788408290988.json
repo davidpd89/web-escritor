@@ -1,27 +1,47 @@
 {
   "id": "isbn-9788408290988",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para viajeros adultos que preparan una ruta por Bali, Lombok y Nusa Tenggara con mapas y consejos prácticos. No sirve como novela de viajes ni como lectura infantil sobre esos destinos.",
+      "texto": "Bali, Lombok y Nusa Tenggara delimitan el territorio de esta guía de Narina Exelby, Anna Kaminski y Ryan Ver Berkmoes. Quien prepara ruta por esas tres zonas encuentra el ámbito cerrado en el propio título.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rutas detalladas, las mejores experiencias, mapas y consejos de expertos resume el contenido anunciado para Bali, Lombok y Nusa Tenggara. Guías de Región Lonely Planet indica además que cubre una región, no un solo país.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 360 páginas se consultan mejor sobre una mesa o en el alojamiento que en lectura seguida. Es el formato para marcar rutas y volver a los mapas durante la planificación.",
+      "texto": "360 páginas en tapa blanda publicó Geoplaneta el 2025-01-08. El título lo identifica como el n.º 3 y no consta versión en tapa dura, Kindle o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Creta 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de Región Lonely Planet), de Ryan Ver Berkmoes y Andrea Schulte-Peevers, repite estructura y colección. La diferencia es el destino: Creta frente a Bali, Lombok y Nusa Tenggara.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408273028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d08468033d15962",
+  "fuente_hash": "2609dff8a25904b5",
   "origen": "meta-web"
 }

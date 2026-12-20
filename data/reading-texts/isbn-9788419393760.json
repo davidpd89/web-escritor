@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clara Lodewick sitúa a Moheeb en un aparcamiento en una novela gráfica vinculada también a narrativa juvenil. Quien busque solo texto sin dibujo o una novela adulta extensa encontrará otro tipo de lectura.",
+      "texto": "Clara Lodewick coloca a Moheeb en el aparcamiento ya desde el título, en una obra clasificada como Cómic y novela gráfica y también como Narrativa contemporánea. La editorial la incluye además en novela juvenil, así que su lector natural es juvenil y busca narrativa gráfica. Son 128 páginas, una extensión breve para una novela gráfica.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Clara Lodewick dibuja Moheeb en el aparcamiento en 128 páginas de Garbuix Books. La tapa blanda, único formato disponible, se hojea con comodidad para seguir las viñetas a tamaño de página y prestarlo después; quien prefiera ampliar viñetas en pantalla no tiene versión en Kindle.",
+      "texto": "Garbuix Books publica Moheeb en el aparcamiento en tapa blanda. Son 128 páginas en castellano, sin Kindle ni otro formato entre los disponibles.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Consumida, de Alison Bechdel, comparte el terreno del cómic y la novela gráfica con Moheeb en el aparcamiento. Moheeb en el aparcamiento se diferencia por el escenario que anuncia su título y por sus 128 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419940865"
       ]
     }
   ],

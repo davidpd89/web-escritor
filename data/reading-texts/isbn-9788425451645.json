@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una introducción a la filosofía de la información, como indica el subtítulo de Javier Anta Pulido. Quien busque divulgación general sin marco filosófico encontrará un planteamiento más académico.",
+      "texto": "Javier Anta Pulido presenta una introducción a la filosofía de la información en 208 páginas. El subtítulo sitúa el interés en información y significado, no en un autor concreto de la historia de la filosofía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Herder Editorial lo ofrece solo en tapa blanda, con 208 páginas de filosofía de la información de Javier Anta Pulido. Es un formato práctico para estudio, subrayado y consulta repetida sin cargar un volumen grande. Para uso diario en mesa de trabajo, la cubierta flexible se desgastará antes que una rígida.",
+      "texto": "Javier Anta Pulido aparece en Herder Editorial fuera de colección, con ISBN 9788425451645. Información y significado: Una introducción a la filosofía de la información (fuera de colección) suma 208 páginas en tapa blanda. Su fecha editorial es 2024-09-17 y no consta versión Kindle ni audiolibro.",
       "evidencias": [
+        "autores",
         "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
+        "isbn13",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Introducción a Heidegger (fuera de colección), de Gianni Vattimo, también funciona como puerta de entrada, pero centrada en Heidegger. Información y significado: Una introducción a la filosofía de la información (fuera de colección) se organiza en cambio alrededor de un problema, la información.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425453403"
       ]
     }
   ],

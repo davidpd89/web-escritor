@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estado de intimidad encaja con lectores que buscan narrativa contemporánea en castellano. Con 228 páginas, se ajusta menos a quienes prefieren obras de gran extensión o buscan específicamente literatura fantástica.",
+      "texto": "Ana Rivero sostiene Estado de intimidad a lo largo de 228 páginas catalogadas en misterio y thriller. Su extensión media encaja con quien busca una trama de tensión contenida en castellano.",
       "evidencias": [
+        "autores",
         "titulo",
-        "sinopsis_editorial",
         "numero_paginas",
+        "categorias",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estado de intimidad se presenta en tapa blanda y tiene 228 páginas. La cubierta flexible favorece el transporte cotidiano de una obra de extensión intermedia, tanto para leer durante los desplazamientos como en casa.",
+      "texto": "Platero Editorial edita Estado de intimidad en tapa blanda con 228 páginas en castellano, bajo el ISBN 9791387720841 y fecha del 2026-11-01. El catálogo no recoge ediciones en cartoné, formato digital ni audio para esta obra. Es la opción de referencia si buscas una novela de extensión media en papel dentro de misterio y thriller.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caso: El novato: Serie del inspector Paco López, de José Hernández Mondéjar se apoya en una figura policial recurrente dentro de una serie, a diferencia del planteamiento unitario de Estado de intimidad. Bilbao. Fiebre y veneno (Novela), de Santiago Valcárcel Alonso ancla su intriga en un entorno urbano nominado explícitamente en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399322002",
+        "isbn-9791387673406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2fcb03de6a9df7be",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

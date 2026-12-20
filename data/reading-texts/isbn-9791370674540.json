@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores dispuestos a afrontar un volumen extenso vinculado a la ciencia ficción y con tintes de ensayo; no es la opción más cómoda para quien busque una lectura breve. Suma 592 páginas en castellano editadas por Grupo Editorial Círculo Rojo.",
+      "texto": "Pedro Oberto plantea La Psicología Allen en 592 páginas, con clasificación en ensayo y ciencia ficción. Esa extensión y esa doble adscripción lo orientan a quien acepta una lectura larga entre reflexión y ficción especulativa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La Psicología Allen reúne 592 páginas que piden un asiento cómodo o una mochila con margen de carga, al ser la única opción disponible. Es la elección indicada si prefieres subrayar y consultar un volumen largo de Pedro Oberto en papel. Quienes prioricen leer en el móvil, en Kindle o escuchar en audio no encontrarán aquí esos formatos.",
+      "texto": "Con 592 páginas en tapa blanda, la edición de Grupo Editorial Círculo Rojo SL es la única opción registrada. No constan Kindle ni audiolibro para La Psicología Allen en los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "GÉNESIS. Rama Roja., de Antoni Riba Garriga, comparte con La Psicología Allen el vecindario de la ciencia ficción del catálogo. El título de Pedro Oberto pone el acento en la psicología, mientras GÉNESIS. Rama Roja. lo pone en un origen señalado por su propio nombre.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370083427"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6092b14f8b0f71ac",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

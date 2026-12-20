@@ -4,25 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de filosofía y economía que quieren leer a Carlos Marx en castellano en edición de tapa blanda. No encaja con quien busca ficción o un manual práctico actual de finanzas. Contribución a la crítica de la economía política: Con una introducción crítica consta de 264 páginas.",
+      "texto": "Carlos Marx firma Contribución a la crítica de la economía política: Con una introducción crítica. El título declara una crítica de la economía política con introducción crítica añadida.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La tapa blanda, con 264 páginas, sirve para anotar; el Kindle permite llevar el texto en el móvil y buscar pasajes. Edición de Editorial Progreso en castellano.",
+      "texto": "Kindle acompaña a la tapa blanda en Contribución a la crítica de la economía política: Con una introducción crítica. Editorial Progreso recoge el impreso con 264 páginas y esa alternativa digital.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
+        "titulo",
         "editorial",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Filosofía del marketing: Una breve introducción (Master) cruza filosofía y economía aplicada, como Contribución a la crítica de la economía política: Con una introducción crítica. Javier Jaspe Nieto se centra en el marketing; Carlos Marx, en la crítica de la economía política.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411922463"
       ]
     }
   ],

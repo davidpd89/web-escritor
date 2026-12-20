@@ -1,29 +1,48 @@
 {
   "id": "isbn-9789564077390",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la criminología desde un enfoque de tratado, firmado por Ernst Seelig. Quien busque una novela o un desarrollo extenso debe tener en cuenta que son 32 páginas.",
+      "texto": "Ernst Seelig firma Tratado De Criminologia, un texto de 32 páginas incluido en ensayo y en Manuales y formación. Su extensión lo sitúa lejos de un manual extenso: el tema criminológico se aborda en un volumen breve, en castellano y con Ediciones Olejnik. Sirve como primer contacto acotado con la criminología de Ernst Seelig antes de pasar a obras jurídicas más largas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda acompaña bien su brevedad de 32 páginas y facilita llevarla para consulta o estudio. Es un formato práctico si se quiere subrayar o transportar sin ocupar apenas espacio.",
+      "texto": "Tratado De Criminologia aparece con Ediciones Olejnik en tapa blanda (Bunko), en castellano. Tiene 32 páginas y fecha editorial del 13 de abril de 2026, sin edición en Kindle ni audiolibro. La decisión se reduce a ese impreso breve de Ernst Seelig.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Derecho Penal Economico, Politica Criminal Y Dogmatica Penal, de Ulrich Sieber, amplía el campo hacia la política criminal, mientras Ernst Seelig se centra en criminología. Argumentacion Juridica, de Carlos Parma, cambia el objeto hacia la argumentación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564076782",
+        "isbn-9789564078014"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d4aa8bfcbe73332",
+  "fuente_hash": "a76d0ed1a79d45e2",
   "origen": "meta-web"
 }

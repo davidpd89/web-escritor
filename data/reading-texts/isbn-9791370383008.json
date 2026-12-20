@@ -1,33 +1,32 @@
 {
   "id": "isbn-9791370383008",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien estudia la figura del padre de la documentación y necesita fuentes primarias ordenadas. Obras selectas del Dr. José López Yepes: padre de la documentación Tomo I (Plural -México-), de Federico Hernández Pacheco, Agustín Vivas Moreno, Alfonso López Yepes, Manuel Blázquez Ochando, José López Yepes, con 364 páginas, no encaja con lectores de narrativa.",
+      "texto": "Plural -México- abre aquí con el Tomo I dedicado al Dr. José López Yepes como padre de la documentación. Es el punto de entrada numerado a la recopilación de obras selectas, antes de los tomos siguientes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en Tapa blanda, edición de Tirant Humanidades. Con 364 páginas, es un volumen de consulta que se presta a lectura por capítulos y a tenerlo abierto sobre la mesa de trabajo.",
+      "texto": "364 páginas tiene este Tomo I en tapa blanda, publicado por Tirant Humanidades. Los formatos disponibles se limitan a ese impreso en castellano.",
       "evidencias": [
+        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Obras selectas del Dr. José López Yepes: padre de la documentación Tomo II (Plural -México-) y con Obras selectas del Dr. José López Yepes: padre de la documentación Tomo IV (Plural -México-), todos coordinados por Federico Hernández Pacheco y otros. Comparten enfoque documental y sello Tirant Humanidades; este Tomo I abre la colección.",
+      "texto": "Obras selectas del Dr. José López Yepes: padre de la documentación Tomo II (Plural -México-) continúa la numeración e incorpora a Marcos Antonio Cordova Palomino entre los autores. Este Tomo I, en cambio, lo firman Federico Hernández Pacheco, Agustín Vivas Moreno, Alfonso López Yepes, Manuel Blázquez Ochando y José López Yepes.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "editorial"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791370383022",
@@ -38,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a94e9874fa14433",
+  "fuente_hash": "cc8841ef32523fe6",
   "origen": "meta-web"
 }

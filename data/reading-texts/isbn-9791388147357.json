@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la literatura de contenido filosófico y espiritual. Su orientación poética responde mejor a una búsqueda de reflexión personal que al interés por una novela centrada en la acción.",
+      "texto": "Khalil Gibran firma El profeta (Best Seller | Ficción) en Penguin Bolsillo, con 152 páginas. La ficha lo sitúa entre poesía, religión y espiritualidad y filosofía. Esa mezcla lo distingue de una novela narrativa al uso pese a la mención Ficción del título.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda tiene 152 páginas y facilita llevar el libro durante los desplazamientos. La tapa dura ofrece una encuadernación más resistente para conservarlo o regalarlo. El audiolibro permite acercarse al texto de Khalil Gibran mediante la escucha.",
+      "texto": "El profeta (Best Seller | Ficción), de Khalil Gibran, está en tapa dura, tapa blanda y audiolibro. Penguin Bolsillo firma la edición de bolsillo de 152 páginas en castellano. El audiolibro es la opción escuchada frente a las dos encuadernaciones impresas.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "autores"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El libro del Tao, de Lao-Tse, comparte el tono espiritual y filosófico breve. El profeta (Best Seller | Ficción) se presenta además como ficción y poesía, frente al Tao de Lao-Tse.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788411191296",
+        "isbn-9788491057901"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6ec79cf31e4d82b0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,43 +1,45 @@
 {
   "id": "isbn-9788422023128",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un documento breve de Papa Francisco de la serie DOCUMENTOS. No encaja con quien quiere una autobiografía larga, porque este volumen consta de 36 páginas y se incluye en religión y espiritualidad.",
+      "texto": "C'est la confiance: 100 (DOCUMENTOS) recoge un texto de Papa Francisco en la colección DOCUMENTOS. Su extensión y su numeración lo sitúan como documento breve de religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 36 páginas permiten una lectura rápida y un archivo sencillo en biblioteca. Es el único formato disponible, editado por Biblioteca Autores Cristianos en castellano.",
+      "texto": "C'est la confiance: 100 (DOCUMENTOS), de Papa Francisco, tiene 36 páginas en tapa blanda de Biblioteca Autores Cristianos. La edición en castellano del 2023-10-15 es la única disponible para este documento numerado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Laudate deum. Papa Francisco: 98 (DOCUMENTOS), del mismo autor y colección DOCUMENTOS, este es otro número de la serie con enfoque distinto. Con A de amor, B de bondad: La palabra del Papa para niñas y niños (Libros de conocimiento) comparte autoría de Papa Francisco, pero aquel es para niñas y niños y este es documento breve.",
+      "texto": "Laudate deum. Papa Francisco: 98 (DOCUMENTOS), de Papa Francisco, es el documento numerado anterior en la misma colección. C'est la confiance se distingue de A de amor, B de bondad: La palabra del Papa para niñas y niños (Libros de conocimiento), de Papa Francisco, que se dirige expresamente a niñas y niños.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408204299",
-        "isbn-9788422023081"
+        "isbn-9788422023081",
+        "isbn-9788408204299"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8645ef4d93d586e8",
+  "fuente_hash": "3b37f1d897aa23f0",
   "origen": "meta-web"
 }

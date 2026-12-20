@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de divulgación científica interesados en cómo las bacterias moldean y sostienen la vida, en 328 páginas de Peter Wohlleben. Quien busque un manual técnico especializado encontrará un planteamiento divulgativo.",
+      "texto": "Bacterias que moldean y sostienen la vida centran las 328 páginas de Peter Wohlleben. Bacterias: Cómo nos moldean y sostienen la vida se clasifica en divulgación científica, con el organismo microscópico como protagonista declarado.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bacterias: Cómo nos moldean y sostienen la vida, de Peter Wohlleben, en tapa blanda de Geoplaneta permite subrayar ideas de divulgación científica en sus 328 páginas y prestarlo sin que pese demasiado. El Kindle ayuda a buscar un término en el móvil y a leer a ratos sin cargar el volumen. Para anotar al margen y volver a un pasaje, el papel es más directo.",
+      "texto": "328 páginas en tapa blanda publica Geoplaneta el 2026-09-16, en castellano, para Peter Wohlleben. Kindle es la segunda opción recogida para Bacterias: Cómo nos moldean y sostienen la vida, clasificado en divulgación científica. No consta audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores",
+        "formatos_disponibles",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Eclipses: El sol y sus eclipses en la ciencia, la historia y las artes (Varios) comparte divulgación científica, aunque mira al sol. Bacterias: Cómo nos moldean y sostienen la vida se ocupa, en cambio, de organismos que sostienen la vida.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408320548"
       ]
     }
   ],

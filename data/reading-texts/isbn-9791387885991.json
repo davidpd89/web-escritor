@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mother Parasite núm. 07: 7 de Sato Hirohisa encaja con quien sigue en castellano una serie de misterio y thriller en cómic y novela gráfica y ya va por el séptimo tomo. No encaja con quien busca una historia cerrada o fuera del lector juvenil, porque su continuidad pide conocer los números anteriores.",
+      "texto": "Sato Hirohisa combina misterio, thriller y cómic en Mother Parasite núm. 07: 7, con etiqueta juvenil en el catálogo. El título lo identifica como el n.º 7, por lo que presupone familiaridad con el conflicto previo de la serie.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 144 páginas se llevan fácil y mantienen la colección uniforme con la edición de Devir. Al ser el único formato, no hay alternativa en tapa dura ni en Kindle para este número.",
+      "texto": "Mother Parasite núm. 07: 7 aparece como Tapa blanda · Devir, con 144 páginas en castellano y fecha 2026-09-30. No hay variante en tapa dura ni e-book listada en este catálogo, por lo que la decisión queda acotada a Tapa blanda. El ISBN 9791387885991 identifica la referencia impresa de la ficha.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
+        "titulo",
         "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mother Parasite Núm. 08: 8, de Sato Hirohisa, es la continuación directa en la misma línea de intriga con Ryôta y Rika Kasai. Kakegurui Jugadores dementes núm. 09: 9, de Homura Kawamoto, coincide en la tensión de cómic seriado, pero desplaza el foco hacia otro tipo de apuestas y personajes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370520502",
+        "isbn-9791387885403"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "38934e98cd0bde79",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

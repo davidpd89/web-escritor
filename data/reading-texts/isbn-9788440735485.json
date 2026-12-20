@@ -1,28 +1,44 @@
 {
   "id": "isbn-9788440735485",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Curso de Auxiliar de Enfermería se dirige a personas interesadas en la formación relacionada con esta profesión sanitaria. Sus 1914 páginas plantean una dedicación prolongada al estudio, por lo que se aleja de las necesidades de quienes buscan una introducción breve a la enfermería o una lectura divulgativa ocasional.",
+      "texto": "Equipo Editorial firma Curso de Auxiliar de Enfermería, un curso extenso de 1914 páginas. Quien prepare esa formación tiene aquí el volumen de Club Internacional del Libro, Marketing Directo.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 1914 páginas en castellano. Su considerable extensión favorece un uso en el escritorio, con sesiones de estudio repartidas a lo largo del tiempo y posibilidad de incorporar anotaciones o marcadores físicos, frente al transporte cotidiano del material.",
+      "texto": "1914 páginas en castellano se concentran en un único tomo blando de Club Internacional del Libro, Marketing Directo, publicado el 2026-11-19. Curso de Auxiliar de Enfermería, de Equipo Editorial, no consta en Kindle ni tapa dura para dividir ese volumen.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario Básico de Español-Inglés e Inglés-Español: 4, de Equipo Editorial, es una obra de consulta de idiomas. Curso de Auxiliar de Enfermería se orienta a la formación en enfermería que anuncia su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466242905"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9d8664f8a21a582",
-  "origen": "chatgpt-web"
+  "fuente_hash": "99911a818215c1c2",
+  "origen": "meta-web"
 }

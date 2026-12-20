@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fantasía y la aventura juvenil definen el público de La Hermandad de los Vientos (Valkiria), de Alicia del Rey. Sus 308 páginas encajan con lectores que buscan ficción de corte fantástico y una extensión intermedia. No responde a quien prefiere una historia realista o una obra de divulgación.",
+      "texto": "Valkiria acoge La Hermandad de los Vientos (Valkiria), de Alicia del Rey, en clave juvenil de fantasía y aventuras. La hermandad del título marca un grupo como centro de la propuesta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Hermandad de los Vientos (Valkiria) se presenta en tapa blanda y tiene 308 páginas. Es una opción física para llevar la novela, prestarla o incorporarla a una colección de fantasía juvenil. La edición en castellano está publicada por Valhalla Ediciones.",
+      "texto": "Valhalla Ediciones publica La Hermandad de los Vientos (Valkiria), de Alicia del Rey, en tapa blanda con 308 páginas en castellano. La fecha citada es el 30 de abril de 2026 y no hay Kindle ni audiolibro como alternativa. Valkiria queda así unida a esa única presentación impresa.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Protectores (Valkiria), de Carlos Jiménez Cuesta, comparte Valkiria, pero cambia hermandad por protectores en el título. Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., anuncia una trilogía y una esfera, elementos que no aparecen en el título de Alicia del Rey.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412825183",
+        "isbn-9781953540522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d2bff45764b13741",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flux Rabiata: 131 se orienta a quienes buscan ciencia ficción en una extensión contenida, con 192 páginas. Es una elección menos ajustada para lectores que prefieren fantasía o narrativa realista, ya que su clasificación editorial corresponde a la ciencia ficción.",
+      "texto": "Flux Rabiata: 131, de Alberto Moreno Pérez, pertenece a la ciencia ficción y se presenta como una lectura de narrativa especulativa para adultos. Su título incorpora el número 131, que permite identificar esta obra dentro del catálogo de Alamut.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 192 páginas de Flux Rabiata: 131 están disponibles en tapa dura, en una edición de Alamut en castellano. Este formato permite conservar el volumen como libro físico de cubierta rígida, tanto para una biblioteca personal como para regalar. Es la opción de compra recogida para este título.",
+      "texto": "Alamut publica Flux Rabiata: 131 en tapa dura, con una extensión de 192 páginas. La edición en castellano lleva el ISBN 9788498891720 y corresponde al volumen de ciencia ficción de Alberto Moreno Pérez publicado el 24 de septiembre de 2026.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "autores",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bosa, 3036: Cuentos de ciencia ficción comunitaria comparte con Flux Rabiata: 131 su pertenencia a la ciencia ficción. La primera obra identifica expresamente una estructura de cuentos y un enfoque comunitario, mientras que el libro de Alberto Moreno Pérez se presenta como un volumen de ciencia ficción bajo el título Flux Rabiata: 131.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786289757903"
       ]
     }
   ],

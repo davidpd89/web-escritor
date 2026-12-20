@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paul Simpson pregunta por qué la fiebre es amarilla, la sangre es azul y damos en el blanco a lo largo de 304 páginas. Quien espera una novela o un manual de técnica pictórica no encuentra aquí ese contenido.",
+      "texto": "Paul Simpson pregunta por qué la fiebre es amarilla, la sangre es azul y damos en el blanco en El código del color. El libro se sitúa en arte y diseño, con 304 páginas en Editorial GG. La edición en castellano se publicó el 2 de marzo de 2026.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "304 páginas de Paul Simpson sobre por qué la fiebre es amarilla y la sangre es azul se prestan en tapa blanda a leer por capítulos y anotar ejemplos. El volumen de Editorial GG encaja mejor en lectura en casa, con pausas para volver a una expresión o a un color concreto.",
+      "texto": "304 páginas en tapa blanda, con ISBN 9788425236334, frente a la edición Kindle de El código del color. La publicación en castellano data del 2 de marzo de 2026. No consta audiolibro ni tapa dura entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
-        "autores",
-        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "isbn13",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de la alta costura; moda y belleza en la era del capital (Ensayo) se ocupa de moda y belleza. Simpson, en cambio, organiza su ensayo en torno al color y expresiones como la fiebre amarilla.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370202767"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95e3b718866d996f",
+  "fuente_hash": "80553ca6aa5c9e2f",
   "origen": "meta-web"
 }

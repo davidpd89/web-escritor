@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en comprender el cerebro humano desde la ciencia y la psicología, especialmente en relación con sus fortalezas. Por su temática y extensión de 112 páginas, encaja menos con quienes buscan un tratado especializado de neurología clínica.",
+      "texto": "Un mapa para comprender la fortaleza que habita en nuestro cerebro es la promesa literal del subtítulo de Àngels Calvet. En 112 páginas combina psicología y divulgación científica, una extensión de introducción y no de manual clínico. El universo del cerebro se dirige así a quien quiere orientarse en el tema sin un tratado extenso.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 112 páginas en tapa blanda permiten abordar la lectura en sesiones relativamente breves y transportar el ejemplar con facilidad. La edición en castellano también permite conservar anotaciones personales junto a los pasajes dedicados al funcionamiento del cerebro.",
+      "texto": "112 páginas en tapa blanda forman El universo del cerebro, de Àngels Calvet. Tu Voz en Mi Pluma lo publica en castellano el 22 de diciembre de 2026. No hay tapa dura ni formato digital disponibles, por lo que esa introducción al cerebro se lee en el volumen impreso.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cerebro en equipo: Neurociencia para el desempeño y la motivación en Música (y otras Artes), de Giulia Valle, aplica la neurociencia a la música. Cerebro, infancia y juego: Cómo los juegos de mesa cambian el cerebro (Imago Mundi), de María Couso, se dirige a infancia y juego.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399083019",
+        "isbn-9788423362691"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bda1caf1086bf867",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

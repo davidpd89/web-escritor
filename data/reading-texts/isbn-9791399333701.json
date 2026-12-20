@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Daniel De Prado Ortega encaja con lectores que buscan aventuras vinculadas a la magia y los mundos fantásticos. Su extensión de 496 páginas se aleja de las lecturas breves, mientras que su temática responde a intereses distintos de los propios de la narrativa realista.",
+      "texto": "El título lo identifica como el n.º 1 de Torquemada y la diáspora mágica: 1 (Crónicas del Mundo Antiguo), escrito por Daniel De Prado Ortega. Reúne fantasía y aventuras en castellano con fecha del 2026-11-19. Es el punto de entrada indicado para quien quiera empezar este ciclo desde su primer tomo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El Duende Errante reúne 496 páginas en castellano. Su encuadernación flexible permite leer la obra en papel y conservarla junto a otros volúmenes de la colección, cuyo título la identifica como el n.º 1.",
+      "texto": "Tapa blanda es el único formato disponible para Torquemada y la diáspora mágica: 1 (Crónicas del Mundo Antiguo), con 496 páginas. El Duende Errante edita este volumen en castellano bajo el ISBN 9791399333701.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Magia Perdida 3 - Revelaciones, de Daniel Rocal: Magia Perdida 3 - Revelaciones, de Daniel Rocal., este libro abre su propia serie en vez de situarse en una tercera entrega. Con Conan: Las Crónicas Nemedias I: Nacerá una bruja y otros relatos, de Robert Ervin Howard: Conan: Las Crónicas Nemedias I: Nacerá una bruja y otros relatos, de Robert Ervin Howard. comparte el terreno fantástico, pero no la autoría de Daniel De Prado Ortega.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781326801700",
+        "isbn-9788418878022"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8057b0cf2762925f",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

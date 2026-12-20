@@ -4,20 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ya es tiempo...: Debajo de la montaña, algo espera. (El Ser de Silicio) encaja con lectores de ciencia ficción y aventuras que buscan una novela larga. Sus 667 páginas exigen tiempo, por lo que no cuadra con quien necesita una lectura corta o autoconclusiva en una tarde.",
+      "texto": "Ariel Lomónaco anuncia en Ya es tiempo... que debajo de la montaña, algo espera, y lo adscribe a El Ser de Silicio. Con 667 páginas, la propuesta exige asumir una novela muy extensa de ciencia ficción y aventuras. Editorial Ariel la fecha el 2026-09-03.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La tapa blanda sostiene las 667 páginas de la edición de Editorial Ariel para lectura prolongada; en Kindle se lleva entero en el móvil y facilita la búsqueda en un texto tan extenso.",
+      "texto": "Editorial Ariel dispone Ya es tiempo...: Debajo de la montaña, algo espera. (El Ser de Silicio) en tapa blanda y en Kindle, fechado el 2026-09-03. El impreso de Ariel Lomónaco alcanza 667 páginas en castellano, con ISBN 9786310157221, entre aventuras y ciencia ficción. Esa cifra convierte la tapa blanda en un volumen muy grueso frente a la opción Kindle. No figura tapa dura para suavizar esa extensión en papel.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "isbn13",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, anuncia la inmortalidad en el título, mientras Ariel Lomónaco anuncia una espera debajo de la montaña. Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., se presenta como parte de una trilogía; Ya es tiempo... lleva la marca El Ser de Silicio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798951264879",
+        "isbn-9781953540522"
       ]
     }
   ],

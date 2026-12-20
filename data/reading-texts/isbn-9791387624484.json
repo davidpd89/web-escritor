@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o practica artes escénicas y quiere una aproximación al arte de actuar desde la mirada de Ernesto Caballero. No encaja con quien busca ficción dramática o un manual técnico de iluminación y escenografía.",
+      "texto": "El arte de actuar es la cuestión central de Presencias en escena: El arte de actuar: 4 (Artes escénicas). Ernesto Caballero firma esta obra para lectores interesados en la interpretación y la presencia del actor sobre el escenario. Su clasificación como ensayo y su pertenencia a Artes escénicas sitúan el contenido en el estudio de la práctica teatral.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Presencias en escena: El arte de actuar: 4 (Artes escénicas) reúne 240 páginas manejables para llevar a clase, al ensayo o a la biblioteca. Al estar solo en ese soporte, es el que permite subrayar y compartir.",
+      "texto": "Presencias en escena: El arte de actuar: 4 (Artes escénicas) tiene 240 páginas en tapa blanda. Punto de Vista Editores publica esta edición en castellano de Ernesto Caballero. El título identifica el volumen como el n.º 4 de Artes escénicas y su ISBN es 9791387624484.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "autores",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Escritos sobre teatro (Artes escénicas), de Bertolt Brecht, comparte con Presencias en escena: El arte de actuar: 4 (Artes escénicas) el interés por el trabajo teatral y la pertenencia a Artes escénicas. La obra de Ernesto Caballero delimita su asunto al arte de actuar y la presencia escénica; Escritos sobre teatro plantea desde su título un campo de reflexión teatral más amplio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788484282129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ceda0e39906ca833",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

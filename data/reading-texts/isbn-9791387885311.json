@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien ya sigue Los problemas de Atami núm. 02: 2 de Asa Tanuma y busca un tomo de romance en cómic. El título lo identifica como el n.º 2, así que quien no haya leído el primero empezará la historia a medias.",
+      "texto": "Los problemas de Atami núm. 02: 2, de Asa Tanuma, pertenece al cómic romántico juvenil. El título lo identifica como el n.º 02 de Los problemas de Atami, una referencia relevante para seguir la numeración de la obra. Su clasificación combina romance y narración gráfica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 176 páginas, una extensión cómoda para una lectura de cómic en casa o en trayectos. Ese formato facilita seguir la colección número a número sin que cada tomo ocupe demasiado.",
+      "texto": "Devir publica Los problemas de Atami núm. 02: 2 en tapa blanda, con 176 páginas en castellano. Esta edición de Asa Tanuma lleva el ISBN 9791387885311 y tiene fecha de publicación 2026-04-22. El formato disponible corresponde al volumen impreso en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los problemas de Atami núm. 01: 1, de Asa Tanuma, comparte con Los problemas de Atami núm. 02: 2 la serie centrada en Atami y su formato de cómic. La diferencia está en la numeración: el título del primero lo identifica como el n.º 01, mientras que el segundo lleva el n.º 02. Ambos pertenecen a la misma obra seriada de Asa Tanuma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387885236"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2ca8f0840fa0e577",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

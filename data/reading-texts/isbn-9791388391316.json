@@ -4,29 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca misterio y thriller en castellano con 414 páginas. La herencia del odio, de Sergio Moreno López, encaja con lectores de suspense, no con quien busca ensayo, teatro o lectura infantil breve.",
+      "texto": "Como novela de misterio y thriller, La herencia del odio de Sergio Moreno López se presenta con una extensión de 414 páginas. La obra se publicó en castellano el 2026-10-02 bajo el sello Editorial Cuadranta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 414 páginas de Editorial Cuadranta que permiten lectura continuada sin depender de batería. Es un volumen que ocupa en estantería y se presta bien como ejemplar único de misterio.",
+      "texto": "Con 414 páginas en español, la edición de Editorial Cuadranta para La herencia del odio de Sergio Moreno López se ofrece únicamente en tapa blanda (ISBN 9791388391316). Su fecha de publicación editorial es 2026-10-02 y el catálogo no registra edición digital, de bolsillo en otro formato ni audiolibro. Quien busque lectura en pantalla o escucha en audio no encontrará una variante alternativa vinculada a esta ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
+        "autores",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alarcón y el caso protestante y Posición Jaca figuran entre las obras cercanas a La herencia del odio en el catálogo. A diferencia de esos títulos, aquí el catálogo destaca un volumen de 414 páginas editado por Editorial Cuadranta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388391071",
+        "isbn-9791388290671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0978cd767e801030",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

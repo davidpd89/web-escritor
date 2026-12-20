@@ -4,19 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de poesía que buscan un libro breve, de 134 páginas, de José Juan Martín-Gil Córdoba. Quien prefiera novela, ensayo extenso o literatura infantil no encontrará aquí ese formato.",
+      "texto": "Haikus abortados es el paréntesis que define Vivir es este instante, de José Juan Martín-Gil Córdoba. Quien busque poesía breve ligada al instante encontrará esa forma anunciada en el título.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, ligera para llevar y abrir en lecturas cortas a lo largo de sus 134 páginas. Para regalar o guardar, la cubierta flexible se deteriora antes que una rígida.",
+      "texto": "134 páginas en tapa blanda forman el número 118 de Colección Literaria Ojo de Pez. Diputación Provincial de Ciudad Real no ofrece otro formato.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología poética: 120 (Colección Literaria Ojo de Pez), de Ignacio Castellanos González, comparte colección y se presenta como antología. Vivir es este instante se distingue por sus haikus abortados y por ocupar el número 118.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788477894421"
       ]
     }
   ],

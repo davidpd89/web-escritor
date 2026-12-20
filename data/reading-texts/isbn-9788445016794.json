@@ -4,37 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la fantasía, las aventuras y las obras ilustradas. Sus 538 páginas se ajustan menos a quienes buscan una lectura breve o prefieren historias alejadas de lo fantástico.",
+      "texto": "Tolkien reúne aquí relatos de fantasía dentro de Biblioteca Tolkien, en un volumen de 538 páginas. Esa extensión pide una lectura seguida de ese mundo, más que una historia breve de aventuras.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
+        "autores",
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición combina ilustraciones del propio autor con cantos tintados y encuadernación en tapa dura. Minotauro publicó el volumen en castellano, con una extensión de 538 páginas.",
+      "texto": "Minotauro publica El Silmarillion. Edición ilustrada por el autor (cantos tintados) (Biblioteca J. R. R. Tolkien) el 2025-11-12. Los cantos tintados y las ilustraciones del autor distinguen este volumen en castellano.",
       "evidencias": [
         "titulo",
         "editorial",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion"
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor un volumen de 538 páginas durante su conservación y las sucesivas lecturas. Los cantos tintados y las ilustraciones del autor aportan interés al ejemplar como objeto de colección o regalo.",
+      "texto": "Minotauro concentra esta versión ilustrada por el autor, con cantos tintados, en un impreso rígido de 538 páginas. El ISBN 9788445016794 identifica esa presentación en castellano dentro de Biblioteca Tolkien, fechada el 2025-11-12.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "isbn13",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas de Papá Noel (edición de lujo) (Biblioteca J. R. R. Tolkien) comparte colección y autor, pero su título anuncia cartas de Papá Noel frente a los relatos de fantasía de este volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788445008911"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "64e7ea8519b07517",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

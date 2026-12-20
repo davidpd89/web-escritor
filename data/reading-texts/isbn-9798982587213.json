@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias en castellano, con la historia de Lady Bermeo contada en primera persona. Dos meses, dos días, de Lady Bermeo, con 136 páginas, resulta breve para una lectura seguida; quien espere novela histórica o reportaje coral no encontrará ese enfoque.",
+      "texto": "Dos meses, dos días, de Lady Bermeo, encaja con quienes leen testimonios vitales acotados en el tiempo y de extensión contenida. Sus 136 páginas priorizan la memoria personal frente al ensayo panorámico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en edición de Larga Vida Editorial. Con 136 páginas pesa poco y se maneja bien para subrayar o llevar en bolsa, sin versión digital que fragmenta la lectura.",
+      "texto": "Larga Vida Editorial publica Dos meses, dos días en tapa blanda y castellano, con 136 páginas fechadas el 26 de noviembre de 2026. Tapa blanda es el único formato disponible en el catálogo para esta obra.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cerca de Confesiones de un divorcio: 113 (Narrativas), de Na Hye-seok, Dos meses, dos días mantiene el pulso confesional en primera persona, aunque acota su marco temporal a 136 páginas. En contraste con Aromas y sabores con historia: Quince mujeres que emigraron te muestran, plato a plato, que lo que creías perdido no se quedó atrás: viaja en una receta., de Ana Sales, prescinde del hilo gastronómico coral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781971037134",
+        "isbn-9788419168979"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "78115bc3c0698c3b",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

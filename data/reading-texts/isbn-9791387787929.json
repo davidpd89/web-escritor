@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arde Malta (Histórica), de José Manuel Sala Martí, pertenece a la novela histórica y cuenta con 416 páginas. Se orienta a lectores adultos interesados en ficción ambientada en el pasado y en relatos de cierta extensión. No corresponde a quien busque una investigación histórica de carácter académico o una obra de no ficción.",
+      "texto": "Malta es la referencia geográfica que identifica Arde Malta (Histórica), una novela de José Manuel Sala Martí incluida en la línea Histórica de Ediciones Pàmies. Su clasificación como novela histórica sitúa la lectura en la ficción ambientada en el pasado, con una extensión de 416 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Arde Malta (Histórica) está disponible en tapa blanda y Kindle, con una extensión de 416 páginas. El papel permite conservar la novela en una biblioteca física, mientras que Kindle facilita continuar la lectura desde un dispositivo compatible durante los desplazamientos. La edición en castellano corresponde a Ediciones Pàmies.",
+      "texto": "Arde Malta (Histórica) ofrece dos opciones de lectura: tapa blanda y Kindle. La edición impresa de Ediciones Pàmies contiene 416 páginas y lleva el ISBN 9791387787929; Kindle proporciona el formato digital de esta novela de José Manuel Sala Martí.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Babilonia (Histórica) comparte con Arde Malta (Histórica) su pertenencia a la ficción histórica y la identificación Histórica en el título. Robert Fabbri sitúa la referencia geográfica de su obra en Babilonia, mientras que José Manuel Sala Martí utiliza Malta como lugar identificado en el título de su novela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387787882"
       ]
     }
   ],

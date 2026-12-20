@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La inundación y otros textos: 85, de Yevgueni Zamiatin, se orienta a lectores adultos que buscan narrativa breve reunida en un mismo volumen. Con 112 páginas y una clasificación de relatos, responde mejor a quien prefiere textos de menor extensión que a quien quiere una novela larga con una única trama continuada.",
+      "texto": "La inundación y otros textos: 85, de Yevgueni Zamiatin, reúne una propuesta de relatos y otros textos. La formulación del título distingue La inundación del resto de las piezas y presenta una obra vinculada también a la narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 112 páginas convierten La inundación y otros textos: 85 en un volumen breve y fácil de transportar en tapa blanda. La edición de Narrativa está en castellano y permite alternar la lectura de los distintos textos en papel sin cargar con un libro de gran extensión.",
+      "texto": "Narrativa publica La inundación y otros textos: 85 en tapa blanda, con 112 páginas en castellano. Esta edición de Yevgueni Zamiatin lleva el ISBN 9788410141292 y tiene fecha de publicación del 2026-07-08.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "categorias"
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diez Cuentos Con La Escala Bailando En Prosa Y Otros Textos., de Elizabeth Quezada, comparte con La inundación y otros textos: 85 la reunión de una pieza o conjunto principal con otros textos. Elizabeth Quezada anuncia expresamente diez cuentos en prosa, mientras que Yevgueni Zamiatin destaca La inundación y añade otros textos sin identificar su cantidad en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781105230042"
       ]
     }
   ],

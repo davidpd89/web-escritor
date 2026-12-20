@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la evolución histórica de la planificación urbana de Madrid. Sus 23 páginas responden a la búsqueda de una publicación breve sobre esta materia, frente a las expectativas de quien desea un estudio urbanístico de gran extensión.",
+      "texto": "Bruno Lanzarote Pérez plantea en Un siglo planeando madrid una lectura breve sobre la planificación de la capital, adecuada para quienes buscan un panorama histórico y urbanístico conciso. Su extensión de 23 páginas encaja con quien quiere una aproximación rápida antes que un tratado extenso.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física consta de 23 páginas con encuadernación grapada. Su reducida extensión facilita completar la lectura en una sesión, transportar el ejemplar y archivarlo junto a otras publicaciones sobre historia y urbanismo.",
+      "texto": "La edición del Ayuntamiento de Madrid se presenta en grapado y tapa blanda, con 23 páginas en castellano y fecha del 12 de diciembre de 2026. No figuran variantes digitales ni en tapa dura en el catálogo.",
       "evidencias": [
+        "editorial",
         "edicion",
-        "formatos_disponibles",
+        "fecha_publicacion",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "idioma",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una mirada al Catálogo de Elementos Protegidos de Madrid, de Área de Gobierno de Urbanismo, Medio Ambiente y Movilidad: Una mirada al Catálogo de Elementos Protegidos de Madrid, de Área de Gobierno de Urbanismo, Medio Ambiente y Movilidad comparte el escenario madrileño y la edición del Ayuntamiento de Madrid, pero se apoya en el catálogo de elementos protegidos en lugar de un recorrido de 23 páginas sobre planeamiento. Edificios de Sevilla y el siglo XX, de Fausto Arboledas Sánchez traslada el foco urbano fuera de Madrid.",
+      "evidencias": [
+        "afines_catalogo",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412673890",
+        "isbn-9788478128891"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7c58ad3d7588dd89",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

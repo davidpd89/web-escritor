@@ -1,27 +1,41 @@
 {
   "id": "isbn-9788410650374",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de diseño gráfico y personas interesadas en mejorar sus propias composiciones visuales. Su enfoque práctico responde a necesidades distintas de las de quien busca una historia del arte o un estudio teórico sobre la estética.",
+      "texto": "Mejorar tus diseños es el objetivo declarado de Reglas de diseño gráfico. Consejos y trucos para mejorar tus diseños., de Chen Meihuan. Quien trabaje con diseño gráfico encontrará reglas, consejos y trucos reunidos en un mismo volumen.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 280 páginas dedicadas al diseño gráfico. El soporte físico permite marcar las explicaciones y consultar los consejos mientras se trabaja en proyectos propios.",
+      "texto": "Hoaki edita las reglas de Chen Meihuan en tapa blanda, con 280 páginas. Es el único formato disponible.",
       "evidencias": [
+        "editorial",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "77 preguntas sobre el espacio arquitectónico, de Andrea Deplazes, se organiza como preguntas sobre arquitectura. Chen Meihuan se organiza como reglas y trucos para diseño gráfico, con otro objeto de trabajo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425236518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60c06d24c26d04ce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "94990d76a5f33a8a",
+  "origen": "meta-web"
 }

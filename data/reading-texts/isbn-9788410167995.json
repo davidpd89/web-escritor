@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410167995",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en Derecho y necesita una guía sobre Discapacidad Sobrevenida Y Empleo: Guía Integral De Aplicación De La Ley 2/2025, de Gloria Álvarez Ramírez. No encaja con quien busca una lectura de ficción o ajena a empleo y discapacidad sobrevenida.",
+      "texto": "Ley 2/2025 y discapacidad sobrevenida delimitan la guía integral de Gloria Álvarez Ramírez sobre empleo. La aplicación de esa ley al ámbito laboral es el núcleo, no la discapacidad en general.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 145 páginas en edición de Ediciones Cinca en castellano. Esas 145 páginas se consultan con facilidad y se llevan a reuniones sobre aplicación de la Ley 2/2025.",
+      "texto": "145 páginas tiene la edición de Ediciones Cinca en tapa blanda. Discapacidad Sobrevenida Y Empleo: Guía Integral De Aplicación De La Ley 2/2025 no figura en otro formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Protección de las personas con discapacidad electrodependientes ante emergencias del suministro energético: 97 (Cermi.es) comparte autora y protección jurídica de la discapacidad. Gloria Álvarez Ramírez aborda allí el suministro energético, mientras esta guía aplica la Ley 2/2025 al empleo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388556029"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39f04491868a4fdc",
+  "fuente_hash": "4b80934f8e140fb1",
   "origen": "meta-web"
 }

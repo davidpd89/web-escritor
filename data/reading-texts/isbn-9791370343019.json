@@ -4,47 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta adecuado para lectores infantiles que prefieren piezas cortas en cartón, y no encaja con quien busca tramas desarrolladas o lectura para adultos. Con 10 páginas en castellano, responde a un formato mínimo.",
+      "texto": "Unicornio encabeza este Colgadores de Susaeta Ediciones, con 10 páginas. El libro de cartón apunta a lectura infantil de primer contacto.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
-        "edicion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La mención Colgadores en Unicornio (Colgadores) indica un uso pensado para colgar el ejemplar. Como libro de cartón de 10 páginas, soporta el manejo directo mejor que una publicación de papel convencional.",
+      "texto": "El nombre Colgadores señala que Unicornio se usa colgado, además de hojearse página a página. Son 10 páginas en libro de cartón de Susaeta Ediciones, en castellano, con el unicornio como imagen central de cada paso.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Únicamente se ofrece en tapa dura, presentada como libro de cartón de Susaeta Ediciones. Sus 10 páginas favorecen un detalle o regalo compacto, sin alternativa en tapa blanda, lectura móvil ni audio.",
+      "texto": "Susaeta Ediciones ofrece Unicornio (Colgadores) solo en tapa dura. La edición es un libro de cartón de 10 páginas.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Conejito (Colgadores), de Susaeta Ediciones coincide en el concepto de colgador y en la editorial. Frente a A rodar, de Susaeta Ediciones, que plantea accionar interruptores e iluminar la acción, se mantiene en el registro de colgador.",
+      "texto": "Conejito (Colgadores), de Susaeta Ediciones, repite colección Colgadores y planteamiento de colgador con Unicornio (Colgadores). Unicornio cambia el personaje central y mantiene el marco infantil, con 10 páginas en libro de cartón y clasificación en aventuras e infantil.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370343002",
-        "isbn-9791370344283"
+        "isbn-9791370343002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6871ed6c2d55b60",
-  "origen": "gemini-web"
+  "fuente_hash": "bdbc61780f7d0126",
+  "origen": "meta-web"
 }

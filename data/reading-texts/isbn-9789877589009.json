@@ -1,32 +1,44 @@
 {
   "id": "isbn-9789877589009",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere en castellano una lectura sobre plantas que va del decorado al ecosistema, firmada por Ignacio Ribera. No encaja con quien busca una guía técnica de dibujo o cerámica, porque Sin plantas en la lengua: Del decorado al ecosistema se encuadra en arte y diseño y tiempo libre con enfoque en ciencia.",
+      "texto": "Ignacio Ribera pasa del decorado al ecosistema, según el subtítulo de Sin plantas en la lengua. El libro se mueve entre arte y diseño, tiempo libre y ciencia, con las plantas como eje del título. Quien quiere pensar las plantas más allá del decorado encuentra aquí ese cambio de mirada.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "sinopsis_editorial",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle; en tapa blanda sus 210 páginas se leen con marcas y subrayado, y en Kindle se lleva entero en el móvil. La edición de Grupo Editorial Libero en tapa blanda mantiene el texto en castellano para ambos.",
+      "texto": "Grupo Editorial Libero lo publica en tapa blanda de 210 páginas y también en Kindle, en castellano. Sin plantas en la lengua: Del decorado al ecosistema tiene fecha editorial 2026-09-17. El ISBN 9789877589009 corresponde a la edición impresa.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "titulo",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte para niños y no tan niños: Una guía práctica para descubrir el mundo del color y técnicas para aplicarlo, de Mirian Picón, se presenta como guía práctica del color. Sin plantas en la lengua: Del decorado al ecosistema apunta en cambio a las plantas y al ecosistema.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788498748161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21f1fb071fd4989f",
+  "fuente_hash": "e5334d719017526b",
   "origen": "meta-web"
 }

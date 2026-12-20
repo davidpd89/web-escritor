@@ -4,22 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee cómic y novela gráfica y quiere una obra corta, Café calor, de Bernat Bauzá, que se termina y se relee sin dedicarle varias tardes. Sus 56 páginas también lo sitúan lejos de un álbum extenso o de una serie larga para coleccionar por entregas. No encaja con quien busca una novela solo en texto, ni con quien espera un thriller desarrollado en cientos de páginas.",
+      "texto": "Bernat Bauzá cruza cómic y novela gráfica con misterio y thriller en Café calor. Son 56 páginas publicadas por Novela Gráfica el 2025-08-14, así que la historia se lee en viñetas y en una sentada corta. Quien busque prosa narrativa extensa encontrará aquí el formato contrario.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda se ajusta a una novela gráfica de 56 páginas como Café calor, porque se hojea entera, se presta y se guarda sin ocupar como un álbum grande. No consta edición digital, así que quien lo quiera en tableta para ampliar viñetas no tiene esa opción en los formatos disponibles. En papel, en cambio, la lectura seguida y la relectura rápida quedan resueltas en un solo ejemplar ligero.",
+      "texto": "56 páginas en tapa blanda definen Café calor dentro del sello Novela Gráfica. La referencia de Bernat Bauzá lleva ISBN 9791387689421 y fecha 2025-08-14. No consta edición en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "American Paranoia ¡Arde, Hollywood, arde! (NOVELA GRAFICA), de Hervé Bourhis, anuncia Hollywood en el título. Café calor, de Bernat Bauzá, se queda en 56 páginas y en el cruce de cómic con misterio y thriller.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410264779"
       ]
     }
   ],

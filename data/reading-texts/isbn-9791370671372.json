@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan aventuras con elementos de ciencia ficción en Gran Canario, La puerta de la Mancha, de Fernando R. Rubio. Quien prefiera un relato largo y pausado puede encontrar cortas sus 168 páginas, y quien no disfrute de lo especulativo quedará fuera de su propuesta.",
+      "texto": "Una lectura ágil de 168 páginas en castellano une aventuras y ciencia ficción en Gran Canario, La puerta de la Mancha, de Fernando R. Rubio. Grupo Editorial Círculo Rojo SL la publica el 29 de octubre de 2026 dentro de esas dos líneas editoriales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gran Canario, La puerta de la Mancha, de Fernando R. Rubio, se ofrece en tapa blanda, un formato ligero para llevar sus 168 páginas en la mochila o el bolso. No hay en esta ficha tapa dura, Kindle ni audiolibro entre los formatos disponibles, así que la elección es esa edición en papel.",
+      "texto": "Grupo Editorial Círculo Rojo saca Gran Canario, La puerta de la Mancha únicamente en tapa blanda, con 168 páginas en castellano. Al no haber versión Kindle ni audiolibro en esta edición, la compra se realiza directamente en papel.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a La rebelión de los hombres, de Federico Saura Quiles, Gran Canario, La puerta de la Mancha comparte ubicación en el catálogo de ciencia ficción en castellano. Si se pone al lado de Nivel 7: Mundos en juego, de Letraria Editorial, Varios autores, la diferencia principal es la autoría única de Fernando R. Rubio frente a una obra colectiva.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781794880580",
+        "isbn-9789709608434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c10f6edf0a560b9e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

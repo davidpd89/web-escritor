@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles que disfrutan de las historietas de fantasía y humor. Sus 48 páginas permiten una lectura breve apoyada en la narración gráfica, frente a las novelas extensas que desarrollan sus historias principalmente mediante texto.",
+      "texto": "Pedro Mañas Romero abre Cómic Moztruos 1: Un amigo muy espacial, el título lo identifica como el n.º 1, con Ediciones SM. Es cómic infantil de fantasía y humor en 48 páginas, centrado en un amigo muy espacial. El n.º 1 marca el arranque de Moztruos frente a entregas posteriores.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El cómic se presenta en tapa dura y tiene 48 páginas. La cubierta rígida protege las páginas interiores durante la manipulación frecuente y facilita la conservación de un ejemplar destinado a sucesivas lecturas infantiles.",
+      "texto": "Cómic Moztruos 1: Un amigo muy espacial, de Pedro Mañas Romero, se publica en Ediciones SM solo en tapa dura. La entrega suma 48 páginas en castellano de cómic infantil. No hay Kindle ni tapa blanda para este n.º 1.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "editorial",
         "formatos_disponibles",
+        "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Emilio y Margot 3 Un jaleo monstruoso, de Anne Didier, Olivier Muller, también gira en torno a monstruos en cómic infantil. Cómic Moztruos 1: Un amigo muy espacial se distingue por el amigo espacial que anuncia su subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419183262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1b81ae8b4ec5600b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

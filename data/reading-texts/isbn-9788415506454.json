@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Como inicio de serie, ya que el título lo identifica como el n.º 1, interesa a público juvenil aficionado al cómic y al misterio. Quienes prefieren un relato tradicional sin ilustraciones o dirigido exclusivamente a lectores adultos buscarán otro tipo de obra.",
+      "texto": "Bossier 01, que empiecen los juegos: 1, de Robert Alexander, abre la serie; el título lo identifica como el n.º 1. Sus 180 páginas en Lateo Media presentan ese inicio de los juegos en cómic. Quien quiere entrar en Bossier desde el comienzo tiene aquí la primera entrega.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 180 páginas, el ejemplar en tapa blanda de Lateo Media prioriza la ligereza para leer fuera de casa. Se presta bien para empezar la trilogía en papel sin ocupar demasiado espacio.",
+      "texto": "180 páginas en tapa blanda componen el volumen de Lateo Media firmado por Robert Alexander. Bossier 01, que empiecen los juegos: 1 no figura en Kindle ni en audiolibro. Queda ese cómic impreso como única vía.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bossier 02, jugar para ganar: 2 continúa a Robert Alexander con jugar para ganar tras el inicio. Bossier 01, que empiecen los juegos: 1 queda antes, en el arranque de los juegos. Leerlos en orden es pasar de que empiecen los juegos a jugar para ganar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788415506461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "328eea8905afcc67",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788414073278",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes conviven con perros y desean repasar comidas venenosas y amenazas diarias hallan en ¡Cuidado con el perro!: Una guía básica para proteger a tu perro de comidas venenosas, amenazas diarias y situaciones de peligro, de Amy Luwis, una consulta práctica. No sirve para quien busque entretenimiento narrativo ni tratados veterinarios avanzados.",
+      "texto": "Amy Luwis explica cómo proteger a un perro de comidas venenosas, amenazas diarias y situaciones de peligro. Quien convive con un perro y busca una guía básica tiene aquí esos tres frentes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible solo en Tapa blanda con 141 páginas, la edición de Amy Luwis facilita llevarla a mano para revisiones rápidas. No contempla versiones en tapa dura, Kindle ni audiolibro.",
+      "texto": "Patas edita ¡Cuidado con el perro!: Una guía básica para proteger a tu perro de comidas venenosas, amenazas diarias y situaciones de peligro en tapa blanda, con 141 páginas. No hay otro formato disponible.",
       "evidencias": [
-        "autores",
+        "editorial",
+        "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "7 errores en la relación con tu perro: Conciencia, vínculo y salud en la convivencia con los animales también trata la convivencia con perros. ¡Cuidado con el perro!: Una guía básica para proteger a tu perro de comidas venenosas, amenazas diarias y situaciones de peligro se centra en comidas venenosas y peligro, no en errores de relación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419619822"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a9fcd7cc170a65a",
-  "origen": "gemini-web"
+  "fuente_hash": "959563ceb99c4cf8",
+  "origen": "meta-web"
 }

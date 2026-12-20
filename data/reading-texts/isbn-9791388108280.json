@@ -4,20 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía con romance y misterio en un volumen de 416 páginas. No encaja con quien quiera una historia autoconclusiva, porque el título lo identifica como libro 1.",
+      "texto": "J.L. Vampa abre Perversas realidades con El exorcismo de las hadas: Perversas realidades: libro 1. El título lo identifica como libro 1 y anuncia hadas y un exorcismo como elementos centrales.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite guardar en papel este libro 1, como lo identifica el título, junto a los siguientes volúmenes. Sus 416 páginas pesan menos en Kindle, opción práctica para leer en el móvil o en un lector fuera de casa. Quien coleccione la serie en la estantería tenderá al papel; quien priorice llevarlo encima, a la pantalla.",
+      "texto": "Faeris ofrece El exorcismo de las hadas: Perversas realidades: libro 1 en tapa blanda y Kindle. Son 416 páginas en el volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras) anuncia misterio sobrenatural en su subtítulo. El exorcismo de las hadas: Perversas realidades: libro 1 anuncia hadas y un exorcismo ya desde el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409912780"
       ]
     }
   ],

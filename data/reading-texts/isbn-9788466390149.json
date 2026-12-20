@@ -1,41 +1,51 @@
 {
   "id": "isbn-9788466390149",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Liderar gente es la promesa explícita de Así lideras, así compites, de Patri Psicóloga. Quien gestiona equipos y busca psicología aplicada a la empresa encaja; quien busca pareja o autocuidado personal tiene otros libros de la misma autora.",
+      "texto": "Pensado para quienes buscan pautas prácticas de gestión de equipos desde el enfoque de Patri Psicóloga. Sus 240 páginas combinan divulgación psicológica y dinámica laboral en un registro accesible.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El liderazgo cotidiano y la motivación grupal centran un texto que enlaza psicología aplicada y economía de empresa. Penguin Bolsillo publica el volumen con orientación operativa y de consumo.",
+      "evidencias": [
+        "titulo",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo lo presenta como libro de bolsillo de 240 páginas, en tapa blanda. Ese tamaño favorece llevarlo al trabajo y releerlo por partes.",
+      "texto": "Penguin Bolsillo edita 240 páginas en tapa blanda como formato único de esta referencia. No constan versiones en Kindle ni en audiolibro en los formatos disponibles.",
       "evidencias": [
         "editorial",
-        "edicion",
         "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor, de Patri Psicóloga y Yolanda Cuevas, comparte autoría pero se ocupa de la pareja semana a semana. Autocuidado: 52 semanas para cuidar de ti (Best Seller | No Ficción) también es de Patri Psicóloga, aunque su centro es cuidarse y no liderar a otros.",
+      "texto": "Más agudo, más rápido y mejor: Los secretos para ser más productivo en la vida y en el trabajo, de Charles Duhigg coincide en la productividad aplicada, pero prioriza hábitos y casos de estudio frente al tono de consulta de Patri Psicóloga. Aprender de lideres neurodivergentes (Liderazgo y empresa): 0, de Nancy Doyle estrecha el foco hacia la neurodivergencia en la dirección.",
       "evidencias": [
-        "autores",
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425373602",
-        "isbn-9788466396721"
+        "isbn-9788416029402",
+        "isbn-9788433039781"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19f91007749ecb32",
-  "origen": "meta-web"
+  "fuente_hash": "676a8a6bfe5530b3",
+  "origen": "gemini-web"
 }

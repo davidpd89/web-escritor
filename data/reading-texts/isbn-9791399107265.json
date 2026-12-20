@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en cuentos populares y en memorias de tradición oral vinculadas a Encinasola. No encaja con quien busca una novela seguida, porque Tomás López López reúne relatos populares en 218 páginas.",
+      "texto": "Encinasola da nombre y territorio a Cuentos populares de Encinasola: Memorias de tradición oral, de Tomás López López. Son cuentos populares ligados a memorias de tradición oral, reunidos en 218 páginas por Editorial Niebla. Quien busque relatos de un lugar concreto encontrará Encinasola en el centro, no una antología genérica.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos populares de Encinasola: Memorias de tradición oral viene en tapa blanda de Editorial Niebla y suma 218 páginas. Ese tamaño encaja con leer un relato suelto, dejarlo y retomarlo otro día, también para llevarlo a Encinasola o leerlo en voz alta sin cargar un volumen grueso. Si se busca para conservarlo junto a otros libros de relatos, la tapa blanda pide más cuidado en la estantería que una cubierta rígida.",
+      "texto": "Editorial Niebla reúne Cuentos populares de Encinasola: Memorias de tradición oral en tapa blanda, con 218 páginas. Tomás López López no aparece en tapa dura, Kindle o audiolibro entre los formatos disponibles. Es un volumen flexible de extensión media para esos cuentos de Encinasola.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canasta de cuentos mexicanos, de B. Traven, comparte la forma de cuentos con Cuentos populares de Encinasola: Memorias de tradición oral. B. Traven remite a lo mexicano en el título, mientras Tomás López López nombra Encinasola y la tradición oral.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798623860002"
       ]
     }
   ],

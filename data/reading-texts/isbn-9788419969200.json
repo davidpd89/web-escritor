@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se interesa por Fernando Pessoa y por una reconstrucción biográfica escrita por Manuel Moya. Quien busque solo los textos de Fernando Pessoa encontrará aquí un libro sobre él, de 268 páginas.",
+      "texto": "Manuel Moya escribe sobre Fernando Pessoa en Fernando Pessoa: La reconstrucción: 78 (Periplos). Quien busque ensayo y biografías sobre un escritor tiene a Fernando Pessoa en el título.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Fórcola Ediciones acompaña una lectura pausada de 268 páginas sobre Fernando Pessoa, con margen para anotar nombres y volver a un capítulo. Manuel Moya reconstruye una figura literaria, y el papel facilita consultar el índice de la lectura propia con marcas y pestañas. Es un tomo para tener junto a otros libros de biografía y ensayo y releer por partes.",
+      "texto": "Fernando Pessoa: La reconstrucción: 78 (Periplos), de Manuel Moya, suma 268 páginas en tapa blanda de Fórcola Ediciones. El n.º 78 de Periplos y la fecha 2025-09-16 identifican esta edición en castellano. El ISBN asociado al impreso es 9788419969200.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Maestros y amigos: Semblanzas y recuerdos: 48 (Periplos), de Andrés Amorós, comparte Periplos con otro número, 48 frente a 78. El canon del Modernismo: Máscaras y retratos literarios: 88 (Periplos), de Franz Blei, Francisco Javier Jiménez Rubio, amplía el foco al Modernismo.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419969385",
+        "isbn-9788417425685"
       ]
     }
   ],

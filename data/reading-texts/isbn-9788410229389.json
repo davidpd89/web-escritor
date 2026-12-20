@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kris Goré firma El jardín de los hilos invisibles, narrativa contemporánea de 354 páginas en tapa blanda. Encaja con quien busca una novela extensa para varias sesiones de lectura. No encaja con quien quiera relato breve, poesía o un libro para terminar en una tarde.",
+      "texto": "Kris Goré firma El jardín de los hilos invisibles, incluido en narrativa contemporánea por Editorial Samaruc, S.l. Las 354 páginas dan extensión de novela larga a las imágenes de jardín e hilos invisibles del título. Es una lectura adulta en castellano, sin serie anunciada en el título.",
       "evidencias": [
         "autores",
         "titulo",
         "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Samaruc, S.l. publica El jardín de los hilos invisibles en tapa blanda con 354 páginas. A esa extensión, la cubierta flexible hace más llevadero el peso para leer en transporte o fuera de casa. En estantería ocupará como novela larga, aunque con lomo menos rígido que una edición dura.",
+      "texto": "El jardín de los hilos invisibles reúne 354 páginas en tapa blanda de Editorial Samaruc, S.l. No hay Kindle ni audiolibro entre los formatos disponibles. La publicación editorial consta el 16 de febrero de 2026.",
       "evidencias": [
-        "editorial",
         "titulo",
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calma total, de Charles Williams, comparte el catálogo de narrativa adulta. El jardín de los hilos invisibles se separa por su título metafórico con jardín e hilos, frente a la calma anunciada por Charles Williams.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399109115"
       ]
     }
   ],

@@ -1,33 +1,35 @@
 {
   "id": "isbn-9791388200557",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien colecciona Obra musical eme moragues: Vol. XI + robert schumann de Eme Moragues y busca un volumen dedicado a Schumann. No encaja si espera relato o partituras completas, porque el libro está catalogado en arte y diseño.",
+      "texto": "robert schumann da título al Vol. XI de Obra musical eme moragues, de Eme Moragues y en Arte y diseño. Quien sigue el orden romano lo coloca después de las diez primeras entregas, en la edición de El Séptimo Cielo del 2026-10-01. La grafía robert schumann es la que conviene usar al buscarlo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 67 páginas se leen en una tarde y caben en funda junto a cuadernos. Al aparecer únicamente Tapa blanda, es el soporte físico previsto por El Séptimo Cielo para este título.",
+      "texto": "67 páginas ofrece la tapa blanda de El Séptimo Cielo en este Vol. XI. No consta edición en tapa dura ni versión digital.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "editorial"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guarda relación con Obra musical eme moragues: Vol. I + ludwig van Beethoven y Obra musical eme moragues: Vol. II + Franz Joseph haydn, ambos de Eme Moragues. Comparten colección y autor, y varían en compositor: este volumen se centra en robert schumann frente a Beethoven y Haydn.",
+      "texto": "Al lado de Obra musical eme moragues: Vol. I + ludwig van Beethoven, comparte autor y planteamiento por volúmenes. La separación está en el nombre elegido, robert schumann, y en su posición XI.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388200526",
@@ -40,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "901b265c02e1ff5d",
+  "fuente_hash": "18eb08ac11cc7b5d",
   "origen": "meta-web"
 }

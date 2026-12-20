@@ -4,34 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien consulta historia y referencia geográfica de Filipinas y necesita un repertorio geográfico, estadístico e histórico. No encaja con quien busca una guía de viaje actual, porque el título lo plantea como diccionario dedicado a S.M. El Rey, Volume 1.",
+      "texto": "Quienes consultan repertorios geográficos e históricos sobre las Islas Filipinas hallan en Diccionario Geográfico, Estadístico, Histórico De Las Islas Filipinas, Dedicado A S.m. El Rey, Volume 1... una obra de referencia. Manuel Buzeta y Felipe Bravo estructuran el primer volumen con datos estadísticos y descriptivos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata la geografía, la estadística y la historia de las Islas Filipinas en formato diccionario. La edición es de Manuel Buzeta y Felipe Bravo, con 620 páginas en Legare Street Press.",
+      "texto": "Descripción territorial, estadística e histórica de las Islas Filipinas organiza este primer tomo. El tratamiento adopta formato de diccionario dedicado a S.m. El Rey dentro de Legare Street Press.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 620 páginas, la tapa blanda permite abrirlo en mesa y consultar entradas sin necesidad de dispositivo.",
+      "texto": "Seiscientas veinte páginas reúne la tirada en Tapa blanda editada por Legare Street Press el 2023-07-18. No figuran otras encuadernaciones en el catálogo para este ejemplar en castellano.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario Histórico-portátil De Las Ordenes Religiosas Y Militares, Y De Las Congregaciones Regulares Y Seculares, Que Han Existido... coincide en el orden alfabético, pero Diccionario Geográfico, Estadístico, Histórico De Las Islas Filipinas, Dedicado A S.m. El Rey, Volume 1... concentra el registro en un archipiélago concreto. El Gran Diccionario Histórico, O Miscellanea Curiosa De La Historia Sagrada Y Profana ... abarca un espectro universal más amplio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021288257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e9a3a0e23b7fca83",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Matías Aldaz firma Algo que nadie hizo, novela actual de 184 páginas. Quien prefiera narrativa contemporánea breve tiene una extensión contenida; quien busque una saga o un tomo largo encontrará otra escala.",
+      "texto": "Matías Aldaz titula su novela Algo que nadie hizo, con una acción no realizada como punto de partida y nadie como sujeto negado. Sus 184 páginas la sitúan en una extensión breve dentro de la narrativa contemporánea.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Algo que nadie hizo, de Matías Aldaz, suma 184 páginas y se ofrece en tapa blanda y Kindle. Kindle es práctico para leer esta novela contemporánea breve en el móvil durante trayectos cortos. La tapa blanda conviene si se quiere prestar o regalar un ejemplar físico que se termina en pocas sesiones.",
+      "texto": "184 páginas forman Algo que nadie hizo, de Matías Aldaz, en tapa blanda. Kindle aparece también entre los formatos disponibles, con lo que hay versión impresa y versión en pantalla.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde Nadie Responde, de Fran Rosmarino, comparte la negación con nadie en el título. Algo que nadie hizo, de Matías Aldaz, se centra en algo no hecho, mientras que Donde Nadie Responde se centra en una respuesta que no llega.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370674687",
+        "isbn-9788412809343"
       ]
     }
   ],

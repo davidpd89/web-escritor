@@ -4,21 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica de ciencia ficción y misterio y thriller y sigue la serie Juez dredd: Turno de Servicio vol. 1. No encaja con quien quiere novela sin viñetas o evita las historias policiales en un futuro distópico.",
+      "texto": "Juez dredd: Turno de Servicio vol. 1 se identifica en el título como vol. 1 y nombra un turno de servicio. Colin MacNeil, Simon Fraser y Patrick Goddard firman este cómic de Albion. La editorial lo incluye en misterio y thriller, ciencia ficción y cómic y novela gráfica.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa dura, con 264 páginas en la edición de Albion. El cartoné protege la relectura y funciona como regalo en estantería; aun siendo tapa dura, sus 264 páginas lo mantienen manejable.",
+      "texto": "264 páginas en tapa dura componen Juez dredd: Turno de Servicio vol. 1, de Colin MacNeil, Simon Fraser y Patrick Goddard. Albion lo publica en castellano el 2026-10-29 como único formato disponible. No suma tapa blanda ni Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juez dredd: El Pozo, de Carlos Ezquerra, Colin MacNeil y Lee Sullivan, sitúa el Sector 301 como vertedero para inadaptados y renegados de Mega-City Uno. Juez dredd: Turno de Servicio vol. 1 se distingue por el turno de servicio y por llevar vol. 1 en el título.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388441349"
       ]
     }
   ],

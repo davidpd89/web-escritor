@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una obra de Claire-Louise Bennett de 224 páginas. Quien prefiera géneros como terror, fantasía o misterio encontrará aquí otra propuesta, clasificada fuera de esos terrenos.",
+      "texto": "Claire-Louise Bennett titula Caja 19 una obra de narrativa contemporánea de 224 páginas. Quien sigue a esta autora en Malas Tierras Editorial lo localiza por ese número del título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, un formato manejable para sus 224 páginas y para leer fuera de casa. Es la opción disponible para quien quiera el ejemplar físico de Malas Tierras Editorial.",
+      "texto": "224 páginas en tapa blanda forman la única vía registrada para Caja 19 en Malas Tierras Editorial, sin Kindle ni audiolibro. La edición en castellano, fechada el 2024-02-28 y con código 9788412782721, queda así ligada al papel para seguir el 19 que da nombre al título.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Besos, chao, de Claire-Louise Bennett, comparte autora con Caja 19 y también la casa Malas Tierras Editorial. Frente a ese título de despedida en dos palabras, Caja 19 se reconoce por un objeto numerado y por sus 224 páginas, datos que lo separan dentro de la misma narrativa contemporánea.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399035759"
       ]
     }
   ],

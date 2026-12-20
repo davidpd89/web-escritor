@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que prefieren una extensión de 184 páginas de Pablo Gutiérrez. Quien busque fantasía, thriller o un volumen muy largo puede encontrar otro encaje.",
+      "texto": "El cobertizo corresponde a lectores adultos interesados en narrativa contemporánea. Pablo Gutiérrez utiliza un espacio concreto, el cobertizo, como referencia central del título. La obra pertenece a la ficción contemporánea y está publicada por La Navaja Suiza Editores.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El cobertizo, de Pablo Gutiérrez, está disponible en tapa blanda en La Navaja Suiza Editores. Sus 184 páginas forman un volumen ligero para desplazamientos, cómodo para sostener y para marcar pasajes sin pantalla. Si se busca lectura en móvil o escucha, no aparece esa alternativa entre sus formatos.",
+      "texto": "El cobertizo tiene 184 páginas en tapa blanda. La Navaja Suiza Editores publicó esta edición de Pablo Gutiérrez en castellano en abril de 2025, con ISBN 9788410234123. El volumen corresponde a la presentación impresa de la obra.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El movimiento en la crisálida comparte con El cobertizo el empleo de un espacio delimitado como referencia central del título narrativo. Catalina Navas relaciona ese espacio con el movimiento dentro de una crisálida, mientras que Pablo Gutiérrez identifica un cobertizo. La diferencia está en el ámbito natural del primero frente a la construcción mencionada en el segundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410234147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dbf70a287d1cc9fe",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

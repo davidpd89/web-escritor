@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee teatro y busca un melodrama en cinco actos y seis cuadros de Jean Manoussi y Sinibaldo Gutiérrez. El caballero del antifaz: Melodrama en cinco actos y seis cuadros, con 104 páginas, no conviene a quien busque novela o poesía.",
+      "texto": "Cinco actos y seis cuadros estructuran El caballero del antifaz: Melodrama en cinco actos y seis cuadros, de Jean Manoussi y Sinibaldo Gutiérrez. Su condición de melodrama queda anunciada junto a esa división.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, un formato cómodo para leer los actos y consultar cuadros concretos. La edición de Legare Street Press permite seguir el melodrama por escenas sin un volumen pesado.",
+      "texto": "El caballero del antifaz: Melodrama en cinco actos y seis cuadros tiene 104 páginas para sus cinco actos y seis cuadros. Jean Manoussi y Sinibaldo Gutiérrez firman esta salida en tapa blanda de Legare Street Press.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "autores",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fedra: Tragédia En Cinco Actos... comparte los cinco actos, pero se anuncia como tragédia y no añade cuadros. El caballero del antifaz: Melodrama en cinco actos y seis cuadros es melodrama y reparte su acción en seis cuadros, además de los actos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021225580"
       ]
     }
   ],

@@ -1,29 +1,41 @@
 {
   "id": "isbn-9781951007041",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan formación sobre Reformer Pilates y su proceso, según anuncia el título. Quien no practique Pilates encontrará un tema muy específico en 246 páginas.",
+      "texto": "Kathryn Ross-Nash dedica El Pequeño Libro Blanco del Reformer Pilates ayer, hoy y el proceso al Reformer Pilates, entre ayer, hoy y el proceso. Interesa a quien practica o enseña Reformer Pilates y quiere esa mirada histórica y de proceso.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se puede consultar un manual de 246 páginas sin cargar un volumen rígido, algo útil si se abre y se cierra durante la práctica de Reformer Pilates. El formato flexible facilita dejarlo cerca, marcar páginas y transportarlo entre casa y estudio. Para un uso intensivo de consulta, conviene tratar la cubierta con cuidado para que aguante el manejo repetido.",
+      "texto": "Kathryn Ross-nash New York Pilates publica El Pequeño Libro Blanco del Reformer Pilates ayer, hoy y el proceso en tapa blanda, con 246 páginas. Kindle y audiolibro no figuran entre los formatos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El proceso simbolico, de Marta B. Guberman, comparte con El Pequeño Libro Blanco del Reformer Pilates ayer, hoy y el proceso la palabra proceso en el título. Se diferencian en el objeto: un proceso simbólico frente al proceso del Reformer Pilates de Kathryn Ross-Nash.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789508929518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c73dd2da13a49a54",
+  "fuente_hash": "b947032bd61c7cc3",
   "origen": "meta-web"
 }

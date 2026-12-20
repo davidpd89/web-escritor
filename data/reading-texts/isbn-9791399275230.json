@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de infantil que siguen la serie Vuelo, Toque y Remate; el título lo identifica como el n.º 1 y tiene 150 páginas. No encaja con quien busca narrativa para adultos o un libro sin continuidad de saga.",
+      "texto": "Operación Libreta: 1 (Vuelo, Toque y Remate), de Laura Joigneau Prieto, se dirige al público infantil y juvenil; el título lo identifica como el n.º 1. Sus 150 páginas plantean una lectura de extensión media dentro de ese tramo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Operación Libreta: 1 (Vuelo, Toque y Remate), de Laura Joigneau Prieto, tiene 150 páginas de Ediciones de la Beluga Parda, cómodas para mochila y lectura en colegio. En Kindle mantiene esas 150 páginas en castellano y permite llevarlo entero en el móvil, ajustar letra y buscar texto.",
+      "texto": "Tapa blanda y Kindle son las opciones listadas para Operación Libreta: 1 (Vuelo, Toque y Remate), de Laura Joigneau Prieto. La edición de Ediciones de la Beluga Parda consta de 150 páginas en castellano, con ISBN 9791399275230 y fecha 2026-11-05. Elegir tapa blanda fija el volumen físico de 150 páginas, mientras que Kindle corresponde a la alternativa digital sin tapa dura en catálogo.",
       "evidencias": [
+        "formatos_disponibles",
         "titulo",
         "autores",
         "editorial",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En relación con Amanda Black - Escape Book: El castillo del Vizconde: ¡Un libro lleno de enigmas y acertijos para resolver! (Juan Gómez-Jurado y Bárbara Montes), coincide en el atractivo para lectores jóvenes, pero cambia el planteamiento de escape book por una entrega numerada. Frente a 100 cuentos cortos, prioriza una unidad continua en lugar de piezas breves acumuladas.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370343132",
+        "isbn-9788410269064"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0b05a4d05e99e5f0",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

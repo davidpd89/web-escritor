@@ -1,27 +1,53 @@
 {
   "id": "isbn-9781021247797",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan la Sagrada Biblia en Latin y Español con notas, prefacios y disertaciones. No encaja con quien quiere solo el texto en español sin aparato de notas.",
+      "texto": "Quien estudia el texto bíblico en latín y español con notas literales, críticas e históricas encuentra aquí el Volume 19 de Augustin Calmet. Prefacios y disertaciones acompañan esa lectura, pensada para consulta continuada y no para una primera aproximación breve.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Notas literales, críticas e históricas articulan el enfoque sobre la Sagrada Biblia en latín y español. Los prefacios y las disertaciones añaden el aparato explicativo que distingue a este Volume 19.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 480 páginas en Tapa blanda, esta Sagrada Biblia en Latin y Español con notas pide mesa y tiempo de consulta. El papel ayuda a seguir el texto junto a notas literales, críticas e históricas sin perder la referencia. Es un volumen para estudiar en casa, donde se pueda dejar abierto junto a otros materiales.",
+      "texto": "Volume 19 de Augustin Calmet se vende en tapa blanda de Legare Street Press, con 480 páginas en castellano y publicación del 2023-07-18. El ISBN 9781021247797 identifica esa entrega concreta frente a otros volúmenes de la Sagrada Biblia en latín y español. Kindle y audiolibro no figuran entre los formatos disponibles, así que la consulta de notas, prefacios y disertaciones queda en papel.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La Biblia Vulgata Latina Traducia En Espanõl: Y Anotada Conforme Al Sentido De Los Santos Padres, Y Expositores Cathòlicos; Volume 1, también anotada, esta obra de Augustin Calmet se presenta en latín y español. Aquella se anuncia conforme al sentido de los Santos Padres, mientras aquí pesan las notas críticas e históricas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021174758",
+        "isbn-9781021235541",
+        "isbn-9781021173331"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3eef57ec5edca58",
+  "fuente_hash": "14e7eef47b4b79b4",
   "origen": "meta-web"
 }

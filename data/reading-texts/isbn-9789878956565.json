@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee Ensayo y Filosofía y quiere un ensayo de 256 páginas como Traumáquina, de Frédéric Neyrat, publicado por La Cebra. Pide interés por el cruce entre trauma y máquina que anuncia el título, no por pautas prácticas. No encaja con quien busca autoayuda de ejercicios o narrativa de ficción.",
+      "texto": "Traumáquina, escrito por Frédéric Neyrat, reúne 256 páginas de ensayo y reflexión filosófica en castellano. Responde al interés de lectores habituados a la especulación conceptual y al debate teórico sobre el trauma. La edición de La Cebra ofrece un recorrido sostenido sin apoyarse en tramas narrativas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Traumáquina, de Frédéric Neyrat, con 256 páginas, permite lectura continuada con marcas y notas al margen. Ese volumen intermedio aguanta bien el subrayado y el transporte diario.",
+      "texto": "Tapa blanda define la edición disponible de Traumáquina en el catálogo de La Cebra. Cuenta con 256 páginas en castellano, registradas bajo el ISBN 9789878956565 con fecha del 2026-12-01.",
       "evidencias": [
         "titulo",
-        "autores",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0f3bef738e1959f1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

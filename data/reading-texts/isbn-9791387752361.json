@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una anciana y un plan nada inocente (Cozy Mystery): 2, de Helene Tursten, encaja con lectores de Misterio y thriller que buscan una entrega breve de 176 páginas con etiqueta Cozy Mystery. No encaja con quien evita misterios con continuidad de serie o prefiere otro género.",
+      "texto": "Helene Tursten firma Una anciana y un plan nada inocente (Cozy Mystery): 2, con el título identificándolo como el n.º 2. Sus 176 páginas sitúan el misterio en una lectura breve dentro de Editorial Alma.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El título lo identifica como el n.º 2 y se ofrece en Tapa blanda, con 176 páginas que lo hacen ligero para bolso y lectura intermitente. Ese único formato disponible reúne la entrega sin edición alternativa que fragmentar la colección.",
+      "texto": "Editorial Alma publica Una anciana y un plan nada inocente (Cozy Mystery): 2 en tapa blanda. El volumen suma 176 páginas y no consta otro formato entre los disponibles.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A la caza del trono (Cozy Mystery): 3, de Rhys Bown, comparte la etiqueta Cozy Mystery, aunque su título lo marca como el n.º 3 frente al n.º 2 de Helene Tursten. El manuscrito maldito (Cozy Mystery): 3, de Elizabeth Penney, también se anuncia como tercer título, mientras Una anciana y un plan nada inocente (Cozy Mystery): 2 centra su título en una anciana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410206281",
+        "isbn-9788410206922"
       ]
     }
   ],

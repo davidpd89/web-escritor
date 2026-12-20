@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Juvenil que siguen Romance en Cómic y novela gráfica, formato manga Shonen de 192 páginas. No encaja con quien busca novela sin viñetas ni con quien quiere historia infantil sin romance.",
+      "texto": "Köji Miura firma La caja azul nº 15 (Manga Shonen); el título lo identifica como el n.º 15. Planeta Cómic lo incluye en cómic y novela gráfica, infantil.",
       "evidencias": [
-        "categorias",
+        "autores",
         "titulo",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle, edición de Planeta Cómic en tapa blanda de 192 páginas. La tapa blanda conserva el orden de viñetas en mano; Kindle permite llevar el tomo en el móvil y continuar serie.",
+      "texto": "192 páginas reúne La caja azul nº 15 (Manga Shonen) en tapa blanda de Planeta Cómic. Kindle también consta.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Video Girl Ai nº 09/09: 9 (Manga Shonen), de Masakazu Katsura, comparte Manga Shonen con La caja azul nº 15 (Manga Shonen), de Köji Miura. Uno se marca como nº 09/09 y el otro como nº 15, así que ambos piden seguir un orden dentro de su serie. Wandance n? 07 (Manga Shonen) también lleva número en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387919313",
+        "isbn-9788410492011"
       ]
     }
   ],

@@ -4,36 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con bebés desde 0 años y adultos que buscan un libro interactivo para la despedida del día, y no encaja con lectores autónomos. ¡Buenas noches, Pollito! (Castellano - A PARTIR DE 0 AÑOS - MANIPULATIVOS (LIBROS PARA TOCAR Y JUGAR), POP-UPS - Otros libros) concentra su propuesta en 14 páginas. Quien espere texto denso no lo encontrará aquí.",
+      "texto": "A partir de 0 años, ¡Buenas noches, Pollito! (Castellano - A PARTIR DE 0 AÑOS - MANIPULATIVOS (LIBROS PARA TOCAR Y JUGAR), POP-UPS - Otros libros) encaja en los primeros momentos de lectura compartida antes de dormir. Katie Button centra la escena en el recorrido de Pollito para despedirse de sus amistades.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se emplea para manipular elementos, observar sorpresas y acompañar la transición hacia el sueño. Katie Button diseña una dinámica participativa en castellano. Las 14 páginas permiten repetir el recorrido sin alargar la hora de acostarse.",
+      "texto": "La dinámica consiste en deslizar la linterna tras la lámina transparente en cada doble página para hallar a los animales. Katie Button acompaña ese juego con frases breves en mayúsculas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es el único formato disponible, una elección coherente con los libros de tocar y jugar de Editorial Bruño. Aporta firmeza en sus 14 páginas para el uso diario y para regalar. Queda descartado para quienes prefieran ebook o audiolibro.",
+      "texto": "Tapa dura de 14 páginas es la presentación de Editorial Bruño en ¡Buenas noches, Pollito! (Castellano - A PARTIR DE 0 AÑOS - MANIPULATIVOS (LIBROS PARA TOCAR Y JUGAR), POP-UPS - Otros libros). Solo figura este formato en el catálogo, en castellano y fechado el 18 de marzo de 2027.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Resulta gemelo en planteamiento y firma a ¡Buenas noches, Panda! (Castellano - A PARTIR DE 0 AÑOS - MANIPULATIVOS (LIBROS PARA TOCAR Y JUGAR), POP-UPS - Otros libros), de Katie Button: ¡Buenas noches, Panda!. Se distinguen en el personaje central y en las variaciones de sus elementos manipulativos. Es una pareja pensada para coleccionar en paralelo.",
+      "texto": "Respecto a ¡Buenas noches, Panda! (Castellano - A PARTIR DE 0 AÑOS - MANIPULATIVOS (LIBROS PARA TOCAR Y JUGAR), POP-UPS - Otros libros), de Katie Button, mantiene la misma estructura manipulativa con linterna y cierre de jornada. Cambia el eje narrativo de la despedida al seguir a Pollito en lugar de a Panda.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788469646847"
@@ -42,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e596094c7238593b",
+  "fuente_hash": "f7efe946c5a4b8de",
   "origen": "gemini-web"
 }

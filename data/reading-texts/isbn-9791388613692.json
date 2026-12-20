@@ -1,45 +1,42 @@
 {
   "id": "isbn-9791388613692",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere autoeditar y busca un método explicado en 107 páginas por María del Carmen Bengoechea Bernal en La clave de la autoedición. No encaja con quien busca filosofía teórica o narrativa, porque el enfoque es práctico y está encuadrado en Manuales y formación.",
+      "texto": "Autoedición es el asunto central que María del Carmen Bengoechea Bernal resume como una clave. Quien busca orientación práctica para autoeditarse tiene aquí un texto breve sobre ese proceso.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La clave de la autoedición, de María del Carmen Bengoechea Bernal, circula en Tapa blanda y suma 107 páginas pensadas para consultar mientras se prepara el manuscrito. La tapa blanda permite tenerlo abierto sobre la mesa y hacer anotaciones al margen.",
+      "texto": "La clave de la autoedición, de María del Carmen Bengoechea Bernal, reúne 107 páginas en tapa blanda. Quien consulte esa clave para autoeditarse lo hace en el impreso en castellano fechado el 2026-10-31, único formato registrado frente a una posible versión digital.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se complementa con De mi cabeza a tus manos: Método para autoeditarte con Ética, de María del Carmen Bengoechea Bernal, que desde el título incide en la dimensión ética, mientras La clave de la autoedición, de María del Carmen Bengoechea Bernal, sintetiza la clave del proceso. Frente a Autoedición juvenil: Cómo crear mi libro, de María del Carmen Bengoechea Bernal, el público cambia de juvenil a adulto y el tono es menos introductorio.",
+      "texto": "Autoedición juvenil: Cómo crear mi libro se dirige a un público juvenil que crea su libro. La clave de la autoedición, sin esa marca juvenil, presenta la autoedición en términos generales.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388613326",
-        "isbn-9791388613524"
+        "isbn-9791388613326"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4119151afe90826",
+  "fuente_hash": "d04f1a942deee853",
   "origen": "meta-web"
 }

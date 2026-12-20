@@ -1,40 +1,51 @@
 {
   "id": "isbn-9788408307228",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quien prepara la ruta por Perú y quiere rutas detalladas, mapas y consejos de expertos en un solo volumen. No encaja con quien busque una novela o una lectura breve, porque suma 480 páginas de consulta.",
+      "texto": "Rutas detalladas por Perú articulan esta guía firmada por Harmony Difo, Alex Egerton, Brendan Sainsbury y Luke Waterson. Sirve a viajeros que buscan itinerarios, mapas y referencias prácticas del país.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se consultan mejor los mapas sobre una mesa y se puede marcar el recorrido. En Kindle, las 480 páginas viajan en el móvil sin cargar el peso del libro impreso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Mapas, consejos de expertos y recorridos estructuran la octava entrega de Guías de País Lonely Planet sobre Perú. Geoplaneta editó la obra en castellano el 26 de noviembre de 2025.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Cuatrocientas ochenta páginas reúne la edición en tapa blanda de Geoplaneta, que convive con la versión Kindle. Ambas opciones corresponden al título en castellano asociado al ISBN 9788408307228.",
+      "evidencias": [
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Colombia 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) sigue el mismo planteamiento de guía por país. La diferencia está en el destino y en parte del equipo: aquí firman Harmony Difo, Alex Egerton, Brendan Sainsbury y Luke Waterson.",
+      "texto": "Colombia 6: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet): Colombia 6... replica la estructura de mapas y traslada el destino a Colombia. Panamá 3: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet): Panamá 3... ofrece un recorrido más acotado.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788408281313",
         "isbn-9788408311751"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd60ed40b3db87f5",
-  "origen": "meta-web"
+  "fuente_hash": "a8d1b2dcdb40b018",
+  "origen": "gemini-web"
 }

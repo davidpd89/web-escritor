@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre Radios y Medianoche cruza radios y medianoche en un relato de biografías y memorias con componente de historia. Mary Rogers G firma el libro en castellano. Lulu.com lo publicó el 2008-08-02.",
+      "texto": "Entre Radios y Medianoche, de Mary Rogers G, se sitúa en el ámbito de las biografías y memorias, con una clasificación adicional en Historia. Su extensión de 96 páginas permite identificarlo como un volumen breve dentro de la escritura biográfica, destinado a lectores interesados en este tipo de relatos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "96 páginas en tapa blanda tiene Entre Radios y Medianoche. Lulu.com es la editorial indicada.",
+      "texto": "Entre Radios y Medianoche cuenta con una edición de 96 páginas en tapa blanda, publicada por Lulu.com. El libro de Mary Rogers G está escrito en castellano y su fecha de publicación editorial corresponde a agosto de 2008.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, nombra a Adolfo Suárez en el título. Grandes maestros de la historia de la gastronomía, de Almudena Villegas Becerril, orienta la historia hacia la gastronomía frente a radios y medianoche.",
+      "texto": "\"No te olvides de escribir\". La familia García Lorca en sus cartas: 21 (Biografías) comparte con Entre Radios y Medianoche su vinculación con la escritura biográfica. La obra de Federico García Lorca y Vicenta Lorca Romero identifica expresamente las cartas familiares como material central, mientras que el título de Mary Rogers G plantea una relación temática entre radios y medianoche. Son dos aproximaciones distintas dentro del ámbito biográfico.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410523210",
-        "isbn-9788430628537"
+        "isbn-9788446058281"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "241640d1f3cc92a3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta a lectores atraídos por la historia diplomática, el derecho internacional y los intentos de proscribir la guerra. Quien busque una introducción breve o un relato de ficción encontrará un recorrido extenso y de mayor densidad.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina un plan orientado a proscribir la guerra y reconfigurar el orden internacional, firmado por Oona A. Hathaway y Scott J. Shapiro. Se sitúa en el cruce entre historia, derecho y política dentro de la serie 21 de Biblioteca de literatura y derechos humanos berg institute.",
+      "texto": "Oona A. Hathaway y Scott J. Shapiro cuentan un plan que proscribió la guerra para quien lee historia y derecho. Biblioteca de literatura y derechos humanos berg institute lo enmarca.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,18 +12,38 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 692 páginas en castellano ofrecen una encuadernación resistente para el volumen de mayor extensión del catálogo. Es la opción indicada para biblioteca personal o consulta prolongada de Fundación Berg Oceana Aufklarung - Berg Institute.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Proscribir la guerra y reinventar el mundo son los dos efectos que el subtítulo atribuye a ese plan revolucionario. Los internacionalistas son sus protagonistas nombrados.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "692 páginas tiene Los internacionalistas en tapa dura, y también consta en tapa blanda. Fundación Berg Oceana Aufklarung - Berg Institute lo fecha el 2026-03-11, en castellano. Kindle y audiolibro no figuran entre los formatos disponibles.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Género y derechos humanos, de Andrés GARCÍA INDA, comparte el terreno de los derechos humanos. Los internacionalistas se centra en el plan que proscribió la guerra, según su subtítulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788484651178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c48f1458e7fc0c48",
-  "origen": "gemini-web"
+  "fuente_hash": "cac8bd9a95fd5863",
+  "origen": "meta-web"
 }

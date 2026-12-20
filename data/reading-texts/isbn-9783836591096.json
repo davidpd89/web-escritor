@@ -1,31 +1,43 @@
 {
   "id": "isbn-9783836591096",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta del arte y diseño y del ocio y tiempo libre en torno a la fotografía de carreras. No encaja con quien busque una novela o un manual práctico, porque Neil Leifer. Horse Racing, de Neil Leifer, es una obra visual en castellano de 292 páginas.",
+      "texto": "Horse Racing une el nombre de Neil Leifer a las carreras de caballos en Neil Leifer. Horse Racing. Taschen lo sitúa en arte y diseño y ocio, con 292 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 292 páginas ofrecen un volumen manejable para mesa y consulta visual repetida. Al ser el único entre los formatos disponibles, concentra toda la edición de Taschen en ese soporte.",
+      "texto": "292 páginas en tapa blanda componen la edición de Taschen en castellano. Neil Leifer. Horse Racing no aparece en Kindle ni en audiolibro entre los formatos disponibles.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte en 15 minutos. Dibujo a tinta: Aprende a dibujar con tinta y plumilla en seis pasos o menos enseña dibujo a tinta paso a paso. Neil Leifer. Horse Racing se diferencia por centrarse en Horse Racing y en Neil Leifer, no en aprender a dibujar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788425236266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a117dde9087b285c",
+  "fuente_hash": "5cb82d0206eda9ff",
   "origen": "meta-web"
 }

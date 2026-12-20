@@ -1,27 +1,50 @@
 {
   "id": "isbn-9788473992169",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Solos niños migrantes reúne relatos desde Bélgica sobre niños migrantes, según su propio título. Quien busque ficción infantil o un tratado extenso encontrará un volumen breve de 120 páginas sobre una realidad social concreta.",
+      "texto": "Niños migrantes solos, relatados desde Bélgica, ocupan a Marta Cazón Menéndez. Biblioteca Comillas. Ciencias Sociales acoge Solos niños migrantes. Quien lee sobre migración infantil encuentra ese escenario belga declarado.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Bélgica es el lugar desde el que se cuentan estos relatos de niños migrantes. Marta Cazón Menéndez los reúne en Solos niños migrantes. El título lo identifica como el n.º 15 de Biblioteca Comillas. Ciencias Sociales.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "120 páginas de Solos niños migrantes en tapa blanda hacen un libro breve sobre relatos desde Bélgica, fácil de leer completo antes de comentarlo en grupo. Para subrayar testimonios o preparar una sesión, el papel permite marcar páginas y volver a un relato concreto sin buscar en un archivo. Al no constar formato digital, compartirlo pasa por prestar el ejemplar.",
+      "texto": "120 páginas en tapa blanda componen la edición de Universidad Pontificia Comillas fechada el 2026-03-09. Solos niños migrantes no figura en Kindle ni en audiolibro. La lectura en castellano se hace en ese impreso.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si fuese tu hijo: De la realidad de los niños migrantes a una escuela que salva vidas. Una historia real.: 4 (Vivencias narradas), de Nicoló Govoni, también trata niños migrantes. Marta Cazón Menéndez sitúa sus relatos en Bélgica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387848187"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "049f0483dfe7c948",
+  "fuente_hash": "fa66a2d5fefcdf7b",
   "origen": "meta-web"
 }

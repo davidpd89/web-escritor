@@ -1,29 +1,49 @@
 {
   "id": "isbn-9781021178947",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan meditaciones espirituales clásicas en un volumen amplio de 468 páginas de Luis de la Puente ((S I )). El título indica que procede de obras espirituales divididas en tomos y partes, así que es lectura de estudio y consulta. No encaja con quien prefiera un devocionario breve o lenguaje contemporáneo.",
+      "texto": "Quien busca las meditaciones de Luis de la Puente ((S I )) reunidas desde sus Obras Espirituales tiene aquí esa selección. El título advierte de una división en tres tomos y en seis partes.",
+      "evidencias": [
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Meditaciones sacadas de las Obras Espirituales de Luis de la Puente ((S I )) forman el contenido de este volumen. La división en tres tomos y en seis partes ordena esa selección meditativa. El enfoque es recopilatorio, no una obra nueva separada de las Obras Espirituales.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, en la edición de Legare Street Press, para consultar por partes sus 468 páginas con separadores. El grosor hace más cómoda la lectura en casa, con apoyo, que el transporte diario. Al no constar en Kindle, no se puede buscar un pasaje en pantalla.",
+      "texto": "468 páginas en tapa blanda ofrece Legare Street Press en su edición de 2023, en castellano. Ese impreso es el único formato disponible para estas Meditaciones Espirituales. No consta Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Meditaciones Espirituales Del V.p. Luis De La Puente De La Compañia De Jesús, 1... comparte autor y materia meditativa. Este volumen se presenta como sacado de las Obras Espirituales divididas en tres tomos y seis partes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781021217448"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "393485477fbcca2e",
+  "fuente_hash": "abfe77b3be1fc466",
   "origen": "meta-web"
 }

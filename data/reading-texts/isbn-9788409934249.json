@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un testimonio en primera persona sobre vida propia y desarrollo personal, con MY cozy nook: Mi viaje hacia una vida propia de Srta Raquel Ruiz Gutiérrez en 156 páginas. No encaja si buscas un manual técnico o una novela de ficción sin componente autobiográfico.",
+      "texto": "El subtítulo Mi viaje hacia una vida propia define el enfoque de Srta Raquel Ruiz Gutiérrez en MY cozy nook: Mi viaje hacia una vida propia. Sus 156 páginas se dirigen a quien busca un texto de desarrollo personal ligado a la autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,21 +15,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 156 páginas en castellano editadas por Raquel Ruiz Gutiérrez y encuadradas en autoayuda. La tapa blanda de 156 páginas pesa poco, se subraya sin miedo y cabe en bolso, mesa o sofá; al ser la única edición disponible, resuelve a la vez lectura diaria y regalo.",
+      "texto": "Publicado por Raquel Ruiz Gutiérrez el 2026-11-10, este ejemplar reúne 156 páginas en tapa blanda y castellano. Es el único formato listado para la obra en el catálogo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "edicion",
-        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aparte de Abrazar la tormenta: Mi viaje a través de la ansiedad y las herramientas que me ayudaron a recuperar mi vida, de Sergio Bobante Fernández, no se articula en torno a la ansiedad clínica como eje explícito. Distinto de Casa Arcadia, semillas de prosperidad: Un viaje del miedo a la confianza financiera, donde cada página libera tu verdadero potencial, de Ignacio Nicolás Ayago Trigo, no enfoca el recorrido en la confianza financiera.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410908789",
+        "isbn-9781300517818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8b068928f7601d4e",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

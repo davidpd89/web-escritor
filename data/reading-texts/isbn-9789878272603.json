@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Bogna Konior y busca ensayo filosófico sobre internet en formato breve. No encaja con quien espera novela o guía práctica, porque La teoria del bosque oscuro de internet se incluye en Ensayo y Filosofía y consta de 120 páginas.",
+      "texto": "Bogna Konior escribe La teoria del bosque oscuro de internet para Caja Negra. El bosque oscuro y internet delimitan el asunto en solo 120 páginas. Es, por extensión, un ensayo corto en castellano y no un volumen de consulta amplia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para La teoria del bosque oscuro de internet consta Tapa blanda en la edición de Caja Negra. Con 120 páginas en tapa blanda resulta manejable para subrayar y llevar en mochila, y funciona como regalo físico.",
+      "texto": "Caja Negra lo edita en un único volumen blando de 120 páginas. No consta otra encuadernación ni edición digital entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte el terreno del ensayo teórico. La teoria del bosque oscuro de internet se centra en internet, mientras el título de Pablo Gianera apunta a lo natural.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399263213"
       ]
     }
   ],

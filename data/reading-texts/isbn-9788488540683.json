@@ -1,27 +1,50 @@
 {
   "id": "isbn-9788488540683",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales de la psicología, familiares de personas con dependencia del alcohol y mujeres interesadas en comprender su propia adicción. Su perspectiva junguiana se aleja de las lecturas centradas exclusivamente en las consecuencias físicas del consumo.",
+      "texto": "Terapeutas, familias y lectoras interesadas en psicología profunda hallan en Jan Bauer un estudio sobre dependencia al alcohol en mujeres. El texto vincula análisis clínico, mitología y el recorrido de los Doce Pasos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El estigma social y las dinámicas psíquicas propias de la adicción femenina articulan esta obra de Sirena de los Vientos. La autora aborda la dependencia desde la perspectiva junguiana, atendiendo a la identidad y a los procesos de recuperación.",
+      "evidencias": [
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 238 páginas y permite alternar la lectura continuada con la consulta de pasajes concretos. El soporte impreso facilita las anotaciones durante el estudio de los conceptos psicológicos y los casos clínicos.",
+      "texto": "Sirena de los Vientos publica el título en tapa blanda (bunko) con 238 páginas en castellano, sin edición digital ni audiolibro indicada. El formato bunko define el corte de esta tirada en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La comida habla: Lo que los trastornos alimentarios revelan sobre el dolor, el vínculo y la identidad (GROU), de Natalia Seijo, centrado en la conducta alimentaria, Las mujeres y el alcoholismo: psicología, contexto y casos. analiza la dependencia alcohólica femenina. Con Dentro del cerebro: Hábitos, memoria e identidad, contados desde la vida real, de Miguel Ángel Gascón, comparte el interés por la identidad, aunque aquí pesa el marco junguiano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387724726",
+        "isbn-9788409925476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6df6ed94c5cd8ec2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "34d7589d4fddc94b",
+  "origen": "gemini-web"
 }

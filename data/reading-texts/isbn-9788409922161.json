@@ -1,29 +1,40 @@
 {
   "id": "isbn-9788409922161",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita una base técnica sobre análisis digital en Windows. Investigación Forense Digital en Entornos Windows: Fundamentos, metodología y práctica profesional, de D. Jesús D. Angosto Iglesias, figura en Manuales y formación y suma 518 páginas, no es narrativa de intriga.",
+      "texto": "Windows centra este manual de D. Jesús D. Angosto Iglesias sobre investigación forense digital. El subtítulo ordena el recorrido en fundamentos, metodología y práctica profesional, pensado para trabajo técnico especializado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 518 páginas. Ese volumen en papel facilita el estudio con marcas y consulta paralela al ordenador.",
+      "texto": "518 páginas forman el volumen en tapa blanda publicado por Jesús D. Angosto. Es el único formato disponible para Investigación Forense Digital en Entornos Windows: Fundamentos, metodología y práctica profesional.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fundamentos de investigación en ingeniería civil también parte de fundamentos de investigación, pero aplicados a la ingeniería civil y no a entornos Windows. Manual de tesis: Metodología especial de investigación aplicada a trabajos terminales en Arquitectura se orienta a trabajos terminales, frente a la práctica profesional forense de este título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789585035690",
+        "isbn-9786071728586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38636f5fa7fd1c45",
+  "fuente_hash": "f615f27620fb7ad4",
   "origen": "meta-web"
 }

@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788410409477",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los 350 problemas de álgebra lineal de Antonio Valdés Morales están orientados a quienes necesitan practicar esta materia matemática. Por su contenido y sus 574 páginas, encaja con estudiantes adultos que buscan material de ejercicios y trabajo académico. No responde a quien prefiera una introducción divulgativa a las matemáticas sin problemas que resolver.",
+      "texto": "Antonio Valdés Morales reúne 350 problemas de álgebra lineal: (2ª Edición) en Editorial Sanz y Torres. Quien necesita practicar álgebra lineal con problemas, en segunda edición, tiene la cantidad anunciada en el título.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 574 páginas en tapa blanda, 350 problemas de álgebra lineal: (2ª Edición) es un volumen extenso para trabajar con ejercicios matemáticos. El papel permite consultar los enunciados mientras se realizan cálculos y anotaciones aparte. La edición de Editorial Sanz y Torres está planteada como libro físico de estudio.",
+      "texto": "574 páginas en tapa blanda de Editorial Sanz y Torres, S.l. sostienen en castellano los 350 problemas de álgebra lineal: (2ª Edición) de Antonio Valdés Morales. La editorial lo incluye en ciencia, con publicación el 13 de febrero de 2026 e ISBN 9788410409477. Sin Kindle ni audiolibro, los problemas de esta segunda edición solo constan en el volumen impreso.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "edicion",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Introducción al álgebra lineal: Teoría y ejercicios resueltos, de Jose Manuel Casteleiro Villalba, combina teoría y ejercicios resueltos. 350 problemas de álgebra lineal: (2ª Edición), de Antonio Valdés Morales, anuncia problemas como centro y llega a 574 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788411922371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9111ed3ced48797a",
-  "origen": "copilot-web"
+  "fuente_hash": "c233629e0f58ae07",
+  "origen": "meta-web"
 }

@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a quienes buscan una novela de 417 páginas firmada por A. N.ibáñez que cruce Fantasía y Misterio y thriller. No encaja con lectores que prefieran relatos breves o una sola línea genérica sin giros de enigma. La edición en castellano responde a las etiquetas asignadas por el catálogo.",
+      "texto": "A. N.ibáñez firma Dragonhall: Las siete voces, incluida en misterio, fantasía por A.n. Ibáñez el 2026-11-19. Sus 417 páginas en castellano la sitúan como novela extensa donde Dragonhall y las siete voces marcan el título.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Combina tapa blanda para quienes prefieren volumen físico de 417 páginas y Kindle para leer en pantalla o llevarlo en el móvil. El formato impreso sienta bien en estantería; el digital facilita retomar capítulos en cualquier trayecto. No consta audiolibro disponible.",
+      "texto": "417 páginas en castellano en tapa blanda y edición en Kindle son las dos vías recogidas para Dragonhall: Las siete voces. A.n. Ibáñez no consta en tapa dura ni audiolibro desde el 2026-11-19.",
       "evidencias": [
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras) anuncia romance y misterio sobrenatural. Dragonhall: Las siete voces anuncia siete voces y consta en misterio, fantasía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409912780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "982679d9504c63c7",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

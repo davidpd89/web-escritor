@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público juvenil que quiere un cuaderno de lecturas vinculado a Lisha Zhou. Lisalioz y a su firma @lisalioz. No encaja con quien busque una novela, porque el propio título lo presenta como cuaderno y como no ficción.",
+      "texto": "@lisalioz firma Cuaderno de lecturas, de Lisha Zhou. Lisalioz, un cuaderno juvenil de tiempo libre. Sus 224 páginas en Crossbooks se plantean como objeto para registrar lecturas, no como novela.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Viene en tapa dura, un soporte más resistente para un cuaderno de 224 páginas pensado para abrirse y consultarse a menudo. Es el único formato disponible, así que no hay versión para móvil ni para escuchar.",
+      "texto": "Crossbooks lo publica únicamente en tapa dura, con 224 páginas. Cuaderno de lecturas: By @lisalioz (No ficción) no consta en Kindle ni en audiolibro.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "World Football Records 2026 (No ficción ilustrados), de Miguel Trujillo Fernández, recoge récords de fútbol en un volumen ilustrado. Cuaderno de lecturas se distingue porque su título lo plantea como cuaderno, frente a World Fórmula 1 Records 2026 (No ficción ilustrados), de Montse Triviño González, centrado en récords de Fórmula 1.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387598167",
+        "isbn-9791387724207"
       ]
     }
   ],

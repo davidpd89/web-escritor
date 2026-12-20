@@ -4,20 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que prefieren empezar por una obra breve de Laura Soriano Maquilón. Son 132 páginas, extensión de lectura de fin de semana frente a sagas extensas. Quien busque narrativa realista o una novela larga para semanas tiene aquí lo contrario.",
+      "texto": "Un cazador paciente da forma al pasado en El pasado es un cazador paciente. Laura Soriano Maquilón convierte ese pasado en agente que persigue, una imagen propia de la ficción especulativa.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Spórtula lo publica en tapa blanda, ligera para llevar una obra de 132 páginas en el bolso. Se lee en pocos ratos y se presta sin preocupación por el peso. Para regalo de colección, la tapa blanda da menos presencia que una encuadernación rígida.",
+      "texto": "132 páginas tiene la tapa blanda de Spórtula. Es el único formato registrado para El pasado es un cazador paciente.",
       "evidencias": [
+        "numero_paginas",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fuga en luz mayor, de Laura S. Maquilón, comparte apellido Maquilón con Laura Soriano Maquilón. Su título habla de fuga y luz; El pasado es un cazador paciente convierte el pasado en cazador.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412821161"
       ]
     }
   ],

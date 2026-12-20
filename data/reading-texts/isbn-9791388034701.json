@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Youth Group, de Jordan Morris, apunta a lectores juveniles que disfrutan de la fantasía y las aventuras en formato de cómic y novela gráfica. No encaja con quien busca narrativa realista para adultos o texto corrido sin ilustración.",
+      "texto": "Youth Group, de Jordan Morris, es cómic juvenil con humor en Hachette. Sus 256 páginas giran en torno al grupo que nombra el título en inglés. Quien busca historieta juvenil centrada en un grupo, y no en un héroe solitario, tiene aquí ese planteamiento.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 256 páginas en tapa blanda funcionan bien para leer en papel o regalar a seguidores del cómic. Quien prefiera leer en el móvil o ahorrar espacio en viajes tiene también la alternativa en Kindle.",
+      "texto": "Hachette publica Youth Group, de Jordan Morris, en tapa blanda con 256 páginas. Kindle figura también para este cómic juvenil. La elección queda entre el impreso de 256 páginas y la versión digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Maldita casa encantada (Cómic | Novela gráfica), de Artur Laperla, pone una casa encantada en el centro del título. Youth Group, de Jordan Morris, pone en cambio al grupo juvenil que nombra. Uno se organiza en torno a la casa; el otro, en torno al grupo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788494785283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a30309c54ae04e1",
-  "origen": "gemini-web"
+  "fuente_hash": "dbcf35b9409d11e2",
+  "origen": "meta-web"
 }

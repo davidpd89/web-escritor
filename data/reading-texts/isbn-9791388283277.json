@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes buscan una lectura infantil breve de Marta Albiol, con solo 32 páginas para leer de una sentada. Resulta menos adecuada para lectores adultos que esperen tramas extensas o desarrollos complejos. Su enfoque se ajusta a la etiqueta de Infantil y juvenil en castellano.",
+      "texto": "Solete protagoniza junto a las gallinas las Aventuras de un peludo de Marta Albiol, clasificado como Infantil y juvenil. Con 32 páginas en castellano, es una lectura corta centrada en ese personaje y esos animales.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda de Editorial Gusanillo, con 32 páginas ligeras y manejables. Funciona bien para llevar en mochila o entregar como detalle sencillo sin ocupar espacio. No ofrece versión digital ni audiolibro en esta ficha.",
+      "texto": "Editorial Gusanillo publica el 2026-11-19 un volumen blando de 32 páginas en castellano. Solete y las gallinas: (Aventuras de un peludo) no consta en tapa dura ni en formato digital.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Academia Unicornio. El Lago Destellos: Narrativa 2 anuncia una academia y un lago en su título. Solete y las gallinas: (Aventuras de un peludo) pone el foco en Solete y las gallinas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408314684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e81c79caf8e15307",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

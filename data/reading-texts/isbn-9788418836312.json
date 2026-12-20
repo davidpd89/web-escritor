@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788418836312",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales sanitarios y estudiantes interesados en la hiperpotasemia desde la perspectiva de los perfiles de pacientes. Su carácter especializado y su breve extensión lo alejan de los manuales generales de medicina y de las lecturas divulgativas sobre salud.",
+      "texto": "La hiperpotasemia y los distintos perfiles de pacientes constituyen el asunto de esta publicación médica. Roberto Alcázar Arroyo y José Luis Górriz Teruel figuran entre sus autores, en una obra de orientación formativa centrada en una alteración clínica concreta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física consta de 24 páginas y presenta una encuadernación grapada. Su reducido volumen facilita el transporte y la consulta puntual durante sesiones de formación centradas en la hiperpotasemia.",
+      "texto": "Hiperpotasemia a debate: Perfiles de pacientes tiene 24 páginas y una encuadernación grapada. Profármaco-2 publica esta edición en castellano, identificada con el ISBN 9788418836312. Su extensión corresponde a una publicación breve sobre perfiles de pacientes con hiperpotasemia.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuidados de enfermería en pacientes críticos con shock hipovolémico comparte con Hiperpotasemia a debate: Perfiles de pacientes el interés por situaciones clínicas específicas y su relación con la atención al paciente. Daniel Linares Sevilla y José López Vicente figuran entre los autores de la obra dedicada al shock hipovolémico, mientras que Roberto Alcázar Arroyo y José Luis Górriz Teruel participan en la publicación centrada en la hiperpotasemia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388402883"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "851866630271bbe1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3fd7449b97224513",
+  "origen": "copilot-web"
 }

@@ -1,43 +1,45 @@
 {
   "id": "isbn-9798182920681",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia navegación aérea VFR - IFR y busca un manual en castellano de Facundo Conforti de 324 páginas para formación aeronáutica. No encaja con quien quiere una novela de amor o de misterio, porque trata procedimientos de vuelo y está editado como tapa blanda técnica.",
+      "texto": "La navegación aérea VFR e IFR constituye el tema central de Navegación Aérea VFR - IFR, de Facundo Conforti. El libro se orienta al estudio técnico de ambas modalidades de navegación, dentro de la formación aeronáutica, en lugar de centrarse en un modelo concreto de avión.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, formato que facilita subrayar y consultar sus 324 páginas en clase o en cabina. Al ser el único formato, no hay versión Kindle ni audiolibro para este título.",
+      "texto": "Las 324 páginas de Navegación Aérea VFR - IFR se presentan en un volumen de tapa blanda publicado por Aviation Bookstore LLC. La edición está fechada el 15 de octubre de 2026, en castellano, y se identifica con el ISBN 9798182920681.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cessna 172 Manual del Piloto - Pilot's Manual: Manual bilingüe para hispanohablantes, de Facundo Conforti, comparte autor y planteamiento didáctico para hispanohablantes, pero Navegación Aérea VFR - IFR se centra en navegación y no en un modelo concreto. Con Meteorología para Pilotos / Weather for pilots: Manual bilingüe para hispanohablantes, del mismo autor, coincide en formación aeronáutica y se diferencia por materia.",
+      "texto": "Meteorología para Pilotos / Weather for pilots: Manual bilingüe para hispanohablantes comparte con Navegación Aérea VFR - IFR su orientación hacia materias técnicas de aviación. La diferencia está en el contenido anunciado: el manual de meteorología se centra en el tiempo atmosférico para pilotos, mientras que Facundo Conforti dedica Navegación Aérea VFR - IFR a las modalidades de navegación VFR e IFR.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9798182842693",
         "isbn-9798295848094"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d681e0d27fab1064",
-  "origen": "meta-web"
+  "fuente_hash": "8b4202ac44735aa0",
+  "origen": "copilot-web"
 }

@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novelas de misterio que también disfrutan de los elementos propios del terror. Quienes prefieren una intriga ligera o evitan las lecturas inquietantes encontrarán una combinación de géneros más alejada de sus gustos.",
+      "texto": "Lo que habita en los sueños (Crimen y misterio), de Nagore Suárez, se orienta a lectores de misterio interesados en historias que relacionan las incógnitas con el mundo de los sueños. El título introduce la idea de una presencia vinculada a la experiencia onírica, mientras que su presentación editorial incorpora también el terror. La combinación sitúa la lectura entre el misterio y la inquietud.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo reúne 496 páginas en tapa blanda, con un formato pensado para facilitar el transporte de una novela extensa. Kindle evita cargar con el volumen físico durante los desplazamientos. El audiolibro permite seguir la narración mientras se realizan otras actividades.",
+      "texto": "Lo que habita en los sueños (Crimen y misterio) ofrece tapa dura, tapa blanda, Kindle y audiolibro. La edición de bolsillo de Booket tiene 496 páginas y corresponde a la presentación en tapa blanda. Las otras opciones permiten elegir entre otra encuadernación impresa, lectura digital y narración sonora de la obra de Nagore Suárez.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los ojos son la mejor parte (Crimen y misterio), de Monika Kim, comparte con Lo que habita en los sueños (Crimen y misterio) la combinación editorial de misterio y terror. La diferencia está en el elemento inquietante que anuncia cada título: Monika Kim destaca los ojos, mientras que Nagore Suárez sitúa la incógnita en aquello que habita en los sueños. Ambos pertenecen a la línea Crimen y misterio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788432249778"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4df4f82c767d31a6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cd21d7aef693a40c",
+  "origen": "copilot-web"
 }

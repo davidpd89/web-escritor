@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca en castellano una novela de 248 páginas de Pako Lominchar clasificada en narrativa contemporánea. El secreto de Arca no es ensayo, ni fantasía con sistema de magia, ni libro práctico.",
+      "texto": "Pako Lominchar titula su novela El secreto de Arca, con Arca como enigma nominal. El relato ocupa 248 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle, con 248 páginas en la edición de Lula Editorial. La tapa blanda sirve para préstamo y estantería; en Kindle se lleva entero en el móvil para leer entre trayectos.",
+      "texto": "Lula Editorial dispone tapa blanda y Kindle para El secreto de Arca. La versión impresa suma 248 páginas.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "titulo"
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "0047. Lo que el río se lleva, de Juan Carlos Martín, pone un río y un número al frente. El secreto de Arca, de Pako Lominchar, gira su anuncio en torno a Arca y su secreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410909106"
       ]
     }
   ],

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias e historia interesados en un cónsul inglés en la España de Franco durante la II Guerra Mundial (1939-1945), como narra Leverkus 2: Un cónsul inglés en la España de Franco durante la II Guerra Mundial (1939-1945), de William Leverkus. No encaja con quien busca ficción ligera, por el volumen de 710 páginas y el enfoque histórico.",
+      "texto": "La actividad de un cónsul inglés en la España de Franco durante la II Guerra Mundial es el eje de Leverkus 2: Un cónsul inglés en la España de Franco durante la II Guerra Mundial (1939-1945), de William Leverkus. El título delimita el periodo entre 1939 y 1945 y lo identifica como el n.º 2, por lo que permite reconocer su posición dentro de la serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, edición de Ediciones Nova Spartaria. Con 710 páginas, la tapa blanda pide lectura en mesa y marca páginas por su peso.",
+      "texto": "Leverkus 2: Un cónsul inglés en la España de Franco durante la II Guerra Mundial (1939-1945) tiene una edición de 710 páginas en tapa blanda. Ediciones Nova Spartaria publica este volumen de William Leverkus en castellano, con fecha del 25 de septiembre de 2026.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Don Regino: Reginald Bonham Carter. Un ingeniero mecánico inglés en Linares, España. La historia de su corta vida 1872 a 1906, de Robert W Vernon y Margaret R P Vernon, comparte con Leverkus 2: Un cónsul inglés en la España de Franco durante la II Guerra Mundial (1939-1945) el interés biográfico por ciudadanos ingleses vinculados a España. El primero se centra en un ingeniero en Linares entre 1872 y 1906; William Leverkus sitúa a un cónsul en la España de Franco durante la II Guerra Mundial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781838362140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af9a19624b9e9937",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

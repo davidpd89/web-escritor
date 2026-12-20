@@ -1,27 +1,40 @@
 {
   "id": "isbn-9781953684448",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de religión y espiritualidad interesados en la masonería que menciona el título. Con 338 páginas, no es una lectura breve ni está planteado como ficción.",
+      "texto": "Dr. Ron M. Horner se dirige a quien busca liberarse de falsos veredictos atribuidos a la Masonería, con el Rito Escocés y el Rito de York nombrados en el subtítulo. Sus 338 páginas en Lifespring Publishing desarrollan ese planteamiento espiritual, no una historia general de la Masonería.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Libertad Del Rito Escocés y Del Rito de York de la Masonería marca el alcance exacto del subtítulo. Cómo Anular los Falsos Veredictos de la Masonería plantea la anulación de esos veredictos como eje, dentro de religión y espiritualidad según Lifespring Publishing.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar sobre sus 338 páginas con anotaciones. El Kindle evita cargar un volumen extenso y facilita buscar pasajes en pantalla.",
+      "texto": "338 páginas en tapa blanda publica Lifespring Publishing, además de la versión Kindle. La alternativa es entre ese volumen impreso extenso y Kindle para el mismo texto de Dr. Ron M. Horner.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Cooperando con La Gloria de Dios: Aprendiendo una nueva forma de ministrar, también de Dr. Ron M. Horner. La diferencia es temática: masonería aquí frente a ministrar en el título afín.",
+      "texto": "Cooperando con La Gloria de Dios: Aprendiendo una nueva forma de ministrar, de Dr. Ron M. Horner, comparte autoría espiritual. Su asunto es ministrar, mientras este título se concentra en la Masonería y sus ritos Escocés y de York.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "939bcf22defb4d2b",
+  "fuente_hash": "6b58b2aedafef59e",
   "origen": "meta-web"
 }

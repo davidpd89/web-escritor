@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Qué estudiar y dónde cursarlo es la duda que ordena estas 130 páginas de Isidro y Rojo Fernández. Quien ya tenga elegida su formación o busque una novela juvenil no necesita esta orientación.",
+      "texto": "La elección de estudios y del lugar donde cursarlos es el asunto de Qué estudios elegir y dónde cursarlos (Sin coleccion). La guía de Isidro y Rojo Fernández se orienta al público juvenil que debe tomar decisiones sobre su formación, con atención tanto a los estudios como a los centros donde realizarlos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "130 páginas en tapa blanda permiten consultar Qué estudios elegir y dónde cursarlos (Sin coleccion) por apartados y llevarlo a tutorías. Es el formato recogido para la edición de Editorial Arco.",
+      "texto": "Qué estudios elegir y dónde cursarlos (Sin coleccion) tiene 130 páginas y encuadernación de tapa blanda. Editorial Arco publicó esta edición en castellano el 27 de febrero de 2026, con Isidro y Rojo Fernández como autores.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario feminista: conocer para transformar (Estudios en Derecho Antidiscriminatorio y Grupos Vulnerables, 2) comparte con Qué estudios elegir y dónde cursarlos (Sin coleccion) una finalidad de consulta y orientación. Eva Tobias Olarte y Andrea Gutierrez García presentan un diccionario centrado en conceptos feministas, mientras que Isidro y Rojo Fernández se ocupan de la elección de estudios y de dónde cursarlos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "editorial"
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410912441"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9554d7e50ed0f7d3",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

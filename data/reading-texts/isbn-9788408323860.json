@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles aficionados a las aventuras fantásticas ambientadas en Minecraft. Sus 224 páginas encajan con quienes ya tienen hábito de lectura narrativa, más que con quienes buscan historias breves en viñetas.",
+      "texto": "Un gatito ninja perdido centra El gatito ninja perdido en el Inframundo: Narrativa 3 (Minecraft), de Cube Kid. El título lo identifica como el n.º 3 y sus 224 páginas lo sitúan como narrativa infantil de aventuras.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege mejor las 224 páginas durante el uso frecuente y permite conservar el ejemplar en la biblioteca infantil. La edición Kindle facilita la lectura durante desplazamientos sin necesidad de transportar el libro físico.",
+      "texto": "Kindle acompaña a la tapa dura de Planeta Junior en esta entrega de Cube Kid. El impreso tiene 224 páginas, una extensión de novela frente a entregas más breves.",
       "evidencias": [
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Minecraft. Diario de un aldeano pringao: Narrativa 1. Una aventura de Minecraft comparte mundo y autor, Cube Kid. La diferencia está en el protagonista anunciado: aquí es el gatito ninja perdido, no el aldeano pringao.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408154044"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c9d566dc36fe97c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

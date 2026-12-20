@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en novelas románticas de extensión considerable. Sus 640 páginas requieren más tiempo de lectura que una narración breve, y su orientación hacia el romance responde menos a quienes prefieren historias centradas en investigaciones criminales o aventuras fantásticas.",
+      "texto": "640 páginas de romance juvenil reúne Fabricante de lágrimas: Un fenómeno bestseller internacional (Best Seller | Ficción), de Erin Doom. Penguin Bolsillo lo incluye en romance, novela juvenil y narrativa contemporánea.",
       "evidencias": [
-        "categorias",
         "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo permite disponer de las 640 páginas en una edición física de dimensiones reducidas, aunque la extensión sigue condicionando el grosor del volumen. Kindle evita transportar ese volumen y permite ajustar el tamaño de letra durante sesiones prolongadas de lectura.",
+      "texto": "Penguin Bolsillo presenta Fabricante de lágrimas: Un fenómeno bestseller internacional (Best Seller | Ficción) en libro de bolsillo, con 640 páginas. También consta en Kindle. No figura audiolibro entre los formatos de Erin Doom.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A dos metros de ti (Best Seller | Ficción), de Rachael Lippincott, comparte la línea Best Seller | Ficción. Fabricante de lágrimas: Un fenómeno bestseller internacional (Best Seller | Ficción) suma 640 páginas en Penguin Bolsillo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387871673"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b784ab6914437c48",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,27 +1,44 @@
 {
   "id": "isbn-9788433039781",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nancy Doyle pone el foco en líderes neurodivergentes dentro de Liderazgo y empresa, en 384 páginas. Quien busque psicología clínica sin aplicación laboral encontrará un enfoque distinto.",
+      "texto": "Nancy Doyle une liderazgo y empresa con lideres neurodivergentes en un volumen de 384 páginas. La editorial lo sitúa entre psicología y economía y empresa. El centro no es la productividad general, sino aprender de esos lideres neurodivergentes.",
       "evidencias": [
         "autores",
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "384 páginas solo en tapa blanda se prestan a lectura de trabajo con notas al margen. Para compartir en equipo, el papel circula peor que una pantalla, pero aquí no hay otro formato.",
+      "texto": "Desclée de Brouwer publica en tapa blanda las 384 páginas de Nancy Doyle. Está en castellano, dentro de Liderazgo y empresa, con fecha de 2026-01-02. No consta Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "idioma",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo manejar conflictos en el trabajo: De forma profesional y constructiva (Vida Práctica) también se sitúa en el entorno laboral. Aprender de lideres neurodivergentes (Liderazgo y empresa): 0 se diferencia porque su centro son los lideres neurodivergentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399305036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2b7b0d0466d66f1",
+  "fuente_hash": "fdf8dde48baa7bfd",
   "origen": "meta-web"
 }

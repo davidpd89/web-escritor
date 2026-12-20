@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica y aventuras que siguen la serie de Patrick O'Brian. El título lo identifica como el n.º 8, así que quien empiece por aquí entra en una historia ya en marcha.",
+      "texto": "Misión en Jonia (VIII): 8 (Narrativas Históricas) lleva a Patrick O'Brian a Jonia, y el título lo identifica como el n.º 8. Pertenece a Novela histórica y Aventuras, con 456 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editora y Distribuidora Hispano Americana, en castellano, reúne 456 páginas en un volumen pensado para la lectura seguida. Al ser el único formato disponible para Misión en Jonia (VIII): 8 (Narrativas Históricas), la decisión no es entre formatos, sino entre llevar este volumen o esperar a otra edición. Su extensión pide sesiones tranquilas más que lecturas sueltas.",
+      "texto": "Editora y Distribuidora Hispano Americana publica Misión en Jonia (VIII): 8 (Narrativas Históricas) en tapa blanda, con 456 páginas. No consta Kindle ni audiolibro entre sus formatos disponibles.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El puerto de la traición: 9 (Narrativas Históricas) continúa la numeración de Patrick O'Brian en Narrativas Históricas tras este n.º 8. Sharpe en Trafalgar: Batalla de Trafalgar, 1805 (Narrativas Históricas), de Bernard Cornwell, se distingue por nombrar Trafalgar y 1805 en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788435065733",
+        "isbn-9788435063654"
       ]
     }
   ],

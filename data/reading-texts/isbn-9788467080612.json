@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Heather Morris firma una novela de 480 páginas y el título recuerda que es la autora de El tatuador de Auschwitz. Quien busque presente inmediato o una lectura corta queda fuera de ese planteamiento.",
+      "texto": "Heather Morris, autora de El tatuador de Auschwitz según el propio título, firma una novela histórica de 480 páginas. Quien ya leyó aquel libro y busca otra novela extensa de la misma autora tiene aquí la continuidad de firma.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "480 páginas en Tapa blanda, en libro de bolsillo según la edición, piden constancia diaria. Ese tamaño ayuda a transportarlo pese a la extensión.",
+      "texto": "Booket lo publica como libro de bolsillo en tapa blanda, con 480 páginas. Es el único formato consignado para Unidas por el sol naciente: Por la autora de El tatuador de Auschwitz (Novela).",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Canción de cuna de Auschwitz (Best Seller | Ficción), de Mario Escobar, comparte la referencia a Auschwitz en el título. La pelirroja de Auschwitz (Novela histórica), de Nechama Birnbaum, también la incluye, mientras Heather Morris se identifica por El tatuador de Auschwitz.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467081718",
+        "isbn-9788413149721"
       ]
     }
   ],

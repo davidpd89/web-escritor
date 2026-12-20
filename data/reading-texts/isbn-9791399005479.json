@@ -1,28 +1,46 @@
 {
   "id": "isbn-9791399005479",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un sueño pastoral encaja con lectores interesados en la espiritualidad cristiana y la dimensión pastoral de la religión. Su extensión de 518 páginas responde mejor a una lectura reposada que a la búsqueda de un texto religioso breve.",
+      "texto": "San Manuel González García desarrolla Un sueño pastoral dentro de religión y espiritualidad. Sus 518 páginas indican una exposición extensa de ese sueño pastoral, no un texto devocional breve.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 518 páginas en un volumen físico que permite subrayar y añadir anotaciones. Su extensión favorece una lectura repartida en varias sesiones, con posibilidad de regresar a los pasajes señalados.",
+      "texto": "Un sueño pastoral, de San Manuel González García, suma 518 páginas en tapa blanda de El Granito de Arena. Esa única encuadernación en castellano, de Religión y espiritualidad, no tiene alternativa en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que puede un cura hoy comparte autor, San Manuel González García, y mira a la figura del cura. Un sueño pastoral formula en cambio un proyecto pastoral y lo hace en 518 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399005462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb09b558e9b3f70f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "94b6ff92d7d15b66",
+  "origen": "meta-web"
 }

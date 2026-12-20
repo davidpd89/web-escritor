@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con personas interesadas en reducir la intensidad de su actividad cotidiana sin renunciar a sus objetivos. Su planteamiento combina desarrollo personal y economía, por lo que responde a intereses distintos de los de quien busca una lectura de entretenimiento o ficción.",
+      "texto": "Calma interior y empuje conviven en el planteamiento de Andreas von Estorff. El libro se clasifica en Desarrollo personal y Economía y empresa, con 243 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 243 páginas en papel, un soporte que permite subrayar ideas y recuperarlas en consultas posteriores. Kindle facilita alternar la lectura entre dispositivos compatibles y conservar marcadores digitales para volver a determinados pasajes.",
+      "texto": "243 páginas en tapa blanda y versión en Kindle tiene La fuerza de la calma interior. Andreas Von Estorff edita en castellano el libro de Andreas von Estorff, fechado el 2026-12-01. El ISBN impreso es 9788409951734.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El índice de felicidad personal no figura entre los afines de este libro; sí figura La Cancha del Líder: Donde Nacen el Carácter, la Disciplina y el Liderazgo, de Héctor Enrique Ortiz Ávila, con cancha y liderazgo frente a la calma interior. Mentalidad Millonaria: Descubre los secretos y hábitos de los ricos con técnicas probadas para alcanzar la libertad financiera, forjar un éxito duradero, manifestar dinero y atraer la prosperidad. apunta a dinero y prosperidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798950037610",
+        "isbn-9781835123515"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "33279879ef4da010",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

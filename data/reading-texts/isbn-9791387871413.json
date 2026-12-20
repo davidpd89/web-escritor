@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y thriller de Iñaki C. Martínez en formato de bolsillo. Sus 384 páginas piden lector habituado al suspense. No encaja si se prefiere otro género distinto al misterio.",
+      "texto": "El nombre que no puede decirse sostiene el título de Iñaki C. Martínez. Quien busca misterio con secreto de identidad como gancho encuentra aquí Si te digo mi nombre tendré que matarte (Best Seller | Ficción).",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda. Si te digo mi nombre tendré que matarte (Best Seller | Ficción) tiene 384 páginas en edición de libro de bolsillo, manejable para llevar. En bolsillo ocupa poco y aguanta bien la lectura continuada.",
+      "texto": "384 páginas en libro de bolsillo, en castellano, componen Si te digo mi nombre tendré que matarte (Best Seller | Ficción), de Iñaki C. Martínez, en Penguin Bolsillo, con fecha de publicación 2026-07-16. La tapa blanda de bolsillo es el único formato disponible para este misterio. No hay Kindle, audiolibro ni tapa dura entre las opciones de esta edición.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estoy muerto y es culpa tuya (La Trama) comparte autor, Iñaki C. Martínez, y planteamiento de misterio. Si te digo mi nombre tendré que matarte (Best Seller | Ficción) se diferencia por el secreto del nombre que anuncia su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466684477"
       ]
     }
   ],

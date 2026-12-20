@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡He dicho que no!: 0 (LA MIRADA DE DANIEL) pertenece a la literatura infantil y tiene 36 páginas, por lo que se orienta a lectores que buscan libros infantiles de extensión corta. No corresponde a una novela juvenil extensa ni a una obra narrativa concebida principalmente para adultos.",
+      "texto": "Lourdes Solís firma ¡He dicho que no!: 0 (LA MIRADA DE DANIEL), un libro infantil de 36 páginas. Quien busca una historia breve en LA MIRADA DE DANIEL sobre decir que no encuentra aquí ese planteamiento en el título.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 36 páginas están encuadernadas en tapa dura, el formato de ¡He dicho que no!: 0 (LA MIRADA DE DANIEL) publicado por Babidi-bú. Esta presentación ofrece una cubierta rígida para conservar el ejemplar y utilizarlo en lecturas compartidas o repetidas.",
+      "texto": "36 páginas en tapa dura forman ¡He dicho que no!: 0 (LA MIRADA DE DANIEL), de Lourdes Solís, en Babidi-bú. LA MIRADA DE DANIEL aparece en el título y la publicación editorial es el 9 de febrero de 2026. No consta Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando tuve que decir adiós: Una historia sobre el duelo: 0 (LA MIRADA DE DANIEL) comparte colección y trata el duelo. ¡He dicho que no!: 0 (LA MIRADA DE DANIEL) se diferencia por centrarse en decir que no.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388310898"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fabfb933dfa9a076",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

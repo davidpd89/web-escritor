@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791388510892",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la economía social y el cooperativismo como forma de empresa. Antonio Manuel Ciruela, Juan Herrera y Juan José Plaza lo plantean en 100 preguntas, un enfoque útil para quien busca respuestas concretas. No encaja con quien busca una novela o una lectura general sin contenido jurídico y empresarial.",
+      "texto": "Cooperativismo y economía social se explican mediante 100 preguntas sobre otra forma de hacer empresa. Antonio Manuel Ciruela, Juan Herrera y Juan José Plaza firman 290 páginas entre derecho y economía y empresa. La estructura de preguntas permite entrar por dudas concretas sin seguir una exposición continua.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 290 páginas en la edición de Atelier Libros. Ese formato facilita llevarlo y consultarlo por preguntas sin cargar un volumen rígido. Para regalo o archivo prolongado conviene valorar que no consta otra opción entre los formatos disponibles.",
+      "texto": "290 páginas en tapa blanda publica Atelier Libros para Antonio Manuel Ciruela, Juan Herrera y Juan José Plaza. Las 100 preguntas de Economía Social y cooperativismo quedan en un único volumen impreso en castellano. No hay Kindle ni audiolibro listados.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sostenibilidad social y territorial: oportunidades de empleo desde la economía social (monografico) también trata economía social, ligada a empleo y territorio. Economía Social y cooperativismo. 100 preguntas para comprender otra forma de hacer empresa usa preguntas y suma cooperativismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370116293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ea470a7ac7f41c1",
+  "fuente_hash": "631afd34736d6ce1",
   "origen": "meta-web"
 }

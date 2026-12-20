@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ciencia ficción dispuestos a una novela larga, de 548 páginas. El título lo identifica como el n.º 1, así que quien prefiera historias cerradas en un solo volumen debe tenerlo en cuenta.",
+      "texto": "Borikén da nombre al llamado que abre ANCESTROS CÓSMICOS Libro 1, de Luis S. Romero Trinidad. El título lo identifica como el n.º 1, dato a tener en cuenta antes de empezar por otro volumen.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ANCESTROS CÓSMICOS Libro 1: El llamado de Borikén, de Luis S. Romero Trinidad, tiene tapa blanda y Kindle. En papel son 548 páginas, un volumen grueso para leer apoyado en casa y conservar junto a posibles continuaciones. En Kindle, esa misma extensión se traslada al móvil o a un lector y evita cargar el ejemplar en desplazamientos.",
+      "texto": "ANCESTROS CÓSMICOS Libro 1: El llamado de Borikén llega a 548 páginas y se ofrece en tapa dura, tapa blanda y Kindle. Editorial Mundo Latino firma la edición en tapa blanda, fechada el 2026-10-20. La elección es entre dos encuadernaciones impresas y la edición Kindle.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Warhammer Día de la Ascensión (Warhammer 40.000) comparte el terreno de la ciencia ficción con un universo propio nombrado en el título. ANCESTROS CÓSMICOS Libro 1: El llamado de Borikén, en cambio, se presenta como inicio de serie y sitúa Borikén en primer plano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788445019900"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b92f4faeb86ef33e",
+  "fuente_hash": "d416d4b0d7bc0e76",
   "origen": "meta-web"
 }

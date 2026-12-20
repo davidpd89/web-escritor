@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El metal y su ciclo productivo, de Maria Isabel Molina Campuzano, encaja con quien busca historia en castellano y le interesa cómo se producía y usaba el metal. Sus 208 páginas no encajan con quien busca una historia general o una novela.",
+      "texto": "Maria Isabel Molina Campuzano examina el proceso de producción metálica en El metal y su ciclo productivo. La obra suma 208 páginas en castellano bajo Editorial Comares, fechada el 2026-10-01. Conecta con lectores interesados en el recorrido técnico e histórico de este material.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción es la tapa blanda de Comares, publicada el 2026-10-01 en castellano, sin edición en tapa dura, Kindle ni audiolibro en los datos de esta ficha. Sus 208 páginas permiten seguir el ciclo productivo del metal con un desarrollo más amplio que un ensayo breve, sin llegar a un tratado extenso. Es un formato práctico para la lectura de estudio, con un ejemplar fácil de llevar y de consultar.",
+      "texto": "Figura únicamente en Tapa blanda editada por Comares, con 208 páginas en castellano. El registro corresponde al ISBN 9791370331757 y no incorpora ediciones electrónicas ni en cartoné. Todo el contenido del catálogo se concentra en ese ejemplar.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
+        "edicion",
         "numero_paginas",
-        "categorias",
-        "titulo",
-        "autores"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima a El culto a Santa María Magdalena en los caminos de Asturias: 69 (Fuentes y estudios de historia de Asturias), de Alberto Ruiz de la Serna, por su trabajo de estudio histórico localizado. A diferencia de esa investigación centrada en devoción y rutas asturianas, El metal y su ciclo productivo gira en torno a las fases materiales de la producción metálica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399227918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4a4e802494e70e17",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

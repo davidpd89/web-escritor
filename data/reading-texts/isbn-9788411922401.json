@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788411922401",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La relación entre ventaja competitiva, estrategia e inversión en crecimiento sitúa este libro en el ámbito de la formación empresarial. El impacto de la ventaja competitiva: Su efecto en la estrategia y en la inversión en crecimiento (Libros profesionales de empresa), de Oscar F. Bustinza Sanchez, se orienta a lectores adultos interesados en decisiones de gestión. No responde a la búsqueda de una novela ni de una introducción general a la economía doméstica.",
+      "texto": "Oscar F. Bustinza Sanchez analiza El impacto de la ventaja competitiva: Su efecto en la estrategia y en la inversión en crecimiento (Libros profesionales de empresa). El foco está en estrategia e inversión en crecimiento dentro de Libros profesionales de empresa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 192 páginas están disponibles en tapa blanda, una presentación física que permite consultar y releer apartados durante el estudio de cuestiones empresariales. La edición de Esic Editorial está escrita en castellano y puede utilizarse como material de consulta en papel, sin depender de una pantalla.",
+      "texto": "Esic Editorial publica El impacto de la ventaja competitiva en castellano, en tapa blanda con 192 páginas y también en Kindle. Su ISBN es 9788411922401 y la fecha de publicación indicada es 2026-02-11. El audiolibro no aparece entre los formatos disponibles de este título de Libros profesionales de empresa.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dirección de proyectos: Integrando modelos ágiles e inteligencia artificial (Libros profesionales de empresa), de Francisco Javier Llamazares Robles y Jose Ramon Romero Roldan, comparte colección, pero trata proyectos e inteligencia artificial. El impacto de la ventaja competitiva se centra en estrategia e inversión en crecimiento.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411922364"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78579a4c95cbdc09",
-  "origen": "copilot-web"
+  "fuente_hash": "271f09d1b4dac539",
+  "origen": "meta-web"
 }

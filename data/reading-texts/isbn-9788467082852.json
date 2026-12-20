@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los trabajos de Persiles y Sigismunda (Biblioteca clásica básica RAE) encaja con lectores que buscan la obra de Miguel de Cervantes en castellano en edición de Editorial Espasa. No encaja con quien espera una historia romántica actual y breve, porque consta de 464 páginas y su escritura corresponde a otro tiempo.",
+      "texto": "Persiles y Sigismunda dan nombre a Los trabajos de Persiles y Sigismunda, de Miguel de Cervantes. Biblioteca clásica básica RAE es la colección de Editorial Espasa.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aparecen Tapa blanda y Kindle. La Tapa blanda de 464 páginas de Editorial Espasa aguanta mejor la anotación prolongada; en Kindle esas 464 páginas se llevan en el móvil y permiten buscar nombres.",
+      "texto": "Editorial Espasa reúne 464 páginas en tapa blanda para Persiles y Sigismunda. Kindle aparece también entre los formatos citados.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "QUIJOTE Liberado: Mil maneras de abrazar el Quijote comparte autor, Miguel de Cervantes, con Persiles y Sigismunda. El afín se centra en el Quijote y este volumen en los trabajos de Persiles y Sigismunda.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419654328"
       ]
     }
   ],

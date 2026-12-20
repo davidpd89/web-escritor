@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El romance juvenil en formato manga shojo define el público de Love Com nº 17/17 (Manga Shojo), de Aya Nakahara. Encaja con quienes buscan relaciones sentimentales contadas mediante viñetas, pero no con quienes prefieren una novela romántica en prosa. El título lo identifica como el n.º 17 de 17, un dato relevante para quien quiera comenzar una serie desde su primera entrega.",
+      "texto": "Love Com nº 17/17 (Manga Shojo), de Aya Nakahara, marca en el título el cierre de la serie, así que pide haber seguido los tomos anteriores de Love Com. Planeta Cómic lo sitúa entre romance, juvenil y cómic y novela gráfica, con 208 páginas para quien lee manga shojo en orden hasta el final.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 208 páginas de Love Com nº 17/17 (Manga Shojo) se publican en tapa blanda, en castellano y bajo el sello Planeta Cómic. Es una edición física que permite conservar el volumen junto a los demás números de la colección. Su extensión y encuadernación facilitan calcular el espacio que ocupará en una estantería o incluirlo en un regalo para quien siga la serie.",
+      "texto": "208 páginas en tapa blanda componen Love Com nº 17/17 (Manga Shojo), de Aya Nakahara, en Planeta Cómic. El tomo final sale en castellano el 2026-02-25 y solo en ese impreso, sin Kindle ni tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion",
+        "titulo",
+        "autores",
         "editorial",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Llegando a ti nº 24/30 (Manga Shojo), de Karuho Shiina, también es Manga Shojo numerado, pero su título marca 24/30 frente al 17/17 de Love Com. Nana nº 01/07: 1 (Manga Shojo), de Ai Yazawa, empieza una serie en el 1 en lugar de cerrarla.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388100307",
+        "isbn-9788411618250"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d9e220eecc139810",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de fantasía que ya siguen El imperio hundido y aceptan un volumen de 560 páginas de Andrea Stewart. El título lo identifica como el n.º 3, así que quien empiece por aquí entra en una serie avanzada y puede encontrarse con referencias a entregas anteriores. Quien busque una novela autoconclusiva o una lectura corta debe valorar antes esa extensión y ese lugar en la serie.",
+      "texto": "Andrea Stewart firma La guerra de los huesos: 3 (El imperio hundido), clasificado en Fantasía. El título lo identifica como el n.º 3 de El imperio hundido, así que la lectura presupone ese orden dentro de la serie y suma 560 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La guerra de los huesos: 3 (El imperio hundido), de Andrea Stewart, se edita en tapa dura de Gamon Fantasy, con 560 páginas. La cubierta rígida protege un volumen grueso pensado para conservar junto al resto de la serie y para releer con el libro apoyado. A cambio, pesa más en la mochila y resulta menos cómodo para leer de pie o en trayectos largos.",
+      "texto": "Gamon Fantasy edita La guerra de los huesos: 3 (El imperio hundido), de Andrea Stewart, solo en Tapa dura. Son 560 páginas en castellano de Fantasía, con fecha 2025-10-09 y sin formato digital registrado.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La república de otoño: 3 (Los magos de la pólvora), de Brian McClellan, también lleva el 3 en su título. La guerra de los huesos: 3 (El imperio hundido) se diferencia porque su serie indicada es El imperio hundido.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419767004"
       ]
     }
   ],

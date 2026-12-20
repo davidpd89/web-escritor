@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic, fantasía y aventuras de Carlo Zen que siguen la serie hasta el título identificado con 21. Sus 144 páginas lo hacen más breve que otros volúmenes citados en el catálogo.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Devir es en tapa blanda, con 144 páginas de Carlo Zen, más ligera que otros tomos de la serie y cómoda para leer de una sentada o llevar en la mochila. Para guardar el volumen identificado con 21 junto al resto en papel, esta es la presentación disponible.",
+      "texto": "Diario de Guerra Saga of Tanya the Evil 21, de Carlo Zen, cuyo título lo identifica como el n.º 21, continúa la saga de Tanya the Evil. Devir lo publica como cómic de fantasía y aventuras, con 144 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Devir edita las 144 páginas de Diario de Guerra Saga of Tanya the Evil 21 en tapa blanda. Carlo Zen firma esta única presentación recogida entre los formatos disponibles.",
+      "evidencias": [
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de guerra: Saga of Tanya the evil núm. 22, de Carlo Zen, es la entrega siguiente por numeración a Diario de Guerra Saga of Tanya the Evil 21. Ambos comparten saga y autoría; cambia el número que identifica cada volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387885724",
+        "isbn-9788419760098",
+        "isbn-9788417549176",
+        "isbn-9788418742972"
       ]
     }
   ],

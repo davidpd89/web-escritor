@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos atraídos por una historia de codicia y corrupción ligada a un palacete, como anuncia El palacete vasco de París; una historia de codicia y corrupción. No encaja con quien busca ficción breve, porque alcanza 360 páginas.",
+      "texto": "Un palacete vasco de París y una historia de codicia y corrupción firman Pedro Chacón y Carlos Olazabal para Almuzara. El interés está en ese inmueble y en la trama que anuncia el subtítulo, entre Historia y Política y actualidad. No es un panorama general de París.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El palacete vasco de París; una historia de codicia y corrupción, de Pedro Chacón y Carlos Olazabal, viene solo en tapa blanda. Sus 360 páginas se manejan mejor apoyadas en casa que llevadas a diario, aunque la cubierta flexible ayuda a abrirlo y a marcar dónde se dejó la lectura. Sin edición digital, no hay opción de seguirlo en el móvil ni de ajustar la letra.",
+      "texto": "360 páginas en tapa blanda, en castellano, forman la edición de Almuzara de El palacete vasco de París; una historia de codicia y corrupción. Pedro Chacón y Carlos Olazabal solo aparecen en ese formato disponible. La fecha es 2026-10-06.",
       "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
         "titulo",
         "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caciquismo, cuestión social y regeneracionismo: Escritos políticos y sociales, 1903-1926: 11 (Cuadernos Insulanos), de Pedro Pérez Díaz, comparte el interés por corrupción y poder que anuncia el subtítulo. Son escritos de 1903-1926, frente a un palacete concreto de París. La españolidad de Ceuta y melilla; historia de seis siglos de soberanía, de Gerardo Muñoz Lorente, abarca seis siglos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370205973",
+        "isbn-9791399234633"
       ]
     }
   ],

@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Michel de Montaigne en selección de André Gide: 176 páginas para quien quiere acercarse a los Ensayos sin afrontar una edición completa. Quien busque la obra íntegra tendrá aquí páginas seleccionadas, como indica el título.",
+      "texto": "Michel de Montaigne llega aquí en una selección de André Gide, útil para acercarse a sus Ensayos sin afrontar la obra completa. La selección se presenta como \"Páginas inmortales\" dentro de Clásica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "176 páginas en tapa blanda se llevan en el bolsillo de una chaqueta amplia y se leen por fragmentos. No consta Kindle, así que la lectura breve en móvil no está disponible en estos formatos.",
+      "texto": "Michel de Montaigne, en la selección de André Gide para Clásica, ocupa 176 páginas en tapa blanda de Austral Editorial. La fecha indicada es 2026-01-21 y los formatos disponibles recogen únicamente esa tapa blanda.",
       "evidencias": [
+        "autores",
+        "titulo",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a El Amor, Las Mujeres y La Muerte: Y otros ensayos, de Arthur Schopenhauer, comparte la forma breve del ensayo filosófico. La diferencia está en la selección de André Gide sobre Michel de Montaigne frente a los temas nombrados en el título de Arthur Schopenhauer.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788471662644"
       ]
     }
   ],

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan aventuras con elementos mágicos en una obra de extensión reducida. Sus 110 páginas ofrecen una alternativa a las lecturas fantásticas más largas y a las historias de aventuras estrictamente realistas.",
+      "texto": "La brújula mágica, de Irene Martínez, pertenece a la fantasía juvenil y combina esa orientación con las aventuras. El título introduce una brújula de carácter mágico como elemento distintivo de la obra, publicada por La Rosa de Papel.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La brújula mágica se presenta en tapa blanda, con 110 páginas en castellano. Su extensión reducida y su encuadernación flexible favorecen el transporte en la mochila escolar y la lectura durante desplazamientos o ratos libres. Para el público juvenil que busca iniciarse en la fantasía de aventuras, el volumen supone un compromiso de lectura menor que el de las novelas extensas del género.",
+      "texto": "La brújula mágica reúne 110 páginas en tapa blanda, dentro de la edición de La Rosa de Papel. El libro de Irene Martínez está publicado en castellano y lleva el ISBN 9788418611322, que identifica esta presentación impresa de la obra juvenil.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
         "idioma",
+        "isbn13",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jano y el talismán del trueno (MR Narrativa), de Damián Mollá, comparte con La brújula mágica, de Irene Martínez, la presencia de un objeto extraordinario en el título. La primera obra identifica un talismán relacionado con el trueno; la segunda sitúa una brújula mágica como referencia principal de una propuesta de fantasía y aventuras juveniles.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427054868"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "daa657ea1829b3a4",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

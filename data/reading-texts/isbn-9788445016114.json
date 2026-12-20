@@ -1,38 +1,40 @@
 {
   "id": "isbn-9788445016114",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere saber cómo se hizo Assassin's Creed en su 15 aniversario. No encaja con quien busque una novela de aventuras, porque Cómo se hizo Assassin's Creed. 15 aniversario se plantea como obra sobre su creación.",
+      "texto": "Assassin's Creed cumple 15 aniversario en el título de este volumen de Ubisoft Entertainment Inc. y Alex Calvin. Quien sigue la saga y quiere saber cómo se hizo tiene 240 páginas dedicadas a ese aniversario.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, un formato resistente para consultar sus 240 páginas y conservarlo como volumen de aniversario. No hay edición digital entre los formatos disponibles.",
+      "texto": "Minotauro lo publica en tapa dura con 240 páginas. Es el único formato disponible, sin edición en tapa blanda ni en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con El arte de Assassin's Creed Shadows, también vinculado a Assassin's Creed y con Ubisoft Entertainment Inc. entre sus autores. La diferencia está en el objeto: este título trata de cómo se hizo, mientras aquel se centra en el arte de Shadows.",
+      "texto": "Dungeons & Dragons - Mundos y reinos: Aventuras Desde Greyhawk Hasta Faerun Y Mas Alla (No ficción ilustrados), de Adam Lee, también se presenta como no ficción ilustrada en el propio título. Aquel recorre mundos y reinos desde Greyhawk hasta Faerun, mientras este se concentra en Assassin's Creed.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445020487"
+        "isbn-9788410396623"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "181f4418d1a4f328",
+  "fuente_hash": "f787c8f26295d2c7",
   "origen": "meta-web"
 }

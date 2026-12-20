@@ -4,22 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Narrativa contemporánea que buscan edición en castellano de autoría clásica recuperada. Patologías: La caía de Johan van Vere de With, de Jacob Israël de Haan, consta de 236 páginas en tapa blanda; quien espere infantil, aventura ligera o manual práctico no encaja con lo que propone.",
+      "texto": "Johan van Vere de With y su caída dan título a esta narración de Jacob Israël de Haan. Quien lee narrativa centrada en un personaje concreto, nombrado desde la portada, tiene aquí ese seguimiento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 236 páginas, un formato cómodo para lectura seguida y subrayado. Al ser tapa blanda, se transporta bien y no carga la mochila; no hay tapa dura, Kindle ni audiolibro en los formatos disponibles para este título.",
+      "texto": "236 páginas suma el tomo en tapa blanda publicado por Libros Libres junto a Asociación Cultural Amistades Particulares. No hay otra encuadernación ni formato digital entre los disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mendel, el de los libros: 1 (Clásicos Libres) también pone a un personaje en el título como centro del relato. Patologías sigue a Johan van Vere de With, mientras que aquel se identifica por Mendel y los libros.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370195779"
       ]
     }
   ],

@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Noche oscura sobre Berlin (Grandes novelas), de Campon Montaña, una historia con amor, pasado histórico y una investigación que sostiene el suspense. No encaja con quien quiere evitar tramas donde el misterio se cruza con contexto histórico y vínculo sentimental.",
+      "texto": "Noche oscura sobre Berlin coloca Berlin bajo una noche oscura ya desde el título. Campon Montaña lo firma dentro de Grandes novelas, en 304 páginas. Quien busque una novela de Grandes novelas ambientada nominalmente en Berlin tiene aquí esa referencia directa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Noche oscura sobre Berlin (Grandes novelas) presenta 304 páginas en edición de Ediciones Maeva, manejable para leer seguido y para subrayar. Al ser el único entre los formatos disponibles, resuelve a la vez la lectura diaria, el préstamo y el regalo.",
+      "texto": "Ediciones Maeva edita Noche oscura sobre Berlin (Grandes novelas) en tapa blanda. Campon Montaña suma 304 páginas en este volumen de Grandes novelas. La fecha de publicación registrada es 2026-08-26.",
+      "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sonata sin nombre (Grandes novelas), de Beatriz O'Shea, comparte Grandes novelas y anuncia una sonata sin nombre. Noche oscura sobre Berlin (Grandes novelas), de Campon Montaña, anuncia una noche oscura sobre Berlin.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466685108"
       ]
     }
   ],

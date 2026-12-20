@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "McKenzie Wark firma Sensoria: Pensadores para el siglo XXI: 17, un libro de 470 páginas entre ensayo y filosofía editado por Caja Alta. Su público es quien acepta una lectura extensa y reflexiva sobre pensadores, no quien busca personajes y una trama. Tampoco encaja con una búsqueda infantil ni con quien quiera terminar un texto breve en pocos días.",
+      "texto": "McKenzie Wark firma Sensoria: Pensadores para el siglo XXI: 17, un volumen de 470 páginas en Caja Alta. Pensadores para el siglo XXI y el número 17 lo sitúan en una serie de pensamiento contemporáneo. Quien busque una lectura breve debe contar con esa extensión de 470 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caja Alta edita Sensoria: Pensadores para el siglo XXI: 17 en tapa blanda, con 470 páginas para trabajar con subrayados y notas al margen. La flexibilidad ayuda a manejar un volumen grueso sobre una mesa, aunque no lo convierte en un libro ligero para llevar a diario. Pantalla y escucha quedan fuera, así que la lectura depende del ejemplar en papel.",
+      "texto": "Caja Alta presenta Sensoria: Pensadores para el siglo XXI: 17 en tapa blanda, con 470 páginas. McKenzie Wark aparece en un volumen grueso y flexible, sin Kindle ni tapa dura entre los formatos disponibles. Esa paginación lo convierte en la opción física única y extensa.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Archivos Benjamin: 15 (meta·polis), de Fredric Jameson, también lleva un número de colección, 15, como el 17 de Sensoria: Pensadores para el siglo XXI: 17. Fredric Jameson centra su título en Benjamin, mientras McKenzie Wark aparece bajo Pensadores para el siglo XXI.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399083781"
       ]
     }
   ],

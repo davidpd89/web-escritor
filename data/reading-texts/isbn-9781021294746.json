@@ -1,32 +1,43 @@
 {
   "id": "isbn-9781021294746",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia homeopatía y quiere una guía de A J F Ruoff dividida en dos partes, con tratamiento de más de mil enfermedades. Quien busque medicina actual basada en pruebas, un manual de consulta rápida o consejos de salud general encontrará un texto histórico y especializado.",
+      "texto": "Más de mil enfermedades y una obra dividida en dos partes marcan el alcance de Guia Del Homeopata Ó Tratamiento De Mas De Mil Enfermedades...: Obra Dividida En Dos Partes......, de A J F Ruoff. Sirve a quien consulta un tratamiento homeopático organizado como guía, no a quien busca una farmacopea de medicamentos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este caso la tapa blanda de Legare Street Press, en castellano, es la única presentación. Guia Del Homeopata Ó Tratamiento De Mas De Mil Enfermedades...: Obra Dividida En Dos Partes......, de A J F Ruoff, reúne 496 páginas y dos partes, por lo que funciona mejor como volumen de consulta en casa. Se abre por la parte o el tratamiento que se busque, en lugar de leerse del tirón.",
+      "texto": "496 páginas en tapa blanda recogen la Guia Del Homeopata Ó Tratamiento De Mas De Mil Enfermedades...: Obra Dividida En Dos Partes...... de A J F Ruoff. Legare Street Press la publicó en castellano el 2023-07-18. Es el único formato disponible para consultar sus dos partes.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Farmacopea Homeopática..., de Franz Hartmann, comparte el terreno homeopático con la guía de A J F Ruoff. La diferencia está en el objeto: una farmacopea frente a un tratamiento de más de mil enfermedades dividido en dos partes.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9781021257055"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ca8b46d047c4be3",
+  "fuente_hash": "b0f4f56a76182c06",
   "origen": "meta-web"
 }

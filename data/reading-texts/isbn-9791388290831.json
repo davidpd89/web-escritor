@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo por dentro, yo por fuera encaja con adolescentes interesados en la narrativa contemporánea dirigida a lectores jóvenes. Sus 178 páginas ofrecen una extensión contenida frente a las novelas juveniles más largas y se alejan del tipo de lectura que busca un público infantil.",
+      "texto": "Yo por dentro, yo por fuera se anuncia como narrativa juvenil y también como novela juvenil en la clasificación de Platero Editorial. Martina Vilaseca lo resuelve en 178 páginas, una extensión media para seguir ese contraste entre lo interior y lo exterior que nombra el título.",
       "evidencias": [
         "titulo",
         "categorias",
         "sinopsis_editorial",
+        "editorial",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Yo por dentro, yo por fuera tiene 178 páginas en castellano. Su extensión y encuadernación flexible facilitan llevarla en la mochila y repartir la lectura entre el tiempo libre y los desplazamientos.",
+      "texto": "Platero Editorial lo publica el 2026-11-01 únicamente en tapa blanda, en castellano. Las 178 páginas de Martina Vilaseca no tienen alternativa en Kindle ni en audiolibro dentro de los formatos disponibles.",
+      "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 citas a ciegas (Ficción), de Ashley Elston, pone el acento en las citas, mientras Yo por dentro, yo por fuera lo pone en el dentro y el fuera de su título. Cuarteto inacabado, de Alberto Moreno, remite a un cuarteto; aquí el título no anuncia grupo ni citas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9791388290732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6ca7b9071a61d50e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

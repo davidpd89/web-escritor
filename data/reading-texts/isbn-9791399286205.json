@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en autoayuda y en relatos biográficos, en un libro de 170 páginas de Diana Orero. No es la opción para quien busca ficción, novela juvenil o un manual técnico.",
+      "texto": "BESTSELER: Todo va a salir Vien se dirige a lectores interesados en el cruce entre memorias personales y desarrollo personal, firmado por Diana Orero. Su extensión de 170 páginas ofrece un recorrido breve dentro de Stellium Editorial.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, un formato manejable para subrayar, doblar esquinas y volver sobre pasajes concretos de sus 170 páginas. Para llevarlo a diario resulta más ligero que un volumen de cubierta rígida.",
+      "texto": "Tapa blanda es la edición registrada para BESTSELER: Todo va a salir Vien, con 170 páginas editadas por Stellium Editorial en castellano. Salió el 10 de diciembre de 2026 bajo el ISBN 9791399286205.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apreciada colección de prefieros, de Diana Orero, coincide en la firma de la autora con BESTSELER: Todo va a salir Vien, mientras que Tras las palabras: Vivir con escriptofobia, de Ángela Llamí, sitúa el foco en un bloqueo concreto de escritura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399286212",
+        "isbn-9788409962440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "efbdfcf0c41b4fe2",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

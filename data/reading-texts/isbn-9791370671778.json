@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La espiral en la piel, de Juan A. Figueras, encaja con lectores que buscan un misterio en castellano de 318 páginas. Quien no lea misterio y thriller o prefiera relatos breves encontrará aquí una novela extensa de ese género.",
+      "texto": "Juan A. Figueras plantea La espiral en la piel dentro del misterio y thriller con 318 páginas. Responde a quienes buscan un relato extenso de intriga bajo el sello Grupo Editorial Círculo Rojo.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato cómodo para seguir sus 318 páginas sin que el libro resulte aparatoso. Su extensión lo hace adecuado para leerlo en varias sesiones y retomarlo con facilidad.",
+      "texto": "Grupo Editorial Círculo Rojo publica La espiral en la piel en tapa blanda como única opción registrada en el catálogo, bajo la edición Tapa blanda · Grupo Editorial Círculo Rojo SL. Reúne 318 páginas en castellano con fecha del 11 de noviembre de 2026 y sin alternativa digital ni en audio. Para quien busca una lectura de misterio y thriller con paginado fijo en papel, esa edición de 318 páginas concentra toda la oferta disponible.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La fábrica del miedo comparte con La espiral en la piel la cercanía al suspense y la tensión de catálogo. Frente a ese título, Abismos apunta a un horizonte más amplio de quiebra que el caso concreto de Juan A. Figueras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370671914",
+        "isbn-9781445231983"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1516a2ea11d984b3",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

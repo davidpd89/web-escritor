@@ -4,34 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con público infantil que ya sostiene la lectura de un libro de 120 páginas, como Mentiras Con Ruedas (Calcetín), de Mercedes M. Alfaya. La edición de Algar Editorial en tapa blanda pide leer texto seguido, no solo mirar páginas de cartón. No encaja con quien busque un álbum muy breve para manipular ni con quien espere una lectura pensada para adultos.",
+      "texto": "Lectores infantiles con soltura para 120 páginas encuentran en Mentiras Con Ruedas (Calcetín) una historia de Mercedes M. Alfaya. Algar Editorial la incluye en infantil y la publica en castellano. La colección Calcetín ayuda a situarla junto a otros títulos infantiles de Algar.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "idioma",
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se lee como un libro infantil de 120 páginas, en una sola sesión o repartido en varias partes marcando la página. Mentiras Con Ruedas (Calcetín) se presenta en tapa blanda de Algar, un formato que se guarda en la mochila y se retoma en casa o fuera. No es un libro de cartón para pasar páginas sueltas, sino un volumen para seguir de principio a fin.",
+      "texto": "Mentiras Con Ruedas (Calcetín) se lee como relato seguido, capítulo a capítulo, hasta completar sus 120 páginas. Mercedes M. Alfaya lo firma dentro de Calcetín, la colección indicada en el título. Algar lo edita en castellano y en tapa blanda.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "edicion",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 120 páginas de Mercedes M. Alfaya en la edición de Algar Editorial. Ese formato se transporta en la mochila y se lee en papel en casa o fuera, sin opción de pantalla ni de escucha entre los formatos disponibles. Quien busque tapa dura para regalar o conservar tendrá que contar con que esta edición no la ofrece.",
+      "texto": "Algar Editorial fecha Mentiras Con Ruedas (Calcetín) el 11 de marzo de 2026 y lo ofrece en tapa blanda. Son 120 páginas en castellano, sin edición en Kindle ni audiolibro. La referencia a Calcetín forma parte del título de esta edición.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
         "formatos_disponibles",
         "numero_paginas",
-        "autores",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Superpegote: nace Un Superheroe! (Calcetín), de Andrés Guerrero, comparte la colección Calcetín, pero su título anuncia un superhéroe frente a las mentiras con ruedas. Alexia Superfutbolista 3 - Una rival sin igual (Fútbol chicas), de Alexia Putellas, se centra en fútbol.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491429319",
+        "isbn-9791387949655"
       ]
     }
   ],

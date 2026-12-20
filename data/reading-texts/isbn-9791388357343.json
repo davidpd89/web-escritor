@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las biografías de intérpretes de zarzuela y en la actividad artística entre España y América. Su enfoque biográfico lo distancia de los manuales de técnica vocal y de las obras de ficción ambientadas en el teatro.",
+      "texto": "Dirigida a lectores interesados en la zarzuela y su circulación entre España y América, Lola Millanes: Una tiple de zarzuela entre España y América: 14 (Artes & Estudio) de Josep Maria Rebés Molina recorre la trayectoria de esta intérprete. Integra la serie Artes & Estudio con un desarrollo extenso de 564 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 564 páginas en un volumen físico con cubierta flexible. Su extensión permite plantear la lectura en varias sesiones y utilizar ejemplares marcados con separadores para recuperar pasajes concretos.",
+      "texto": "Libargo edita Lola Millanes: Una tiple de zarzuela entre España y América: 14 (Artes & Estudio) en tapa blanda y castellano, sumando 564 páginas. Es el único formato recogido para esta ficha en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Maria Callas: Callas (Biografía), de Jerome Charyn, en el retrato de figuras vocales vinculadas a la escena, pero se ancla en la zarzuela transatlántica en lugar de la ópera. Frente a José María Gil: 10 (Islas de Memoria), de Benito Cabrera Hernández, el foco recae en una tiple y su proyección entre continentes.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410251021",
+        "isbn-9788477653264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0b715e474bfda7b1",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

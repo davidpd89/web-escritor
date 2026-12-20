@@ -1,40 +1,45 @@
 {
   "id": "isbn-9798182727754",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores hispanohablantes interesados en iniciarse en el conocimiento del 737 mediante un manual bilingüe. Su enfoque formativo y aeronáutico lo diferencia de los libros sobre aviación destinados al entretenimiento o de los manuales generales de idiomas.",
+      "texto": "El 737 es el objeto de estudio de este manual bilingüe de Facundo Conforti, concebido para hispanohablantes interesados en formación aeronáutica. Introducción a 737 - Introduction to 737: Manual bilingüe para hispanohablantes combina la identificación técnica del modelo con un planteamiento lingüístico en español e inglés.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El manual bilingüe se presenta en tapa blanda y tiene 198 páginas. El soporte impreso permite marcar términos en ambos idiomas, añadir anotaciones y recuperar contenidos durante las sesiones de estudio.",
+      "texto": "Las 198 páginas de Introducción a 737 - Introduction to 737: Manual bilingüe para hispanohablantes se presentan en tapa blanda. Aviation Bookstore LLC publica este manual de Facundo Conforti en castellano, con fecha del 2026-10-01 e ISBN 9798182727754.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor, ámbito aeronáutico y planteamiento bilingüe con Cessna 172 Manual del Piloto - Pilot's Manual: Manual bilingüe para hispanohablantes, aunque aborda una aeronave diferente. Meteorología para Pilotos / Weather for pilots: Manual bilingüe para hispanohablantes, también de Facundo Conforti, desplaza el foco hacia la meteorología aplicada a la aviación.",
+      "texto": "Cessna 172 Manual del Piloto - Pilot's Manual: Manual bilingüe para hispanohablantes comparte con Introducción a 737 - Introduction to 737: Manual bilingüe para hispanohablantes el enfoque aeronáutico bilingüe de Facundo Conforti. La diferencia principal está en el avión tratado: el primero se centra en el Cessna 172 y el segundo introduce el 737.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9798182842693",
-        "isbn-9798295848094"
+        "isbn-9798182842693"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c1db570566e0df8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "56703750f620b07a",
+  "origen": "copilot-web"
 }

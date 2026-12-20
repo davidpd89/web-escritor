@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un prisionero y una planta 15 dan el punto de partida al título de Salvador Perpiñá, entre misterio y novela histórica. Quien busque romance contemporáneo o una lectura sin intriga parte de un gusto distinto.",
+      "texto": "Salvador Perpiñá sitúa a un prisionero en la planta 15, un espacio cerrado que ordena el conflicto desde el título. Las 320 páginas interesan a quien busca misterio ligado a un encierro concreto, publicado por Harpercollins.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El prisionero de la planta 15, de Salvador Perpiñá, llega a 320 páginas solo en tapa blanda. Ese peso contenido ayuda si se lee en trayectos y se retoma a diario, pero la cubierta flexible se marca antes al guardarlo entre otros libros. Quien lo quiera para conservarlo tras la lectura no tiene una versión rígida ni digital en la ficha.",
+      "texto": "320 páginas en tapa blanda componen El prisionero de la planta 15 (HARPER FICCIÓN), de Salvador Perpiñá. Harpercollins lo publica en castellano con el ISBN 9788410641419 y fecha editorial de 2026-03-25. Kindle no aparece entre los formatos disponibles. La planta 15 del título queda, por tanto, ligada a esa única edición impresa.",
       "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El pintor de los muertos, de Antonio Puente Mayor, centra su título en un pintor y los muertos. El prisionero de la planta 15 (HARPER FICCIÓN), de Salvador Perpiñá, concreta en cambio una planta numerada, la 15, como espacio del prisionero.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491897026"
       ]
     }
   ],

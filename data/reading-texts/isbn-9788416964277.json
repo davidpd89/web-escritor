@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los milagros prohibidos: 363 (Nuevos Tiempos) se encuadra en la novela histórica y responde a lectores interesados en narraciones vinculadas con ese género. Alexis Ravelo firma una obra de 332 páginas, de mayor extensión que una novela breve. Quien busque fantasía épica o una historia presentada principalmente como romance no encontrará esas orientaciones en su clasificación temática.",
+      "texto": "Narrativa histórica de 332 páginas caracteriza Los milagros prohibidos: 363 (Nuevos Tiempos), de Alexis Ravelo. Responde a quien busca una ficción de extensión media anclada en el pasado.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 332 páginas de Los milagros prohibidos: 363 (Nuevos Tiempos) se ofrecen en tapa blanda, bajo el sello Ediciones Siruela. Este formato permite leer y conservar la novela en papel, además de regalar un ejemplar físico. La extensión corresponde a un volumen que requiere más espacio de transporte que una edición de bolsillo especialmente breve.",
+      "texto": "Ediciones Siruela edita Los milagros prohibidos: 363 (Nuevos Tiempos) en tapa blanda con 332 páginas y fecha del 2026-10-01. Solo consta esta edición en el catálogo para el ISBN 9788416964277.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formato_edicion",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La península de las casas vacías: 529 (Nuevos Tiempos), de David Uclés, comparte el sello de colección Nuevos Tiempos, pero amplía el volumen hasta 529 páginas. La Guerra de las dos rosas. Estirpe (EDICION BESTSELLER), de Conn Iggulden, se apoya en un marco bélico dinástico distinto del planteamiento de Alexis Ravelo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419942319",
+        "isbn-9788417128180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d682187baa21641c",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

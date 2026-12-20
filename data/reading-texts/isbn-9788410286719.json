@@ -4,35 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías e historia atraídos por una búsqueda familiar en Granada. Quien prefiera una biografía de una figura política muy conocida encontrará aquí la historia de la hija de Brenan.",
+      "texto": "Los lectores atraídos por la crónica histórica en torno a Granada encuentran en Ciega en Granada: Murió buscando a su hija. La hija de Brenan (Otras narrativas) una obra firmada por Antonio Ramos Espejo. Su publicación está fechada el 2026-10-07 con un tono de memoria y reconstrucción documental. Reúne 202 páginas en castellano.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata de una mujer ciega en Granada que murió buscando a su hija, identificada en el título como la hija de Brenan. Antonio Ramos Espejo lo plantea desde las biografías y la historia, en 202 páginas.",
+      "texto": "La búsqueda de una hija desaparecida en Granada articula el eje documental de Ciega en Granada: Murió buscando a su hija. La hija de Brenan (Otras narrativas). Su planteamiento cruza memoria personal y contexto histórico dentro del sello Ediciones Alfar. No se presenta como tratado académico exhaustivo, sino como pieza narrativa breve.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Alfar viene solo en tapa blanda, por lo que la lectura es en papel y sin opción de pantalla en esta ficha. Sus 202 páginas hacen que Ciega en Granada: Murió buscando a su hija. La hija de Brenan (Otras narrativas) se pueda llevar encima y leer en trayectos o en pocas sesiones seguidas. Si se va a prestar o a releer marcando páginas, la cubierta blanda pedirá más cuidado que una tapa dura.",
+      "texto": "Un único ejemplar impreso en tapa blanda reúne las 202 páginas de Ciega en Granada: Murió buscando a su hija. La hija de Brenan (Otras narrativas). La edición corresponde a Ediciones Alfar S.a. y se publica en castellano.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Al-Mutamid de Sevilla: Un rey de leyenda (Otras narrativas), de José Pedro Gil Román, esta obra comparte la etiqueta de otras narrativas pero se ciñe a un caso granadino moderno en lugar de una figura medieval. Con Llegan cartas: Archivo Antonio Fernández Molina, de Chus Tudelilla, coincide en el interés por trayectorias culturales locales, aunque aquí no se articula como correspondencia archivística.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410286511",
+        "isbn-9791388386039"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a6520201d60451e7",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

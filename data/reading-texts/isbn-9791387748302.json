@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de biografías y memorias e historia que buscan un diario, como indica el subtítulo Diario de un genocidio. Atef Abu Saif firma un texto de 248 páginas. Quien prefiera ficción o una lectura ligera no encontrará aquí ese tono.",
+      "texto": "Atef Abu Saif subtitula Quiero estar despierto cuando muera como Diario de un genocidio. Quien busque un diario en primera persona sobre un genocidio tiene aquí 248 páginas con ese planteamiento.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 248 páginas aguantan mejor la conservación en casa y el préstamo. En Kindle se lee en el móvil o en el lector electrónico sin cargar el volumen de Blackie Books. Para regalo pesa más la tapa dura; para llevarlo encima, el Kindle.",
+      "texto": "248 páginas en tapa dura de Blackie Books conviven con una versión Kindle. El impreso es la edición en castellano de 248 páginas; el Kindle es la alternativa digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de Anne Frank (edición ilustrada), de Anne Frank, María Hesse, también se presenta como diario personal. La diferencia está en la autoría y el subtítulo: Atef Abu Saif lo define como Diario de un genocidio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426432315"
       ]
     }
   ],

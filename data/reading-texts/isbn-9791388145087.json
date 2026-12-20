@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cocina en casa y busca recetas con un máximo de 5 ingredientes y en 15 minutos. Quien prefiera platos largos o con listas extensas de compra encontrará un planteamiento contrario.",
+      "texto": "Cocinar con un máximo de 5 ingredientes y en 15 minutos es el compromiso que firman Mónica Cortés y Marc Balló Colell. Quien pone ese límite de tiempo e ingredientes por delante encuentra la propuesta ajustada a esa condición.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "5 ingredientes, 15 minutos: Recetas con un máximo de 5 ingredientes y en 15 minutos reúne recetas pensadas para resolver comidas con pocos componentes. Sus 224 páginas sirven como consulta rápida antes de cocinar.",
+      "texto": "Recetas con un máximo de 5 ingredientes y en 15 minutos resume el contenido de las 224 páginas de Larousse. Cada receta se mide por ese doble tope, que sirve para decidir antes de empezar a cocinar.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Larousse, con 224 páginas, se deja abierta junto a los fogones para seguir una receta de 5 ingredientes sin tocar una pantalla con las manos ocupadas. En Kindle resulta más práctica para revisar en el móvil qué falta comprar antes de cocinar en 15 minutos.",
+      "texto": "Larousse lo ofrece en tapa blanda y en Kindle, con 224 páginas en la edición impresa. La diferencia está entre consultar el recetario en papel de Larousse o llevarlo en Kindle.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Chef de caravana: 70 recetas \"todoterreno\" (Cocina de autor) también acota el recetario, pero por el contexto de la caravana y sus 70 recetas. 5 ingredientes, 15 minutos se define en cambio por ingredientes y minutos, frente a 100 recetas especial niños: En un plis plas, orientado a niños.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387520885",
+        "isbn-9788418007118"
       ]
     }
   ],

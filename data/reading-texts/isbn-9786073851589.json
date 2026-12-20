@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee cómic y novela gráfica y quiere un álbum de 128 páginas firmado por Jis. El título bilingüe, Gato encerrado / Something Fishy Is Going On, ya marca un tono distinto al de una novela solo en texto. No encaja con quien busque un manual de ocio para hacer actividades.",
+      "texto": "Jis presenta Gato encerrado / Something Fishy Is Going On con título bilingüe y un gato encerrado como imagen inicial. La lectura es visual, en viñetas, y el doble título marca su tono.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Penguin Random House Grupo Editorial es en tapa blanda, ligera para hojear y llevar encima. Con 128 páginas se termina como álbum breve y se presta sin el peso de una novela gráfica extensa. Para colección en estantería, la tapa blanda protege menos las esquinas.",
+      "texto": "128 páginas en tapa blanda publica Penguin Random House Grupo Editorial. No consta Kindle para Gato encerrado / Something Fishy Is Going On.",
       "evidencias": [
+        "numero_paginas",
         "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El tercer mundial de Trino / Trino's Third World Cup también combina título en castellano e inglés, como Gato encerrado / Something Fishy Is Going On. Trino centra el suyo en un mundial; Jis pone un gato encerrado en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073866828"
       ]
     }
   ],

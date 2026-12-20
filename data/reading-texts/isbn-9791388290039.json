@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan narrativa contemporánea en castellano y una novela de un solo autor. El mosquito, de Diego Merino, publicado por Platero Editorial, tiene 218 páginas y plantea una lectura continuada, no una antología ni un libro de poemas. No encaja con quien busque poesía, ensayo o una historia de género con una trama de misterio marcada.",
+      "texto": "Diego Merino titula su novela El mosquito y la publica Platero Editorial en castellano. Son 218 páginas con un título de una sola imagen, el mosquito. Su publicación editorial es el 20 de mayo de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en la edición de Platero Editorial en castellano. Sus 218 páginas dan para una novela de extensión media, manejable para leer en casa o fuera sin que pese. Es el formato para quien quiere leerlo en papel de principio a fin.",
+      "texto": "Platero Editorial ofrece El mosquito en tapa blanda, con 218 páginas. No aparece Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma",
-        "edicion"
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fantasmas del desierto, de Diego Álamos Mekis, sitúa sus fantasmas en el desierto según el título. El mosquito, de Diego Merino, concentra su imagen en un solo insecto y suma 218 páginas. Los dos títulos parten de una presencia inquietante, colectiva y desértica en un caso, mínima en el otro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789569693533"
       ]
     }
   ],

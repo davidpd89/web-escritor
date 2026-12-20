@@ -1,40 +1,52 @@
 {
   "id": "isbn-9788408286288",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien prepara una ruta por Noruega y quiere rutas detalladas, mapas y consejos de expertos en 360 páginas. No sirve como lectura narrativa ni para quien se desplace a otro destino.",
+      "texto": "Noruega 4: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) sirve a viajeros que buscan planificar recorridos por Noruega con apoyo cartográfico. Sus 360 páginas reúnen el trabajo de Anthony Ham, Gemma Graham, Hugh Francis Anderson y Annika Hipple.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "360 páginas reúnen itinerarios, mapas y consejos de viaje editados por Geoplaneta el 2024-06-12. Su planteamiento práctico en castellano se acerca al de otras guías de la misma firma por el tono de consulta directa y la autoría coral.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en tapa blanda de Geoplaneta, pensada para consultar mapas y rutas en papel durante el viaje. No aparece opción en Kindle en esta ficha.",
+      "texto": "Geoplaneta edita este título en tapa blanda, con 360 páginas y ISBN 9788408286288. La ficha marca Tapa blanda · Geoplaneta como único formato disponible.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Argelia 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte estructura de guía y a Anthony Ham entre sus autores. La diferencia es el país: Noruega frente a Argelia.",
+      "texto": "Con Múnich, Baviera y la Selva Negra 5: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), de Marc Di Duca y Anthony Ham comparte estructura de rutas y mapas. En vez de centrarse en un territorio alpino y bávaro concreto, esta guía abarca el conjunto de Noruega.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788408312352"
+        "isbn-9788408323280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b35ce68fa96cfc86",
-  "origen": "meta-web"
+  "fuente_hash": "712d4cb961f9136a",
+  "origen": "gemini-web"
 }

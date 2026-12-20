@@ -1,30 +1,39 @@
 {
   "id": "isbn-9788412964318",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales y lectores interesados en la innovación técnica vinculada al ámbito de las carreteras. Al reunir trabajos premiados por su aportación innovadora, responde a un interés especializado antes que a la búsqueda de una introducción general a la ciencia.",
+      "texto": "Trabajos premiados del Premio a la innovación Juan Antonio Fernández del campo recoge Fundación Asociación Española de la Carretera. Interesa a quien sigue innovación vinculada a la carretera.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física consta de 114 páginas y presenta una encuadernación en espiral. Esta permite mantener el ejemplar abierto sobre una mesa de trabajo mientras se consultan los estudios premiados, se toman notas o se contrastan distintos apartados.",
+      "texto": "Asociación Española de la Carretera lo edita con encuadernación en espiral y 114 páginas, aunque el formato citado es tapa blanda. No figura Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "edicion",
         "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gestión y verificación de la calidad en la edificación (Grado en Edificación y Doble Grado en Edificación y ADE), de Alejandra Vidales Barriguete, también es técnico y formativo. Este volumen reúne trabajos premiados de innovación, no un temario de grado.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418255892"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56b4843abbff88d5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2c002734ae5d7ecf",
+  "origen": "meta-web"
 }

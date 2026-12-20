@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con familias que buscan lectura compartida breve, porque Donde Las Maravillas Crecen (Where Wonder Grows) tiene 40 páginas y la editorial lo incluye en infantil, familia y crianza. No encaja con quien busca novela juvenil o adulta extensa, por formato y extensión.",
+      "texto": "Xelena Gonzlez firma Donde Las Maravillas Crecen (Where Wonder Grows), un título infantil de solo 40 páginas. Su brevedad y el título bilingüe lo distinguen para primeras lecturas compartidas en familia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 40 páginas se hojean bien en mano y se guardan en la mochila del colegio; es la edición de Cinco Puntos Pr. Solo figura Tapa blanda, así que no hay opción en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Cinco Puntos Pr lo edita en tapa blanda, con 40 páginas en castellano. Donde Las Maravillas Crecen (Where Wonder Grows), de Xelena Gonzlez, tiene fecha editorial del 11 de enero de 2022 e ISBN 9781947627581. No consta tapa dura ni edición electrónica, así que es un álbum infantil breve en rústica.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El castillo fantasma: Cuento infantil sobre valentía, identidad y memoria anuncia valentía, identidad y memoria, temas que no figuran en el título de Xelena Gonzlez. Mi Familia Calaca / My Skeleton Family: A Mexican Folk Art Family in English and Spanish (First Concepts in Mexican Folk Art) comparte el guiño bilingüe, pero desde el arte popular mexicano y la familia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781941026342",
+        "isbn-9791399091823"
       ]
     }
   ],

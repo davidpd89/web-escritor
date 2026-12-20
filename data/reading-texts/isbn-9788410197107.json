@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue sagas románticas contemporáneas con toque histórico y quiere cerrar el arco de Destinado a suceder 3. Otro minuto contigo (Destinado a suceder 3) (Best Seller | Ficción), de Noa Alférez, no encaja con quien busque misterio policial o una novela autoconclusiva sin relación previa.",
+      "texto": "Otro minuto contigo (Destinado a suceder 3) (Best Seller | Ficción), de Noa Alférez, pertenece al romance con elementos de novela histórica. El título lo identifica como el n.º 3 de Destinado a suceder, por lo que su posición resulta relevante para seguir la serie. La obra combina la orientación sentimental con su clasificación histórica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de Roca Bolsillo, sus 336 páginas permiten anotar y prestar el ejemplar. En Kindle, el mismo texto de Noa Alférez se lleva entero en el móvil y ocupa menos si viajas.",
+      "texto": "Otro minuto contigo (Destinado a suceder 3) (Best Seller | Ficción) se ofrece en tapa blanda y Kindle. La edición de bolsillo de Roca Bolsillo reúne 336 páginas en castellano y lleva el ISBN 9788410197107. Ambos formatos corresponden a la entrega de Noa Alférez identificada con el número 3 de Destinado a suceder.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
+        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi pecado favorito (Destinado a suceder 2) (Best Seller | Ficción), de Noa Alférez, es la comparación directa con Otro minuto contigo (Destinado a suceder 3) (Best Seller | Ficción). Ambos títulos pertenecen a Destinado a suceder y comparten autora; el primero se identifica como el n.º 2 y el segundo como el n.º 3. La diferencia principal para seguir la serie es la posición indicada en cada título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419498274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7bd8913c04a47384",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sofía, de Martín Morúa Delgado, es narrativa contemporánea en Lulu.com. El título se reduce a un nombre propio, Sofía, que marca el centro anunciado de la obra.",
+      "texto": "Sofía se presenta como una obra de narrativa contemporánea de Martín Morúa Delgado. Su título utiliza un nombre propio y la edición de Lulu.com reúne 266 páginas en castellano. Es una lectura de ficción para adultos interesados en la narrativa de este autor.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "266 páginas tiene Sofía en tapa blanda de Lulu.com. Es el único formato citado para esta edición en castellano.",
-      "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
         "editorial",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Amok (Clásicos), de Stefan Zweig, se presenta en Clásicos, frente a Sofía, de Martín Morúa Delgado, sin colección en el título. Afterwork, de Laia Castel, usa un título en inglés que apunta a otro ambiente anunciado.",
+      "modulo": "que_formato_elegir",
+      "texto": "Sofía tiene una edición de 266 páginas en tapa blanda. Lulu.com la publicó en castellano en abril de 2018. Esta presentación corresponde a la obra de Martín Morúa Delgado y utiliza encuadernación flexible.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.) comparte con Sofía la presencia de ese nombre propio en el título. La diferencia está en la presentación: la obra de Martín Morúa Delgado lleva únicamente el título Sofía, mientras que la de fjromero incorpora también Elisa y se identifica mediante una numeración y la denominación La enciclopedia inabarcable.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788467081282",
-        "isbn-9791387833510"
+        "isbn-9788412983401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0f0e8e0812c3a27c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

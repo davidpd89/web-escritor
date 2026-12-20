@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "100 cuentos cortos reúne relatos breves de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein y Michael Espinosa para público infantil. No sirve para quien busque una sola historia larga con continuidad.",
+      "texto": "Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein y Michael Espinosa firman 100 cuentos cortos dirigidos al público infantil. El volumen reúne esa cantidad de piezas breves en 50 páginas, con varios autores en lugar de una sola voz.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "100 cuentos cortos concentra muchos relatos en solo 50 páginas de Susaeta Ediciones. La tapa blanda forma un cuadernillo ligero para elegir un cuento cada vez y compartirlo; al constar solo en papel, no hay lectura en pantalla.",
+      "texto": "100 cuentos cortos, de Claire Bertholet, Sally-Ann Hopwood, Lenia Major, Jacques Thomas-Bilstein y Michael Espinosa, sale con Susaeta Ediciones en tapa blanda. Tiene 50 páginas en castellano, fechadas el 14 de abril de 2026, sin otra encuadernación ni edición digital. El volumen infantil solo figura en ese impreso.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos de Grimm (Cuentos fantásticos), de Magela Ronda, comparte cuentos infantiles y los vincula a Grimm y a bosques encantados. Los cuentos de Agatha, de Agatha Hernández, pone un nombre propio, Agatha, al frente de la colección.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370344245",
+        "isbn-9789801882763"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7812d7d0722db618",
+  "fuente_hash": "aa2b21631045185b",
   "origen": "meta-web"
 }

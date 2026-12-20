@@ -4,25 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía en libros breves y busca una autora concreta, María Rosal. Sus 80 páginas lo dejan fuera de quien espera una novela juvenil extensa o una historia continuada.",
+      "texto": "María Rosal titula su poemario Google maps no responde: 108 (Los Versos de Cordelia). La mención a Google maps sitúa el lenguaje poético junto a una referencia digital cotidiana.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Reino de Cordelia es en tapa blanda, un formato flexible para un libro de poesía de 80 páginas que se lleva en el bolso y se lee en trayectos cortos. Para regalar a quien sigue a María Rosal, el ejemplar ocupa poco y se guarda junto a otros títulos de Los Versos de Cordelia sin el peso de un volumen rígido. En casa, esa misma ligereza facilita releerlo por partes y dejarlo a mano en la mesilla.",
+      "texto": "Reino de Cordelia publica Google maps no responde: 108 (Los Versos de Cordelia) con 80 páginas en tapa blanda. Ese formato impreso es la única opción disponible para el poemario de María Rosal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
-        "edicion",
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como la vida: 110 (Los Versos de Cordelia) comparte colección y numeración próxima. Google maps no responde: 108 (Los Versos de Cordelia) introduce una referencia digital que no aparece en el título de Alicia Mariño Espuelas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387599430"
       ]
     }
   ],

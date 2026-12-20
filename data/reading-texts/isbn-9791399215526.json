@@ -1,27 +1,46 @@
 {
   "id": "isbn-9791399215526",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales que aspiran a ocupar puestos de dirección ejecutiva, responsables empresariales recién nombrados y miembros de consejos de administración. Su atención a las responsabilidades específicas de estos cargos lo diferencia de las lecturas sobre motivación personal o liderazgo cotidiano.",
+      "texto": "Carolyn Dewar, Scott Keller, Vikram Malhotra y Kurt Strovink escriben desde McKinsey & Company para líderes en ascenso, CEOs recién llegados y miembros de consejos. El recorrido cubre prepararse, empezar, mantener impulso y asegurar un legado.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Michael Dell, Ken Frazier, Adena Friedman y James Gorman aportan experiencias recogidas junto a otros dirigentes. En total se reúnen testimonios de ochenta y tres CEOs situados entre los 200 mejores, además de una encuesta a ejecutivos y consejos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda, con 220 páginas, permite disponer de un ejemplar de trabajo para marcar estrategias y consultar cuestiones relacionadas con la dirección empresarial. La edición Kindle facilita llevar el contenido en el móvil o en un lector electrónico durante desplazamientos profesionales.",
+      "texto": "220 páginas en tapa blanda de Valor Editions de España conviven con Kindle para Un CEO para todas las estaciones: Cómo dominar los ciclos del liderazgo. La versión impresa es la edición en castellano registrada con esa paginación.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La travesía del liderazgo: Cómo los CEO se transforman desde dentro para liderar mejor pone el acento en la transformación interior. Un CEO para todas las estaciones: Cómo dominar los ciclos del liderazgo ordena el trabajo por etapas del cargo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418308345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9040acac540e9d1e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6a8cfbeec56fc165",
+  "origen": "meta-web"
 }

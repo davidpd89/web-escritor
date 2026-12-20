@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere iniciarse en enología y viticultura desde una guía en castellano de Ediciones Mundi-prensa firmada por Carlos Delgado González. No encaja con quien busca recetario de cocina o ficción, porque el foco es el vino y su mundo.",
+      "texto": "La enología y la viticultura son las materias centrales de La gran aventura del vino (Enología, Viticultura), de Carlos Delgado González. Su enfoque interesa a lectores adultos que buscan conocimientos sobre el vino desde la perspectiva de su elaboración y del cultivo de la vid.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda dentro de los formatos disponibles, con 336 páginas manejables para subrayar y llevar a catas o a la biblioteca. Esa extensión en tapa blanda facilita la consulta continua sin depender de pantalla.",
+      "texto": "Las 336 páginas de La gran aventura del vino (Enología, Viticultura) se presentan en tapa blanda. Ediciones Mundi-prensa publica esta edición en castellano, identificada con el ISBN 9788419934574, correspondiente al volumen de Carlos Delgado González.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "idioma",
+        "isbn13",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guía Melendo del champagne 2026-2027 comparte con La gran aventura del vino (Enología, Viticultura) el interés por el conocimiento especializado del vino. Jordi Melendo García delimita su guía al champagne y a un periodo concreto, mientras Carlos Delgado González plantea una aproximación más amplia a la enología y la viticultura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410456242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "075bd7a43deae841",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

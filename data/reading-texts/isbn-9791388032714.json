@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un laberinto propio: La lectura como conversación con la vida: 177 (El Ojo del Tiempo) de Luis González encaja con quien disfruta Ensayo sobre literatura, música y ciudades que configuran una forma de comprender el mundo. No encaja con quien busca ficción o manual técnico, porque es un itinerario personal sobre beneficios de la lectura.",
+      "texto": "Un laberinto propio: La lectura como conversación con la vida: 177 (El Ojo del Tiempo) reflexiona sobre cómo los libros intervienen en la formación intelectual y personal. Luis González relaciona sus experiencias lectoras con autores como Dickens, Woolf y Borges, además de incorporar referencias musicales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda el papel de la lectura en la vida a partir de un recorrido por literatura, música, ciudades y paisajes que han configurado al autor. Presenta la lectura como recurso humano que une dedicación y disfrute y que apoya la imaginación, el análisis y la salud.",
+      "texto": "Luis González examina la lectura como actividad que ejercita la creatividad, el pensamiento analítico y la salud. Su ensayo combina recuerdos personales, anécdotas literarias y asociaciones culturales que conectan a Austen y Vargas Llosa con Beethoven y Schubert, sin seguir una exposición estrictamente lineal.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 400 páginas en edición de Ediciones Siruela, formato que aguanta anotaciones a lo largo del recorrido. En Kindle, esas 400 páginas se llevan completas en el móvil para retomar capítulos entre lecturas.",
+      "texto": "Un laberinto propio: La lectura como conversación con la vida: 177 (El Ojo del Tiempo) se publica en tapa blanda y también figura en Kindle. La edición impresa de Ediciones Siruela contiene 400 páginas en castellano y pertenece a El Ojo del Tiempo.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El aleph digital: Del libro impreso a la lectura total: 165 (Biblioteca de Ensayo / Serie mayor) examina cómo las innovaciones tecnológicas han transformado el mundo del libro. Un laberinto propio: La lectura como conversación con la vida: 177 (El Ojo del Tiempo) se centra, en cambio, en la relación personal con la literatura y en cómo la lectura influye en la creatividad y el pensamiento analítico.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032721"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "018f4c784a2f638a",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

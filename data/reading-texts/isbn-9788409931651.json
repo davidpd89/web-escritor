@@ -4,32 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que también siguen misterio y thriller y que buscan una novela de 475 páginas en castellano de Lucía Socas. No encaja con quien quiere otro género fuera de romance o una lectura breve de menos de cien páginas.",
+      "texto": "Con 475 páginas firmadas por Lucía Socas, Nictálope encaja con quienes buscan un cruce entre romance y misterio o thriller en castellano. Su extensión extensa sostiene tramas de tensión prolongada frente a lecturas breves del mismo catálogo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
+        "categorias",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nictálope, de Lucía Socas, se ofrece en tapa blanda y en Kindle, con 475 páginas en castellano. La tapa blanda deja anotar y prestar el texto que la editorial incluye en romance; el Kindle lleva esas mismas 475 páginas en el móvil para leer sin peso y buscar pasajes.",
+      "texto": "Tapa blanda y Kindle son las dos opciones registradas para Nictálope en el catálogo. La edición impresa de Lucía Socas reúne 475 páginas en castellano, mientras que Kindle ofrece la misma obra en formato digital.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cada tarde a las ocho, de Víctor M. del Pozo comparte con Nictálope el terreno de las ficciones catalogadas junto a ella, aunque el título de Lucía Socas se apoya en una extensión de 475 páginas. Cicatrices, de Eva Mayro es otra referencia cercana dentro del catálogo con un planteamiento de intimidad similar.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "editorial",
-        "categorias",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412957297",
+        "isbn-9791387973131"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cdbe502652abd0b1",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

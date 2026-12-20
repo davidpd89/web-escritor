@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que quieren una antología de voces LGTBIQ+ en español y aceptan cambiar de autoría entre textos. Reúne a Gabriela Jáuregui, Julián Martínez Gómez, Giuseppe Caputo, Alejandro Simón Partal, Ángel Valenzuela y Flavia Company en 328 páginas. Quien busque una sola novela seguida o una única voz encontrará aquí una lectura por piezas.",
+      "texto": "Voces LGTBIQ+ en español reúne En un mundo raro: Antología de voces LGTBIQ+ en español, con textos de Gabriela Jáuregui y Flavia Company entre otros autores. Su forma de antología permite leer piezas breves de firmas distintas en vez de una sola novela.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible y facilita llevar sus 328 páginas para leer un texto cada vez. Al ser una antología, permite marcar piezas, saltar entre autorías y retomarla sin perder una trama única. Conviene no forzar el lomo si se consulta a menudo por autores concretos.",
+      "texto": "Editorial Dos Bigotes fechó el 2024-11-25 esta antología de 328 páginas en tapa blanda. En un mundo raro: Antología de voces LGTBIQ+ en español se lee en esa edición impresa en castellano, sin versión Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
-        "autores"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con La isla de la última verdad (Novela), de Flavia Company. En un mundo raro: Antología de voces LGTBIQ+ en español reúne a varias voces, frente a una novela de una sola firma.",
+      "texto": "Zorra, de Gabriela Jáuregui, concentra la lectura en una sola autora presente también en esta antología. Antología Mundial de poesía y narrativa: 2026, de Leo Zelada, amplía en cambio el marco a poesía y narrativa sin el foco LGTBIQ+ del título.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408318101"
+        "isbn-9791399081329",
+        "isbn-9791399134087"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70871a28963970c7",
+  "fuente_hash": "d46fbe6599a0c123",
   "origen": "meta-web"
 }

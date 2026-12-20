@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores habituales de misterio que buscan una obra de 372 páginas y prefieren dedicar varias sesiones a una misma lectura. Por su género y extensión, encaja menos con quienes buscan cuentos breves, comedia o narrativa romántica como interés principal.",
+      "texto": "Miguel Ángel González Santana construye La fábrica del miedo como novela de misterio de 372 páginas. La fábrica del título y el miedo que nombra marcan el escenario y el tono de amenaza de la historia.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 372 páginas en castellano y evita añadir la rigidez y el peso de una cubierta dura a un volumen de esta extensión. Permite alternar la lectura en casa con los desplazamientos y conservar el ejemplar físico para futuras relecturas.",
+      "texto": "Grupo Editorial Círculo Rojo SL edita la novela de Miguel Ángel González Santana en tapa blanda con 372 páginas. La edición en castellano, fechada el 2026-10-15, no está en Kindle ni en audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La hora de los monstruos (La Trama) comparte atmósfera de amenaza con La fábrica del miedo. Miguel Ángel Santamarina nombra monstruos y la colección La Trama, mientras Miguel Ángel González Santana sitúa el miedo en una fábrica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466685177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c3a73c92bd9d43bf",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

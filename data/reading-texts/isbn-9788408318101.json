@@ -4,25 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 144 páginas, La isla de la última verdad (Novela) encaja con quienes buscan intriga y aventura en un recorrido corto. No responde tanto a lectores que desean sagas extensas o desarrollos corales de largo aliento.",
+      "texto": "Flavia Company condensa La isla de la última verdad en 144 páginas de misterio y aventuras. Su brevedad lo hace adecuado para una novela de intriga leída de una sentada, con la isla como escenario anunciado en el título.",
       "evidencias": [
+        "autores",
         "titulo",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El formato de bolsillo en tapa blanda de Booket hace que sus 144 páginas quepan en cualquier abrigo o viaje rápido. Es una opción funcional para leer de una sentada o prestar sin comprometer una edición de colección.",
+      "texto": "Booket lo edita como libro de bolsillo de 144 páginas, además de Kindle y audiolibro. La isla de la última verdad no consta en tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3545c0f20084091c",
-  "origen": "gemini-web"
+  "fuente_hash": "d6888b699fb8ab84",
+  "origen": "meta-web"
 }

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788436241266",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia Ecología II: Comunidades y Ecosistemas (GRADO) y busca el manual de Uned dentro de Manuales y formación. No encaja con quien quiere divulgación general fuera del grado o una obra de otra disciplina.",
+      "texto": "Consuelo Escolástico León encabeza la autoría de Ecología II: Comunidades y Ecosistemas (GRADO), manual de Uned. Sus 299 páginas tratan comunidades y ecosistemas.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
-        "editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 299 páginas en edición de Uned, un volumen manejable para subrayar, llevar a tutorías y consultar en mesa de estudio. Al estar en tapa blanda, pesa menos que la dura y resulta más práctico para un manual de GRADO de uso diario.",
+      "texto": "Uned publica Ecología II: Comunidades y Ecosistemas (GRADO) en tapa blanda, con 299 páginas. No consta Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
         "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biogeografía del Caribe Insular: La distribución de la flora y la fauna por las Antillas, de Abel Hernández Muñoz, comparte flora, fauna y ecosistemas con Ecología II: Comunidades y Ecosistemas (GRADO). Abel Hernández Muñoz se centra en el Caribe Insular y las Antillas; Consuelo Escolástico León y sus coautoras, en comunidades y ecosistemas de grado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786630347937"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "caa629a98d5385db",
+  "fuente_hash": "04b77e5e176a956b",
   "origen": "meta-web"
 }

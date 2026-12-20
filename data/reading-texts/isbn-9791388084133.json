@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791388084133",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Análisis testimonial forense e inteligencia artificial explicable delimitan el trabajo de Kenneth Matías Echaiz Ríos. Sin interés por la justicia o por ese cruce técnico, el vocabulario del título ya marca distancia.",
+      "texto": "Kenneth Matías Echaiz Ríos examina la inteligencia artificial explicable aplicada al análisis testimonial forense. Fundamentos, limitaciones actuales y una propuesta de marco integrador para la justicia definen su alcance especializado.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kenneth Matías Echaiz Ríos concentra en 120 páginas los fundamentos, las limitaciones actuales y una propuesta de marco integrador para la justicia, con tapa blanda y Kindle entre los formatos disponibles. El papel facilita anotar al margen junto a cada apartado; Kindle ayuda a buscar términos del análisis testimonial forense y a llevar el texto en el móvil. Si la consulta va a repetirse, la búsqueda digital ahorra tiempo.",
+      "texto": "120 páginas en rústica o lectura en Kindle: J.m. Bosch Editor mantiene esas dos vías para el estudio de Kenneth Matías Echaiz Ríos. La referencia impresa lleva ISBN 9791388084133 y fecha 2026-02-05.",
       "evidencias": [
-        "autores",
         "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles",
-        "titulo"
+        "editorial",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gobernanza algorítmica de la justicia y el delito en el marco europeo de la IA: IA, mitos, realidad y desafíos (Monografía), de Miriam Esther Garcia Perez, comparte justicia e IA, pero abarca también el delito. Anónimos y lingüística forense: Manual esencial para la identificación de la autoría, de Mireia Hernández Esteban, se concentra en identificar autoría, no en valorar testimonios.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370610340",
+        "isbn-9791388084164"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03d8678cbc3360cc",
+  "fuente_hash": "128a1a3948dc5e14",
   "origen": "meta-web"
 }

@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror y fantasía que buscan una novela de 250 páginas de Jordi Miquel Salaet. Quien prefiera romance o narrativa realista sin elementos fantásticos encontrará otra cosa en Cuma bay (El ídolo oscuro).",
+      "texto": "Cuma bay (El ídolo oscuro), de Jordi Miquel Salaet, combina fantasía y terror en una obra cuyo título incorpora la figura de un ídolo oscuro. Esta combinación interesa a lectores adultos de ficción fantástica que buscan elementos relacionados con el horror, dentro del catálogo de Octubre Negro Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuma bay (El ídolo oscuro), de Jordi Miquel Salaet, consta en Tapa blanda en la edición en castellano de Octubre Negro Ediciones, publicada el 2026-03-23. Con 250 páginas, es un libro de mano para leer en casa o llevar fuera sin cargar un tomo grueso. Quien busque escucha o lectura en el móvil no encontrará esa vía en esta ficha: el formato a valorar es el papel.",
+      "texto": "Cuma bay (El ídolo oscuro) tiene una edición de 250 páginas en tapa blanda. Octubre Negro Ediciones publica este volumen de Jordi Miquel Salaet en castellano, con fecha de publicación de marzo de 2026.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El horror acecha, de Fran Moreno, comparte con Cuma bay (El ídolo oscuro) la referencia a elementos inquietantes propios del terror. Fran Moreno anuncia una amenaza mediante la expresión El horror acecha, mientras Jordi Miquel Salaet introduce un ídolo oscuro dentro de una obra clasificada como fantasía y terror.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399246902"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d48199d8b718aeaf",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

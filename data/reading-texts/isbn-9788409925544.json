@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca memorias en primera persona sobre la FEU entre 1952-1959 contadas por Juan Roberto Menchaca Montano. No encaja con quien quiere ficción o un manual breve, porque son 486 páginas de biografías y memorias e Historia.",
+      "texto": "Eludiendo la muerte...: Memorias de la FEU, 1952-1959 responde a quienes buscan memorias históricas centradas en el periodo 1952-1959. Juan Roberto Menchaca Montano articula el volumen en 486 páginas en castellano con vinculación a historia.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda y en Kindle. La tapa blanda sostiene mejor las 486 páginas para anotar y subrayar; el Kindle permite llevar el volumen completo y buscar nombres y fechas en el texto.",
+      "texto": "Tapa blanda y Kindle son las dos opciones disponibles para Eludiendo la muerte...: Memorias de la FEU, 1952-1959. La edición impresa de Juan Roberto Menchaca Montano alcanza las 486 páginas en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "formato_edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Francisco Lorda Yoldi: Vecino y concejal de Iruñea (1877-1939): 233 (Ensayo y Testimonio), de Aitor Pescador Medrano se acerca al testimonio biográfico, aunque anclado en otro marco cronológico y local. Historias familiares en el siglo XX, de Fernando Marín Soto reúne recuerdos domésticos amplios, lejos del recorte temporal 1952-1959 de Juan Roberto Menchaca Montano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491721550",
+        "isbn-9781637659540"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "be7ae3682fb037de",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

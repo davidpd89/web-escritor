@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de thriller psicológico sobre una abogada acusada de asesinato. No encaja con quien evite conflictos matrimoniales e infidelidades, porque el caso nace del vídeo de Richard con otra mujer.",
+      "texto": "Olivia Sinclair, abogada de divorcios, pasa a defenderse de una acusación de asesinato en el título que abre la Serie Olivia Sinclair. Quien sigue thrillers psicológicos con protagonista implicada en el crimen tiene aquí ese conflicto.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone un thriller psicológico en el que Olivia Sinclair pasa de descubrir una infidelidad a ser arrestada por un asesinato. Para limpiar su nombre necesita localizar al culpable real, aunque las pruebas disponibles la señalan a ella.",
+      "texto": "Un vídeo anónimo muestra a Richard, esposo de Olivia Sinclair, con otra mujer, y días después ella es arrestada. Debe encontrar al verdadero asesino de la amante mientras las pruebas apuntan hacia ella.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas resultan ligeras para leer en trayectos y prestar el ejemplar. En Kindle se lleva en el móvil y permite continuar la investigación de Olivia Sinclair sin cargar el libro.",
+      "texto": "288 páginas en tapa blanda o lectura en Kindle son las dos vías para seguir a Olivia Sinclair. Harper+ publica en castellano este primer libro de la Serie Olivia Sinclair, de Terry Lynn Thomas.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
+        "idioma",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Verity. La sombra de un engaño también se presenta como thriller psicológico, igual que La asistenta. Aquí el centro es Olivia Sinclair, abogada acusada del asesinato de la amante de Richard tras recibir un vídeo anónimo.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408333517",
+        "isbn-9788466390729"
       ]
     }
   ],

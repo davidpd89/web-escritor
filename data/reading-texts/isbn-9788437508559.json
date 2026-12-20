@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que quieren conocer a Ramiro Sanchiz en 216 páginas. La edición de FCE de España, en la colección Tierra Firme, apunta a lectura adulta en castellano. Quien busque ensayo, poesía o un libro infantil encontrará aquí otro tipo de propuesta.",
+      "texto": "Tierra Firme acoge Los acontecimientos (Tierra Firme), de Ramiro Sanchiz. El plural acontecimientos anticipa una ficción actual construida sobre hechos que se suceden, sin personaje nombrado en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda se lleva como libro físico ligero de 216 páginas. En Kindle se lee en el móvil o en lector electrónico sin cargar el volumen.",
+      "texto": "216 páginas suma la tapa blanda de FCE de España. Kindle figura además entre los formatos de Los acontecimientos (Tierra Firme).",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las últimas voluntades (Tierra Firme), de Luis Mateo Díez, comparte colección Tierra Firme con Los acontecimientos (Tierra Firme). Ramiro Sanchiz titula con acontecimientos; Luis Mateo Díez, con últimas voluntades.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788437508627"
       ]
     }
   ],

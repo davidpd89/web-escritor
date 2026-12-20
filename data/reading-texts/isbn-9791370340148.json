@@ -1,31 +1,34 @@
 {
   "id": "isbn-9791370340148",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la Fórmula 1 en formato de atlas ilustrado, con 256 páginas para consultar. Quien prefiera una historia narrada de principio a fin sin carácter de atlas buscará otra cosa.",
+      "texto": "Atlas Ilustrado y Fórmula 1 definen la propuesta de Yomikoko: un recorrido visual por ese campeonato dentro de tiempo libre, juvenil. Quien busca un atlas juvenil de automovilismo, y no una novela, encuentra aquí ese planteamiento con 256 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, Fórmula 1 (Atlas Ilustrado) aguanta mejor la consulta repetida de sus 256 páginas y se presenta como ejemplar para regalar o conservar. El papel permite hojear el atlas por apartados y comparar páginas abiertas. Es el único formato disponible, sin versión digital para llevarlo en el móvil.",
+      "texto": "256 páginas en tapa dura componen el Atlas Ilustrado de Fórmula 1 de Susaeta Ediciones, en castellano. Su publicación editorial es el 9 de septiembre de 2026 y no se ofrece en tapa blanda, Kindle ni audiolibro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Aston Martin (Atlas Ilustrado) comparte autoría de Yomikoko y presentación como atlas ilustrado. Se diferencia en el foco, aquí la Fórmula 1 frente a una marca concreta en aquel título.",
+      "texto": "Aston Martin (Atlas Ilustrado) comparte el formato de atlas y el interés por la competición automovilística. Aquí el foco es la Fórmula 1 en conjunto, mientras aquel se centra en Aston Martin desde 1913.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791370342715"
@@ -34,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "419acc6effae6f1a",
+  "fuente_hash": "a594413f5cc35f5b",
   "origen": "meta-web"
 }

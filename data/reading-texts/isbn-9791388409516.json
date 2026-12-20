@@ -1,30 +1,44 @@
 {
   "id": "isbn-9791388409516",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita derecho, en concreto derecho público y ciencia política, y busca un estudio de 294 páginas sobre límites a la libertad de expresión. No encaja con quien busca narrativa o manuales de otra rama. Su autor es Carles Grima Camps.",
+      "texto": "Carles Grima Camps analiza en El discurso antisemita como límite a la libertad de expresión: 5 (Colección Derecho Público y Ciencia Política) el encaje jurídico de este tema. Sus 294 páginas encajan con quienes estudian o trabajan el Derecho público y la ciencia política desde el marco de J.m. Bosch Editor.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en edición de J.m. Bosch Editor, con 294 páginas. Ese formato facilita subrayar y llevar a clase o despacho. Es el único que aparece para esta referencia.",
+      "texto": "J.m. Bosch Editor publica este título únicamente en tapa blanda, con 294 páginas en castellano. El registro de formatos disponibles no recoge edición en tapa dura, Kindle ni audiolibro para esta obra.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Crisis familiares y concurso de acreedores: Alimentos, compensaciones económicas y vivienda familiar en caso de insolvencia: 4 (Colección de Derecho mercantil), de José Antonio García González, este volumen centra el foco en el discurso antisemita y los límites a la libertad de expresión. Con Economía colaborativa: Construcción conceptual y encuadre normativo, de Facundo Martínez Mallada, comparte el tratamiento normativo de un fenómeno específico, aunque su objeto es el encuadre jurídico de la economía colaborativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388409097",
+        "isbn-9791388409363"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd052bb139d55360",
-  "origen": "meta-web"
+  "fuente_hash": "4e2cf7b4539ec70c",
+  "origen": "gemini-web"
 }

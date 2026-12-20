@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que buscan un volumen breve, de 88 páginas, de Aída Sánchez-Gadeo. Quien prefiera narrativa o un libro extenso encontrará aquí una extensión muy contenida.",
+      "texto": "Aída Sánchez-Gadeo firma Meandros, un poemario de 88 páginas publicado por Talón de Aquiles el 2025-04-14. Su extensión breve y el título de una sola palabra lo distinguen para quien busca poesía en castellano sin un volumen largo.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Meandros, de Aída Sánchez-Gadeo, solo consta en tapa blanda de Talón de Aquiles, en castellano. Con 88 páginas de poesía, es un volumen fino para llevar encima, abrir por poemas sueltos en ratos cortos y guardar sin ocupar apenas estantería. No consta Kindle, así que quien busque lectura en pantalla no tiene esa opción entre los formatos.",
+      "texto": "Talón de Aquiles lo sacó el 2025-04-14 en castellano, con ISBN 9791387807474. Meandros tiene 88 páginas y encuadernación en tapa blanda. No se registra una versión en Kindle ni en audiolibro de este poemario de Aída Sánchez-Gadeo.",
       "evidencias": [
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "isbn13",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo referente al alma, de Carla Laredo, anuncia el alma como asunto en un título de varias palabras. Meandros, de Aída Sánchez-Gadeo, condensa su presentación en una sola palabra y suma 88 páginas en Talón de Aquiles. La diferencia visible está en ese título breve frente a la referencia explícita al alma.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "categorias"
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388122132"
       ]
     }
   ],

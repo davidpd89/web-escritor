@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance contemporáneo interesados en historias que forman parte de una serie. Su orientación romántica lo aleja de quienes buscan narrativa centrada en aventuras, investigaciones criminales o conflictos históricos.",
+      "texto": "Game Changers 3 identifica el lugar de El precio a pagar (Game Changers 3): Tough guy (Lo más visto) dentro de la serie de Rachel Reid. Conviene situarlo después de los volúmenes anteriores si se sigue el orden numerado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 336 páginas y resulta manejable para alternar la lectura en casa con los desplazamientos. También permite incorporar el volumen a una colección física de la serie.",
+      "texto": "Montena publica este tercer volumen en tapa blanda, con 336 páginas. Los formatos disponibles se limitan a esa encuadernación en castellano.",
       "evidencias": [
-        "titulo",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cambiar el juego (Game Changers 1): Game Changer (Lo más visto) abre la numeración de Rachel Reid, mientras que El precio a pagar (Game Changers 3): Tough guy (Lo más visto) ocupa el tercer puesto. Ambos comparten serie y colección Lo más visto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387972554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5b936cf7d50f368d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan ideas de ocio alternativas a mirar el móvil, como plantea el título. No encaja con quien busque una novela, y sus 128 páginas permiten consultar propuestas sueltas.",
+      "texto": "Nora García propone 111 cosas que podrías hacer en lugar de mirar el móvil para público juvenil. Es no ficción juvenil de ocio y aficiones, organizada alrededor de alternativas al móvil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Molino se hojea en papel y se deja a mano en casa para elegir una propuesta sin abrir una pantalla. En Kindle, sus 128 páginas se consultan en móvil o lector cuando surge un rato libre fuera. Para un lector juvenil que quiere alejarse del móvil, el papel evita usar el mismo dispositivo.",
+      "texto": "128 páginas para 111 cosas que podrías hacer en lugar de mirar el móvil (111 cosas) (No ficción juvenil), de Nora García, dejan un reparto muy breve por propuesta. Molino lo publica en tapa blanda y en Kindle, en castellano, con ISBN 9788427235755 y fecha 2023-03-23. Está en juvenil y ocio y aficiones, y la marca No ficción juvenil lo separa de una novela. En papel es un volumen corto de 128 páginas; en Kindle se consultan las 111 cosas en pantalla.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "categorias",
+        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Este libro lo escribes tú (Libros de entretenimiento), de Carlos García Miranda, también pide participación del lector juvenil. Frente a ese título, Nora García centra la propuesta en dejar de mirar el móvil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408221265"
       ]
     }
   ],

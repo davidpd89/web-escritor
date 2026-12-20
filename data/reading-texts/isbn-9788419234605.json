@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en las biografías de figuras del ámbito artístico. Su enfoque en una trayectoria individual responde mejor a ese interés que a la búsqueda de un manual de técnicas artísticas o de una obra de ficción.",
+      "texto": "La vida de Arthur russell es el asunto de Viaje a través del sentimiento: Arthur russell, una vida (Bihotza), de King Richard. Se trata de una obra situada entre las biografías y el ámbito artístico, cuyo título identifica expresamente a la persona que constituye el centro del relato.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura resulta adecuada para conservar el volumen en una biblioteca personal o entregarlo como regalo. Sus 320 páginas cuentan con una cubierta rígida que ofrece mayor protección durante las sucesivas consultas.",
+      "texto": "Liburuak edita Viaje a través del sentimiento: Arthur russell, una vida (Bihotza) en tapa dura, con 320 páginas en castellano. El volumen de King Richard forma parte de Bihotza y corresponde a la edición publicada el 26 de octubre de 2026.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Running UP that hill: 50 miradas a Kate Bush: 24 (BIHOTZA), de Tom Doyle, comparte con Viaje a través del sentimiento: Arthur russell, una vida (Bihotza) el interés por una figura artística y la pertenencia a BIHOTZA. La diferencia está en el planteamiento anunciado: Tom Doyle presenta 50 miradas a Kate Bush, mientras que King Richard identifica su libro como una vida de Arthur russell.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419234551"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "21a1bd38f874f802",
-  "origen": "chatgpt-web"
+  "origen": "copilot-web"
 }

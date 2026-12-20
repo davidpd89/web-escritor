@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de romance que acepten una novela de 360 páginas de Clara Duarte. Quien busque fantasía adulta o una lectura muy breve quedará fuera de esta propuesta.",
+      "texto": "Cada seis meses, de Clara Duarte, se sitúa entre Fantasía, Romance y Narrativa juvenil según sus adscripciones. Elastic Books lo publicó el 2024-09-26 en un volumen de 360 páginas, dato útil para quien sigue a la autora y valora la extensión.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, así que Cada seis meses, de Clara Duarte, se elige en papel o no se elige en otro soporte dentro de esta ficha. Sus 360 páginas caben en mochila o bolso para leer fuera, aunque ya es una novela con cierto grosor. La cubierta flexible facilita prestarlo, doblarlo un poco al leer y guardarlo después sin el peso de una edición rígida.",
-      "evidencias": [
-        "formatos_disponibles",
         "titulo",
         "autores",
+        "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se compara con Manual de ghosting para principiantes (Ficción crossover), de Clara Duarte, porque ambos títulos comparten autora. Aunque se acabe el mundo, de Clara Duarte, incluye una cúpula sobre la Tierra y personas que persiguen a quienes quedan sanos.",
+      "modulo": "que_formato_elegir",
+      "texto": "Elastic Books recoge únicamente tapa blanda de 360 páginas en castellano, fechada el 2024-09-26. No se asocia Kindle ni audiolibro a esta edición de Clara Duarte.",
       "evidencias": [
-        "afines_catalogo",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aunque se acabe el mundo, de Clara Duarte, plantea una cúpula sobre la Tierra y un tercio de la humanidad que deja de ser humano. Cada seis meses comparte autora, pero su título marca una periodicidad de seis meses como señal distintiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427255692",
-        "isbn-9788427255968",
-        "isbn-9788427248229"
+        "isbn-9788427255968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc380e6ede352891",
+  "fuente_hash": "09091c1b9a7ab699",
   "origen": "meta-web"
 }

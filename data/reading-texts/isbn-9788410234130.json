@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que aceptan una novela de 368 páginas de Celso Castro. Quien busque poesía, un relato corto o una lectura infantil encontrará otro encaje.",
+      "texto": "Celso Castro firma El gran ensueño, incluido en narrativa contemporánea. Sus 368 páginas marcan una novela extensa frente a otros títulos más breves del mismo autor en el catálogo.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El gran ensueño, de Celso Castro, está disponible en tapa blanda en la edición de La Navaja Suiza Editores, con 368 páginas. Al ser un volumen ya grueso, la cubierta flexible reduce rigidez al abrirlo y hace más llevadero transportarlo que una tapa dura equivalente. Si se va a leer sobre todo en casa y se quiere máxima protección, esa ventaja pesa menos.",
+      "texto": "368 páginas en tapa blanda componen la edición de La Navaja Suiza Editores fechada el 2025-04-30. El gran ensueño, de Celso Castro, se publica en castellano dentro de narrativa contemporánea.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuaderno Bunik: 65 comparte autor, Celso Castro, con El gran ensueño, aunque su título lo presenta como cuaderno numerado frente al ensueño de esta novela de 368 páginas. El cobertizo, de Pablo Gutiérrez, cambia de autor y sustituye ese ensueño por un espacio concreto, el cobertizo, dentro del mismo terreno de narrativa contemporánea.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399177930",
+        "isbn-9788410234123"
       ]
     }
   ],

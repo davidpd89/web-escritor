@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para público infantil y juvenil interesado en relatos de fantasía de lectura ágil. Quienes deseen una obra de gran extensión o centrada en el realismo cotidiano encontrarán otra propuesta.",
+      "texto": "Olga M. Yuste adapta El cascanueces para Susaeta Ediciones en una versión infantil de fantasía de 72 páginas. Esa extensión permite una primera lectura completa del cuento sin enfrentarse a una edición larga. Se publicó en castellano el 19 de junio de 2026.",
       "evidencias": [
+        "autores",
         "titulo",
+        "editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se comercializa en tapa dura de Susaeta Ediciones, con 72 páginas. Ese metraje corto y la cubierta rígida facilitan una primera lectura autónoma o compartida, sin formato e-book ni audio.",
+      "texto": "Susaeta - El cascanueces, de Olga M. Yuste, se edita en tapa dura de 72 páginas por Susaeta Ediciones. Es una versión infantil de fantasía en castellano, con fecha del 19 de junio de 2026. Sus formatos se quedan en ese tomo impreso breve, sin Kindle ni tapa blanda.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "categorias",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susaeta - El Titanic (Nuevos clásicos juveniles), de Olga M. Yuste, comparte autora y sello Susaeta. Susaeta - El cascanueces se mueve en fantasía, mientras el otro título remite al Titanic.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370342562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "38d20d9cd0cf2b87",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

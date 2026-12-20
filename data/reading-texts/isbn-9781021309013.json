@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia los establecimientos ultramarinos de las naciones europeas y acepta entrar por el tomo señalado en el título. Son 636 páginas de Raynal (Guillaume-Thomas-Franço Abbé); quien busque una lectura corta o narrativa quedará fuera.",
+      "texto": "Volume 2 identifica Historia Política De Los Establecimientos Ultramarinos De Las Naciones Europeas, Volume 2... de Raynal (Guillaume-Thomas-Franço Abbé). Su tema son los establecimientos ultramarinos de las naciones europeas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta tapa blanda para un volumen de 636 páginas, por lo que conviene apoyarlo al leer. Ese formato facilita abrirlo para consulta, aunque su extensión lo hace poco práctico para transportar a diario.",
+      "texto": "Historia Política De Los Establecimientos Ultramarinos De Las Naciones Europeas, Volume 2... suma 636 páginas, más que un tomo breve de historia. Raynal (Guillaume-Thomas-Franço Abbé) firma esta salida en tapa blanda de Legare Street Press.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Historia Politica De Los Establecimientos Ultramarinos De Las Naciones Europeas, Volume 3... continúa el mismo asunto en el volumen siguiente. Politica Indiana, Volume 2... también es un segundo volumen, pero su título acota la política a Indiana.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021237989",
+        "isbn-9781021246721"
       ]
     }
   ],

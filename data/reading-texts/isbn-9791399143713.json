@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra de Paula Romina de 265 páginas. No es la opción para quien busca poesía o cómic, porque Otra cosa es permanecer se clasifica como narrativa contemporánea.",
+      "texto": "Paula Romina firma Otra cosa es permanecer, novela de narrativa contemporánea publicada por Paripébooks Editorial. El verbo permanecer del título marca el asunto que anuncia la obra.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Otra cosa es permanecer se ofrece en tapa blanda, en edición bunko de Paripébooks Editorial. Sus 265 páginas se leen en papel y se transportan como un volumen único, sin alternativa en Kindle o audiolibro entre los formatos disponibles.",
+      "texto": "265 páginas tiene Otra cosa es permanecer, de Paula Romina, publicado por Paripébooks Editorial el 6 de marzo de 2026. Es una edición en castellano de narrativa contemporánea. La única presentación disponible es en tapa blanda.",
+      "evidencias": [
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atentado (Narrativa (Circe)), de Amélie Nothomb, comparte el terreno de la narrativa con un título de una sola palabra. Otra cosa es permanecer, de Paula Romina, se anuncia en cambio desde una frase completa sobre permanecer.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788477653288"
       ]
     }
   ],

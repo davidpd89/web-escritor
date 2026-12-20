@@ -1,41 +1,49 @@
 {
   "id": "isbn-9791370650322",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en el derecho de familia y sucesiones, especialmente desde una perspectiva jurídica española y comparada. Su carácter monográfico y sus 444 páginas lo alejan de una lectura narrativa o de una introducción general a las relaciones familiares.",
+      "texto": "Juristas y especialistas en derecho de familia y sucesiones encuentran en este monográfico de 444 páginas una perspectiva española y comparada. Reúne aportaciones de autores como Diana Isabel Da Silva Leiras, Carlos De Lara Vences y Romina Santillán Santa Cruz.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Colex se presenta en tapa blanda y reúne 444 páginas en castellano. El formato físico permite consultar el volumen por apartados y volver a los pasajes de interés durante el estudio de cuestiones jurídicas.",
+      "texto": "Colex comercializa Nuevas líneas jurisprudenciales en materia de familia y sucesiones: perspectiva española y comparada (monografico) como Tapa blanda · Colex, con ISBN 9791370650322 y publicación fechada el 2026-10-01. Concentra 444 páginas en castellano adscritas a Manuales y formación y Derecho. No se contabilizan variantes en tapa dura ni soporte electrónico dentro del catálogo.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "formatos_disponibles",
+        "edicion",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Interpretación e IA en la formación jurídica (Monografías) comparte con esta obra el ámbito jurídico y la autoría de Romina Santillán Santa Cruz. La diferencia está en el objeto de estudio: aquella se centra en la interpretación y la inteligencia artificial en la formación jurídica, mientras que esta aborda la jurisprudencia sobre familia y sucesiones.",
+      "texto": "Con Familia y sucesiones en la jurisprudencia: tendencias actuales (Monografía), de Romina Santillán Santa Cruz, comparte el análisis jurisprudencial en familia y sucesiones, aunque aquí se amplía a un colectivo de 24 autores. Frente a Análisis de algunas cuestiones relevantes desde el derecho público y privado a raíz de la aprobación de la Ley 12/2023, de 24 de mayo, por el derecho a la vivienda (Monografías), centra el estudio en la esfera familiar y sucesoria.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410859968"
+        "isbn-9791370610425",
+        "isbn-9788411947923"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19b29a5eb7e310d5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "db241fe3a5fc5ffe",
+  "origen": "gemini-web"
 }

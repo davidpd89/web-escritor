@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Relatos de una Utrera invisible, de Ildefonso Ramírez García, encaja con quien disfruta de relatos ligados a una localidad y a sus historias menos visibles. No encaja con quien busca novela larga o reportaje extenso, porque son 198 páginas de relatos en tapa blanda publicados por Exlibric.",
+      "texto": "Utrera da nombre a estos relatos de Ildefonso Ramírez García, presentados como una Utrera invisible. Con 198 páginas, el libro se lee por piezas breves ligadas a ese lugar.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 198 páginas se llevan en bolso y permiten leer un relato suelto entre trayectos. No hay otros formatos, así que la lectura es en papel y sin alternativa digital en esta ficha.",
+      "texto": "Exlibric edita Relatos de una Utrera invisible en tapa blanda de 198 páginas. Es el único formato indicado para esta edición en castellano.",
       "evidencias": [
+        "editorial",
         "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Palabras en Sinfonía: Casi Poesía y Relatos, de Bernardo Pérez de Buerres Ramírez, combina poesía y relatos en su título. Relatos de una Utrera invisible, de Ildefonso Ramírez García, se ancla en cambio en Utrera como espacio común.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798397217422"
       ]
     }
   ],

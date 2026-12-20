@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788497157087",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren seguir las catequesis de Papa Francisco y Papa León XIV reunidas en Es tiempo de esperanza: Catequesis para el Jubileo 2025 (Raíces de la fe). No encaja con quien busca ficción, porque la obra está en religión y espiritualidad y trata del Jubileo 2025.",
+      "texto": "Las catequesis para el Jubileo 2025 reunidas en Es tiempo de esperanza llevan las firmas de Papa Francisco y Papa León XIV. La colección Raíces de la fe sitúa la lectura en religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,30 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 178 páginas, es un volumen manejable para subrayar y llevar a reuniones de catequesis. En Kindle, de Editorial Ciudad Nueva, permite llevar el texto completo en el móvil y buscar pasajes.",
+      "texto": "178 páginas tiene el impreso en tapa blanda de Es tiempo de esperanza, publicado por Editorial Ciudad Nueva junto a una versión en Kindle. Las catequesis para el Jubileo 2025 de Papa Francisco y Papa León XIV pueden leerse así en papel o en digital.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "titulo"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Jesucristo, nuestra esperanza: Catequesis del papa León XIV y del papa Francisco: 41 (LIBROS VARIOS), del mismo Papa León XIV, comparte autores y enfoque de catequesis, pero este título se centra en el Jubileo 2025. Frente a A de amor, B de bondad: La palabra del Papa para niñas y niños (Libros de conocimiento), de Papa Francisco, cambia el destinatario, ya que aquel es para niñas y niños y este es para lector adulto de religión y espiritualidad.",
+      "texto": "Jesucristo, nuestra esperanza: Catequesis del papa León XIV y del papa Francisco: 41 (LIBROS VARIOS) comparte catequesis y esperanza con Es tiempo de esperanza. C'est la confiance: 100 (DOCUMENTOS), de Papa Francisco, se presenta dentro de DOCUMENTOS, frente a Raíces de la fe.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788408204299",
-        "isbn-9788491657484"
+        "isbn-9788491657484",
+        "isbn-9788422023128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f270aa18f0c13db9",
+  "fuente_hash": "990745b345ed7ba4",
   "origen": "meta-web"
 }

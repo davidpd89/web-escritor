@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791370476281",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Derecho Penitenciario Iberoamericano: Pasado, presente y futuro encaja con lectores adultos interesados en el derecho penitenciario iberoamericano, en su pasado, su presente y su futuro. Sus 986 páginas piden una lectura de estudio, por lo que no encaja con quien busque una lectura breve o de divulgación ligera.",
+      "texto": "Diana G. Milla Vásquez, Enrique Sanz Delgado y Edgar David Auccatingo Gonzales abordan el recorrido histórico y actual del derecho penitenciario en el ámbito iberoamericano. Con 986 páginas editadas por Editorial Dykinson, encaja con juristas, docentes y estudiantes avanzados de Derecho. Su estructura de manual y formación prioriza el tratamiento sistemático frente a la crónica breve.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, un formato manejable para consultar sus 986 páginas en el despacho, en clase o en casa. Esa extensión lo hace más cómodo como libro de consulta que como lectura de bolsillo.",
+      "texto": "Editorial Dykinson, S.l. distribuye esta obra de 986 páginas exclusivamente en tapa blanda y en castellano. No figuran ediciones digitales ni en audiolibro asociadas al ISBN 9791370476281. Es una opción pensada para consulta extensa en un único tomo impreso en rústica.",
       "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Actuación conjunta en la agresión sexual: Análisis dogmático y comparado del artículo 180.1.1ª del Código Penal se centra en un precepto penal concreto, mientras Derecho Penitenciario Iberoamericano: Pasado, presente y futuro abarca la evolución penitenciaria iberoamericana. A diferencia de Comentarios a las sentencias de unificación de doctrina. Civil y Mercantil. Volumen 17. 2025, aquí el eje recae en la ejecución penal y no en la unificación civil y mercantil.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370475949",
+        "isbn-9791370475666"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "292c5378fe27ea56",
-  "origen": "meta-web"
+  "fuente_hash": "387e86222f405a96",
+  "origen": "gemini-web"
 }

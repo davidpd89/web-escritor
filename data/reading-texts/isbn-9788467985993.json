@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica interesados en Religión y espiritualidad que buscan la versión de Pablo Auladell de El paraiso perdido. No encaja con quien espera un álbum breve infantil, porque son 316 páginas en tapa dura.",
+      "texto": "El paraiso perdido, de Pablo Auladell, está planteado como una lectura de cómic y novela gráfica con cruce en religión y espiritualidad, editada en castellano el 2026-10-23. Su propuesta visual y temática atrae a quien busca relecturas gráficas de motivos espirituales en lugar de un tratado doctrinal.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 316 páginas que piden lectura reposada y aguantan bien en estantería para relectura. Norma Editorial lo edita en tapa dura en castellano.",
+      "texto": "Norma Editorial reúne 316 páginas en Tapa dura para El paraiso perdido, único soporte recogido. El volumen extenso y la encuadernación rígida definen una edición de sobremesa sin alternativa en rústica ni digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "edicion",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Apocalipsis según San Juan 1 (Novela gráfica), de Fidel Martínez, Enrique Flores, Victoria Martos, Borja González, Antonia Santolaya, Fermín Solís, Mr. Ed, Lluïsot, Javier Vázquez, LPO, Darío Adanti, comparte el vínculo con lo bíblico-religioso en viñetas, pero El paraiso perdido responde a una sola autoría de Pablo Auladell. Con El gran libro de magia de la luna y la serpiente (Biblioteca Alan Moore), de Alan Moore, coincide en el peso simbólico y esotérico, aunque se separa por su tradición y extensión de biblioteca.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788499475714",
+        "isbn-9791387920739"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "212f429d50a170f6",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

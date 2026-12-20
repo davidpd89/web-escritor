@@ -4,21 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en novelas románticas dentro de la narrativa contemporánea y en la producción literaria de Megan Maxwell. Sus 456 páginas se ajustan menos a quienes buscan una lectura breve o prefieren historias en las que las relaciones sentimentales ocupen un lugar secundario.",
+      "texto": "Hola, ¿te acuerdas de mí?. Edición especial. (Biblioteca Megan Maxwell) plantea desde el título una pregunta de reencuentro en la memoria. Megan Maxwell lo firma como novela romántica contemporánea de 456 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial pertenece a la colección Biblioteca Megan Maxwell y se presenta en tapa dura. Editorial Espasa publicó el volumen en castellano el 15 de abril de 2026, con una extensión de 456 páginas y una encuadernación rígida que distingue su presentación física.",
+      "texto": "Editorial Espasa lo integra en Biblioteca Megan Maxwell como Edición especial en tapa dura. La fecha editorial es 2026-04-15, con 456 páginas en castellano.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "formato_edicion",
+        "titulo",
+        "edicion",
         "fecha_publicacion",
         "numero_paginas",
         "idioma"
@@ -26,30 +26,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una cubierta resistente para conservar las 456 páginas de esta edición especial. Su presentación física responde a usos como el regalo o la formación de una colección de Biblioteca Megan Maxwell, frente a la prioridad de transportar el libro con el menor peso posible.",
+      "texto": "Cuatro vías constan para Hola, ¿te acuerdas de mí?. Edición especial. (Biblioteca Megan Maxwell): tapa dura, tapa blanda, Kindle y audiolibro. La edición en tapa dura de Editorial Espasa suma 456 páginas.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "edicion",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nuestro largo adiós (Biblioteca Megan Maxwell) comparte autora y colección con esta novela romántica. Ambas obras forman parte de Biblioteca Megan Maxwell, aunque el presente volumen se distingue por su presentación como edición especial en tapa dura.",
+      "texto": "Las ranas también se enamoran. Edición especial. (Biblioteca Megan Maxwell) comparte autora, colección y edición especial. Aquí el gancho del título es acordarse de alguien, no las ranas que se enamoran.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "formato_edicion",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408323297"
+        "isbn-9788467081657"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7192beaab005fd4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "42ef9f3a3fe61c77",
+  "origen": "meta-web"
 }

@@ -4,31 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía interesados en la magia elemental, las profecías y los conflictos de lealtad. Su mundo ficticio y el peso de los enfrentamientos mágicos lo alejan de las aventuras ambientadas en escenarios realistas.",
+      "texto": "Seguidores de la fantasía con persecuciones y magia prohibida hallan en Juramento de fuego y ceniza un volumen de 430 páginas ambientado en Atlantes. Marta Montoya articula el relato en torno a Aidan, entrenado en el círculo de fuego.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una lectura de fantasía épica que combina persecución, magia prohibida y secretos históricos. El conflicto enfrenta las obligaciones heredadas del protagonista con el descubrimiento de verdades que cuestionan el orden de su mundo.",
+      "texto": "Cazar a una ladrona enmascarada que roba un artefacto ligado a la magia negra desencadena el conflicto central de esta novela. El recorrido de Aidan destapa secretos antiguos sobre reinas y monstruos en los Círculos.",
       "evidencias": [
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 430 páginas en un volumen de cubiertas flexibles. Por su extensión, es un ejemplar que permite repartir la lectura en sesiones prolongadas sin añadir la rigidez de una encuadernación en tapa dura.",
+      "texto": "Tapa blanda es el formato registrado por Arkania Ediciones para Juramento de fuego y ceniza. El ejemplar alcanza las 430 páginas en castellano con fecha editorial del 30 de octubre de 2026.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Marcada por los dioses comparte el peso de las fuerzas sobrenaturales sobre el destino individual, aunque aquí la trama se organiza como caza de un artefacto en Atlantes. A diferencia de El ejército negro 7: Arturo, centrado en el desenlace de una saga, este título presenta el conflicto de Aidan y el robo inicial.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399072884",
+        "isbn-9791387905767"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0b56f515bc9316bc",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

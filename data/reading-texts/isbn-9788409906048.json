@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la relación entre la psicología y la ciencia ficción, especialmente si les atraen las cuestiones relacionadas con la salud mental. Su orientación temática se aleja de las preferencias de quienes buscan exclusivamente aventuras o historias románticas.",
+      "texto": "Una esquizofrenia da título a Crónica de una esquizofrenia, de Isaac Soler Villanueva, clasificada en misterio y ciencia ficción. Es una novela breve centrada en esa condición nombrada en portada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 141 páginas en un volumen de extensión reducida que permite alternar la lectura en casa con los desplazamientos. Kindle facilita la lectura desde el móvil o un dispositivo electrónico, con la posibilidad de ajustar el tamaño de la letra.",
+      "texto": "Isaac Soler publica Crónica de una esquizofrenia en tapa blanda con 141 páginas, y también consta en Kindle. La edición impresa, en castellano y con fecha editorial 2026-11-01, es un volumen corto de Isaac Soler Villanueva. No consta tapa dura ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Disolución (Ciencia Ficción), de Nicholas Binge, se anuncia directamente como ciencia ficción. Crónica de una esquizofrenia combina esa clasificación con misterio y pone la esquizofrenia en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445021941"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a314c8c3c6e62ae2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

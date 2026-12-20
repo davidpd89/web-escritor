@@ -4,29 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic de fantasía que siguen la serie Elric y quieren continuar con esta entrega. No encaja con quien busque una novela sin imágenes o una primera aproximación aislada, porque el libro de Julien Blondel, Jean-Luc Cano y Valentin Secher se presenta como cómic y novela gráfica.",
+      "texto": "El título lo identifica como el n.º 06 de Elric: La hechicera durmiente, firmado por Julien Blondel, Jean-Luc Cano y Valentin Secher. Es cómic y novela gráfica de fantasía, en castellano y con 56 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa dura, un formato que protege bien las 56 páginas y las ilustraciones. Funciona para la lectura en casa, para releerlo y para colocarlo junto a otros volúmenes de la serie.",
+      "texto": "Yermo Ediciones publica Elric 06. La hechicera durmiente en tapa dura. Son 56 páginas y no consta otro formato.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Dark souls redemption 02: 2, de Julien Blondel, SHONEN, comparte autoría de Julien Blondel y la fantasía en cómic, pero cambia de mundo: aquí la protagonista es la hechicera durmiente dentro de Elric. Quien siga a Blondel encontrará otro universo, no la continuación de esa otra serie.",
+      "texto": "Dark souls redemption 02: 2, de Julien Blondel y SHONEN, comparte a Julien Blondel con Elric 06. La hechicera durmiente. Este último suma también a Jean-Luc Cano y Valentin Secher.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788467976496"
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06c8cb8e58a23301",
+  "fuente_hash": "5c958f4a6524e5ee",
   "origen": "meta-web"
 }

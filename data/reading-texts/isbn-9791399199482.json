@@ -1,27 +1,45 @@
 {
   "id": "isbn-9791399199482",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en las imágenes, la memoria y la representación artística del paso del tiempo. El periodo 1985-2025 delimita su marco temporal, frente a las obras destinadas al aprendizaje de técnicas artísticas.",
+      "texto": "Pedro Antonio Diez Rodrigo reúne en Retratos del tiempo: Imágenes en la memoria (1985-2025) un recorrido visual de cuatro décadas ligado a la memoria fotográfica o documental. Sus 376 páginas apuntan a quien busca un seguimiento prolongado de imágenes más que una consulta puntual.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 376 páginas y está escrita en castellano. Su extensión permite dedicarle varias sesiones de lectura y conservar el volumen físico para consultas posteriores.",
+      "texto": "Rico Adrados, S.l. dispone este título exclusivamente en Tapa blanda, sin alternativa digital ni audiolibro en el catálogo. Reúne 376 páginas en castellano bajo el ISBN 9791399199482 y el sello Tapa blanda · Rico Adrados, S.l.. Su fecha de publicación registrada es 2026-12-18.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con Algunos detalles del románico. Mirar viendo II, de Antonio García Omedes: Algunos detalles del románico., Retratos del tiempo: Imágenes en la memoria (1985-2025) desplaza el foco desde el detalle arquitectónico medieval hacia una cronología de 1985-2025. Respecto a 124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958, de Juan Antonio Prieto: 124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958, de Juan Antonio Prieto., conserva el rescate de archivo en un marco temporal amplio, pero lo centra en la imagen en lugar del repertorio escénico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399183030",
+        "isbn-9788483216514"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64d5ef0f5e2beec8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5e1c996cde1fd4b9",
+  "origen": "gemini-web"
 }

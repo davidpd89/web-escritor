@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en el humor y las publicaciones vinculadas a la narrativa gráfica. Sus 400 páginas permiten abordar una lectura de mayor extensión, frente a las preferencias de quienes buscan cuentos muy breves o historias de tono solemne.",
+      "texto": "Lottie Brooks protagoniza Qué desastre, Lottie Brooks (COLECCIÓN INFANTIL), de Katie Kirby, dentro de la COLECCIÓN INFANTIL. El humor y sus 400 páginas marcan una lectura infantil extensa centrada en sus desastres.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura protege las 400 páginas con una cubierta rígida, útil para conservar el ejemplar y releerlo. Por su extensión y encuadernación, resulta menos ligera de transportar que un volumen infantil breve en tapa blanda.",
+      "texto": "400 páginas con cubierta dura forman la edición de Duomo Ediciones fechada el 2026-05-04. Su ISBN es 9791387574796 y su idioma, el castellano. No figura una alternativa en tapa blanda ni en Kindle.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición), de Anouk Ricard, comparte el desastre como motor humorístico con Qué desastre, Lottie Brooks (COLECCIÓN INFANTIL). Aquel título anuncia una pandilla y un tomo 3; este se centra en Lottie Brooks.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388154355"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ed9d2d10e6d31ae3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

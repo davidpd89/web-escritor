@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de historia y política interesados en familiares de genocidas y en memoria, verdad y justicia, como anuncia el título. Sus 248 páginas no encajan con quien busca ficción o una biografía al uso.",
+      "texto": "Memoria y testimonio político sobre familiares de genocidas articulan Desobedientes: Familiares de genocidas por la Memoria, la Verdad y la Justi (HISTORIA URGENTE), firmado por Verónica Estay Stange. La obra reúne 248 páginas editadas por Marea en 2026-10-26. Quien siga la historia reciente y el debate sobre memoria y justicia encontrará un registro documental directo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Desobedientes: Familiares de genocidas por la Memoria, la Verdad y la Justi (HISTORIA URGENTE) se ofrece en tapa blanda y en Kindle, con 248 páginas. En papel se puede subrayar y volver a testimonios y argumentos sobre memoria y justicia con el ejemplar a mano; en Kindle se lleva en el móvil o en el lector y se alterna con otros textos de historia sin cargar varios volúmenes. Para estudiarlo o citarlo, el papel facilita localizar pasajes.",
+      "texto": "Marea publica Desobedientes: Familiares de genocidas por la Memoria, la Verdad y la Justi (HISTORIA URGENTE) en Tapa blanda y Kindle. La edición impresa en castellano reúne 248 páginas con fecha 2026-10-26. Kindle ofrece la alternativa digital de la misma obra sin modificar el recuento de páginas impreso.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Orgullo: Una biografía política de Carlos Jáuregui (HISTORIA URGENTE), de Mabel Bellucci, este volumen desplaza el foco desde el activismo individual hacia el vínculo familiar con perpetradores. Con Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, comparte el cruce entre trayectoria pública y memoria, aunque aquí el eje recae en descendientes de genocidas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789878231242",
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "68d41679b4040d98",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

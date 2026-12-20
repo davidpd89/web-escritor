@@ -4,29 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Damián de J O'Pater encaja con quien busca fantasía larga con fondo de aventuras e historia. Consta de 596 páginas en castellano y aparece con marca de fantasía y novela histórica. Quien busque relato infantil breve o ensayo encontrará otro tipo de lectura.",
+      "texto": "Quienes buscan una obra de fantasía e historia con extensión de 596 páginas encuentran en Damián una propuesta firmada por J O'Pater. Su publicación en castellano bajo el sello J. O reúne ambas vertientes en un volumen fechado el 2026-11-23.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias",
         "idioma",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y Kindle. Con 596 páginas, la tapa blanda aguanta la lectura larga en casa y el Kindle permite llevarlo entero en el móvil y ajustar letra. Damián en Kindle aligera el peso, en tapa blanda deja margen para notas.",
+      "texto": "El catálogo recoge Damián en tapa blanda, con 596 páginas y edición de J. O, y también en Kindle. La edición en castellano fija su fecha de publicación el 2026-11-23.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El soldado de la niebla: 1 (Los registros de Latro), de Gene Wolfe, Damián comparte el cruce entre fantasía y pasado en un volumen de 596 páginas bajo J. O. Con Hijos de dioses y guerreros (OZ EDITORIAL), de Shauna Lawless, coincide en el marco histórico-fantástico de la obra.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399187335",
+        "isbn-9788418431371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b0af743c1ba0f189",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

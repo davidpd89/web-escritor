@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee novela gráfica en tomos largos y sigue una serie por entregas. El título lo identifica como el n.º 02/02, así que quien busque un tomo único o empiece aquí sin el anterior quedará a medias.",
+      "texto": "Kim Dong-Hwa firma La bicicleta roja nº 02/02: 2 (Novela gráfica), cuyo título lo identifica como el n.º 02/02. Planeta Cómic publica este volumen de 360 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, con 360 páginas. Es un volumen grueso para leer en casa o llevar en mochila, sin opción de lectura en el móvil entre los formatos disponibles.",
+      "texto": "Planeta Cómic lo edita en tapa blanda con 360 páginas. Es el único formato recogido para La bicicleta roja nº 02/02: 2 (Novela gráfica).",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fangirl nº 04/04: 4 (Cómic infantil juvenil) también cierra una numeración en su título, frente al nº 02/02 de La bicicleta roja nº 02/02: 2 (Novela gráfica). Gorazde (Novela gráfica), de Joe Sacco, pone un lugar en el título en lugar de la bicicleta roja.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411619592",
+        "isbn-9788410492783"
       ]
     }
   ],

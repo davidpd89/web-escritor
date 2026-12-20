@@ -1,42 +1,46 @@
 {
   "id": "isbn-9788417434465",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zak Ové. Virulent Strain/Cepa virulenta encaja con lectores interesados en publicaciones de arte moderno y en obras de autoría compartida. Su orientación artística lo distancia de las preferencias de quienes buscan una novela o una lectura de entretenimiento narrativo.",
+      "texto": "Orlando Britto Jinorio, Paul Goodwin y Dr. Gus Casely-Hayford firman Zak Ové. Virulent Strain/Cepa virulenta para quienes siguen el arte contemporáneo y sus exposiciones. Con 224 páginas en castellano, se dirige a público familiarizado con textos críticos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 224 páginas y ofrece una cubierta rígida que protege el volumen durante su conservación y consulta. Esta encuadernación tiene sentido para quienes desean incorporarlo a una biblioteca de arte o entregarlo como regalo.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Art al Quadrat. Memorias colectivas/Represiones cotidianas comparte con Zak Ové. Virulent Strain/Cepa virulenta la participación de Orlando Britto Jinorio. Ambos títulos presentan referencias artísticas diferentes y cuentan con equipos de autores distintos, lo que permite ampliar la lectura dentro del mismo ámbito.",
+      "modulo": "que_formato_elegir",
+      "texto": "Centro Atlántico de Arte Moderno - Caam distribuye Zak Ové. Virulent Strain/Cepa virulenta en tapa dura con 224 páginas. No figuran alternativas digitales ni de bolsillo junto al ISBN 9788417434465.",
       "evidencias": [
+        "editorial",
         "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Art al Quadrat. Memorias colectivas/Represiones cotidianas, de Orlando Britto Jinorio, José Luis Pérez Pont, Irene Ballester, Juan-Ramón Barbancho Rodríguez, Art al Quadrat comparte autoría principal con Zak Ové. Virulent Strain/Cepa virulenta, pero amplía el marco a memorias colectivas. Arte Sonoro: Ser y sonido en el proceso creativo, de Jorge Gómez Aponte desplaza el foco hacia el sonido frente a la propuesta de Centro Atlántico de Arte Moderno - Caam.",
+      "evidencias": [
         "autores",
-        "categorias",
+        "titulo",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417434502"
+        "isbn-9788417434502",
+        "isbn-9781304798510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea0a9eebcc49b097",
-  "origen": "chatgpt-web"
+  "fuente_hash": "30571054cc5348da",
+  "origen": "gemini-web"
 }

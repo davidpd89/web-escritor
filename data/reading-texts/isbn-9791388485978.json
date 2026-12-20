@@ -1,31 +1,34 @@
 {
   "id": "isbn-9791388485978",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la traducción y en el análisis de la autoría en español. Su tema especializado y su extensión breve lo alejan de quien busque una novela o una lectura general de divulgación.",
+      "texto": "Translationese y autoría son los dos problemas que plantea Marta Carpintero Blanco en torno al tercer código en la Lengua española. Es un texto breve de formación, no una propuesta para alumnos de secundaria.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda recoge las 56 páginas en un volumen ligero y fácil de consultar. Esa brevedad lo hace manejable para llevarlo a clase o a la biblioteca y para releer pasajes concretos sin cargar con un tomo pesado.",
+      "texto": "56 páginas en tapa blanda publica Palmito Books para este estudio de Marta Carpintero Blanco, fechado el 2026-10-22. No consta Kindle ni audiolibro entre los formatos disponibles de El tercer código en la Lengua española.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Traducción Audiovisual y TikTok en la clase de inglés como lengua extranjera: una propuesta didáctica para alumnos de Educación Secundaria comparte autora y campo de trabajo con El tercer código en la Lengua española: identificación de translationese y autoría en las tinieblas y el alba. La primera se orienta a la práctica docente en el aula, mientras la segunda se centra en identificar rasgos de traducción y autoría.",
+      "texto": "Traducción Audiovisual y TikTok en la clase de inglés como lengua extranjera: una propuesta didáctica para alumnos de Educación Secundaria comparte autora y campo de traducción. La diferencia está en el aula de inglés frente a la identificación de translationese y autoría.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388485985"
@@ -34,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75eac1df689d77d6",
+  "fuente_hash": "aadc9001f0307567",
   "origen": "meta-web"
 }

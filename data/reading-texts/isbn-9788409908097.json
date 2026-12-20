@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que siguen la Fantasía extensa y quieren una historia de Mercedes Pérez Baena y Malena Lobo Selma con 424 páginas. No encaja con quien evita tramas largas en un solo volumen de fantasía.",
+      "texto": "El Aspecto de la Diosa encaja con lectores atraídos por la ficción de fantasía con autoría compartida. Mercedes Pérez Baena y Malena Lobo Selma firman este volumen de 424 páginas publicado por La Fábula Ediciones el 2026-10-28. El catálogo lo sitúa dentro de Fantasía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Aspecto de la Diosa aparece en Tapa blanda y Kindle. La tapa blanda sostiene mejor sus 424 páginas en estantería y lectura pausada; en Kindle se transporta entero en el móvil y permite ajustar letra.",
+      "texto": "Entre Tapa blanda y Kindle se reparte la oferta de El Aspecto de la Diosa en La Fábula Ediciones. La edición impresa en castellano alcanza las 424 páginas y salió el 2026-10-28. El formato Kindle ofrece la alternativa electrónica de la misma obra.",
       "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Un dios en la tierra, de Santiago Pérez Viso: Un dios en la tierra, de Santiago Pérez Viso, este título mantiene el motivo de lo divino desde una firma doble. Con Aguas de salvación, de Ana Nayra Gorrín Navarro: Aguas de salvación, de Ana Nayra Gorrín Navarro comparte el peso de lo fantástico, aunque con una extensión de 424 páginas en el caso de Mercedes Pérez Baena y Malena Lobo Selma.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388290558",
+        "isbn-9791388226397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0273c0967c59b795",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

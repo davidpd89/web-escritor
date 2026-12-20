@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra breve, de 88 páginas, cuyo título plantea un interrogante sobre la existencia de un personaje. Por su extensión, responde menos a quienes prefieren dedicar varias semanas a la lectura de una misma obra.",
+      "texto": "Braulio Calle enfrenta a David con un hombre que no existe en una narración de solo 88 páginas. Quien busca narrativa contemporánea breve, sostenida por esa paradoja del título, tiene aquí una lectura corta.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 88 páginas en tapa blanda permiten llevar el libro en una bolsa pequeña y leerlo durante trayectos o sesiones breves. El formato impreso también facilita señalar pasajes concretos y volver a ellos durante una segunda lectura.",
+      "texto": "David y el hombre que no existe, de Braulio Calle, se publica en tapa blanda de Editorial Letra Minúscula con 88 páginas. La edición en castellano lleva fecha del 26 de noviembre de 2026 y es el único formato disponible.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Descenso, de Yilder Alexander Mosquera Mosquera, resume su propuesta en una sola palabra de caída o bajada. David y el hombre que no existe, en cambio, presenta a dos figuras y niega la existencia de una de ellas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410907409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9eeae169d5165145",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

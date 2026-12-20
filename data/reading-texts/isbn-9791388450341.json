@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue One Punch Man 36 de ONE y busca cómic y novela gráfica de Aventuras y Humor; el título lo identifica como el n.º 36. No encaja con quien busque una historia autoconclusiva o lecturas fuera del cómic de Editorial Ivrea.",
+      "texto": "Quien sigue la serie de ONE encuentra en One Punch Man 36 una entrega numerada de cómic y novela gráfica con humor y acción. El título lo identifica como el n.º 36 dentro de la continuidad publicada en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 200 páginas en la edición de Editorial Ivrea. Ese formato de One Punch Man 36 pesa poco, se guarda fácil y sirve para lectura y colección.",
+      "texto": "Tapa blanda de Editorial Ivrea es la presentación disponible para One Punch Man 36, fechada el 2026-09-22. Cuenta con 200 páginas e ISBN 9791388450341 en castellano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
         "editorial",
-        "formato_edicion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con One Punch Man 37, de ONE, mantiene el mismo universo y la secuencia directa de capítulos, mientras que Lupin III: Las mejores historias, de Monkey Punch, desplaza el foco hacia robos y antología clásica. Respecto a Sakamoto days 14, de Yuto Suzuki, conserva el cruce entre comedia y combate, aunque cambia de elenco y editorial.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388487361",
+        "isbn-9791388484223",
+        "isbn-9788410388253"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "486934fc7c2aba29",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

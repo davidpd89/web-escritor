@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marie Vareille firma un misterio de 328 páginas para lectores adultos. Quien busque romance declarado, poesía o literatura infantil no encontrará ese centro en La última cerilla.",
+      "texto": "La última cerilla, de Marie Vareille, se presenta como narrativa contemporánea de Editorial Planeta. Con 328 páginas, es una novela adulta de extensión media cuyo título concentra la atención en esa última cerilla.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kindle conviene para avanzar en las 328 páginas desde el móvil; la tapa blanda de Editorial Planeta sirve para prestar o dejar en la mesilla. Ambas opciones están disponibles.",
+      "texto": "Marie Vareille tiene La última cerilla en tapa blanda y en Kindle con Editorial Planeta. El impreso suma 328 páginas; el Kindle ofrece la misma novela en lectura digital.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "También fuimos silencio, de Fran López Galán, comparte el terreno de la narrativa contemporánea afín. La última cerilla se diferencia porque Marie Vareille concentra el título en esa última cerilla.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425368004"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b62d8044461816d",
+  "fuente_hash": "c346ffccbf8c6939",
   "origen": "meta-web"
 }

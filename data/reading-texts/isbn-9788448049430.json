@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo soy esa chica: Viviendo el poder de mis sueños (Deportes), de Jordan Chiles, se orienta a adultos interesados en los relatos personales vinculados al deporte y a las aspiraciones individuales. Sus 256 páginas corresponden a una obra clasificada entre las biografías y memorias. No responde a quien busque un manual de entrenamiento deportivo o una recopilación de estadísticas de competición.",
+      "texto": "Jordan Chiles cuenta en primera persona el poder de sus sueños en el ámbito de Deportes. El título, Yo soy esa chica, marca ese tono autobiográfico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 256 páginas de Yo soy esa chica: Viviendo el poder de mis sueños (Deportes) están disponibles en tapa blanda y Kindle. El ejemplar físico de Libros Cúpula permite conservar el libro o regalarlo, mientras que Kindle facilita leerlo en desplazamientos desde un dispositivo compatible. Ambas opciones corresponden a una edición en castellano.",
+      "texto": "Libros Cúpula publica Yo soy esa chica en tapa blanda, con 256 páginas. Jordan Chiles también puede leerse en la versión Kindle.",
       "evidencias": [
-        "numero_paginas",
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La otra orilla: Lecciones de una vida entre desafíos y aguas abiertas extrae lecciones de una vida en aguas abiertas, mientras Yo soy esa chica se centra en los sueños de Jordan Chiles. Comparten el relato personal deportivo, con escenario acuático en uno y trayectoria propia en el otro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786076933695"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c30ff94a3e0acf38",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

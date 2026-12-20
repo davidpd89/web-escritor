@@ -4,32 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela histórica que buscan una narración extensa con elementos de aventuras. El médico (Trilogía de la familia Cole 1) (Best Seller), de Noah Gordon, tiene 704 páginas y el título lo identifica como el n.º 1; su extensión lo aleja de las lecturas breves.",
+      "texto": "La familia Cole empieza con El médico, de Noah Gordon, identificado en el título como el n.º 1 de su trilogía. Quien quiere iniciar esa saga histórica tiene aquí 704 páginas antes de seguir con los volúmenes posteriores.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 704 páginas en una edición de bolsillo de Debolsillo, para quienes prefieren leer en papel. Kindle ofrece una alternativa digital para llevar la obra en un dispositivo compatible, especialmente práctica cuando se quiere evitar transportar un libro de esta extensión.",
+      "texto": "Noah Gordon abre la Trilogía de la familia Cole en Debolsillo con tapa blanda, Kindle y audiolibro. El médico impreso es libro de bolsillo de 704 páginas; el audiolibro y el Kindle evitan ese volumen para seguir el inicio de la trilogía.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
+        "titulo",
         "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Chamán (Trilogía de la familia Cole 2) (Best Seller) y La doctora Cole (Trilogía de la familia Cole 3) (Best Seller) comparten autor y saga con El médico (Trilogía de la familia Cole 1) (Best Seller). La diferencia principal es su posición identificada en los títulos: El médico aparece como n.º 1, frente a los números 2 y 3 de las otras obras.",
+      "texto": "Chamán (Trilogía de la familia Cole 2) (Best Seller) continúa la familia Cole tras El médico. La doctora Cole (Trilogía de la familia Cole 3) (Best Seller) cierra esa secuencia, así que El médico es el punto de entrada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788466394970",
@@ -39,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d095a3fb03d1ccf1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dcf8ce6d13e0fa45",
+  "origen": "meta-web"
 }

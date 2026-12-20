@@ -1,28 +1,46 @@
 {
   "id": "isbn-9791387936648",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere crear relevancia a gran escala en la era de la inteligencia artificial y sigue libros de negocios de 260 páginas; no encaja con quien busca manuales de fiscalidad o de gestión de talento. El enfoque es empresarial y de aplicación práctica, no de iniciación técnica ni de normativa.",
+      "texto": "Crear relevancia a gran escala en la era de la inteligencia artificial es el asunto que anuncian Javier González Recuenco y Miguel Ángel Uriondo. Su ubicación en Negocios orienta la lectura hacia decisiones de empresa.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "PersonotecnIA pone el acento en la relevancia, no en una herramienta concreta de captación. El subtítulo sitúa esa relevancia a gran escala dentro de la era de la inteligencia artificial.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, PersonotecnIA: Cómo crear relevancia a gran escala en la era de la inteligencia artificial (Negocios) mantiene sus 260 páginas en un volumen manejable para subrayar y prestar, editado por Tenos. En Kindle se lleva entero en el móvil y facilita búsquedas y marcadores.",
+      "texto": "Tenos publica 260 páginas en tapa blanda. Kindle figura también, sin audiolibro entre las opciones.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acelera tu funnel b2b con IA: Inteligencia artificial aplicada a la captación, conversión y retención de clientes (Libros profesionales de empresa) se concentra en captación y retención, frente a la relevancia a gran escala de PersonotecnIA. IA práctica para crear ingresos: Cómo convertir la inteligencia artificial en tiempo, productividad y nuevas fuentes de ingresos sin ser programador desplaza el foco hacia ingresos y productividad.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411922784",
+        "isbn-9791399316704"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db5c7dbcc7493d8b",
+  "fuente_hash": "6d4d71759a626ba2",
   "origen": "meta-web"
 }

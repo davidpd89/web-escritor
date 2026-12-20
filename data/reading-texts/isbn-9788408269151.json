@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Aventuras e Infantil y juvenil que siguen la serie Superhéroes Roberto Santiago y quieren una entrega de 368 páginas de Roberto Santiago, Eduardo de los Santos Molina. No encaja con quien busca novela histórica para adultos o ensayo, porque Los Gamers Piratas 2. Campamento gametuber (Superhéroes Roberto Santiago) se mueve en cómic y novela gráfica y aventuras.",
+      "texto": "El título lo identifica como el n.º 2 de Los Gamers Piratas, dentro de Superhéroes Roberto Santiago. Roberto Santiago y Eduardo de los Santos Molina firman esta entrega de Campamento gametuber para público infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Los Gamers Piratas 2. Campamento gametuber (Superhéroes Roberto Santiago) mantiene sus 368 páginas de Destino Infantil & Juvenil para llevar al colegio o prestar. En Kindle se lee completo en el móvil sin cargar el tomo físico.",
+      "texto": "368 páginas tiene Campamento gametuber en la edición en tapa blanda de Destino Infantil & Juvenil, fechada el 2023-03-22. Kindle consta como segundo formato para Los Gamers Piratas 2. No figura audiolibro entre las opciones citadas para Roberto Santiago y Eduardo de los Santos Molina.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
         "editorial",
-        "edicion"
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Gamers Piratas 3. El tridente mágico de Poseidón (Superhéroes Roberto Santiago) continúa la misma serie de Roberto Santiago y Eduardo de los Santos Molina. Frente a Campamento gametuber, ese título desplaza el reclamo hacia Poseidón y su tridente mágico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408275398"
       ]
     }
   ],

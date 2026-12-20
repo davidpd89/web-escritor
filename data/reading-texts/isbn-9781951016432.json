@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores infantiles que buscan aventuras en un libro corto de 30 páginas de Melissa Menzone. No encaja con quien quiera una novela larga o una lectura juvenil con más desarrollo.",
+      "texto": "La Búsqueda del Tesoro del Rooster, de Melissa Menzone, se resuelve en 30 páginas de aventura infantil. El tesoro del título y esa brevedad ayudan a decidir si se busca un cuento corto en castellano o una historia por capítulos.",
       "evidencias": [
+        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Búsqueda del Tesoro del Rooster, de Melissa Menzone, se vende en tapa blanda de Silver Pencil Press, con 30 páginas en castellano. Ese grosor reducido facilita llevarlo en la mochila, leerlo de una sentada con niños y guardarlo sin ocupar apenas sitio. No consta en tapa dura ni en formato digital, así que quien busque pantalla o un ejemplar rígido para regalo no tiene esa opción aquí.",
+      "texto": "La Búsqueda del Tesoro del Rooster, de Melissa Menzone, se publica solo en tapa blanda de Silver Pencil Press. El cuento infantil de aventuras suma 30 páginas en castellano, con ISBN 9781951016432 y fecha 2024-03-22. No constan Kindle ni audiolibro, así que la compra es ese impreso breve.",
       "evidencias": [
         "titulo",
         "autores",
+        "formatos_disponibles",
         "editorial",
-        "edicion",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magic Animals 11. El tesoro del laberinto comparte la palabra tesoro, pero se numera como 11 dentro de Magic Animals. Academia Unicornio. El templo secreto: Narrativa 1 sitúa la aventura en una academia y un templo, frente al Rooster del título de Melissa Menzone.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408316763",
+        "isbn-9788408314707"
       ]
     }
   ],

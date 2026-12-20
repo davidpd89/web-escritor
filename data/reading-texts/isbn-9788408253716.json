@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de resolver retos y enigmas en forma de escape book. Quien busque una novela para leer sin participar, o una lectura para adultos, encontrará otro tipo de libro.",
+      "texto": "La Mansión Encantada da escenario a LOL Retos Divertidos 2. Escape Book: La Mansión Encantada (Jóvenes influencers). Destino Infantil & Juvenil lo publica como aventura infantil de 144 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa dura, la edición de Destino Infantil & Juvenil de LOL Retos Divertidos 2. Escape Book: La Mansión Encantada (Jóvenes influencers). Con 144 páginas, la cubierta rígida protege el libro cuando se abre, se cierra y se consulta varias veces para resolver cada reto. Esa presentación lo hace práctico para usarlo sobre la mesa, con lápiz en mano, en lugar de leerlo solo de principio a fin.",
+      "texto": "Destino Infantil & Juvenil presenta La Mansión Encantada en tapa dura, con 144 páginas en castellano. El ISBN 9788408253716 identifica este Escape Book de Jóvenes influencers, publicado el 2022-04-13.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
         "titulo",
-        "categorias",
-        "formato_edicion"
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amanda Black - Escape Book: El secreto de la mansión Black: Un libro lleno de enigmas y acertijos (Juan Gómez-Jurado y Bárbara Montes) comparte escape book y mansión. Modo carrera 1. Tercera división: Crea tu club (Libros de entretenimiento) cambia los enigmas por crear un club.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419048172",
+        "isbn-9788408295266"
       ]
     }
   ],

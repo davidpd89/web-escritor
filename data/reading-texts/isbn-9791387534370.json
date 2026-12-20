@@ -1,40 +1,51 @@
 {
   "id": "isbn-9791387534370",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en comprender el enamoramiento, los conflictos de pareja y las rupturas sentimentales desde la psicología. Su enfoque es explicativo y se aleja de la ficción romántica y de las historias sentimentales noveladas.",
+      "texto": "Ramón Nogueras Pérez examina por qué nos enamoramos y por qué nos desenamoramos, según el subtítulo. La ciencia de las relaciones sirve para tratar qué favorece a una pareja y qué puede destruirla.",
       "evidencias": [
-        "categorias",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Enamorarse, desenamorarse y sostener o cerrar una pareja son los asuntos que ordena Ramón Nogueras Pérez. Su enfoque recurre a la ciencia de las relaciones para examinar el comportamiento amoroso.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 256 páginas y permite consultar y subrayar físicamente los pasajes dedicados a las relaciones de pareja. Kindle facilita la lectura en dispositivos electrónicos y permite guardar anotaciones digitales.",
+      "texto": "Kailas Editorial edita 256 páginas en tapa blanda, con Kindle como segunda opción y sin audiolibro. Cuando zarpa el amor (vamos y hundimos el barco): Cómo nos enamoramos y por qué nos desenamoramos es obra de Ramón Nogueras Pérez. Se compra en impreso o en digital, en castellano.",
       "evidencias": [
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y atención al comportamiento humano con Por qué creemos en mierdas: Cómo nos engañamos a nosotros mismos, aunque aquí el interés se concentra en los vínculos sentimentales. Amar no duele (No ficción) también aborda las relaciones afectivas, con especial atención al entendimiento entre quienes se quieren.",
+      "texto": "Por qué creemos en mierdas: Cómo nos engañamos a nosotros mismos, del mismo Ramón Nogueras Pérez, trata el autoengaño. Cuando zarpa el amor (vamos y hundimos el barco): Cómo nos enamoramos y por qué nos desenamoramos aplica esa mirada al comportamiento amoroso.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387534196",
-        "isbn-9791388139017"
+        "isbn-9791387534196"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3fe72b2ffe1a6d70",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8d158ba0832aeb86",
+  "origen": "meta-web"
 }

@@ -1,29 +1,50 @@
 {
   "id": "isbn-9788437508511",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Carlos Monedero Fernandez discute la izquierda, el fascismo y el partido-movimiento en 312 páginas. Es lectura adulta de política; no sirve a quien busque evasión narrativa o un texto para menores.",
+      "texto": "Izquierda, fascismo y partido-movimiento forman el debate al que entra Juan Carlos Monedero Fernandez. Menos realidades y más promesas anuncia una crítica política, útil para quien sigue discusiones sobre organización y promesas electorales. La colección Tezontle sitúa esa intervención en un marco ensayístico.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Error de la izquierda, monstruos del fascismo y partido-movimiento son los tres frentes del subtítulo. Juan Carlos Monedero Fernandez los reúne bajo Menos realidades y más promesas, en Tezontle. El enfoque conecta diagnóstico de la izquierda con forma de organización política.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fondo de Cultura Económica de España lo ofrece en tapa blanda, sin otra opción en el catálogo. Las 312 páginas se prestan a subrayado y consulta por capítulos.",
+      "texto": "312 páginas en tapa blanda forman la edición de Tezontle fechada el 2026-02-04. Ese volumen reúne el análisis de Juan Carlos Monedero Fernandez sobre la izquierda, el fascismo y el partido-movimiento. La lista de formatos de Fondo de Cultura Económica de España se limita a esa tapa blanda, sin Kindle ni audiolibro.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "fecha_publicacion",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cultura, pastiches y neofascismo: Una guía estético-electoral: izquierda Vs. derecha, de Antonio Miranda Regojo-Borges, comparte izquierda y fascismo como materia. Su guía estético-electoral difiere del partido-movimiento tratado por Juan Carlos Monedero Fernandez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399311532"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5c3dedcd0c57b1b",
+  "fuente_hash": "2c6f696acc04dfc1",
   "origen": "meta-web"
 }

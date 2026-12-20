@@ -4,21 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños de 4 a 8 años, como indica el título, en un cuento sobre discapacidad, esfuerzo y aceptación. Sus 28 páginas no encajan con quien busque una novela infantil larga.",
+      "texto": "De 4 a 8 años es la franja que indica Dani Paticas Chuecas: Un cuento infantil sobre la discapacidad, el esfuerzo y la aceptación. Para niños de 4 a 8 años., de Fran Aguilar. El cuento trata discapacidad, esfuerzo y aceptación en 28 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El cuento de Fran Aguilar se ofrece en tapa blanda de Cangrejo Azul Ediciones, con 28 páginas para niños de 4 a 8 años. Es ligero para llevarlo a clase o de visita y para leerlo en voz alta sin cargar un álbum pesado. Para uso repetido con niños pequeños, la tapa blanda exige más cuidado que una tapa dura.",
+      "texto": "Dani Paticas Chuecas se queda en 28 páginas en tapa blanda, en la edición de Cangrejo Azul Ediciones del 2024-12-02. Para niños de 4 a 8 años, como indica el título completo de Fran Aguilar, el cuento se lee en papel y en castellano, sin Kindle ni audiolibro.",
       "evidencias": [
-        "autores",
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "titulo"
+        "fecha_publicacion",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mara y el miedo: Un cuento para aprender a acompañar el miedo (Los niños del parque), de Armando Bastida, se centra en acompañar el miedo. Dani Paticas Chuecas aborda en cambio discapacidad, esfuerzo y aceptación, con edad indicada de 4 a 8 años.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798255307197"
       ]
     }
   ],

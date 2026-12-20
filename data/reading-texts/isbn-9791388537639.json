@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes buscan lecturas infantiles breves con un enfoque de aventuras y tiempo libre, y encaja menos con quien espere una novela extensa o un ensayo adulto. Lúa, la oruga viajera: 0 (La casita esdrújula), firmado por Ana Marco Zamora, reúne 36 páginas en castellano. El título lo identifica como el n.º 0 dentro de su conjunto.",
+      "texto": "Ana Marco Zamora sigue a Lúa, la oruga viajera, en La casita esdrújula. Sus 36 páginas lo hacen un libro infantil breve de aventuras.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tapa dura es la única opción disponible para Lúa, la oruga viajera: 0 (La casita esdrújula), de Babidi-bú. Sus 36 páginas resisten mejor el manejo repetido y el regalo en estantería que una edición blanda. No contempla lectura en el móvil ni escucha en audiolibro.",
+      "texto": "Babidi-bú presenta Lúa, la oruga viajera: 0 (La casita esdrújula) en tapa dura. Son 36 páginas en el único formato disponible.",
       "evidencias": [
         "titulo",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El robo de la Copa del Mundial. Un misterio futbolero (LITERATURA INFANTIL - Narrativa infantil) plantea un misterio futbolero para público infantil. Lúa, la oruga viajera: 0 (La casita esdrújula) se centra en cambio en una oruga viajera.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414360002"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7031f4919342bbf5",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

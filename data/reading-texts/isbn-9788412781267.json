@@ -4,25 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que aceptan una extensión media de 240 páginas. Quien busque realismo cotidiano o un manual práctico encontrará en No soy yo -2081-, de Belén Conde Durán, una propuesta de otro género.",
+      "texto": "2081 marca el horizonte temporal de No soy yo -2081-, de Belén Conde Durán, clasificado como juvenil y ciencia ficción. Sus 240 páginas lo dejan como una novela juvenil de extensión media, publicada por Editorial Letra r el 2025-03-13 en castellano. El año del título es la referencia concreta para situarlo frente a ciencia ficción ambientada en el presente.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 240 páginas se llevan bien en mochila y se leen sin pantalla. Como es el único formato disponible, quien prefiera Kindle no tiene esa vía en esta edición.",
+      "texto": "240 páginas en tapa blanda componen la edición de Editorial Letra R para No soy yo -2081-, de Belén Conde Durán. Es el único formato disponible, así que esta novela juvenil de ciencia ficción no tiene alternativa digital indicada. Está en castellano, su fecha editorial es 2025-03-13 y su extensión queda en esas 240 páginas.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "titulo",
+        "autores",
+        "categorias",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Clima futuro: Antología de ficción climática (Pluma futura) comparte la mirada al futuro, pero es una antología de ficción climática con varios autores. 2.350, ¡El año del contacto! se diferencia porque sitúa su referencia en el año 2.350 frente al 2081 de Belén Conde Durán.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412382877",
+        "isbn-9789560809582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c095a124328d2fe",
+  "fuente_hash": "e117eb2ffe523857",
   "origen": "meta-web"
 }

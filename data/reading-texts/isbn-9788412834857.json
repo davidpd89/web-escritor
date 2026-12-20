@@ -1,27 +1,48 @@
 {
   "id": "isbn-9788412834857",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el arte contemporáneo y en la interpretación del paisaje desde la memoria. Su atención a la trayectoria artística del MACVAC responde a intereses culturales y museísticos, distintos de los de quien busca aprender técnicas de pintura o dibujo.",
+      "texto": "José Manuel González de la Cuesta y Joan Feliu Franch escriben sobre un siglo de arte contemporáneo en el MACVAC. Interesa a quien siga ese museo y el paisaje como construcción de la memoria.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "MAGNA/HORIZONTE reúne un siglo de arte contemporáneo en el MACVAC con el paisaje como construcción de la memoria. José Manuel González de la Cuesta y Joan Feliu Franch firman ese doble enfoque, centrado en un museo concreto y no en el arte contemporáneo en general. Playa de Heliópolis lo fecha el 2026-10-01.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 136 páginas en tapa blanda permiten consultar el volumen durante una visita cultural o utilizarlo como material complementario de estudio artístico. El soporte físico facilita marcar referencias relacionadas con el paisaje, la memoria y el arte contemporáneo para recuperarlas después.",
+      "texto": "Playa de Heliópolis lo edita en tapa blanda con 136 páginas. No hay otro formato disponible para este título.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las puertas del duelo en el Puerto Rico contemporáneo: arte, comunidad, cuerpo y memoria también une arte contemporáneo y memoria. Cambia el territorio, Puerto Rico frente al MACVAC, y el foco, duelo y cuerpo frente a paisaje.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798350744170"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11342c4d2488ce45",
-  "origen": "chatgpt-web"
+  "fuente_hash": "77a2154696929fdc",
+  "origen": "meta-web"
 }

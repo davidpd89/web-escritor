@@ -1,32 +1,55 @@
 {
   "id": "isbn-9788499649818",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o prepara el módulo Uf1843 sobre usabilidad y accesibilidad en el entorno cliente y necesita un texto breve y técnico. No encaja con quien busca narrativa, divulgación general o introducción al diseño sin enfoque formativo.",
+      "texto": "Aplicaciones técnicas de usabilidad y accesibilidad en el entorno cliente delimitan el perfil de Uf1843 - aplicaciones técnicas de usabilidad y accesibilidad en el entorno cliente (Rama). Pablo Enrique Fernández Casado firma este manual de 92 páginas en castellano. Responde a quienes estudian o trabajan criterios técnicos de interfaz en el lado cliente.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Contenidos formativos vinculados a la unidad Uf1843 articulan la obra editada por Ra-ma S.a. Editorial y Publicaciones el 2020-08-28. Incluye 92 páginas en castellano centradas en usabilidad y accesibilidad en entorno cliente. Funciona como material de referencia breve para formación técnica.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, con 92 páginas, publicado por Ra-ma S.a. Editorial y Publicaciones el 2020-08-28. Al ser un manual corto sobre usabilidad y accesibilidad en el entorno cliente, resulta manejable para llevar a clase, subrayar y consultar junto al portátil.",
+      "texto": "Rústica de 92 páginas define el único ejemplar listado para Uf1843 - aplicaciones técnicas de usabilidad y accesibilidad en el entorno cliente (Rama). El sello Ra-ma S.a. Editorial y Publicaciones lo publica en idioma es con ISBN 9788499649818, sin variante digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
         "titulo",
-        "formato_edicion"
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ciencia de datos y propuestas para la accesibilidad (Monografías Maior) comparte el eje de accesibilidad con un marco monográfico amplio. Aplicaciones informáticas de bases de datos relacionales. Ofimática: 1 (CERTIFICADOS DE PROFESIONALIDAD) se centra en bases de datos y ofimática.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416232475",
+        "isbn-9791370408084"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7482a57a3eff5206",
-  "origen": "meta-web"
+  "fuente_hash": "e7c752b5b7051964",
+  "origen": "gemini-web"
 }

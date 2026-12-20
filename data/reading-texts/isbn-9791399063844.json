@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que buscan una novela de 276 páginas de Marga Díaz Giménez. Quien busque género fantástico, histórico o de misterio declarado no lo encontrará en su clasificación.",
+      "texto": "Tuerta es el título de una sola palabra que Marga Díaz Giménez da a su novela de narrativa contemporánea. Editorial Milmadres la publica en castellano con 276 páginas. Sin subtítulo ni número de serie en portada, la referencia es esa palabra, Tuerta, y la extensión de 276 páginas.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
+        "editorial",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tuerta, de Marga Díaz Giménez, se ofrece en tapa blanda con 276 páginas de narrativa contemporánea. Es un ejemplar manejable para llevar en el bolso y leer fuera de casa sin el peso de una cubierta rígida. La edición de Milmadres en castellano es la única opción recogida en los formatos disponibles.",
+      "texto": "Editorial Milmadres edita Tuerta en tapa blanda, con 276 páginas. No aparece Kindle ni audiolibro entre sus formatos.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amarga, de Julia Gebhard, comparte con Tuerta el título breve en femenino, de una sola palabra. Marga Díaz Giménez elige Tuerta y suma 276 páginas; Julia Gebhard elige Amarga. La semejanza es formal, en el título, y la diferencia está en la palabra que cada autora pone en portada.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias",
-        "editorial",
-        "idioma"
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399063899"
       ]
     }
   ],

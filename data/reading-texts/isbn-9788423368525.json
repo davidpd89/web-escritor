@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio y thriller que buscan una novela de 432 páginas de Bailey Seybolt en torno a unos crímenes. Quien prefiera lecturas breves o sin investigación criminal puede optar por otro título.",
+      "texto": "Bailey Seybolt sitúa Los crímenes de Coram House en Áncora & Delfín, dentro de misterio y thriller. Quien busca crímenes ligados a un lugar nombrado, Coram House, tiene aquí 432 páginas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
         "autores",
-        "titulo"
+        "titulo",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Puede elegirse en tapa blanda o en Kindle, y con 432 páginas la diferencia práctica es clara. La tapa blanda de Ediciones Destino sirve para leer el misterio en papel, prestarlo y guardarlo; Kindle evita cargar un volumen grueso de Bailey Seybolt y permite seguir la investigación en el móvil o en un lector durante desplazamientos.",
+      "texto": "Los crímenes de Coram House (Áncora & Delfín) admite tapa blanda o Kindle en Ediciones Destino. Bailey Seybolt firma un impreso de 432 páginas en castellano, publicado el 2025-09-10. El audiolibro queda fuera de los formatos disponibles.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "categorias",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El castigo: 2 (Áncora & Delfín), de Yrsa Sigurdardóttir, comparte colección, pero se presenta como entrega numerada. El aire quema (Áncora & Delfín), de Mónica González Inés, cambia el crimen de Coram House por una imagen de aire que quema.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788423369911",
+        "isbn-9788423370023"
       ]
     }
   ],

@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791370119607",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con autónomos que preparan su jubilación y con asesores que buscan puntos clave para maximizar la pensión y evitar errores comunes. No encaja con quien espera una novela o un manual de derecho laboral general, porque se centra en la jubilación del autónomo.",
+      "texto": "Autónomo que prepara su jubilación: esta 2.ª edición reúne puntos clave para maximizar la pensión y evitar errores comunes. Departamento de Documentación Iberley firma el recorrido paso a paso.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 228 páginas. Ese formato facilita tener a mano Jubilación del autónomo. Paso a paso (2.ª edición): Puntos clave de la jubilación del autónomo: información para maximizar la pensión y evitar errores comunes durante la consulta con el cliente.",
+      "texto": "228 páginas en tapa blanda corresponden a la 2.ª edición sobre jubilación del autónomo, pensión y errores comunes. Colex la publicó en castellano el 2026-09-02, con ISBN 9791370119607, y solo consta esa presentación en formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pensión contributiva de jubilación y planes de pensiones. Paso a paso: Análisis normativo y aplicación práctica de la pensión ordinaria de jubilación ... privados tras las últimas modificaciones amplía el foco a pensión ordinaria y planes privados. Este título se ciñe al autónomo y a maximizar su pensión.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370650827"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8794e40463c8044",
+  "fuente_hash": "a442518748efd586",
   "origen": "meta-web"
 }

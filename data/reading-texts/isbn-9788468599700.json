@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a quienes buscan novela histórica en un formato contenido de 143 páginas, sin el compromiso de un tomarrío kilométrico. Quienes prefieran ensayo académico, divulgación técnica o relatos infantiles no encontrarán aquí su registro.",
+      "texto": "Eduardo Rodríguez Martínez sitúa su novela histórica tras unas murallas, según anuncia Detrás de las Murallas. Es narrativa de época en 143 páginas, una extensión breve para el género.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Detrás de las Murallas reúne 143 páginas en un formato ligero que cabe bien en mochila o bolso para leer en trayectos. La edición de Bubok Publishing en castellano se adapta a una lectura seguida de principio a fin, aunque su cubierta flexible exige algo más de cuidado si se presta o se regala. No cuenta con edición en tapa dura ni versión electrónica para llevar en el móvil.",
+      "texto": "Detrás de las Murallas, novela histórica de Eduardo Rodríguez Martínez, tiene 143 páginas en tapa blanda de Bubok Publishing. La edición en castellano es la única opción, sin tapa dura, Kindle ni audiolibro para esta narración breve.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "idioma",
+        "categorias",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La guerra de la Sal: Crónicas de la frontera (Tezontle) también remite a un pasado fronterizo y a crónicas. Detrás de las Murallas se presenta como novela histórica y concentra su imagen en las murallas del título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788437508689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b06baf748a9afa39",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

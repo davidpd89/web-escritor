@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de narrativa contemporánea con interés por la ciencia, en 308 páginas de José Luis Esteban, tienen aquí Malaria. Quien busca un thriller al uso o un manual médico queda fuera de esa clasificación.",
+      "texto": "Malaria, una sola palabra, titula la obra de José Luis Esteban clasificada en Misterio y thriller. Pregunta Ediciones la relaciona además con narrativa contemporánea y ciencia. Esa combinación marca su lugar entre intriga y tema científico nombrado en el título.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
+        "titulo",
         "autores",
-        "titulo"
+        "categorias",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "José Luis Esteban publica Malaria en 308 páginas y solo en tapa blanda. Cabe en mochila o bolso amplio, se lee en casa y en transporte, pero no es tan ligero como una novela breve de bolsillo. No consta Kindle para leer en el móvil ni tapa dura para regalo o estantería. La cubierta flexible facilita llevarlo encima y protege menos que una rígida.",
+      "texto": "308 páginas en Tapa blanda forman la salida de Pregunta Ediciones en castellano. La fecha recogida es el 14 de febrero de 2026. Tapa blanda es la única presentación listada.",
       "evidencias": [
-        "autores",
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juan Sin Miedo acompaña a Malaria en el catálogo afín de narrativa. Malaria nombra una enfermedad en una sola palabra, mientras que El discipulo del diablo anuncia un discípulo en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410404274",
+        "isbn-9788419766953"
       ]
     }
   ],

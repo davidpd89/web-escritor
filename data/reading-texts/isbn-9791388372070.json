@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Berto y sus mascotas encaja con el público infantil interesado en los animales de compañía. Sus 40 páginas permiten plantear sesiones de lectura compartida, frente a las lecturas juveniles de mayor extensión.",
+      "texto": "Quienes buscan una lectura breve sobre mascotas en castellano disponen de Berto y sus mascotas, firmado por Valeria Kiselova. La obra reúne 40 páginas en la sección de infantil y juvenil.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 40 páginas en castellano. Su encuadernación rígida resulta práctica para la manipulación infantil, las lecturas compartidas en familia y la conservación del ejemplar.",
+      "texto": "Berto y sus mascotas, de Valeria Kiselova, llega en castellano bajo el sello La Maleta Ediciones con encuadernación en tapa dura, 40 páginas y ISBN 9791388372070. Su fecha de publicación editorial es el 2026-11-03 y no convive con edición en tapa blanda ni formato digital en este catálogo. Quien busque el título en Infantil y juvenil tiene en esa cubierta rígida la única presentación registrada.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "idioma",
-        "sinopsis_editorial"
+        "isbn13",
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mis mascotas (Dibuja en la pizarra) incorpora pizarra con rotulador y doce sonidos para escuchar durante la lectura, rasgo ausente en la ficha de Berto y sus mascotas. Frente a No es hora de jugar, que sitúa la escena en la hora de dormir de una niña, este título toma como eje a Berto y sus mascotas sin precisar rutina nocturna.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370344177",
+        "isbn-9791388372179"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1376ed4f87f67c60",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

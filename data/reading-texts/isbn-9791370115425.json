@@ -1,38 +1,47 @@
 {
   "id": "isbn-9791370115425",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita consultar la Constitución Española y la Ley Orgánica del Tribunal Constitucional en un texto legal básico con concordancias e índices analíticos. No encaja con quien busca comentario doctrinal o lectura narrativa, porque el volumen reúne normas y referencias de localización.",
+      "texto": "Constitución Española y Ley Orgánica del Tribunal Constitucional aparecen reunidas en un mismo volumen de S.L. Editorial Colex. Quien busca esos textos legales juntos, con concordancias e índices analíticos, tiene aquí esa reunión concreta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Índices analíticos, concordancias y modificaciones resaltadas acompañan a la Constitución Española y a la Ley Orgánica del Tribunal Constitucional. El subtítulo lo presenta como texto legal basico, así que el contenido se ordena para localizar preceptos y cambios.",
+      "evidencias": [
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, una opción ligera para llevar a clase o al despacho con sus 130 páginas. Ese formato facilita subrayar y hojear concordancias, aunque resiste peor que una encuadernación rígida el uso diario intensivo.",
+      "texto": "130 páginas componen la edición de Colex en tapa blanda descrita en la ficha. También consta tapa dura entre los formatos disponibles, sin Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Código civil (ENCUADERNACIÓN CON ESPIRAL): Contiene concordancias, modificaciones resaltadas e índice analítico (texto legal basico), también de S.L. Editorial Colex y con la misma estructura de concordancias. Se diferencia en la materia: aquí el eje es constitucional, mientras que aquel se centra en el Código civil.",
+      "texto": "Como Estatuto de los Trabajadores y Ley de la Jurisdicción Social: Contiene concordancias, modificaciones resaltadas e índices analíticos (texto legal basico), comparte estructura de consulta y sello Colex. Cambia la materia: aquí mandan Constitución Española y Tribunal Constitucional, allí trabajadores y jurisdicción social.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9791370116071"
+        "isbn-9791370115548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbbcae168faca71d",
+  "fuente_hash": "9539ddb3db94dc7e",
   "origen": "meta-web"
 }

@@ -1,29 +1,48 @@
 {
   "id": "isbn-9789203068123",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "VIII centenario de su muerte (1226-2026) sitúa este acercamiento a Francisco de Asís firmado por María de los Ángeles Gómez-Limón Rodríguez, Juan Oliver y Jesús Torrecilla. Quien no tenga interés religioso o histórico en esa figura puede prescindir de él.",
+      "texto": "María de los Ángeles Gómez-Limón Rodríguez, Juan Oliver y Jesús Torrecilla escriben sobre Francisco de Asís. El VIII centenario de su muerte orienta a quien busca esa conmemoración.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "VIII centenario de la muerte de Francisco de Asís, con las fechas 1226-2026, enmarca este número de Revista Frontera Hegian. El signo de un hermano da el enfoque: Francisco de Asís leído desde la fraternidad que nombra el subtítulo. María de los Ángeles Gómez-Limón Rodríguez, Juan Oliver y Jesús Torrecilla firman el volumen.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial San Pablo edita 128 páginas en tapa blanda, una extensión breve para leer el volumen del VIII centenario en una sentada larga o en dos sesiones. El ejemplar flexible se transporta bien si se quiere llevar a un encuentro o releer un pasaje fuera de casa. Solo consta ese formato físico.",
+      "texto": "128 páginas en tapa blanda forman la edición de Editorial San Pablo fechada el 2026-02-05. Corresponden al volumen de Revista Frontera Hegian sobre Francisco de Asís y el VIII centenario 1226-2026. La lista de formatos no añade Kindle ni audiolibro.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El legado del papa Francisco: Quince propuestas para reformar la Iglesia y cambiar el mundo (Raíces de la fe), de Manuel María Bru Alonso, comparte referencia franciscana en el nombre. Este título mira a Francisco de Asís y su VIII centenario, no a quince propuestas de reforma.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788497156790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38c96409dce1e0c7",
+  "fuente_hash": "4b7996c30db0f731",
   "origen": "meta-web"
 }

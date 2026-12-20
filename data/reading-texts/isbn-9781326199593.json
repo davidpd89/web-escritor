@@ -1,28 +1,45 @@
 {
   "id": "isbn-9781326199593",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en religión y espiritualidad que aceptan un desarrollo largo, de 482 páginas. El título lo marca como Tomo II, así que quien no conozca la entrega anterior puede entrar a mitad de un planteamiento. No sirve para una primera aproximación breve ni para público infantil, por extensión y por tema.",
+      "texto": "Melina Orea plantea en el Tomo II un despertar vinculado al Código Cuántico de la Esencia y a la idea de ser elegido para sobrevivir. Su extensión de 482 páginas marca una lectura larga dentro de ese marco espiritual.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lulu Press lo edita en tapa blanda, con 482 páginas, un volumen grueso para leer en casa por partes. La cubierta flexible aligera algo el conjunto, pero sigue siendo un libro de mesa o de sillón, no de bolso diario. Quien lo quiera consultar y subrayar tendrá papel suficiente; quien busque llevarlo encima notará el peso.",
+      "texto": "482 páginas en tapa blanda forman el Tomo II de Melina Orea publicado por Lulu Press el 2025-08-21. Los formatos disponibles se limitan a esa tapa blanda en castellano, así que la elección no pasa por Kindle ni audiolibro. El subtítulo Despertar - El Código Cuántico de la Esencia identifica esta entrega dentro de Si eres elegido para sobrevivir.",
       "evidencias": [
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conciencia: Despertar a lo que somos, de Silvia Caselles Martínez, comparte el vocabulario del despertar, aunque su título no remite a un código cuántico ni a un Tomo II. El diseño de los dioses: 4 (El Protocolo de Edén), también de Melina Orea, pertenece a otra serie numerada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798237284720",
+        "isbn-9788409915774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34b4ef2edde84068",
+  "fuente_hash": "f3cff68b20d2ddfe",
   "origen": "meta-web"
 }

@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a lectores de misterio y thriller que prefieran una novela de extensión media, con 242 páginas firmadas por Jordi Dausà. Quien busque un ensayo técnico o una historia al margen del suspenso no parte de su terreno principal.",
+      "texto": "Jordi Dausà presenta Manual de supervivencia: una novela: 5 dentro de misterio y thriller. El título lo identifica como el n.º 5 y aclara que es una novela, dato útil si se busca el orden de lectura. Son 242 páginas en castellano.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Manual de supervivencia: una novela: 5 solo está disponible en tapa blanda, editado por Papelillo Editorial en castellano. Al tener 242 páginas, el volumen físico resulta manejable para leer en desplazamientos diarios, en casa o para llevar en el bolso sin el peso de una tapa dura. Si buscas leerlo en el móvil, en lector electrónico o escucharlo en audiolibro, esa edición no está disponible aquí.",
+      "texto": "Papelillo Editorial publica Manual de supervivencia: una novela: 5 en tapa blanda como único formato. El volumen de Jordi Dausà tiene 242 páginas en castellano. No consta versión en Kindle ni en audiolibro.",
       "evidencias": [
+        "editorial",
         "titulo",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
+        "autores",
         "numero_paginas",
-        "edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Muerte en la mina (Novela), de Acelino Ramos Ruiz, sitúa la muerte en una mina ya en el título. Manual de supervivencia: una novela: 5, de Jordi Dausà, nombra en cambio la supervivencia y lleva el n.º 5.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387673482"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9ed0b7ab6cc5f515",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

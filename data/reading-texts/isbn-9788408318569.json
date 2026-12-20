@@ -4,38 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía con romance en clave juvenil y una lectura larga, de 496 páginas. Quien prefiera historias sin componente romántico o libros autoconclusivos breves encontrará aquí una propuesta distinta, identificada en el título como Mousai 3.",
+      "texto": "E. J. Mellow sitúa esta entrega de 496 páginas en el cruce de fantasía, romantasy y romance, y el título lo identifica como el n.º 3 de Mousai. Encaja con quienes siguen la serie desde entregas anteriores y buscan una edición con cantos tintados.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Es la edición en tapa dura de Crossbooks de Mousai 3. Sinfonía del trono mortal, de E. J. Mellow, identificada en el título como edición con cantos tintados. Reúne 496 páginas de fantasía y romance en clave de novela juvenil, con publicación del 29 de abril de 2026, por lo que se distingue de una edición corriente por la encuadernación rígida y el acabado de los cantos.",
-      "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "fecha_publicacion",
+        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa dura, un formato que protege mejor sus 496 páginas para conservarlo o regalarlo. Para leer fuera de casa hay que contar con el volumen físico completo, sin alternativa en pantalla entre los formatos disponibles.",
+      "modulo": "esta_edicion",
+      "texto": "Cantos tintados y encuadernación en tapa dura distinguen esta tirada de Crossbooks publicada el 29 de abril de 2026. Reúne 496 páginas en castellano bajo el sello Mousai 3. Sinfonía del trono mortal: Edición con cantos tintados (Ficción).",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Crossbooks distribuye este volumen en tapa dura con 496 páginas y también en Kindle. La edición física conserva el acabado con cantos tintados indicado en el título.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a En el corazón del monstruo: Edición con cantos tintados (Ficción), de Natalia Torvisco, comparte la estética de edición especial, pero aquí se trata de una tercera entrega numerada. Con Fuego y metal 2. Light Wielder: Edición con cantos tintados (Ficción), de Rachel Schneider, coincide en el puesto secuencial de saga, aunque cambia el universo de la autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408324461",
+        "isbn-9788408322832"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e4db9cc0b86a201",
-  "origen": "meta-web"
+  "fuente_hash": "d6e7b18487a3963e",
+  "origen": "gemini-web"
 }

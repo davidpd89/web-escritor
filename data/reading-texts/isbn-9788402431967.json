@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la ansiedad, las experiencias personales de salud mental y la narración mediante ilustraciones. No responde al formato de un manual clínico: Gemma Correll utiliza recuerdos propios, situaciones cotidianas y humor para tratar el tema.",
+      "texto": "Gemma Correll cuenta su ansiedad desde la infancia y un ataque de pánico en 2018 que la llevó al hospital. Quien busca una novela gráfica adulta sobre convivir con la ansiedad encuentra ese relato ilustrado en 448 páginas.",
       "evidencias": [
-        "edad_recomendada",
+        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La ansiedad se aborda desde la experiencia personal de Gemma Correll, que sufrió una crisis de pánico en 2018 y necesitó atención hospitalaria. Las ilustraciones y el humor sirven para representar tanto los episodios más difíciles como las pequeñas situaciones diarias relacionadas con este problema.",
+      "texto": "País de la Ansiedad es el parque de atracciones que Gemma Correll sitúa en su mente. Desde Berkeley y el ingreso hospitalario, el recorrido pasa por momentos duros y retos cotidianos con humor.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas presenta las 448 páginas en un volumen impreso, apropiado para observar las ilustraciones directamente sobre papel. Kindle ofrece una alternativa digital para leerlo en dispositivos compatibles, con la visualización de los dibujos condicionada por la pantalla utilizada.",
+      "texto": "448 páginas suma el impreso de Bruguera en tapa blanda con solapas. También figura en Kindle, frente a esa edición ilustrada en papel.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¿Eres mi madre?: Un drama comico / A Comic Drama, de Alison Bechdel, comparte el formato de cómic con Ansiedad. ¿Cómo se sale de aquí?. Gemma Correll ordena su relato en torno al País de la Ansiedad y al ataque de pánico de 2018, no en torno a la madre del título de Alison Bechdel.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418897481"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cc4fc0bad75822a5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles y adultos de novela gráfica interesados en Elon Musk (Novela gráfica), de Darryl Cunningham. Quien busque una biografía solo en prosa encontrará un relato gráfico de 208 páginas.",
+      "texto": "Darryl Cunningham convierte a Elon Musk en protagonista de una novela gráfica clasificada también como biografías y memorias y juvenil. El atractivo está en seguir una vida real en viñetas, no en una historia inventada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 208 páginas se manejan como tomo de papel para leer y prestar. En Kindle se lleva en el móvil o el lector electrónico sin cargar el volumen.",
+      "texto": "Planeta Cómic ofrece 208 páginas en tapa blanda y una versión Kindle. Ambas opciones corresponden a la misma novela gráfica en castellano.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las tres heridas de Miguel Hernández (Novela gráfica), de Carles Esquembre, también centra una novela gráfica en una figura con nombre propio, Miguel Hernández frente a Elon Musk. Lorca, un poeta en Nueva York (Novela gráfica), del mismo Carles Esquembre, sitúa a su protagonista en Nueva York desde el título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491749325",
+        "isbn-9788411404280"
       ]
     }
   ],

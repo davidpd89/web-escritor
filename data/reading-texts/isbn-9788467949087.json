@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Friends: Central perk. El libro de cocina oficial se dirige a quienes buscan un recetario vinculado a Friends y al universo de Central perk. Sus 176 páginas lo sitúan entre los libros de cocina de extensión moderada. No responde a quien busca una novela, una historia ilustrada o un manual de técnicas culinarias desvinculado de esa temática.",
+      "texto": "Friends: Central perk. El libro de cocina oficial, de Kara Mickelson, combina la temática culinaria con el universo de Friends y su referencia a Central perk. Su planteamiento corresponde a un libro de cocina vinculado a una obra de entretenimiento, no a una narración de ficción.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Friends: Central perk. El libro de cocina oficial se presenta en tapa dura, con 176 páginas en castellano. Esta encuadernación permite conservar el recetario como volumen de consulta y colocarlo en una estantería junto a otros libros de cocina. La edición de Norma Editorial también puede entregarse como regalo físico.",
+      "texto": "Norma Editorial publica Friends: Central perk. El libro de cocina oficial en tapa dura y castellano. La edición de Kara Mickelson contiene 176 páginas y salió el 25 de marzo de 2022.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Friends: Central perk. El libro de cocina oficial comparte con El padrino: El libro de cocina de la familia Corleone (Sin coleccion) la vinculación de un recetario con una obra de ficción. El libro de Kara Mickelson toma como referencia Friends y Central perk, mientras que el de Stacey Tyzzer Liliana Battle se identifica con la familia Corleone.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467935516"
       ]
     }
   ],

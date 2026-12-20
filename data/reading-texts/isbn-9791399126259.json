@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de relatos y fantasía interesados en el cine, elemento que aparece en el subtítulo de Carlos Aguilar. Sus 232 páginas no encajan con quien busque un ensayo extenso sobre cine.",
+      "texto": "Nueve Delirios: Sangra el cine: 4, de Carlos Aguilar, anuncia nueve piezas y una relación directa con el cine en el subtítulo. Apache Libros lo clasifica entre terror, fantasía y relatos, una combinación para lector adulto de ficción breve.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda en la edición de Apache Libros, formato manejable para leer sus 232 páginas por relatos. Es el único formato disponible indicado. El papel facilita detenerse al final de cada pieza y retomar el libro en otro momento.",
-      "evidencias": [
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "232 páginas en tapa blanda componen Nueve Delirios: Sangra el cine: 4, de Carlos Aguilar, en Apache Libros. La fecha editorial recogida es 2026-02-23 y el ISBN, 9791399126259. Quien lo busque en castellano encontrará solo ese formato impreso.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Cine y jazz (Signo e imagen), también de Carlos Aguilar y centrado en cine. Este se presenta entre relatos y fantasía, frente al cruce de cine y jazz del otro título.",
+      "texto": "NOIR 80. Cine negro 1980-1989: De entre los muertos: 4 (Moviola) comparte con Nueve Delirios: Sangra el cine: 4 el cine como eje y a Carlos Aguilar como autor. Se separan en el planteamiento: cine negro 1980-1989 frente a nueve delirios.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
+        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788437633404"
+        "isbn-9788412514599"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc7f1703fa0a3033",
+  "fuente_hash": "50344622b6d593e1",
   "origen": "meta-web"
 }

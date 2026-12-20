@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción interesados en la supervivencia de comunidades aisladas, los dilemas éticos y las relaciones afectivas. Se distancia del romance convencional al vincular el desarrollo sentimental con restricciones sociales y amenazas ambientales.",
+      "texto": "Fortuna, un planeta de atmósfera venenosa donde los colonos no pueden volver a la Nave Nodriza, sitúa la novela de Becky Chambers en una colonia aislada. Cora y Signy sostienen el vínculo central mientras intentan sobrevivir en ese entorno.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina ciencia ficción de colonización planetaria con un conflicto sentimental condicionado por las normas de una comunidad. La enfermedad de Cora plantea una decisión que enfrenta el bienestar individual con la seguridad colectiva. La relación con Signy adquiere importancia dentro de ese dilema.",
+      "texto": "Cora enferma tras contactar con la criatura alienígena que pilota para llevar agua a la colonia de Fortuna. Signy podría ayudarla quebrantando las normas y poniendo en riesgo el sustento colectivo.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 496 páginas para quienes prefieren avanzar mediante sesiones prolongadas de lectura. Kindle permite llevar el texto completo en un dispositivo compatible, ajustar el tamaño de letra y continuar la lectura durante los desplazamientos.",
+      "texto": "Alianza Editorial publica Al despertar, rompe el cascarón (Runas) en tapa blanda, con 496 páginas, y también en Kindle. Es una novela extensa en impreso, frente a la misma historia en edición digital.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El largo viaje a un pequeño planeta iracundo: La Peregrina 1 (Runas) comparte autora y colección Runas, pero su título lo identifica como el n.º 1 de La Peregrina. Monje y robot, también de Becky Chambers, se diferencia de esta colonia en Fortuna donde Cora pilota un animal alienígena para llevar agua.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370092429",
+        "isbn-9788412661705"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "25322f14f9fb6120",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,21 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que quieren un libro corto de Víctor Riaza Pastor, La luz del sol en el fondo del mar, para leer despacio y volver a poemas sueltos. Sus 82 páginas marcan una lectura breve, distinta de un poemario extenso de consulta continuada. No encaja con quien busca una novela, relatos con argumento o un texto en prosa sobre el mar.",
+      "texto": "Víctor Riaza Pastor elige una imagen marina, La luz del sol en el fondo del mar, para un poemario de 82 páginas. Talón de Aquiles lo fechó el 2025-08-18 y lo sitúa en poesía. Es una lectura breve, sin estructura de novela ni de ensayo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 82 páginas de La luz del sol en el fondo del mar forman un ejemplar ligero para la mesilla, el bolso o una lectura por partes. Al no constar otro formato, quien lo compre lo leerá en papel y podrá subrayar versos o señalar páginas sin depender de una aplicación. Esa ausencia de versión digital importa si la intención era llevar varios poemarios juntos en el móvil.",
+      "texto": "82 páginas y tapa blanda: así se presenta La luz del sol en el fondo del mar en Talón de Aquiles. El ISBN 9791387999216 corresponde a Víctor Riaza Pastor, con fecha 2025-08-18. Kindle y audiolibro no figuran entre los formatos disponibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "isbn13",
+        "autores",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tierra desnuda, de Ali Salem Iselmu, opone tierra a la luz y el mar de Víctor Riaza Pastor. Ambos títulos se mueven en poesía breve, con imágenes naturales como carta de presentación.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388486647"
       ]
     }
   ],

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788425454462",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el cruce entre psicoanálisis y fe desde la obra de Julia Kristeva. No encaja con quien busque una guía práctica de espiritualidad, un libro de autoayuda o una introducción sencilla a la psicología.",
+      "texto": "El vínculo entre psicoanálisis y fe es el asunto central de Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis). Julia Kristeva firma una obra situada en la intersección de la psicología y la religión, integrada en una colección dedicada expresamente al psicoanálisis.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,19 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 88 páginas se leen en una o dos sesiones y se prestan a la relectura atenta. Es la única opción disponible y funciona bien como lectura concentrada, sin el aparato de un volumen extenso.",
+      "texto": "Con 88 páginas, Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis) se presenta en tapa blanda. Herder Editorial publica esta edición en castellano, fechada el 15 de junio de 2026.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Historias de amor: 1 (Biblioteca clásica siglo XXI) la autoría de Julia Kristeva y el interés por el amor desde el psicoanálisis. Se diferencia porque Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis) pone el foco en la fe, mientras el otro aborda las historias de amor como tema central.",
+      "texto": "La presencia ignorada de Dios: Psicoterapia y religión (fuera de colección), de Viktor Frankl, comparte con Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis) el encuentro entre psicología y religión. La diferencia está en el enfoque anunciado: Julia Kristeva relaciona psicoanálisis y fe, mientras que Viktor Frankl vincula psicoterapia y religión.",
       "evidencias": [
         "titulo",
         "autores",
@@ -29,12 +33,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788432321795"
+        "isbn-9788425454745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "121e31c60e5e411d",
-  "origen": "meta-web"
+  "fuente_hash": "0c8b98f45364da2f",
+  "origen": "copilot-web"
 }

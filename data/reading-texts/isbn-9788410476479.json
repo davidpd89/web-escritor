@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el ensayo y en cuestiones relacionadas con la historia y la ciencia. Su naturaleza de no ficción y sus 128 páginas encajan con quienes buscan una lectura de reflexión, frente a quienes prefieren una trama novelesca.",
+      "texto": "Las locas que no lo eran: 131 (Ensayo), de Carmen V. Valiña, cruza ensayo, historia y ciencia en 128 páginas. El título cuestiona la etiqueta de locas y el n.º 131 lo identifica dentro de Ensayo. Quien busque historia con enfoque de ensayo tiene aquí esa combinación concreta.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 128 páginas con cubierta flexible. Su extensión permite transportar el volumen con facilidad, realizar anotaciones durante la lectura y señalar fragmentos para consultarlos posteriormente.",
+      "texto": "Pepitas de calabaza edita Las locas que no lo eran: 131 (Ensayo), de Carmen V. Valiña, en tapa blanda de 128 páginas. Es una edición en castellano del 2026-05-13, identificada como el n.º 131 dentro de Ensayo. Los formatos disponibles se reducen al impreso, sin Kindle ni audiolibro.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El género en público: Historias, mujeres, biologías (Serie General Universitaria), de María Jesús Santesmases, cruza historias, mujeres y biologías. Carmen V. Valiña concentra el foco en las locas que no lo eran, con una pregunta más cerrada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387639495"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0c0d356149aff29f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

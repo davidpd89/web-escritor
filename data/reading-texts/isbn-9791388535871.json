@@ -1,28 +1,44 @@
 {
   "id": "isbn-9791388535871",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el entrenamiento adaptado, el sedentarismo y las alteraciones de la curvatura vertebral. El tema se delimita al caso de una mujer de 52 años en etapa premenopáusica, por lo que responde a un interés más especializado que el de quienes buscan rutinas generales de ejercicio.",
+      "texto": "Una mujer de 52 años premenopausica es el caso del título de Delfín Contreras Lendínez. El programa de entrenamiento adaptado busca modificar la actitud sedentaria y reducir la curvatura cifótica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 168 páginas en una edición física que permite alternar la lectura con la toma de apuntes. Su extensión admite tanto el estudio continuado como la consulta en distintas sesiones de trabajo.",
+      "texto": "168 páginas ocupa el caso firmado por Delfín Contreras Lendínez en Palmito Books. La referencia 9791388535871, fechada el 2026-10-30, figura en tapa blanda y en castellano. Ni Kindle ni audiolibro acompañan a este programa de entrenamiento adaptado para una mujer de 52 años.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "editorial",
+        "isbn13",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Efectividad del tratamiento del dolor lumbar mediante gimnasia abdominal hipopresiva, de Alicia Mata Gómez y Paula Pérez García, se centra en dolor lumbar e hipopresiva. Delfín Contreras Lendínez se centra en actitud sedentaria y curvatura cifótica en una mujer de 52 años.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388608506"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cdffe583ab1e967",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e958d9fa762acd95",
+  "origen": "meta-web"
 }

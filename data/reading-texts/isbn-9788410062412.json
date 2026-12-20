@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El círculo de las perlas (2ª edición) encaja con público juvenil que ya lee novelas de 322 páginas y busca narrativa juvenil de Fátima Navarro Mena. No encaja con quien necesite una lectura infantil, muy breve o para terminar en una sola tarde.",
+      "texto": "Lectores jóvenes que siguen a Fátima Navarro Mena tienen aquí El círculo de las perlas en su 2ª edición. El círculo y las perlas del título marcan el motivo central que anuncia la obra de Platero Editorial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reduce el peso de sus 322 páginas si se va a llevar a diario en la mochila o leer en trayectos. Para que dure todo el curso de lecturas y préstamos, conviene no forzar el lomo ni doblar la cubierta hacia atrás.",
+      "texto": "Fátima Navarro Mena aparece en Platero Ediciones con El círculo de las perlas (2ª edición), fechado el 2025-04-24. Esta segunda edición en castellano suma 322 páginas, va en tapa blanda y lleva el ISBN 9788410062412. Kindle y audiolibro no figuran como alternativas.",
       "evidencias": [
+        "autores",
+        "edicion",
+        "titulo",
+        "fecha_publicacion",
+        "idioma",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Paty Centella y el círculo de las hadas (Astor Jr), de Antonio Sánchez-Escalonilla, también pone un círculo en el título, el de las hadas. El círculo de las perlas (2ª edición), de Fátima Navarro Mena, lo forma con perlas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413685786"
       ]
     }
   ],

@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia de Japón y en comprender la identidad de su población mediante el ensayo. El título lo identifica como el segundo volumen de la obra, una distinción relevante para quienes buscan iniciarse en ella. Su enfoque resulta diferente del de una novela ambientada en Japón o una guía turística.",
+      "texto": "Shuji Amano piensa Japón después del coronavirus y de la invasión rusa de Ucrania. Quien sigue debates de identidad nacional encontrará su crítica a una mentalidad insular cerrada pese a la prosperidad.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Shuji Amano parte de que un país no se define por razas ni antecedentes personales, sino por convivir y prosperar. Coronavirus y la invasión rusa de Ucrania ponen a prueba esa idea en un Japón marcado por la derrota en la Segunda Guerra Mundial. Frente a la prosperidad superficial, señala una mentalidad insular cerrada y propone un horizonte como miembros de la humanidad.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial ECU publica este segundo volumen en tapa blanda, con 210 páginas en castellano. El formato físico permite marcar pasajes, incorporar anotaciones y recuperar fragmentos durante el estudio de la historia japonesa.",
+      "texto": "210 páginas en tapa blanda forman La esencia de los japoneses. Vol. II: Japón recién nacido (ENSAYO), de Shuji Amano. Editorial ECU firma esa única edición impresa, centrada en la identidad japonesa tras el coronavirus. No aparece Kindle ni audiolibro entre los formatos listados.",
       "evidencias": [
-        "editorial",
-        "titulo",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El laberinto de los extraviados: Occidente y sus adversarios (No Ficción - Sociedad y política) mira a Occidente y sus adversarios. La esencia de los japoneses. Vol. II: Japón recién nacido (ENSAYO) se concentra en Japón tras la Segunda Guerra Mundial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387739584"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0139f36a042c3343",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fc0cfa816b95f562",
+  "origen": "meta-web"
 }

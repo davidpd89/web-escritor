@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca en castellano el testimonio directo de Nadia Murad sobre cautiverio y lucha contra el Estado Islámico. No encaja con quien espera ficción o análisis académico distante, porque Yo seré la última: Historia de mi cautiverio y mi lucha contra el Estado Islámico (Best Seller | Ficción) se presenta como biografías y memorias.",
+      "texto": "Nadia Murad y Amal Clooney respaldan un testimonio de 368 páginas articulado en torno al cautiverio, la lucha contra el Estado Islámico y la dimensión política del caso. Encaja con lectores de memorias y actualidad que buscan relatos en primera persona con peso institucional.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda el cautiverio y la lucha contra el Estado Islámico desde la memoria personal. El enfoque es el de Yo seré la última: Historia de mi cautiverio y mi lucha contra el Estado Islámico (Best Seller | Ficción), de Nadia Murad, Amal Clooney, editado por Penguin Bolsillo en libro de bolsillo, con poder y política como marco.",
+      "texto": "El relato de Yo seré la última: Historia de mi cautiverio y mi lucha contra el Estado Islámico (Best Seller | Ficción) cruza biografías y memorias con poder y política. La edición de Penguin Bolsillo, fechada el 2025-10-15, reúne ambos planos sin salir del marco de no ficción del catálogo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "edicion"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda en los formatos disponibles. Con 368 páginas, la edición de Penguin Bolsillo resulta manejable para lectura continuada y para llevar.",
+      "texto": "Penguin Bolsillo distribuye Yo seré la última: Historia de mi cautiverio y mi lucha contra el Estado Islámico (Best Seller | Ficción) como libro de bolsillo en tapa blanda, con 368 páginas. La ficha registra únicamente este formato impreso para la obra.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contra el poder: La historia documentada de una persecución política, de Juan Valencia Durazo, coincide en el choque frontal con aparatos de poder, aunque prioriza el expediente documental frente a la memoria personal. Líneas rojas: Espionaje, lealtades, traiciones y engaños: una de las operaciones más peligrosas de Mikel Lejarza (No ficción), de Fernando Rueda, desplaza el foco hacia operaciones encubiertas.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410197282",
+        "isbn-9789564242354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c3b48fad5bc14c8",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

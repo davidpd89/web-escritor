@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela de Ludmila Ulitskaya de 208 páginas. No encaja con quien busque una novela extensa de varios volúmenes, porque esta obra es breve.",
+      "texto": "Alik y sus funerales dan título a Los alegres funerales de Alik (Narrativa), de Ludmila Ulitskaya. Con 208 páginas, es una novela contemporánea breve frente a otros títulos más extensos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,14 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Los alegres funerales de Alik (Narrativa), de Ludmila Ulitskaya, ofrece 208 páginas en la edición de Lumen, la novela más breve del lote y adecuada para una lectura concentrada en dos o tres sesiones. Al ser el único formato recogido, es la opción para quien quiera un libro ligero en papel que se termine pronto.",
+      "texto": "208 páginas en tapa blanda tiene Los alegres funerales de Alik (Narrativa), de Ludmila Ulitskaya, en Lumen. Se publicó en castellano el 2022-09-15. Es un ejemplar flexible y relativamente breve para una novela de Narrativa contemporánea.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
-        "edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Annie John (Narrativa), de Jamaica Kincaid, también pone un nombre propio en el centro del título. Crónicas del gato viajero (Narrativa), de Hiro Arikawa, anuncia en cambio crónicas y un gato viajero, no unos funerales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426422149",
+        "isbn-9788426430601"
       ]
     }
   ],

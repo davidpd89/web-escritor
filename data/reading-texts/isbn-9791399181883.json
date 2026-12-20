@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la figura de Aleister Crowley y su vínculo con Londres, desde biografías y memorias e historia. La ciudad de la Bestia: El Londres de Aleister Crowley: 1 (Caronte), de Phil Baker, tiene 374 páginas en tapa blanda, por lo que no encaja con quien busca ficción breve o guía turística actual.",
+      "texto": "Phil Baker sitúa La ciudad de la Bestia: El Londres de Aleister Crowley: 1 (Caronte) en el Londres de Aleister Crowley. El título lo identifica como el n.º 1 de Caronte, con un enfoque histórico sobre esa figura y esa ciudad.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda. Con 374 páginas, esa edición permite lectura por capítulos y marcadores sin aumentar peso para el traslado.",
+      "texto": "374 páginas en tapa blanda contiene La ciudad de la Bestia: El Londres de Aleister Crowley: 1 (Caronte), de Phil Baker. Aurora Dorada lo edita en castellano el 2026-11-09 como n.º 1 de Caronte. Junto a ese impreso no figura tapa dura, Kindle ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El caso sor Patrocinio: Una feroz batalla entre la luz y la oscuridad (No ficción), de Juan Valderrama, comparte la no ficción centrada en una figura religiosa controvertida. Phil Baker se ciñe al Londres de Aleister Crowley; Juan Valderrama anuncia una batalla entre la luz y la oscuridad.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466684439"
       ]
     }
   ],

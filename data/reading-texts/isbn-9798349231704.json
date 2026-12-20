@@ -4,18 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que prefieren historias muy breves protagonizadas por un animal, como sugiere La Pequeña Pantera Valiente. No encaja con quien busca un libro largo por capítulos, porque tiene 26 páginas.",
+      "texto": "D P Johnson firma un título infantil de 26 páginas, La Pequeña Pantera Valiente, publicado el 2025-03-02. La pantera del título marca el centro del cuento y su extensión lo deja en lectura muy breve. Quien busque un álbum infantil largo encontrará aquí solo 26 páginas.",
       "evidencias": [
-        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda sirve para leerlo en casa y compartirlo en voz alta. En Kindle se lleva en el móvil para un trayecto, aunque en papel un niño puede pasar las páginas con más facilidad.",
+      "texto": "Prettiest Author In Alabama, LLC lo fecha el 2025-03-02 en tapa blanda, con ISBN 9798349231704 y 26 páginas. Kindle es la alternativa digital registrada para La Pequeña Pantera Valiente. No figura tapa dura entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles"
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "isbn13",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ester la reina valiente: Ester the Brave Queen (LOS PEQUES Y LA BIBLIA), de Miriam Landin, comparte la valentía en el título y el público infantil. Cambia la protagonista: Ester frente a la pequeña pantera de D P Johnson.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798951018199"
       ]
     }
   ],

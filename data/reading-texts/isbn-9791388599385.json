@@ -4,25 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes buscan una lectura centrada en el misterio y el suspense firmada por Carmen Peña. Quien prefiera ensayos técnicos o tramas de no ficción encontrará aquí una propuesta distinta.",
+      "texto": "Atrae a lectores de investigación policial centrada en tramas familiares y venganzas calculadas. El secreto del séptimo día sigue al caporal Paco Álvarez y a la sargento Elsa Herrero mientras rastrean crímenes ligados a la familia Velazco. El conflicto mezcla presión institucional, desconfianza interna y un plazo de siete días.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un procedimental de misterio y thriller donde cada homicidio responde a un patrón previo. Carmen Peña articula el avance del caso entre pistas escasas, secretos pasados y fricciones dentro del equipo. La tensión se apoya tanto en la deducción como en los vínculos comprometidos de los investigadores.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 198 páginas en castellano. Es una extensión contenida que se maneja con comodidad en trayectos y resulta sencilla para prestar o regalar en papel, sin alternativa en Kindle ni audiolibro.",
+      "texto": "Para El secreto del séptimo día únicamente está catalogada la edición en tapa blanda de Aliar 2015 Ediciones. Reúne 198 páginas en español y carece de variantes en tapa dura, libro electrónico o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Donde lloran los demonios (Serie César Giralt, 2) (Crimen y misterio) en el peso de la culpa y la venganza dentro de una pesquisa, aunque El secreto del séptimo día es una entrega independiente y no una secuela numerada. A diferencia de Asesinato antes de Navidad, prescinde del marco festivo y sitúa el foco en un clan poderoso.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370310264",
+        "isbn-9788423370894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2df0233d81e69e4",
+  "fuente_hash": "7dda848e746b6926",
   "origen": "gemini-web"
 }

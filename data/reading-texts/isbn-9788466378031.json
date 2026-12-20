@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Virginia Woolf aparece aquí a través de un diario de escritora de 512 páginas, dirigido a lectores adultos de biografías y memorias. Quien busque una novela breve o una trama cerrada encontrará una lectura de otro tipo.",
+      "texto": "Diario de escritora (Contemporánea | Narrativa) corresponde a lectores adultos interesados en la escritura personal de Virginia Woolf. Su presentación como diario sitúa la experiencia de una escritora en el centro de la obra. El volumen pertenece al ámbito biográfico y memorialístico, con una extensión de 512 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Penguin Bolsillo lo ofrece en libro de bolsillo, manejable pese a sus 512 páginas para leer fuera de casa. En Kindle, ese volumen se traslada al móvil o al lector electrónico sin cargar el ejemplar impreso.",
+      "texto": "Diario de escritora (Contemporánea | Narrativa) ofrece tapa blanda y Kindle. La edición de Penguin Bolsillo tiene 512 páginas y se presenta como libro de bolsillo en castellano. Publicada en febrero de 2025, lleva el ISBN 9788466378031.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La libertad y el valor para escribir: Ensayos sobre literatura y feminismo (Contemporánea | Narrativa) comparte con Diario de escritora (Contemporánea | Narrativa) el interés por la escritura y la perspectiva de Virginia Woolf. El primero reúne ensayos sobre literatura y feminismo, mientras que el segundo adopta la forma de diario. La diferencia principal está en el tipo de texto: reflexión ensayística frente a escritura personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466378123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "223952b00ec8b4ba",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9798905935466",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Padeciendo Injustamente: Encarcelamiento, destrucción de la Familia, confiscación de bienes o riquezas que afectan a los cristianos en la actualidad en sociedades democráticas, de John Macarewich Cobin, encaja con quien sigue debates sobre derecho, política y religión en sociedades democráticas. Quien busque una novela o un texto devocional no encontrará ese enfoque aquí.",
+      "texto": "El encarcelamiento, la confiscación de bienes y la destrucción de familias cristianas en sociedades democráticas constituyen el objeto de Padeciendo Injustamente. John Macarewich Cobin trata una cuestión situada entre el derecho, la política contemporánea y la religión, con atención a las consecuencias de estas actuaciones sobre los cristianos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, en una edición de Alertness Books de 212 páginas. Ese formato se presta a la lectura pausada y a subrayar pasajes sobre encarcelamiento, familia y confiscación de bienes.",
+      "texto": "Alertness Books publica Padeciendo Injustamente en tapa blanda, con 212 páginas en castellano. Esta edición de John Macarewich Cobin lleva el ISBN 9798905935466 y tiene como fecha de publicación editorial el 2026-07-09.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "idioma",
+        "autores",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un mundo en crisis: La doctrina católica en plena tormenta geopolítica: 8 (Colección Seguridad y Defensa), de Josep Baqués Quesada, también relaciona religión y política contemporánea. Mientras ese título sitúa la doctrina católica en un contexto geopolítico, Padeciendo Injustamente se concentra en encarcelamientos, confiscaciones y daños familiares que afectan a cristianos en sociedades democráticas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388084348"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e938f50f26f795e6",
-  "origen": "meta-web"
+  "fuente_hash": "493562e3389bf42c",
+  "origen": "copilot-web"
 }

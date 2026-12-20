@@ -4,21 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores adultos de ciencia ficción que buscan una novela de 316 páginas de Manuel Gómez-Lobo. Quien prefiera fantasía o romance como eje principal encontrará aquí otro género.",
+      "texto": "Manuel Gómez-Lobo titula Un mundo nuevo su novela de ciencia ficción de 316 páginas. Quien busca una obra del género con ese planteamiento de mundo nuevo, en un solo volumen, tiene aquí la propuesta de Milmadres.",
       "evidencias": [
+        "autores",
+        "titulo",
         "categorias",
         "numero_paginas",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 316 páginas de ciencia ficción de Manuel Gómez-Lobo se llevan bien en el bolso y se leen en trayectos sin el peso de una edición en tapa dura. Es la opción para quien quiere ejemplar físico para prestar, guardar o leer fuera de casa. Para sesiones largas, su extensión media permite avanzar por capítulos sin manejar un tomo voluminoso.",
+      "texto": "Manuel Gómez-Lobo publica Un mundo nuevo en Milmadres el 2025-10-01, dentro de ciencia ficción y con 316 páginas. La única salida es la tapa blanda en castellano; no consta Kindle, tapa dura ni audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
         "categorias",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Guardabosques, de J. F. Gómez, sitúa a Allan en un planeta devastado por la explotación defendiendo el último pulmón de la humanidad, un conflicto ecológico explícito. Un mundo nuevo, de Manuel Gómez-Lobo, anuncia en cambio un mundo nuevo sin ese guardabosques ni ese planeta devastado en su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798141740961"
       ]
     }
   ],

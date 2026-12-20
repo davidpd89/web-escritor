@@ -1,27 +1,47 @@
 {
   "id": "isbn-9788494266836",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual del Curso de Turismo Ornitológico se dirige a lectores interesados en formarse en actividades turísticas relacionadas con la observación de aves. Su planteamiento como manual de curso lo distingue de las lecturas recreativas sobre naturaleza y de los ensayos científicos de carácter general.",
+      "texto": "Manual del Curso de Turismo Ornitológico, escrito por Daniel Burón Fernández, está planteado como material formativo sobre observación de aves vinculada al turismo. Con 148 páginas, responde a quien busca una base estructurada de curso más que una lectura recreativa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 148 páginas, una extensión manejable para transportar el manual durante las jornadas de formación. La encuadernación flexible facilita su uso como material de estudio y consulta.",
+      "texto": "Cerval edita Manual del Curso de Turismo Ornitológico en tapa blanda, con 148 páginas y ISBN 9788494266836. La ficha recoge una única presentación impresa en español, identificada como Tapa blanda · Cerval. Quien busque una referencia física de curso breve cuenta aquí con esa edición concreta.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de Prácticas Logística y Cadena de Suministro, de Dr.Ing.José Antonio Valles Romero comparte el formato de manual aplicado, pero Manual del Curso de Turismo Ornitológico se concentra en el turismo ornitológico. Respecto a El hidrógeno verde. Manual técnico: Curso de formación con ejercicios prácticos resueltos (SIN COLECCION), de Antonio Madrid Vicente, cambia el sector técnico de partida hacia la actividad de campo con aves.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781329779280",
+        "isbn-9788412496604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7966fd56467de43",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0c8701f16baf436c",
+  "origen": "gemini-web"
 }

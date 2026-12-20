@@ -4,18 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan fantasía urbana oscura con ángeles caídos, demonios y mafia en Las Vegas. Quien prefiera romance sin elementos sobrenaturales ni ambiente mafioso encontrará aquí un planteamiento distinto.",
+      "texto": "Isabel Santana sitúa en Las Vegas una fantasía urbana oscura con ángeles caídos, demonios y mafia. Quiero tu alma combina esa ambientación con romance y fantasía. Quien busca romantasy oscuro con mafia tiene aquí esos tres elementos declarados.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 320 páginas se leen como libro físico ligero para casa o transporte. En Kindle, el mismo texto se lleva en el móvil o en un lector electrónico sin cargar el ejemplar impreso.",
+      "texto": "320 páginas en tapa blanda forman Quiero tu alma: Fantasía Urbana Oscura. Ángeles caídos, demonios y mafia en Las Vegas., publicado por Isabel Santana. Kindle consta también entre los formatos disponibles. Fecha editorial 2026-11-13 e isbn13 9788409912940 identifican el impreso.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Promesa del Demonio: Una romantasy oscura de ángeles, demonios, brujas, magia y un amor que desafía el destino comparte ángeles y demonios. Quiero tu alma añade mafia en Las Vegas a ese mundo oscuro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781971710549"
       ]
     }
   ],

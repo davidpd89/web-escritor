@@ -1,26 +1,43 @@
 {
   "id": "isbn-9791370477738",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a juristas, académicos y lectores adultos interesados en la intersección entre derecho constitucional, privacidad y tecnología. No encaja con quien busca ficción ni con lectores sin interés en terminología jurídica especializada.",
+      "texto": "Luis Miguel González de la Garza y Antonio Garrigues Walker plantean una teoría sobre la disponibilidad jurídica de la operación neurocognitiva en una sociedad tecnológica. El volumen aborda neurodatos, privacidad contextual e indisponibilidad neurocognitiva desde el Derecho constitucional. Conviene a especialistas interesados en garantías jurídicas vinculadas a la cognición.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con una extensión contenida de 210 páginas. Este formato ofrece un manejo ligero para la lectura de estudio, la toma de notas y la consulta en despacho o biblioteca.",
+      "texto": "Editorial Dykinson ofrece Neurodatos, privacidad contextual e indisponibilidad neurocognitiva: Teoría de la disponibilidad jurídica de la operación neurocognitiva: inferencia, ... constitucional para una sociedad tecnológica en tapa blanda de 210 páginas. Solo figura este formato en el catálogo, asociado al ISBN 9791370477738.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "formato_edicion",
+        "isbn13",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Calidad democrática e inteligencia artificial antropomófrica (Alternativa), de Luis Miguel González de la Garza, Antonio Garrigues Walker comparte firma y debate sobre inteligencia artificial. Derecho Constitucional Español (II): Participación política, organización constitucional y territorial del estado, de José Antonio Alonso de Antonio, Ángel Luis Alonso de Antonio, en cambio, se centra en la arquitectura institucional y territorial del Estado.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788479917012"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d21d92f553935885",
+  "fuente_hash": "d83010c66ff6d1d4",
   "origen": "gemini-web"
 }

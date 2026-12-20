@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Angel Sanctuary núm. 02 de 10: 2 encaja con quien sigue manga de fantasía y romantasy en formato cómic y novela gráfica, y con quien lee novela juvenil con componente romántico. No encaja con quien busca novela solo en prosa o evita las series largas; el título lo identifica como el n.º 02 de 10.",
+      "texto": "Angel Sanctuary núm. 02 de 10: 2, de Kaori Yuki, corresponde a lectores de cómic juvenil interesados en la fantasía y el romance. El título lo identifica como el n.º 02 de 10, por lo que ocupa una posición concreta dentro de Angel Sanctuary. La obra combina narrativa gráfica, aventuras y elementos románticos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 408 páginas de Devir. Esa extensión en tapa blanda permite llevar la entrega y guardarla junto al resto de la serie en la estantería.",
+      "texto": "Las 408 páginas de Angel Sanctuary núm. 02 de 10: 2 se presentan en tapa blanda. Devir publica esta entrega de Kaori Yuki en castellano, con fecha editorial de 2026-09-30. El ejemplar está identificado mediante el ISBN 9791387885687.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "autores",
+        "idioma",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Angel Sanctuary núm. 03 de 10: 3 comparte con Angel Sanctuary núm. 02 de 10: 2 la pertenencia a la misma serie de Kaori Yuki. La diferencia está en la posición indicada por sus títulos: el n.º 02 precede al n.º 03 dentro de una colección identificada como de 10 entregas. Ambas referencias permiten distinguir volúmenes consecutivos de Angel Sanctuary.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387885953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fc24ef1271bb9270",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

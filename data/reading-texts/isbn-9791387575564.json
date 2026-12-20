@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca El laberinto de los diez sospechosos (THRILLER) de C. B. Everett, un thriller de 352 páginas en castellano incluido en misterio. No encaja si quiere una historia sin componente de investigación o un clásico en edición de clásicos.",
+      "texto": "Diez sospechosos forman el laberinto que anuncia C. B. Everett en el título. Quien disfruta deduciendo entre un grupo cerrado de posibles culpables tiene aquí ese número exacto como eje del thriller.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El laberinto de los diez sospechosos (THRILLER) suma 352 páginas editadas por Newton Compton Editores, fácil de transportar y prestar. Es el único formato listado, por lo que no hay opción Kindle para lectura en el móvil ni audiolibro para escucha.",
+      "texto": "C. B. Everett presenta El laberinto de los diez sospechosos (THRILLER) en castellano en tapa blanda de Newton Compton Editores, con 352 páginas y fecha editorial 2026-10-19. Los formatos disponibles se quedan ahí, sin Kindle ni audiolibro, por lo que los diez sospechosos se siguen en el impreso.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Muerte en el club de lectura (THRILLER), de Ana González Duque, sitúa el crimen en un club de lectura. Everett reparte la sospecha entre diez personas en un laberinto; González Duque la concentra en ese círculo lector.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388015014"
       ]
     }
   ],

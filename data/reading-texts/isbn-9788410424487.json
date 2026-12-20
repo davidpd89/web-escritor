@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diana Wilkinson sitúa el misterio en torno a La chica del asiento 2A, con 312 páginas para quien lee intriga con componente de aventura. Quien prefiera romance o ensayo dejará este título para otra ocasión.",
+      "texto": "La chica del asiento 2A, de Diana Wilkinson, está orientada a lectores adultos de misterio y thriller. El título sitúa la atención en una chica identificada por el asiento 2A, mientras la clasificación editorial combina misterio y aventuras.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "312 páginas en tapa blanda encajan en una mochila y aguantan una lectura de varios días sin resultar rígidas. En Kindle, La chica del asiento 2A se lleva entera en el móvil para leer en esperas cortas.",
+      "texto": "La chica del asiento 2A puede elegirse en tapa blanda o Kindle. La edición impresa de Principal de los Libros tiene 312 páginas en castellano, mientras Kindle figura como alternativa digital de la obra de Diana Wilkinson.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las sombras de la noche (Principar Noir), de Eva Björg, comparte con La chica del asiento 2A su vinculación con el misterio. La diferencia está en el foco anunciado: Diana Wilkinson identifica a una chica mediante un asiento concreto, mientras Eva Björg utiliza las sombras nocturnas como referencia en el título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dba8f2999eaf9e0c",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

@@ -1,36 +1,37 @@
 {
   "id": "isbn-9791388200564",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la serie Obra musical eme moragues: Vol. XII + Antonio Lucio vivaldi de Eme Moragues y quiere el volumen dedicado a Antonio Lucio vivaldi. No encaja con quien busca novela, porque El Séptimo Cielo lo incluye en arte y diseño y consta de 63 páginas centradas en música.",
+      "texto": "Vol. XII + Antonio Lucio vivaldi conviene a quien busca en Obra musical eme moragues el volumen de Antonio Lucio vivaldi. Eme Moragues lo numera XII, lo edita en castellano y lo fecha el 2026-10-01.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, con 63 páginas en castellano en la edición de El Séptimo Cielo. Ese formato permite llevarlo junto al resto de volúmenes y consultarlo como libro breve de referencia.",
+      "texto": "El Vol. XII tiene 63 páginas en tapa blanda de El Séptimo Cielo, con ISBN 9791388200564 y texto en castellano. Antonio Lucio vivaldi queda recogido solo en esa tapa blanda entre los formatos. Es una entrega breve de Eme Moragues, con fecha editorial 2026-10-01.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "isbn13",
+        "sinopsis_editorial",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y autor con Obra musical eme moragues: Vol VIII + Franz Schubert, de Eme Moragues y con Obra musical eme moragues: Vol. I + ludwig van Beethoven, de Eme Moragues. La diferencia está en el foco: este título aborda a Antonio Lucio vivaldi, mientras los otros se centran en Franz Schubert y ludwig van Beethoven.",
+      "texto": "Obra musical eme moragues: Vol VIII + Franz Schubert usa la misma estructura de volumen y compositor, con Franz Schubert en lugar de Antonio Lucio vivaldi. Obra musical eme moragues: Vol. III + Johann Sebastian Bach queda en una numeración anterior.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388200526",
@@ -43,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "215a15a3f2fec413",
+  "fuente_hash": "3cf56ae034346bbf",
   "origen": "meta-web"
 }

@@ -4,22 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un libro corto de autoayuda, con las 112 páginas de Planeta teta, de Virginia Muñoz Jabato. Queda fuera quien busque un manual largo de desarrollo personal o un libro centrado en la longevidad y el optimismo.",
+      "texto": "Virginia Muñoz Jabato titula Planeta teta un libro de desarrollo personal de 112 páginas, publicado en castellano por Eride Ediciones. La fecha recogida es 2026-04-30 y la materia indicada es autoayuda.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, en la edición de Eride Ediciones, sin Kindle ni audiolibro entre los formatos disponibles. Sus 112 páginas lo hacen ligero para llevarlo en el bolso y leerlo en ratos cortos, aunque quien prefiera escuchar o leer en el móvil no tiene esa opción en este título.",
+      "texto": "112 páginas componen la tapa blanda en castellano de Eride Ediciones para Planeta teta, de Virginia Muñoz Jabato. El ISBN 9791387643928 y la fecha 2026-04-30 identifican esa presentación de desarrollo personal. No aparece Kindle ni audiolibro, así que solo consta ese impreso flexible de 112 páginas.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "editorial",
+        "titulo",
+        "autores",
+        "isbn13",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La fórmula del éxito: Claves para una mente clara, un cuerpo en forma y una vida emocional plena (No Ficción), de Uri Sabat, enumera mente clara, cuerpo en forma y vida emocional plena, un alcance más amplio que el título Planeta teta. Piensa rápido, habla mejor: Cómo comunicarte con éxito cuando no sabes qué decir (IMPULSA), de Matt Abrahams, se centra en comunicarte, no en el planeta nombrado por Virginia Muñoz Jabato.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408318071",
+        "isbn-9788411004923"
       ]
     }
   ],

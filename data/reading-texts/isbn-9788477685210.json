@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de historia interesados en la República y en sus voces, en un volumen breve de 178 páginas. No encaja con quien busca una novela histórica con trama inventada ni con quien quiere un manual general de política actual.",
+      "texto": "Las voces vinculadas a la República constituyen el asunto de Las voces de la República, de Joseba Eceolaza. La obra se sitúa en el ámbito de la historia política y relaciona la memoria republicana con el estudio del pasado. Su clasificación incluye historia y política y actualidad.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda hace que sus 178 páginas resulten ligeras para leer de una sentada o llevar de viaje. El Kindle conviene a quien prefiere leer en pantalla, buscar términos y no cargar el ejemplar en papel.",
+      "texto": "Las voces de la República se publica en tapa blanda y también cuenta con versión Kindle. La edición impresa de Ediciones Eunate tiene 178 páginas, está escrita en castellano y lleva el ISBN 9788477685210. Ambos formatos corresponden al libro de Joseba Eceolaza.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ETA: La memoria de los detalles, de Joseba Eceolaza, comparte con Las voces de la República el interés por la memoria vinculada a cuestiones políticas e históricas. La diferencia está en el asunto central: ETA: La memoria de los detalles se ocupa de la memoria relacionada con ETA, mientras que Las voces de la República sitúa el foco en las voces republicanas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788477685456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b32550d1a231cfc0",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

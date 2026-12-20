@@ -1,28 +1,50 @@
 {
   "id": "isbn-9781835123485",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que empiezan en inversión y quieren una introducción breve de Samuel Feron sobre riesgo, rendimientos y riqueza. No encaja con quien busca un manual avanzado o una novela, porque el título lo dirige a principiantes.",
+      "texto": "Samuel Feron plantea este manual de 88 páginas para quienes se acercan por primera vez a la gestión del riesgo y al crecimiento patrimonial. El título menciona opciones, criptodivisas y bienes raíces como ejes del temario, por lo que encaja con lectores que buscan un repaso introductorio sobre esos instrumentos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Inversión para principiantes: Minimiza el riesgo, maximiza los rendimientos, haz crecer tu riqueza y alcanza la libertad financiera a través del ... opciones, criptodivisas, bienes raíces y más. reúne varios mercados bajo una misma promesa de control del riesgo. Su enfoque es panorámico y reúne autoayuda y economía en un volumen breve publicado el 2023-12-07.",
+      "evidencias": [
+        "titulo",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 88 páginas. Ese formato ligero permite leerlo en pocas sesiones y consultarlo por secciones sobre opciones, criptodivisas y bienes raíces. Para una primera lectura sobre inversión, el volumen corto en tapa blanda es la opción disponible.",
+      "texto": "Lulu Press comercializa esta obra únicamente en tapa blanda, con 88 páginas en castellano. Al no figurar otras variantes en el catálogo, la elección se reduce a ese único volumen impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mentalidad Millonaria: Descubre los secretos y hábitos de los ricos con técnicas probadas para alcanzar la libertad financiera, forjar un éxito duradero, manifestar dinero y atraer la prosperidad., de Samuel Feron… comparte autor y meta económica, pero centra el enfoque en hábitos. Libertad inmobiliaria: Consigue la libertad financiera con la inversión inmobiliaria (Negocios), de Carlos Galán acota el planteamiento a un solo sector.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781835123515",
+        "isbn-9791387936266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e98338060f5795f3",
-  "origen": "meta-web"
+  "fuente_hash": "ff9c83326c3e40f0",
+  "origen": "gemini-web"
 }

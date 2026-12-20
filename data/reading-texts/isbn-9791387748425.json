@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kate DiCamillo escribe para público infantil una historia con marionetas y elementos fantásticos. Sus 168 páginas piden más constancia que un álbum breve y no encajan con quien busque lectura adulta.",
+      "texto": "Las marionetas del Capitán Spelhorst (INFANTIL) sitúa la fantasía de Kate DiCamillo en torno a un capitán y sus marionetas. Es lectura infantil de 168 páginas, más extensa que un álbum y más breve que una novela juvenil larga. El propio título avisa del público con la marca INFANTIL.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "168 páginas en tapa dura de Blackie Books dan a Las marionetas del Capitán Spelhorst (INFANTIL), de Kate DiCamillo, una cubierta firme para abrirlo y cerrarlo muchas veces. Ese formato protege mejor las esquinas en manos infantiles y al guardarlo junto a otros libros. También facilita regalarlo y conservarlo en una biblioteca familiar tras lecturas repetidas. No hay versión en pantalla ni en audio entre los formatos disponibles.",
+      "texto": "Blackie Books ofrece Las marionetas del Capitán Spelhorst (INFANTIL) en tapa dura. El volumen suma 168 páginas y no tiene otro formato disponible.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
         "titulo",
-        "autores"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Verdadera Historia de la Niña Fugitiva Edith Leapyear, Contada Por Ella Misma / The True Story of Edith Leapyear, Child Outlaw: As Told by Herself comparte a Kate DiCamillo y cambia marionetas por una niña fugitiva. El sastre de Gloucester, de Beatrix Potter, centra en cambio a un sastre.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798901230619",
+        "isbn-9791387748500"
       ]
     }
   ],

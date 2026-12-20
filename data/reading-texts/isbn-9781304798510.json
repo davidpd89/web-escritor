@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arte Sonoro: Ser y sonido en el proceso creativo encaja con lectores adultos interesados en el ensayo y en el arte y el sonido como materia creativa. No encaja con quien busque un manual técnico de audio ni una historia del arte al uso.",
+      "texto": "La relación entre el sonido y el proceso creativo constituye el asunto de Arte Sonoro: Ser y sonido en el proceso creativo, de Jorge Gómez Aponte. La obra pertenece al ensayo y al arte y diseño, con una reflexión centrada en el sonido como componente de la creación artística.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 234 páginas invitan a una lectura pausada del ensayo de Jorge Gómez Aponte. Al ser el único formato disponible, la edición de Lulu.com en castellano es la opción para esa lectura.",
+      "texto": "Arte Sonoro: Ser y sonido en el proceso creativo tiene 234 páginas en la edición de tapa blanda de Lulu.com. El volumen está publicado en castellano, lleva el ISBN 9781304798510 y tiene fecha editorial del 20 de diciembre de 2023.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "autores",
+        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "De la musica los ruidos y el silencio en el cine de Robert (Ensayo y biografias), de Marcos Azzam Gómez, comparte con Arte Sonoro: Ser y sonido en el proceso creativo el interés por los fenómenos sonoros dentro de la creación artística. El primero delimita su estudio a la música, los ruidos y el silencio en el cine; Jorge Gómez Aponte plantea una reflexión sobre el sonido y el ser dentro del proceso creativo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412421033"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "541f49df8110885b",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

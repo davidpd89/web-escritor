@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea que quieren una obra de extensión media: Los restos, de David Refoyo, tiene 266 páginas en Editorial Dieciséis. Es una elección para quien sigue a un autor contemporáneo en prosa y acepta leer en varias sesiones. No encaja con quien busca poesía breve, relatos sueltos o un ensayo temático con datos y referencias.",
+      "texto": "Los restos, de David Refoyo, se presenta como narrativa contemporánea y alcanza 266 páginas. Esa extensión lo diferencia de un libro breve y lo coloca en el terreno de la novela. Editorial Dieciséis lo publicó el 2025-05-12 en castellano.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta en Tapa blanda en Editorial Dieciséis, formato ligero para las 266 páginas de Los restos, de David Refoyo, pensado para leer en varias sesiones. Se transporta bien, se presta con facilidad y no añade el peso de una cubierta rígida en la mochila. Si se va a releer o a guardar como ejemplar principal, conviene proteger esquinas y lomo.",
+      "texto": "266 páginas componen el ejemplar en tapa blanda de Los restos publicado por Editorial Dieciséis. La fecha de esa edición en castellano es 2025-05-12. No aparece Kindle ni audiolibro entre los formatos de David Refoyo para este título.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
         "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las ganas de comer Oreo comparte autor, David Refoyo, con Los restos. La diferencia visible está en el título y en la presentación editorial de cada obra dentro del catálogo, sin que compartir firma baste para igualarlas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433949189"
       ]
     }
   ],

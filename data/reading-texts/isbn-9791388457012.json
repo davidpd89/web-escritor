@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes buscan una lectura de misterio dentro de la narrativa contemporánea. Sus 382 páginas encajan menos con lectores que prefieren relatos independientes o historias de extensión reducida.",
+      "texto": "Sara Maher titula su novela El vuelo del cernícalo y la sitúa en misterio, con 382 páginas. El cernícalo del título es la imagen central que presenta la obra.",
       "evidencias": [
-        "sinopsis_editorial",
+        "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para leer sus 382 páginas en papel, la tapa blanda permite disponer de un ejemplar físico sin la rigidez de una encuadernación en tapa dura. Kindle resulta más práctico para alternar dispositivos y ajustar la presentación del texto.",
+      "texto": "Entre Libros publica El vuelo del cernícalo en tapa blanda de 382 páginas y también en Kindle. Esas son las dos presentaciones indicadas para la novela de Sara Maher.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No sé quién eres, de María Gómez, plantea desde el título una identidad desconocida. El vuelo del cernícalo, de Sara Maher, plantea en cambio la imagen del vuelo de un cernícalo dentro del misterio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788491295983"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5dc72152b00ee2f5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

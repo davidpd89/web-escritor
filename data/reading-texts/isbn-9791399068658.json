@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791399068658",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de últimos cursos de grado, máster y doctorado que necesitan contrastar interpretaciones sobre dinero y banca. Economía monetaria y bancaria: Fundamentos y perspectivas, de Francisco Rodríguez Fernández, combina teoría con análisis histórico e institucional. No encaja con quien busca una introducción breve sin cartalismo, dinero endógeno ni teoría del circuito monetario.",
+      "texto": "Estudiantes de últimos cursos de grado, máster y doctorado son el público señalado por Francisco Rodríguez Fernández. También sirve de consulta a profesionales bancarios, banca central y regulación financiera.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 318 páginas funcionan como obra de consulta para subrayar y llevar a clase. En Kindle, esas 318 páginas se consultan en el móvil y permiten buscar términos como banca central. La edición es de Antoni Bosch Editor. en castellano.",
+      "texto": "318 páginas en tapa blanda publica Antoni Bosch Editor para Economía monetaria y bancaria: Fundamentos y perspectivas, y ofrece también Kindle. En ambos formatos, Francisco Rodríguez Fernández compara cartalismo, dinero endógeno poskeynesiano, circuito monetario y sociología del dinero.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fundamentos de la teoría del consumo.: Un enfoque microeconómico se centra en consumo desde la microeconomía. Economía monetaria y bancaria: Fundamentos y perspectivas contrasta teorías del dinero y la banca.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387803193"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e5eed9b5ac3a8fb",
+  "fuente_hash": "f505c332f060e7d2",
   "origen": "meta-web"
 }

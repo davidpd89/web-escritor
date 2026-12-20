@@ -4,19 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan terror en castellano de Alison Rumfitt. No encaja con quien prefiera narrativa sin elementos de terror ni con lectores jóvenes, pues el libro se sitúa en ese género.",
+      "texto": "Terror y narrativa contemporánea son las dos etiquetas que acompañan a Dime que te doy asco, de Alison Rumfitt. Quien elige por extensión tiene 276 páginas, por debajo de una novela larga. Levanta Fuego fecha esta salida el 2026-04-20.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, una opción manejable para leer sus 276 páginas en casa o fuera. Al ser la única edición disponible, la elección no es entre formatos, sino entre llevar este ejemplar físico o esperar a otra edición.",
+      "texto": "Levanta Fuego registra Dime que te doy asco con ISBN 9791399008166 y fecha 2026-04-20. La presentación es tapa blanda en castellano, con 276 páginas. Kindle y audiolibro no figuran para Alison Rumfitt en esta referencia.",
       "evidencias": [
+        "editorial",
+        "titulo",
+        "isbn13",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carcoma, de Layla Martínez, es la comparación contemporánea frente a Cuentos de terror, de Edgar Allan Poe, que anuncia relatos en su título. Dime que te doy asco se presenta como novela de Alison Rumfitt, no como colección de cuentos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788494704376",
+        "isbn-9788467083927"
       ]
     }
   ],

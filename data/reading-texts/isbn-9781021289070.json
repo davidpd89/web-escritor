@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Amigo Chirel, Novela, de Camba Francisco, encaja con lectores que buscan una novela de narrativa contemporánea para leer por capítulos. Sus 324 páginas permiten una lectura regular sin prisas. No encaja con quien busca un ensayo o un libro de relatos.",
+      "texto": "El Amigo Chirel, Novela, de Camba Francisco, se presenta como una obra de ficción centrada nominalmente en Chirel. Su identificación expresa como novela y su clasificación dentro de la narrativa contemporánea delimitan el tipo de lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, así que no hay que comparar ediciones. Sus 324 páginas forman un volumen cómodo para leer en casa o llevar en la bolsa. La tapa blanda se presta a la lectura continuada.",
+      "texto": "Las 324 páginas de El Amigo Chirel, Novela corresponden a una edición en tapa blanda de Legare Street Press. El volumen está publicado en castellano, lleva el ISBN 9781021289070 y tiene fecha editorial del 18 de julio de 2023.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alborada: Novela Original, de José Quilis, comparte con El Amigo Chirel, Novela, de Camba Francisco, su presentación explícita como novela, pero utiliza una referencia temporal en el título en lugar de identificar a un personaje. El alma de la raza: Novela inédita, de José María Vargas Vila, también se presenta como novela, aunque anuncia una cuestión colectiva, mientras que El Amigo Chirel destaca una figura individual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781021259585",
+        "isbn-9781021241337"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bfe6410eab5bb674",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

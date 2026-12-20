@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Azca, de Alba Flores Robla, encaja con quien lee poesía en castellano y busca un libro breve para leer despacio. Sus 86 páginas lo hacen abordable para quien se acerca al género sin querer una antología extensa. Quien busque narrativa o un argumento desarrollado no encontrará aquí esa lectura.",
+      "texto": "Azca, de Alba Flores Robla, es un libro de poesía de 86 páginas y título de una sola palabra. Ediciones Venera - Colectivo Laika lo publicó el 2021-04-15. Su clasificación se limita a poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Azca es en tapa dura. Sus 86 páginas la convierten en un volumen manejable para la relectura y para tenerlo a mano en casa. No hay en los datos otra presentación entre la que elegir para este título.",
+      "texto": "86 páginas en tapa dura forman Azca en Ediciones Venera - Colectivo Laika. No consta tapa blanda ni Kindle.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo que debe estar roto, de Fabián D. Cuesta, y Aquel incendio, de Xisco Rojo, comparten títulos breves de imagen única. Charles Wright Poesía- 2: 22 (Esenciales), de Charles Wright, añade en cambio colección Esenciales y número 22.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494853524",
+        "isbn-9788494853531",
+        "isbn-9791387604448"
       ]
     }
   ],

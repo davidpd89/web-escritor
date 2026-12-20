@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance y narrativa juvenil que quieran una historia larga, con 496 páginas en tapa blanda. No encaja con quien busque poesía, ensayo o una trama centrada en aventuras sin eje romántico.",
+      "texto": "Serie Alguien 1 identifica Alguien nuevo como arranque de serie en el propio título. Laura Kneidl lo escribe como romance juvenil de ficción crossover, con 496 páginas para ese primer volumen.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Alguien nuevo (Serie Alguien 1) (Ficción crossover) ofrece 496 páginas de Molino en un volumen manejable para lecturas continuadas. Al figurar solo Tapa blanda entre los formatos disponibles, no hay edición en tapa dura ni en Kindle o audiolibro en esta ficha.",
+      "texto": "Molino fecha Alguien nuevo (Serie Alguien 1) (Ficción crossover) el 2021-05-20 en tapa blanda. Laura Kneidl abre la Serie Alguien con 496 páginas en castellano, entre romance y narrativa juvenil. El peso de la decisión está en empezar la serie con ese primer volumen impreso y extenso.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Manual de ghosting para principiantes (Ficción crossover), de Clara Duarte, comparte la etiqueta de ficción crossover. Alguien nuevo añade el dato de serie, Serie Alguien 1, y la firma de Laura Kneidl.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427255692"
       ]
     }
   ],

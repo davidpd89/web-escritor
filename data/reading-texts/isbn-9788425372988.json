@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una novela de intriga de Dandy Smith, de 440 páginas, publicada por Grijalbo en castellano y situada en misterio y aventuras. La historia parte de La hija equivocada, así que encaja con quien sigue un equívoco sobre una hija hasta aclararlo. No encaja con quien busca un relato sin misterio ni aventuras, ni con quien prefiere un ensayo o una lectura breve.",
+      "texto": "Dandy Smith titula La hija equivocada (Novela de intriga) una novela de intriga centrada en una hija. Esa relación familiar y el calificativo equivocada son el gancho declarado por Grijalbo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 440 páginas funcionan para una lectura seguida en casa o de viaje. En Kindle se lleva entero en el móvil, y en audiolibro se sigue la intriga sin tener que mirar la página.",
+      "texto": "Misterio y aventuras son las etiquetas editoriales que acompañan a Dandy Smith en Grijalbo, con tres formatos para elegir. El impreso en tapa blanda llega a 440 páginas; Kindle y audiolibro completan la oferta en castellano. ISBN 9788425372988 y fecha 2026-06-11 identifican esta edición de La hija equivocada (Novela de intriga).",
       "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "isbn13",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La noche de San Juan (Trilogía de la Noche 1) (Novela de intriga), de Adolfo Rodríguez, comparte la etiqueta Novela de intriga. El de Dandy Smith pone a una hija en el título, frente a la noche de San Juan y la Trilogía de la Noche del afín.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425374203"
       ]
     }
   ],

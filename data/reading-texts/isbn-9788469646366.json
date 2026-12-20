@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde los 3 años que disfrutan del humor en álbum, y con familias que buscan lectura compartida con objeto. Ñac-ñac, el monstruo comelibros. Libro y peluche (Castellano - A PARTIR DE 3 AÑOS - ÁLBUMES - Cubilete), de Emma Yarlett, no encaja con quien quiere novela extensa: son 20 páginas en tapa blanda.",
+      "texto": "A partir de 3 años, Ñac-ñac, el monstruo comelibros combina álbum y peluche en la colección Cubilete. Emma Yarlett firma una propuesta infantil de 20 páginas centrada en un monstruo que come libros.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 20 páginas se manejan fácil en mano y acompañan al peluche que menciona el propio título. Al ser el único formato disponible, es el que sirve para el uso en casa, el regalo y la lectura con niños pequeños.",
+      "texto": "Ñac-ñac, el monstruo comelibros. Libro y peluche, de Emma Yarlett, se vende como conjunto de libro y peluche en tapa blanda con Editorial Bruño. El álbum tiene 20 páginas en castellano, dentro de ÁLBUMES y Cubilete, a partir de 3 años. No consta otro formato para este conjunto.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junie B. Jones y el monstruo bajo la cama (Castellano - A PARTIR DE 6 AÑOS - PERSONAJES Y SERIES - Junie B. Jones), de Barbara Park, también pone un monstruo en el centro. La diferencia es la edad: ese título parte de 6 años y Ñac-ñac, el monstruo comelibros parte de 3 años.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788421698495"
       ]
     }
   ],

@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de Ciencia ficción en Cómic y novela gráfica que siguen Erio y la muñeca eléctrica, vol. 05 de Shimazaki Mujirushi, Kuroimori. El título lo identifica como el n.º 05, así que quien no conozca los tomos anteriores lo encontrará empezado.",
+      "texto": "Vol. 05 y muñeca eléctrica sitúan Erio y la muñeca eléctrica, vol. 05 dentro de una serie ya avanzada. Shimazaki Mujirushi y Kuroimori firman este cómic de ciencia ficción de Milky Way Ediciones. La edición en castellano suma 226 páginas y fecha del 2026-08-27.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Erio y la muñeca eléctrica, vol. 05 solo está en Tapa blanda y tiene 226 páginas, un tomo manejable para llevar y para guardar junto a los anteriores. Edición en castellano de Milky Way Ediciones publicada el 2026-08-27.",
+      "texto": "226 páginas contiene el ejemplar de Milky Way Ediciones en tapa blanda. Ese formato es el disponible para el vol. 05.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atom the beginning 19 comparte el terreno de la ciencia ficción y una numeración alta, el 19. Fool night, vol. 10 también es volumen seriado, pero su título no nombra una muñeca eléctrica.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055874",
+        "isbn-9791388495021"
       ]
     }
   ],

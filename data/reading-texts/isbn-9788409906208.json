@@ -1,32 +1,47 @@
 {
   "id": "isbn-9788409906208",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue arte y diseño y quiere una lectura breve sobre mirada visual como Reflejos y sombras de Javier Sanagustín Moreu. No encaja con quien busca novela extensa, ensayo político o manual técnico paso a paso.",
+      "texto": "Javier Sanagustín Moreu reúne en Reflejos y sombras una propuesta vinculada a Arte y diseño. Su extensión breve, de 79 páginas, apunta a una lectura concentrada en torno a ese campo.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 79 páginas, en edición del propio autor Javier Sanagustín Moreu. Reflejos y sombras, incluido por la editorial en arte y diseño, es un cuadernillo que se lee en una tarde, cabe en una mochila y sirve como regalo ligero entre libros de fotografía y diseño.",
+      "texto": "Javier Sanagustín Moreu edita Reflejos y sombras únicamente en Tapa blanda, con 79 páginas y ISBN 9788409906208. La ficha recoge esta edición en castellano bajo el epígrafe Tapa blanda · Javier Sanagustín Moreu, con fecha de publicación del 2026-10-08. Quien busque una alternativa electrónica o una cubierta distinta no encontrará otro formato listado en el catálogo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
         "titulo",
-        "autores",
-        "categorias"
+        "formatos_disponibles",
+        "numero_paginas",
+        "isbn13",
+        "idioma",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diseñando lo cotidiano, de M.ª Jesús Godoy Domínguez, Javier Leñador González-Páez, se acerca a Reflejos y sombras por el vínculo con la creación visual, pero amplía la autoría a dos firmas. En cambio, Black Mirror: Miedo y distopía. La nueva ciencia ficción, de Javier Campelo Bermejo, Jorge González del Pozo, desplaza el interés hacia la ficción especulativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412917383",
+        "isbn-9791387694807"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36882929d5a603ad",
-  "origen": "meta-web"
+  "fuente_hash": "558a893f4cb3b34d",
+  "origen": "gemini-web"
 }

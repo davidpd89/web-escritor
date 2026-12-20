@@ -4,22 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca desarrollo personal y psicología en un libro de 310 páginas de Lilibeth Aceves. No encaja con quien prefiera ficción, porque Cuando las máscaras caen figura en esas materias.",
+      "texto": "Lilibeth Aceves titula su obra Cuando las máscaras caen y la desarrolla en 310 páginas. La publica Appie Ebook & Ecommerce en castellano, con fecha 2024-08-22. Las máscaras del título marcan el eje concreto del libro frente a propuestas centradas en la ansiedad o la pasarela de sus afines.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Cuando las máscaras caen, de Lilibeth Aceves, permite subrayar ideas y volver a ellas en sus 310 páginas. En Kindle resulta más práctico para leer por fragmentos en el móvil, en esperas o antes de dormir, sin cargar el volumen.",
+      "texto": "Appie Ebook & Ecommerce ofrece tapa blanda y Kindle para Cuando las máscaras caen, de Lilibeth Aceves. La edición impresa en castellano suma 310 páginas y data del 2024-08-22. No consta tapa dura ni audiolibro entre los formatos disponibles.",
       "evidencias": [
+        "editorial",
         "formatos_disponibles",
         "titulo",
         "autores",
-        "numero_paginas"
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ansiedad. Héroes y villanos: Lecciones de ficción para la vida real nombra la ansiedad y usa héroes y villanos como marco. PSYCHOFASHION: La Pasarela del Alma traslada su metáfora a una pasarela, frente a las máscaras de Lilibeth Aceves.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410428614",
+        "isbn-9791399335101"
       ]
     }
   ],

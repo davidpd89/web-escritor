@@ -1,33 +1,34 @@
 {
   "id": "isbn-9791388200670",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuadra con lectores que siguen a Eme Moragues y quieren la entrega sobre dorsey Brothers; el título lo identifica como Vol. XXIII. No cuadra con quien espera una novela o un manual largo, ya que son 74 páginas dedicadas a obra musical dentro de arte y diseño.",
+      "texto": "dorsey Brothers da nombre al Vol. XXIII de Obra musical eme moragues, de Eme Moragues y en Arte y diseño. Quien sigue la veintena de la serie lo encuentra en la edición de El Séptimo Cielo fechada el 2026-10-01. El título usa dorsey Brothers, con esa combinación de minúscula y mayúscula.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, edición de El Séptimo Cielo de 74 páginas. Ese formato facilita llevarlo y guardarlo junto al resto de la serie sin ocupar mucho.",
+      "texto": "74 páginas presenta el tomo en tapa blanda de El Séptimo Cielo. No hay tapa dura ni formato digital en su registro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Obra musical eme moragues: Vol. I + ludwig van Beethoven, de Eme Moragues, comparte autor, idioma y colección, pero este volumen XXIII se centra en los dorsey Brothers y no en Beethoven. Con Obra musical eme moragues: Vol. II + Franz Joseph haydn, de Eme Moragues, la diferencia es el músico tratado y el número de volumen, manteniendo el mismo planteamiento breve.",
+      "texto": "Obra musical eme moragues: Vol VIII + Franz Schubert comparte autor y estructura por volúmenes. Se diferencia en el rótulo, Franz Schubert frente a dorsey Brothers, y en el salto del VIII al XXIII.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388200526",
@@ -40,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a223c9ea668fafc",
+  "fuente_hash": "4b58d67e1fdfae70",
   "origen": "meta-web"
 }

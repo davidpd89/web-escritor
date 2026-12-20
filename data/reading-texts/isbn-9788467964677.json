@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fantasía en formato de cómic define el público de Thorgal. Adios aaricia: 1, de Robin Recht. Sus 120 páginas encajan con quien busca una historia ilustrada de extensión contenida, pero no con quien prefiere una novela de fantasía narrada exclusivamente en prosa. El título lo identifica como el n.º 1.",
+      "texto": "Thorgal. Adios aaricia: 1, de Robin Recht, pertenece al cómic de fantasía y utiliza a Thorgal y aaricia como referencias centrales de su título. El título lo identifica con el número 1, dentro de una propuesta de narrativa gráfica vinculada a estos personajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Thorgal. Adios aaricia: 1 cuenta con una edición en tapa dura de 120 páginas, publicada por Norma Editorial. La encuadernación permite conservar el volumen como parte de una colección física de cómics y consultarlo repetidamente. Es una opción de compra orientada al papel, con texto en castellano.",
+      "texto": "Las 120 páginas de Thorgal. Adios aaricia: 1 corresponden a una edición en tapa dura de Norma Editorial. El volumen está publicado en castellano, lleva el ISBN 9788467964677 y tiene fecha editorial del 22 de septiembre de 2023.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "editorial",
         "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Thorgal saga. Shaigan: 1, de Fred Duval y Corentin Rouge, comparte con Thorgal. Adios aaricia: 1 la referencia a Thorgal y la identificación numérica 1. Thorgal saga. Wendigo: 1, también de Fred Duval y Corentin Rouge, mantiene esa vinculación, pero introduce Wendigo como elemento distintivo, mientras que Robin Recht destaca la despedida de aaricia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467978681",
+        "isbn-9788467972177"
       ]
     }
   ],

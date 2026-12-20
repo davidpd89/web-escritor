@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic europeo que buscan fantasía y aventuras en viñetas, con Oriol Vlak como autor. No encaja con quien busca una novela de fantasía sin imágenes, porque la edición es un cómic de 176 páginas.",
+      "texto": "Oriol Vlak titula Soy un gato su Comic europeo para Norma Editorial. Son 176 páginas de cómic y novela gráfica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Soy un gato (Comic europeo) se ofrece en tapa blanda de Norma Editorial, en castellano. Con 176 páginas, el volumen pesa menos que una tapa dura y se lleva mejor en la mochila o en el bolso. La tapa blanda encaja con una lectura de fantasía y aventuras de Oriol Vlak fuera de casa.",
+      "texto": "176 páginas y tapa blanda definen la única presentación registrada por Norma Editorial. Soy un gato (Comic europeo) consta en castellano con fecha 2026-04-17. Su ISBN es 9788467983227.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "idioma",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colección milo manara 8. Odiseas iniciáticas (Comic europeo) comparte Comic europeo con Soy un gato, pero lleva la firma de Milo Manara. Black Clover 19, de Yuki Tabata, es una entrega numerada frente al título autónomo de Oriol Vlak.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467944754",
+        "isbn-9788467937381"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de terror que buscan historias sobre la muerte y el más allá, como anuncia Anda de día, que la noche es mía: Historias sobre la muerte y el más allá, de María del Roxo. No encaja con quien evita esos temas o prefiere una novela larga, porque son 124 páginas de relatos.",
+      "texto": "María del Roxo reúne historias sobre la muerte y el más allá en Anda de día, que la noche es mía: Historias sobre la muerte y el más allá. Son relatos de terror en 124 páginas, para quien busca piezas breves sobre ese tema y no una novela extensa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Anda de día, que la noche es mía: Historias sobre la muerte y el más allá, de María del Roxo, se ofrece en tapa blanda en la edición de Calecha Ediciones en castellano, publicada el 20 de marzo de 2026. Con 124 páginas de relatos, el papel facilita entrar y salir por historias sueltas, marcar dónde se dejó cada una y retomarlo en trayectos cortos. Es un formato ligero para llevar encima, aunque la cubierta flexible agradece ir dentro de una funda o entre libros si se mete a diario en la mochila.",
+      "texto": "Calecha Ediciones fecha Anda de día, que la noche es mía: Historias sobre la muerte y el más allá el 20 de marzo de 2026, en tapa blanda y castellano. Son 124 páginas de María del Roxo, sin Kindle ni audiolibro entre las opciones. Quien busque tapa dura tendrá que conformarse con esta salida blanda.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
         "fecha_publicacion",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tierra de meigas: Cuentos de miedo, muerte y otros menesteres comparte con María del Roxo el cuento de miedo y la muerte como centro. Frente a Amparo Montejano, aquí el subtítulo suma el más allá y acota el conjunto a 124 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412639056"
       ]
     }
   ],

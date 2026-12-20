@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Biografías y memorias que busquen un relato breve en primera persona, como ¡Anda, mira! de Miguel Alcantud Rubio. No encaja con quien busque ensayo técnico, novela histórica o manual formativo.",
+      "texto": "¡Anda, mira!, firmado por Miguel Alcantud Rubio, se inscribe en biografías y memorias con 130 páginas. Resulta adecuado para lectores que buscan recuerdos breves y directos en castellano sin el peso de una crónica enciclopédica. El sello Letrame respalda esta entrega publicada el 2026-12-01.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 130 páginas hacen un volumen ligero para llevar y regalar. En Kindle, el mismo texto de Letrame Grupo Editorial se lee entero en el móvil sin añadir peso.",
+      "texto": "Tapa blanda y Kindle son los soportes indicados para ¡Anda, mira!, de Miguel Alcantud Rubio. La edición física de Letrame consta de 130 páginas en castellano, en tanto que Kindle ofrece la versión electrónica.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1 de 700. Mi historia coincide en el formato de memoria personal contada por su protagonista, aunque parte de una experiencia distinta a la de ¡Anda, mira!. \"Mientras el Imperio siga ahí\" (Una conversación): 46 (el paseo central) se aleja hacia la conversación ensayística, no hacia el recuerdo autobiográfico breve.",
+      "texto": "Los lugares que dejamos, de Juanlu Ruiz guarda cercanía con ¡Anda, mira! por apoyarse en la memoria personal y los espacios vividos. En oposición a Cartas a Rufina: Otra mirada sobre el cáncer, de Silvina Fridman, el libro de Miguel Alcantud Rubio no se organiza en torno a la correspondencia epistolar.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419188359",
-        "isbn-9791388202933"
+        "isbn-9791370633233",
+        "isbn-9791370675745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0afedfbd4b57a7bc",
-  "origen": "meta-web"
+  "fuente_hash": "7c788a23a78b5476",
+  "origen": "gemini-web"
 }

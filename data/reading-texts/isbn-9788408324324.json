@@ -1,27 +1,49 @@
 {
   "id": "isbn-9788408324324",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a viajeros que desean organizar una estancia en Japón combinando visitas culturales, gastronomía, naturaleza y experiencias locales. Encaja menos con quienes buscan exclusivamente un itinerario cerrado o una guía dedicada a una sola ciudad.",
+      "texto": "Tokio, Kioto, Fukuoka, Shikoku y las islas del mar de Seto marcan el recorrido de Explora Japón 2027-2028 (Guías Explora Lonely Planet). Tom Fay, Ray Bartlett, Selena Takigawa Hoy, Jessica Korteman, Winnie Tan y Phillip Tang firman una guía Explora pensada para armar el itinerario según intereses propios.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Tsukiji, Kamikōchi, los Alpes Japoneses, Gion y la ceremonia del té conviven con festivales, locales secretos y gastronomía. El enfoque suma planificador de temporada, dinero, alojamientos y turismo responsable, además de mapas y fotografías a todo color.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 258 páginas y permite consultar físicamente los mapas, las fotografías y las propuestas de planificación antes de salir. La edición Kindle facilita llevar la guía en el móvil durante los desplazamientos, sin añadir otro volumen de papel al equipaje.",
+      "texto": "Geoplaneta publica Explora Japón 2027-2028 (Guías Explora Lonely Planet) con 258 páginas en tapa blanda. También consta en Kindle, de modo que la elección queda entre esa edición impresa y la digital.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Japón 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte destino y varios autores, entre ellos Ray Bartlett y Phillip Tang. Frente a ese volumen de país, Explora Japón 2027-2028 (Guías Explora Lonely Planet) se presenta dentro de Explora, con propuestas fuera de ruta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408285885"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1615bfcc42349136",
-  "origen": "chatgpt-web"
+  "fuente_hash": "57e0d9ea921d85a0",
+  "origen": "meta-web"
 }

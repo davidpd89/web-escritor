@@ -1,28 +1,40 @@
 {
   "id": "isbn-9798905290268",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en derecho que quieren analizar cómo se controlan constitucionalmente las decisiones judiciales. No encaja con quien busca una guía general o una obra ajena al ámbito jurídico, porque El control constitucional de las decisiones judiciales, de Rafael Chavero Gazdik, pertenece a derecho.",
+      "texto": "Rafael Chavero Gazdik examina el control constitucional de las decisiones judiciales. Quien estudia ese control sobre decisiones judiciales tiene el objeto preciso en el título.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda, con 284 páginas, sirve para estudio con anotaciones; el Kindle de El control constitucional de las decisiones judiciales permite llevar el texto completo en el móvil y buscar términos.",
+      "texto": "284 páginas tiene la versión en tapa blanda de Rafael Chavero Gazdik, y también consta en Kindle. El control constitucional de las decisiones judiciales está en esos dos formatos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "autores",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diálogo jurisprudencial en Venezuela, de Gonzalo Federico Pérez Salazar, comparte el terreno jurisprudencial y el marco venezolano que anuncia su título. El control constitucional de las decisiones judiciales, de Rafael Chavero Gazdik, se acota al control constitucional de esas decisiones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798905290220"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8564d7b5936605ea",
+  "fuente_hash": "647fa08bac3ebf54",
   "origen": "meta-web"
 }

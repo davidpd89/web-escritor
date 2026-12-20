@@ -4,37 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de cómics de superhéroes interesados en la ciencia ficción y en completar colecciones. El título lo identifica como el n.º 18 y señala el cierre de la colección, por lo que resulta menos adecuado como primer acercamiento a esta etapa.",
+      "texto": "Cierre de la etapa de Geoff Johns al frente de Green Lantern, identificado como el volumen 18 y fin en el título. Recoge Green Lantern vol. 5, 0 y 13-20, junto al dibujo de Dan Jurgens, Ethan van Sciver, Phil Jiménez y Szymon Kudranski.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ciencia ficción superheroica de largo recorrido que desemboca en la traición de los Guardianes del Universo. Concluye los arcos desarrollados por Geoff Johns en esta colección de cómic estadounidense.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 264 páginas, la edición en tapa blanda reúne una extensión considerable de lectura gráfica sin incorporar cubiertas rígidas. La encuadernación bunko facilita su colocación en una estantería junto a las entregas anteriores.",
+      "texto": "Edición en tapa blanda (bunko) de 264 páginas que concentra en un solo tomo el cierre de Geoff Johns en Green Lantern vol. 5, 0 y 13-20. Panini DC lo publica en castellano (ISBN 9791370582012) con fecha 2026-12-17, sin alternativa registrada en tapa dura ni formato electrónico.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "editorial",
         "edicion",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "isbn13",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Su comparación más directa es Biblioteca green lantern de geoff johns 17. la venganza de mano negra, con la que comparte la colección y la participación de Geoff Johns y Ethan van Sciver. La diferencia está en su posición dentro de la serie: este volumen lleva la indicación de cierre en el título.",
+      "texto": "Sigue de forma directa a Biblioteca green lantern de geoff johns 17. La venganza de mano negra, también de Geoff Johns, poniendo el punto final a la serie. Con Geiger 02 (Ciencia ficción), de Geoff Johns y Gary Frank, comparte guionista y vertiente de ciencia ficción, pero aquí el relato pertenece a un universo compartido de superhéroes con los Guardianes del Universo como eje.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370581169"
+        "isbn-9791370581169",
+        "isbn-9791387919597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06b702d7028392c3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "467f8119ee385117",
+  "origen": "gemini-web"
 }

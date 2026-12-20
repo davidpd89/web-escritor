@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un ensayo de historia de 440 páginas firmado por Eva Cosculluela y publicado por Seix Barral. Quien busque una novela o un relato de ficción no encontrará aquí ese tipo de lectura.",
+      "texto": "Eva Cosculluela publica El club de las modernas (Los Tres Mundos) en Seix Barral, dentro de la colección Los Tres Mundos. La editorial lo incluye en ensayo e historia, de modo que las modernas del título se tratan desde esas dos claves.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 440 páginas se prestan a la lectura pausada y a la consulta. En Kindle, el mismo texto se lleva entero en el móvil sin cargar con el volumen.",
+      "texto": "440 páginas suma El club de las modernas (Los Tres Mundos) en tapa blanda. Kindle es el otro formato registrado.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La música indie: Una historia cultural, de Chris Deville, también plantea una historia cultural, centrada en la música indie. El club de las modernas, de Eva Cosculluela, se sitúa en Los Tres Mundos y en ensayo e historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411004862"
       ]
     }
   ],

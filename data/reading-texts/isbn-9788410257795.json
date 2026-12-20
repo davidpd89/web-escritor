@@ -4,19 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de misterio que prefieren 312 páginas frente a novelas muy extensas. Quien busque fantasía o romance como eje principal no tiene aquí ese género.",
+      "texto": "Nicole Trope coloca a los vecinos de enfrente en el centro de un misterio de 312 páginas. Suma de Letras publica Los vecinos de enfrente como misterio y thriller para lectores adultos.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, la edición de Suma de Letras se lee en papel, permite volver atrás a revisar una escena, se presta al terminar y queda visible en la estantería. En Kindle, las 312 páginas se siguen en el móvil en trayectos o en ratos cortos, se retoma en el punto exacto y se puede agrandar la letra. Papel si se quiere conservar y prestar; pantalla si se lee sobre todo fuera de casa.",
+      "texto": "Suma de Letras ofrece Los vecinos de enfrente en tapa blanda y en Kindle. La edición impresa en castellano tiene 312 páginas; Kindle es la alternativa digital del mismo misterio.",
       "evidencias": [
-        "formatos_disponibles",
         "editorial",
+        "titulo",
+        "formatos_disponibles",
+        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Querida Debbie, de Freida McFadden, pone un nombre propio, Debbie, en el título. Los vecinos de enfrente, de Nicole Trope, desplaza la sospecha a la vecindad de enfrente, sin nombrar a una persona.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387512422"
       ]
     }
   ],

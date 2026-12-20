@@ -1,10 +1,10 @@
 {
   "id": "isbn-9786073842181",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien se dedica a vender libros y quiere trabajar el marketing en la era digital, como anuncia el subtítulo de Pilar Gordoa. Quien busque ficción o una guía general de empresa encontrará un tema muy concreto.",
+      "texto": "Pilar Gordoa aborda El Marketing De Libros En La Era Digital en El arte de conquistar lectores. Su lector es quien vende libros, no quien busca marketing para viajeros o pymes en general.",
       "evidencias": [
         "titulo",
         "autores"
@@ -12,17 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Grijalbo es solo en tapa blanda y tiene 288 páginas sobre marketing de libros en la era digital. Resulta práctica para consultar durante el trabajo, subrayar y anotar ideas al margen. Para tenerlo siempre en el escritorio, la cubierta flexible se desgastará antes que una rígida.",
+      "texto": "Grijalbo publica 288 páginas en tapa blanda de El arte de conquistar lectores. Mastering the Art of Gaining Readers figura en el título, pero la edición es en castellano y solo impresa.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia artificial en el marketing digital, de Elsa Rubio Duce, comparte el marketing digital con Pilar Gordoa. Se diferencia en el objeto: inteligencia artificial frente a conquistar lectores y vender libros.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411354653"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc0d1b3858e1a7c7",
+  "fuente_hash": "13bf315eec1f7b0f",
   "origen": "meta-web"
 }

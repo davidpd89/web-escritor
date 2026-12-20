@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Illo, de Adrián Daine, encaja con quien lee narrativa contemporánea en castellano y acepta entrar en una obra sin una trama anunciada en el título. Son 220 páginas, una extensión media para leer en varias sesiones sin compromiso de saga. No encaja con quien busque ensayo, poesía, literatura infantil o datos históricos comprobables.",
+      "texto": "Adrián Daine titula Illo su obra de narrativa contemporánea en Editorial Dieciséis. No lleva subtítulo ni número de serie en el título recogido. Quien busque narrativa contemporánea de autor único, frente a antologías, puede partir de esa presentación escueta.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Dieciséis lo ofrece en tapa blanda, sin alternativa digital en esta ficha. Las 220 páginas se llevan en el bolso, se abren bien en el transporte y se terminan sin cargar un volumen rígido. Para conservarlo, la cubierta flexible pide funda o hueco propio si va entre libros más grandes.",
+      "texto": "Illo se presenta en Editorial Dieciséis con 220 páginas. Salió el 2024-10-21 en tapa blanda y en castellano. No consta otro formato disponible para la obra de Adrián Daine.",
       "evidencias": [
+        "titulo",
         "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Broma, de Lucía Marín, comparte con Illo el título de una sola palabra y la ausencia de subtítulo. Fragmentos (Sin coleccion), de Mara Mahía, en cambio anuncia fragmentación ya en el título. Illo, de Adrián Daine, se diferencia de ambas por su palabra concreta y por publicarse en Editorial Dieciséis.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412837995",
+        "isbn-9788412573879"
       ]
     }
   ],

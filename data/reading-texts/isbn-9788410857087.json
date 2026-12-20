@@ -1,27 +1,44 @@
 {
   "id": "isbn-9788410857087",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja el procedimiento de la Ley del Jurado y busca un estudio práctico en 280 páginas. Queda fuera de una lectura general de derecho, porque el título de Rafael Escobar Jimenez acota el tema a ese procedimiento concreto.",
+      "texto": "Rafael Escobar Jimenez firma un Estudio práctico del procedimiento de la Ley del Jurado dentro de Monografía. El título acota la consulta a ese procedimiento concreto, con publicación de Aranzadi el 28 de marzo de 2026.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 280 páginas se consultan y se anotan en papel con un volumen manejable. En Kindle, el mismo texto se lleva en el móvil para revisar un pasaje fuera del despacho.",
+      "texto": "Rafael Escobar Jimenez tiene su Estudio práctico del procedimiento de la Ley del Jurado (Monografía) en tapa blanda de Aranzadi, con 280 páginas, y también en Kindle. Ambas opciones corresponden a la publicación en castellano del 28 de marzo de 2026. La elección queda entre ese volumen impreso de Monografía y la edición digital del mismo estudio.",
       "evidencias": [
+        "autores",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El abordaje y registro de buques en el proceso penal (Monografía) coincide en colección y en el terreno procesal penal. Difiere en la materia examinada: buques y Derecho del Mar frente al procedimiento de la Ley del Jurado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370610487"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38c161b5373a22f1",
+  "fuente_hash": "11127f177152122b",
   "origen": "meta-web"
 }

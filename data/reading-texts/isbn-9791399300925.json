@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en filosofía, religión y espiritualidad en una obra de San Agustin de 576 páginas. No encaja con quien busque una lectura breve o una novela.",
+      "texto": "San Agustin figura al frente de Confesiones en un volumen extenso de 576 páginas editado por Ediciones Mi-lla. Resulta una opción de fondo para lectores interesados en el cruce entre testimonio vital, pensamiento filosófico y reflexión religiosa.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hay tapa dura y Kindle para una obra de 576 páginas de San Agustin. La edición rígida de Ediciones Mi-lla protege mejor el ejemplar si se va a consultar, subrayar y releer durante años. En Kindle se evita cargar un tomo grueso y se puede avanzar en el móvil en ratos cortos.",
+      "texto": "Tapa dura y Kindle conviven en la oferta de Confesiones, con 576 páginas registradas en la edición de Ediciones Mi-lla SL. La referencia principal corresponde a Tapa dura · Ediciones Mi-lla SL, fechada el 2026-10-20.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Las confesiones: Edición Lux (Clásicos cristianos LUX), de Agustín, santo, obispo de Hipona: Una obra del pensamiento cristiano y uno de los testimonios espirituales más influyentes de todos los tiempos. comparte el mismo trasfondo doctrinal, aunque la ficha de Ediciones Mi-lla SL se limita a 576 páginas en castellano. Frente a Diarios: 1 (Eidos), de Ralph Waldo Emerson: Diarios: 1 (Eidos), de Ralph Waldo Emerson., se aparta del formato de diario de otro autor para centrarse en la obra de San Agustin.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "editorial"
+        "edicion",
+        "numero_paginas",
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9788428575928",
+        "isbn-9788494425202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d2f4f05cfdb9ce2f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

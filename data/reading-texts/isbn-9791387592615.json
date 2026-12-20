@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tom Hindle firma El juego de la muerte: 116, misterio de 360 páginas. Quien busque thriller extenso tiene ese planteamiento de juego y muerte; quien evite la tensión criminal preferirá otro género.",
+      "texto": "El juego de la muerte: 116, de Tom Hindle, está incluido por Atico de los Libros en misterio y novela juvenil. Sus 360 páginas y su publicación el 30 de marzo de 2026 lo sitúan como novela juvenil extensa dentro de ese terreno. El título concentra la atención en un juego vinculado a la muerte.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tom Hindle firma El juego de la muerte: 116 en tapa blanda, con 360 páginas. Para un misterio de esa extensión, la cubierta flexible reduce peso si se lee en transporte o se lleva de viaje. En casa, el ejemplar físico permite marcar sospechas y volver atrás para revisar pistas.",
+      "texto": "Atico de los Libros edita El juego de la muerte: 116, de Tom Hindle, en tapa blanda de 360 páginas y en Kindle. La versión en castellano está fechada el 30 de marzo de 2026 y la editorial la incluye en misterio y novela juvenil. No consta tapa dura, de modo que las presentaciones son el impreso en tapa blanda y la edición digital.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El juego de Dante (Matchstories thriller) comparte la palabra juego y la etiqueta thriller. Tom Hindle lo formula como El juego de la muerte: 116, con numeración propia en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408320302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7d47d07ae6b9106",
+  "fuente_hash": "910e88f0ba8e9fba",
   "origen": "meta-web"
 }

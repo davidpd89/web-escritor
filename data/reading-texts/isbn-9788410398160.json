@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un álbum ilustrado de 40 páginas sobre un mago, firmado por Joaquín Camp, encaja en lectura infantil compartida. Quien busque texto largo o capítulos para lectura autónoma prolongada necesitará otro formato.",
+      "texto": "Un mago como figura anunciada y el rótulo ALBUMES ILUSTRADOS definen el álbum infantil de Joaquín Camp en Apila Ediciones. Son 40 páginas en castellano, publicadas el 1 de marzo de 2026, para quien busca un álbum ilustrado breve centrado en ese personaje.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El mago (ALBUMES ILUSTRADOS), de Joaquín Camp, tiene 40 páginas en tapa dura de Apila Ediciones, una combinación pensada para abrirse muchas veces con público infantil. La rigidez ayuda a apoyar el álbum al leer en voz alta y a que las esquinas aguanten mejor el uso diario. Como recorrido es breve, funciona para una sesión completa antes de dormir o en clase sin partir la historia.",
+      "texto": "Apila Ediciones lo publica en tapa dura con 40 páginas. No aparecen otros formatos disponibles para esta edición.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un novio para mi abuela (ALBUMES ILUSTRADOS) comparte colección y extensión breve de álbum, pero cambia el personaje central por una abuela. Busca busca en el bosque (Álbumes ilustrados) también es álbum, aunque su título propone buscar en el bosque frente al mago de Joaquín Camp.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410398153",
+        "isbn-9788414065990"
       ]
     }
   ],

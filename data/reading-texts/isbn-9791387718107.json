@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elena Levi presenta Historia del NO en 40 páginas para público infantil, con familia y crianza entre sus temas. Quien busca un texto largo para lectores mayores encontrará un álbum breve.",
+      "texto": "Elena Levi pone el NO en el centro de Historia del NO, un álbum infantil de 40 páginas. Su planteamiento conecta historia, familia y crianza y autoayuda según la clasificación editorial citada.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Historia del NO, de Elena Levi, suma 40 páginas para público infantil. La Tapa dura protege mejor un álbum que se abre, se cierra y se vuelve a mirar en lectura compartida. Para regalar, la cubierta rígida también ayuda a que se conserve en la estantería sin doblarse con el uso.",
+      "texto": "40 páginas en tapa dura componen Historia del NO, de Elena Levi, publicado por Álbumes en castellano. Esa extensión breve encaja con su clasificación infantil y con los temas de historia, familia y crianza y autoayuda citados para la obra. La fecha editorial es 2026-02-16 y el formato disponible es la tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "categorias",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Me da (un poco de) vergüenza (La gran aventura de crecer) también parte de una emoción infantil concreta, la vergüenza, mientras Elena Levi se centra en decir NO. Los abrazos de papá (¡Me encantan los abrazos!) gira en cambio alrededor del afecto paterno, no de poner límites con una negativa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781836062134",
+        "isbn-9781805319320"
       ]
     }
   ],

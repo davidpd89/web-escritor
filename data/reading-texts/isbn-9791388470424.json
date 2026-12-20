@@ -1,35 +1,38 @@
 {
   "id": "isbn-9791388470424",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una lectura de ocio y aceptan títulos de registro coloquial y explícito. Queda fuera de las preferencias de quienes buscan publicaciones infantiles o títulos de expresión más formal.",
+      "texto": "Lion Queen titula Yo también sé limpiar culos un libro en castellano de Editorial Autografía, fechado el 2026-10-23. Sus 134 páginas aparecen clasificadas en ocio y tiempo libre y también en viajes.",
       "evidencias": [
+        "autores",
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yo también sé limpiar culos, de Lion Queen, está disponible en una edición en tapa blanda de 134 páginas publicada por Editorial Autografía. La combinación de una encuadernación flexible y una extensión breve favorece su transporte en una mochila o bolso durante los desplazamientos. Es una edición física en castellano que permite completar la lectura en pocas sesiones, sin dedicarle el tiempo que requiere una obra de mayor extensión.",
+      "texto": "134 páginas en tapa blanda forman la edición de Editorial Autografía de Yo también sé limpiar culos. Es el único formato disponible para este título.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yo también sé limpiar culos y 39 meses. La parte íntima de una vuelta al mundo en pareja presentan títulos de carácter personal. Lion Queen emplea una expresión coloquial en primera persona, mientras que Lucía Madrid y Aníbal Bueno anuncian una experiencia viajera compartida.",
+      "texto": "39 meses. La parte íntima de una vuelta al mundo en pareja, de Lucía Madrid y Aníbal Bueno, plantea un recorrido en pareja. Yo también sé limpiar culos, de Lion Queen, es de autoría única y tiene 134 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9791388079658"
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "efa1336d3ef3e83b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e2c788fb370e1128",
+  "origen": "meta-web"
 }

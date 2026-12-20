@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que disfrutan de una novela con un librero como eje, en este caso El librero de Macondo: XXIX Premio de Novela Ciudad de Badajoz (Fuera de colección), de Roser Amills. No encaja con quien busque un ensayo sobre librerías o un libro infantil, porque se trata de una novela de 288 páginas.",
+      "texto": "Roser Amills sitúa El librero de Macondo: XXIX Premio de Novela Ciudad de Badajoz (Fuera de colección) en torno a un librero y a Macondo. Son 288 páginas de narrativa contemporánea.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 288 páginas resultan cómodas para leer en casa o llevar en el bolso. En Kindle se lleva entero en el móvil y permite seguir la novela sin cargar el ejemplar físico.",
+      "texto": "Fundación José Manuel Lara lo edita en tapa blanda de 288 páginas y en Kindle. Para El librero de Macondo: XXIX Premio de Novela Ciudad de Badajoz (Fuera de colección) hay impreso y Kindle.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La novela de Doñana (Fuera de colección), de Juan Villa, comparte Fuera de colección con El librero de Macondo: XXIX Premio de Novela Ciudad de Badajoz (Fuera de colección). Cambia el lugar del título: Doñana frente a Macondo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419132840"
       ]
     }
   ],

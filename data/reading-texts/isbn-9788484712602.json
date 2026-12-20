@@ -1,42 +1,32 @@
 {
   "id": "isbn-9788484712602",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escenas y paisajes se dirige a lectores interesados en las artes visuales y la representación del entorno. Su temática encaja con quienes buscan ampliar sus lecturas sobre arte, frente a quienes prefieren una historia de ficción o un manual de técnicas artísticas.",
+      "texto": "Escenas y paisajes, firmado por Juan Manuel Bonet Planes, se apoya en una prosa vinculada a la creación visual y la observación del entorno. Publicado por Fundación Bancaja el 2026-11-16, reúne 175 páginas en castellano.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Fundación Bancaja reúne 175 páginas en castellano. Su extensión permite incorporarla a una biblioteca especializada en arte sin ocupar demasiado espacio y facilita su consulta fuera de casa.",
+      "texto": "Fundación Bancaja edita Escenas y paisajes únicamente en tapa blanda, con 175 páginas. El registro de formatos disponibles no recoge alternativas digitales ni de audio para este título.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Escenas y paisajes comparte autor con Ximo Michavila. Centenario (1926-2026), también firmado por Juan Manuel Bonet Planes. Mientras este último centra su atención en un artista concreto, Escenas y paisajes plantea desde su título un acercamiento temático a la representación visual.",
-      "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788484712688"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6bc5a9e2830a224",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bc06f4d47a28b436",
+  "origen": "gemini-web"
 }

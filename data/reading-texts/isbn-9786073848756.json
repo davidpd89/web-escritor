@@ -1,31 +1,43 @@
 {
   "id": "isbn-9786073848756",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jesús Iglesias plantea una peli por semana en 296 páginas vinculadas al arte y el diseño. Quien no vea cine con regularidad o busque ficción narrativa encontrará un punto de partida muy concreto.",
+      "texto": "Jesús Iglesias presenta Una peli por semana / A Movie per Week, con una peli y una semana en el título en español y en inglés. Quien busca cine ordenado por semanas, y no por un año o un director concreto, tiene aquí esa referencia semanal.",
       "evidencias": [
         "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "296 páginas de Una peli por semana / A Movie per Week se consultan en tapa blanda dejando marcadores entre una semana y otra, con el libro cerca del sofá o de la mesa. Penguin Random House Grupo Editorial recoge papel como formato disponible, sin lectura en el móvil ni enlaces pulsables para saltar de un título a otro. Jesús Iglesias queda así en un ejemplar para anotar fechas y volver atrás con los dedos, no con un buscador.",
+      "texto": "296 páginas en tapa blanda forman Una peli por semana / A Movie per Week, de Jesús Iglesias, en Penguin Random House Grupo Editorial. No consta Kindle para esta edición en castellano con fecha 2026-01-20.",
       "evidencias": [
         "numero_paginas",
-        "titulo",
         "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1966. El año del nacimiento del rock / 1966. The Year Rock Was Born se ordena alrededor de un año, 1966. Una peli por semana, de Jesús Iglesias, se ordena alrededor de una semana y una peli.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073842242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe911b2c87840dd3",
+  "fuente_hash": "1ffef0b9280be046",
   "origen": "meta-web"
 }

@@ -1,31 +1,49 @@
 {
   "id": "isbn-9791388476167",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con seguidores de Flor de Espino que buscan Obra musical flor de espino: Vol. XXV + el country X dentro de arte y diseño. No encaja con quien espera una historia completa del country, porque son 99 páginas pertenecientes a una colección por entregas.",
+      "texto": "La referencia al country sitúa Obra musical flor de espino: Vol. XXV + el country X dentro de la producción musical de Flor de Espino dedicada a ese ámbito. El título lo identifica como el n.º XXV de la obra general y utiliza X para distinguir esta entrega de country de las demás publicaciones numeradas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Obra musical flor de espino: Vol. XXV + el country X circula en tapa blanda con 99 páginas, una extensión que permite lectura en una sentada y archivo ordenado. La edición de El Séptimo Cielo en tapa blanda mantiene el mismo formato que el resto de la serie.",
+      "texto": "El volumen XXV de Flor de Espino consta de 99 páginas y se presenta en tapa blanda. El Séptimo Cielo publica Obra musical flor de espino: Vol. XXV + el country X en castellano, con ISBN 9791388476167 y fecha editorial 2026-10-01.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion"
+        "idioma",
+        "isbn13",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical flor de espino: Vol. XIX + el country IV pertenece al mismo conjunto musical de Flor de Espino que Obra musical flor de espino: Vol. XXV + el country X. Ambas publicaciones hacen referencia al country, pero la primera combina XIX con country IV y la segunda XXV con country X, lo que identifica entregas diferentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388476105",
+        "isbn-9791388476082",
+        "isbn-9791388476419",
+        "isbn-9791388476129",
+        "isbn-9791388476136"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aac1f53b1a63a88a",
-  "origen": "meta-web"
+  "fuente_hash": "5197c1ebc5a7d7f3",
+  "origen": "copilot-web"
 }

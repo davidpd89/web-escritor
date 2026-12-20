@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan un libro de salud centrado en el nervio vago, firmado por Ludovic Leroux y publicado por RBA Integral. Su extensión de 224 páginas apunta a una lectura seguida sobre ese tema, no a una consulta rápida de remedios sueltos. No encaja con quien busque recetas, tablas de ejercicio o una historia de ficción.",
+      "texto": "Ludovic Leroux dedica Nervio Vago (Salud) a ese nervio concreto dentro de RBA Integral. Quien busca información de salud centrada en el nervio vago encuentra el tema delimitado en 224 páginas.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "editorial",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, útil para subrayar y volver a capítulos concretos. Sus 224 páginas se transportan mejor que un volumen de consulta grande.",
+      "texto": "224 páginas dedica Ludovic Leroux a Nervio Vago (Salud), publicado por RBA Integral el 18 de junio de 2025. El texto en castellano viene encuadernado en tapa blanda. Su ISBN 9788491182795 no cubre Kindle ni audiolibro.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
         "formatos_disponibles",
-        "numero_paginas"
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antibióticos naturales (Salud), de Jürgen Schneider, se centra en antibióticos naturales. Nervio Vago (Salud), de Ludovic Leroux, cambia el foco a un nervio concreto, aunque ambos comparten la marca (Salud) en el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491872870"
       ]
     }
   ],

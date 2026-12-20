@@ -1,43 +1,44 @@
 {
   "id": "isbn-9791399156744",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que trabajan comunicacion y salud y buscan el volumen 11 firmado por Ubaldo Cuesta y Almudena Barrientos-Báez titulado Claves del diálogo entre la comunicación y la salud: 11 (Comunicación, Neurocomunicación y Salud). No encaja con quien busca novela o divulgacion general fuera de economia y manuales de formacion.",
+      "texto": "El diálogo entre la comunicación y la salud ocupa a Ubaldo Cuesta y Almudena Barrientos-Báez en este volumen de 526 páginas. El título lo identifica como el n.º 11 de Comunicación, Neurocomunicación y Salud.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El titulo figura solo en Tapa blanda entre los formatos disponibles, con 526 páginas en la edición de Editorial Fragua. Esa extension en tapa blanda pide lectura en mesa y permite marcar capítulos y consultar bibliografia.",
+      "texto": "526 páginas en tapa blanda reúnen Claves del diálogo entre la comunicación y la salud: 11 (Comunicación, Neurocomunicación y Salud), de Ubaldo Cuesta y Almudena Barrientos-Báez. Editorial Fragua lo publica en castellano con fecha de 2026-10-06. Los formatos disponibles se limitan a Tapa blanda, sin edición digital para el volumen más extenso de esta serie citada.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "edicion",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Ecosistemas de salud: comunicación, cultura y vida en la era de la información: 12 (Comunicación, Neurocomunicación y Salud), de Ubaldo Cuesta, Almudena Barrientos-Báez, comparte autores y serie y continua el dialogo entre comunicacion y salud en otro volumen. Frente a Neurocomunicación y neuromarketing: nuevos desarrollos y avances en el siglo XXI: 5 (Comunicación, Neurocomunicación y Salud), de Ubaldo Cuesta, Almudena Barrientos-Báez, coincide en coleccion y enfoque, y difiere por centrarse en neuromarketing y no en claves del dialogo.",
+      "texto": "Ecosistemas de salud: comunicación, cultura y vida en la era de la información: 12 (Comunicación, Neurocomunicación y Salud), de Ubaldo Cuesta y Almudena Barrientos-Báez, sigue en la misma colección. Claves del diálogo entre la comunicación y la salud: 11 (Comunicación, Neurocomunicación y Salud) anuncia claves del diálogo, mientras aquel anuncia ecosistemas de salud.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399251333",
-        "isbn-9788412853919",
-        "isbn-9788412894837"
+        "isbn-9791399251333"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ff873af425ec527",
+  "fuente_hash": "1a454c57ef0c1a97",
   "origen": "meta-web"
 }

@@ -4,19 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance que buscan una relación planteada desde el título entre una prometida y un CEO, en la novela de Natalia Olmedo. No encaja con quien prefiere romance histórico o una historia sin ese marco laboral y de compromiso.",
+      "texto": "Natalia Olmedo plantea una historia romántica articulada alrededor de una prometida y un CEO, como indica el título. Con 366 páginas, es una novela extensa dentro del romance publicado por Mil Amores.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 366 páginas se leen como libro físico para prestar o regalar. En Kindle, la misma novela se lleva en el móvil o en el lector electrónico sin cargar con el volumen.",
+      "texto": "Mil Amores ofrece Una prometida para el CEO en tapa blanda y en Kindle. El impreso suma 366 páginas, mientras que la opción digital corresponde a la misma novela de Natalia Olmedo.",
       "evidencias": [
+        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bésame antes de volar (Ediciones B), de Natalia Brown, también pone el gesto amoroso en primer plano desde el título. Aquí el vínculo se anuncia mediante el compromiso con un CEO, un planteamiento distinto del beso previo a volar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466684491"
       ]
     }
   ],

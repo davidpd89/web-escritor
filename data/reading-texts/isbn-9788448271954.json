@@ -1,34 +1,37 @@
 {
   "id": "isbn-9788448271954",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Joana Vasconcelos: Floración se dirige a lectores adultos interesados en publicaciones de arte y en obras centradas en artistas. Sus 180 páginas y su clasificación en arte y diseño la distinguen de una novela o de un manual de técnicas artísticas.",
+      "texto": "Joana Vasconcelos: Floración, firmado por Instituto Valenciano de Arte Moderno, responde al interés por el arte contemporáneo y el diseño expositivo. Editado por Generalitat Valenciana el 2026-12-01, concentra su propuesta en 180 páginas. Resulta adecuado para quienes siguen la producción vinculada a instituciones como el Instituto Valenciano de Arte Moderno.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Joana Vasconcelos: Floración es de tapa blanda y tiene 180 páginas. Publicada por Generalitat Valenciana en castellano, ofrece un volumen físico de extensión delimitada para su lectura y consulta.",
+      "texto": "Publicada en Tapa blanda por Generalitat Valenciana, esta edición de Joana Vasconcelos: Floración consta de 180 páginas. La ficha recoge únicamente la encuadernación Tapa blanda en castellano bajo el ISBN 9788448271954.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "idioma",
+        "isbn13"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Joana Vasconcelos: Floración puede compararse con Museo Anfibio y Regina de Miguel: Aguas intoxicadas, dos títulos también firmados por Instituto Valenciano de Arte Moderno. Comparten la autoría institucional y el ámbito artístico, pero cada publicación identifica un asunto diferente en su título.",
+      "texto": "Vinculado por autoría institucional a Museo Anfibio, de Instituto Valenciano de Arte Moderno, Joana Vasconcelos: Floración se aparta en extensión, con 180 páginas frente a los volúmenes más amplios del catálogo. Con Regina de Miguel: Aguas intoxicadas, de Instituto Valenciano de Arte Moderno, comparte el mismo sello emisor sin repetir el caso de estudio.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -39,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ffa739778739613",
-  "origen": "chatgpt-web"
+  "fuente_hash": "145a2a86b935603c",
+  "origen": "gemini-web"
 }

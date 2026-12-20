@@ -4,22 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en ensayo y narrativa contemporánea en torno a lo LGTBIQ+. No encaja con quien busque solo ficción breve, porque el libro de Néstor Barbosa tiene 248 páginas y un componente ensayístico.",
+      "texto": "Nuestra pluma (LGTBIQ+) pone LGTBIQ+ en el título de Néstor Barbosa y Durii Editorial lo sitúa entre ensayo y narrativa contemporánea. Son 248 páginas fechadas el 20 de marzo de 2026. Esa doble adscripción lo aleja de una novela presentada solo como ficción.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "categorias",
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se puede elegir entre tapa blanda de Durii Editorial y Kindle. La tapa blanda sirve para anotar y releer pasajes de las 248 páginas de Néstor Barbosa con el libro físico a mano. El Kindle sirve para llevarlo junto a otros títulos y leer en el móvil o en un lector electrónico sin cargar el ejemplar impreso.",
+      "texto": "248 páginas impresas en tapa blanda o lectura en Kindle son las opciones de Nuestra pluma (LGTBIQ+), de Néstor Barbosa. Durii Editorial fecha la salida el 20 de marzo de 2026, en castellano. Audiolibro y tapa dura no figuran entre las opciones.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "autores"
+        "formatos_disponibles",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Psicopompo (Panorama de narrativas), de Amélie Nothomb, se acerca por la narrativa contemporánea. Nuestra pluma (LGTBIQ+) se diferencia al nombrar LGTBIQ+ en el título y al firmarlo Néstor Barbosa en Durii Editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788433949233"
       ]
     }
   ],

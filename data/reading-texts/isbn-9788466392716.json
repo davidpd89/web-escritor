@@ -4,33 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en conversaciones con escritores laureados por la Academia Sueca, reunidas por Paco Cerdà. No es la elección para quien busque una novela o una historia general, porque el propio título anuncia un libro de conversaciones.",
+      "texto": "Interesados en la historia reciente de la literatura y en la Academia Sueca tienen aquí el texto de Paco Cerdà. Sus 328 páginas en libro de bolsillo se dirigen a lectores adultos que buscan un acercamiento a autores laureados dentro de la historia y la narrativa contemporánea.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "edicion",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la figura de escritores laureados por la Academia Sueca a través de conversaciones, como indica el subtítulo de Presentes: A Conversaciones con escritores laureados por la Academia Sueca (Best Seller | Ficción). El enfoque es, por tanto, el diálogo con esos autores y no un relato continuo de un único protagonista.",
+      "texto": "Las conversaciones con escritores laureados por la Academia Sueca articulan este libro de Paco Cerdà. La editorial sitúa la obra entre la historia, la narrativa contemporánea y la novela histórica, combinando el enfoque literario con el trasfondo histórico en 328 páginas.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, como libro de bolsillo de Penguin Bolsillo. Con 328 páginas, es un formato manejable para leer por partes y transportar, sin la rigidez de una tapa dura.",
+      "texto": "Penguin Bolsillo publica esta obra en una única edición en tapa blanda y formato libro de bolsillo. Con 328 páginas en castellano y fecha de publicación 2026-06-04, no dispone de versión Kindle ni de audiolibro en esta ficha.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Crónicas argelinas (Contemporánea | Narrativa), de Albert Camus, o Diario de Anne Frank (nueva edición escolar) (Contemporánea | Narrativa), de Anne Frank, el texto de Paco Cerdà reúne conversaciones con escritores de la Academia Sueca. Mientras que No digas nada: Una Historia Real De Crimen Y Memoria En Irlanda Del Norte (Best Seller | Ficción), de Patrick Radden Keefe, trata crimen y memoria en Irlanda del Norte, Presentes: A Conversaciones con escritores laureados por la Academia Sueca (Best Seller | Ficción) gira en torno a esa nómina vinculada a la Academia Sueca.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466356091",
+        "isbn-9788466355575",
+        "isbn-9788466378567"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3add5ee94cb8316f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

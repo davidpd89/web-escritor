@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788466395649",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales de ventas, emprendedores y adultos interesados en mejorar su rendimiento comercial y empresarial. Su planteamiento se centra en la captación de clientes, la gestión del rechazo y la intensidad del esfuerzo, por lo que responde menos a quienes buscan formación contable o fiscal.",
+      "texto": "Vender, afrontar el rechazo y ganar nuevos clientes ocupan el pack de Grant Cardone con Vendes o vendes y La regla de oro de los negocios. Penguin Bolsillo lo reúne para quien trabaja en ventas o dirige una empresa.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La Regla 10X, llamada regla de oro, estructura la parte de La regla de oro de los negocios dentro del pack. Vendes o vendes trata además vender en una mala economía, mantenerte positivo ante el rechazo y desafiar la renuencia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Vendes o vendes (edición limitada): Cómo salirte con la tuya en los negocios y en la vida (Campaña | Ahora por menos) corresponde a una de las obras incluidas en este pack de Grant Cardone. La edición individual se centra en las técnicas comerciales, mientras que el conjunto amplía ese enfoque con contenidos sobre disciplina, esfuerzo y rendimiento empresarial.",
+      "texto": "Si no eres el primero, ¡eres el último!: Una estrategia de ventas para dominar el mercado y vencer a tus competidores (Best Seller | No Ficción) es un solo título de Grant Cardone sobre competidores. Pack Grant Cardone (Contiene: Vendes o vendes | La regla de oro de los negocios) (Best Seller | No Ficción) reúne dos obras y añade la Regla 10X.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466371827",
         "isbn-9788466375887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e559adc842db4531",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ba72aed4221a561e",
+  "origen": "meta-web"
 }
